@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-11-25T07:42:05.336377",
+  "last_check": "2026-11-29T06:22:27.494815",
   "seen_trials": {
     "Abatacept": [
       "NCT07388563",
@@ -162,7 +162,8 @@
     ],
     "Arsenic Trioxide": [
       "NCT07504458",
-      "NCT07737769"
+      "NCT07737769",
+      "NCT06670222"
     ],
     "Articaine": [
       "NCT07869394"
@@ -4088,7 +4089,8 @@
       "NCT06745921"
     ],
     "Dexketoprofen": [
-      "NCT07859631"
+      "NCT07859631",
+      "NCT07960901"
     ],
     "Methylene Blue": [
       "NCT07861815",
@@ -4251,7 +4253,8 @@
       "NCT04739813",
       "NCT04284787",
       "NCT05529069",
-      "NCT05292664"
+      "NCT05292664",
+      "NCT03751436"
     ],
     "Velpatasvir": [
       "NCT06159504",
@@ -5713,7 +5716,8 @@
       "NCT05603104"
     ],
     "Clobetasol Propionate": [
-      "NCT07924865"
+      "NCT07924865",
+      "NCT07278999"
     ],
     "Voxilaprevir": [
       "NCT07560046"
@@ -5723,6 +5727,9 @@
     ],
     "Bexarotene": [
       "NCT05296304"
+    ],
+    "Nepafenac": [
+      "NCT07962981"
     ]
   }
 }
