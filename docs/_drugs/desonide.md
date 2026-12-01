@@ -59,7 +59,7 @@ TxGNN 模型預測它可能對**聲帶息肉 (Polyp of Vocal Cord)** 有效，�
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Desonide 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Desonide 的作用機轉尚不清楚。」英文原文："The mechanism of action of desonide is unknown."（[DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96)，版本日期 2020-07-31；查閱日期 2026-11-19）。根據已知資訊，Desonide 是低效價外用皮質類固醇，具有抗發炎作用，已用於濕疹、脂漏性皮膚炎等發炎性皮膚疾病。
+ChEMBL（EMBL-EBI）收錄的 Desonide 作用機轉（非官方翻譯）：「糖皮質激素受體促效劑」。英文原文："Glucocorticoid receptor agonist"（[ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Desonide 是低效價外用皮質類固醇，具有抗發炎作用，已用於濕疹、脂漏性皮膚炎等發炎性皮膚疾病。
 
 聲帶息肉部分與發聲創傷和胃食道逆流引起的發炎、水腫有關，因此皮質類固醇的抗發炎作用在理論上有可能派上用場。
 
@@ -125,7 +125,7 @@ TxGNN 模型預測它可能對**聲帶息肉 (Polyp of Vocal Cord)** 有效，�
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
-| 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-12-01 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109) |
 
 <!-- review:end log -->
 

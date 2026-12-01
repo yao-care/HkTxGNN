@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**雙側旁矢狀頂枕多小腦回症 (bilateral 
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Riluzole 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Riluzole 對 ALS 患者發揮治療作用的機轉尚不明確。」英文原文："The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown."（[DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857)，版本日期 2026-07-27；查閱日期 2026-11-19）。根據已知資訊，Riluzole 具有抑制麩胺酸釋放及調節電壓門控鈉離子通道的特性。
+ChEMBL（EMBL-EBI）收錄的 Riluzole 作用機轉（非官方翻譯）：「鈉離子通道 α 次單元阻斷劑」。英文原文："Sodium channel alpha subunit blocker"（[ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Riluzole 具有抑制麩胺酸釋放及調節電壓門控鈉離子通道的特性。
 
 多小腦回症是一種皮質發育畸形，與神經元遷移異常及神經興奮性改變有關，因此在麩胺酸訊號傳導上存在理論上的關聯。然而，這個關聯僅是推測，沒有直接的臨床或文獻證據支持。
 
@@ -117,7 +117,7 @@ TxGNN 分數很高（0.9999），但這只是計算模型的預測結果，需�
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
-| 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-12-01 修訂，前版保留於紀錄） | [ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744) |
 | 2026-12-01 | 「兩張目前皆有效」→ 只留持證商 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->

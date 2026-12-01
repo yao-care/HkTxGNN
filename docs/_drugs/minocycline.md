@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**點狀上皮角膜結膜炎 (Punctate Epithelial
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Minocycline 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「ARESTIN 作為洗牙及牙根整平術之輔助治療，用於減少成人牙周炎患者牙周囊袋深度的作用機轉尚不明確。」英文原文："The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown."（[DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb)，版本日期 2024-05-31；查閱日期 2026-11-19）。Minocycline 屬於四環素類抗生素，其在細菌感染中的療效已被證實。
+ChEMBL（EMBL-EBI）收錄的 Minocycline 作用機轉（非官方翻譯）：「細菌 70S 核糖體抑制劑」。英文原文："Bacterial 70S ribosome inhibitor"（[ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881)，CC BY-SA 3.0；查閱日期 2026-12-01）。Minocycline 屬於四環素類抗生素，其在細菌感染中的療效已被證實。
 
 依一般藥理背景知識（並非來自本次彙整的資料，也未經驗證），minocycline 具有抗發炎與抑制基質金屬蛋白酶（MMP）的特性，同類藥物如 doxycycline 也用於瞼板腺功能異常與眼瞼炎等眼表疾病。這些特性在機轉上可能與眼表發炎有關。
 
@@ -122,7 +122,7 @@ TxGNN 模型預測它可能對**點狀上皮角膜結膜炎 (Punctate Epithelial
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
-| 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-12-01 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881) |
 | 2026-12-01 | 「兩張皆單方、有效」→「上表所列皆為單方」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->

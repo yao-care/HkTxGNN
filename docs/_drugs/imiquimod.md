@@ -63,7 +63,7 @@ TxGNN 模型預測它可能對**癌前病變 (Pre-malignant Neoplasm)** 有效�
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Imiquimod 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「ZYCLARA治療AK及EGW的作用機轉不明。」英文原文："The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown."（[DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d)，版本日期 2025-05-23；查閱日期 2026-11-19）。根據已知資訊，imiquimod 是 TLR7（Toll-like receptor 7）促效劑，能誘導局部第一型干擾素與促發炎細胞激素釋放，活化先天與適應性免疫反應。
+ChEMBL（EMBL-EBI）收錄的 Imiquimod 作用機轉（非官方翻譯）：「類鐸受體 7 促效劑」。英文原文："Toll-like receptor 7 agonist"（[ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，imiquimod 是 TLR7（Toll-like receptor 7）促效劑，能誘導局部第一型干擾素與促發炎細胞激素釋放，活化先天與適應性免疫反應。
 
 原適應症中的光化性角化症本身就是典型的癌前皮膚病變，而肛門生殖器 HPV 感染則與外陰、肛門、子宮頸的上皮內贅瘤有共同病因。免疫活化清除異常上皮的機轉，在邏輯上可延伸到 VIN、AIN、CIN 等癌前病變，因此模型的預測在生物學上相當連貫。
 
@@ -149,7 +149,7 @@ TxGNN 模型預測它可能對**癌前病變 (Pre-malignant Neoplasm)** 有效�
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
-| 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-12-01 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
 | 2026-12-01 | 「香港已有 2 張有效許可證」→ 註冊情況指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->

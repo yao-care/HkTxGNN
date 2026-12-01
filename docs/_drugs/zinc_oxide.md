@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**痤瘡 (Acne)** 有效，
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 miconazole nitrate, zinc oxide, white petrolatum（含 Zinc Oxide 的複方） 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「白凡士林與氧化鋅用於尿布疹輔助治療的作用機轉不明。」英文原文："The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown."（[DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c)，版本日期 2018-08-15；查閱日期 2026-11-19）。根據已知資訊，氧化鋅是外用保護劑與收斂劑，已用於多種皮膚疾病，包括皮膚炎、皮疹與皮膚感染。
+ChEMBL（EMBL-EBI）收錄的 Zinc Oxide 作用機轉（非官方翻譯）：「防曬劑／皮膚保護劑」。英文原文："Sunscreen/skin protectant"（[ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，氧化鋅是外用保護劑與收斂劑，已用於多種皮膚疾病，包括皮膚炎、皮疹與皮膚感染。
 
 鋅與氧化鋅奈米粒子已知具有抗菌與抗發炎特性，理論上可能作用於痤瘡的致病菌（Cutibacterium acnes）與發炎病灶。這與氧化鋅現有的皮膚科用途一致。
 
@@ -133,7 +133,7 @@ TxGNN 模型預測它可能對**痤瘡 (Acne)** 有效，
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「共 20 張，皆為有效的單一成分製劑。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
-| 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-12-01 修訂，前版保留於紀錄） | [ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900) |
 
 <!-- review:end log -->
 

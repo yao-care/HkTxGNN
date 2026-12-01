@@ -65,7 +65,7 @@ TxGNN 模型預測它可能對**痤瘡 (acne)** 有效，目前有 **1 個臨床
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Acitretin 處方資料（Prescribing Information）「Clinical Pharmacology」段（非官方翻譯）：「Acitretin 的作用機轉不明。」英文原文："The mechanism of action of acitretin is unknown."（[DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910)，版本日期 2026-10-20；查閱日期 2026-11-19）。根據已知資訊，Acitretin 屬於第二代口服 retinoid，可調節角質細胞的分化與增生，並具有抗發炎作用。這些作用與毛囊角化異常及發炎有關，機轉上與痤瘡有可能的關聯。
+ChEMBL（EMBL-EBI）收錄的 Acitretin 作用機轉（非官方翻譯）：「類視色素受體促效劑」。英文原文："Retinoid receptor agonist"（[ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Acitretin 屬於第二代口服 retinoid，可調節角質細胞的分化與增生，並具有抗發炎作用。這些作用與毛囊角化異常及發炎有關，機轉上與痤瘡有可能的關聯。
 
 不過，Acitretin 直接抑制皮脂腺的活性比 isotretinoin 弱，而 isotretinoin 才是治療嚴重痤瘡的主力藥物。現有證據多數來自化膿性汗腺炎（HS，又稱 acne inversa）。TxGNN 預測的「acne」可能與 acne inversa 混淆，因此是否適用於尋常痤瘡仍不確定。
 
@@ -146,7 +146,7 @@ TxGNN 模型預測它可能對**痤瘡 (acne)** 有效，目前有 **1 個臨床
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
-| 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-12-01 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131) |
 | 2026-12-01 | 「已有 6 張有效許可證」→ 指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->

@@ -59,7 +59,7 @@ Doxylamine 是第一代 H1 抗組織胺藥，原本用於過敏性鼻炎、感�
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg（含 Doxylamine 的複方） 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Doxylamine succinate 與 pyridoxine hydrochloride 的作用機轉未明。」英文原文："The mechanism of action of doxylamine succinate and pyridoxine hydrochloride is unknown."（[DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b)，版本日期 2026-08-24；查閱日期 2026-11-19）。根據已知資訊，Doxylamine 是第一代 H1 抗組織胺藥，具有抗組織胺與抗膽鹼（抗蕈毒鹼）作用。其在過敏性疾病與上呼吸道症狀中的療效已有類別層級的認知，機轉上可能適用於過敏性蕁麻疹。
+ChEMBL（EMBL-EBI）收錄的 Doxylamine 作用機轉（非官方翻譯）：「組織胺 H1 受體拮抗劑」。英文原文："Histamine H1 receptor antagonist"（[ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Doxylamine 是第一代 H1 抗組織胺藥，具有抗組織胺與抗膽鹼（抗蕈毒鹼）作用。其在過敏性疾病與上呼吸道症狀中的療效已有類別層級的認知，機轉上可能適用於過敏性蕁麻疹。
 
 過敏性蕁麻疹由組織胺介導，阻斷 H1 受體在機轉上是合理的。
 
@@ -137,7 +137,7 @@ Doxylamine 是第一代 H1 抗組織胺藥，原本用於過敏性鼻炎、感�
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
-| 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-12-01 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392) |
 | 2026-12-01 | 「兩張均單方、現行有效」→「上表所列均為單方」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->

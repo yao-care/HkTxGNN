@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**假性軟骨發育不全 (Pseudoachondroplasia)*
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Lithium Carbonate 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Lithium作為情緒穩定劑的作用機轉不明。」英文原文："The mechanism of action of lithium as a mood stabilizing agent is unknown."（[DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544)，版本日期 2022-11-03；查閱日期 2026-11-19）。根據已知藥理學，鋰會抑制 GSK-3β，並調節 Wnt 訊號與自噬作用。
+ChEMBL（EMBL-EBI）收錄的 Lithium Carbonate 作用機轉（非官方翻譯）：「肌醇-1（或 4）-單磷酸酶 1 抑制劑；肝醣合成酶激酶-3 抑制劑」。英文原文："Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor"（[ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知藥理學，鋰會抑制 GSK-3β，並調節 Wnt 訊號與自噬作用。
 
 假性軟骨發育不全由 COMP 基因突變引起，會造成軟骨細胞內質網壓力與細胞外基質缺陷。鋰對 Wnt 與自噬的調節，理論上可能與軟骨細胞壓力有關，但這純屬推測，本次資料中沒有任何研究支持。
 
@@ -120,7 +120,7 @@ TxGNN 模型預測它可能對**假性軟骨發育不全 (Pseudoachondroplasia)*
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
-| 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-12-01 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826) |
 
 <!-- review:end log -->
 
