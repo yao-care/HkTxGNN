@@ -651,3 +651,12 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - 2 筆紀錄：`hk-lic-20261125b-ethyl_chloride-1`（概覽表「| 原適應症 | 許可證資料未載明 |」→「香港的註冊名單中沒有含本藥成分的許可證」）、`-2`（description 句尾改成母目錄 drug_meta_description.py `_zh_hk` 0 張的寫法「香港藥劑製品註冊：本站資料查無註冊」，登記進 description_local_log.json，之後由程式依快照重算）。更正文字不寫張數。
 - 同類全量掃（快照事實層 0 張、非 partial 的頁）：只有 ethyl_chloride 與 noindex 的 ferric_sulfate（description 沒有原適應症句、沒有概覽表原適應症格），不用改。search-index 的 original 本來就是空字串，drugs.json 只讀 front matter original_indication（本頁沒有），都不用重產。
 - 驗證：apply 第二次跑 0 頁、--check 0；drug_meta_description --check 0；checker 前後都是 P1 951（本機沒還原證據包，前後相同、跟這次無關）、--row-status 0；gate exit 0。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：新紀錄 `hk-lic-20261201s-*` 303 筆、既有紀錄同 id 重發約 31 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。
+- 部分收錄頁：逐頁掃過，沒有沒保留語的全稱或寫死張數的狀態句（「至少 N」這類保留句不動）。
+- 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
