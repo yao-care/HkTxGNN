@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**頑固性異位性皮膚炎 (recalcitrant atopic
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。Antazoline 屬於第一代 H1 抗組織胺類藥物，主要透過阻斷組織胺受體來緩解過敏相關症狀。
+ChEMBL（EMBL-EBI）收錄的 Antazoline 作用機轉（非官方翻譯）：「組織胺 H1 受體拮抗劑」。英文原文："Histamine H1 receptor antagonist"（[ChEMBL CHEMBL1200550 (antazoline phosphate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200550)，CC BY-SA 3.0；查閱日期 2026-12-01）。Antazoline 屬於第一代 H1 抗組織胺類藥物，主要透過阻斷組織胺受體來緩解過敏相關症狀。
 
 組織胺確實會造成異位性皮膚炎的搔癢，因此從搔癢症狀的角度，這個預測有一定的連結。但抗組織胺藥物對異位性皮膚炎整體的療效有限。頑固性疾病主要由第二型發炎反應（IL-4/IL-13）與皮膚屏障功能異常所驅動，這些並非 H1 阻斷所能處理。
 
@@ -113,11 +113,12 @@ TxGNN 模型預測它可能對**頑固性異位性皮膚炎 (recalcitrant atopic
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「兩張許可證目前皆為有效狀態，均為單一成分製劑。」→「上表許可證皆為複方製劑（antazoline 與 tetry」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200550 (antazoline phosphate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200550) |
 
 <!-- review:end log -->
 

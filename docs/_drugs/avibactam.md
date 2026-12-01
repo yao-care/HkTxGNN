@@ -55,11 +55,11 @@ TxGNN 模型預測它可能對**泌尿道結核 (ureter tuberculosis)** 有效�
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Avibactam 是非 β-內醯胺類（diazabicyclooctane）的 β-內醯胺酶抑制劑，通常與搭配的 β-內醯胺類抗生素（如 ceftazidime）合用，用來恢復其對 Ambler A、C 類及部分 D 類酵素產生菌的活性。
+ChEMBL（EMBL-EBI）收錄的 Avibactam 作用機轉（非官方翻譯）：「細菌 β-內醯胺酶 TEM 抑制劑」。英文原文："Bacterial beta-lactamase TEM inhibitor"（[ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Avibactam 是非 β-內醯胺類（diazabicyclooctane）的 β-內醯胺酶抑制劑，通常與搭配的 β-內醯胺類抗生素（如 ceftazidime）合用，用來恢復其對 Ambler A、C 類及部分 D 類酵素產生菌的活性。
 
 結核分枝桿菌具有染色體編碼的 A 類 β-內醯胺酶（BlaC），Avibactam 在體外對 BlaC 有抑制活性，因此理論上存在機轉關聯。不過，這需要搭配具抗分枝桿菌活性的 β-內醯胺類藥物才有意義，且尚未在泌尿生殖道結核得到臨床驗證。
 
-TxGNN 的高分（0.9911）僅是模型輸出，不等同於實際療效。另外，本報告彙整的資料中也缺乏 Avibactam 的作用機轉記錄。
+TxGNN 的高分（0.9911）僅是模型輸出，不等同於實際療效。作用機轉已連同出處引用於上文（[ChEMBL](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817)）。
 
 ## 臨床試驗證據
 
@@ -109,6 +109,19 @@ TxGNN 的高分（0.9911）僅是模型輸出，不等同於實際療效。另�
 | 泌尿道血吸蟲病 (urinary schistosomiasis) | 0.9906 | 血吸蟲為寄生蟲，Avibactam 作用於細菌 β-內醯胺酶，無合理的直接抗寄生蟲機轉；此分數來自 TxGNN 模型（深度學習），可能反映模型學到的相關疾病之間的相似性，並非生物學證據。標準治療為 praziquantel。 |
 | 高澱粉酶血症 (hyperamylasemia) | 0.9901 | 屬實驗室檢驗異常而非感染，Avibactam 無已知降低澱粉酶的機轉；此分數來自 TxGNN 模型（深度學習），可能反映模型學到的相關疾病之間的相似性，並非生物學證據。 |
 | 多株性高黏滯症候群 (polyclonal hyperviscosity syndrome) | 0.9901 | Avibactam 對免疫球蛋白生成或血液流變學無已知作用，分數與高澱粉酶血症相同，疑為非特異性模型輸出。 |
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
+
+<!-- review:end log -->
 
 ## 免責聲明
 

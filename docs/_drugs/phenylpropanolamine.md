@@ -60,7 +60,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Phenylpropanolamine 是一種兼具間接與直接作用的擬交感神經藥物，可刺激鼻黏膜血管上的 α 腎上腺素受體，造成血管收縮，減少黏膜腫脹並降低鼻阻力。
+ChEMBL（EMBL-EBI）收錄的 Phenylpropanolamine 作用機轉（非官方翻譯）：「α1a 腎上腺素受體促效劑；正腎上腺素轉運體釋放劑」。英文原文："Alpha-1a adrenergic receptor agonist; Norepinephrine transporter releasing agent"（[ChEMBL CHEMBL1201535 (phenylpropanolamine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201535)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Phenylpropanolamine 是一種兼具間接與直接作用的擬交感神經藥物，可刺激鼻黏膜血管上的 α 腎上腺素受體，造成血管收縮，減少黏膜腫脹並降低鼻阻力。
 
 這個機轉與鼻塞的緩解一致，也與其已知適應症（過敏性鼻炎、血管運動性鼻炎、感冒）高度重疊。因此「鼻腔疾病」其實是原適應症的較廣泛說法，不算真正的老藥新用。
 
@@ -140,11 +140,12 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效的單一成分許可證，以下列出 5 張。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1201535 (phenylpropanolamine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201535) |
 
 <!-- review:end log -->
 

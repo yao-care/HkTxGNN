@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**躁型雙相情感疾患 (Manic Bipolar Affectiv
 
 ## 為什麼這個預測合理？
 
-目前缺乏 DrugBank 的詳細作用機轉資料。依藥物類別推論，Trifluoperazine 是吩噻嗪類抗精神病藥，主要作用為阻斷多巴胺 D2 受體。
+ChEMBL（EMBL-EBI）收錄的 Trifluoperazine 作用機轉（非官方翻譯）：「血清素 2a（5-HT2a）受體拮抗劑；血清素 2c（5-HT2c）受體拮抗劑；類 D2 多巴胺受體拮抗劑」。英文原文："Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist"（[ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040)，CC BY-SA 3.0；查閱日期 2026-12-01）。依藥物類別推論，Trifluoperazine 是吩噻嗪類抗精神病藥，主要作用為阻斷多巴胺 D2 受體。
 
 D2 阻斷是抗精神病藥緩解急性躁狂與精神病性激動的共同機轉，因此在生物學上，用於躁型雙相情感疾患具有合理性。思覺失調症與躁症在症狀上有重疊（如精神病症狀、激動），這也是模型給出高分的可能原因。
 
@@ -125,6 +125,19 @@ D2 阻斷是抗精神病藥緩解急性躁狂與精神病性激動的共同機�
 - 補充 DrugBank 的作用機轉資料，以完成機轉連結分析。
 - 搜尋並評估 Trifluoperazine 直接用於躁症的臨床研究，或與現行躁症標準治療比較的證據。
 - 針對 Major 等級交互作用與知識圖譜標示的禁忌疾病，制定風險評估與監測計畫。
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

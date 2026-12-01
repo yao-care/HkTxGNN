@@ -59,7 +59,7 @@ Magnesium Trisilicate（三矽酸鎂）是一種制酸劑，原本用於消化�
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，三矽酸鎂是制酸劑類藥物，可中和胃酸。這一特性與消化性潰瘍的酸相關病理相符，因此機轉上可能適用於活動性消化性潰瘍。
+ChEMBL（EMBL-EBI）收錄的 Magnesium Trisilicate 作用機轉（非官方翻譯）：「中和胃酸」。英文原文："Neutralises acid"（[ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，三矽酸鎂是制酸劑類藥物，可中和胃酸。這一特性與消化性潰瘍的酸相關病理相符，因此機轉上可能適用於活動性消化性潰瘍。
 
 需要特別說明的是，消化性潰瘍本來就屬於此藥的原適應症範圍，所以這個預測比較像是對既有用途的重新確認，而不是真正的新適應症。模型給出高分，主要反映的是藥物與疾病之間本來就存在的關聯。
 
@@ -135,11 +135,12 @@ Magnesium Trisilicate（三矽酸鎂）是一種制酸劑，原本用於消化�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效的單方許可證，無已註銷者。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633) |
 
 <!-- review:end log -->
 

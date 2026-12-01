@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**腎因性抗利尿激素分泌不當症候群 (N
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。就藥理類別而言，indacaterol 屬於 β2 促效劑，經 β2 受體與 Gs 蛋白偶聯，提高細胞內 cAMP，使支氣管平滑肌放鬆。
+ChEMBL（EMBL-EBI）收錄的 Indacaterol 作用機轉（非官方翻譯）：「Beta-2 腎上腺素受體致效劑」。英文原文："Beta-2 adrenergic receptor agonist"（[ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842)，CC BY-SA 3.0；查閱日期 2026-12-01）。就藥理類別而言，indacaterol 屬於 β2 促效劑，經 β2 受體與 Gs 蛋白偶聯，提高細胞內 cAMP，使支氣管平滑肌放鬆。
 
 NSIAD 是由血管加壓素 V2 受體 (AVPR2) 的功能獲得性突變所致，該受體同樣經 Gs 蛋白偶聯並走 cAMP 路徑。兩者雖共用 cAMP 訊號路徑，但這只是表面上的相似，並沒有已知的治療依據顯示 β2 促效可使 NSIAD 受益。
 
@@ -128,12 +128,13 @@ NSIAD 是由血管加壓素 V2 受體 (AVPR2) 的功能獲得性突變所致，�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-17 | 「），均為有效許可證，持有人為」→「），這幾張許可證仍在註冊名單上，持有人為」 | 更正 | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-17 | 「（ATECTURA、ULTIBRO、ENERZAIR 系列）。」→「（ATECTURA、ULTIBRO、ENERZAIR 系列；其中 ATECTUR」 | 更正 | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 
 <!-- review:end log -->
 

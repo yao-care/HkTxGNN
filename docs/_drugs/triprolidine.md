@@ -59,7 +59,7 @@ Triprolidine 是第一代 H1 組織胺受體拮抗劑，原本用於過敏性鼻
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Triprolidine 是第一代 H1 受體拮抗劑（常見於與偽麻黃鹼組成的複方感冒藥），其成分在蕁麻疹與血管性水腫等過敏性疾病中的角色已為人所知。
+ChEMBL（EMBL-EBI）收錄的 Triprolidine 作用機轉（非官方翻譯）：「組織胺 H1 受體拮抗劑」。英文原文："Histamine H1 receptor antagonist"（[ChEMBL CHEMBL3188034 (triprolidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3188034)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Triprolidine 是第一代 H1 受體拮抗劑（常見於與偽麻黃鹼組成的複方感冒藥），其成分在蕁麻疹與血管性水腫等過敏性疾病中的角色已為人所知。
 
 過敏性蕁麻疹的核心機制是肥大細胞釋放組織胺，造成風團與紅斑。H1 受體阻斷可直接對抗這個路徑，因此機轉上高度合理。
 
@@ -137,11 +137,12 @@ Triprolidine 是第一代 H1 組織胺受體拮抗劑，原本用於過敏性鼻
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「共 20 張有效許可證，以上僅列出前 5 張。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL3188034 (triprolidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3188034) |
 
 <!-- review:end log -->
 

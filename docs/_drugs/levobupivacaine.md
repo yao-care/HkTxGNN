@@ -59,7 +59,7 @@ TxGNN 模型預測它可能對**胃十二指腸炎 (Gastroduodenitis)** 有效�
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Levobupivacaine 是長效醯胺類局部麻醉藥，一般認為其作用是阻斷電壓門控鈉通道，但本次資料中未收錄正式的 MOA，也沒有可確認的原適應症。
+ChEMBL（EMBL-EBI）收錄的 Levobupivacaine 作用機轉（非官方翻譯）：「第 IV 型鈉離子通道蛋白 α 次單元阻斷劑」。英文原文："Sodium channel protein type IV alpha subunit blocker"（[ChEMBL CHEMBL1200749 (levobupivacaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200749)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Levobupivacaine 是長效醯胺類局部麻醉藥，一般認為其作用是阻斷電壓門控鈉通道，但本次資料中未收錄正式的 MOA，也沒有可確認的原適應症。
 
 一個可能但尚未驗證的推論是：鈉通道阻斷或許能降低上消化道黏膜的內臟痛覺訊號傳遞，或神經源性發炎。不過，沒有任何證據顯示它在胃十二指腸炎中有用，無論是全身或局部給藥。
 
@@ -116,6 +116,19 @@ TxGNN 模型預測它可能對**胃十二指腸炎 (Gastroduodenitis)** 有效�
 - 檢索局部麻醉藥或鈉通道阻斷劑用於胃十二指腸炎或上消化道疼痛的文獻與試驗
 - 評估給藥途徑是否與目標適應症相容（目前許可證均為注射/輸注劑型）
 - 進行前臨床或機轉研究，排除預測僅反映 TxGNN 模型（深度學習）從相關疾病學到的相似性、而非生物學證據的可能
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200749 (levobupivacaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200749) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

@@ -56,9 +56,9 @@ TxGNN 模型預測它可能對**感染後血管炎 (postinfectious vasculitis)**
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。Chlortetracycline 屬於四環素類抗生素，一般認為此類藥物除抗菌外，還可能具有抗發炎作用，例如抑制基質金屬蛋白酶（MMP）、減少嗜中性白血球趨化。
+ChEMBL（EMBL-EBI）收錄的 Chlortetracycline 作用機轉（非官方翻譯）：「細菌 70S 核糖體抑制劑」。英文原文："Bacterial 70S ribosome inhibitor"（[ChEMBL CHEMBL2146063 (chlortetracycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2146063)，CC BY-SA 3.0；查閱日期 2026-12-01）。Chlortetracycline 屬於四環素類抗生素，一般認為此類藥物除抗菌外，還可能具有抗發炎作用，例如抑制基質金屬蛋白酶（MMP）、減少嗜中性白血球趨化。
 
-感染後血管炎屬於免疫介導的血管損傷。從理論上看，四環素類的抗發炎作用可能作用於這類病變，但這只是推測的關聯。由於原始作用機轉資料缺漏，無法確認藥理上的連結。
+感染後血管炎屬於免疫介導的血管損傷。從理論上看，四環素類的抗發炎作用可能作用於這類病變，但這只是推測的關聯。作用機轉已連同出處引用於上文（[ChEMBL](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2146063)）。
 
 整體而言，0.9982 的分數僅代表模型預測，並無臨床或文獻證據驗證。
 
@@ -110,11 +110,13 @@ TxGNN 模型預測它可能對**感染後血管炎 (postinfectious vasculitis)**
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-12-01 | 「目前有效」→「狀態見上表」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2146063 (chlortetracycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2146063) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2146063 (chlortetracycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2146063) |
 
 <!-- review:end log -->
 

@@ -60,11 +60,11 @@ TxGNN 模型預測它可能對**腎因性抗利尿不當症候群 (Nephrogenic S
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。Alfentanil 屬於鴉片類止痛藥，一般認為是作用於 mu 類鴉片受體。
+ChEMBL（EMBL-EBI）收錄的 Alfentanil 作用機轉（非官方翻譯）：「μ 類鴉片受體促效劑」。英文原文："Mu opioid receptor agonist"（[ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531)，CC BY-SA 3.0；查閱日期 2026-12-01）。Alfentanil 屬於鴉片類止痛藥，一般認為是作用於 mu 類鴉片受體。
 
 NSIAD 是由抗利尿激素第二型受體（AVPR2）的活化型突變所引起。受體在沒有血管加壓素的情況下持續活化，導致水分滯留與低血鈉。鴉片類藥物可影響血管加壓素的釋放，也可能經由中樞作用造成類似 SIADH 的抗利尿效果。
 
-不過，NSIAD 的問題出在血管加壓素分泌下游的受體本身，鴉片類藥物理論上無法矯正這種異常，反而可能加重水分滯留與低血鈉。這個預測的分數來自 TxGNN 模型（深度學習），較可能反映模型從相關疾病之間學到的相似性（例如與血管加壓素或水分平衡路徑的間接關聯），而不是生物學證據，也不代表具生物學合理性的治療機轉。由於原始作用機轉資料缺失，目前無法進一步驗證。
+不過，NSIAD 的問題出在血管加壓素分泌下游的受體本身，鴉片類藥物理論上無法矯正這種異常，反而可能加重水分滯留與低血鈉。這個預測的分數來自 TxGNN 模型（深度學習），較可能反映模型從相關疾病之間學到的相似性（例如與血管加壓素或水分平衡路徑的間接關聯），而不是生物學證據，也不代表具生物學合理性的治療機轉。作用機轉已連同出處引用於上文（[ChEMBL](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531)）。
 
 ---
 
@@ -118,6 +118,20 @@ NSIAD 是由抗利尿激素第二型受體（AVPR2）的活化型突變所引起
 - 取得香港仿單的警語、禁忌與核准適應症
 - 進行系統性文獻與臨床試驗檢索，確認是否有任何支持或反對的證據
 - 在釐清生物學合理性之前，不建議投入進一步開發資源
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

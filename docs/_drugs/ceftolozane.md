@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**淋球菌性尿道炎 (Gonococcal Urethritis)** 
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Ceftolozane 屬於 beta-lactam 類的頭孢菌素，
+ChEMBL（EMBL-EBI）收錄的 Ceftolozane 作用機轉（非官方翻譯）：「細菌青黴素結合蛋白抑制劑」。英文原文："Bacterial penicillin-binding protein inhibitor"（[ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Ceftolozane 屬於 beta-lactam 類的頭孢菌素，
 一般認為其作用是抑制細菌的青黴素結合蛋白（penicillin-binding proteins），
 進而干擾細胞壁合成。其在泌尿道感染中的療效已被證實。
 
@@ -122,6 +122,19 @@ TxGNN 給出高分，可能反映的是與其他用於淋病奈瑟菌（*Neisser
 - 補充詳細的作用機轉（MOA）資料
 - 取得香港原廠仿單，確認核准適應症、警語與禁忌症
 - 系統性檢索相關臨床前與臨床研究，再重新評估證據等級
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

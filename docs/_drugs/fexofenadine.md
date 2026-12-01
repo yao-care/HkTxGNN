@@ -55,7 +55,7 @@ TxGNN 模型預測它可能對**酒糟性結膜炎 (Rosacea Conjunctivitis)** �
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Fexofenadine 屬於選擇性周邊 H1 受體拮抗劑，已用於過敏性與異位性結膜炎，機轉上可能透過阻斷組織胺引起的眼表發炎、搔癢與血管擴張，而適用於結膜炎類疾病。以上機轉說明屬一般藥理知識，並未由本次彙整的資料驗證。
+ChEMBL（EMBL-EBI）收錄的 Fexofenadine 作用機轉（非官方翻譯）：「組織胺 H1 受體拮抗劑」。英文原文："Histamine H1 receptor antagonist"（[ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Fexofenadine 屬於選擇性周邊 H1 受體拮抗劑，已用於過敏性與異位性結膜炎，機轉上可能透過阻斷組織胺引起的眼表發炎、搔癢與血管擴張，而適用於結膜炎類疾病。以上機轉說明屬一般藥理知識，並未由本次彙整的資料驗證。
 
 不過，酒糟性（眼型酒糟）結膜炎的成因主要是瞼板腺功能障礙、淚膜不穩定、蠕形蟎或微生物定植，以及先天免疫與神經血管失調，組織胺的角色有限。此外，口服 Fexofenadine 到達眼表的濃度有限，H1 阻斷以外的抗發炎作用（例如減少肥大細胞介質釋放）在此疾病中尚未證實。
 
@@ -122,11 +122,12 @@ TxGNN 模型預測它可能對**酒糟性結膜炎 (Rosacea Conjunctivitis)** �
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效的單一成分許可證，皆為錠劑，目前資料未載明劑型與核准適應症」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
 
 <!-- review:end log -->
 

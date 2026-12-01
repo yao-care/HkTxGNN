@@ -55,7 +55,7 @@ TxGNN 模型預測它可能對**子宮闊韌帶疾病 (disease of uterine broad 
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。就已知資訊，spectinomycin 屬胺基環醇類抗生素，作用於細菌 30S 核糖體以抑制蛋白質合成，對淋病奈瑟菌有抗菌活性。
+ChEMBL（EMBL-EBI）收錄的 Spectinomycin 作用機轉（非官方翻譯）：「細菌 70S 核糖體抑制劑」。英文原文："Bacterial 70S ribosome inhibitor"（[ChEMBL CHEMBL3989571 (spectinomycin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989571)，CC BY-SA 3.0；查閱日期 2026-12-01）。就已知資訊，spectinomycin 屬胺基環醇類抗生素，作用於細菌 30S 核糖體以抑制蛋白質合成，對淋病奈瑟菌有抗菌活性。
 
 子宮闊韌帶疾病若與骨盆腔細菌感染有關，理論上或可與抗菌作用產生連結，但本次整理的資料中沒有任何證據支持這一點。此預測分數雖高（0.9957），但來自 TxGNN 模型（深度學習），可能反映模型學到的相關疾病之間的相似性，並非生物學證據，且排名偏後（第 8012 名），不能視為療效訊號。
 
@@ -103,6 +103,19 @@ TxGNN 模型預測它可能對**子宮闊韌帶疾病 (disease of uterine broad 
 - 取得 spectinomycin 的作用機轉資料與香港仿單（警語、禁忌症、核准適應症）
 - 釐清子宮闊韌帶疾病中是否存在可由 spectinomycin 敏感菌引起的感染型態，並進行文獻回顧
 - 若欲探索較有前景的方向，可優先評估難治性黴漿菌 (Mycoplasma genitalium) 尿道炎，但需有更嚴謹設計的研究支持
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL3989571 (spectinomycin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989571) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

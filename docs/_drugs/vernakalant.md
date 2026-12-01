@@ -59,7 +59,7 @@ TxGNN 模型預測它可能對**中風 (Stroke Disorder)** 有效，但目前**�
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Vernakalant 是心房選擇性抗心律不整藥物，一般認為它阻斷心房較具優勢的鉀電流（如 IKur、IK,ACh），並對鈉通道有頻率依賴性的阻斷作用，用於復發性心房顫動的藥物性心律轉換。
+ChEMBL（EMBL-EBI）收錄的 Vernakalant 作用機轉（非官方翻譯）：「Kir3.1/Kir3.4 阻斷劑；電壓門控鉀離子通道 Kv1.5 次單元阻斷劑；HERG 阻斷劑；電壓門控鉀離子通道 Kv4.3 次單元阻斷劑」。英文原文："Kir3.1/Kir3.4 blocker; Voltage-gated potassium channel subunit Kv1.5 blocker; HERG blocker; Voltage-gated potassium channel subunit Kv4.3 blocker"（[ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Vernakalant 是心房選擇性抗心律不整藥物，一般認為它阻斷心房較具優勢的鉀電流（如 IKur、IK,ACh），並對鈉通道有頻率依賴性的阻斷作用，用於復發性心房顫動的藥物性心律轉換。
 
 心房顫動是心源性栓塞中風的重要成因，因此兩者之間存在**間接**的關聯：若能恢復並維持竇性心律，理論上有可能降低中風風險。
 
@@ -123,6 +123,19 @@ TxGNN 模型預測它可能對**中風 (Stroke Disorder)** 有效，但目前**�
 ### 其他預測適應症（供參考）
 
 其餘預測（家族性竇房結症候群、缺血性中風易感性（過時術語）、肌聚糖病、Wildervanck 症候群、ABri 類澱粉變性）皆無臨床試驗或文獻支持，證據等級為 L5，僅屬模型預測。其中竇房結症候群可能因心搏過緩與傳導風險而使病情惡化，不建議優先考慮。
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

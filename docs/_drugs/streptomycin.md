@@ -55,7 +55,7 @@ TxGNN 模型預測它可能對**結膜炎 (Conjunctivitis)** 有效，但目前*
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Streptomycin 屬於殺菌性胺基糖苷類抗生素，一般認為其作用是抑制細菌 30S 核糖體次單位，進而阻斷蛋白質合成。
+ChEMBL（EMBL-EBI）收錄的 Streptomycin 作用機轉（非官方翻譯）：「細菌 70S 核糖體抑制劑」。英文原文："Bacterial 70S ribosome inhibitor"（[ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Streptomycin 屬於殺菌性胺基糖苷類抗生素，一般認為其作用是抑制細菌 30S 核糖體次單位，進而阻斷蛋白質合成。
 
 結膜炎若由細菌引起，理論上可能涵蓋 Streptomycin 具活性的病原體。例如，由土倫法蘭西斯菌（兔熱病）引起的眼腺型症候群（Parinaud 症候群），以及布氏桿菌角膜結膜炎，均有個案報告。不過，這種關聯是透過病原體譜間接建立的，所提供的文獻並不支持以局部眼用方式使用 Streptomycin。
 
@@ -117,6 +117,19 @@ TxGNN 模型預測它可能對**結膜炎 (Conjunctivitis)** 有效，但目前*
 - 取得作用機轉與香港許可證核准適應症文字。
 - 取得原廠仿單的警語與禁忌資訊。
 - 評估給藥途徑（全身性與局部）及其安全性，並與現有眼用抗生素進行比較。
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

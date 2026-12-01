@@ -59,7 +59,7 @@ TxGNN 模型預測它可能對**會厭炎 (Epiglottitis)** 有效，但目前**�
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Ethambutol 是抗分枝桿菌藥物，一般認為其作用是抑制阿拉伯糖基轉移酶 (arabinosyl transferase)，干擾分枝桿菌細胞壁阿拉伯半乳聚糖的合成，因此在肺結核治療中已被證實有療效。
+ChEMBL（EMBL-EBI）收錄的 Ethambutol 作用機轉（非官方翻譯）：「阿拉伯糖基轉移酶 A 抑制劑」。英文原文："Arabinosyltransferase A inhibitor"（[ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Ethambutol 是抗分枝桿菌藥物，一般認為其作用是抑制阿拉伯糖基轉移酶 (arabinosyl transferase)，干擾分枝桿菌細胞壁阿拉伯半乳聚糖的合成，因此在肺結核治療中已被證實有療效。
 
 不過，這項預測的合理性有限。唯一相關的文獻是喉結核的病例系列，其中會厭是結核侵犯的部位之一。這代表 Ethambutol 只可能對「結核分枝桿菌感染會厭」有作用，而這屬於既有結核適應症在不同部位的延伸，並非真正的新適應症。
 
@@ -118,6 +118,19 @@ TxGNN 模型預測它可能對**會厭炎 (Epiglottitis)** 有效，但目前**�
 - 確認會厭炎的目標族群是否僅限結核性會厭炎，若是則應歸入既有結核適應症
 - 取得香港仿單的警語與禁忌資料，完成安全性篩選
 - 補充 Ethambutol 對視神經的風險評估（知識圖譜已標示視神經炎相關禁忌）
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

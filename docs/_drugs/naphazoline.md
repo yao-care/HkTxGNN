@@ -59,7 +59,7 @@ TxGNN 模型預測它可能對**頭皮單純性毛髮稀疏 (hypotrichosis simpl
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據藥理資料，Naphazoline 是 α1A、α2A、α2C 腎上腺素受體的配體，透過收縮血管來減輕眼部和鼻腔的充血與紅腫。
+ChEMBL（EMBL-EBI）收錄的 Naphazoline 作用機轉（非官方翻譯）：「α 腎上腺素受體促效劑」。英文原文："Adrenergic receptor alpha agonist"（[ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據藥理資料，Naphazoline 是 α1A、α2A、α2C 腎上腺素受體的配體，透過收縮血管來減輕眼部和鼻腔的充血與紅腫。
 
 **這個預測在機轉上並不合理。** 頭皮單純性毛髮稀疏是遺傳性的毛髮生長疾病，血管收縮並非可信的治療機轉，收縮頭皮血管甚至可能降低毛囊的血流灌注，反而不利於毛髮生長。臨床上與毛髮再生相關的血管作用藥物屬於血管擴張劑（如 minoxidil），而非血管收縮劑。
 
@@ -137,11 +137,12 @@ TxGNN 模型預測它可能對**頭皮單純性毛髮稀疏 (hypotrichosis simpl
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「目前共有 20 張有效的單一成分許可證，皆未提供劑型與核准適應症文字。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
 
 <!-- review:end log -->
 

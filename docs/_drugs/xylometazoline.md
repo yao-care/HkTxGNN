@@ -60,7 +60,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據藥物類別，Xylometazoline 屬於咪唑啉類（imidazoline）的局部 α-腎上腺素受體促效劑。它會使鼻黏膜血管收縮，減少黏膜腫脹與鼻腔阻力，進而擴大鼻腔空間。以上機轉是依藥物類別推論，並非來自直接的作用機轉資料。
+ChEMBL（EMBL-EBI）收錄的 Xylometazoline 作用機轉（非官方翻譯）：「α 腎上腺素受體促效劑」。英文原文："Adrenergic receptor alpha agonist"（[ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據藥物類別，Xylometazoline 屬於咪唑啉類（imidazoline）的局部 α-腎上腺素受體促效劑。它會使鼻黏膜血管收縮，減少黏膜腫脹與鼻腔阻力，進而擴大鼻腔空間。以上機轉是依藥物類別推論，並非來自直接的作用機轉資料。
 
 感冒常伴隨鼻塞與鼻黏膜腫脹，因此「鼻腔疾病」（如鼻塞、鼻腔阻塞）與原適應症高度相關。文獻中也有研究顯示，它可用於鼻內視鏡或鼻氣管插管前的鼻腔準備，這些都與血管收縮、擴大鼻腔的效果一致。
 
@@ -150,12 +150,13 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-12-01 | 「16 張有效單方，列 5 張」→「皆為單方，列部分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「已有 16 張許可證在市」→ 註冊情況指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400) |
 
 <!-- review:end log -->
 

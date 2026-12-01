@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**馬尾症候群 (cauda equina syndrome)** 有效
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Clidinium 屬於季銨類抗膽鹼藥物，透過阻斷蕈毒鹼受體降低平滑肌的運動與分泌。
+ChEMBL（EMBL-EBI）收錄的 Clidinium 作用機轉（非官方翻譯）：「蕈毒鹼型乙醯膽鹼受體 M3 拮抗劑；蕈毒鹼型乙醯膽鹼受體 M1 拮抗劑」。英文原文："Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist"（[ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Clidinium 屬於季銨類抗膽鹼藥物，透過阻斷蕈毒鹼受體降低平滑肌的運動與分泌。
 
 理論上，馬尾症候群常伴隨膀胱與腸道功能障礙，抗膽鹼作用可能調節這些症狀。但這個推論屬於推測：馬尾症候群的根本問題是薦神經根受壓，需要手術減壓，Clidinium 並不處理這個病理。TxGNN 的高分是電腦運算的結果，沒有臨床資料佐證，也不應解讀為療效的證明。
 
@@ -104,6 +104,18 @@ TxGNN 模型預測它可能對**馬尾症候群 (cauda equina syndrome)** 有效
 - 針對馬尾症候群相關膀胱、腸道症狀的臨床前或探索性研究
 - 取得香港仿單的警語與禁忌資料，完成安全性評估
 - 與已確立的抗膽鹼藥物（如 oxybutynin）比較，評估是否有額外價值
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950) |
+
+<!-- review:end log -->
 
 ## 免責聲明
 

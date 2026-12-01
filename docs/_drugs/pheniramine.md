@@ -59,7 +59,7 @@ Pheniramine 是第一代 H1 受體拮抗劑（抗組織胺），原本用於過�
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Pheniramine 屬於第一代 H1 受體拮抗劑，透過阻斷 H1 受體，緩解組織胺引起的蕁麻疹與搔癢，機轉上適用於過敏性蕁麻疹。
+ChEMBL（EMBL-EBI）收錄的 Pheniramine 作用機轉（非官方翻譯）：「組織胺 H1 受體拮抗劑」。英文原文："Histamine H1 receptor antagonist"（[ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Pheniramine 屬於第一代 H1 受體拮抗劑，透過阻斷 H1 受體，緩解組織胺引起的蕁麻疹與搔癢，機轉上適用於過敏性蕁麻疹。
 
 過敏性蕁麻疹與 Pheniramine 已知的適應症（蕁麻疹、血管性水腫、過敏性鼻炎）在病理機轉上同屬組織胺介導的過敏反應。因此「過敏性蕁麻疹」較接近既有適應症的重述，而非真正的藥物再利用。
 
@@ -141,11 +141,12 @@ Pheniramine 是第一代 H1 受體拮抗劑（抗組織胺），原本用於過�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-12-01 | 「5 張許可證皆為有效的單一成分許可證，品項包含眼用製劑與口服錠劑。」→「含本藥成分的許可證皆為複方（張數與有效張數見本頁」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653) |
 
 <!-- review:end log -->
 

@@ -59,7 +59,7 @@ TxGNN 模型預測它可能對**痛風 (Gout)** 有效，預測分數很高，�
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知的藥理分類，Articaine 是醯胺類局部麻醉藥，一般認為是透過阻斷電壓門控鈉離子通道來抑制神經傳導。
+ChEMBL（EMBL-EBI）收錄的 Articaine 作用機轉（非官方翻譯）：「鈉離子通道 α 次單元阻斷劑」。英文原文："Sodium channel alpha subunit blocker"（[ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知的藥理分類，Articaine 是醯胺類局部麻醉藥，一般認為是透過阻斷電壓門控鈉離子通道來抑制神經傳導。
 
 痛風的病理核心是尿酸鹽結晶沉積，以及 NLRP3 發炎體所引發的發炎反應。鈉離子通道阻斷與這兩條路徑之間，目前沒有已知的機轉關聯。
 
@@ -125,6 +125,19 @@ TxGNN 模型預測它可能對**痛風 (Gout)** 有效，預測分數很高，�
 - 補充 DrugBank 的作用機轉資料
 - 針對痛風進行機轉與前臨床研究，確認是否有任何可信的生物學連結
 - 評估給藥途徑是否適合痛風治療（注射型局部麻醉藥與痛風的用藥情境差異很大）
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

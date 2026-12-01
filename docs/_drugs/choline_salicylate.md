@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**變異型心絞痛 (Prinzmetal angina)** 有效�
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Choline salicylate 屬於水楊酸類藥物，一般認為透過抑制 COX 而產生消炎與止痛作用。
+ChEMBL（EMBL-EBI）收錄的 Choline Salicylate 作用機轉（非官方翻譯）：「診斷用藥劑」。英文原文："Diagnostic agent"（[ChEMBL CHEMBL2095207 (choline c-11): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Choline salicylate 屬於水楊酸類藥物，一般認為透過抑制 COX 而產生消炎與止痛作用。
 
 變異型心絞痛的主要成因是冠狀動脈痙攣。COX 抑制並非此疾病公認的治療機轉，NSAID 類藥物甚至可能對血管張力產生不利影響。因此，這個高分預測目前只能視為模型的關聯推測，在機轉上並沒有明確的支持。
 
@@ -122,11 +122,12 @@ TxGNN 模型預測它可能對**變異型心絞痛 (Prinzmetal angina)** 有效�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「目前 8 張許可證皆為有效的單一成分製劑。」→「目前含本藥成分的許可證包括單一成分與複方製劑（張數與有效張數」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2095207 (choline c-11): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207) |
 
 <!-- review:end log -->
 

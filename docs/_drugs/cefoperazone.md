@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**硬化性膽管炎 (sclerosing cholangitis)** �
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。Cefoperazone 屬於頭孢菌素類抗生素，一般作用於細菌細胞壁合成，用於細菌感染。
+ChEMBL（EMBL-EBI）收錄的 Cefoperazone 作用機轉（非官方翻譯）：「細菌青黴素結合蛋白抑制劑」。英文原文："Bacterial penicillin-binding protein inhibitor"（[ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482)，CC BY-SA 3.0；查閱日期 2026-12-01）。Cefoperazone 屬於頭孢菌素類抗生素，一般作用於細菌細胞壁合成，用於細菌感染。
 
 理論上，Cefoperazone 主要經膽汁排泄，因此可能影響與膽管炎相關的細菌感染。但這只是推測：沒有證據顯示它能治療硬化性膽管炎本身的病程（一種慢性、纖維化性的膽管疾病）。
 
@@ -106,6 +106,19 @@ TxGNN 模型預測它可能對**硬化性膽管炎 (sclerosing cholangitis)** �
 - 先進行文獻與臨床試驗的系統性檢索，確認是否有直接針對該疾病的研究
 - 取得香港仿單的警語與禁忌症，完成安全性初步篩選
 - 若要探討，宜限定為膽道細菌感染的輔助角度，並設計前臨床或小型探索性研究
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

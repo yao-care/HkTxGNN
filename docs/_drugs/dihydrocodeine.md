@@ -59,7 +59,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，�
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Dihydrocodeine 是鴉片類鎮咳／止痛藥，透過中樞 mu-opioid 受體作用，可緩解咳嗽與疼痛等症狀，但這個機轉無法直接解釋對鼻腔疾病的療效。
+ChEMBL（EMBL-EBI）收錄的 Dihydrocodeine 作用機轉（非官方翻譯）：「μ 類鴉片受體促效劑」。英文原文："Mu opioid receptor agonist"（[ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Dihydrocodeine 是鴉片類鎮咳／止痛藥，透過中樞 mu-opioid 受體作用，可緩解咳嗽與疼痛等症狀，但這個機轉無法直接解釋對鼻腔疾病的療效。
 
 鼻腔疾病的預測分數（0.9999）來自 TxGNN 模型（深度學習），可能反映模型從相關疾病之間學到的相似性，而非生物學證據。
 
@@ -146,11 +146,12 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「共 11 張有效單方許可證（上表僅列 5 張），無已註銷者。」→「香港含本藥成分的許可證包括單一成分與複方製劑，上表僅列部分；」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266) |
 
 <!-- review:end log -->
 

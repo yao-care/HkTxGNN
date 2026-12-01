@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Diphenylpyraline 屬於第一代 H1 抗組織胺藥物，同時具抗膽鹼作用。機轉上，阻斷 H1 受體與抗膽鹼作用可能減輕鼻黏膜發炎、流鼻水與鼻塞，因此理論上可用於鼻部相關疾病。
+ChEMBL（EMBL-EBI）收錄的 Diphenylpyraline 作用機轉（非官方翻譯）：「組織胺 H1 受體拮抗劑」。英文原文："Histamine H1 receptor antagonist"（[ChEMBL CHEMBL1564 (diphenylpyraline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1564)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Diphenylpyraline 屬於第一代 H1 抗組織胺藥物，同時具抗膽鹼作用。機轉上，阻斷 H1 受體與抗膽鹼作用可能減輕鼻黏膜發炎、流鼻水與鼻塞，因此理論上可用於鼻部相關疾病。
 
 需要注意的是，「鼻腔疾病」是範圍較廣的分類，已涵蓋知識圖譜中記錄的過敏性鼻炎、血管運動性鼻炎與感冒等關聯。因此這項預測較像是對既有用途的泛化，而非明確的全新再利用方向，也未指出具體的鼻腔疾病亞型。
 
@@ -97,6 +97,19 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 - 補齊作用機轉資料（如 DrugBank）。
 - 界定具體的鼻腔疾病亞型，並搜尋針對該疾病的臨床試驗與文獻。
 - 針對高風險族群（如青光眼、前列腺肥大、高血壓患者）制定安全性評估。
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1564 (diphenylpyraline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1564) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。
