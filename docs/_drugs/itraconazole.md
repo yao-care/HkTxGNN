@@ -5,10 +5,10 @@ parent: 僅模型預測 (L5)
 nav_order: 492
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-02
 monitor_inn: "ITRACONAZOLE"
 predicted_indications: ["pneumocystosis"]
-description: "Itraconazole：預測新適應症為肺囊蟲病 (pneumocystosis)（證據等級 L5）。香港藥劑製品註冊：19 張（有效 18 張）"
+description: "Itraconazole：預測新適應症為肺囊蟲病 (pneumocystosis)（證據等級 L5）。香港藥劑製品註冊：20 張（有效 19 張）"
 ---
 
 # Itraconazole
@@ -51,8 +51,8 @@ TxGNN 模型預測它可能對**肺囊蟲病 (Pneumocystosis)** 有效，但目�
 | 預測新適應症 | 肺囊蟲病 (pneumocystosis) |
 | TxGNN 預測分數 | 0.9934 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 18 張／共 19 張） |
-| 許可證數 | 19 張（有效 18 張） |
+| 香港上市 | 上市中（有效許可證 19 張／共 20 張） |
+| 許可證數 | 20 張（有效 19 張） |
 | 建議決策 | Hold |
 
 ---
@@ -112,7 +112,7 @@ TxGNN 模型（深度學習）給出的高分（0.9934）可能反映模型從�
 | HK-63889 | ITRAZOL ORAL SOLUTION 10MG/ML | 單一成分 | HIND WING CO LTD | 有效 |
 | HK-50850 | ITRACIN TAB 100MG | 單一成分 | EUROPHARM LAB CO LTD | 有效 |
 
-上表列出其中 5 張（共 19 張）。
+上表列出其中 5 張（共 20 張）。
 
 <!-- licenses:end -->
 

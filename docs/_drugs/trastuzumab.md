@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "TRASTUZUMAB"
 predicted_indications: ["malignant cutaneous granular cell skin tumor", "ectomesenchymoma", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "kidney pelvis sarcomatoid transitional cell carcinoma", "prostatic urethra urothelial carcinoma"]
-last_modified_at: 2026-11-24
-description: "Trastuzumab：預測新適應症為惡性皮膚顆粒細胞瘤 (malignant cutaneous granular cell skin tumor)（證據等級 L5）。香港藥劑製品註冊：13 張（有效 11 張）"
+last_modified_at: 2026-12-02
+description: "Trastuzumab：預測新適應症為惡性皮膚顆粒細胞瘤 (malignant cutaneous granular cell skin tumor)（證據等級 L5）。香港藥劑製品註冊：15 張（有效 13 張）"
 ---
 
 # Trastuzumab
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**惡性皮膚顆粒細胞瘤 (malignant cutaneous
 | 預測新適應症 | 惡性皮膚顆粒細胞瘤 (malignant cutaneous granular cell skin tumor) |
 | TxGNN 預測分數 | 0.9948 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 11 張／共 13 張） |
-| 許可證數 | 13 張（有效 11 張） |
+| 香港上市 | 上市中（有效許可證 13 張／共 15 張） |
+| 許可證數 | 15 張（有效 13 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -84,7 +84,7 @@ TxGNN 模型預測它可能對**惡性皮膚顆粒細胞瘤 (malignant cutaneous
 | HK-66513 | HERZUMA POWDER FOR CONCENTRATE FOR SOLUTION FOR INFUSION 150MG | 單一成分 | CELLTRION HEALTHCARE HONG KONG LIMITED | 有效 |
 | HK-66599 | KANJINTI POWDER FOR CONCENTRATE FOR SOLUTION FOR INFUSION 150MG | 單一成分 | AMGEN HONG KONG LIMITED | 有效 |
 
-上表列出其中 5 張（共 13 張）。
+上表列出其中 5 張（共 15 張）。
 
 <!-- licenses:end -->
 

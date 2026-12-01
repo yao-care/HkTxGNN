@@ -5,10 +5,10 @@ parent: 中證據等級 (L3-L4)
 nav_order: 323
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-02
 monitor_inn: "ENTECAVIR"
 predicted_indications: ["chronic hepatitis C virus infection", "HIV infectious disease", "hepatitis C virus infection", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "hepatitis, viral, animal", "hepatitis E virus infection", "hepatitis A virus infection"]
-description: "Entecavir：預測新適應症為慢性 C 型肝炎 (chronic hepatitis C virus infection)（證據等級 L4）。香港藥劑製品註冊：26 張（有效 22 張）"
+description: "Entecavir：預測新適應症為慢性 C 型肝炎 (chronic hepatitis C virus infection)（證據等級 L4）。香港藥劑製品註冊：27 張（有效 23 張）"
 ---
 
 # Entecavir
@@ -52,8 +52,8 @@ TxGNN 模型預測它可能對**慢性 C 型肝炎 (Chronic hepatitis C virus in
 | 預測新適應症 | 慢性 C 型肝炎 (chronic hepatitis C virus infection) |
 | TxGNN 預測分數 | 0.9998 |
 | 證據等級 | L4（僅有間接的機轉與共感染研究，無 C 型肝炎本身的療效證據） |
-| 香港上市 | 上市中（有效許可證 22 張／共 26 張） |
-| 許可證數 | 26 張（有效 22 張） |
+| 香港上市 | 上市中（有效許可證 23 張／共 27 張） |
+| 許可證數 | 27 張（有效 23 張） |
 | 建議決策 | Hold |
 
 ---
@@ -114,7 +114,7 @@ C 型肝炎病毒 (HCV) 是 RNA 病毒，靠 NS5B RNA 依賴性 RNA 聚合酶複
 | HK-68822 | ENTECAVIR TEVA TABLETS 0.5MG | 單一成分 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITE… | 有效 |
 | HK-64435 | PMS-ENTECAVIR TABLETS 0.5MG | 單一成分 | TRENTON-BOMA LTD | 有效 |
 
-上表列出其中 5 張（共 26 張）。
+上表列出其中 5 張（共 27 張）。
 
 <!-- licenses:end -->
 

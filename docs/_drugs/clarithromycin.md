@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "CLARITHROMYCIN"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "punctate epithelial keratoconjunctivitis", "blood group incompatibility"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-02
 description: "Clarithromycin：預測新適應症為高澱粉酶血症 (Hyperamylasemia)（證據等級 L5）。原適應症：知識圖譜中記錄的關聯包括中耳炎、鏈球菌感染、細菌性肺炎、上顎竇炎、黴漿菌肺炎等"
 ---
 
@@ -51,8 +51,8 @@ TxGNN 模型預測它可能對**高澱粉酶血症 (Hyperamylasemia)** 有效，
 | 預測新適應症 | 高澱粉酶血症 (Hyperamylasemia) |
 | TxGNN 預測分數 | 0.9935 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 38 張／共 38 張） |
-| 許可證數 | 38 張（有效 38 張） |
+| 香港上市 | 上市中（有效許可證 37 張／共 38 張） |
+| 許可證數 | 38 張（有效 37 張） |
 | 核准數 | 見上列「許可證數」（皆為單一成分） |
 | 建議決策 | Hold |
 
