@@ -5,7 +5,7 @@ parent: 僅模型預測 (L5)
 nav_order: 822
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Sodium Sulfate：預測新適應症為消化不良 (Dyspepsia)（證據等級 L5）。原適應症：許可證資料未記載"
 monitor_inn: "SODIUM SULFATE"
 predicted_indications: ["dyspepsia"]
@@ -59,7 +59,7 @@ TxGNN 模型預測它可能對**消化不良 (Dyspepsia)** 有效，但目前**�
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料，也沒有記錄原適應症。根據已知資訊，硫酸鈉是滲透性鹽類瀉劑，常見於腸道準備用的複方口服溶液（例如含聚乙二醇與電解質的產品）。其作用方式是增加腸腔內滲透壓，促進水分滯留與腸道排空。
+根據美國 FDA 核准的 polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate（含 Sodium Sulfate 的複方） 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「主要作用方式為 polyethylene glycol 3350、sodium sulfate、sodium chloride、potassium chloride、sodium ascorbate 及 ascorbic acid 的滲透作用，可誘發緩瀉效果。」英文原文："The primary mode of action is osmotic action of polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, sodium ascorbate, and ascorbic acid, which induce a laxative effect."（[DailyMed: Moviprep (polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate) prescribing information, Salix Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ff46193-2a3b-4de0-9572-775dda8cd8b2)，版本日期 2025-10-31；查閱日期 2026-12-01）。根據已知資訊，硫酸鈉是滲透性鹽類瀉劑，常見於腸道準備用的複方口服溶液（例如含聚乙二醇與電解質的產品）。其作用方式是增加腸腔內滲透壓，促進水分滯留與腸道排空。
 
 若要連結到消化不良，只能推測為間接作用，例如影響腸道動力或腸腔滲透壓。這個推論並無實證支持。TxGNN 模型（深度學習）給出的高分（0.9909）可能反映模型從相關疾病之間學到的相似性，並非生物學證據，也不代表已有機轉或臨床上的確認。
 
@@ -123,6 +123,19 @@ TxGNN 模型預測它可能對**消化不良 (Dyspepsia)** 有效，但目前**�
 - 取得 DrugBank 的作用機轉資料
 - 重新檢索針對硫酸鈉（非 DSS）與消化不良的文獻與臨床試驗
 - 釐清瀉劑劑量與消化不良治療情境是否相容，並評估電解質與腸道安全性風險
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Moviprep (polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate) prescribing information, Salix Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ff46193-2a3b-4de0-9572-775dda8cd8b2) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

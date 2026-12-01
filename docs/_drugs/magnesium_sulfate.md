@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 8
 monitor_inn: "MAGNESIUM SULFATE"
 predicted_indications: ["thrombotic disease", "pharyngitis", "nasal cavity disease", "psychotic disorder", "acute laryngopharyngitis", "headache disorder", "trigeminal autonomic cephalalgia", "treatment-refractory schizophrenia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Magnesium Sulfate：預測新適應症為血栓性疾病 (thrombotic disease)（證據等級 L3）。香港藥劑製品註冊：11 張（有效 11 張）"
 ---
 
@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**血栓性疾病 (thrombotic disease)** 有效。
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，前臨床研究顯示鎂可減少血小板沉積與血栓形成，可能與鈣拮抗、抑制血小板聚集，以及影響兒茶酚胺釋放有關。
+根據美國 FDA 核准的 Magnesium Sulfate 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「鎂可阻斷神經肌肉傳導，並減少運動神經衝動在終板釋放的乙醯膽鹼量，藉此預防子癲前症病人發生癲癇發作，並控制子癲症病人的癲癇發作。鎂對中樞神經系統具有抑制作用。」英文原文："Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system."（[DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a)，版本日期 2026-09-30；查閱日期 2026-12-01）。根據已知資訊，前臨床研究顯示鎂可減少血小板沉積與血栓形成，可能與鈣拮抗、抑制血小板聚集，以及影響兒茶酚胺釋放有關。
 
 在大鼠頸動脈血栓模型中，靜脈注射硫酸鎂可預防或延遲血栓形成（PMID 11816720）。兔與犬的動脈狹窄、血管阻斷模型也看到類似的抗血栓作用（PMID 3441141、7368083）。
 
@@ -127,11 +127,12 @@ TxGNN 模型預測它可能對**血栓性疾病 (thrombotic disease)** 有效。
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 11 張有效的單一成分許可證，以下列出 5 張主要許可證。」→「香港含本藥成分的許可證包括單一成分與複方製劑（張數與有效張數」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) |
 
 <!-- review:end log -->
 

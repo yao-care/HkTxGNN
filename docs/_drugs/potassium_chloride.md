@@ -5,7 +5,7 @@ parent: 中證據等級 (L3-L4)
 nav_order: 718
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "POTASSIUM CHLORIDE"
 predicted_indications: ["renal tubular acidosis"]
 description: "Potassium Chloride：預測新適應症為腎小管酸中毒 (renal tubular acidosis)（證據等級 L4）。香港藥劑製品註冊：82 張（有效 80 張）"
@@ -60,7 +60,7 @@ TxGNN 模型預測它可能對**腎小管酸中毒 (Renal Tubular Acidosis, RTA)
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。氯化鉀的基本作用是直接補充體內鉀離子，矯正鉀缺乏。
+根據美國 FDA 核准的 Potassium Chloride 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「鉀離子 (K + ) 是大多數身體組織中主要的細胞內陽離子。鉀離子參與多種重要的生理過程，包括維持細胞內張力；傳導神經衝動；心肌、骨骼肌及平滑肌的收縮；以及維持正常的腎功能。」英文原文："The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function."（[DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514)，版本日期 2026-11-03；查閱日期 2026-12-01）。氯化鉀的基本作用是直接補充體內鉀離子，矯正鉀缺乏。
 
 遠端腎小管酸中毒（dRTA）常造成尿鉀流失與低血鉀，嚴重時可引發低血鉀性週期性麻痺等併發症。因此在 RTA 病人中，氯化鉀可作為**支持性、症狀性**的治療，用來矯正低血鉀。文獻中的多個病例（例如 Sjögren 症候群合併 RTA 的病人）也是以靜脈或口服氯化鉀處理急性低血鉀。
 
@@ -150,11 +150,12 @@ TxGNN 模型預測它可能對**腎小管酸中毒 (Renal Tubular Acidosis, RTA)
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效許可證，皆為單一成分，」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 
 <!-- review:end log -->
 

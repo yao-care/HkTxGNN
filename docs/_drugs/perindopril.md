@@ -5,7 +5,7 @@ parent: 僅模型預測 (L5)
 nav_order: 684
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "perindopril"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
 description: "Perindopril：預測新適應症為惡性高血壓腎病變 (malignant hypertensive renal disease)（證據等級 L5）。香港藥劑製品註冊：16 張（有效 16 張）"
@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**惡性高血壓腎病變 (Malignant Hypertensive
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，perindopril 屬於 ACE 抑制劑類別，其降血壓療效在高血壓中已被證實。ACE 抑制劑透過阻斷腎素-血管收縮素-醛固酮系統（RAAS）降低血壓，並可降低腎絲球內壓力。
+根據美國 FDA 核准的 Perindopril 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Perindopril erbumine 是 perindoprilat 的前驅藥，perindoprilat 可抑制人類受試者及動物體內的 ACE。一般認為 perindoprilat 降低血壓的機轉主要是抑制 ACE 活性。」英文原文："Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity."（[DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef)，版本日期 2024-03-13；查閱日期 2026-12-01）。根據已知資訊，perindopril 屬於 ACE 抑制劑類別，其降血壓療效在高血壓中已被證實。ACE 抑制劑透過阻斷腎素-血管收縮素-醛固酮系統（RAAS）降低血壓，並可降低腎絲球內壓力。
 
 惡性高血壓腎病變是嚴重高血壓造成的腎臟損傷，與原適應症（高血壓）關係密切。從機轉上，阻斷 RAAS 對高血壓相關腎損傷有合理性。
 
@@ -125,11 +125,12 @@ TxGNN 模型預測它可能對**惡性高血壓腎病變 (Malignant Hypertensive
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-12-01 | 「共 16 張有效，列 5 張」→ 指向快速總覽與表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: 中證據等級 (L3-L4)
 nav_order: 70
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Arginine：預測新適應症為胃輕癱 (Gastroparesis)（證據等級 L4）。原適應症：香港許可證資料未載明核准適應症"
 monitor_inn: "ARGININE"
 predicted_indications: ["gastroparesis (disease)"]
@@ -60,7 +60,7 @@ TxGNN 模型預測它可能對**胃輕癱 (Gastroparesis)** 有效，
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。不過從已知的生理機制來看，精胺酸是一氧化氮合成酶（nNOS）的受質。腸道神經系統中的氮能神經元（nitrergic neurons）利用它產生一氧化氮（NO），而 NO 介導的胃底與幽門括約肌鬆弛，對胃的容受性與排空相當重要。
+根據美國 FDA 核准的 Arginine 處方資料（Prescribing Information）「Clinical Pharmacology」段（非官方翻譯）：「靜脈輸注 R-Gene ® 10 常會使腦下垂體功能正常之受試者的血漿人類生長激素 (HGH) 濃度顯著上升。此功能受損的病人，這種上升通常會減弱或不出現。」英文原文："Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function."（[DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12)，版本日期 2024-04-02；查閱日期 2026-12-01）。不過從已知的生理機制來看，精胺酸是一氧化氮合成酶（nNOS）的受質。腸道神經系統中的氮能神經元（nitrergic neurons）利用它產生一氧化氮（NO），而 NO 介導的胃底與幽門括約肌鬆弛，對胃的容受性與排空相當重要。
 
 前臨床研究提供了間接支持：小鼠實驗顯示，糖皮質素誘發的胃輕癱與 L-精胺酸耗竭有關（PMID 25057793），這暗示補充精胺酸可能恢復 NO 訊號與胃動力。另外，帕金森氏症大鼠模型的幽門氮能鬆弛受損（PMID 35380456），以及糖尿病 BB 大鼠的肌間神經病變（PMID 18312542），都與氮能功能不足的概念一致。
 
@@ -148,11 +148,12 @@ TxGNN 模型預測它可能對**胃輕癱 (Gastroparesis)** 有效，
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「本藥在香港共有 20 張有效許可證（皆為單一成分），以下列出 5 張主要許可證。」→「香港含本藥成分的許可證皆為複方，張數與有效張數見」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 

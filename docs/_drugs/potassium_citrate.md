@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "POTASSIUM CITRATE"
 predicted_indications: ["familial visceral myopathy", "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies", "Pendred syndrome", "cystinosis", "autosomal recessive nonsyndromic deafness", "exocrine pancreatic insufficiency", "leukocyte adhesion deficiency", "adult Fanconi syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Potassium Citrate：預測新適應症為家族性內臟肌病變 (familial visceral myopathy)（證據等級 L5）。香港藥劑製品註冊：2 張（有效 2 張）"
 ---
 
@@ -55,7 +55,7 @@ TxGNN 模型預測它可能對**家族性內臟肌病變 (familial visceral myop
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，檸檬酸鉀可補充鉀離子，並提供檸檬酸鹽作為鹼化負荷，用於改善鉀缺乏與酸鹼失衡。
+根據美國 FDA 核准的 Potassium Citrate 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「口服 potassium citrate 時，被吸收之檸檬酸鹽的代謝會產生鹼負荷。所誘發的鹼負荷進而提高尿液 pH 值，並藉由增加檸檬酸鹽清除率而提高尿液檸檬酸鹽，且不會可測量地改變可超過濾的血清檸檬酸鹽。」英文原文："When potassium citrate is given orally, the metabolism of absorbed citrate produces an alkaline load. The induced alkaline load in turn increases urinary pH and raises urinary citrate by augmenting citrate clearance without measurably altering ultrafilterable serum citrate."（[DailyMed: Potassium Citrate Extended Release (potassium citrate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd9c9eb-df19-4ec9-bc77-f3a159b33d94)，版本日期 2025-10-23；查閱日期 2026-12-01）。根據已知資訊，檸檬酸鉀可補充鉀離子，並提供檸檬酸鹽作為鹼化負荷，用於改善鉀缺乏與酸鹼失衡。
 
 家族性內臟肌病變是一種腸道平滑肌的遺傳性疾病（例如 ACTG2 基因變異）。檸檬酸鉀對這類病理沒有已知作用，兩者之間找不到可辨識的機轉關聯。
 
@@ -101,6 +101,18 @@ TxGNN 的高分是以圖模型運算得出的預測，沒有臨床或文獻證�
 - 取得詳細的作用機轉資料，並說明與腸道平滑肌病變的可能關聯
 - 取得原廠仿單的警語與禁忌症資料
 - 先有前臨床或機轉研究顯示可能的生物學作用，再考慮臨床研究設計
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Potassium Citrate Extended Release (potassium citrate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd9c9eb-df19-4ec9-bc77-f3a159b33d94) |
+
+<!-- review:end log -->
 
 ## 免責聲明
 

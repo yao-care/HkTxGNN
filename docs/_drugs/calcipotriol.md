@@ -5,7 +5,7 @@ parent: 中證據等級 (L3-L4)
 nav_order: 146
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcipotriol：預測新適應症為脂漏性角化症 (Seborrheic Keratosis)（證據等級 L3）。原適應症：目前許可證資料未載明核准適應症"
 monitor_inn: "CALCIPOTRIOL"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -58,7 +58,7 @@ TxGNN 模型預測它可能對**脂漏性角化症 (Seborrheic Keratosis)** 有�
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料（資料庫未收錄 MOA）。根據已知資訊，Calcipotriol 是維生素 D3 類似物，作用於角質細胞的維生素 D 受體，可抑制細胞增生、促進分化，並可能誘導細胞凋亡。
+根據美國 FDA 核准的 Calcipotriol 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Calcipotriene 是一種合成的維生素 D3 類似物，其受體結合親和力與天然維生素 D3 相似。然而，其治療乾癬之臨床療效的確切作用機轉仍不明。」英文原文："Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown."（[DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe)，版本日期 2024-05-09；查閱日期 2026-12-01）。根據已知資訊，Calcipotriol 是維生素 D3 類似物，作用於角質細胞的維生素 D 受體，可抑制細胞增生、促進分化，並可能誘導細胞凋亡。
 
 脂漏性角化症是常見的良性表皮增生性病變，好發於老年人。由於它與其他角質增生性皮膚病在細胞行為上有相似之處，抑制增生與促進分化的機轉在理論上可能適用。2005 年一篇報告也提出，外用維生素 D3 治療老年性疣（即脂漏性角化症）可能是透過誘導細胞凋亡。
 
@@ -127,11 +127,12 @@ TxGNN 模型預測它可能對**脂漏性角化症 (Seborrheic Keratosis)** 有�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「共 13 張有效單方許可證，以上列出 5 張主要許可證。」→「香港含本藥成分的許可證包括單一成分與複方製劑，以上列出部分主」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
 
 <!-- review:end log -->
 

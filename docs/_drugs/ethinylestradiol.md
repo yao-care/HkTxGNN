@@ -5,7 +5,7 @@ parent: 僅模型預測 (L5)
 nav_order: 347
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "ethinylestradiol"
 predicted_indications: ["zinc, elevated plasma"]
 description: "Ethinylestradiol：預測新適應症為血漿鋅偏高 (zinc, elevated plasma)（證據等級 L5）。香港藥劑製品註冊：18 張（有效 18 張）"
@@ -59,7 +59,7 @@ TxGNN 模型預測它可能對**血漿鋅偏高 (zinc, elevated plasma)** 有效
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，ethinylestradiol 是雌激素類藥物，常見於口服避孕藥複方，其在原適應症中的作用已被廣泛使用，但在機轉上是否適用於血漿鋅偏高，無法由現有資料驗證。
+根據美國 FDA 核准的 norgestimate and ethinyl estradiol（含 Ethinylestradiol 的複方） 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「雖然 ethinyl estradiol 與 norgestimate 的合併使用會增加性激素結合球蛋白 (SHBG) 並降低游離睪固酮，但這些變化與患有此皮膚病、其他方面健康之女性的臉部痤瘡嚴重程度降低之間的關係尚未確立。」英文原文："While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established."（[DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923)，版本日期 2026-10-12；查閱日期 2026-12-01）。根據已知資訊，ethinylestradiol 是雌激素類藥物，常見於口服避孕藥複方，其在原適應症中的作用已被廣泛使用，但在機轉上是否適用於血漿鋅偏高，無法由現有資料驗證。
 
 文獻上已知含雌激素的口服避孕藥可能改變血中微量元素（如鋅與銅）的濃度，但一般方向是**鋅降低**，因此對「鋅偏高」是否有益並不明確。此為假說，本次資料中沒有任何證據支持。
 
@@ -136,11 +136,12 @@ TxGNN 模型預測它可能對**血漿鋅偏高 (zinc, elevated plasma)** 有效
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-12-01 | 「香港共有 18 張有效的單方許可證，以下列出 5 張主要許可證（許可證資料中未提」→「香港含本藥成分的許可證皆為複方（張數與有效張數見」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
 
 <!-- review:end log -->
 

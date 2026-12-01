@@ -43366,6 +43366,249 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "hk-moa-20261201-arginine-1",
+   "drug": "arginine",
+   "file": "arginine.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "根據美國 FDA 核准的 Arginine 處方資料（Prescribing Information）「Clinical Pharmacology」段（非官方翻譯）：「靜脈輸注 R-Gene ® 10 常會使腦下垂體功能正常之受試者的血漿人類生長激素 (HGH) 濃度顯著上升。此功能受損的病人，這種上升通常會減弱或不出現。」英文原文：\"Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function.\"（[DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12)，版本日期 2024-04-02；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12",
+     "accessed": "2026-12-01",
+     "excerpt": "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function.",
+     "label_version": "2024-04-02",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "6accf33f-9841-4327-8923-93c42020ef12",
+     "translation": "靜脈輸注 R-Gene ® 10 常會使腦下垂體功能正常之受試者的血漿人類生長激素 (HGH) 濃度顯著上升。此功能受損的病人，這種上升通常會減弱或不出現。",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "hk-moa-20261201-calcipotriol-1",
+   "drug": "calcipotriol",
+   "file": "calcipotriol.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料（資料庫未收錄 MOA）。",
+   "replacement": "根據美國 FDA 核准的 Calcipotriol 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Calcipotriene 是一種合成的維生素 D3 類似物，其受體結合親和力與天然維生素 D3 相似。然而，其治療乾癬之臨床療效的確切作用機轉仍不明。」英文原文：\"Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown.\"（[DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe)，版本日期 2024-05-09；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe",
+     "accessed": "2026-12-01",
+     "excerpt": "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown.",
+     "label_version": "2024-05-09",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe",
+     "translation": "Calcipotriene 是一種合成的維生素 D3 類似物，其受體結合親和力與天然維生素 D3 相似。然而，其治療乾癬之臨床療效的確切作用機轉仍不明。",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "hk-moa-20261201-ethinylestradiol-1",
+   "drug": "ethinylestradiol",
+   "file": "ethinylestradiol.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "根據美國 FDA 核准的 norgestimate and ethinyl estradiol（含 Ethinylestradiol 的複方） 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「雖然 ethinyl estradiol 與 norgestimate 的合併使用會增加性激素結合球蛋白 (SHBG) 並降低游離睪固酮，但這些變化與患有此皮膚病、其他方面健康之女性的臉部痤瘡嚴重程度降低之間的關係尚未確立。」英文原文：\"While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.\"（[DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923)，版本日期 2026-10-12；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923",
+     "accessed": "2026-12-01",
+     "excerpt": "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.",
+     "label_version": "2026-10-12",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "1f8b9aad-f31f-4cda-861d-c08a977fc923",
+     "translation": "雖然 ethinyl estradiol 與 norgestimate 的合併使用會增加性激素結合球蛋白 (SHBG) 並降低游離睪固酮，但這些變化與患有此皮膚病、其他方面健康之女性的臉部痤瘡嚴重程度降低之間的關係尚未確立。",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "hk-moa-20261201-magnesium_sulfate-1",
+   "drug": "magnesium_sulfate",
+   "file": "magnesium_sulfate.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "根據美國 FDA 核准的 Magnesium Sulfate 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「鎂可阻斷神經肌肉傳導，並減少運動神經衝動在終板釋放的乙醯膽鹼量，藉此預防子癲前症病人發生癲癇發作，並控制子癲症病人的癲癇發作。鎂對中樞神經系統具有抑制作用。」英文原文：\"Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system.\"（[DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a)，版本日期 2026-09-30；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a",
+     "accessed": "2026-12-01",
+     "excerpt": "Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system.",
+     "label_version": "2026-09-30",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "fc5d7e38-c05c-4219-a4b2-2488a7da044a",
+     "translation": "鎂可阻斷神經肌肉傳導，並減少運動神經衝動在終板釋放的乙醯膽鹼量，藉此預防子癲前症病人發生癲癇發作，並控制子癲症病人的癲癇發作。鎂對中樞神經系統具有抑制作用。",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "hk-moa-20261201-olmesartan-1",
+   "drug": "olmesartan",
+   "file": "olmesartan.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "根據美國 FDA 核准的 Olmesartan 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「血管收縮素 II 是由血管收縮素 I 經血管收縮素轉化酶 (ACE, kininase II) 催化的反應所生成。血管收縮素 II 是腎素-血管收縮素系統的主要升壓物質，其作用包括血管收縮、刺激醛固酮的合成與釋放、刺激心臟，以及腎臟對鈉的再吸收。[…] Olmesartan 藉由選擇性阻斷血管收縮素 II 與血管平滑肌中 AT 1 受體的結合，阻斷血管收縮素 II 的血管收縮作用。」英文原文：\"Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle.\"（[DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df)，版本日期 2025-09-23；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df",
+     "accessed": "2026-12-01",
+     "excerpt": "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle.",
+     "label_version": "2025-09-23",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df",
+     "translation": "血管收縮素 II 是由血管收縮素 I 經血管收縮素轉化酶 (ACE, kininase II) 催化的反應所生成。血管收縮素 II 是腎素-血管收縮素系統的主要升壓物質，其作用包括血管收縮、刺激醛固酮的合成與釋放、刺激心臟，以及腎臟對鈉的再吸收。[…] Olmesartan 藉由選擇性阻斷血管收縮素 II 與血管平滑肌中 AT 1 受體的結合，阻斷血管收縮素 II 的血管收縮作用。",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "hk-moa-20261201-perindopril-1",
+   "drug": "perindopril",
+   "file": "perindopril.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "根據美國 FDA 核准的 Perindopril 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Perindopril erbumine 是 perindoprilat 的前驅藥，perindoprilat 可抑制人類受試者及動物體內的 ACE。一般認為 perindoprilat 降低血壓的機轉主要是抑制 ACE 活性。」英文原文：\"Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity.\"（[DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef)，版本日期 2024-03-13；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef",
+     "accessed": "2026-12-01",
+     "excerpt": "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity.",
+     "label_version": "2024-03-13",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "87768fbf-7c63-47da-8925-0316f343d6ef",
+     "translation": "Perindopril erbumine 是 perindoprilat 的前驅藥，perindoprilat 可抑制人類受試者及動物體內的 ACE。一般認為 perindoprilat 降低血壓的機轉主要是抑制 ACE 活性。",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "hk-moa-20261201-potassium_chloride-1",
+   "drug": "potassium_chloride",
+   "file": "potassium_chloride.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "根據美國 FDA 核准的 Potassium Chloride 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「鉀離子 (K + ) 是大多數身體組織中主要的細胞內陽離子。鉀離子參與多種重要的生理過程，包括維持細胞內張力；傳導神經衝動；心肌、骨骼肌及平滑肌的收縮；以及維持正常的腎功能。」英文原文：\"The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function.\"（[DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514)，版本日期 2026-11-03；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514",
+     "accessed": "2026-12-01",
+     "excerpt": "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function.",
+     "label_version": "2026-11-03",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "8bae6f0f-58ca-490f-a725-8ec4bc6ba514",
+     "translation": "鉀離子 (K + ) 是大多數身體組織中主要的細胞內陽離子。鉀離子參與多種重要的生理過程，包括維持細胞內張力；傳導神經衝動；心肌、骨骼肌及平滑肌的收縮；以及維持正常的腎功能。",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "hk-moa-20261201-potassium_citrate-1",
+   "drug": "potassium_citrate",
+   "file": "potassium_citrate.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "根據美國 FDA 核准的 Potassium Citrate 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「口服 potassium citrate 時，被吸收之檸檬酸鹽的代謝會產生鹼負荷。所誘發的鹼負荷進而提高尿液 pH 值，並藉由增加檸檬酸鹽清除率而提高尿液檸檬酸鹽，且不會可測量地改變可超過濾的血清檸檬酸鹽。」英文原文：\"When potassium citrate is given orally, the metabolism of absorbed citrate produces an alkaline load. The induced alkaline load in turn increases urinary pH and raises urinary citrate by augmenting citrate clearance without measurably altering ultrafilterable serum citrate.\"（[DailyMed: Potassium Citrate Extended Release (potassium citrate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd9c9eb-df19-4ec9-bc77-f3a159b33d94)，版本日期 2025-10-23；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Potassium Citrate Extended Release (potassium citrate) prescribing information, Bryant Ranch Prepack",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd9c9eb-df19-4ec9-bc77-f3a159b33d94",
+     "accessed": "2026-12-01",
+     "excerpt": "When potassium citrate is given orally, the metabolism of absorbed citrate produces an alkaline load. The induced alkaline load in turn increases urinary pH and raises urinary citrate by augmenting citrate clearance without measurably altering ultrafilterable serum citrate.",
+     "label_version": "2025-10-23",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "3dd9c9eb-df19-4ec9-bc77-f3a159b33d94",
+     "translation": "口服 potassium citrate 時，被吸收之檸檬酸鹽的代謝會產生鹼負荷。所誘發的鹼負荷進而提高尿液 pH 值，並藉由增加檸檬酸鹽清除率而提高尿液檸檬酸鹽，且不會可測量地改變可超過濾的血清檸檬酸鹽。",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "hk-moa-20261201-sodium_sulfate-1",
+   "drug": "sodium_sulfate",
+   "file": "sodium_sulfate.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料，也沒有記錄原適應症。",
+   "replacement": "根據美國 FDA 核准的 polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate（含 Sodium Sulfate 的複方） 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「主要作用方式為 polyethylene glycol 3350、sodium sulfate、sodium chloride、potassium chloride、sodium ascorbate 及 ascorbic acid 的滲透作用，可誘發緩瀉效果。」英文原文：\"The primary mode of action is osmotic action of polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, sodium ascorbate, and ascorbic acid, which induce a laxative effect.\"（[DailyMed: Moviprep (polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate) prescribing information, Salix Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ff46193-2a3b-4de0-9572-775dda8cd8b2)，版本日期 2025-10-31；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Moviprep (polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate) prescribing information, Salix Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ff46193-2a3b-4de0-9572-775dda8cd8b2",
+     "accessed": "2026-12-01",
+     "excerpt": "The primary mode of action is osmotic action of polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, sodium ascorbate, and ascorbic acid, which induce a laxative effect.",
+     "label_version": "2025-10-31",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "8ff46193-2a3b-4de0-9572-775dda8cd8b2",
+     "translation": "主要作用方式為 polyethylene glycol 3350、sodium sulfate、sodium chloride、potassium chloride、sodium ascorbate 及 ascorbic acid 的滲透作用，可誘發緩瀉效果。",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

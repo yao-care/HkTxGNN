@@ -5,7 +5,7 @@ parent: 僅模型預測 (L5)
 nav_order: 641
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "olmesartan"
 predicted_indications: ["Prinzmetal angina", "hypotrichosis simplex of the scalp", "migraine disorder", "alopecia", "pulmonary hypertension", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "kyphoscoliotic heart disease", "open-angle glaucoma"]
 description: "Olmesartan：預測新適應症為Prinzmetal angina（證據等級 L5）。香港藥劑製品註冊：23 張（有效 19 張）"
@@ -68,7 +68,7 @@ TxGNN 模型的預測中，證據最完整的方向是**偏頭痛 (Migraine Diso
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，olmesartan 屬於 AT1 受體拮抗劑（ARB）類降血壓藥，可阻斷腎素-血管收縮素系統（RAS）。
+根據美國 FDA 核准的 Olmesartan 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「血管收縮素 II 是由血管收縮素 I 經血管收縮素轉化酶 (ACE, kininase II) 催化的反應所生成。血管收縮素 II 是腎素-血管收縮素系統的主要升壓物質，其作用包括血管收縮、刺激醛固酮的合成與釋放、刺激心臟，以及腎臟對鈉的再吸收。[…] Olmesartan 藉由選擇性阻斷血管收縮素 II 與血管平滑肌中 AT 1 受體的結合，阻斷血管收縮素 II 的血管收縮作用。」英文原文："Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle."（[DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df)，版本日期 2025-09-23；查閱日期 2026-12-01）。根據已知資訊，olmesartan 屬於 AT1 受體拮抗劑（ARB）類降血壓藥，可阻斷腎素-血管收縮素系統（RAS）。
 
 **偏頭痛：** RAS 調控可能透過血管張力、神經性發炎與交感神經活性，降低偏頭痛發作頻率。現有文獻包括 2006 年一項在高血壓／高血壓前期病人中評估 olmesartan 預防偏頭痛的研究，以及 2019 年關於 ACE 抑制劑與 ARB 預防發作性偏頭痛的系統性回顧。不過證據多限於高血壓族群，且依標題判斷研究設計並非決定性，研究類型僅由標題推測。
 
@@ -166,12 +166,13 @@ TxGNN 模型的預測中，證據最完整的方向是**偏頭痛 (Migraine Diso
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效單一成分許可證（本次資料未載明劑型與核准適應症），」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-24 | 「Olmesartan 是一種血管收縮素 II 第一型受體（AT1）拮抗劑，在香港」→「Olmesartan 是一種血管收縮素 II 第一型受體（A」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df) |
 
 <!-- review:end log -->
 
