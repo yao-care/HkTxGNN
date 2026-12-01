@@ -78,13 +78,19 @@ TxGNN 模型預測它可能對**維生素 B12 與葉酸非依賴型體質性巨�
 
 <!-- licenses:end -->
 
-此許可證為複方產品，目前有效，製造商為 BAXTER HEALTHCARE LIMITED。
+此許可證為複方產品，狀態見上表，製造商為 BAXTER HEALTHCARE LIMITED。
 
 <!-- review:begin hk-lic-20261124d-ferrous_gluconate-1 -->
 
 > **查核更正（2026-11-24）**：原文為「此許可證為單一成分產品，」。已更正：依衞生署藥物辦公室註冊名單的成分欄（activeIng，以「;」分隔），原句的單一成分／複方說法跟註冊名單不符（事實層原本以「;;」切成分，每張都算成單一成分；2026-11-24 起依本站成分欄切分）。張數見本頁快速總覽與許可證表（2026-11-24 核對）。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261124d-ferrous_gluconate-1 -->
+
+<!-- review:begin hk-lic-20261201s-ferrous_gluconate-1 -->
+
+> **查核更正（2026-12-01）**：原文為「目前有效，製造商為 BAXTER HEALTHCARE LIMITED。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-ferrous_gluconate-1 -->
 
 ## 安全性考量
 
@@ -118,6 +124,7 @@ TxGNN 模型預測它可能對**維生素 B12 與葉酸非依賴型體質性巨�
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「此許可證為單一成分產品，」→「此許可證為複方產品，」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「目前有效」→「狀態見上表」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ predicted_indications: ["amenorrhea (disease)"]
 
 ## 一句話總結
 
-Diosmin 是一種靜脈活性類黃酮（venoactive flavonoid），在香港已有 18 張有效許可證。
+Diosmin 是一種靜脈活性類黃酮（venoactive flavonoid）；香港的註冊張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表。
 TxGNN 模型預測它可能對**閉經 (Amenorrhea)** 有效，
 但目前**沒有任何臨床試驗或文獻**支持這個方向，僅有模型預測分數。
+
+<!-- review:begin hk-lic-20261201s-diosmin-1 -->
+
+> **查核更正（2026-12-01）**：原文為「Diosmin 是一種靜脈活性類黃酮（venoactive flavonoid），在香港已有 18 張有效許可證。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-diosmin-1 -->
 
 ---
 
@@ -137,6 +143,7 @@ ChEMBL（EMBL-EBI）收錄的 Diosmin 作用機轉（非官方翻譯）：「不
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL231884 (diosmin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL231884) |
 | 2026-11-24 | 「本藥目前共有 18 張有效的單方許可證，以下列出 5 張主要許可證（資料中未提供」→「本藥含本藥成分的許可證包括單一成分與複方製劑（張數與有效張數」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「已有 18 張有效許可證」→ 指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

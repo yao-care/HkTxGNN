@@ -122,8 +122,14 @@ Lanadelumab 是一種抑制血漿激肽釋放酶（plasma kallikrein）的單株
 **決策：Proceed with Guardrails**
 
 **理由：**
-- 有 3 個已完成的 Phase 3 試驗、HELP 隨機對照試驗及多項長期與真實世界研究，證據等級為 L1，且藥物已在香港上市。
+- 有 3 個已完成的 Phase 3 試驗、HELP 隨機對照試驗及多項長期與真實世界研究，證據等級為 L1；香港的註冊情況見本頁快速總覽與許可證表。
 - 但此預測對應的是藥物既有適應症，而非真正的新用途，且香港許可證未載明核准適應症文字，仿單安全性資料也尚缺。
+
+<!-- review:begin hk-lic-20261201s-lanadelumab-1 -->
+
+> **查核更正（2026-12-01）**：原文為「，且藥物已在香港上市。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-lanadelumab-1 -->
 
 **若要推進需要：**
 - 取得香港衛生署仿單，確認核准適應症、警語與禁忌
@@ -134,11 +140,12 @@ Lanadelumab 是一種抑制血漿激肽釋放酶（plasma kallikrein）的單株
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Takhzyro (lanadelumab-flyo) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=15f99d8c-efe7-4f7d-aa20-0d0f1e30c6e8) |
+| 2026-12-01 | 「藥物已在香港上市」→ 註冊情況指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

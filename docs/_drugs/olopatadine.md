@@ -11,6 +11,12 @@ monitor_inn: "OLOPATADINE"
 predicted_indications: ["rosacea conjunctivitis"]
 ---
 
+<!-- review:begin hk-lic-20261201s-olopatadine-1 -->
+
+> **查核更正（2026-12-01）**：原文為「，全部為有效狀態。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-olopatadine-1 -->
+
 # Olopatadine
 {: .fs-9 }
 
@@ -95,7 +101,7 @@ TxGNN 模型預測它可能對**酒糟性結膜炎 (Rosacea Conjunctivitis)** �
 
 <!-- licenses:end -->
 
-此處僅列出 5 張，香港含本藥成分的許可證皆為單方（張數見本頁快速總覽與「香港上市資訊」的許可證表），全部為有效狀態。
+此處僅列出 5 張，香港含本藥成分的許可證皆為單方（張數見本頁快速總覽與「香港上市資訊」的許可證表）。
 
 <!-- review:begin hk-lic-20261117-olopatadine-1 -->
 
@@ -139,6 +145,7 @@ TxGNN 模型預測它可能對**酒糟性結膜炎 (Rosacea Conjunctivitis)** �
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 7 張有效單方許可證」→「香港含本藥成分的許可證皆為單方（張數見本頁快速總覽與「香港上」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
+| 2026-12-01 | 「全部為有效狀態」→ 刪除 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

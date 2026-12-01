@@ -98,7 +98,13 @@ Tolvaptan 是選擇性血管加壓素 V2 受體拮抗劑，原本用於抗利尿
 
 <!-- licenses:end -->
 
-以上為 7 張有效許可證中的 5 張，其餘包括 HK-65101（JINARC 15MG）與 HK-65102（JINARC 60MG + 30MG），皆由大塚製藥（香港）持有。
+以上為部分許可證，其餘包括 HK-65101（JINARC 15MG）與 HK-65102（JINARC 60MG + 30MG），皆由大塚製藥（香港）持有。
+
+<!-- review:begin hk-lic-20261201s-tolvaptan-2 -->
+
+> **查核更正（2026-12-01）**：原文為「以上為 7 張有效許可證中的 5 張，」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-tolvaptan-2 -->
 
 ## 安全性考量
 
@@ -115,8 +121,14 @@ Tolvaptan 是選擇性血管加壓素 V2 受體拮抗劑，原本用於抗利尿
 **決策：Proceed with Guardrails**
 
 **理由：**
-- 已有 TEMPO 3:4 與 REPRISE 兩項 Phase 3 RCT，加上 Cochrane 系統性回顧及多篇指引層級綜述，支持 Tolvaptan 用於多囊腎病變，且香港已有 7 張有效許可證。
+- 已有 TEMPO 3:4 與 REPRISE 兩項 Phase 3 RCT，加上 Cochrane 系統性回顧及多篇指引層級綜述，支持 Tolvaptan 用於多囊腎病變；香港的註冊情況見本頁快速總覽與許可證表。
 - 肝毒性風險與 PKD3 亞型、多囊肝部分的證據缺口，需要保護性措施。
+
+<!-- review:begin hk-lic-20261201s-tolvaptan-1 -->
+
+> **查核更正（2026-12-01）**：原文為「已有 TEMPO 3:4 與 REPRISE 兩項 Phase 3 RCT，加上 Cochrane 系統性回顧及多篇指引層級綜述，支持 Tolvaptan 用於多囊腎病變，且香港已有 7 張有效許可證。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-tolvaptan-1 -->
 
 **若要推進需要：**
 - 取得香港衛生署仿單的警語與禁忌資料（目前為阻擋性缺口）
@@ -133,11 +145,13 @@ Tolvaptan 是選擇性血管加壓素 V2 受體拮抗劑，原本用於抗利尿
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Jynarque (tolvaptan) prescribing information, Otsuka America Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3febc0a1-9e5a-4ce0-843d-210f21d862c4) |
+| 2026-12-01 | 「且香港已有 7 張有效許可證」→ 註冊情況指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「7 張有效許可證中的 5 張」→「部分許可證」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

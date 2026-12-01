@@ -144,8 +144,14 @@ Ipratropium 是吸入型抗膽鹼支氣管擴張劑，原本用於慢性阻塞�
 **決策：Proceed with Guardrails**
 
 **理由：**
-- 已有多個已完成的 Phase 3 試驗（如 NCT02177253，n=1118）支持 Ipratropium 用於阻塞性氣道疾病，且香港已有 7 張有效許可證。
+- 已有多個已完成的 Phase 3 試驗（如 NCT02177253，n=1118）支持 Ipratropium 用於阻塞性氣道疾病；香港的註冊情況見本頁快速總覽與許可證表。
 - 此預測與已知適應症基本重疊，屬於適應症內的確認，新增價值有限。
+
+<!-- review:begin hk-lic-20261201s-ipratropium-1 -->
+
+> **查核更正（2026-12-01）**：原文為「，且香港已有 7 張有效許可證。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-ipratropium-1 -->
 
 **若要推進需要：**
 - 取得香港衛生署仿單，確認核准適應症與正式警語、禁忌
@@ -179,6 +185,7 @@ Ipratropium 是吸入型抗膽鹼支氣管擴張劑，原本用於慢性阻塞�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Atrovent Hfa (ipratropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=170e98ef-5560-4068-be7d-e649068eb884) |
 | 2026-11-24 | 「（共 7 張有效許可證，皆為單方；其餘 2 張為 HK-51066 IPRAVE」→「（含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「且香港已有 7 張有效許可證」→ 註冊情況指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

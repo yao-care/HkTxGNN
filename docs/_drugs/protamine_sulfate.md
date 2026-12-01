@@ -58,7 +58,13 @@ evidence_level: N/A
 
 <!-- licenses:end -->
 
-廠商：VANTONE MEDICAL SUPPLIES CO LTD（單方，有效）。
+廠商：VANTONE MEDICAL SUPPLIES CO LTD（單方，狀態見上表）。
+
+<!-- review:begin hk-lic-20261201s-protamine_sulfate-1 -->
+
+> **查核更正（2026-12-01）**：原文為「（單方，有效）。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-protamine_sulfate-1 -->
 
 ---
 
@@ -69,6 +75,18 @@ evidence_level: N/A
 另外，在已預測的適應症評估中，曾提及 protamine 本身可能引起不良的血液學與血流動力學作用，若考慮用於任何新適應症，需特別留意。
 
 ---
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「（單方，有效）。…」→「（單方，狀態見上表）。…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+
+<!-- review:end log -->
 
 ## 免責聲明
 

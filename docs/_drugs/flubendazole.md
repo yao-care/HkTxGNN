@@ -38,9 +38,15 @@ predicted_indications: ["urinary bladder carcinoma", "urinary bladder neoplasm",
 
 ## 一句話總結
 
-Flubendazole 是苯并咪唑（benzimidazole）類驅蟲藥，香港已有一張上市許可證，但本次compiled 資料未載明其核准適應症。
+Flubendazole 是苯并咪唑（benzimidazole）類驅蟲藥，香港的註冊張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表，但本次compiled 資料未載明其核准適應症。
 TxGNN 模型預測它可能對**膀胱尿路上皮癌 (Urinary Bladder Carcinoma)** 有效，預測分數極高。
 但目前**沒有任何臨床試驗**，也**沒有 flubendazole 本身的文獻**；僅有 2 篇針對近緣藥物 fenbendazole 的前臨床研究，屬間接線索。
+
+<!-- review:begin hk-lic-20261201s-flubendazole-1 -->
+
+> **查核更正（2026-12-01）**：原文為「香港已有一張上市許可證，」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-flubendazole-1 -->
 
 ## 快速總覽
 
@@ -108,6 +114,19 @@ Flubendazole 目前的核准用途為驅蟲藥，並非傳統抗腫瘤藥物，�
 - 進行 flubendazole 本身在膀胱癌細胞株與動物模型的前臨床研究，並與 fenbendazole 比較。
 - 評估給藥途徑的可行性（口服吸收有限，膀胱內灌注是否可行）。
 - 確認 fenbendazole 兩篇文獻的完整內容與研究設計。
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「香港已有一張上市許可證，…」→「香港的註冊張數與狀態見本頁快速總覽與「香港上市資訊」的許…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

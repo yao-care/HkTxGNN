@@ -38,9 +38,15 @@ predicted_indications: ["severe nonproliferative diabetic retinopathy", "primary
 
 ## 一句話總結
 
-人類 C1 酯酶抑制劑（Human C1-Esterase Inhibitor）是一種血漿衍生蛋白質藥物，香港已有 1 張有效許可證，但本次整理的資料中未載明原適應症。
+人類 C1 酯酶抑制劑（Human C1-Esterase Inhibitor）是一種血漿衍生蛋白質藥物，香港的註冊張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表，但本次整理的資料中未載明原適應症。
 TxGNN 模型預測它可能對**嚴重非增殖性糖尿病視網膜病變 (Severe Nonproliferative Diabetic Retinopathy)** 有效。
 目前**沒有任何臨床試驗或文獻**支持，僅有模型預測。
+
+<!-- review:begin hk-lic-20261201s-human_c1-esterase_inhibitor-1 -->
+
+> **查核更正（2026-12-01）**：原文為「人類 C1 酯酶抑制劑（Human C1-Esterase Inhibitor）是一種血漿衍生蛋白質藥物，香港已有 1 張有效許可證，但本次整理的資料中未載明原適應症。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-human_c1-esterase_inhibitor-1 -->
 
 ## 快速總覽
 
@@ -115,6 +121,19 @@ TxGNN 模型預測它可能對**嚴重非增殖性糖尿病視網膜病變 (Seve
 - 進行文獻回顧與前臨床研究（如激肽釋放酶–緩激肽路徑在糖尿病視網膜病變動物模型中的作用）。
 - 評估全身性給藥到達視網膜的可行性、劑量，以及成本與供應。
 - 評估血栓與止血相關的安全性。
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「已有 1 張有效許可證」→ 指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

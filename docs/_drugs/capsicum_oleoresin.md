@@ -56,13 +56,19 @@ evidence_level: N/A
 
 <!-- licenses:end -->
 
-該許可證為複方製劑，狀態有效，持證商為 PHARMAREG CONSULTING COMPANY LIMITED。
+該許可證為複方製劑，持證商為 PHARMAREG CONSULTING COMPANY LIMITED（狀態見上表）。
 
 <!-- review:begin hk-lic-20261124d-capsicum_oleoresin-1 -->
 
 > **查核更正（2026-11-24）**：原文為「該許可證為單方製劑，」。已更正：依衞生署藥物辦公室註冊名單的成分欄（activeIng，以「;」分隔），原句的單一成分／複方說法跟註冊名單不符（事實層原本以「;;」切成分，每張都算成單一成分；2026-11-24 起依本站成分欄切分）。張數見本頁快速總覽與許可證表（2026-11-24 核對）。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261124d-capsicum_oleoresin-1 -->
+
+<!-- review:begin hk-lic-20261201s-capsicum_oleoresin-1 -->
+
+> **查核更正（2026-12-01）**：原文為「狀態有效，持證商為 PHARMAREG CONSULTING COMPANY LIMITED。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-capsicum_oleoresin-1 -->
 
 ## 安全性考量
 
@@ -77,6 +83,7 @@ evidence_level: N/A
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「該許可證為單方製劑，」→「該許可證為複方製劑，」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「狀態有效，持證商為 PHARMAREG CONSULTI…」→「持證商為 PHARMAREG CONSULTING CO…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

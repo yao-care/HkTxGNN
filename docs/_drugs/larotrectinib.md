@@ -38,9 +38,15 @@ description: "Larotrectinib：預測新適應症為多發性內分泌腫瘤 (mul
 
 ## 一句話總結
 
-Larotrectinib 是一種選擇性 TRK 抑制劑（TRKA/B/C），在香港已有 3 張有效許可證。
+Larotrectinib 是一種選擇性 TRK 抑制劑（TRKA/B/C）；香港的註冊張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表。
 TxGNN 模型預測它可能對**多發性內分泌腫瘤 (Multiple Endocrine Neoplasia, MEN)** 有效。
 目前僅有 **1 個臨床試驗**（泛腫瘤籃式試驗）和 **2 篇間接相關文獻**，證據相當有限，屬於研究假說階段。
+
+<!-- review:begin hk-lic-20261201s-larotrectinib-1 -->
+
+> **查核更正（2026-12-01）**：原文為「Larotrectinib 是一種選擇性 TRK 抑制劑（TRKA/B/C），在香港已有 3 張有效許可證。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-larotrectinib-1 -->
 
 ---
 
@@ -97,7 +103,13 @@ TxGNN 的高分更適合視為計算上的線索，而非有力的生物學證�
 
 <!-- licenses:end -->
 
-三張許可證皆由 BAYER HEALTHCARE LIMITED 持有，狀態為有效。
+上表所列許可證皆由 BAYER HEALTHCARE LIMITED 持有。
+
+<!-- review:begin hk-lic-20261201s-larotrectinib-2 -->
+
+> **查核更正（2026-12-01）**：原文為「三張許可證皆由 BAYER HEALTHCARE LIMITED 持有，狀態為有效。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-larotrectinib-2 -->
 
 ---
 
@@ -150,11 +162,13 @@ TxGNN 的其他高分預測目前證據更弱，建議皆暫緩（Hold）：
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Vitrakvi (larotrectinib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd) |
+| 2026-12-01 | 「已有 3 張有效許可證」→ 指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「三張許可證皆由 BAYER HEALTHCARE LIM…」→「上表所列許可證皆由 BAYER HEALTHCARE L…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis"]
 
 ## 一句話總結
 
-Ranolazine 是晚期鈉電流（late sodium current）抑制劑，在香港已有 3 張有效許可證，目前以單方製劑上市。
+Ranolazine 是晚期鈉電流（late sodium current）抑制劑；香港含本藥成分的許可證皆為單方製劑（張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表）。
 TxGNN 模型預測它可能對**腎因性抗利尿不適當症候群 (Nephrogenic Syndrome of Inappropriate Antidiuresis, NSIAD)** 有效。
 目前**沒有任何臨床試驗或文獻**支持，僅有模型預測分數，屬於初步假說。
+
+<!-- review:begin hk-lic-20261201s-ranolazine-1 -->
+
+> **查核更正（2026-12-01）**：原文為「Ranolazine 是晚期鈉電流（late sodium current）抑制劑，在香港已有 3 張有效許可證，目前以單方製劑上市。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-ranolazine-1 -->
 
 ---
 
@@ -92,7 +98,13 @@ TxGNN 的高分（0.9965）屬於計算預測，不等同於證據。若要驗�
 
 <!-- licenses:end -->
 
-三張許可證均由 A. MENARINI HONG KONG LIMITED 持有，皆為有效的單方製劑。
+上表所列許可證均由 A. MENARINI HONG KONG LIMITED 持有，皆為單方製劑。
+
+<!-- review:begin hk-lic-20261201s-ranolazine-2 -->
+
+> **查核更正（2026-12-01）**：原文為「三張許可證均由 A. MENARINI HONG KONG LIMITED 持有，皆為有效的單方製劑。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-ranolazine-2 -->
 
 ---
 
@@ -128,11 +140,13 @@ TxGNN 的高分（0.9965）屬於計算預測，不等同於證據。若要驗�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Aspruzyo Sprinkle (ranolazine) prescribing information, SUN PHARMACEUTICAL INDUSTRIES, INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd9f81e4-50da-4551-aed5-559d304df42e) |
+| 2026-12-01 | 「已有 3 張有效、以單方上市」→「皆為單方」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「皆為有效單方」→「皆為單方」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

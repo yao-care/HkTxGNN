@@ -98,13 +98,19 @@ TxGNN 模型預測它可能對**失眠 (Insomnia)** 有效，
 
 <!-- licenses:end -->
 
-另有其他有效許可證（含 DORMICUM TABLET 15MG 口服錠劑），張數見本頁快速總覽與「香港上市資訊」的許可證表，皆為單方且有效。
+另有其他許可證（含 DORMICUM TABLET 15MG 口服錠劑），張數見本頁快速總覽與「香港上市資訊」的許可證表，皆為單方製劑。
 
 <!-- review:begin hk-lic-20261117-midazolam-1 -->
 
-> **查核更正（2026-11-24）**：原文為「另有 4 張有效許可證（含 DORMICUM TABLET 15MG 口服錠劑），共 9 張」。已更正：衞生署藥物辦公室註冊藥劑製品名單（2026-11-13 版）另有 HK-69122、HK-69123、HK-69124、HK-69125 屬於本藥的現行註冊（2026-03 版名單之後新增），原本沒有收進本頁資料（2026-11-17 核對）。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+> **查核更正（2026-12-01）**：原文為「另有 4 張有效許可證（含 DORMICUM TABLET 15MG 口服錠劑），共 9 張」。已更正：衞生署藥物辦公室註冊藥劑製品名單（2026-11-13 版）另有 HK-69122、HK-69123、HK-69124、HK-69125 屬於本藥的現行註冊（2026-03 版名單之後新增），原本沒有收進本頁資料（2026-11-17 核對）。 2026-12-01 更新：拿掉寫死的許可證張數與狀態字樣，最新情況見本頁快速總覽與許可證表。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261117-midazolam-1 -->
+
+<!-- review:begin hk-lic-20261201s-midazolam-1 -->
+
+> **查核更正（2026-12-01）**：原文為「，皆為單方且有效。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-midazolam-1 -->
 
 ## 安全性考量
 
@@ -135,8 +141,9 @@ TxGNN 模型預測它可能對**失眠 (Insomnia)** 有效，
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
-| 2026-11-24 | 「另有 4 張有效許可證（含 DORMICUM TABLET 15MG 口服錠劑）」→「另有其他有效許可證（含 DORMICUM TABLET 15」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「另有 4 張有效許可證（含 DORMICUM TABLET 15MG 口服錠劑）」→「另有其他有效許可證（含 DORMICUM TABLET 15」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
+| 2026-12-01 | 「皆為單方且有效」→「皆為單方製劑」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

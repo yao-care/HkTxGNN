@@ -109,7 +109,13 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 
 <!-- licenses:end -->
 
-此外尚有 8 張有效許可證（如 LUGOL SOFT SPRAY、PEDITRACE、ADDAVEN 等），此處不逐一列出。
+上表未列的許可證另有 LUGOL SOFT SPRAY、PEDITRACE、ADDAVEN 等，此處不逐一列出。
+
+<!-- review:begin hk-lic-20261201s-potassium_iodide-1 -->
+
+> **查核更正（2026-12-01）**：原文為「此外尚有 8 張有效許可證（如 LUGOL SOFT SPRAY、PEDITRACE、ADDAVEN 等），此處不逐一列出。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-potassium_iodide-1 -->
 
 ---
 
@@ -149,6 +155,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Potassium Iodide (Saturated) (potassium iodide) prescribing information, Emerald Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0bdf305f-ed4a-49d1-8901-edaed8d67850) |
 | 2026-11-24 | 「資料中 13 張許可證均為有效的單一成分製劑，但劑型與核准適應症文字皆未登錄。」→「資料中含本藥成分的許可證包括單一成分與複方製劑（張數與有效張」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「尚有 8 張有效許可證」→「上表未列的另有…等」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

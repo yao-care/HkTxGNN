@@ -89,11 +89,11 @@ TxGNN 模型（深度學習）給出的高分（0.9949）可能反映模型學�
 
 <!-- licenses:end -->
 
-廠商：HANG LUNG TRADING (H.K.) CO；複方製劑，狀態有效。
+廠商：HANG LUNG TRADING (H.K.) CO；複方製劑，狀態見上表。
 
 <!-- review:begin hk-lic-20261124d-ferrous_fumarate-1 -->
 
-> **查核更正（2026-11-24）**：原文為「；單一成分製劑，狀態有效。」。已更正：依衞生署藥物辦公室註冊名單的成分欄（activeIng，以「;」分隔），原句的單一成分／複方說法跟註冊名單不符（事實層原本以「;;」切成分，每張都算成單一成分；2026-11-24 起依本站成分欄切分）。張數見本頁快速總覽與許可證表（2026-11-24 核對）。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+> **查核更正（2026-12-01）**：原文為「；單一成分製劑，狀態有效。」。已更正：依衞生署藥物辦公室註冊名單的成分欄（activeIng，以「;」分隔），原句的單一成分／複方說法跟註冊名單不符（事實層原本以「;;」切成分，每張都算成單一成分；2026-11-24 起依本站成分欄切分）。張數見本頁快速總覽與許可證表（2026-11-24 核對）。 2026-12-01 更新：拿掉寫死的許可證張數與狀態字樣，最新情況見本頁快速總覽與許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261124d-ferrous_fumarate-1 -->
 
@@ -141,7 +141,7 @@ TxGNN 模型（深度學習）給出的高分（0.9949）可能反映模型學�
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
-| 2026-11-24 | 「；單一成分製劑，狀態有效。」→「；複方製劑，狀態有效。」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「；單一成分製劑，狀態有效。」→「；複方製劑，狀態有效。」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

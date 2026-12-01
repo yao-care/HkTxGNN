@@ -40,9 +40,15 @@ predicted_indications: ["attention deficit-hyperactivity disorder", "nicotine de
 
 ## 一句話總結
 
-Baclofen 是 GABA-B 受體促效劑，在香港有 12 張有效許可證，但本次彙整的資料中未載明核准適應症文字。
+Baclofen 是 GABA-B 受體促效劑，香港的註冊張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表，但本次彙整的資料中未載明核准適應症文字。
 TxGNN 模型預測它可能對**注意力不足過動症 (ADHD)** 有效（分數 0.9932），但目前**沒有臨床試驗**，且 9 篇文獻中沒有任何一篇直接研究 baclofen 用於 ADHD。
 另一個預測**尼古丁依賴 (Nicotine Dependence)** 有 **3 個 Phase 2 臨床試驗**和多篇文獻，證據相對較多。
+
+<!-- review:begin hk-lic-20261201s-baclofen-1 -->
+
+> **查核更正（2026-12-01）**：原文為「Baclofen 是 GABA-B 受體促效劑，在香港有 12 張有效許可證，但本次彙整的資料中未載明核准適應症文字。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-baclofen-1 -->
 
 ## 快速總覽
 
@@ -121,7 +127,11 @@ TxGNN 模型預測它可能對**注意力不足過動症 (ADHD)** 有效（分�
 
 <!-- licenses:end -->
 
-香港共有 12 張有效單一成分許可證，上表僅列出其中 5 張。
+<!-- review:begin hk-lic-20261201s-baclofen-2 -->
+
+> **查核更正（2026-12-01）**：原文為「香港共有 12 張有效單一成分許可證，上表僅列出其中 5 張。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-baclofen-2 -->
 
 ## 安全性考量
 
@@ -148,11 +158,13 @@ TxGNN 模型預測它可能對**注意力不足過動症 (ADHD)** 有效（分�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Lyvispah (baclofen) prescribing information, Anvi Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b13c40d-a109-f838-e063-6294a90aecf2) |
+| 2026-12-01 | 「有 12 張有效許可證」→ 指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「共 12 張有效單一成分，列 5 張」→ 刪除 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

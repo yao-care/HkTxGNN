@@ -101,7 +101,13 @@ TxGNN 模型預測它可能對**馬尾症候群 (Cauda Equina Syndrome)** 有效
 
 <!-- licenses:end -->
 
-另有 HK-55112（ADVANTAGE 40 SOLN 40MG/0.4ML，獸醫用）。以上 6 張皆為單一成分、有效的許可證，持有者為 UNIPET HOUSE COMPANY LIMITED。
+另有 HK-55112（ADVANTAGE 40 SOLN 40MG/0.4ML，獸醫用）。上表與上述許可證皆為單一成分製劑，持有者為 UNIPET HOUSE COMPANY LIMITED。
+
+<!-- review:begin hk-lic-20261201s-imidacloprid-1 -->
+
+> **查核更正（2026-12-01）**：原文為「以上 6 張皆為單一成分、有效的許可證，持有者為 UNIPET HOUSE COMPANY LIMITED。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-imidacloprid-1 -->
 
 ---
 
@@ -126,6 +132,19 @@ TxGNN 模型預測它可能對**馬尾症候群 (Cauda Equina Syndrome)** 有效
 - 取得香港衛生署仿單的警語與禁忌資料
 - 進行前臨床研究，驗證其對神經根壓迫或神經損傷模型是否有益
 - 在確認機轉合理且安全性可接受之前，不建議進入臨床開發
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「以上 6 張皆單一成分、有效」→「皆為單一成分」，持有者保留 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

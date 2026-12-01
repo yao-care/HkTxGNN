@@ -92,7 +92,13 @@ TxGNN 模型預測它可能對**血紅素病變 (hemoglobinopathy)** 有效。
 
 <!-- licenses:end -->
 
-以上僅列出 12 張有效單方許可證中的 5 張，其餘包括 Myfortic 另外 2 張、Apo-Mycophenolic Acid 360mg、Accord 360mg、DCH Auriga 180/360mg 及 Mofecon-GR 360。
+以上僅列出部分單方許可證，其餘包括 Myfortic 另外 2 張、Apo-Mycophenolic Acid 360mg、Accord 360mg、DCH Auriga 180/360mg 及 Mofecon-GR 360。
+
+<!-- review:begin hk-lic-20261201s-mycophenolic_acid-1 -->
+
+> **查核更正（2026-12-01）**：原文為「以上僅列出 12 張有效單方許可證中的 5 張，」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-mycophenolic_acid-1 -->
 
 ## 安全性考量
 
@@ -122,11 +128,12 @@ TxGNN 模型預測它可能對**血紅素病變 (hemoglobinopathy)** 有效。
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Myfortic (mycophenolic acid) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eed26501-890d-4ff6-88e7-6dbea4726e53) |
+| 2026-12-01 | 「12 張有效單方中的 5 張」→「部分單方許可證」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

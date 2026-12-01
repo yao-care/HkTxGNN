@@ -90,7 +90,13 @@ TxGNN 模型預測它可能對**遺傳性牙齦纖維瘤病 (Fibromatosis, Gingi
 
 <!-- licenses:end -->
 
-兩張許可證皆為單方、有效，持證商為 Pfizer Corporation Hong Kong Limited。
+上表所列許可證皆為單方，持證商為 Pfizer Corporation Hong Kong Limited。
+
+<!-- review:begin hk-lic-20261201s-crizotinib-1 -->
+
+> **查核更正（2026-12-01）**：原文為「兩張許可證皆為單方、有效，持證商為 Pfizer Corporation Hong Kong Limited。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-crizotinib-1 -->
 
 ## 細胞毒性
 
@@ -129,11 +135,12 @@ TxGNN 模型預測它可能對**遺傳性牙齦纖維瘤病 (Fibromatosis, Gingi
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7) |
+| 2026-12-01 | 「兩張皆單方、有效」→「上表所列皆為單方」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ description: "Isosorbide Dinitrate：預測新適應症為Alopecia（證據等�
 
 ## 一句話總結
 
-二硝酸異山梨醇酯是一種硝酸酯類血管擴張劑，香港共有 5 張有效單方許可證，但許可證資料中未載明核准適應症文字。
+二硝酸異山梨醇酯是一種硝酸酯類血管擴張劑，香港含本藥成分的許可證皆為單方製劑（張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表），但許可證資料中未載明核准適應症文字。
 TxGNN 模型預測它可能對**肺動脈高壓 (Pulmonary Hypertension)** 有效，目前有 **0 個臨床試驗**和 **19 篇相關文獻**（多為小型血行動力學研究），證據等級為 L5。
+
+<!-- review:begin hk-lic-20261201s-isosorbide_dinitrate-1 -->
+
+> **查核更正（2026-12-01）**：原文為「二硝酸異山梨醇酯是一種硝酸酯類血管擴張劑，香港共有 5 張有效單方許可證，但許可證資料中未載明核准適應症文字。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-isosorbide_dinitrate-1 -->
 
 > 說明：預測排名第 1 的是禿髮 (alopecia)，但該預測完全沒有臨床或文獻證據。本報告以有文獻資料的肺動脈高壓為主要評估對象，並在後文簡述其他預測。
 
@@ -111,7 +117,13 @@ TxGNN 模型預測它可能對**肺動脈高壓 (Pulmonary Hypertension)** 有�
 
 <!-- licenses:end -->
 
-以上 5 張均為有效的單方許可證。
+上表所列許可證均為單方製劑。
+
+<!-- review:begin hk-lic-20261201s-isosorbide_dinitrate-2 -->
+
+> **查核更正（2026-12-01）**：原文為「以上 5 張均為有效的單方許可證。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-isosorbide_dinitrate-2 -->
 
 ---
 
@@ -158,11 +170,13 @@ TxGNN 模型預測它可能對**肺動脈高壓 (Pulmonary Hypertension)** 有�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Bidil (hydralazine hydrochloride and isosorbide dinitrate) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e1e63cd5-d1e4-4af5-bad5-1ad41ea46b00) |
+| 2026-12-01 | 「共有 5 張有效單方」→「皆為單方」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「以上 5 張均有效單方」→「上表所列均為單方」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

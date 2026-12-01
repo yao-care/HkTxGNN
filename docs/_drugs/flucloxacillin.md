@@ -38,8 +38,14 @@ predicted_indications: ["conjunctivitis", "rheumatoid arthritis", "leprosy", "Pr
 
 ## 一句話總結
 
-Flucloxacillin 是抗葡萄球菌的 β-內醯胺類（青黴素類）抗生素，目前在香港有 3 張有效的單方許可證。
+Flucloxacillin 是抗葡萄球菌的 β-內醯胺類（青黴素類）抗生素；香港含本藥成分的許可證皆為單方製劑（張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表）。
 TxGNN 模型預測它可能對**結膜炎 (Conjunctivitis)** 有效，但目前**沒有臨床試驗**，僅有 **1 篇個案報告**，且該報告並未直接測試 flucloxacillin，因此證據非常薄弱。
+
+<!-- review:begin hk-lic-20261201s-flucloxacillin-1 -->
+
+> **查核更正（2026-12-01）**：原文為「Flucloxacillin 是抗葡萄球菌的 β-內醯胺類（青黴素類）抗生素，目前在香港有 3 張有效的單方許可證。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-flucloxacillin-1 -->
 
 ---
 
@@ -120,6 +126,19 @@ TxGNN 模型預測它可能對**結膜炎 (Conjunctivitis)** 有效，但目前*
 - 補充 flucloxacillin 的作用機轉資料（如 DrugBank）。
 - 檢索 flucloxacillin 或同類抗葡萄球菌青黴素用於細菌性結膜炎的直接研究。
 - 評估給藥途徑的可行性：現有劑型為口服膠囊和口服溶液，而結膜炎通常以局部（眼用）給藥，目前香港沒有眼用劑型。
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「目前有 3 張有效單方」→「皆為單方」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

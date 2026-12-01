@@ -124,7 +124,13 @@ TxGNN 模型預測它可能對**骨髓性白血病 (Myeloid Leukemia)** 有效�
 
 <!-- licenses:end -->
 
-共 8 張有效許可證（Bristol-Myers Squibb 4 張、Sandoz 4 張），此處列出 5 張。
+持證商包括 Bristol-Myers Squibb 與 Sandoz；張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表。
+
+<!-- review:begin hk-lic-20261201s-lenalidomide-1 -->
+
+> **查核更正（2026-12-01）**：原文為「共 8 張有效許可證（Bristol-Myers Squibb 4 張、Sandoz 4 張），此處列出 5 張。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-lenalidomide-1 -->
 
 ---
 
@@ -159,7 +165,13 @@ TxGNN 模型預測它可能對**骨髓性白血病 (Myeloid Leukemia)** 有效�
 
 **理由：**
 - 有多個 Phase 2 試驗直接在 AML 或高風險 MDS 中測試 Lenalidomide，加上 MDS 已是原適應症，機轉上具合理性。但證據多為單臂、小型研究，沒有已完成的 Phase 3 RCT，只適合作為研究性問題推進，不宜直接臨床推廣。
-- 藥物已在香港上市（8 張許可證），取得性不是障礙；但血球低下風險對 AML 這類本身骨髓功能受損的族群尤其需要留意。
+- 藥物在香港有註冊紀錄（註冊情況見本頁快速總覽與許可證表），取得性不是障礙；但血球低下風險對 AML 這類本身骨髓功能受損的族群尤其需要留意。
+
+<!-- review:begin hk-lic-20261201s-lenalidomide-2 -->
+
+> **查核更正（2026-12-01）**：原文為「藥物已在香港上市（8 張許可證），取得性不是障礙；」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-lenalidomide-2 -->
 
 **若要推進需要：**
 - 取得香港仿單的警語、禁忌與核准適應症，以完成安全性篩選
@@ -178,11 +190,13 @@ TxGNN 模型預測它可能對**骨髓性白血病 (Myeloid Leukemia)** 有效�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
+| 2026-12-01 | 「共 8 張有效（BMS 4、Sandoz 4），列 5 張」→ 持證商保留＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「已在香港上市（8 張許可證）」→「有註冊紀錄（見快速總覽與表）」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

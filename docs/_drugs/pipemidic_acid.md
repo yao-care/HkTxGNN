@@ -85,7 +85,13 @@ TxGNN 模型（深度學習）預測它可能對**心臟疾病 (heart disease)**
 
 <!-- licenses:end -->
 
-此為單一成分製劑，製造商為 DCH Auriga (Hong Kong) Limited - Healthcare Division，狀態為有效。
+此為單一成分製劑，製造商為 DCH Auriga (Hong Kong) Limited - Healthcare Division（狀態見上表）。
+
+<!-- review:begin hk-lic-20261201s-pipemidic_acid-1 -->
+
+> **查核更正（2026-12-01）**：原文為「Healthcare Division，狀態為有效。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-pipemidic_acid-1 -->
 
 ## 安全性考量
 
@@ -104,6 +110,19 @@ TxGNN 模型（深度學習）預測它可能對**心臟疾病 (heart disease)**
 - 取得詳細的作用機轉資料
 - 若仍想探討此方向，需先有直接針對心臟疾病（例如感染性心內膜炎等具體情境）的機轉或前臨床證據
 - 否則建議將此藥維持在原本的抗菌用途，不作為心臟疾病的再利用候選
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「Healthcare Division，狀態為有效。…」→「Healthcare Division（狀態見上表）。…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

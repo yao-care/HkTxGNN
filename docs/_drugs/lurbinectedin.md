@@ -38,9 +38,15 @@ predicted_indications: ["multiple endocrine neoplasia", "HIV infectious disease"
 
 ## 一句話總結
 
-Lurbinectedin 是一種細胞毒性抗腫瘤藥物，目前在香港已有一張有效許可證，但資料中未記載核准適應症。
+Lurbinectedin 是一種細胞毒性抗腫瘤藥物，香港的註冊張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表，但資料中未記載核准適應症。
 TxGNN 模型預測它可能對**多發性內分泌腫瘤 (multiple endocrine neoplasia)** 有效，
 但目前**沒有任何臨床試驗或文獻**支持，僅屬模型預測階段。
+
+<!-- review:begin hk-lic-20261201s-lurbinectedin-1 -->
+
+> **查核更正（2026-12-01）**：原文為「目前在香港已有一張有效許可證，」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-lurbinectedin-1 -->
 
 ## 快速總覽
 
@@ -80,7 +86,13 @@ TxGNN 模型預測它可能對**多發性內分泌腫瘤 (multiple endocrine neo
 
 <!-- licenses:end -->
 
-持證商為 LUYE PHARMA HONG KONG LIMITED，屬單一成分製劑，狀態有效。
+持證商為 LUYE PHARMA HONG KONG LIMITED，屬單一成分製劑，狀態見上表。
+
+<!-- review:begin hk-lic-20261201s-lurbinectedin-2 -->
+
+> **查核更正（2026-12-01）**：原文為「屬單一成分製劑，狀態有效。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-lurbinectedin-2 -->
 
 ## 細胞毒性
 
@@ -123,11 +135,13 @@ TxGNN 模型預測它可能對**多發性內分泌腫瘤 (multiple endocrine neo
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Zepzelca (lurbinectedin) prescribing information, Jazz Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=632bb50c-3bcb-4c85-9056-fc33410550ae) |
+| 2026-12-01 | 「目前在香港已有一張有效許可證，…」→「香港的註冊張數與狀態見本頁快速總覽與「香港上市資訊」的許…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「屬單一成分製劑，狀態有效。…」→「屬單一成分製劑，狀態見上表。…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

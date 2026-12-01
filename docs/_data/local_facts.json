@@ -21,11 +21,11 @@
   "items_current": 15368
  },
  "reviews": {
-  "records": 1076,
-  "pages": 807,
-  "public_pages_with_records": 801,
+  "records": 1379,
+  "pages": 847,
+  "public_pages_with_records": 829,
   "by_action": {
-   "correct": 363,
+   "correct": 666,
    "mechanism": 713
   }
  },
@@ -175,6 +175,15 @@
    "i": "未成熟白內障"
   },
   {
+   "t": "Valproic Acid",
+   "u": "/drugs/valproic-acid/",
+   "l": "L5",
+   "lt": 3,
+   "lv": 3,
+   "r": 4,
+   "i": "三叉神經腫瘤"
+  },
+  {
    "t": "Allopurinol",
    "u": "/drugs/allopurinol/",
    "l": "L5",
@@ -193,6 +202,15 @@
    "i": "腦幹梗塞"
   },
   {
+   "t": "Aprepitant",
+   "u": "/drugs/aprepitant/",
+   "l": "L5",
+   "lt": 7,
+   "lv": 7,
+   "r": 3,
+   "i": "腎因性抗利尿不適當症候群"
+  },
+  {
    "t": "Atenolol",
    "u": "/drugs/atenolol/",
    "l": "L5",
@@ -200,24 +218,6 @@
    "lv": 40,
    "r": 3,
    "i": "malignant hypertensive renal disease"
-  },
-  {
-   "t": "Azithromycin",
-   "u": "/drugs/azithromycin/",
-   "l": "L5",
-   "lt": 43,
-   "lv": 42,
-   "r": 3,
-   "i": "高澱粉酶血症"
-  },
-  {
-   "t": "Carbinoxamine",
-   "u": "/drugs/carbinoxamine/",
-   "l": "L5",
-   "lt": 12,
-   "lv": 11,
-   "r": 3,
-   "i": "鼻腔疾病"
   }
  ],
  "example": {
@@ -231,198 +231,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Ethyl Chloride",
-   "u": "/drugs/ethyl-chloride/",
-   "s": "description：「原適應症：許可證資料未載明」→「香港藥劑製品註冊：本站資料查無註冊」",
-   "d": "2026-11-25"
+   "t": "Zuclopenthixol",
+   "u": "/drugs/zuclopenthixol/",
+   "s": "「狀態：有效（單一成分）。…」→「單一成分製劑（狀態見上表）。…」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sodium Acetate",
-   "u": "/drugs/sodium-acetate/",
-   "s": "「腹膜透析液等複方電解質製劑」→「靜脈輸液、靜脈營養輸液及眼用灌洗液等複方製劑」",
-   "d": "2026-11-25"
+   "t": "Zolpidem",
+   "u": "/drugs/zolpidem/",
+   "s": "「19 張有效單方，無已註銷」→「皆為單方」＋指向表",
+   "d": "2026-12-01"
   },
   {
-   "t": "Piroxicam",
-   "u": "/drugs/piroxicam/",
-   "s": "「所有已列許可證皆為單一成分製劑、狀態有效。」→「上表所列許可證皆為單一成分製劑，狀態見表中「狀態」欄。」",
-   "d": "2026-11-24"
+   "t": "Ziprasidone",
+   "u": "/drugs/ziprasidone/",
+   "s": "「12 張皆有效，列 5 張」→ 刪除",
+   "d": "2026-12-01"
   },
   {
-   "t": "Clopidogrel",
-   "u": "/drugs/clopidogrel/",
-   "s": "措辭調整（意思不變）",
-   "d": "2026-11-24"
+   "t": "Xylometazoline",
+   "u": "/drugs/xylometazoline/",
+   "s": "「已有 16 張許可證在市」→ 註冊情況指向快速總覽與許可證表",
+   "d": "2026-12-01"
   },
   {
-   "t": "Zinc Sulfate",
-   "u": "/drugs/zinc-sulfate/",
-   "s": "「目前在香港有多張單一成分許可證。」→「目前在香港有多張含本藥成分的許可證（皆為」",
-   "d": "2026-11-24"
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "「三張皆單一成分、有效」→「上表所列皆為單一成分」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Zinc Chloride",
-   "u": "/drugs/zinc-chloride/",
-   "s": "「在香港以單一成分許可證上市，」→「在香港以含本藥成分的複方許可證上市，」",
-   "d": "2026-11-24"
+   "t": "Vinorelbine",
+   "u": "/drugs/vinorelbine/",
+   "s": "「另有 HK-56212，共 6 張…皆有效」→「上表未列的另有 HK-56212；皆單一成分」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Vitamin A",
-   "u": "/drugs/vitamin-a/",
-   "s": "「（共 8 張，皆為有效單方）」→「（含本藥成分的許可證皆為複方，張數與狀態」",
-   "d": "2026-11-24"
+   "t": "Vincristine",
+   "u": "/drugs/vincristine/",
+   "s": "「三張…狀態均有效」→「上表所列皆為單一成分」",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "「三張皆為單一成分製劑，持有人為 ABBVIE LIMIT…」→「上表所列許可證皆為單一成分製劑，持有人為 ABBVIE …」",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vasopressin",
+   "u": "/drugs/vasopressin/",
+   "s": "「PFIZER CORPORATION HONG KONG…」→「PFIZER CORPORATION HONG KONG…」",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "「兩張皆單方、有效」→「上表所列皆為單方」",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vancomycin",
+   "u": "/drugs/vancomycin/",
+   "s": "「共 7 張單一成分，列前 5 張」→「皆為單一成分，列部分」＋指向表",
+   "d": "2026-12-01"
   },
   {
    "t": "Valproic Acid",
    "u": "/drugs/valproic-acid/",
-   "s": "「持有的單一成分製劑，」→「持有的複方製劑，」",
-   "d": "2026-11-24"
+   "s": "「三張許可證皆為 SANOFI…」→「上表所列許可證皆為 SANOFI…」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valine",
-   "u": "/drugs/valine/",
-   "s": "「以單一成分或胺基酸輸液成分的形式上市。」→「以胺基酸輸液等複方製劑的成分形式上市（含」",
-   "d": "2026-11-24"
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "「共 8 張單一成分，列 5 張」→「皆為單一成分，列部分」＋指向表",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "「以上為 16 張有效單一成分許可證中的 」→「以上為含本藥成分許可證（皆為複方，張數見」",
-   "d": "2026-11-24"
+   "t": "Upadacitinib",
+   "u": "/drugs/upadacitinib/",
+   "s": "「以上三張…狀態皆有效」→「上表所列均為單方」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Triamterene",
-   "u": "/drugs/triamterene/",
-   "s": "「，但資料中分類為單一成分；」→「，註冊名單成分欄亦列為複方；」",
-   "d": "2026-11-24"
+   "t": "Triptorelin",
+   "u": "/drugs/triptorelin/",
+   "s": "「5 張單一成分均有效」→「上表所列均為單一成分」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Thymol",
-   "u": "/drugs/thymol/",
-   "s": "「（共 15 張，皆為有效單方許可證）」→「（含本藥成分的許可證皆為複方，張數與狀態」",
-   "d": "2026-11-24"
+   "t": "Trifarotene",
+   "u": "/drugs/trifarotene/",
+   "s": "「屬單一成分製劑，許可證狀態為有效。…」→「屬單一成分製劑，許可證狀態見上表。…」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Rifampicin",
-   "u": "/drugs/rifampicin/",
-   "s": "「香港共有 15 張 Rifampicin」→「香港含本藥成分的許可證包括單一成分與複方」",
-   "d": "2026-11-24"
+   "t": "Trazodone",
+   "u": "/drugs/trazodone/",
+   "s": "「另有 6 張（共 11 張，皆有效、無註銷）」→「上表未列的另有…等品項」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Procaine Benzylpenicillin",
-   "u": "/drugs/procaine-benzylpenicillin/",
-   "s": "「此許可證為單一成分製劑，品名」→「此許可證為複方製劑，品名」",
-   "d": "2026-11-24"
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "「共 9 張有效，列 5 張」→ 刪除",
+   "d": "2026-12-01"
   },
   {
-   "t": "Povidone",
-   "u": "/drugs/povidone/",
-   "s": "「以上 5 張均為有效的單方許可證，」→「上表許可證包括單一成分與複方製劑，」",
-   "d": "2026-11-24"
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "「許可證狀態為有效（單一成分）。…」→「單一成分製劑（狀態見上表）。…」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Polysorbate 80",
-   "u": "/drugs/polysorbate-80/",
-   "s": "「此許可證為單一成分製劑，」→「此許可證為複方製劑，」",
-   "d": "2026-11-24"
+   "t": "Trametinib",
+   "u": "/drugs/trametinib/",
+   "s": "「兩張皆單方、有效」→「上表所列皆為單方」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Pibrentasvir",
-   "u": "/drugs/pibrentasvir/",
-   "s": "「此許可證為單一成分登記，」→「此許可證為複方登記，」",
-   "d": "2026-11-24"
+   "t": "Tolvaptan",
+   "u": "/drugs/tolvaptan/",
+   "s": "「7 張有效許可證中的 5 張」→「部分許可證」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Phenazopyridine",
-   "u": "/drugs/phenazopyridine/",
-   "s": "「在香港為單方製劑，已有 12 張有效許可」→「在香港含本藥成分的許可證包括單一成分與複」",
-   "d": "2026-11-24"
+   "t": "Tolperisone",
+   "u": "/drugs/tolperisone/",
+   "s": "「（單方、有效）。…」→「（單方，狀態見上表）。…」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Pentosan Polysulfate",
-   "u": "/drugs/pentosan-polysulfate/",
-   "s": "「此許可證為單方、有效狀態，」→「此許可證為複方、有效狀態，」",
-   "d": "2026-11-24"
+   "t": "Tiotropium",
+   "u": "/drugs/tiotropium/",
+   "s": "「目前 4 張皆有效」→ 刪除",
+   "d": "2026-12-01"
   },
   {
-   "t": "Lactic Acid",
-   "u": "/drugs/lactic-acid/",
-   "s": "「共 7 張，皆為有效的單一成分許可證。」→「含本藥成分的許可證皆為複方，張數與狀態見」",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Iron",
-   "u": "/drugs/iron/",
-   "s": "「本藥在香港共有 17 張有效的單一成分許」→「香港含本藥成分的許可證包括單一成分與複方」",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Human Immunoglobulin G",
-   "u": "/drugs/human-immunoglobulin-g/",
-   "s": "「三張許可證均為有效的單一成分許可證，」→「上表許可證包括單一成分與複方製劑（PEN」",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Hesperidin",
-   "u": "/drugs/hesperidin/",
-   "s": "「Hesperidin 在香港以單方製劑形」→「Hesperidin 在香港以複方製劑形」",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Guaiacol",
-   "u": "/drugs/guaiacol/",
-   "s": "「此許可證為單一成分產品，」→「此許可證為複方產品，」",
-   "d": "2026-11-24"
+   "t": "Theophylline",
+   "u": "/drugs/theophylline/",
+   "s": "「8 張有效單方，列 5 張」→ 刪除",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Ethyl Chloride",
-   "u": "/drugs/ethyl-chloride/",
-   "s": "description：「原適應症：許可證資料未載明」→「香港藥劑製品註冊：本站資料查無註冊」",
-   "d": "2026-11-25"
+   "t": "Zuclopenthixol",
+   "u": "/drugs/zuclopenthixol/",
+   "s": "「狀態：有效（單一成分）。…」→「單一成分製劑（狀態見上表）。…」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sodium Acetate",
-   "u": "/drugs/sodium-acetate/",
-   "s": "「腹膜透析液等複方電解質製劑」→「靜脈輸液、靜脈營養輸液及眼用灌洗液等複方製劑」",
-   "d": "2026-11-25"
+   "t": "Zolpidem",
+   "u": "/drugs/zolpidem/",
+   "s": "「19 張有效單方，無已註銷」→「皆為單方」＋指向表",
+   "d": "2026-12-01"
   },
   {
-   "t": "Zinc Sulfate",
-   "u": "/drugs/zinc-sulfate/",
-   "s": "「目前在香港有多張單一成分許可證。」→「目前在香港有多張含本藥成分的許可證（皆為」",
-   "d": "2026-11-24"
+   "t": "Ziprasidone",
+   "u": "/drugs/ziprasidone/",
+   "s": "「12 張皆有效，列 5 張」→ 刪除",
+   "d": "2026-12-01"
   },
   {
-   "t": "Zinc Chloride",
-   "u": "/drugs/zinc-chloride/",
-   "s": "「在香港以單一成分許可證上市，」→「在香港以含本藥成分的複方許可證上市，」",
-   "d": "2026-11-24"
+   "t": "Xylometazoline",
+   "u": "/drugs/xylometazoline/",
+   "s": "「已有 16 張許可證在市」→ 註冊情況指向快速總覽與許可證表",
+   "d": "2026-12-01"
   },
   {
-   "t": "Vitamin A",
-   "u": "/drugs/vitamin-a/",
-   "s": "「（共 8 張，皆為有效單方）」→「（含本藥成分的許可證皆為複方，張數與狀態」",
-   "d": "2026-11-24"
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "「三張皆單一成分、有效」→「上表所列皆為單一成分」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valproic Acid",
-   "u": "/drugs/valproic-acid/",
-   "s": "「持有的單一成分製劑，」→「持有的複方製劑，」",
-   "d": "2026-11-24"
+   "t": "Vinorelbine",
+   "u": "/drugs/vinorelbine/",
+   "s": "「另有 HK-56212，共 6 張…皆有效」→「上表未列的另有 HK-56212；皆單一成分」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valine",
-   "u": "/drugs/valine/",
-   "s": "「以單一成分或胺基酸輸液成分的形式上市。」→「以胺基酸輸液等複方製劑的成分形式上市（含」",
-   "d": "2026-11-24"
+   "t": "Vincristine",
+   "u": "/drugs/vincristine/",
+   "s": "「三張…狀態均有效」→「上表所列皆為單一成分」",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "「以上為 16 張有效單一成分許可證中的 」→「以上為含本藥成分許可證（皆為複方，張數見」",
-   "d": "2026-11-24"
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "「三張皆為單一成分製劑，持有人為 ABBVIE LIMIT…」→「上表所列許可證皆為單一成分製劑，持有人為 ABBVIE …」",
+   "d": "2026-12-01"
   }
  ],
  "files": {

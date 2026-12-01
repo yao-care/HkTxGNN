@@ -124,11 +124,11 @@ HIV 感染者常因蛋白酶抑制劑（PI）等抗反轉錄病毒療法出現�
 
 <!-- licenses:end -->
 
-另有 HK-52755、HK-49921、HK-67527 三張有效許可證，其中 HK-67527（PRAVAFEN）為與 fenofibrate 的複方、其餘為單一成分（張數見本頁快速總覽與「香港上市資訊」的許可證表）。
+上表未列的另有 HK-52755、HK-49921、HK-67527，其中 HK-67527（PRAVAFEN）為與 fenofibrate 的複方、其餘為單一成分（張數見本頁快速總覽與「香港上市資訊」的許可證表）。
 
 <!-- review:begin hk-lic-20261124b-pravastatin-1 -->
 
-> **查核更正（2026-11-24）**：原文為「另有 3 張有效許可證（HK-52755、HK-49921、HK-67527），均為單一成分製劑，共 8 張。」。已更正：依衞生署藥物辦公室註冊名單的成分欄，含本藥成分的許可證包括單一成分與複方製劑；原句的單一成分／複方說法或張數跟註冊名單不符（舊報告依證據包以「;;」切成分，每張都算成單方）。張數見本頁快速總覽與許可證表（2026-11-24 核對）。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+> **查核更正（2026-12-01）**：原文為「另有 3 張有效許可證（HK-52755、HK-49921、HK-67527），均為單一成分製劑，共 8 張。」。已更正：依衞生署藥物辦公室註冊名單的成分欄，含本藥成分的許可證包括單一成分與複方製劑；原句的單一成分／複方說法或張數跟註冊名單不符（舊報告依證據包以「;;」切成分，每張都算成單方）。張數見本頁快速總覽與許可證表（2026-11-24 核對）。 2026-12-01 更新：拿掉寫死的許可證張數與狀態字樣，最新情況見本頁快速總覽與許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261124b-pravastatin-1 -->
 
@@ -171,7 +171,7 @@ HIV 感染者常因蛋白酶抑制劑（PI）等抗反轉錄病毒療法出現�
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: pravastatin sodium prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be592e98-8a17-4c18-99b8-0f3a67000e2d) |
-| 2026-11-24 | 「另有 3 張有效許可證（HK-52755、HK-49921、HK-67527），」→「另有 HK-52755、HK-49921、HK-67527 」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-01 | 「另有 3 張有效許可證（HK-52755、HK-49921、HK-67527），」→「另有 HK-52755、HK-49921、HK-67527 」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

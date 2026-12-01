@@ -85,7 +85,13 @@ TxGNN 模型預測它可能對**惡性高血壓腎病變 (malignant hypertensive
 
 <!-- licenses:end -->
 
-依本報告彙整的資料，Candesartan Cilexetil 在香港的上市狀態為已上市，所有登記的許可證目前皆為有效，沒有已註銷者。詳細許可證清單請以香港衛生署的官方紀錄為準。
+Candesartan Cilexetil 在香港的上市狀態與各許可證狀態見本頁快速總覽與上表。詳細許可證清單請以香港衛生署的官方紀錄為準。
+
+<!-- review:begin hk-lic-20261201s-candesartan_cilexetil-1 -->
+
+> **查核更正（2026-12-01）**：原文為「依本報告彙整的資料，Candesartan Cilexetil 在香港的上市狀態為已上市，所有登記的許可證目前皆為有效，沒有已註銷者。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-candesartan_cilexetil-1 -->
 
 ## 安全性考量
 
@@ -111,11 +117,12 @@ TxGNN 模型預測它可能對**惡性高血壓腎病變 (malignant hypertensive
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Atacand (candesartan cilexetil) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94a59260-d2b6-464a-b5b9-bbc599e57e10) |
+| 2026-12-01 | 「已上市、皆有效、無註銷」→ 指向快速總覽與表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

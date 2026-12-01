@@ -38,8 +38,14 @@ predicted_indications: ["migraine disorder", "migraine with brainstem aura", "at
 
 ## 一句話總結
 
-Aminophylline（胺茶鹼）是一種注射用的甲基黃嘌呤類藥物，在香港已有 2 張有效許可證，但目前資料中未載明核准適應症。
+Aminophylline（胺茶鹼）是一種注射用的甲基黃嘌呤類藥物，香港的註冊張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表，但目前資料中未載明核准適應症。
 TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，目前**沒有臨床試驗**，僅有 **4 篇相關文獻**（1 篇 2023 年綜述、其餘為病例報告或間接資料），證據偏弱。
+
+<!-- review:begin hk-lic-20261201s-aminophylline-1 -->
+
+> **查核更正（2026-12-01）**：原文為「Aminophylline（胺茶鹼）是一種注射用的甲基黃嘌呤類藥物，在香港已有 2 張有效許可證，但目前資料中未載明核准適應症。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-aminophylline-1 -->
 
 ---
 
@@ -129,11 +135,12 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，目前*
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: aminophylline prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52bbc6cd-4baf-7859-e063-6394a90ac87d) |
+| 2026-12-01 | 「已有 2 張有效許可證」→ 指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

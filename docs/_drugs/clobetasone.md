@@ -38,9 +38,15 @@ predicted_indications: ["primary cutaneous T-cell lymphoma", "Sezary syndrome", 
 
 ## 一句話總結
 
-Clobetasone 是中效局部外用皮質類固醇（糖皮質素受體促效劑），在香港已有 4 張有效許可證。
+Clobetasone 是中效局部外用皮質類固醇（糖皮質素受體促效劑），香港的註冊張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表。
 TxGNN 模型預測它可能對**原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)** 有效，
 但目前**沒有任何臨床試驗或文獻**直接支持，僅屬模型預測（證據等級 L5）。
+
+<!-- review:begin hk-lic-20261201s-clobetasone-1 -->
+
+> **查核更正（2026-12-01）**：原文為「在香港已有 4 張有效許可證。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-clobetasone-1 -->
 
 ## 快速總覽
 
@@ -119,6 +125,19 @@ TxGNN 模型預測它可能對**原發性皮膚 T 細胞淋巴瘤 (primary cutan
 - 系統性檢索 clobetasone 或同類中效外用類固醇用於早期蕈樣肉芽腫的臨床資料
 - 評估與其他外用類固醇（如較高效價者）相比，使用 clobetasone 的合理性與必要性
 - 如決定推進，設計小規模探索性研究並規劃 HPA 軸抑制的安全監測
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-01 | 「已有 4 張有效許可證」→ 指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

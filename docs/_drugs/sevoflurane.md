@@ -89,7 +89,13 @@ ChEMBL（EMBL-EBI）收錄的 Sevoflurane 作用機轉（非官方翻譯）：�
 
 <!-- licenses:end -->
 
-三張許可證均為單一成分製劑且狀態有效。
+上表所列許可證均為單一成分製劑。
+
+<!-- review:begin hk-lic-20261201s-sevoflurane-1 -->
+
+> **查核更正（2026-12-01）**：原文為「三張許可證均為單一成分製劑且狀態有效。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
+
+<!-- review:end hk-lic-20261201s-sevoflurane-1 -->
 
 ## 安全性考量
 
@@ -145,6 +151,7 @@ ChEMBL（EMBL-EBI）收錄的 Sevoflurane 作用機轉（非官方翻譯）：�
 |------|------|------|------|
 | 2026-11-24 | 「已在香港取得 3 張有效許可證」→「已在香港取得有效許可證（張數見本頁快速總覽與「香港上市資訊」」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1200694 (sevoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200694) |
+| 2026-12-01 | 「三張均單一成分且有效」→「上表所列均為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 
