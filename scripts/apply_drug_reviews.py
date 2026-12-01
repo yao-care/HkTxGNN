@@ -60,9 +60,9 @@ DISCLAIMER_RE = C.DISCLAIMER_RE
 
 
 # 作用機轉紀錄（mechanism，2026-11-19）的查核紀錄表字樣
-MOA_ACTION = '「缺乏作用機轉資料」句改為附出處的仿單節錄'
-MOA_INTRO_ONLY = '以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。'
-MOA_INTRO_ADD = '「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）。'
+MOA_ACTION = '「缺乏作用機轉資料」句改為附出處的節錄'
+MOA_INTRO_ONLY = '以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。'
+MOA_INTRO_ADD = '「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。'
 ACTION_EN = dict(ACTION_EN, mechanism=MOA_ACTION)
 
 
@@ -195,6 +195,13 @@ def apply_record(text, rec, problems):
         return text[:m.start()] + block + text[m.start():]
     if act == "mechanism":
         j = find_outside(text, rec["claim"])
+        if j < 0 and find_outside(text, rec["replacement"]) < 0:
+            # 同 id 重發（2026-12-01）：頁面停在前版節錄時換成新版（前版在 history）
+            for h in reversed(rec.get("history") or []):
+                old = h.get("replacement")
+                k = find_outside(text, old) if old and old != rec["replacement"] else -1
+                if k >= 0:
+                    return text[:k] + rec["replacement"] + text[k + len(old):]
         if j >= 0:
             text = text[:j] + rec["replacement"] + text[j + len(rec["claim"]):]
         elif find_outside(text, rec["replacement"]) < 0:

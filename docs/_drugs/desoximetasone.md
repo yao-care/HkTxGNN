@@ -103,11 +103,11 @@ TxGNN 模型預測它可能對**圓形禿 (alopecia areata)** 有效，
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
-| 2026-11-20 | "目前缺乏詳細的作用機轉資料（MOA 欄位為資料缺口）。上述推論主要依據皮質類固醇類別的已知藥理：藉由糖皮質素受體 (NR3C1) 發揮抗發炎與免疫調節作用。" replaced with a sourced mechanism-of-action statement | 「缺乏作用機轉資料」句改為附出處的仿單節錄（2026-11-20 修訂，前版保留於紀錄） | [DailyMed: Topicort (desoximetasone) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e417856a-b760-4626-bc34-8e4bc62c026c) |
+| 2026-11-20 | "目前缺乏詳細的作用機轉資料（MOA 欄位為資料缺口）。上述推論主要依據皮質類固醇類別的已知藥理：藉由糖皮質素受體 (NR3C1) 發揮抗發炎與免疫調節作用。" replaced with a sourced mechanism-of-action statement | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [DailyMed: Topicort (desoximetasone) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e417856a-b760-4626-bc34-8e4bc62c026c) |
 
 <!-- review:end log -->
 
