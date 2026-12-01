@@ -7,8 +7,8 @@ evidence_level: L3
 indication_count: 8
 monitor_inn: "VINORELBINE"
 predicted_indications: ["Ewing sarcoma", "fibromatosis, gingival", "fibroma of lung", "lung germ cell tumor", "pulmonary sulcus neoplasm", "hamartoma of lung", "lung benign neoplasm", "pulmonary blastoma"]
-last_modified_at: 2026-11-24
-description: "Vinorelbine：預測新適應症為尤文氏肉瘤 (Ewing sarcoma)（證據等級 L3）。香港藥劑製品註冊：6 張（有效 6 張）"
+last_modified_at: 2026-12-02
+description: "Vinorelbine：預測新適應症為尤文氏肉瘤 (Ewing sarcoma)（證據等級 L3）。香港藥劑製品註冊：6 張（有效 5 張）"
 ---
 
 # Vinorelbine
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**尤文氏肉瘤 (Ewing sarcoma)** 有效，
 | 預測新適應症 | 尤文氏肉瘤 (Ewing sarcoma) |
 | TxGNN 預測分數 | 1.0000 |
 | 證據等級 | L3 |
-| 香港上市 | 上市中（有效許可證 6 張／共 6 張） |
-| 許可證數 | 6 張（有效 6 張） |
+| 香港上市 | 上市中（有效許可證 5 張／共 6 張） |
+| 許可證數 | 6 張（有效 5 張） |
 | 建議決策 | Proceed with Guardrails |
 
 ## 為什麼這個預測合理？
@@ -92,7 +92,7 @@ TxGNN 模型預測它可能對**尤文氏肉瘤 (Ewing sarcoma)** 有效，
 | HK-67132 | VINORELBINE ALVOGEN CAPSULES 20MG | 單一成分 | LOTUS PHARMACEUTICAL HK LIMITED | 有效 |
 | HK-60311 | VINORELBIN EBEWE CONC FOR SOLN FOR INF 10MG/ML | 單一成分 | SANDOZ HONG KONG LIMITED | 有效 |
 | HK-67133 | VINORELBINE ALVOGEN CAPSULES 30MG | 單一成分 | LOTUS PHARMACEUTICAL HK LIMITED | 有效 |
-| HK-60888 | VINORELBINE TARTRATE INJECTION 10MG/ML (QILU HAINAN) | 單一成分 | JINDUN PHARMA (H.K.) LIMITED | 有效 |
+| HK-60888 | VINORELBINE TARTRATE INJECTION 10MG/ML (QILU HAINAN) | 單一成分 | JINDUN PHARMA (H.K.) LIMITED | 已註銷 |
 | HK-56213 | NAVELBINE CAP 30MG | 單一成分 | PIERRE FABRE DERMO-COSMETIQUE HONG-KONG LIMITED | 有效 |
 
 上表列出其中 5 張（共 6 張）。

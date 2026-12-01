@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Anastrozole"
 predicted_indications: ["neuroblastoma", "vertebral anomalies and variable endocrine and T-cell dysfunction", "ganglioneuroblastoma (disease)", "retroperitoneal neoplasm", "monocytic leukemia"]
-last_modified_at: 2026-11-24
-description: "Anastrozole：預測新適應症為神經母細胞瘤 (neuroblastoma)（證據等級 L5）。香港藥劑製品註冊：12 張（有效 11 張）"
+last_modified_at: 2026-12-02
+description: "Anastrozole：預測新適應症為神經母細胞瘤 (neuroblastoma)（證據等級 L5）。香港藥劑製品註冊：13 張（有效 12 張）"
 ---
 
 # Anastrozole
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**神經母細胞瘤 (neuroblastoma)** 有效，
 | 預測新適應症 | 神經母細胞瘤 (neuroblastoma) |
 | TxGNN 預測分數 | 0.9953 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 11 張／共 12 張） |
-| 許可證數 | 12 張（有效 11 張） |
+| 香港上市 | 上市中（有效許可證 12 張／共 13 張） |
+| 許可證數 | 13 張（有效 12 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -80,7 +80,7 @@ TxGNN 模型預測它可能對**神經母細胞瘤 (neuroblastoma)** 有效，
 | HK-61332 | ANASTROZOLE STADA TAB 1MG | 單一成分 | STADA PHARMACEUTICALS (ASIA) LIMITED | 有效 |
 | HK-59104 | AREMED 1 TAB 1MG | 單一成分 | HEALTHCARE PHARMASCIENCE LIMITED | 有效 |
 
-上表列出其中 5 張（共 12 張）。
+上表列出其中 5 張（共 13 張）。
 
 <!-- licenses:end -->
 

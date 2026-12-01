@@ -5,10 +5,10 @@ parent: 中證據等級 (L3-L4)
 nav_order: 954
 evidence_level: L4
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-02
 monitor_inn: "ZINC OXIDE"
 predicted_indications: ["acne (disease)", "anorectal stricture", "anal polyp", "papillary conjunctivitis", "postinfectious vasculitis"]
-description: "Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據等級 L4）。香港藥劑製品註冊：74 張（有效 72 張）"
+description: "Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據等級 L4）。香港藥劑製品註冊：74 張（有效 71 張）"
 ---
 
 # Zinc Oxide
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**痤瘡 (Acne)** 有效，
 | 預測新適應症 | 痤瘡 (acne (disease)) |
 | TxGNN 預測分數 | 0.9986 |
 | 證據等級 | L4 |
-| 香港上市 | 上市中（有效許可證 72 張／共 74 張） |
-| 許可證數 | 74 張（有效 72 張） |
+| 香港上市 | 上市中（有效許可證 71 張／共 74 張） |
+| 許可證數 | 74 張（有效 71 張） |
 | 建議決策 | Hold（列為研究問題） |
 
 ## 為什麼這個預測合理？
@@ -92,7 +92,7 @@ TxGNN 模型預測它可能對**痤瘡 (Acne)** 有效，
 |------|------|------|------|------|
 | HK-19379 | MERIKA LOTION FOR BURNS | 單一成分 | MARCHING PHARMACEUTICAL LIMITED | 有效 |
 | HK-38473 | ZINOXID OINTMENT | 單一成分 | NEOCHEM PHARMACEUTICAL LABORATORIES LTD. | 有效 |
-| HK-48666 | DR SHEFFIELD'S DIAPER RASH OINTMENT 40% | 單一成分 | DRAGON LINK (INT'L) TRADING CO LTD | 有效 |
+| HK-48666 | DR SHEFFIELD'S DIAPER RASH OINTMENT 40% | 單一成分 | DRAGON LINK (INT'L) TRADING CO LTD | 已註銷 |
 | HK-47119 | ZINC CREAM | 單一成分 | EUROPHARM LAB CO LTD | 有效 |
 | HK-50724 | PROFESSOR SAMSON'S HEMORRHOID OINTMENT | 複方 | DRAGON LINK (INT'L) TRADING CO LTD | 有效 |
 

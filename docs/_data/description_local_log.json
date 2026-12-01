@@ -137,9 +137,9 @@
       "date": "2026-11-19"
     },
     "anastrozole": {
-      "tail": "香港藥劑製品註冊：12 張（有效 11 張）",
+      "tail": "香港藥劑製品註冊：13 張（有效 12 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
-      "date": "2026-11-19"
+      "date": "2026-12-01"
     },
     "antazoline": {
       "tail": "香港藥劑製品註冊：2 張（有效 2 張）",
@@ -897,9 +897,9 @@
       "date": "2026-11-19"
     },
     "entecavir": {
-      "tail": "香港藥劑製品註冊：26 張（有效 22 張）",
+      "tail": "香港藥劑製品註冊：27 張（有效 23 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
-      "date": "2026-11-19"
+      "date": "2026-12-01"
     },
     "enzalutamide": {
       "tail": "香港藥劑製品註冊：4 張（有效 4 張）",
@@ -970,6 +970,11 @@
       "tail": "香港藥劑製品註冊：18 張（有效 18 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
       "date": "2026-11-19"
+    },
+    "ethyl_chloride": {
+      "tail": "香港藥劑製品註冊：本站資料查無註冊",
+      "original": "原適應症：許可證資料未載明",
+      "date": "2026-11-25"
     },
     "etodolac": {
       "tail": "香港藥劑製品註冊：2 張（有效 2 張）",
@@ -1282,9 +1287,9 @@
       "date": "2026-11-19"
     },
     "itraconazole": {
-      "tail": "香港藥劑製品註冊：19 張（有效 18 張）",
+      "tail": "香港藥劑製品註冊：20 張（有效 19 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
-      "date": "2026-11-19"
+      "date": "2026-12-01"
     },
     "ketoconazole": {
       "tail": "香港藥劑製品註冊：52 張（有效 52 張）",
@@ -1407,9 +1412,9 @@
       "date": "2026-11-19"
     },
     "losartan": {
-      "tail": "香港藥劑製品註冊：53 張（有效 53 張）",
+      "tail": "香港藥劑製品註冊：53 張（有效 52 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
-      "date": "2026-11-19"
+      "date": "2026-12-01"
     },
     "lurasidone": {
       "tail": "香港藥劑製品註冊：3 張（有效 3 張）",
@@ -1702,9 +1707,9 @@
       "date": "2026-11-19"
     },
     "paclitaxel": {
-      "tail": "香港藥劑製品註冊：20 張（有效 19 張）",
+      "tail": "香港藥劑製品註冊：22 張（有效 21 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
-      "date": "2026-11-23"
+      "date": "2026-12-01"
     },
     "palbociclib": {
       "tail": "香港藥劑製品註冊：6 張（有效 3 張）",
@@ -2152,9 +2157,9 @@
       "date": "2026-11-19"
     },
     "trastuzumab": {
-      "tail": "香港藥劑製品註冊：13 張（有效 11 張）",
+      "tail": "香港藥劑製品註冊：15 張（有效 13 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
-      "date": "2026-11-19"
+      "date": "2026-12-01"
     },
     "trazodone": {
       "tail": "香港藥劑製品註冊：11 張（有效 11 張）",
@@ -2237,9 +2242,9 @@
       "date": "2026-11-19"
     },
     "vinorelbine": {
-      "tail": "香港藥劑製品註冊：6 張（有效 6 張）",
+      "tail": "香港藥劑製品註冊：6 張（有效 5 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
-      "date": "2026-11-19"
+      "date": "2026-12-01"
     },
     "vitamin_a": {
       "tail": "香港藥劑製品註冊：8 張（有效 8 張）",
@@ -2272,9 +2277,9 @@
       "date": "2026-11-19"
     },
     "zinc_oxide": {
-      "tail": "香港藥劑製品註冊：74 張（有效 72 張）",
+      "tail": "香港藥劑製品註冊：74 張（有效 71 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
-      "date": "2026-11-19"
+      "date": "2026-12-01"
     },
     "zinc_sulfate": {
       "tail": "香港藥劑製品註冊：7 張（有效 7 張）",
@@ -2295,11 +2300,6 @@
       "tail": "香港藥劑製品註冊：19 張（有效 19 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
       "date": "2026-11-19"
-    },
-    "ethyl_chloride": {
-      "tail": "香港藥劑製品註冊：本站資料查無註冊",
-      "original": "原適應症：許可證資料未載明",
-      "date": "2026-11-25"
     }
   },
   "entries": [
@@ -5543,6 +5543,62 @@
       "from": "\"Ethyl Chloride：預測新適應症為未成熟白內障 (immature cataract)（證據等級 L5）。原適應症：許可證資料未載明\"",
       "to": "\"Ethyl Chloride：預測新適應症為未成熟白內障 (immature cataract)（證據等級 L5）。香港藥劑製品註冊：本站資料查無註冊\"",
       "tool": "scripts/apply_drug_reviews.py（查核紀錄 hk-lic-20261125b-ethyl_chloride-2）"
+    },
+    {
+      "page": "docs/_drugs/anastrozole.md",
+      "date": "2026-12-01",
+      "from": "\"Anastrozole：預測新適應症為神經母細胞瘤 (neuroblastoma)（證據等級 L5）。香港藥劑製品註冊：12 張（有效 11 張）\"",
+      "to": "\"Anastrozole：預測新適應症為神經母細胞瘤 (neuroblastoma)（證據等級 L5）。香港藥劑製品註冊：13 張（有效 12 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/entecavir.md",
+      "date": "2026-12-01",
+      "from": "\"Entecavir：預測新適應症為慢性 C 型肝炎 (chronic hepatitis C virus infection)（證據等級 L4）。香港藥劑製品註冊：26 張（有效 22 張）\"",
+      "to": "\"Entecavir：預測新適應症為慢性 C 型肝炎 (chronic hepatitis C virus infection)（證據等級 L4）。香港藥劑製品註冊：27 張（有效 23 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/itraconazole.md",
+      "date": "2026-12-01",
+      "from": "\"Itraconazole：預測新適應症為肺囊蟲病 (pneumocystosis)（證據等級 L5）。香港藥劑製品註冊：19 張（有效 18 張）\"",
+      "to": "\"Itraconazole：預測新適應症為肺囊蟲病 (pneumocystosis)（證據等級 L5）。香港藥劑製品註冊：20 張（有效 19 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/losartan.md",
+      "date": "2026-12-01",
+      "from": "\"Losartan：預測新適應症為惡性高血壓腎病變 (malignant hypertensive renal disease)（證據等級 L4）。香港藥劑製品註冊：53 張（有效 53 張）\"",
+      "to": "\"Losartan：預測新適應症為惡性高血壓腎病變 (malignant hypertensive renal disease)（證據等級 L4）。香港藥劑製品註冊：53 張（有效 52 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/paclitaxel.md",
+      "date": "2026-12-01",
+      "from": "\"Paclitaxel：預測新適應症為副腦膜胚胎型橫紋肌肉瘤 (parameningeal embryonal rhabdomyosarcoma)（證據等級 L5）。香港藥劑製品註冊：20 張（有效 19 張）\"",
+      "to": "\"Paclitaxel：預測新適應症為副腦膜胚胎型橫紋肌肉瘤 (parameningeal embryonal rhabdomyosarcoma)（證據等級 L5）。香港藥劑製品註冊：22 張（有效 21 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/trastuzumab.md",
+      "date": "2026-12-01",
+      "from": "\"Trastuzumab：預測新適應症為惡性皮膚顆粒細胞瘤 (malignant cutaneous granular cell skin tumor)（證據等級 L5）。香港藥劑製品註冊：13 張（有效 11 張）\"",
+      "to": "\"Trastuzumab：預測新適應症為惡性皮膚顆粒細胞瘤 (malignant cutaneous granular cell skin tumor)（證據等級 L5）。香港藥劑製品註冊：15 張（有效 13 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vinorelbine.md",
+      "date": "2026-12-01",
+      "from": "\"Vinorelbine：預測新適應症為尤文氏肉瘤 (Ewing sarcoma)（證據等級 L3）。香港藥劑製品註冊：6 張（有效 6 張）\"",
+      "to": "\"Vinorelbine：預測新適應症為尤文氏肉瘤 (Ewing sarcoma)（證據等級 L3）。香港藥劑製品註冊：6 張（有效 5 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/zinc_oxide.md",
+      "date": "2026-12-01",
+      "from": "\"Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據等級 L4）。香港藥劑製品註冊：74 張（有效 72 張）\"",
+      "to": "\"Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據等級 L4）。香港藥劑製品註冊：74 張（有效 71 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
 }
