@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 10
 monitor_inn: "SOLRIAMFETOL"
 predicted_indications: ["attention deficit-hyperactivity disorder", "faciodigitogenital syndrome", "insomnia (disease)", "attention deficit hyperactivity disorder, inattentive type", "chondromyxoid fibroma", "specific developmental disorder", "variably protease-sensitive prionopathy", "multiple system atrophy", "postural orthostatic tachycardia syndrome", "disorder of peroxisomal alpha-, beta- and omega-oxidation"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Solriamfetol：預測新適應症為注意力不足過動症 (ADHD)（證據等級 L2）。原適應症：香港許可證資料未載明核准適應症"
 ---
 
@@ -52,7 +52,7 @@ TxGNN 模型預測它可能對**注意力不足過動症 (ADHD)** 有效，
 | 證據等級 | L2 |
 | 香港上市 | 上市中（有效許可證 2 張／共 2 張） |
 | 許可證數 | 2 張（有效 2 張） |
-| 核准張數 | 2 張（單一成分許可證） |
+| 核准張數 | 2 張（有效 2 張） |
 | 建議決策 | Proceed with Guardrails |
 
 **證據等級說明：** 已有 1 個已完成的成人 Phase 3 隨機對照試驗（NCT05972044）和 1 個已完成的 Phase 2/3 先導試驗（NCT04839562），直接研究 ADHD。但 Phase 3 試驗結果在本次彙整資料中尚未呈現，且只有 1 個已完成的 Phase 3，未達 L1 所需的 2 個，因此判定為 L2。
