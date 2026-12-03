@@ -1,0 +1,63 @@
+---
+layout: default
+title: "冠心病 相關新聞"
+parent: 健康新聞
+nav_exclude: true
+description: "冠心病 的相關健康新聞報導。3 則新聞、2 個相關藥物。"
+permalink: /news/heart-disease/
+last_modified_at: 2026-12-03
+---
+
+# 冠心病 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="冠心病 有什麼相關新聞？">
+<strong>冠心病</strong> 目前有 <strong>3 則</strong>相關新聞報導，2 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「冠心病」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
+<ul>
+<li><a href="{{ '/drugs/enrofloxacin/' | relative_url }}">Enrofloxacin</a></li>
+<li><a href="{{ '/drugs/propafenone/' | relative_url }}">Propafenone</a></li>
+</ul>
+</div>
+
+## 相關新聞（3 則）
+
+### [冠心病屬引致心因性猝死主因 哪些人士較高危？｜最強生命線‧延伸閱讀](https://news.google.com/rss/articles/CBMiowNBVV95cUxQVHVhaURTTGlOTkoxems0cS0tSlJPbEM2MjhxcU0wSjZPSEliNDh0dWhrVXJmUGl6N1pwaTVMZzBXUUwtY20xNW5pcGxOUVkxamhzM05fRGdtYWRfMkU0bUZmclFobEpnaTJMMlVvYngwWmtOUUpmOGpaRXhodHgzM25yQWtqMDlndFZhQmJBVUI1NEdONE9rdzI2VE5nbWxzd0VrZ21XX0NURkpwS2NJTWtCUU5jZVdua3kwYXVObjB6TmkwSjJxbXhjbTVhT0Ita240ckR4ZU1DSWhDZ0MyRlA3d3JOel9SLTVqYVVJNHFRX01QSmxxMnBGd0ZOV2poVlowaXlKYmM1WVQ0QjlDelg5NDR1SEZQVmRma2N1VWhYc2w3ZHUtOHo2bC1idUNNdXVoRVhlazlmWTVwdXFsM2k0TFp4SlRQNERtU2ZabU9LZ3MxaHRJcnFQaUtqcFA1YUpmU1FLOEdLdEIydXFyaGFYTl94RVB0V0FRVmV0OVZITTJRbDIxcGMzY2R6MU1xUVZhVDJrenZoN3djdVMyc2xJVQ?oc=5)
+
+2026-12-03
+
+來源: [TVB](https://news.google.com/rss/articles/CBMiowNBVV95cUxQVHVhaURTTGlOTkoxems0cS0tSlJPbEM2MjhxcU0wSjZPSEliNDh0dWhrVXJmUGl6N1pwaTVMZzBXUUwtY20xNW5pcGxOUVkxamhzM05fRGdtYWRfMkU0bUZmclFobEpnaTJMMlVvYngwWmtOUUpmOGpaRXhodHgzM25yQWtqMDlndFZhQmJBVUI1NEdONE9rdzI2VE5nbWxzd0VrZ21XX0NURkpwS2NJTWtCUU5jZVdua3kwYXVObjB6TmkwSjJxbXhjbTVhT0Ita240ckR4ZU1DSWhDZ0MyRlA3d3JOel9SLTVqYVVJNHFRX01QSmxxMnBGd0ZOV2poVlowaXlKYmM1WVQ0QjlDelg5NDR1SEZQVmRma2N1VWhYc2w3ZHUtOHo2bC1idUNNdXVoRVhlazlmWTVwdXFsM2k0TFp4SlRQNERtU2ZabU9LZ3MxaHRJcnFQaUtqcFA1YUpmU1FLOEdLdEIydXFyaGFYTl94RVB0V0FRVmV0OVZITTJRbDIxcGMzY2R6MU1xUVZhVDJrenZoN3djdVMyc2xJVQ?oc=5)
+
+---
+
+### [冠心病患者心臟一度停頓 植入除顫器降突發風險｜最強生命線‧延伸閱讀](https://news.google.com/rss/articles/CBMirwNBVV95cUxOTGxRLVRxWW1ZUFphNXByeHA3eUVBSk8xUF9DSGREaEdLR2tLX01uV1hMczVJUk40cTRPOWptclNLNEhYNDJ0R2ZqcmlqbVBJakdISWprZVZyWFNBaVFsT1NIZVcyNWw3b21zUmFFRURndkVvbWpHc0R6RVNLWVNhelY2czNpMTRTU0k3YkJHbHZHeDVlS05aZEZJYmdZYXJaajBIX2JLY0wwOU5OYVZsc0Q3SnppSXhtRzdjWEJ4aFdGR2E5ektVcU1OMTc3WEhXZ2ZIeTdRclNFOUY3dEhlSDMwUmZ3NTVuc0Nhdks4aFcxTkpFNW9MQlF5dlFZMjhxaFhkMlJrOGpheWtaVHdxdzM0YTU5VUhXNnh4c2ZTVldsVEszRjA3ajNwTndNbU9UT04yWC1aUEhBcThsOV8zM2c1cmJMS2RCVVI2OTdmSnQ1VVNPcGxhQkNDMENidHdCYmQ3ekNXX29mMHo4Qm9SOXpseTctTldLM2MyT3U4enk5R1RfSmtTVDd1eXJaYnhXczdaZUN5M0l3OTVyX0JETzMtRXNhdWhlWnJ2TkJDcw?oc=5)
+
+2026-12-02
+
+來源: [TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxOTGxRLVRxWW1ZUFphNXByeHA3eUVBSk8xUF9DSGREaEdLR2tLX01uV1hMczVJUk40cTRPOWptclNLNEhYNDJ0R2ZqcmlqbVBJakdISWprZVZyWFNBaVFsT1NIZVcyNWw3b21zUmFFRURndkVvbWpHc0R6RVNLWVNhelY2czNpMTRTU0k3YkJHbHZHeDVlS05aZEZJYmdZYXJaajBIX2JLY0wwOU5OYVZsc0Q3SnppSXhtRzdjWEJ4aFdGR2E5ektVcU1OMTc3WEhXZ2ZIeTdRclNFOUY3dEhlSDMwUmZ3NTVuc0Nhdks4aFcxTkpFNW9MQlF5dlFZMjhxaFhkMlJrOGpheWtaVHdxdzM0YTU5VUhXNnh4c2ZTVldsVEszRjA3ajNwTndNbU9UT04yWC1aUEhBcThsOV8zM2c1cmJMS2RCVVI2OTdmSnQ1VVNPcGxhQkNDMENidHdCYmQ3ekNXX29mMHo4Qm9SOXpseTctTldLM2MyT3U4enk5R1RfSmtTVDd1eXJaYnhXczdaZUN5M0l3OTVyX0JETzMtRXNhdWhlWnJ2TkJDcw?oc=5)
+
+---
+
+### [【心血管疾病】醫卓所推臨牀指引：慢性冠心病先用藥改生活習慣 忌直接「通波仔」](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
+
+2026-12-01
+
+來源: [明報健康網](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>

@@ -1,0 +1,56 @@
+---
+layout: default
+title: "鼻竇炎 (sinusitis) 相關新聞"
+parent: 健康新聞
+nav_exclude: true
+description: "鼻竇炎 (sinusitis) 的相關健康新聞報導。1 則新聞、4 個相關藥物。"
+permalink: /news/sinusitis/
+last_modified_at: 2026-12-03
+---
+
+# 鼻竇炎 (sinusitis) 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="鼻竇炎 (sinusitis) 有什麼相關新聞？">
+<strong>鼻竇炎 (sinusitis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，4 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「鼻竇炎」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
+<ul>
+<li><a href="{{ '/drugs/cilastatin/' | relative_url }}">Cilastatin</a></li>
+<li><a href="{{ '/drugs/colistin/' | relative_url }}">Colistin</a></li>
+<li><a href="{{ '/drugs/imipenem/' | relative_url }}">Imipenem</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>原適應症提及此疾病的藥物</strong>
+<p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
+<ul>
+<li><a href="{{ '/drugs/levofloxacin/' | relative_url }}">Levofloxacin</a></li>
+</ul>
+</div>
+
+## 相關新聞（1 則）
+
+### [「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
+
+2026-12-03
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>

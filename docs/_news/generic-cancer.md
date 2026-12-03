@@ -1,0 +1,151 @@
+---
+layout: default
+title: "癌症 相關新聞"
+parent: 健康新聞
+nav_exclude: true
+description: "癌症 的相關健康新聞報導。11 則新聞、27 個相關藥物。"
+permalink: /news/generic-cancer/
+last_modified_at: 2026-12-03
+---
+
+# 癌症 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="癌症 有什麼相關新聞？">
+<strong>癌症</strong> 目前有 <strong>11 則</strong>相關新聞報導，27 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「癌症」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
+<ul>
+<li><a href="{{ '/drugs/bendamustine/' | relative_url }}">Bendamustine</a></li>
+<li><a href="{{ '/drugs/clobetasol/' | relative_url }}">Clobetasol</a></li>
+<li><a href="{{ '/drugs/clofarabine/' | relative_url }}">Clofarabine</a></li>
+<li><a href="{{ '/drugs/crizotinib/' | relative_url }}">Crizotinib</a></li>
+<li><a href="{{ '/drugs/cytarabine/' | relative_url }}">Cytarabine</a></li>
+<li><a href="{{ '/drugs/dasatinib/' | relative_url }}">Dasatinib</a></li>
+<li><a href="{{ '/drugs/daunorubicin/' | relative_url }}">Daunorubicin</a></li>
+<li><a href="{{ '/drugs/docetaxel/' | relative_url }}">Docetaxel</a></li>
+<li><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Doxorubicin</a></li>
+<li><a href="{{ '/drugs/everolimus/' | relative_url }}">Everolimus</a></li>
+<li><a href="{{ '/drugs/fludarabine/' | relative_url }}">Fludarabine</a></li>
+<li><a href="{{ '/drugs/lamotrigine/' | relative_url }}">Lamotrigine</a></li>
+<li><a href="{{ '/drugs/lenalidomide/' | relative_url }}">Lenalidomide</a></li>
+<li><a href="{{ '/drugs/lenvatinib/' | relative_url }}">Lenvatinib</a></li>
+<li><a href="{{ '/drugs/maraviroc/' | relative_url }}">Maraviroc</a></li>
+<li><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">Mercaptopurine</a></li>
+<li><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Ofatumumab</a></li>
+<li><a href="{{ '/drugs/oxaliplatin/' | relative_url }}">Oxaliplatin</a></li>
+<li><a href="{{ '/drugs/pazopanib/' | relative_url }}">Pazopanib</a></li>
+<li><a href="{{ '/drugs/procarbazine/' | relative_url }}">Procarbazine</a></li>
+<li><a href="{{ '/drugs/regorafenib/' | relative_url }}">Regorafenib</a></li>
+<li><a href="{{ '/drugs/ribociclib/' | relative_url }}">Ribociclib</a></li>
+<li><a href="{{ '/drugs/sunitinib/' | relative_url }}">Sunitinib</a></li>
+<li><a href="{{ '/drugs/vandetanib/' | relative_url }}">Vandetanib</a></li>
+<li><a href="{{ '/drugs/vinblastine/' | relative_url }}">Vinblastine</a></li>
+<li><a href="{{ '/drugs/vinorelbine/' | relative_url }}">Vinorelbine</a></li>
+</ul>
+</div>
+
+## 相關新聞（11 則）
+
+### [74歲翁肛門癢痛多年！以為只是瘻管發炎 切片竟驗出癌症](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6bnh6Rks5aWhoR25rZDBOWUdvTUpQdmFVQ3FKM3A0VXh1RzhSTW9sZy1RRWVwR2FRTS1WNDJZQm5vQmhUYUdwNURaaV9oamRtU0dOMWZB?oc=5)
+
+2026-12-02
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6bnh6Rks5aWhoR25rZDBOWUdvTUpQdmFVQ3FKM3A0VXh1RzhSTW9sZy1RRWVwR2FRTS1WNDJZQm5vQmhUYUdwNURaaV9oamRtU0dOMWZB?oc=5)
+
+---
+
+### [「乳房腫瘤穿刺良性」就安了？她拖6個月沒追蹤竟確診乳癌！醫破解「會痛才是癌」迷思：5警訊快就醫| 幸福熟齡X 今周刊 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE93c0RTT1JZSWM1ZU5yQWpvWWVoV0htX3g1Y3VwalNoSFZaSUpPZkREaEUybjgzd2dFVFZhTV93cHJFRGNSMC13b0Y0ZXRuVnFtX1REa01R?oc=5)
+
+2026-12-02
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE93c0RTT1JZSWM1ZU5yQWpvWWVoV0htX3g1Y3VwalNoSFZaSUpPZkREaEUybjgzd2dFVFZhTV93cHJFRGNSMC13b0Y0ZXRuVnFtX1REa01R?oc=5)
+
+---
+
+### [長者免費睇中醫｜深水埗善堂免診金包藥主治中風/癌症/腦退化即睇資格＋12月應診時間表- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMi0ARBVV95cUxNSFRPX3oxaHRqLThheDVZdXlDeWVyV25Mem9oelZCUkhjN1kydC1hcjJaQnp0ZW12bm5HaDIyNWJfZG5OcEtsekZCRmctaWF5c0haSFB2RjZKWHJxM2VacVRuNWU2aE1sQ1FXbndGNGYzM1FhUGFsN1NTaW9Oc1hJNHk5M0luSl9NSExQRGFuOHpXRWlURm9FSEJ5MkRhSkJ5a3pXU01SVldjUk1ub2xsMUVBRVlKT0w3NFZJUktEWWxxVWNaRVEwWjhtYllMX2dVVlZXc1pHcnlQbEVqQ3pKenp2UTNBWTl3NXUwRWViVFlFd1poNG1hNUNmNzlkX19Gc0wzb2xyd1Rsb3YxYnJXVlJreDhsdU85SmRxUU1CTEVzdDZDVUl2QllVMjFNQ2ptTHlVZm93YzVmbTVuaTRQZXlDS1hhUzZ5eTJHT1VFZHI1SDJFUzFRYmFIOUFta1lyVWdyY3NMMXJLOUVLb1BLdFpNRTlLVjY2UXROUVQtaEw4QXVZT3VMbF9NRVlpN2V6dE0yRUtrTFNMeENSWU1HV3lWZE40U1FzbG9sLWVUQW00QzNQbDV1SXpsanVYdnN4NWJVTEdWbGcybGN1UTcxNzB5eTZjZ0txWjBEY1JuZkZoLU1XT1lPSXZxOHY3U05MYkNvdVM5RzdNR19mNGlCOTNGNlJrRFJjTlRFVFo5cXI3NDVhcjRZQmk0VW9Mdzlqazh1MmRkRGliR0xpWXMzVjdBMGZDVGU2RjZidGwzRWNWbi12Y0haTV9LUHRzSnk4?oc=5)
+
+2026-12-02
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMi0ARBVV95cUxNSFRPX3oxaHRqLThheDVZdXlDeWVyV25Mem9oelZCUkhjN1kydC1hcjJaQnp0ZW12bm5HaDIyNWJfZG5OcEtsekZCRmctaWF5c0haSFB2RjZKWHJxM2VacVRuNWU2aE1sQ1FXbndGNGYzM1FhUGFsN1NTaW9Oc1hJNHk5M0luSl9NSExQRGFuOHpXRWlURm9FSEJ5MkRhSkJ5a3pXU01SVldjUk1ub2xsMUVBRVlKT0w3NFZJUktEWWxxVWNaRVEwWjhtYllMX2dVVlZXc1pHcnlQbEVqQ3pKenp2UTNBWTl3NXUwRWViVFlFd1poNG1hNUNmNzlkX19Gc0wzb2xyd1Rsb3YxYnJXVlJreDhsdU85SmRxUU1CTEVzdDZDVUl2QllVMjFNQ2ptTHlVZm93YzVmbTVuaTRQZXlDS1hhUzZ5eTJHT1VFZHI1SDJFUzFRYmFIOUFta1lyVWdyY3NMMXJLOUVLb1BLdFpNRTlLVjY2UXROUVQtaEw4QXVZT3VMbF9NRVlpN2V6dE0yRUtrTFNMeENSWU1HV3lWZE40U1FzbG9sLWVUQW00QzNQbDV1SXpsanVYdnN4NWJVTEdWbGcybGN1UTcxNzB5eTZjZ0txWjBEY1JuZkZoLU1XT1lPSXZxOHY3U05MYkNvdVM5RzdNR19mNGlCOTNGNlJrRFJjTlRFVFo5cXI3NDVhcjRZQmk0VW9Mdzlqazh1MmRkRGliR0xpWXMzVjdBMGZDVGU2RjZidGwzRWNWbi12Y0haTV9LUHRzSnk4?oc=5)
+
+---
+
+### [良性腫瘤不管？醫曝乳癌3警訊](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3azlyOTJBTnFEZ3FhSTRya0E1NzdlZVkzWHlwNjBhRkpHMXJUR1pPOFloRDVrd0wyTjNjM2dRVHE4dVp2Q3dFamxDV3lHV1lzM2ZDVA?oc=5)
+
+2026-12-01
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3azlyOTJBTnFEZ3FhSTRya0E1NzdlZVkzWHlwNjBhRkpHMXJUR1pPOFloRDVrd0wyTjNjM2dRVHE4dVp2Q3dFamxDV3lHV1lzM2ZDVA?oc=5)
+
+---
+
+### [中醫醫院即日起增腫瘤協同治療、柏金遜病和小兒發育遲緩等五專病 - Now 新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oRFFfeUp0NWE0WG1YYUQ3cWdUQmFWamtxeFlyWkstdFZmbU1WVEJyRTRRZjRFcnF6dmR0S3VXSEJnNlZUWVpFWWJNcmh5UW52SVJQNXF3eTIyczc4dWgzdmdR?oc=5)
+
+2026-12-01
+
+來源: [Now 新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oRFFfeUp0NWE0WG1YYUQ3cWdUQmFWamtxeFlyWkstdFZmbU1WVEJyRTRRZjRFcnF6dmR0S3VXSEJnNlZUWVpFWWJNcmh5UW52SVJQNXF3eTIyczc4dWgzdmdR?oc=5)
+
+---
+
+### [香港中醫醫院新增5項專病服務 涵蓋腫瘤、柏金遜病及小兒發育遲緩](https://news.google.com/rss/articles/CBMiX0FVX3lxTE84THBCcVBta3ZicFgyTklLS2w2WWZYald4YTlYWURqVVFFbHc2RG92blVDZmNoeVM5WTM1bTJvY3hQeTIzbGU0eXJFUHlsSnhlbjY2MHh3cmdUcHNvejNz?oc=5)
+
+2026-12-01
+
+來源: [大紀元時報香港](https://news.google.com/rss/articles/CBMiX0FVX3lxTE84THBCcVBta3ZicFgyTklLS2w2WWZYald4YTlYWURqVVFFbHc2RG92blVDZmNoeVM5WTM1bTJvY3hQeTIzbGU0eXJFUHlsSnhlbjY2MHh3cmdUcHNvejNz?oc=5)
+
+---
+
+### [重磅|合源生物源瑞達®兒童復發或難治性B細胞急性淋巴細胞白血病適應症獲批，實現三大血液腫瘤適應症全覆蓋](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNdERpbWZZSk16WnB4R1BDMUxEWjNDZkpwdTA5VnBXc0tvTDM5WDZVTFpyRlo5QUxSVGduMXplMkktRDJoejFIOC1VandDTnlULWJRVWtKZjV6T2xnYU5IMFIta1liZDNndnlBcFJBMmxmbUNYTEdINVRlQ2huTVdLMWlFcUQ2UFRJdkxNYVZCYmNfbGNPYms5MW9vdlRNTklBOW5IekVraUlWSWZ2WVFWeXBwZXBtX3hIYlAzSGlXb19sdFc3SGUydG5hM0RQZjc5R1lfY2xoQTZoQkh2RXhqVFZLVVZZVmZhS1A2SEVOcUh0ekdiVTlNMndZbWdpQlBscFNMYU0yUmxJSGZvcWhRR3dqNmg1dlhsS1hlVGZZLThoeUgyVkJENFJROTQ4TExMc1VKcm80ZVhtLWRIR2hrVkJrb2hUWVJPb21iUTRTU1M4eEl1OVNkM1hNVWxfN3Q0V0cw?oc=5)
+
+2026-12-01
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNdERpbWZZSk16WnB4R1BDMUxEWjNDZkpwdTA5VnBXc0tvTDM5WDZVTFpyRlo5QUxSVGduMXplMkktRDJoejFIOC1VandDTnlULWJRVWtKZjV6T2xnYU5IMFIta1liZDNndnlBcFJBMmxmbUNYTEdINVRlQ2huTVdLMWlFcUQ2UFRJdkxNYVZCYmNfbGNPYms5MW9vdlRNTklBOW5IekVraUlWSWZ2WVFWeXBwZXBtX3hIYlAzSGlXb19sdFc3SGUydG5hM0RQZjc5R1lfY2xoQTZoQkh2RXhqVFZLVVZZVmZhS1A2SEVOcUh0ekdiVTlNMndZbWdpQlBscFNMYU0yUmxJSGZvcWhRR3dqNmg1dlhsS1hlVGZZLThoeUgyVkJENFJROTQ4TExMc1VKcm80ZVhtLWRIR2hrVkJrb2hUWVJPb21iUTRTU1M4eEl1OVNkM1hNVWxfN3Q0V0cw?oc=5)
+
+---
+
+### [中醫醫院再推專病項目包括腫瘤協同治療 對象為完成西醫治療患者](https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMFlSVmJMaFg2YU9vWThWcnNGWUxEcHh5U2xpQ3NyVXJsVmlnQU5MbF9hNS04RVVXTUJjOVdzelhqbTV2YndhTFdlS0xqWmpMYVpMMkJhY2phVVFVZEdiRjcyZ0hjalVZNmJCOHBYdw?oc=5)
+
+2026-12-01
+
+來源: [香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMFlSVmJMaFg2YU9vWThWcnNGWUxEcHh5U2xpQ3NyVXJsVmlnQU5MbF9hNS04RVVXTUJjOVdzelhqbTV2YndhTFdlS0xqWmpMYVpMMkJhY2phVVFVZEdiRjcyZ0hjalVZNmJCOHBYdw?oc=5)
+
+---
+
+### [討論牆 | 週一好累小心！恐罹惡性腫瘤 醫警告「這種累」快就醫 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE53TlZvRkxTVFVHSEhoV1hQSV9seXlsdWZJYV9CNHN3WW54eUctR0tCcUprUTFtaVVQQ2dGRGJ2aHFSQWNSdVdNNnlMbEZ3RFdnLW9uZE9jdDdxV1NNcWV3Vk1vS0ZHMVBTdDcwQll6ZU9XX3BvVmpKZQ?oc=5)
+
+2026-11-30
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE53TlZvRkxTVFVHSEhoV1hQSV9seXlsdWZJYV9CNHN3WW54eUctR0tCcUprUTFtaVVQQ2dGRGJ2aHFSQWNSdVdNNnlMbEZ3RFdnLW9uZE9jdDdxV1NNcWV3Vk1vS0ZHMVBTdDcwQll6ZU9XX3BvVmpKZQ?oc=5)
+
+---
+
+### [乳房腫瘤明明是良性！38歲女「半年後竟確診乳癌」醫揭關鍵原因](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IVVlvUHJkbEd4cnctMFVXbUdFWjFDUlhKYmRQSEVscV9TMkR4aUVka1Fod0ZTeHlkWS1wclZTMDQzZXNXOVFJM2hyaEpza2lIS3RYS25n?oc=5)
+
+2026-11-27
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IVVlvUHJkbEd4cnctMFVXbUdFWjFDUlhKYmRQSEVscV9TMkR4aUVka1Fod0ZTeHlkWS1wclZTMDQzZXNXOVFJM2hyaEpza2lIS3RYS25n?oc=5)
+
+---
+
+### [揪出1成分致癌率飆升18%！15歲少女驚見拳頭大腫瘤，常吃3種食物恐增風險 - TVBS 女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nVUJYZHNEdER1RVhvQlZPb3l3b2h0ajNfLXBoRWNBNFRLMjNrbGhZdGs4a3o1VlNDaGx1QWVtcVNWcE1Ucmx0VTYwQ0ZDeDQ?oc=5)
+
+2026-11-27
+
+來源: [TVBS 女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nVUJYZHNEdER1RVhvQlZPb3l3b2h0ajNfLXBoRWNBNFRLMjNrbGhZdGs4a3o1VlNDaGx1QWVtcVNWcE1Ucmx0VTYwQ0ZDeDQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>

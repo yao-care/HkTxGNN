@@ -1,0 +1,95 @@
+---
+layout: default
+title: "HIV感染 (HIV infection) 相關新聞"
+parent: 健康新聞
+nav_exclude: true
+description: "HIV感染 (HIV infection) 的相關健康新聞報導。6 則新聞、11 個相關藥物。"
+permalink: /news/hiv-infection/
+last_modified_at: 2026-12-03
+---
+
+# HIV感染 (HIV infection) 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="HIV感染 (HIV infection) 有什麼相關新聞？">
+<strong>HIV感染 (HIV infection)</strong> 目前有 <strong>6 則</strong>相關新聞報導，11 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「HIV感染」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>原適應症提及此疾病的藥物</strong>
+<p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
+<ul>
+<li><a href="{{ '/drugs/atazanavir/' | relative_url }}">Atazanavir</a></li>
+<li><a href="{{ '/drugs/bictegravir/' | relative_url }}">Bictegravir</a></li>
+<li><a href="{{ '/drugs/cobicistat/' | relative_url }}">Cobicistat</a></li>
+<li><a href="{{ '/drugs/dolutegravir/' | relative_url }}">Dolutegravir</a></li>
+<li><a href="{{ '/drugs/doravirine/' | relative_url }}">Doravirine</a></li>
+<li><a href="{{ '/drugs/efavirenz/' | relative_url }}">Efavirenz</a></li>
+<li><a href="{{ '/drugs/emtricitabine/' | relative_url }}">Emtricitabine</a></li>
+<li><a href="{{ '/drugs/etravirine/' | relative_url }}">Etravirine</a></li>
+<li><a href="{{ '/drugs/lopinavir/' | relative_url }}">Lopinavir</a></li>
+<li><a href="{{ '/drugs/rilpivirine/' | relative_url }}">Rilpivirine</a></li>
+</ul>
+</div>
+
+## 相關新聞（6 則）
+
+### [HIV感染者全网征婚生子 自称病毒清零无传播风险 7次相亲被骗 - 国际 - 即时国际 - Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNM013aV9CWHZQOEMwaG9scGRMNG1wVXNKa0tsUlpVdXR3LVBpMEdLWVQxM1FjTmpCU09zVDVvZW1GYjJUemZZZVB5dU1kcGkzZS1VQlVtUEwyS19hTlQ5Ylo1cWw4TWp1UXh5QmJFMzlEWjBGYzMxTFpRbTlCSUNJck5yMEU?oc=5)
+
+2026-12-01
+
+來源: [Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNM013aV9CWHZQOEMwaG9scGRMNG1wVXNKa0tsUlpVdXR3LVBpMEdLWVQxM1FjTmpCU09zVDVvZW1GYjJUemZZZVB5dU1kcGkzZS1VQlVtUEwyS19hTlQ5Ylo1cWw4TWp1UXh5QmJFMzlEWjBGYzMxTFpRbTlCSUNJck5yMEU?oc=5)
+
+---
+
+### [衛生局舉辦“世界愛滋病日”活動 居民反應踴躍 多渠道推廣“三早”防控措施](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJVE9DUW0xTE4wdDA0QWxGd2l4UDVvU016Rk1naUZuRDhlc0JLcU9tUDR5cmRNWEFKUWNOdlR4czRzeGdmRDVZYTk4aUVCbzU1WUE?oc=5)
+
+2026-11-30
+
+來源: [澳門特別行政區政府入口網站](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJVE9DUW0xTE4wdDA0QWxGd2l4UDVvU016Rk1naUZuRDhlc0JLcU9tUDR5cmRNWEFKUWNOdlR4czRzeGdmRDVZYTk4aUVCbzU1WUE?oc=5)
+
+---
+
+### [觀塘海濱藝術展覽 推廣同抗愛滋病](https://news.google.com/rss/articles/CBMid0FVX3lxTE16Vjd4NlNKWHh0NWlOOHBRUmxQX0QxMjRyTGZiWmV0NDA2SjQ4d2ZIb1VLWXhuWjVjdHlKZXZlcDFwLV9SRnFCQjFKSjJubWVjMTlqQjFDUnFQSXROOUE5NXRGcW40RWFyOFE5YlAtWVVuNlJTX0hv?oc=5)
+
+2026-11-28
+
+來源: [香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE16Vjd4NlNKWHh0NWlOOHBRUmxQX0QxMjRyTGZiWmV0NDA2SjQ4d2ZIb1VLWXhuWjVjdHlKZXZlcDFwLV9SRnFCQjFKSjJubWVjMTlqQjFDUnFQSXROOUE5NXRGcW40RWFyOFE5YlAtWVVuNlJTX0hv?oc=5)
+
+---
+
+### [衞生署舉辦「全球同抗愛滋病運動2026」啓動禮為觀塘海濱戶外藝術展覽和HIV測試月揭開序幕（附圖）](https://news.google.com/rss/articles/CBMickFVX3lxTFA5R0RIWkVYckI2NFczeF9JTE9PMF9CVWFQaDVOOTdia25DOGdSc0tQNGtMSkd0SzVSTlRrNFBTUWhEUDF4X2g5QWF4VkxYUHJaLU43MEJfNEZWWm1NNzJ5TkhUZzBSZTdHS3Y4blUtTUd1QQ?oc=5)
+
+2026-11-28
+
+來源: [香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTFA5R0RIWkVYckI2NFczeF9JTE9PMF9CVWFQaDVOOTdia25DOGdSc0tQNGtMSkd0SzVSTlRrNFBTUWhEUDF4X2g5QWF4VkxYUHJaLU43MEJfNEZWWm1NNzJ5TkhUZzBSZTdHS3Y4blUtTUd1QQ?oc=5)
+
+---
+
+### [衞生署本周末將在觀塘舉辦有關預防和治療愛滋病的戶外藝術展覽歡迎市民參與- 政務號](https://news.google.com/rss/articles/CBMicEFVX3lxTE04ZnJ2ekNiTHlIcXIyVkp2U0Q4U0M2QzlNNzlTMjZCU1EtMnR6ZFVnckMxMmgtRER1OVNMMmV4VV9TLW1vTl9iaHEzYW1FMUJ3NHFGekZzMkRJQlVEYkN3TnpTX21xWWhDaHhFa0RlN28?oc=5)
+
+2026-11-27
+
+來源: [大公文匯網](https://news.google.com/rss/articles/CBMicEFVX3lxTE04ZnJ2ekNiTHlIcXIyVkp2U0Q4U0M2QzlNNzlTMjZCU1EtMnR6ZFVnckMxMmgtRER1OVNMMmV4VV9TLW1vTl9iaHEzYW1FMUJ3NHFGekZzMkRJQlVEYkN3TnpTX21xWWhDaHhFa0RlN28?oc=5)
+
+---
+
+### [12.1世界愛滋病日 雞尾酒療法推行30年 愛滋病已可防可控 冀以接納代替標籤](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQVXdiLTZRY0hPODlZZ1RXYXpBRFZZRFJPcVVaYkJvcHFGcnloZFcyRGZRRzNwSXhmbjQwWkJTdUNMZEFXWGt1ZkRScDhkNUY3WVhhM3hNaEQ1YW9BdWNNbE1FQjlHcG5zQzZlWGljeWFzR0RpWHFFMEZqX2l6UVFuSE1uWFYxUmxRa19ScHd1YXEzRUt6S0hnam0tQ2ZfdG9PYzB4TFVwN1RIU1M2dVdxbGpmQ0ItdDlldzFkTXJLSUlZSk01RDRSdWs0RXItLVZZeXJ5aDZ4c1VHOXBra05DaUxSTEdlTjdBOGFOcXhDazNISVh1Uk1LcEc3Zk5hWjlWVVNmVHU0WG4xR0RwY0dJZDJwQmJTR1BUbERHaHczYV8wZ0gydmJnek83SUtWSWFjLXFvQTJrMmphY0ZzOHdTOTBEZEVLZ21p?oc=5)
+
+2026-11-27
+
+來源: [明報健康網](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQVXdiLTZRY0hPODlZZ1RXYXpBRFZZRFJPcVVaYkJvcHFGcnloZFcyRGZRRzNwSXhmbjQwWkJTdUNMZEFXWGt1ZkRScDhkNUY3WVhhM3hNaEQ1YW9BdWNNbE1FQjlHcG5zQzZlWGljeWFzR0RpWHFFMEZqX2l6UVFuSE1uWFYxUmxRa19ScHd1YXEzRUt6S0hnam0tQ2ZfdG9PYzB4TFVwN1RIU1M2dVdxbGpmQ0ItdDlldzFkTXJLSUlZSk01RDRSdWs0RXItLVZZeXJ5aDZ4c1VHOXBra05DaUxSTEdlTjdBOGFOcXhDazNISVh1Uk1LcEc3Zk5hWjlWVVNmVHU0WG4xR0RwY0dJZDJwQmJTR1BUbERHaHczYV8wZ0gydmJnek83SUtWSWFjLXFvQTJrMmphY0ZzOHdTOTBEZEVLZ21p?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
