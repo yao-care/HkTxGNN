@@ -1,26 +1,38 @@
 {
+  "/drugs/acarbose/": [
+    {
+      "url": "/news/acarbose/",
+      "title": "Acarbose 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "糖尿病 (diabetes mellitus) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/acetylcysteine/": [
     {
       "url": "/news/acetylcysteine/",
       "title": "Acetylcysteine 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/closed-angle-glaucoma/",
       "title": "急性青光眼 (closed-angle glaucoma) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/aliskiren/": [
     {
       "url": "/news/aliskiren/",
       "title": "Aliskiren 相關新聞",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/amikacin/": [
@@ -32,6 +44,18 @@
     {
       "url": "/news/epiglottitis/",
       "title": "會厭炎 (epiglottitis) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/anastrozole/": [
+    {
+      "url": "/news/anastrozole/",
+      "title": "Anastrozole 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 1
     }
   ],
@@ -63,12 +87,12 @@
     {
       "url": "/news/atenolol/",
       "title": "Atenolol 相關新聞",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/atosiban/": [
@@ -99,12 +123,24 @@
     {
       "url": "/news/bendamustine/",
       "title": "Bendamustine 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    }
+  ],
+  "/drugs/berberine/": [
+    {
+      "url": "/news/berberine/",
+      "title": "Berberine 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/bicalutamide/": [
@@ -155,6 +191,18 @@
       "count": 3
     }
   ],
+  "/drugs/cabergoline/": [
+    {
+      "url": "/news/cabergoline/",
+      "title": "Cabergoline 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "青光眼 (glaucoma) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/ceftazidime/": [
     {
       "url": "/news/ceftazidime/",
@@ -167,6 +215,18 @@
       "count": 1
     }
   ],
+  "/drugs/cholecalciferol/": [
+    {
+      "url": "/news/cholecalciferol/",
+      "title": "Cholecalciferol 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoporosis/",
+      "title": "骨質疏鬆 (osteoporosis) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/cilastatin/": [
     {
       "url": "/news/cilastatin/",
@@ -176,6 +236,18 @@
     {
       "url": "/news/sinusitis/",
       "title": "鼻竇炎 (sinusitis) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/cladribine/": [
+    {
+      "url": "/news/cladribine/",
+      "title": "Cladribine 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/liver-sarcoma/",
+      "title": "肝癌 (liver sarcoma) 相關新聞",
       "count": 1
     }
   ],
@@ -195,24 +267,29 @@
     {
       "url": "/news/clobetasol/",
       "title": "Clobetasol 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
       "title": "Clofarabine 相關新聞",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/cobicistat/": [
@@ -243,60 +320,72 @@
     {
       "url": "/news/crizotinib/",
       "title": "Crizotinib 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/cysteine/": [
     {
       "url": "/news/cysteine/",
       "title": "Cysteine 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/closed-angle-glaucoma/",
       "title": "急性青光眼 (closed-angle glaucoma) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Cytarabine 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Dasatinib 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Daunorubicin 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    }
+  ],
+  "/drugs/decitabine/": [
+    {
+      "url": "/news/decitabine/",
+      "title": "Decitabine 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/dexrazoxane/": [
@@ -315,24 +404,24 @@
     {
       "url": "/news/diphenylpyraline/",
       "title": "Diphenylpyraline 相關新聞",
-      "count": 9
+      "count": 16
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 9
+      "count": 16
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Docetaxel 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/dolutegravir/": [
@@ -363,12 +452,17 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Doxorubicin 相關新聞",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/doxycycline/": [
@@ -407,6 +501,18 @@
       "count": 6
     }
   ],
+  "/drugs/empagliflozin/": [
+    {
+      "url": "/news/empagliflozin/",
+      "title": "Empagliflozin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "糖尿病 (diabetes mellitus) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/emtricitabine/": [
     {
       "url": "/news/emtricitabine/",
@@ -434,6 +540,40 @@
       "url": "/news/heart-failure/",
       "title": "心衰竭 (heart failure) 相關新聞",
       "count": 2
+    }
+  ],
+  "/drugs/entecavir/": [
+    {
+      "url": "/news/entecavir/",
+      "title": "Entecavir 相關新聞",
+      "count": 3
+    },
+    {
+      "url": "/news/hepatitis-c-virus-infection/",
+      "title": "丙型肝炎 (hepatitis c virus infection) 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "戊肝 (hepatitis e virus infection) 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "甲肝 (hepatitis a virus infection) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/epirubicin/": [
+    {
+      "url": "/news/epirubicin/",
+      "title": "Epirubicin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/ethambutol/": [
@@ -464,29 +604,34 @@
     {
       "url": "/news/everolimus/",
       "title": "Everolimus 相關新聞",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 3
+    },
+    {
+      "url": "/news/clear-cell-renal-carcinoma/",
+      "title": "腎臟癌 (clear cell renal carcinoma) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/felodipine/": [
     {
       "url": "/news/felodipine/",
       "title": "Felodipine 相關新聞",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/flecainide/": [
@@ -505,12 +650,36 @@
     {
       "url": "/news/fludarabine/",
       "title": "Fludarabine 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    }
+  ],
+  "/drugs/fluorouracil/": [
+    {
+      "url": "/news/fluorouracil/",
+      "title": "Fluorouracil 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/liver-sarcoma/",
+      "title": "肝癌 (liver sarcoma) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/fluoxetine/": [
+    {
+      "url": "/news/fluoxetine/",
+      "title": "Fluoxetine 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/phobic-disorder/",
+      "title": "恐懼症 (phobic disorder) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/flupentixol/": [
@@ -537,16 +706,69 @@
       "count": 1
     }
   ],
+  "/drugs/gilteritinib/": [
+    {
+      "url": "/news/gilteritinib/",
+      "title": "Gilteritinib 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/glecaprevir/": [
+    {
+      "url": "/news/glecaprevir/",
+      "title": "Glecaprevir 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "戊肝 (hepatitis e virus infection) 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "甲肝 (hepatitis a virus infection) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/glimepiride/": [
+    {
+      "url": "/news/glimepiride/",
+      "title": "Glimepiride 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "糖尿病 (diabetes mellitus) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/guaiacol/": [
     {
       "url": "/news/guaiacol/",
       "title": "Guaiacol 相關新聞",
-      "count": 9
+      "count": 16
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 9
+      "count": 16
+    }
+  ],
+  "/drugs/hesperidin/": [
+    {
+      "url": "/news/hesperidin/",
+      "title": "Hesperidin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/hydroxyurea/": [
@@ -577,12 +799,17 @@
     {
       "url": "/news/ifosfamide/",
       "title": "Ifosfamide 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 3
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/imipenem/": [
@@ -609,28 +836,40 @@
       "count": 3
     }
   ],
+  "/drugs/ivosidenib/": [
+    {
+      "url": "/news/ivosidenib/",
+      "title": "Ivosidenib 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/labetalol/": [
     {
       "url": "/news/labetalol/",
       "title": "Labetalol 相關新聞",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lamotrigine/": [
     {
       "url": "/news/lamotrigine/",
       "title": "Lamotrigine 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/lapatinib/": [
@@ -645,28 +884,45 @@
       "count": 3
     }
   ],
+  "/drugs/latanoprost/": [
+    {
+      "url": "/news/latanoprost/",
+      "title": "Latanoprost 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "青光眼 (glaucoma) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Lenalidomide 相關新聞",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Lenvatinib 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/levofloxacin/": [
@@ -714,12 +970,12 @@
     {
       "url": "/news/maraviroc/",
       "title": "Maraviroc 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/melphalan/": [
@@ -750,12 +1006,17 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Mercaptopurine 相關新聞",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/meropenem/": [
@@ -770,27 +1031,56 @@
       "count": 1
     }
   ],
+  "/drugs/metformin/": [
+    {
+      "url": "/news/metformin/",
+      "title": "Metformin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "糖尿病 (diabetes mellitus) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/methadone/": [
     {
       "url": "/news/methadone/",
       "title": "Methadone 相關新聞",
-      "count": 9
+      "count": 16
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 9
+      "count": 16
     }
   ],
   "/drugs/methotrexate/": [
     {
       "url": "/news/methotrexate/",
       "title": "Methotrexate 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 1
     },
     {
       "url": "/news/acute-lymphoblasticlymphocytic-leukemia/",
       "title": "急性淋巴細胞白血病 (acute lymphoblastic/lymphocytic leukemia) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/mitoxantrone/": [
+    {
+      "url": "/news/mitoxantrone/",
+      "title": "Mitoxantrone 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 1
     }
   ],
@@ -834,12 +1124,17 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Ofatumumab 相關新聞",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/ofloxacin/": [
@@ -870,12 +1165,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Oxaliplatin 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/oxytetracycline/": [
@@ -911,24 +1206,24 @@
     {
       "url": "/news/pazopanib/",
       "title": "Pazopanib 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/pentoxyverine/": [
     {
       "url": "/news/pentoxyverine/",
       "title": "Pentoxyverine 相關新聞",
-      "count": 9
+      "count": 16
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 9
+      "count": 16
     }
   ],
   "/drugs/pertuzumab/": [
@@ -967,6 +1262,59 @@
       "count": 1
     }
   ],
+  "/drugs/pibrentasvir/": [
+    {
+      "url": "/news/pibrentasvir/",
+      "title": "Pibrentasvir 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "戊肝 (hepatitis e virus infection) 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "甲肝 (hepatitis a virus infection) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/pioglitazone/": [
+    {
+      "url": "/news/pioglitazone/",
+      "title": "Pioglitazone 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "糖尿病 (diabetes mellitus) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/plerixafor/": [
+    {
+      "url": "/news/plerixafor/",
+      "title": "Plerixafor 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/ponatinib/": [
+    {
+      "url": "/news/ponatinib/",
+      "title": "Ponatinib 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/pramipexole/": [
     {
       "url": "/news/pramipexole/",
@@ -983,6 +1331,11 @@
     {
       "url": "/news/prednisone/",
       "title": "Prednisone 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 1
     },
     {
@@ -995,12 +1348,12 @@
     {
       "url": "/news/procarbazine/",
       "title": "Procarbazine 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/propafenone/": [
@@ -1020,40 +1373,62 @@
       "count": 2
     }
   ],
+  "/drugs/ranibizumab/": [
+    {
+      "url": "/news/ranibizumab/",
+      "title": "Ranibizumab 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "糖尿病 (diabetes mellitus) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/regorafenib/": [
     {
       "url": "/news/regorafenib/",
       "title": "Regorafenib 相關新聞",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    },
+    {
+      "url": "/news/clear-cell-renal-carcinoma/",
+      "title": "腎臟癌 (clear cell renal carcinoma) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/ribavirin/": [
     {
       "url": "/news/ribavirin/",
       "title": "Ribavirin 相關新聞",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
-      "title": "慢性乙肝 (chronic hepatitis b virus infection) 相關新聞",
-      "count": 1
+      "title": "慢性乙型肝炎 (chronic hepatitis b virus infection) 相關新聞",
+      "count": 2
     }
   ],
   "/drugs/ribociclib/": [
     {
       "url": "/news/ribociclib/",
       "title": "Ribociclib 相關新聞",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/rilpivirine/": [
@@ -1077,6 +1452,18 @@
     {
       "url": "/news/migraine/",
       "title": "頭痛 (migraine) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/rivastigmine/": [
+    {
+      "url": "/news/rivastigmine/",
+      "title": "Rivastigmine 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "青光眼 (glaucoma) 相關新聞",
       "count": 1
     }
   ],
@@ -1108,12 +1495,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol 相關新聞",
-      "count": 9
+      "count": 16
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 9
+      "count": 16
     }
   ],
   "/drugs/salicylamide/": [
@@ -1140,15 +1527,37 @@
       "count": 4
     }
   ],
+  "/drugs/serine/": [
+    {
+      "url": "/news/serine/",
+      "title": "Serine 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "青光眼 (glaucoma) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/sofosbuvir/": [
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir 相關新聞",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
-      "title": "慢性乙肝 (chronic hepatitis b virus infection) 相關新聞",
+      "title": "慢性乙型肝炎 (chronic hepatitis b virus infection) 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "戊肝 (hepatitis e virus infection) 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "甲肝 (hepatitis a virus infection) 相關新聞",
       "count": 1
     }
   ],
@@ -1180,28 +1589,57 @@
     {
       "url": "/news/sunitinib/",
       "title": "Sunitinib 相關新聞",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    },
+    {
+      "url": "/news/clear-cell-renal-carcinoma/",
+      "title": "腎臟癌 (clear cell renal carcinoma) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/telbivudine/": [
+    {
+      "url": "/news/telbivudine/",
+      "title": "Telbivudine 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-c-virus-infection/",
+      "title": "丙型肝炎 (hepatitis c virus infection) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/telmisartan/": [
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan 相關新聞",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "高血壓 (hypertension) 相關新聞",
+      "count": 2
     },
     {
       "url": "/news/vascular-disease/",
       "title": "血管疾病 (vascular disease) 相關新聞",
       "count": 2
+    }
+  ],
+  "/drugs/teriparatide/": [
+    {
+      "url": "/news/teriparatide/",
+      "title": "Teriparatide 相關新聞",
+      "count": 1
     },
     {
-      "url": "/news/hypertension/",
-      "title": "高血壓 (hypertension) 相關新聞",
+      "url": "/news/osteoporosis/",
+      "title": "骨質疏鬆 (osteoporosis) 相關新聞",
       "count": 1
     }
   ],
@@ -1209,12 +1647,12 @@
     {
       "url": "/news/tetryzoline/",
       "title": "Tetryzoline 相關新聞",
-      "count": 9
+      "count": 16
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 9
+      "count": 16
     }
   ],
   "/drugs/ticagrelor/": [
@@ -1269,83 +1707,166 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/vascular-disease/",
       "title": "血管疾病 (vascular disease) 相關新聞",
       "count": 2
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "青光眼 (glaucoma) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/trazodone/": [
+    {
+      "url": "/news/trazodone/",
+      "title": "Trazodone 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/phobic-disorder/",
+      "title": "恐懼症 (phobic disorder) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/tretinoin/": [
+    {
+      "url": "/news/tretinoin/",
+      "title": "Tretinoin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/triamterene/": [
     {
       "url": "/news/triamterene/",
       "title": "Triamterene 相關新聞",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/valsartan/": [
     {
       "url": "/news/valsartan/",
       "title": "Valsartan 相關新聞",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/vandetanib/": [
     {
       "url": "/news/vandetanib/",
       "title": "Vandetanib 相關新聞",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    },
+    {
+      "url": "/news/clear-cell-renal-carcinoma/",
+      "title": "腎臟癌 (clear cell renal carcinoma) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/velpatasvir/": [
+    {
+      "url": "/news/velpatasvir/",
+      "title": "Velpatasvir 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "戊肝 (hepatitis e virus infection) 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "甲肝 (hepatitis a virus infection) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/vildagliptin/": [
+    {
+      "url": "/news/vildagliptin/",
+      "title": "Vildagliptin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "糖尿病 (diabetes mellitus) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/vinblastine/": [
     {
       "url": "/news/vinblastine/",
       "title": "Vinblastine 相關新聞",
-      "count": 11
+      "count": 17
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/liver-sarcoma/",
+      "title": "肝癌 (liver sarcoma) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/vinorelbine/": [
     {
       "url": "/news/vinorelbine/",
       "title": "Vinorelbine 相關新聞",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 11
+      "title": "腫瘤 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/voxilaprevir/": [
     {
       "url": "/news/voxilaprevir/",
       "title": "Voxilaprevir 相關新聞",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
-      "title": "慢性乙肝 (chronic hepatitis b virus infection) 相關新聞",
+      "title": "慢性乙型肝炎 (chronic hepatitis b virus infection) 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "戊肝 (hepatitis e virus infection) 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "甲肝 (hepatitis a virus infection) 相關新聞",
       "count": 1
     }
   ],
@@ -1353,36 +1874,53 @@
     {
       "url": "/news/xylometazoline/",
       "title": "Xylometazoline 相關新聞",
-      "count": 9
+      "count": 16
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 9
+      "count": 16
     }
   ],
   "/drugs/yohimbine/": [
     {
       "url": "/news/yohimbine/",
       "title": "Yohimbine 相關新聞",
-      "count": 9
+      "count": 16
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 9
+      "count": 16
     }
   ],
   "/drugs/zanamivir/": [
     {
       "url": "/news/zanamivir/",
       "title": "Zanamivir 相關新聞",
-      "count": 9
+      "count": 16
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 9
+      "count": 16
+    },
+    {
+      "url": "/news/influenza/",
+      "title": "流感 (influenza) 相關新聞",
+      "count": 2
+    }
+  ],
+  "/drugs/zanubrutinib/": [
+    {
+      "url": "/news/zanubrutinib/",
+      "title": "Zanubrutinib 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/zuclopenthixol/": [

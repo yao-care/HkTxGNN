@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/latanoprost/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Latanoprost 相關新聞"
+parent: 健康新聞
 nav_exclude: true
+description: "Latanoprost 的相關健康新聞報導。預測適應症 9 個。"
+permalink: /news/latanoprost/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/latanoprost/">
-<meta http-equiv="refresh" content="0; url=/drugs/latanoprost/">
-<script>location="/drugs/latanoprost/"</script>
-<a href="/drugs/latanoprost/">/drugs/latanoprost/</a>
-</html>
+
+# Latanoprost 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Latanoprost 有什麼相關新聞？">
+<strong>Latanoprost</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 9 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Latanoprost 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（9 個）</strong>:<ul>
+<li>內臟鈣化防禦 (visceral calciphylaxis)</li>
+<li>頭皮單純性毛髮稀疏 (hypotrichosis simplex of the scalp)</li>
+<li>arterial thoracic outlet syndrome</li>
+<li>venous thoracic outlet syndrome</li>
+<li>neurogenic thoracic outlet syndrome</li>
+<li>先天性毛髮稀疏伴粟丘疹 (congenital hypotrichosis milia)</li>
+<li>angiodysplasia of stomach</li>
+<li>blue toe syndrome</li>
+<li>lymphangiectasis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/latanoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（1 則）
+
+### [Dr.Orange・譚智勇EP1｜【視力正常也需警惕眼疾】青光眼威脅逾十二萬港人眼壓正常亦不可掉以輕心](https://news.google.com/rss/articles/CBMimgRBVV95cUxPTlQ1NE1NQzFJUllodEVjVHBURnVkeFpValVEY3ZrSmF4RktPZW5Ic2FrWW5Qb1JPZEwtajBWaVhHWlpoUHYyN0RGN2Z4QndVVTNwZUdVSGhKcS1zNl8xaDN5RWRCc1IwM1NjcnBORHNIdjV1YmxBTFc0N2dfaTZnbU4xOE1FT1Z5QWN1OU9tbENKemhPUHRCT0c1M3lkWGdwLTd6ME0tQmMtbGVOUnFuS0FheGh4c1V5aEI5YlR5b1o5SmdVT2dmdW0wU3Y4NDlmVHdRMmtmWjdLMmFPQmdjeElYSXdBVnI2WV9MSmdfbGJiVGFGWHRMWlJGTVFfbVpsOTJUTVVpYm12T1JSTlUwcHhOeWNjdEg3N0JMY1V5T0ZwTXliS2swd1d3RXY3WFc2RnA0aWpZNmswNFJjc3oxb3gzMDRwQmdxR1MzeUhTeTEyc3k3MFRLY2c2ejBZQ25iamZOblNvWHBoRXdKOGJ4V2xMSWlDR3FQOGNoWTEwU2JseGxEempxYVFIYWNxN3Z6NkM0cXdSTEJ0TlhWUGg2NkFKWVNBd055c0hRQjlEdEpWeTRiVWdjb3l4MjZWbUZxNHd1U1FyOFNDUmFobmZPOUdocy1uRUtQcWlxN19tNjFiVDJOdHdQZmw0bmlQTEF1ci0zcmlCQnEwSjNERU9WNVU5ZlUtR25HOWIzazNRWUdId2pmT2MweDdB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [橙新聞](https://news.google.com/rss/articles/CBMimgRBVV95cUxPTlQ1NE1NQzFJUllodEVjVHBURnVkeFpValVEY3ZrSmF4RktPZW5Ic2FrWW5Qb1JPZEwtajBWaVhHWlpoUHYyN0RGN2Z4QndVVTNwZUdVSGhKcS1zNl8xaDN5RWRCc1IwM1NjcnBORHNIdjV1YmxBTFc0N2dfaTZnbU4xOE1FT1Z5QWN1OU9tbENKemhPUHRCT0c1M3lkWGdwLTd6ME0tQmMtbGVOUnFuS0FheGh4c1V5aEI5YlR5b1o5SmdVT2dmdW0wU3Y4NDlmVHdRMmtmWjdLMmFPQmdjeElYSXdBVnI2WV9MSmdfbGJiVGFGWHRMWlJGTVFfbVpsOTJUTVVpYm12T1JSTlUwcHhOeWNjdEg3N0JMY1V5T0ZwTXliS2swd1d3RXY3WFc2RnA0aWpZNmswNFJjc3oxb3gzMDRwQmdxR1MzeUhTeTEyc3k3MFRLY2c2ejBZQ25iamZOblNvWHBoRXdKOGJ4V2xMSWlDR3FQOGNoWTEwU2JseGxEempxYVFIYWNxN3Z6NkM0cXdSTEJ0TlhWUGg2NkFKWVNBd055c0hRQjlEdEpWeTRiVWdjb3l4MjZWbUZxNHd1U1FyOFNDUmFobmZPOUdocy1uRUtQcWlxN19tNjFiVDJOdHdQZmw0bmlQTEF1ci0zcmlCQnEwSjNERU9WNVU5ZlUtR25HOWIzazNRWUdId2pmT2MweDdB?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Travoprost 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Travoprost 有什麼相關新聞？">
-<strong>Travoprost</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Travoprost</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [Dr.Orange・譚智勇EP1｜【視力正常也需警惕眼疾】青光眼威脅逾十二萬港人眼壓正常亦不可掉以輕心](https://news.google.com/rss/articles/CBMimgRBVV95cUxPTlQ1NE1NQzFJUllodEVjVHBURnVkeFpValVEY3ZrSmF4RktPZW5Ic2FrWW5Qb1JPZEwtajBWaVhHWlpoUHYyN0RGN2Z4QndVVTNwZUdVSGhKcS1zNl8xaDN5RWRCc1IwM1NjcnBORHNIdjV1YmxBTFc0N2dfaTZnbU4xOE1FT1Z5QWN1OU9tbENKemhPUHRCT0c1M3lkWGdwLTd6ME0tQmMtbGVOUnFuS0FheGh4c1V5aEI5YlR5b1o5SmdVT2dmdW0wU3Y4NDlmVHdRMmtmWjdLMmFPQmdjeElYSXdBVnI2WV9MSmdfbGJiVGFGWHRMWlJGTVFfbVpsOTJUTVVpYm12T1JSTlUwcHhOeWNjdEg3N0JMY1V5T0ZwTXliS2swd1d3RXY3WFc2RnA0aWpZNmswNFJjc3oxb3gzMDRwQmdxR1MzeUhTeTEyc3k3MFRLY2c2ejBZQ25iamZOblNvWHBoRXdKOGJ4V2xMSWlDR3FQOGNoWTEwU2JseGxEempxYVFIYWNxN3Z6NkM0cXdSTEJ0TlhWUGg2NkFKWVNBd055c0hRQjlEdEpWeTRiVWdjb3l4MjZWbUZxNHd1U1FyOFNDUmFobmZPOUdocy1uRUtQcWlxN19tNjFiVDJOdHdQZmw0bmlQTEF1ci0zcmlCQnEwSjNERU9WNVU5ZlUtR25HOWIzazNRWUdId2pmT2MweDdB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [橙新聞](https://news.google.com/rss/articles/CBMimgRBVV95cUxPTlQ1NE1NQzFJUllodEVjVHBURnVkeFpValVEY3ZrSmF4RktPZW5Ic2FrWW5Qb1JPZEwtajBWaVhHWlpoUHYyN0RGN2Z4QndVVTNwZUdVSGhKcS1zNl8xaDN5RWRCc1IwM1NjcnBORHNIdjV1YmxBTFc0N2dfaTZnbU4xOE1FT1Z5QWN1OU9tbENKemhPUHRCT0c1M3lkWGdwLTd6ME0tQmMtbGVOUnFuS0FheGh4c1V5aEI5YlR5b1o5SmdVT2dmdW0wU3Y4NDlmVHdRMmtmWjdLMmFPQmdjeElYSXdBVnI2WV9MSmdfbGJiVGFGWHRMWlJGTVFfbVpsOTJUTVVpYm12T1JSTlUwcHhOeWNjdEg3N0JMY1V5T0ZwTXliS2swd1d3RXY3WFc2RnA0aWpZNmswNFJjc3oxb3gzMDRwQmdxR1MzeUhTeTEyc3k3MFRLY2c2ejBZQ25iamZOblNvWHBoRXdKOGJ4V2xMSWlDR3FQOGNoWTEwU2JseGxEempxYVFIYWNxN3Z6NkM0cXdSTEJ0TlhWUGg2NkFKWVNBd055c0hRQjlEdEpWeTRiVWdjb3l4MjZWbUZxNHd1U1FyOFNDUmFobmZPOUdocy1uRUtQcWlxN19tNjFiVDJOdHdQZmw0bmlQTEF1ci0zcmlCQnEwSjNERU9WNVU5ZlUtR25HOWIzazNRWUdId2pmT2MweDdB?oc=5)
+
+---
 
 ### [【心血管疾病】醫卓所推臨牀指引：慢性冠心病先用藥改生活習慣 忌直接「通波仔」](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
 
