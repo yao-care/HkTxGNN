@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Lamotrigine 有什麼相關新聞？">
-<strong>Lamotrigine</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Lamotrigine</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（23 則）
+
+### [討論牆 | 腦轉移、三叉神經痛有哪些治療選擇？不可不知精準放射手術...關鍵是它 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kdnNrcmpnb0QzdDF6VUpJeWQxVW1kaERwaHh2Y1ZHdTlzeVdlTWpBZTVKOEdyeVpCX25VVnNwRTVXSVlsNGNHZXlmcE1veV9jX3pkWTl5c19mZUV6OGhXTVhtZ00?oc=5)
+
+2026-12-04 <span class="news-indication-tag">三叉神經痛</span>
+
+<span class="news-basis">對應：「三叉神經痛」→ 預測適應症「三叉神經痛 (trigeminal neuralgia)」（L2）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kdnNrcmpnb0QzdDF6VUpJeWQxVW1kaERwaHh2Y1ZHdTlzeVdlTWpBZTVKOEdyeVpCX25VVnNwRTVXSVlsNGNHZXlmcE1veV9jX3pkWTl5c19mZUV6OGhXTVhtZ00?oc=5)
+
+---
+
+### [腦轉移、三叉神經痛有哪些治療選擇？不可不知精準放射手術...關鍵是它](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TWVprMUpEMjFheHpLa3gwNUtoY2xXdDJ1ajNCRkFrbWh6MFFXNktvY2dzRnNFNXRHOGQtZFFiQmV6X2xBdHRfNFlqUzFNZDlV?oc=5)
+
+2026-12-04 <span class="news-indication-tag">三叉神經痛</span>
+
+<span class="news-basis">對應：「三叉神經痛」→ 預測適應症「三叉神經痛 (trigeminal neuralgia)」（L2）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TWVprMUpEMjFheHpLa3gwNUtoY2xXdDJ1ajNCRkFrbWh6MFFXNktvY2dzRnNFNXRHOGQtZFFiQmV6X2xBdHRfNFlqUzFNZDlV?oc=5)
+
+---
 
 ### [罕見腺樣囊狀癌迎新曙光 美臨床試驗抗體藥物腫瘤縮小率達36% - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOSkJRUFY0UWJkLWJocW54dzVVZkJ5ZWo3ZmdTdmxsdndRdXVkZ0lTM2R0RVhTLVY4MzI2UTNxSkdIZFVCd09JY3FURGJ2Qk0zRms1OWhsYjVfUE9DdUs3VWxmU2o1Ri1vUmpYTGdPN1ZwZTBFLTNCM1ExMFRUYzh1V05acTgzYzMzTk14WXNmVTlWTUZkM2VEWWNWNWdxWkVrZVNzaUpwSDdTTVBzbmg3UG13SVZrMEE3QzB4c3RiUFpSWEhXdVhLVXVlT3VTQ0FlQW5ROTNiZzZvX0tkQWJWalVUWklxXzlyVjd5TTd0UlB5RFFaTk9hQk1Ea3p0U1hVTU9rMzlWSHlmTklKVThzLVdPYmtmM05NbjFnS1dfcDl5bk9WWk1odUVlaDl5YWVxWV9uXzBoeTg5dUlpVG80R2FleWwxRGxadERUQ0pPeW9YcXIyallFa1hmc2t4QkJERWxrRjlIbW12Rm1sZkduR3JGcmxnTVcyeFoyNHprc3dMVEU?oc=5)
 
@@ -46,6 +66,26 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [Moderna Inc 腫瘤學突破推動業務進入全新階段 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE00TkgzbjN0bjFRbGc0VXhaOUpRNDNpQTEwUURzQmkyVDhPdjV2a1REYUV1anpOMTU5SmY0ME1pZl9BMWdIdW10dkhtZ0hQM2VJT25pMDNaUXNKalhxb3otUjRZSFEzRGZ3ZnhwVmFEdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE00TkgzbjN0bjFRbGc0VXhaOUpRNDNpQTEwUURzQmkyVDhPdjV2a1REYUV1anpOMTU5SmY0ME1pZl9BMWdIdW10dkhtZ0hQM2VJT25pMDNaUXNKalhxb3otUjRZSFEzRGZ3ZnhwVmFEdw?oc=5)
+
+---
+
+### [10大防癌食材清單曝光 椰菜/蘑菇/海藻都上榜？ 日本癌症專家力推慢燉煮法 - UHK 港生活](https://news.google.com/rss/articles/CBMizARBVV95cUxNUHVKUl9NS19FaFFZZFFaenozN1JkZW01c0podVNrTG85bUFZZmtGLXNNTl9xeHVGc2RDS0Q3elRqMndDRm9pUEhVSW15Q1R5TkdSYlFnRXJrbkVXYWxFcGozbEh1TmpmeEJyMXo3TWVqcF81Rl9zQmItYWF4XzFNOTAwMEhKcmNZR0c5aWJFRjVIMF8zR1g5TTBTQldtdFNQV3dZY0RYdjQzWXpab0VKNE5taXotNjQweXZrVW9rUTR1Yzc0NWwtRFh0bnhndnV6dW9adEROSF9hZjdwbDhrWUYwcVZfUVVGNGJ3NFRnMm0tVUE0UGRYMG1ybjZHUmJKTEM0LXRrdnZpUjJZUUpOMjRNVTctU1JULVgxaDMtS1ZBNGEyWFhTZnNiNE1PUjdpVHVtQVduNlNBY2dJX0w3alBSYzBSR3FpT1BkX1VsN1c3UnNYYy1uUnpfbTJpbVI4T1hqQkVkb09PM3lNRjI1MUZVWkJrcTN3ZUZkbFFnNkRJWUxpSlNzUGlwT3FJVlI3QVR4T0RXdXNfa2hJSmVlMElvYkZGYkxPT1hqYmpERmdGMkM5Y1BqdzM0el9LTFJwcUdLMXRwSU50TnJYdnZrb2JwQjNHaW55TjlPREVSbWVXM1lnY2NYZkZwWEJiQTV2dlA0VHpaZ2pub3VCZFhLVmtFdV85eS12S2trM0Zsa0sxTE1LbG4xZHBfOHc1cExzTmdvNGw0aVZGSGFETWZRcDE4MGcyUW5TVllqT3FENGZkT0ZGR3F4VFJ5RUc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMizARBVV95cUxNUHVKUl9NS19FaFFZZFFaenozN1JkZW01c0podVNrTG85bUFZZmtGLXNNTl9xeHVGc2RDS0Q3elRqMndDRm9pUEhVSW15Q1R5TkdSYlFnRXJrbkVXYWxFcGozbEh1TmpmeEJyMXo3TWVqcF81Rl9zQmItYWF4XzFNOTAwMEhKcmNZR0c5aWJFRjVIMF8zR1g5TTBTQldtdFNQV3dZY0RYdjQzWXpab0VKNE5taXotNjQweXZrVW9rUTR1Yzc0NWwtRFh0bnhndnV6dW9adEROSF9hZjdwbDhrWUYwcVZfUVVGNGJ3NFRnMm0tVUE0UGRYMG1ybjZHUmJKTEM0LXRrdnZpUjJZUUpOMjRNVTctU1JULVgxaDMtS1ZBNGEyWFhTZnNiNE1PUjdpVHVtQVduNlNBY2dJX0w3alBSYzBSR3FpT1BkX1VsN1c3UnNYYy1uUnpfbTJpbVI4T1hqQkVkb09PM3lNRjI1MUZVWkJrcTN3ZUZkbFFnNkRJWUxpSlNzUGlwT3FJVlI3QVR4T0RXdXNfa2hJSmVlMElvYkZGYkxPT1hqYmpERmdGMkM5Y1BqdzM0el9LTFJwcUdLMXRwSU50TnJYdnZrb2JwQjNHaW55TjlPREVSbWVXM1lnY2NYZkZwWEJiQTV2dlA0VHpaZ2pub3VCZFhLVmtFdV85eS12S2trM0Zsa0sxTE1LbG4xZHBfOHc1cExzTmdvNGw0aVZGSGFETWZRcDE4MGcyUW5TVllqT3FENGZkT0ZGR3F4VFJ5RUc?oc=5)
+
+---
+
 ### [74歲翁肛門癢痛多年！以為只是瘻管發炎 切片竟驗出癌症](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6bnh6Rks5aWhoR25rZDBOWUdvTUpQdmFVQ3FKM3A0VXh1RzhSTW9sZy1RRWVwR2FRTS1WNDJZQm5vQmhUYUdwNURaaV9oamRtU0dOMWZB?oc=5)
 
 2026-12-02 <span class="news-indication-tag">癌症</span>
@@ -53,6 +93,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6bnh6Rks5aWhoR25rZDBOWUdvTUpQdmFVQ3FKM3A0VXh1RzhSTW9sZy1RRWVwR2FRTS1WNDJZQm5vQmhUYUdwNURaaV9oamRtU0dOMWZB?oc=5)
+
+---
+
+### [討論牆 | 冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBndWlEZVZwdFhlQVYxZ3dNcy1PazBUNVF5bkg5TGZjZ1JnUVdyUDBBdm1FVWlkaENQZS10bmlhV0ZfVm5iQTFmWUtZTzMtb21jcDlLQ1lLX2NYeEJqdWRaRFNSNDI?oc=5)
+
+2026-12-02 <span class="news-indication-tag">三叉神經痛</span>
+
+<span class="news-basis">對應：「三叉神經痛」→ 預測適應症「三叉神經痛 (trigeminal neuralgia)」（L2）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBndWlEZVZwdFhlQVYxZ3dNcy1PazBUNVF5bkg5TGZjZ1JnUVdyUDBBdm1FVWlkaENQZS10bmlhV0ZfVm5iQTFmWUtZTzMtb21jcDlLQ1lLX2NYeEJqdWRaRFNSNDI?oc=5)
 
 ---
 
@@ -73,6 +123,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMi0ARBVV95cUxNSFRPX3oxaHRqLThheDVZdXlDeWVyV25Mem9oelZCUkhjN1kydC1hcjJaQnp0ZW12bm5HaDIyNWJfZG5OcEtsekZCRmctaWF5c0haSFB2RjZKWHJxM2VacVRuNWU2aE1sQ1FXbndGNGYzM1FhUGFsN1NTaW9Oc1hJNHk5M0luSl9NSExQRGFuOHpXRWlURm9FSEJ5MkRhSkJ5a3pXU01SVldjUk1ub2xsMUVBRVlKT0w3NFZJUktEWWxxVWNaRVEwWjhtYllMX2dVVlZXc1pHcnlQbEVqQ3pKenp2UTNBWTl3NXUwRWViVFlFd1poNG1hNUNmNzlkX19Gc0wzb2xyd1Rsb3YxYnJXVlJreDhsdU85SmRxUU1CTEVzdDZDVUl2QllVMjFNQ2ptTHlVZm93YzVmbTVuaTRQZXlDS1hhUzZ5eTJHT1VFZHI1SDJFUzFRYmFIOUFta1lyVWdyY3NMMXJLOUVLb1BLdFpNRTlLVjY2UXROUVQtaEw4QXVZT3VMbF9NRVlpN2V6dE0yRUtrTFNMeENSWU1HV3lWZE40U1FzbG9sLWVUQW00QzNQbDV1SXpsanVYdnN4NWJVTEdWbGcybGN1UTcxNzB5eTZjZ0txWjBEY1JuZkZoLU1XT1lPSXZxOHY3U05MYkNvdVM5RzdNR19mNGlCOTNGNlJrRFJjTlRFVFo5cXI3NDVhcjRZQmk0VW9Mdzlqazh1MmRkRGliR0xpWXMzVjdBMGZDVGU2RjZidGwzRWNWbi12Y0haTV9LUHRzSnk4?oc=5)
+
+---
+
+### [冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01bllyd045eWxfTjRJaW1qaExFdVUwa05vZVVvVG5laU1DcVNfZDdjM3RsckdZVjczYVJxZ01tRjFWQVpCTWhpU0FsdDVraFRaVmtV?oc=5)
+
+2026-12-02 <span class="news-indication-tag">三叉神經痛</span>
+
+<span class="news-basis">對應：「三叉神經痛」→ 預測適應症「三叉神經痛 (trigeminal neuralgia)」（L2）</span>
+
+來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01bllyd045eWxfTjRJaW1qaExFdVUwa05vZVVvVG5laU1DcVNfZDdjM3RsckdZVjczYVJxZ01tRjFWQVpCTWhpU0FsdDVraFRaVmtV?oc=5)
 
 ---
 
@@ -163,6 +223,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE53TlZvRkxTVFVHSEhoV1hQSV9seXlsdWZJYV9CNHN3WW54eUctR0tCcUprUTFtaVVQQ2dGRGJ2aHFSQWNSdVdNNnlMbEZ3RFdnLW9uZE9jdDdxV1NNcWV3Vk1vS0ZHMVBTdDcwQll6ZU9XX3BvVmpKZQ?oc=5)
+
+---
+
+### [明知兒子有癌症卻不予治療 密蘇里媽媽被控謀殺](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNRUdlTkJGYjhaXzlMU1R0dkw3ZjNpT2VnM2JaM08yTjFFZGFaLXdxdWprZERaak4wOTF3d3kzN0VtRzg2SGt2ZjFwaFR1a19XTEliOHVRT0IxXzVUZVhHT25B0gFnQVVfeXFMTnhhUFhrZEVDME84YlA2M0Itd0N1cmFURVNtOWZwUk16WkttaG5NeVk2dGhreDhLVFh5aHBIdzNLMEdwLUZVVzM2YnA3ak5KU0NRZ2ZNRV9rdkVMNmNFcG42cnlwRXNMcw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNRUdlTkJGYjhaXzlMU1R0dkw3ZjNpT2VnM2JaM08yTjFFZGFaLXdxdWprZERaak4wOTF3d3kzN0VtRzg2SGt2ZjFwaFR1a19XTEliOHVRT0IxXzVUZVhHT25B0gFnQVVfeXFMTnhhUFhrZEVDME84YlA2M0Itd0N1cmFURVNtOWZwUk16WkttaG5NeVk2dGhreDhLVFh5aHBIdzNLMEdwLUZVVzM2YnA3ak5KU0NRZ2ZNRV9rdkVMNmNFcG42cnlwRXNMcw?oc=5)
 
 ---
 

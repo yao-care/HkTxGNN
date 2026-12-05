@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Rivastigmine 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Rivastigmine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Rivastigmine 有什麼相關新聞？">
-<strong>Rivastigmine</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Rivastigmine</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
 
 ### [Dr.Orange・譚智勇EP1｜【視力正常也需警惕眼疾】青光眼威脅逾十二萬港人眼壓正常亦不可掉以輕心](https://news.google.com/rss/articles/CBMimgRBVV95cUxPTlQ1NE1NQzFJUllodEVjVHBURnVkeFpValVEY3ZrSmF4RktPZW5Ic2FrWW5Qb1JPZEwtajBWaVhHWlpoUHYyN0RGN2Z4QndVVTNwZUdVSGhKcS1zNl8xaDN5RWRCc1IwM1NjcnBORHNIdjV1YmxBTFc0N2dfaTZnbU4xOE1FT1Z5QWN1OU9tbENKemhPUHRCT0c1M3lkWGdwLTd6ME0tQmMtbGVOUnFuS0FheGh4c1V5aEI5YlR5b1o5SmdVT2dmdW0wU3Y4NDlmVHdRMmtmWjdLMmFPQmdjeElYSXdBVnI2WV9MSmdfbGJiVGFGWHRMWlJGTVFfbVpsOTJUTVVpYm12T1JSTlUwcHhOeWNjdEg3N0JMY1V5T0ZwTXliS2swd1d3RXY3WFc2RnA0aWpZNmswNFJjc3oxb3gzMDRwQmdxR1MzeUhTeTEyc3k3MFRLY2c2ejBZQ25iamZOblNvWHBoRXdKOGJ4V2xMSWlDR3FQOGNoWTEwU2JseGxEempxYVFIYWNxN3Z6NkM0cXdSTEJ0TlhWUGg2NkFKWVNBd055c0hRQjlEdEpWeTRiVWdjb3l4MjZWbUZxNHd1U1FyOFNDUmFobmZPOUdocy1uRUtQcWlxN19tNjFiVDJOdHdQZmw0bmlQTEF1ci0zcmlCQnEwSjNERU9WNVU5ZlUtR25HOWIzazNRWUdId2pmT2MweDdB?oc=5)
 
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「青光眼」→ 預測適應症「青光眼 (glaucoma)」（L5）</span>
 
 來源: [橙新聞](https://news.google.com/rss/articles/CBMimgRBVV95cUxPTlQ1NE1NQzFJUllodEVjVHBURnVkeFpValVEY3ZrSmF4RktPZW5Ic2FrWW5Qb1JPZEwtajBWaVhHWlpoUHYyN0RGN2Z4QndVVTNwZUdVSGhKcS1zNl8xaDN5RWRCc1IwM1NjcnBORHNIdjV1YmxBTFc0N2dfaTZnbU4xOE1FT1Z5QWN1OU9tbENKemhPUHRCT0c1M3lkWGdwLTd6ME0tQmMtbGVOUnFuS0FheGh4c1V5aEI5YlR5b1o5SmdVT2dmdW0wU3Y4NDlmVHdRMmtmWjdLMmFPQmdjeElYSXdBVnI2WV9MSmdfbGJiVGFGWHRMWlJGTVFfbVpsOTJUTVVpYm12T1JSTlUwcHhOeWNjdEg3N0JMY1V5T0ZwTXliS2swd1d3RXY3WFc2RnA0aWpZNmswNFJjc3oxb3gzMDRwQmdxR1MzeUhTeTEyc3k3MFRLY2c2ejBZQ25iamZOblNvWHBoRXdKOGJ4V2xMSWlDR3FQOGNoWTEwU2JseGxEempxYVFIYWNxN3Z6NkM0cXdSTEJ0TlhWUGg2NkFKWVNBd055c0hRQjlEdEpWeTRiVWdjb3l4MjZWbUZxNHd1U1FyOFNDUmFobmZPOUdocy1uRUtQcWlxN19tNjFiVDJOdHdQZmw0bmlQTEF1ci0zcmlCQnEwSjNERU9WNVU5ZlUtR25HOWIzazNRWUdId2pmT2MweDdB?oc=5)
+
+---
+
+### [政產學研投︱科研減低青光眼風險，中大與北京同仁醫院合作研發全新AI模型診斷眼科疾病 - etnet 經濟通](https://news.google.com/rss/articles/CBMitARBVV95cUxNdFNyQ3g4U3Q4SHJ5VnhUUV9Zcnhqb0tMNm9yMjVxSWNEX1BkTHFkaW1odUpXQmJuYkpkOWRXajJscmxsTXZxSnlpcGhvcUxsS1RfdUZiYy1qdE5NNjVseHBjSVlQa1ZTT0g2U2VnNTZjWDVXMzM4ajc4VG50Z3lRc3lBcVloNlRYa0JTbkFCMDNKZnAtVWZBSndRc0lrVnBNLThrMUlKeHYwZmtUVTQ3a2pQVERCd2xlX3hOTTJwcHNOd2lpeXFhUTZUNldzNTVTODE2Q0tUaENkRGphSTdlQWFFeUljU19xSXRPaGhUZjFHc0V6OWRHWGUyX0lCY21mTGx4THUwM3hRdTBtbWkxUmswNFdjbkpCV0U2aDVMMl9MemY0empOSHd1azRkUEl1NWhVRHRKZXlwNkotY2lueWpJdFlkWFlUZ2R4dWhlUVVxWkRETlV0TE8wQlNHRXZfNjRLQWo1VVFsTUt0Q2Z0NUtCZHYxWjdidGZDeTdDckVETEFmWGJMTkRreFhNblNHRWZjN295cVBHemg1MnlQbmRMOFBobHR4SEhOMW5OUzNUaWxiMS1qSS1aUHk0STI4MXVuRzB3TGdqdVpZT1dsa0Niem9BQ3RtZXBjaG5MWTVmeGdpNEdVYVpPVEVSMkV0Zl9nalI5aHZsSm5WQTBBeDJUSmpLYXpfQzlTaFpkZkNaeW9DSkIwajJoWXp6aEdfQ0VfNlhvN3FvTGwtYTlWWEZxdUc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 預測適應症「青光眼 (glaucoma)」（L5）</span>
+
+來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMitARBVV95cUxNdFNyQ3g4U3Q4SHJ5VnhUUV9Zcnhqb0tMNm9yMjVxSWNEX1BkTHFkaW1odUpXQmJuYkpkOWRXajJscmxsTXZxSnlpcGhvcUxsS1RfdUZiYy1qdE5NNjVseHBjSVlQa1ZTT0g2U2VnNTZjWDVXMzM4ajc4VG50Z3lRc3lBcVloNlRYa0JTbkFCMDNKZnAtVWZBSndRc0lrVnBNLThrMUlKeHYwZmtUVTQ3a2pQVERCd2xlX3hOTTJwcHNOd2lpeXFhUTZUNldzNTVTODE2Q0tUaENkRGphSTdlQWFFeUljU19xSXRPaGhUZjFHc0V6OWRHWGUyX0lCY21mTGx4THUwM3hRdTBtbWkxUmswNFdjbkpCV0U2aDVMMl9MemY0empOSHd1azRkUEl1NWhVRHRKZXlwNkotY2lueWpJdFlkWFlUZ2R4dWhlUVVxWkRETlV0TE8wQlNHRXZfNjRLQWo1VVFsTUt0Q2Z0NUtCZHYxWjdidGZDeTdDckVETEFmWGJMTkRreFhNblNHRWZjN295cVBHemg1MnlQbmRMOFBobHR4SEhOMW5OUzNUaWxiMS1qSS1aUHk0STI4MXVuRzB3TGdqdVpZT1dsa0Niem9BQ3RtZXBjaG5MWTVmeGdpNEdVYVpPVEVSMkV0Zl9nalI5aHZsSm5WQTBBeDJUSmpLYXpfQzlTaFpkZkNaeW9DSkIwajJoWXp6aEdfQ0VfNlhvN3FvTGwtYTlWWEZxdUc?oc=5)
 
 ---
 

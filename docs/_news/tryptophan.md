@@ -1,16 +1,139 @@
 ---
-layout: id_redirect
-permalink: /news/tryptophan/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Tryptophan 相關新聞"
+parent: 健康新聞
 nav_exclude: true
+description: "Tryptophan 的相關健康新聞報導。預測適應症 8 個。"
+permalink: /news/tryptophan/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/tryptophan/">
-<meta http-equiv="refresh" content="0; url=/drugs/tryptophan/">
-<script>location="/drugs/tryptophan/"</script>
-<a href="/drugs/tryptophan/">/drugs/tryptophan/</a>
-</html>
+
+# Tryptophan 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Tryptophan 有什麼相關新聞？">
+<strong>Tryptophan</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 8 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Tryptophan 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（8 個）</strong>:<ul>
+<li>不寧腿症候群 (restless legs syndrome)</li>
+<li>原發性遺傳性青光眼 (primary hereditary glaucoma)</li>
+<li>開角型青光眼 (open-angle glaucoma)</li>
+<li>失眠 (insomnia (disease))</li>
+<li>高鐵血紅素血症 (methemoglobinemia)</li>
+<li>methemoglobinemia, alpha type</li>
+<li>methemoglobin reductase deficiency</li>
+<li>先天性凝血酶原缺乏症 (congenital prothrombin deficiency)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/tryptophan/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（5 則）
+
+### [失眠10年日吞3顆安眠藥！73歲教授「睡前吃2顆奇異果」3個月戒藥](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYU2pyTWpXQ0d2VEJBb1FNckhzSGV4WWI0TlAzaU83Vnh2N2VEQUFncTVuS3hMdkJnRlRFelNtMUVmWEhFaVZ1eG5uLUI1R1FL0gFPQVVfeXFMTnpBN1dwaU4wRmpsMnJkTDBySkg5X3JISjg0Njg0ODZyaUJkWFFNTzcyWTlFSHp1SlZucFcxOVhGYWpPbi1PSEZ4TnVqa2tKdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYU2pyTWpXQ0d2VEJBb1FNckhzSGV4WWI0TlAzaU83Vnh2N2VEQUFncTVuS3hMdkJnRlRFelNtMUVmWEhFaVZ1eG5uLUI1R1FL0gFPQVVfeXFMTnpBN1dwaU4wRmpsMnJkTDBySkg5X3JISjg0Njg0ODZyaUJkWFFNTzcyWTlFSHp1SlZucFcxOVhGYWpPbi1PSEZ4TnVqa2tKdw?oc=5)
+
+---
+
+### [港中大研究：特發或孤立性睡眠障礙患者腦退化風險高](https://news.google.com/rss/articles/CBMib0FVX3lxTFBRY3RvY2JpYW4zUHZiSEZYb0piUFQ4VHpzVFM4TlBrM2dsV3c0WnVXRFFYUEIwNUFiOFBwMFUteWhoTllFa0tTYWN4d0kyOEFQWWFYQURUdmVmcW5QZjQ5MjJ6MkprZXMtQ2hfRVVBYw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">睡眠障礙</span>
+
+<span class="news-basis">對應：「睡眠障礙」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [www.hkcna.hk](https://news.google.com/rss/articles/CBMib0FVX3lxTFBRY3RvY2JpYW4zUHZiSEZYb0piUFQ4VHpzVFM4TlBrM2dsV3c0WnVXRFFYUEIwNUFiOFBwMFUteWhoTllFa0tTYWN4d0kyOEFQWWFYQURUdmVmcW5QZjQ5MjJ6MkprZXMtQ2hfRVVBYw?oc=5)
+
+---
+
+### [那英自揭曾患帶狀皰疹痛到失眠！生蛇入眼恐失明 專家揭預防方法](https://news.google.com/rss/articles/CBMiyANBVV95cUxQVmxfNkhuYlVGRDh0SzB2NFVZRG1XOGFBelNVck1fQ0xPVFVhSHRUQjFlMnVXRnd0cXEzSXE1Z2E2NjZ5UXBGSndzakx4c2k1UXo4aEtDU3QzcWE5VFpLdVZDc1VMaHd5NG10NDlNTXUxSXR2bFE5LUgzUG1qbXZQVVdIUmVOLXE5MS11OFFXXy1NWmJETmZYYm9LQy1IN0E0N3E5eG9wYVpVdldnWDFicXRHQ1JQZXZwX3dFRUtKbG9kdGUzTDN5OHRJSm16RUM0WHFFckVVdms4ck9xQ1NCWVgtREZtNWV6TC1oTlRqT1dGbXBmeFAtVnpiNTBIUlhwLTRvcE9uRDUxU2J5REI3UjZqWnVRQlphTV9ycmpyLW16QXhpN1FIUDRScll3RzNFOGhQdXFLWmlwRnFrY29hSVRpX3RrMVN0dWVsdkUyQ05Xc3BlXzA3cmszNUkxck1VVnpUc25naDlUTW1IYWhoNjRZaFJ3TWZSOXQ0bHpoZUVuVklKMDlnQ3pwMHdFOWgzQ1NmaW10ZURXb0xscTRGa28zT0RfTzN6Ung4bHZLaU1pTm5wcjZoelZBbllTdjVGdTYyc2dTYmc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiyANBVV95cUxQVmxfNkhuYlVGRDh0SzB2NFVZRG1XOGFBelNVck1fQ0xPVFVhSHRUQjFlMnVXRnd0cXEzSXE1Z2E2NjZ5UXBGSndzakx4c2k1UXo4aEtDU3QzcWE5VFpLdVZDc1VMaHd5NG10NDlNTXUxSXR2bFE5LUgzUG1qbXZQVVdIUmVOLXE5MS11OFFXXy1NWmJETmZYYm9LQy1IN0E0N3E5eG9wYVpVdldnWDFicXRHQ1JQZXZwX3dFRUtKbG9kdGUzTDN5OHRJSm16RUM0WHFFckVVdms4ck9xQ1NCWVgtREZtNWV6TC1oTlRqT1dGbXBmeFAtVnpiNTBIUlhwLTRvcE9uRDUxU2J5REI3UjZqWnVRQlphTV9ycmpyLW16QXhpN1FIUDRScll3RzNFOGhQdXFLWmlwRnFrY29hSVRpX3RrMVN0dWVsdkUyQ05Xc3BlXzA3cmszNUkxck1VVnpUc25naDlUTW1IYWhoNjRZaFJ3TWZSOXQ0bHpoZUVuVklKMDlnQ3pwMHdFOWgzQ1NmaW10ZURXb0xscTRGa28zT0RfTzN6Ung4bHZLaU1pTm5wcjZoelZBbllTdjVGdTYyc2dTYmc?oc=5)
+
+---
+
+### [譚詠麟因一事憂心失眠冒痘！醫揭「診斷紅線」特定原因失眠恐是適應障礙 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMic0FVX3lxTE01YUNVQ19JNGhTU183YXVZVWZPQ1oxck1hdVpoVGRkY1RZUDU1OVZTXzlqbEkwdTVaRmxjU3BZc09yRFgwTkFLeDFNNHNJM1hrbUNRQTQ2RzBUbHhma0ZEdGx6a25ZLWo2a2ZkZWhiYkZIa00?oc=5)
+
+2026-12-01 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMic0FVX3lxTE01YUNVQ19JNGhTU183YXVZVWZPQ1oxck1hdVpoVGRkY1RZUDU1OVZTXzlqbEkwdTVaRmxjU3BZc09yRFgwTkFLeDFNNHNJM1hrbUNRQTQ2RzBUbHhma0ZEdGx6a25ZLWo2a2ZkZWhiYkZIa00?oc=5)
+
+---
+
+### [選後失眠、半夜一直醒怎麼辦？醫揭何時該就醫 注意三大睡眠障礙情形](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISWxSdGNRczcxcE94YkZXN1JueXZrdklHMENScWtsVHJmTVJoNXlTZEFDcmVfbHl1TVU0N0pWNFpKRXozdkVUU2ZJWm9rR2110gFWQVVfeXFMTTloMXprSU1SbS1MNnRyT052bXFyWEJMREVwUTd2QkV3Uk1Ia3d6anc1bDlvSDlIRjh0OE1GSzZXM0E3ZW1xTlRwalhBQXhQdWM0LWM5QlE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISWxSdGNRczcxcE94YkZXN1JueXZrdklHMENScWtsVHJmTVJoNXlTZEFDcmVfbHl1TVU0N0pWNFpKRXozdkVUU2ZJWm9rR2110gFWQVVfeXFMTTloMXprSU1SbS1MNnRyT052bXFyWEJMREVwUTd2QkV3Uk1Ia3d6anc1bDlvSDlIRjh0OE1GSzZXM0E3ZW1xTlRwalhBQXhQdWM0LWM5QlE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

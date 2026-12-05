@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Iopromide 有什麼相關新聞？">
-<strong>Iopromide</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Iopromide</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/iopromide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（14 則）
 
 ### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
 
@@ -73,6 +73,16 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [討論牆 | 康康驚爆禿頭危機？自爆頭髮「是假的」靠髮片維持造型 他一句話戳中老化危機 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ENUpId2hNR3N3ZHU4bW9DQTFpMzRxY3gyM21FWGJsYlhYa3FqOEFSb2NJd1daQ2FydE9HcVdLVjE0bnloSExWdWpLTnZYM2FKaVJPVWFERHBzczk5MFc5c3VBamI?oc=5)
+
+2026-12-04 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ENUpId2hNR3N3ZHU4bW9DQTFpMzRxY3gyM21FWGJsYlhYa3FqOEFSb2NJd1daQ2FydE9HcVdLVjE0bnloSExWdWpLTnZYM2FKaVJPVWFERHBzczk5MFc5c3VBamI?oc=5)
+
+---
+
 ### [手指腫脹僵硬是關節炎？醫示警8大潛在疾病 伴隨2大症狀快就醫](https://news.google.com/rss/articles/CBMioANBVV95cUxQaXNMeGtzZE1KR3picmE1bVZ0Q1A2Sm1yRGsyajJQU2pQNEJJVEVJMGhlTzcxZjV3NERVUHNxQy1RejlmTUNDSmhiQkZjX3R4UDFyTTAydXlkX01IXzJYTFM2aHk3ODZ5S0tKRUVCNmdBRDhUa2ZYYkw4YUVEWlhxcXF5ZTNVWGYwa3o0R3hEclpyQ0xRSE91NklwVEpXSFRvdm1LVDliSzAzM2VxcVZqRTdMRDB6SWsxS1FVaDhDbG02bE90RXZkdzZ4NEtSb1lLeERxQ3c0WUNvbW5WLVpoOEVUdjZsM24td2dYbTJMTG5PUnpYTHk5SFl3V0JwcVN1M2cyUjJFVktHenpfOHR3aDN2amYtblFrVlNDOGFkSl9hTnIxcDJOZXZsaGZmb0U4NVY2YW1TOVliUjJxdU5vdXVocHVyYWZJcmRIMWJ4ajVOU3Uza1MyZG80Sll2eDlQVGsyVnNZQlJiT2RJdHVWbnhFTHFQeDVGQjNCdkJOMzFfN25fTlVTV2V6SEszeEliV3V3RWFOS2g5Q3Y2OXc5MQ?oc=5)
 
 2026-12-04 <span class="news-indication-tag">關節炎</span>
@@ -80,6 +90,86 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxQaXNMeGtzZE1KR3picmE1bVZ0Q1A2Sm1yRGsyajJQU2pQNEJJVEVJMGhlTzcxZjV3NERVUHNxQy1RejlmTUNDSmhiQkZjX3R4UDFyTTAydXlkX01IXzJYTFM2aHk3ODZ5S0tKRUVCNmdBRDhUa2ZYYkw4YUVEWlhxcXF5ZTNVWGYwa3o0R3hEclpyQ0xRSE91NklwVEpXSFRvdm1LVDliSzAzM2VxcVZqRTdMRDB6SWsxS1FVaDhDbG02bE90RXZkdzZ4NEtSb1lLeERxQ3c0WUNvbW5WLVpoOEVUdjZsM24td2dYbTJMTG5PUnpYTHk5SFl3V0JwcVN1M2cyUjJFVktHenpfOHR3aDN2amYtblFrVlNDOGFkSl9hTnIxcDJOZXZsaGZmb0U4NVY2YW1TOVliUjJxdU5vdXVocHVyYWZJcmRIMWJ4ajVOU3Uza1MyZG80Sll2eDlQVGsyVnNZQlJiT2RJdHVWbnhFTHFQeDVGQjNCdkJOMzFfN25fTlVTV2V6SEszeEliV3V3RWFOS2g5Q3Y2OXc5MQ?oc=5)
+
+---
+
+### [戴資穎擔心變禿頭　改變造型中還一度成為「包租婆」](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yRTlObEdXb1hpWjhhVnlmTnpaV2Nzb1luNkZpc2Rjanp1ODVubTkzRjN1Mjc2V1FOUXdLWUx1YjhDenhxMm1j0gFLQVVfeXFMTkZlaTVGbDFOanVzaUdhUmxkRUF6Q296NHpUcEJEUFF4RHU1czNRZ0VUOFJuZUZUU3JwZ0lPZVVtNkNjNlVSeHhxNGRv?oc=5)
+
+2026-12-03 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yRTlObEdXb1hpWjhhVnlmTnpaV2Nzb1luNkZpc2Rjanp1ODVubTkzRjN1Mjc2V1FOUXdLWUx1YjhDenhxMm1j0gFLQVVfeXFMTkZlaTVGbDFOanVzaUdhUmxkRUF6Q296NHpUcEJEUFF4RHU1czNRZ0VUOFJuZUZUU3JwZ0lPZVVtNkNjNlVSeHhxNGRv?oc=5)
+
+---
+
+### [康康驚爆禿頭危機？自爆頭髮「是假的」靠髮片維持造型 他一句話戳中老化危機](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hYmNSeXdsREd3MUgtRVJPQXVUZ2l6VTBTN2ZiRzBmdHl4OXVWXzNYZFc4cUNFTjJQMXFiWlVEX3N4UEJlalNTcUtaLVRyLU13eUFR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hYmNSeXdsREd3MUgtRVJPQXVUZ2l6VTBTN2ZiRzBmdHl4OXVWXzNYZFc4cUNFTjJQMXFiWlVEX3N4UEJlalNTcUtaLVRyLU13eUFR?oc=5)
+
+---
+
+### [關鍵時刻-廢太子胡春華嚇到「一夜禿頭」1203](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ncnM4cVlGQXR4c0U1QjFRVFktTG5hX0VrOG5FbzZSTDJ4VHpfMC1GcTBldkkwUTFoYk5VUE9BVlAtWVZhT0tEV285b042LWtsQ3pRR1ZrNFJWVmVzMEVVN3dmV05zV2N3RDZiVHRZTy1CanZhR2pz?oc=5)
+
+2026-12-03 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [美洲台灣日報](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ncnM4cVlGQXR4c0U1QjFRVFktTG5hX0VrOG5FbzZSTDJ4VHpfMC1GcTBldkkwUTFoYk5VUE9BVlAtWVZhT0tEV285b042LWtsQ3pRR1ZrNFJWVmVzMEVVN3dmV05zV2N3RDZiVHRZTy1CanZhR2pz?oc=5)
+
+---
+
+### [康康不藏了！爆禿頭危機「公開真實髮量」 靠髮片維持造型](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPOTNzWF9INmdfdlktdERseXZ5RHJVOUZmN2hOX1MzQzU4cEgxOGdhRUxqRS1qbGR0TVExckoyNUgwMDlZdDRKN0lNVGhueVA3eURpM1NKMUlCTC1Pb1BqbHVBSjg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPOTNzWF9INmdfdlktdERseXZ5RHJVOUZmN2hOX1MzQzU4cEgxOGdhRUxqRS1qbGR0TVExckoyNUgwMDlZdDRKN0lNVGhueVA3eURpM1NKMUlCTC1Pb1BqbHVBSjg?oc=5)
+
+---
+
+### [討論牆 | 太常尻尻會禿頭？ 醫解答「都市傳說」 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvcHd3QVNPTC1Ma09yeTlobVVyU1YxVktfMk02V0huVF9VRnpMdTFCaG5IamszbDdmTDZIQVQyMnlwaWk1TzI1NFlzeGp2R3BzUS1DWFNnSjFDLWJ5RTZEY2xFczc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvcHd3QVNPTC1Ma09yeTlobVVyU1YxVktfMk02V0huVF9VRnpMdTFCaG5IamszbDdmTDZIQVQyMnlwaWk1TzI1NFlzeGp2R3BzUS1DWFNnSjFDLWJ5RTZEY2xFczc?oc=5)
+
+---
+
+### [康康自曝禿頭危機！認戴髮片維持：我這是假的](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tWUxiTnZwVTFzQlBHNnhxcnpicUl6REM4SnNtUUpGZXlreVdaWjIyRHVJZ0pub21jVkJ1eFptcXM3bTJUbTJmRnhpQzRlY0hJd1hDdFFydUJPWHJq0gFiQVVfeXFMTXEzeDhSOGZNTGpQY3p3QUFBZ3laWmpVTFE2dS1VcU9qVVlnQzlpMDRFUzVVVXBVYkx2b3FxTnoyZm5LUUwyT2s4MEwtNXBrN1U0N2dmWXNBcXhPSGxhNDJPclE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tWUxiTnZwVTFzQlBHNnhxcnpicUl6REM4SnNtUUpGZXlreVdaWjIyRHVJZ0pub21jVkJ1eFptcXM3bTJUbTJmRnhpQzRlY0hJd1hDdFFydUJPWHJq0gFiQVVfeXFMTXEzeDhSOGZNTGpQY3p3QUFBZ3laWmpVTFE2dS1VcU9qVVlnQzlpMDRFUzVVVXBVYkx2b3FxTnoyZm5LUUwyT2s4MEwtNXBrN1U0N2dmWXNBcXhPSGxhNDJPclE?oc=5)
+
+---
+
+### [康康承認禿頭！戴髮片不藏了　自嘲「我這是假的」笑翻全場](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qdXBNbkZGWlpGT3pXVFdfUkxVUnFSbjJPNEZhZDVVVURpUFhha1J5a19pcGVVZVRFaDB6dHpDVWpkZTYtcVM5Vzg2WElFajZVdHfSAVJBVV95cUxPanVwTW5GRlpaRk96V1RXX1JMVVJxUm4yTzRGYWQ1VVVEaVBYYWtSeWtfaXBlVWVURWgwenR6Q1VqZGU2LXFTOVc4NlhJRWo2VXR3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qdXBNbkZGWlpGT3pXVFdfUkxVUnFSbjJPNEZhZDVVVURpUFhha1J5a19pcGVVZVRFaDB6dHpDVWpkZTYtcVM5Vzg2WElFajZVdHfSAVJBVV95cUxPanVwTW5GRlpaRk96V1RXX1JMVVJxUm4yTzRGYWQ1VVVEaVBYYWtSeWtfaXBlVWVURWgwenR6Q1VqZGU2LXFTOVc4NlhJRWo2VXR3?oc=5)
+
+---
+
+### [康康戴髮片不藏了！ 自爆禿頭危機「我這是假的」](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xQ3lTMmpzM0JtS1J0NDZmTl9VY2JHMTdpYlhuTFpOcTBHZnlST29rdnJtRXhRa2dFem81eF9ITUIwdXQ4YkpGY29CcWNSa3hRX2dhcG1odDlmd9IBX0FVX3lxTE5HRDEySUJzdms3Q0lwbzJCLW4yc2VEYlRJWjRjTnRNVjBoQ2RLVW9CbkFlbWdOVktEQzlSRkE1OENzLWRZbWhWODJqeWl5cGhiRU1GQ1F1LWdFSmVCTjJF?oc=5)
+
+2026-12-03 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [噓！星聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xQ3lTMmpzM0JtS1J0NDZmTl9VY2JHMTdpYlhuTFpOcTBHZnlST29rdnJtRXhRa2dFem81eF9ITUIwdXQ4YkpGY29CcWNSa3hRX2dhcG1odDlmd9IBX0FVX3lxTE5HRDEySUJzdms3Q0lwbzJCLW4yc2VEYlRJWjRjTnRNVjBoQ2RLVW9CbkFlbWdOVktEQzlSRkE1OENzLWRZbWhWODJqeWl5cGhiRU1GQ1F1LWdFSmVCTjJF?oc=5)
 
 ---
 
