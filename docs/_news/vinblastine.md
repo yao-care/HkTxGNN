@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Vinblastine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Vinblastine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Vinblastine 有什麼相關新聞？">
-<strong>Vinblastine</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Vinblastine</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/vinblastine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
 
 ### [殺癌也要保造血 白血病細胞療法新進展](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lRUs2dnNnMzR5ZFp5OFI2NDdiMzdQNy1WV2RjMF94Tzk3WXhUcjVjZTJBR1R6MjdSdDZFYXRiRDd1VVFMc1o5TS00TUswR0U3c3c?oc=5)
 
@@ -191,6 +191,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE53TlZvRkxTVFVHSEhoV1hQSV9seXlsdWZJYV9CNHN3WW54eUctR0tCcUprUTFtaVVQQ2dGRGJ2aHFSQWNSdVdNNnlMbEZ3RFdnLW9uZE9jdDdxV1NNcWV3Vk1vS0ZHMVBTdDcwQll6ZU9XX3BvVmpKZQ?oc=5)
+
+---
+
+### [David Sinclair 的抗老研究更新：人類老化逆轉、癌症治癒與AI 藥物開發#317｜Peter Diamandis - BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXM0FkR0MxTmowaGNRY2RMNlNVNWp2N1lrRDhiaGlyUEZhVEh6SHgtQXpBU1F1MFBSUFRKVmwyY21xbWZuWWhfUldaWG5lTm9RNktEaVpwZ0Exc3ZiZjZCOU84RQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXM0FkR0MxTmowaGNRY2RMNlNVNWp2N1lrRDhiaGlyUEZhVEh6SHgtQXpBU1F1MFBSUFRKVmwyY21xbWZuWWhfUldaWG5lTm9RNktEaVpwZ0Exc3ZiZjZCOU84RQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "感冒 (common cold) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "感冒 (common cold) 的相關健康新聞報導。16 則新聞、11 個相關藥物。"
+description: "感冒 (common cold) 的相關健康新聞報導。19 則新聞、11 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # 感冒 (common cold) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="感冒 (common cold) 有什麼相關新聞？">
-<strong>感冒 (common cold)</strong> 目前有 <strong>16 則</strong>相關新聞報導，11 個相關藥物。
+<strong>感冒 (common cold)</strong> 目前有 <strong>19 則</strong>相關新聞報導，11 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（19 則）
 
 ### [秘魯強制絕育計畫，超過 30 萬女性受害！只是看感冒卻被結紮，受害者至今沒討回公道 - A Day Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxQRk52T2I5UXBiSzQ2WWRfQVJ2RldQTWhsSmE3WFJCZ1lUMXpYY3RHNms0OUIxa01mQTJ0cEJoRm4tUUtPN1ZVYjRhelhGY1lBYjF0bVVoOTBaUWlQbHdITExQS3JnQ0FVTTcxOHNJQjdDTHFzd1V6eFpDa25QN21NdVY5VHlCR3pYSGZZVWdKVDBUb2V1XzdpX3dHWXJGQQ?oc=5)
 
@@ -148,6 +148,30 @@ last_modified_at: 2026-12-04
 2026-12-02
 
 來源: [元丰傳媒](https://news.google.com/rss/articles/CBMibkFVX3lxTE9KUll3di0zclEyZy1YOFdCd1VTcTFpQTE4ajBCOHFZM01OSVRYenFCcFBHSm1IR0dHV3VTMzhmOThrNHF1U3JvUTI5ZWt4TEY1eElVVnZUV2FJdFhNNU1RelAwYVlaLVg1eGhqcktn?oc=5)
+
+---
+
+### [久咳多痰易喘別當感冒或老化 苗栗醫院提醒恐是肺阻塞警訊 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQMkl0S2dKMGRBZFJ6TVZwZjNFc2p3T3l3V3pZZ1hKaFFGbXpHaDNiaHBpamc1eUtNdXF2YUZyczRIUjZtMHhfNlBkMGlSRTBoUDZVWVN2Q05DSmFiMnd1bEZTRkZQTU1pZnNObVVxakFELTVGa0NlendWRno2R3p0MmQyb09DNldKNjdseGsyNE9fUGdVTjc3dG9Rd0Z1ZGVxQ3ltckd3S1F1UVFtUVplTmxGbk9FakJtTXFvN3E0dXJ6MlJnUjZ0RmpBRzRCVjNsNklPZFlfYUtpVVNLRzViYmVMNkhMWTRzb3ZyVU1UQjV1NkNxU243aEdrbjZXMkIxUlRWR3ZsekFiTE5NS3hsZVZ6YkZPR2ZkZzVqSk9sYXNyajluSW9Jak9UVlNTLU9UcjdPR2FVMzY1VmlLTW5nSWtvdnVuS1VhNTdYVlFfQk9BS0x6TjVIRncyelM2ZjRfLXo3VGhnb19mX2tneXN0N3NyVEVoOTdpOTdDRjVvZWM?oc=5)
+
+2026-12-02
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQMkl0S2dKMGRBZFJ6TVZwZjNFc2p3T3l3V3pZZ1hKaFFGbXpHaDNiaHBpamc1eUtNdXF2YUZyczRIUjZtMHhfNlBkMGlSRTBoUDZVWVN2Q05DSmFiMnd1bEZTRkZQTU1pZnNObVVxakFELTVGa0NlendWRno2R3p0MmQyb09DNldKNjdseGsyNE9fUGdVTjc3dG9Rd0Z1ZGVxQ3ltckd3S1F1UVFtUVplTmxGbk9FakJtTXFvN3E0dXJ6MlJnUjZ0RmpBRzRCVjNsNklPZFlfYUtpVVNLRzViYmVMNkhMWTRzb3ZyVU1UQjV1NkNxU243aEdrbjZXMkIxUlRWR3ZsekFiTE5NS3hsZVZ6YkZPR2ZkZzVqSk9sYXNyajluSW9Jak9UVlNTLU9UcjdPR2FVMzY1VmlLTW5nSWtvdnVuS1VhNTdYVlFfQk9BS0x6TjVIRncyelM2ZjRfLXo3VGhnb19mX2tneXN0N3NyVEVoOTdpOTdDRjVvZWM?oc=5)
+
+---
+
+### [喝酒不只傷肝！英25萬人大型研究 揭2類酒與急性腎損傷風險有關](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NQzJTVFJhejgyZnZqWENVaVhURTl6bW9fWUtwd0tUQWx2Q3FtY0hGSFZac19DMTNSaGZSLUljTmdVU1hGV29DZ1psa3dRa0NHeUNHMnpONA?oc=5)
+
+2026-12-02
+
+來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NQzJTVFJhejgyZnZqWENVaVhURTl6bW9fWUtwd0tUQWx2Q3FtY0hGSFZac19DMTNSaGZSLUljTmdVU1hGV29DZ1psa3dRa0NHeUNHMnpONA?oc=5)
+
+---
+
+### [冬季肺阻塞急性惡化風險增加 醫師提醒留意肺部健康警訊別當成感冒](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NS2VLdDdRNHRKNnJzemFoQzBrVjFScmxCam5OVzFqSnI2aEdaS0wxTGhBZFJ6aXF0ZFZRa1A0X1U3QlBmRzBMRHpPT1JDY0hs0gFWQVVfeXFMT0pIRkI4ZmlxYVNiYV8zdHhIbEpnWlRaSUh3NFFIUndoOWdMV3B1eEdIcURpelIyUEpRY1pBV1FDUzJPcFgxMTJESjJmNE1tMnFCOC04ZlE?oc=5)
+
+2026-12-02
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NS2VLdDdRNHRKNnJzemFoQzBrVjFScmxCam5OVzFqSnI2aEdaS0wxTGhBZFJ6aXF0ZFZRa1A0X1U3QlBmRzBMRHpPT1JDY0hs0gFWQVVfeXFMT0pIRkI4ZmlxYVNiYV8zdHhIbEpnWlRaSUh3NFFIUndoOWdMV3B1eEdIcURpelIyUEpRY1pBV1FDUzJPcFgxMTJESjJmNE1tMnFCOC04ZlE?oc=5)
 
 ---
 

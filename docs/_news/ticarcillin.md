@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ticarcillin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/ticarcillin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Ticarcillin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Ticarcillin 有什麼相關新聞？">
-<strong>Ticarcillin</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ticarcillin</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/ticarcillin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（4 則）
 
 ### [「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
 
@@ -51,6 +51,36 @@ last_modified_at: 2026-12-03
 <span class="news-basis">對應：「肺炎」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
+
+---
+
+### [成人肺炎鏈球菌疫苗多久打一次？公費資格與風險族群自我檢測](https://news.google.com/rss/articles/CBMiowNBVV95cUxQYXIwYWhzRkg5WWVyckdQZ3RlLV9mTDV6bWlJb2ZGSjhLTC1QbWViMndEdlRLWU00S2pMZjZDYlNkU0JJMXN4eEtYU3JnUVkwclNiaDlMRTFMN1Jrdy1ocjFXbFkzXzIwLThPSHBodVhlVlNvUzFRdHBPU3V4YXE2Zmp0djE1MG5ZOUZaZDZtY3Y2RmtBVXJhN25yQW11YWx1NDlMcjBrOFR0MWVONk4tSHFxNHhSQzVvRFpUckFlY0dRRjJfMXNCaTR4Q3gta1dpSFE0OGcxYmVRQktuMXZYOWhGcWJkcmVBc3RJZFBDRzlNbldLMmRITElxdE9yYWFlRHB3ZXMwdXljeVl0U1hPS0drNzVwUDcyU3VabXJVeTgtcDE4bDlzWVg4Nmh6MDU3TklIM2JNZy1YYmxxNDF0TVlyQ0VGQnpSaG52aWY4dkt1UURmWVBOT3FNeDNDMGlUX1Q2N2RhLUVfSHJMdWdWMEVrWEFlZnc1cnhiZXdkSkRsZGFzM3ZaVHRheVlndlFFQnFQQkhsbVRwT1RyN1JpSXFqaw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiowNBVV95cUxQYXIwYWhzRkg5WWVyckdQZ3RlLV9mTDV6bWlJb2ZGSjhLTC1QbWViMndEdlRLWU00S2pMZjZDYlNkU0JJMXN4eEtYU3JnUVkwclNiaDlMRTFMN1Jrdy1ocjFXbFkzXzIwLThPSHBodVhlVlNvUzFRdHBPU3V4YXE2Zmp0djE1MG5ZOUZaZDZtY3Y2RmtBVXJhN25yQW11YWx1NDlMcjBrOFR0MWVONk4tSHFxNHhSQzVvRFpUckFlY0dRRjJfMXNCaTR4Q3gta1dpSFE0OGcxYmVRQktuMXZYOWhGcWJkcmVBc3RJZFBDRzlNbldLMmRITElxdE9yYWFlRHB3ZXMwdXljeVl0U1hPS0drNzVwUDcyU3VabXJVeTgtcDE4bDlzWVg4Nmh6MDU3TklIM2JNZy1YYmxxNDF0TVlyQ0VGQnpSaG52aWY4dkt1UURmWVBOT3FNeDNDMGlUX1Q2N2RhLUVfSHJMdWdWMEVrWEFlZnc1cnhiZXdkSkRsZGFzM3ZaVHRheVlndlFFQnFQQkhsbVRwT1RyN1JpSXFqaw?oc=5)
+
+---
+
+### [抽菸逾60年！8旬翁肺炎出院又命危 胸腔清出700毫升膿液險窒息](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XMlZmMEltZnpvOW1xN1VfbkNfOHBVNGl1THJVVDFONjhSVDQ4Nm9VNV9aTTVFeUxlLTZOaVNlVmtTLWZDbS1DSEZLR0c0dVFnTDJRSXFHeU15ZWhjbW8xdDFtSHQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XMlZmMEltZnpvOW1xN1VfbkNfOHBVNGl1THJVVDFONjhSVDQ4Nm9VNV9aTTVFeUxlLTZOaVNlVmtTLWZDbS1DSEZLR0c0dVFnTDJRSXFHeU15ZWhjbW8xdDFtSHQ?oc=5)
+
+---
+
+### [保健》左流右新不夠 提升肺炎鏈球菌防護](https://news.google.com/rss/articles/CBMia0FVX3lxTFBhTkloSE9vb1RMa0t0alB4QnplZV9IMVlLejlaSEFGNGluV3dPYVplQWFHemlTdV92TVRmZnRlRThxVlRzN3RucjA3ZDJ6WXVVWUdHMEJhenJlWFRYeFJ3dHp5TTlRUk9qanIw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTFBhTkloSE9vb1RMa0t0alB4QnplZV9IMVlLejlaSEFGNGluV3dPYVplQWFHemlTdV92TVRmZnRlRThxVlRzN3RucjA3ZDJ6WXVVWUdHMEJhenJlWFRYeFJ3dHp5TTlRUk9qanIw?oc=5)
 
 ---
 

@@ -1,16 +1,111 @@
 ---
-layout: id_redirect
-permalink: /news/nonivamide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nonivamide 相關新聞"
+parent: 健康新聞
 nav_exclude: true
+description: "Nonivamide 的相關健康新聞報導。預測適應症 10 個。"
+permalink: /news/nonivamide/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/nonivamide/">
-<meta http-equiv="refresh" content="0; url=/drugs/nonivamide/">
-<script>location="/drugs/nonivamide/"</script>
-<a href="/drugs/nonivamide/">/drugs/nonivamide/</a>
-</html>
+
+# Nonivamide 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Nonivamide 有什麼相關新聞？">
+<strong>Nonivamide</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Nonivamide 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（10 個）</strong>:<ul>
+<li>肺高壓 (pulmonary hypertension)</li>
+<li>peripheral arterial disease</li>
+<li>acute lymphoblastic leukemia (disease)</li>
+<li>後側彎性心臟病 (kyphoscoliotic heart disease)</li>
+<li>peripheral vascular disease</li>
+<li>心室頻脈 (ventricular tachycardia)</li>
+<li>過敏性休克 (anaphylaxis)</li>
+<li>偏頭痛 (migraine disorder)</li>
+<li>兒茶酚胺敏感性多形性室性心搏過速 (catecholaminergic polymorphic ventricular tachycardia)</li>
+<li>intermittent vascular claudication</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/nonivamide/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（2 則）
+
+### [討論牆 | 遭蜂螫後呼吸困難、喉嚨緊縮 醫：當心致命過敏性休克 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
+
+2026-12-03 <span class="news-indication-tag">過敏性休克</span>
+
+<span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
+
+---
+
+### [討論牆 | 優格姐姐蕁麻疹突發過敏性休克 胞弟CPR救命！親揭生死瞬間 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
+
+2026-12-02 <span class="news-indication-tag">過敏性休克</span>
+
+<span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

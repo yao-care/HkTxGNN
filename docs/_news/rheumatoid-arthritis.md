@@ -1,0 +1,112 @@
+---
+layout: default
+title: "類風濕性關節炎 (rheumatoid arthritis) 相關新聞"
+parent: 健康新聞
+nav_exclude: true
+description: "類風濕性關節炎 (rheumatoid arthritis) 的相關健康新聞報導。3 則新聞、47 個相關藥物。"
+permalink: /news/rheumatoid-arthritis/
+last_modified_at: 2026-12-05
+---
+
+# 類風濕性關節炎 (rheumatoid arthritis) 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="類風濕性關節炎 (rheumatoid arthritis) 有什麼相關新聞？">
+<strong>類風濕性關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>3 則</strong>相關新聞報導，47 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「類風濕性關節炎」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
+<ul>
+<li><a href="{{ '/drugs/amiodarone/' | relative_url }}">Amiodarone</a></li>
+<li><a href="{{ '/drugs/bosentan/' | relative_url }}">Bosentan</a></li>
+<li><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Cabazitaxel</a></li>
+<li><a href="{{ '/drugs/cabotegravir/' | relative_url }}">Cabotegravir</a></li>
+<li><a href="{{ '/drugs/capmatinib/' | relative_url }}">Capmatinib</a></li>
+<li><a href="{{ '/drugs/cefditoren/' | relative_url }}">Cefditoren</a></li>
+<li><a href="{{ '/drugs/cefoperazone/' | relative_url }}">Cefoperazone</a></li>
+<li><a href="{{ '/drugs/cefpodoxime/' | relative_url }}">Cefpodoxime</a></li>
+<li><a href="{{ '/drugs/chlorzoxazone/' | relative_url }}">Chlorzoxazone</a></li>
+<li><a href="{{ '/drugs/cidofovir/' | relative_url }}">Cidofovir</a></li>
+<li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
+<li><a href="{{ '/drugs/daptomycin/' | relative_url }}">Daptomycin</a></li>
+<li><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Dexketoprofen</a></li>
+<li><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Erdafitinib</a></li>
+<li><a href="{{ '/drugs/flucloxacillin/' | relative_url }}">Flucloxacillin</a></li>
+<li><a href="{{ '/drugs/fluorescein/' | relative_url }}">Fluorescein</a></li>
+<li><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Fulvestrant</a></li>
+<li><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">Gemfibrozil</a></li>
+<li><a href="{{ '/drugs/iodixanol/' | relative_url }}">Iodixanol</a></li>
+<li><a href="{{ '/drugs/iopromide/' | relative_url }}">Iopromide</a></li>
+<li><a href="{{ '/drugs/ioversol/' | relative_url }}">Ioversol</a></li>
+<li><a href="{{ '/drugs/levocarnitine/' | relative_url }}">Levocarnitine</a></li>
+<li><a href="{{ '/drugs/levocetirizine/' | relative_url }}">Levocetirizine</a></li>
+<li><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">Lurbinectedin</a></li>
+<li><a href="{{ '/drugs/mesalazine/' | relative_url }}">Mesalazine</a></li>
+<li><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">Nitrofurantoin</a></li>
+<li><a href="{{ '/drugs/palbociclib/' | relative_url }}">Palbociclib</a></li>
+<li><a href="{{ '/drugs/piperacillin/' | relative_url }}">Piperacillin</a></li>
+<li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
+<li><a href="{{ '/drugs/rifampicin/' | relative_url }}">Rifampicin</a></li>
+<li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
+<li><a href="{{ '/drugs/sacubitril/' | relative_url }}">Sacubitril</a></li>
+<li><a href="{{ '/drugs/siponimod/' | relative_url }}">Siponimod</a></li>
+<li><a href="{{ '/drugs/warfarin/' | relative_url }}">Warfarin</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>原適應症提及此疾病的藥物</strong>
+<p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
+<ul>
+<li><a href="{{ '/drugs/etofenamate/' | relative_url }}">Etofenamate</a></li>
+<li><a href="{{ '/drugs/ibuprofen/' | relative_url }}">Ibuprofen</a></li>
+<li><a href="{{ '/drugs/indomethacin/' | relative_url }}">Indomethacin</a></li>
+<li><a href="{{ '/drugs/ketoprofen/' | relative_url }}">Ketoprofen</a></li>
+<li><a href="{{ '/drugs/meloxicam/' | relative_url }}">Meloxicam</a></li>
+<li><a href="{{ '/drugs/methotrexate/' | relative_url }}">Methotrexate</a></li>
+<li><a href="{{ '/drugs/piroxicam/' | relative_url }}">Piroxicam</a></li>
+<li><a href="{{ '/drugs/tramadol/' | relative_url }}">Tramadol</a></li>
+<li><a href="{{ '/drugs/upadacitinib/' | relative_url }}">Upadacitinib</a></li>
+<li><a href="{{ '/drugs/ustekinumab/' | relative_url }}">Ustekinumab</a></li>
+</ul>
+</div>
+
+## 相關新聞（3 則）
+
+### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
+
+2026-12-04
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
+
+---
+
+### [手指腫脹僵硬是關節炎？醫示警8大潛在疾病 伴隨2大症狀快就醫](https://news.google.com/rss/articles/CBMioANBVV95cUxQaXNMeGtzZE1KR3picmE1bVZ0Q1A2Sm1yRGsyajJQU2pQNEJJVEVJMGhlTzcxZjV3NERVUHNxQy1RejlmTUNDSmhiQkZjX3R4UDFyTTAydXlkX01IXzJYTFM2aHk3ODZ5S0tKRUVCNmdBRDhUa2ZYYkw4YUVEWlhxcXF5ZTNVWGYwa3o0R3hEclpyQ0xRSE91NklwVEpXSFRvdm1LVDliSzAzM2VxcVZqRTdMRDB6SWsxS1FVaDhDbG02bE90RXZkdzZ4NEtSb1lLeERxQ3c0WUNvbW5WLVpoOEVUdjZsM24td2dYbTJMTG5PUnpYTHk5SFl3V0JwcVN1M2cyUjJFVktHenpfOHR3aDN2amYtblFrVlNDOGFkSl9hTnIxcDJOZXZsaGZmb0U4NVY2YW1TOVliUjJxdU5vdXVocHVyYWZJcmRIMWJ4ajVOU3Uza1MyZG80Sll2eDlQVGsyVnNZQlJiT2RJdHVWbnhFTHFQeDVGQjNCdkJOMzFfN25fTlVTV2V6SEszeEliV3V3RWFOS2g5Q3Y2OXc5MQ?oc=5)
+
+2026-12-04
+
+來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxQaXNMeGtzZE1KR3picmE1bVZ0Q1A2Sm1yRGsyajJQU2pQNEJJVEVJMGhlTzcxZjV3NERVUHNxQy1RejlmTUNDSmhiQkZjX3R4UDFyTTAydXlkX01IXzJYTFM2aHk3ODZ5S0tKRUVCNmdBRDhUa2ZYYkw4YUVEWlhxcXF5ZTNVWGYwa3o0R3hEclpyQ0xRSE91NklwVEpXSFRvdm1LVDliSzAzM2VxcVZqRTdMRDB6SWsxS1FVaDhDbG02bE90RXZkdzZ4NEtSb1lLeERxQ3c0WUNvbW5WLVpoOEVUdjZsM24td2dYbTJMTG5PUnpYTHk5SFl3V0JwcVN1M2cyUjJFVktHenpfOHR3aDN2amYtblFrVlNDOGFkSl9hTnIxcDJOZXZsaGZmb0U4NVY2YW1TOVliUjJxdU5vdXVocHVyYWZJcmRIMWJ4ajVOU3Uza1MyZG80Sll2eDlQVGsyVnNZQlJiT2RJdHVWbnhFTHFQeDVGQjNCdkJOMzFfN25fTlVTV2V6SEszeEliV3V3RWFOS2g5Q3Y2OXc5MQ?oc=5)
+
+---
+
+### [嘴破、紅疹、關節痛是警訊！風濕免疫失調恐傷全身器官醫籲及早揪病因- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDZueEJaMTNBenVBZWNaRE5EUVJ5c29Ib19RQzRtM1lOU2FCNjJnel9na0VCZ2V4OFhJQ0Y5YzdoN1RpWUdiQVhtVW1YRjdKaFpPN18tLXEybVZTaXBWV0htdmxHdGs5RDhfZ0I5SndSVEVBMmYwTmVfYUUtSGF3V0tpVXJVbVZVTjd5Zm1OLVJFaEU?oc=5)
+
+2026-11-30
+
+來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDZueEJaMTNBenVBZWNaRE5EUVJ5c29Ib19RQzRtM1lOU2FCNjJnel9na0VCZ2V4OFhJQ0Y5YzdoN1RpWUdiQVhtVW1YRjdKaFpPN18tLXEybVZTaXBWV0htdmxHdGs5RDhfZ0I5SndSVEVBMmYwTmVfYUUtSGF3V0tpVXJVbVZVTjd5Zm1OLVJFaEU?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>

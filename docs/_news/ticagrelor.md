@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ticagrelor 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/ticagrelor/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Ticagrelor 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Ticagrelor 有什麼相關新聞？">
-<strong>Ticagrelor</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ticagrelor</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（4 則）
+
+### [理大突破性研究揭示骨關節炎「血管病因」新機制 開拓治療新靶點](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVNtMlItanJkQkp3eTFlOGtsS0xQUzN2QmQ1eHd5dVR0UW5obE5SZGxmYjd2SDBxTGw3YkdrU1JfY3p6WG5adElRQXJ6OEtOcnRDbnFCR0ZKaGFWUEpMalFLZW9oaFBKSXdpV2ZyZTM0eGZYRUhwMWlybTVENkV5TVJQMTdyUVdyUV9Pc2l4NUM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">血管病</span> <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「血管病」→ 原適應症</span>
+
+來源: [紫荊網](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVNtMlItanJkQkp3eTFlOGtsS0xQUzN2QmQ1eHd5dVR0UW5obE5SZGxmYjd2SDBxTGw3YkdrU1JfY3p6WG5adElRQXJ6OEtOcnRDbnFCR0ZKaGFWUEpMalFLZW9oaFBKSXdpV2ZyZTM0eGZYRUhwMWlybTVENkV5TVJQMTdyUVdyUV9Pc2l4NUM?oc=5)
+
+---
+
+### [理大、港大聯合研究 | 骨關節炎的「血管病因」新機制](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yejgwbzM1S0FZVU9wRDFoS1NzVWR4T2s4ajBNaVpWckJPaWpGaVR2MERxR2xsemtvZ3prMFkxTXdRLVRkUlhrdWlxNWlOdlU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">血管病</span> <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「血管病」→ 原適應症</span>
+
+來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yejgwbzM1S0FZVU9wRDFoS1NzVWR4T2s4ajBNaVpWckJPaWpGaVR2MERxR2xsemtvZ3prMFkxTXdRLVRkUlhrdWlxNWlOdlU?oc=5)
+
+---
 
 ### [【心血管疾病】醫卓所推臨牀指引：慢性冠心病先用藥改生活習慣 忌直接「通波仔」](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
 

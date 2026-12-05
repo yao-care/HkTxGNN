@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pramipexole 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Pramipexole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Pramipexole 有什麼相關新聞？">
-<strong>Pramipexole</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Pramipexole</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/pramipexole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
 
 ### [炎明熹首任School Tour司儀零怯場 劉浩龍唱《思覺失調》掀全場大合唱](https://news.google.com/rss/articles/CBMiigNBVV95cUxPcEJhY3h1MmMzOGRtWnVwTXI2TWhGLTdNTl85aVpMa1JpZWY2eG9maWQ5Y0NBclJmM2dpQ3VoWGp2b3JkdTEwbHJ0dDhmX1ZhWVNGZTlRSXItQWs1WUVKdjFzdS1NcGxTa0J3RnBVMXdxY3RhNU56QThidTJOc1VBWWkzbmFhamhicnJaRTY5anFrNG9WX3o1UFpnQ3VqLVlQTDVWa2w2QWVfbzl4NEc2U0NaWW52eGVNRzBrLTNhaEo3QnAwQ1Z4UTJvak95cHZxWWxmU1lxMmMzQTNBeUFWQkZvQmNpcUtIUmtXQ2FPM0JHMkxlNjNNZjZJV3RQWUxyaXJPRzNiSWpiMmREX08xX0NmdjdPajJPSHU2RE55UDBjUXVfWDhBT1ktb0VnMUlDS2dBWERSZHRmY1JEMVBId2MxdGd6RVctem1nQVdUbVRZQVBFb2VaVUFDSXRDVWt5d1M5bmJWdlNQemVBTFBjYWpaQ2NLWlJFM2h5aklLXzg3ckFXMGVHQ0Vn?oc=5)
 
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">對應：「思覺失調症」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
 
 來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcUlvSUx4anB4Nk5walpkUVU1RjhQMnJhV21xWUZRQU41SGJsOGdFYjBYbnJ2blVXbGVrR3NlZFZrOVY0enJXa2FkQjdka0JLUGFFb0p0N1Nqd3lPaC1NY1JLRnVjUHBLaDBVTQ?oc=5)
+
+---
+
+### [屯門過度活躍症男童行為不當遭趕離家 51歲父親涉虐兒被捕](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEVvbDNycmdqNXJqZ21HSkNpdjhmRWZ1U1pCZC1lMkdUMGl2b1VJQVNVeVBhcS1Hc2xQZ3p0MWN4VFhuTVlKYkx4TERBVWtuTlNfYWhQQ2VkbkRBczBJeUtKYkhlM0Z3R0lpZks2bU5OVmFEbkZ6WGJzZUVlRHl6cjhacVFQelJJWmpV?oc=5)
+
+2026-11-29 <span class="news-indication-tag">過度活躍症</span>
+
+<span class="news-basis">對應：「過度活躍症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L4）</span>
+
+來源: [on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEVvbDNycmdqNXJqZ21HSkNpdjhmRWZ1U1pCZC1lMkdUMGl2b1VJQVNVeVBhcS1Hc2xQZ3p0MWN4VFhuTVlKYkx4TERBVWtuTlNfYWhQQ2VkbkRBczBJeUtKYkhlM0Z3R0lpZks2bU5OVmFEbkZ6WGJzZUVlRHl6cjhacVFQelJJWmpV?oc=5)
 
 ---
 

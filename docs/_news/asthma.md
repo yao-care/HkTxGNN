@@ -1,0 +1,48 @@
+---
+layout: default
+title: "氣喘 (asthma) 相關新聞"
+parent: 健康新聞
+nav_exclude: true
+description: "氣喘 (asthma) 的相關健康新聞報導。1 則新聞、4 個相關藥物。"
+permalink: /news/asthma/
+last_modified_at: 2026-12-05
+---
+
+# 氣喘 (asthma) 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="氣喘 (asthma) 有什麼相關新聞？">
+<strong>氣喘 (asthma)</strong> 目前有 <strong>1 則</strong>相關新聞報導，4 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「氣喘」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>原適應症提及此疾病的藥物</strong>
+<p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
+<ul>
+<li><a href="{{ '/drugs/ciclesonide/' | relative_url }}">Ciclesonide</a></li>
+<li><a href="{{ '/drugs/salbutamol/' | relative_url }}">Salbutamol</a></li>
+<li><a href="{{ '/drugs/theophylline/' | relative_url }}">Theophylline</a></li>
+</ul>
+</div>
+
+## 相關新聞（1 則）
+
+### [氣喘與COPD照護制度持續完善 兩學會推動專科醫師培育與健保給付銜接](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEdUFyTGZuVVptZDBYRjc5dGtPblhUeUY3TWJqbWRFNDRMMzBTdFp6SEpUemhEakh0MnVQRVVFMzY4bjgxb0RSUkNkVVlRZw?oc=5)
+
+2026-12-02
+
+來源: [天下雜誌](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEdUFyTGZuVVptZDBYRjc5dGtPblhUeUY3TWJqbWRFNDRMMzBTdFp6SEpUemhEakh0MnVQRVVFMzY4bjgxb0RSUkNkVVlRZw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>

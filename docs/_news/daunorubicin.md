@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Daunorubicin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Daunorubicin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Daunorubicin 有什麼相關新聞？">
-<strong>Daunorubicin</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Daunorubicin</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（21 則）
+
+### [肺癌標靶藥一年自費破百萬！健保12月擴大癌藥給付，乳癌、卵巢癌也受惠…癌友淚謝「真的很需要」](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT19FdkZKT3U0V2wwb01OT3hwdE5KSmYtWFVvWlJuQXlKYUJmZGNzdUFUeG9zbDhMcUhGSGk1WUpZSWZHZXVqd09GRl9wa3ozRS04WEZSWTdQOHJHZ3Q1eFUzWGE1Sk9jU0psOEVJYTVHQ1U2b2I2d1BsTQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）</span>
+
+來源: [幸福熟齡](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT19FdkZKT3U0V2wwb01OT3hwdE5KSmYtWFVvWlJuQXlKYUJmZGNzdUFUeG9zbDhMcUhGSGk1WUpZSWZHZXVqd09GRl9wa3ozRS04WEZSWTdQOHJHZ3Q1eFUzWGE1Sk9jU0psOEVJYTVHQ1U2b2I2d1BsTQ?oc=5)
+
+---
 
 ### [罕見腺樣囊狀癌迎新曙光 美臨床試驗抗體藥物腫瘤縮小率達36% - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOSkJRUFY0UWJkLWJocW54dzVVZkJ5ZWo3ZmdTdmxsdndRdXVkZ0lTM2R0RVhTLVY4MzI2UTNxSkdIZFVCd09JY3FURGJ2Qk0zRms1OWhsYjVfUE9DdUs3VWxmU2o1Ri1vUmpYTGdPN1ZwZTBFLTNCM1ExMFRUYzh1V05acTgzYzMzTk14WXNmVTlWTUZkM2VEWWNWNWdxWkVrZVNzaUpwSDdTTVBzbmg3UG13SVZrMEE3QzB4c3RiUFpSWEhXdVhLVXVlT3VTQ0FlQW5ROTNiZzZvX0tkQWJWalVUWklxXzlyVjd5TTd0UlB5RFFaTk9hQk1Ea3p0U1hVTU9rMzlWSHlmTklKVThzLVdPYmtmM05NbjFnS1dfcDl5bk9WWk1odUVlaDl5YWVxWV9uXzBoeTg5dUlpVG80R2FleWwxRGxadERUQ0pPeW9YcXIyallFa1hmc2t4QkJERWxrRjlIbW12Rm1sZkduR3JGcmxnTVcyeFoyNHprc3dMVEU?oc=5)
 
@@ -51,6 +61,36 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L3）、預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）、預測適應症「ALK-positive large B-cell lymphoma」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOSkJRUFY0UWJkLWJocW54dzVVZkJ5ZWo3ZmdTdmxsdndRdXVkZ0lTM2R0RVhTLVY4MzI2UTNxSkdIZFVCd09JY3FURGJ2Qk0zRms1OWhsYjVfUE9DdUs3VWxmU2o1Ri1vUmpYTGdPN1ZwZTBFLTNCM1ExMFRUYzh1V05acTgzYzMzTk14WXNmVTlWTUZkM2VEWWNWNWdxWkVrZVNzaUpwSDdTTVBzbmg3UG13SVZrMEE3QzB4c3RiUFpSWEhXdVhLVXVlT3VTQ0FlQW5ROTNiZzZvX0tkQWJWalVUWklxXzlyVjd5TTd0UlB5RFFaTk9hQk1Ea3p0U1hVTU9rMzlWSHlmTklKVThzLVdPYmtmM05NbjFnS1dfcDl5bk9WWk1odUVlaDl5YWVxWV9uXzBoeTg5dUlpVG80R2FleWwxRGxadERUQ0pPeW9YcXIyallFa1hmc2t4QkJERWxrRjlIbW12Rm1sZkduR3JGcmxnTVcyeFoyNHprc3dMVEU?oc=5)
+
+---
+
+### [肺癌篩檢前必看！醫解析何謂肺陰影、肺結節 打破肺癌常見迷思 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPNHNGR1VPYW9PMUZPN3ZzX3FfLWczZnQySjJfTTdiR0NYcEZfZzQ5TUpXWlpwWmpyRFZCUzktMzlMNFRHLWNzS0VMcG8tODRGelpDQkVMMXRUYXZiQXdBS0lDaEhDa0FEU00wMHZkeThkc1pYN3JhWjEzSjliNkY5dDN6eFV5VDJXVC1STkFlc0ROUUdDaG1KWXpnQk1Udm5EYlkycU5McUh3SWUwclV5MGJGOFYwVjlwUVpEVHNwenJGVzBLOWN3OEs3cWxYWmV1bmVtTE9QYUtCdDF3SDBJVUdGQXdVbXY2a3dzV3l2OTlLd056bTZzcVdLaXJsdXNzQnFhaURlcVA3VllDa1JqWTN6SEpweHhmdW1ENzRVRW1EQ2RVNXUweFMzLS1KMVN5SGE4Y0k3VzBUdjM2MUdBelpvc1dvcHVQQlUwdnhVVV9zYU1Uc0NySWVscy1STW4yRHp6bEhtNnJGS1JKc1hyYzNZajUxcWYwdUctVTkwOWtSQkU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPNHNGR1VPYW9PMUZPN3ZzX3FfLWczZnQySjJfTTdiR0NYcEZfZzQ5TUpXWlpwWmpyRFZCUzktMzlMNFRHLWNzS0VMcG8tODRGelpDQkVMMXRUYXZiQXdBS0lDaEhDa0FEU00wMHZkeThkc1pYN3JhWjEzSjliNkY5dDN6eFV5VDJXVC1STkFlc0ROUUdDaG1KWXpnQk1Udm5EYlkycU5McUh3SWUwclV5MGJGOFYwVjlwUVpEVHNwenJGVzBLOWN3OEs3cWxYWmV1bmVtTE9QYUtCdDF3SDBJVUdGQXdVbXY2a3dzV3l2OTlLd056bTZzcVdLaXJsdXNzQnFhaURlcVA3VllDa1JqWTN6SEpweHhmdW1ENzRVRW1EQ2RVNXUweFMzLS1KMVN5SGE4Y0k3VzBUdjM2MUdBelpvc1dvcHVQQlUwdnhVVV9zYU1Uc0NySWVscy1STW4yRHp6bEhtNnJGS1JKc1hyYzNZajUxcWYwdUctVTkwOWtSQkU?oc=5)
+
+---
+
+### [健保癌藥給付擴大！乳癌、肺癌治療提前布局接軌國際照護標準新增早期肺癌、乳癌術後輔助治療給付，涵蓋卵巢癌、大腸直腸癌等癌別，預估每年逾萬名病友受惠](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dnhmMUMtMjB4Q0FaaUpFRjltdGVyQi1DV3E1MkF1YnlhcjRuY0ZDUE9qbWZVaXdjX3REZWpFR01NNGFxbjZRclc5Wi1SZnNtVEE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">直腸癌</span> <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dnhmMUMtMjB4Q0FaaUpFRjltdGVyQi1DV3E1MkF1YnlhcjRuY0ZDUE9qbWZVaXdjX3REZWpFR01NNGFxbjZRclc5Wi1SZnNtVEE?oc=5)
+
+---
+
+### [TVBS《健康2.0》推護肺攻略策展！肺癌地圖、名醫影音、18招護肺攻略一次看 | 健康元氣 | 商情](https://news.google.com/rss/articles/CBMifkFVX3lxTE5RaGx1Vy1JRUtPWnRhTnU2NE1EZF9sVU13eFBaWkpabV82NDROSGR0akVLUW43LXhxYWhhT19wY2NidnF4ZkZxdWg1dUFVNDBEMFB5dzFOaDlDcndWVlFCdjlucHN0UGs5eDlCRzNxXy1xQ3R2RjA2UXNzSjJhZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMifkFVX3lxTE5RaGx1Vy1JRUtPWnRhTnU2NE1EZF9sVU13eFBaWkpabV82NDROSGR0akVLUW43LXhxYWhhT19wY2NidnF4ZkZxdWg1dUFVNDBEMFB5dzFOaDlDcndWVlFCdjlucHN0UGs5eDlCRzNxXy1xQ3R2RjA2UXNzSjJhZw?oc=5) · [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XZExHZTB0MjJiUjl0UzhQREFtR193VHdOR2ZWWW16Y3EtN2NDVWxZckxyT0QtVHVsYkFVRE5QQm9nOVJhdzREbjdPbnA1eEU3?oc=5)
 
 ---
 
@@ -164,6 +204,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [肺癌1B期術後治療怎麼選？基因變異影響標靶用藥策略 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPUlBzMDBCLXhJTHlzWE5xeEZVYkk2aDRlaWNtTlVWaC1PU05JRnVNUG10RmxrTWFiZVpzSHBZY3ZPMHowQ1VYT2hwUkVwWlBzSVNjNTU4SUlzNE95eTZSOUhhcG1nQzdJbF80U2cxc0duaTJJdHhVNmNkWkxqZWhwVFNFSzlGR0t6a2xZUDgzZkJFTkdQNkNhZEVGTFlDRWFEMHVoRGRqWWR2SlRpUE4xN1p2NmE0T3NWNGQwcHkwbnVPczk5X0hCUVFQdDRWNW5mNXNfd0c0UXF6bHNIYm9fWFF3NmFjLUJFWmFpUXZvYXdJRERuYTFSTUxTMml1and4NjdNeHZoXzBiMnhGeTlMQ0hjdWN5V0NTSmN4U1NjSDhHTHpVb2NVc2diVVI5TVIxZV90Qmo3Mm9GaFpuU2NFbzlMSGpmeUFQSllPN3ZWR0dPNDA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPUlBzMDBCLXhJTHlzWE5xeEZVYkk2aDRlaWNtTlVWaC1PU05JRnVNUG10RmxrTWFiZVpzSHBZY3ZPMHowQ1VYT2hwUkVwWlBzSVNjNTU4SUlzNE95eTZSOUhhcG1nQzdJbF80U2cxc0duaTJJdHhVNmNkWkxqZWhwVFNFSzlGR0t6a2xZUDgzZkJFTkdQNkNhZEVGTFlDRWFEMHVoRGRqWWR2SlRpUE4xN1p2NmE0T3NWNGQwcHkwbnVPczk5X0hCUVFQdDRWNW5mNXNfd0c0UXF6bHNIYm9fWFF3NmFjLUJFWmFpUXZvYXdJRERuYTFSTUxTMml1and4NjdNeHZoXzBiMnhGeTlMQ0hjdWN5V0NTSmN4U1NjSDhHTHpVb2NVc2diVVI5TVIxZV90Qmo3Mm9GaFpuU2NFbzlMSGpmeUFQSllPN3ZWR0dPNDA?oc=5)
+
+---
+
 ### [討論牆 | 週一好累小心！恐罹惡性腫瘤 醫警告「這種累」快就醫 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE53TlZvRkxTVFVHSEhoV1hQSV9seXlsdWZJYV9CNHN3WW54eUctR0tCcUprUTFtaVVQQ2dGRGJ2aHFSQWNSdVdNNnlMbEZ3RFdnLW9uZE9jdDdxV1NNcWV3Vk1vS0ZHMVBTdDcwQll6ZU9XX3BvVmpKZQ?oc=5)
 
 2026-11-30 <span class="news-indication-tag">惡性腫瘤</span>
@@ -171,6 +221,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L3）、預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）、預測適應症「ALK-positive large B-cell lymphoma」（L4）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE53TlZvRkxTVFVHSEhoV1hQSV9seXlsdWZJYV9CNHN3WW54eUctR0tCcUprUTFtaVVQQ2dGRGJ2aHFSQWNSdVdNNnlMbEZ3RFdnLW9uZE9jdDdxV1NNcWV3Vk1vS0ZHMVBTdDcwQll6ZU9XX3BvVmpKZQ?oc=5)
+
+---
+
+### [David Sinclair 的抗老研究更新：人類老化逆轉、癌症治癒與AI 藥物開發#317｜Peter Diamandis - BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXM0FkR0MxTmowaGNRY2RMNlNVNWp2N1lrRDhiaGlyUEZhVEh6SHgtQXpBU1F1MFBSUFRKVmwyY21xbWZuWWhfUldaWG5lTm9RNktEaVpwZ0Exc3ZiZjZCOU84RQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L3）、預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）、預測適應症「ALK-positive large B-cell lymphoma」（L4）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXM0FkR0MxTmowaGNRY2RMNlNVNWp2N1lrRDhiaGlyUEZhVEh6SHgtQXpBU1F1MFBSUFRKVmwyY21xbWZuWWhfUldaWG5lTm9RNktEaVpwZ0Exc3ZiZjZCOU84RQ?oc=5)
 
 ---
 
