@@ -155,7 +155,7 @@ flowchart TD
 | node.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144482) |
 | kg.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144484) |
 | edges.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144483) |
-| model_ckpt.zip | [Google Drive](https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj) |
+| TwTxGNN-model_ckpt.tar.gz.part-* | [GitHub Release (TwTxGNN data-20261016)](https://github.com/yao-care/TwTxGNN/releases/tag/data-20261016) |
 
 ### 步驟 2: 安裝依賴
 
@@ -231,7 +231,7 @@ PYTHONPATH=src python -m hktxgnn.predict.txgnn_model
 
 | 檔案 | 下載 | 說明 |
 |------|------|------|
-| 預訓練模型 | [Google Drive](https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj) | model_ckpt.zip |
+| 預訓練模型 | [GitHub Release (TwTxGNN data-20261016)](https://github.com/yao-care/TwTxGNN/releases/tag/data-20261016) | TwTxGNN-model_ckpt.tar.gz.part-* |
 | node.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144482) | 節點資料 |
 | kg.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144484) | 知識圖譜資料 |
 | edges.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144483) | 邊資料（DL 用） |
