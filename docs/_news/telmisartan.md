@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Telmisartan 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Telmisartan 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Telmisartan 有什麼相關新聞？">
-<strong>Telmisartan</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Telmisartan</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
+
+### [黃澤鋒太太高齡誕兩胎爆健康危機 陳麗麗零運動半年激減28磅逆轉高血壓脂肪肝](https://news.google.com/rss/articles/CBMijwJBVV95cUxNaXhQWlpFeUtBMGFRMkxpcW1PNEREcllZSkMyekh5dHF3OXZOb2VvRjJ3VEQtYVAyZUhhdDIwX0drQUZ2blgxOHFpdnNPdC1pdFBJTnFfLWpFLTQ5MVBma25KSkNPQjhlcU0zV3Q0WWhBNzZ3eENpZjFCdEJoT3VDcnViLWV0T0N6QzBFRnVPQndodlMzZ2RWQ0dUUzFNNDJFSWU1R1Z2c0xnYkRTczJSTzd2UmNsR0ZjSUtJdkVoZUdLdWZ4TUM1aXV3M0k5RXBOdnFXSDBCZWRTeXhibktHZTBMeGRGbDdycjBmdWx4eVQxek1OTUxPbkU4bjFsVTNNNzgtYW43V3hCUkdMLXAw0gGMAUFVX3lxTE11S3RIS0U3dHBVYnZJNkowMXRUNW1EWlNWMTl2UWZWQ2tKSURrUjZKSHBBNkQybkFQWS0tVFBGOTdkRExNWnhYel9scDRaY0VqQzNLMDVQZWpKWEYzNUpEQkFYaGlsSnNPRVlXekp3TnFRM01jT3NaU0ZDdkF6SU8wbl9FbHJEdk9KWnY3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMijwJBVV95cUxNaXhQWlpFeUtBMGFRMkxpcW1PNEREcllZSkMyekh5dHF3OXZOb2VvRjJ3VEQtYVAyZUhhdDIwX0drQUZ2blgxOHFpdnNPdC1pdFBJTnFfLWpFLTQ5MVBma25KSkNPQjhlcU0zV3Q0WWhBNzZ3eENpZjFCdEJoT3VDcnViLWV0T0N6QzBFRnVPQndodlMzZ2RWQ0dUUzFNNDJFSWU1R1Z2c0xnYkRTczJSTzd2UmNsR0ZjSUtJdkVoZUdLdWZ4TUM1aXV3M0k5RXBOdnFXSDBCZWRTeXhibktHZTBMeGRGbDdycjBmdWx4eVQxek1OTUxPbkU4bjFsVTNNNzgtYW43V3hCUkdMLXAw0gGMAUFVX3lxTE11S3RIS0U3dHBVYnZJNkowMXRUNW1EWlNWMTl2UWZWQ2tKSURrUjZKSHBBNkQybkFQWS0tVFBGOTdkRExNWnhYel9scDRaY0VqQzNLMDVQZWpKWEYzNUpEQkFYaGlsSnNPRVlXekp3TnFRM01jT3NaU0ZDdkF6SU8wbl9FbHJEdk9KWnY3?oc=5)
+
+---
 
 ### [理大突破性研究揭示骨關節炎「血管病因」新機制 開拓治療新靶點](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVNtMlItanJkQkp3eTFlOGtsS0xQUzN2QmQ1eHd5dVR0UW5obE5SZGxmYjd2SDBxTGw3YkdrU1JfY3p6WG5adElRQXJ6OEtOcnRDbnFCR0ZKaGFWUEpMalFLZW9oaFBKSXdpV2ZyZTM0eGZYRUhwMWlybTVENkV5TVJQMTdyUVdyUV9Pc2l4NUM?oc=5)
 

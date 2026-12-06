@@ -3,7 +3,7 @@ layout: default
 title: "失眠 (insomnia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia) 的相關健康新聞報導。8 則新聞、19 個相關藥物。"
+description: "失眠 (insomnia) 的相關健康新聞報導。9 則新聞、19 個相關藥物。"
 permalink: /news/insomnia/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia) 有什麼相關新聞？">
-<strong>失眠 (insomnia)</strong> 目前有 <strong>8 則</strong>相關新聞報導，19 個相關藥物。
+<strong>失眠 (insomnia)</strong> 目前有 <strong>9 則</strong>相關新聞報導，19 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -55,7 +55,7 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
 
 ### [每月花幾千元買助眠保健品還是睡不好？醫揭6大盲點：先找出失眠真正原因 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE96M1JqT29nT0gzTTZJMXNVdnd2R1gwck5IRVkwZVBZX2VyTnNoZGhoQUxUT09DdWhmRThiODUwanZtSEJyV1diMEM4cVdqbmcxZ01vWnR3VS1oVEFBUnBEMjhjTzI?oc=5)
 
@@ -81,11 +81,19 @@ last_modified_at: 2026-12-06
 
 ---
 
-### [保健》失眠元凶 天冷加劇「不寧腿」](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVjc3c0h5cFR2NjZxa2xqdy1Ja3d2YW1QWFZ1SVJtRklrdUZ4QVVieFJMU2R2RUVtUExKTnFCR0p0clpCd3JXU1E0bzFQcHVJbE41WGQ1MnlSang1bmxkWFJHS21aendPQ240NTZETlIyOERMUE5Kazd0QlFHZXBfMlJSUElMNzA3WUdhQ2dTbnJ0NG5YYl8wQmVLSlpSZXZJU043SkFCYXRYRWxRdHJyVU11ZGJLaVhsSVlHMnlfZ1htTW52SzhBLTh3MnRxZDVLLXBuYWdkVmVYY2dMTnJQYXlRb2VvNkxGWnp4RUNYT0YzRm8?oc=5)
+### [半夜雙腿又麻又癢像蟲爬？小心不是失眠，醫揭「不寧腿」元凶](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcjRrc0ZiNzRqLUJuNTVrR1pObHI2SmhfSzhnVkd0MlVuSVpUYzFjbUZVeVczeUtJU3Z5MlJPM1BMRUlHRElXak8tZmpmbmMtQlVVRkl0U0NOMUlnU0RF?oc=5)
+
+2026-12-02
+
+來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcjRrc0ZiNzRqLUJuNTVrR1pObHI2SmhfSzhnVkd0MlVuSVpUYzFjbUZVeVczeUtJU3Z5MlJPM1BMRUlHRElXak8tZmpmbmMtQlVVRkl0U0NOMUlnU0RF?oc=5)
+
+---
+
+### [保健》失眠元凶 天冷加劇「不寧腿」](https://news.google.com/rss/articles/CBMia0FVX3lxTE90QVdWeVhlTTRBUlJiWDQ5cE1rd091YWRPX2tQOE5qNHl4c01yT1JzY01YYzNZcEpmYmhwOG5KZV9JeHlJZFhEU3BjaktNNl9PTHhVNE5lOTJrVUZCWmxpb244WWk2c1BpTE9z?oc=5)
 
 2026-12-01
 
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVjc3c0h5cFR2NjZxa2xqdy1Ja3d2YW1QWFZ1SVJtRklrdUZ4QVVieFJMU2R2RUVtUExKTnFCR0p0clpCd3JXU1E0bzFQcHVJbE41WGQ1MnlSang1bmxkWFJHS21aendPQ240NTZETlIyOERMUE5Kazd0QlFHZXBfMlJSUElMNzA3WUdhQ2dTbnJ0NG5YYl8wQmVLSlpSZXZJU043SkFCYXRYRWxRdHJyVU11ZGJLaVhsSVlHMnlfZ1htTW52SzhBLTh3MnRxZDVLLXBuYWdkVmVYY2dMTnJQYXlRb2VvNkxGWnp4RUNYT0YzRm8?oc=5) · [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE90QVdWeVhlTTRBUlJiWDQ5cE1rd091YWRPX2tQOE5qNHl4c01yT1JzY01YYzNZcEpmYmhwOG5KZV9JeHlJZFhEU3BjaktNNl9PTHhVNE5lOTJrVUZCWmxpb244WWk2c1BpTE9z?oc=5)
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE90QVdWeVhlTTRBUlJiWDQ5cE1rd091YWRPX2tQOE5qNHl4c01yT1JzY01YYzNZcEpmYmhwOG5KZV9JeHlJZFhEU3BjaktNNl9PTHhVNE5lOTJrVUZCWmxpb244WWk2c1BpTE9z?oc=5)
 
 ---
 

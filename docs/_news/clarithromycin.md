@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Clarithromycin 有什麼相關新聞？">
-<strong>Clarithromycin</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Clarithromycin</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/clarithromycin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
 
 ### [討論牆 | 擤鼻涕做錯恐害中耳炎！醫示警「2現象」代表過頭 正確3擤法曝 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rZlVkZ3RqanpTMDhqd2lTeG9McVZxQkJObEc2OVZRWWlvRGlCS3Vvb2xNQ3d1Z05TTmdrYjBGWFFyTi1GQ2M5MVd4Zm9pcUdSWHphWDlzR1NDQTNmTU9WOUdMWEg?oc=5)
 
@@ -86,6 +86,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「中耳炎」→ 原適應症</span>
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc0RDUXA5bXp1d05TZlV3M1lydlZDTExXQmFwQUd4LXVhOXZXOVpUdlgySkxNSm54M3NvcldJLWpBNGQ3WkNXTTZuS0dBWlBBT1NOX2t2NnJlNjY2UXRYS3E4ekY2aEQ3aEVfU2JfMW9ybFAxSGdQTnBtYzhsd0tFdjlnZXJJcmVKdXJ0eF9scEoyMGJHSllSVHNxUnU1c3c3VHBTOE82VGZIMnhncTVuRS1ZWGxMdFBQaktjZkVIUUc1c0t3aUNnZkNrQ3VjOHhERlVNMVZqSEZPeXRlRkhQOGE3NENpY0VzTnQ3d0dPemUyVnozWXM2SXc5MEkzcldPUUdGWjk3djZxbzdxUUZPaWM0N2RJcUtaWURvMkgxeFl3RzRZOFRrLTd0ajJzR3Z5UlFzcFBKYjFVZHR6di1HUkh4OGx3ek9SSjhjSHhobk1OdHpMVHpiNlBuWU1Ia01XaEkxSVgxTV9GRllUQ0NYbkE5UV9uZ2RJVVF5T21yeTcwMFY3QlpBU1UwX0cyWVo5M25ka0VQb2hNY0JBSGV1ZzNzbGg0d1k3anBuaUtnb3BuNXdkQXhzT3llM3Rxci00MzZTOEJ4M3YzNlJ6dmJRbWMxQ3JpZmtqaEotSGdJVVRNbXlmT2JNWjZnb1BNZ2FVUHJV?oc=5)
+
+---
+
+### [肺炎鏈球菌疫苗誰該打？50歲以上建議與疫苗種類整理](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5weG1EMEJ2cVhkMUh0c2U3ZEhPOXFvdVZ5N3A1cjJ1cF9QQ1ZWMHRZMUNLdXRZaERSNEVTOExIMnNoZ3c2d09XVG9XUVVfMW1xV1E?oc=5)
+
+2026-11-30 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5weG1EMEJ2cVhkMUh0c2U3ZEhPOXFvdVZ5N3A1cjJ1cF9QQ1ZWMHRZMUNLdXRZaERSNEVTOExIMnNoZ3c2d09XVG9XUVVfMW1xV1E?oc=5)
 
 ---
 

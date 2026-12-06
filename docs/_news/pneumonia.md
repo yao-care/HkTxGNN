@@ -3,7 +3,7 @@ layout: default
 title: "肺炎 (pneumonia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肺炎 (pneumonia) 的相關健康新聞報導。5 則新聞、9 個相關藥物。"
+description: "肺炎 (pneumonia) 的相關健康新聞報導。6 則新聞、9 個相關藥物。"
 permalink: /news/pneumonia/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="肺炎 (pneumonia) 有什麼相關新聞？">
-<strong>肺炎 (pneumonia)</strong> 目前有 <strong>5 則</strong>相關新聞報導，9 個相關藥物。
+<strong>肺炎 (pneumonia)</strong> 目前有 <strong>6 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
 
 ### [「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
 
@@ -61,6 +61,14 @@ last_modified_at: 2026-12-06
 2026-12-03
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XMlZmMEltZnpvOW1xN1VfbkNfOHBVNGl1THJVVDFONjhSVDQ4Nm9VNV9aTTVFeUxlLTZOaVNlVmtTLWZDbS1DSEZLR0c0dVFnTDJRSXFHeU15ZWhjbW8xdDFtSHQ?oc=5)
+
+---
+
+### [肺炎鏈球菌疫苗誰該打？50歲以上建議與疫苗種類整理](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5weG1EMEJ2cVhkMUh0c2U3ZEhPOXFvdVZ5N3A1cjJ1cF9QQ1ZWMHRZMUNLdXRZaERSNEVTOExIMnNoZ3c2d09XVG9XUVVfMW1xV1E?oc=5)
+
+2026-11-30
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5weG1EMEJ2cVhkMUh0c2U3ZEhPOXFvdVZ5N3A1cjJ1cF9QQ1ZWMHRZMUNLdXRZaERSNEVTOExIMnNoZ3c2d09XVG9XUVVfMW1xV1E?oc=5)
 
 ---
 
