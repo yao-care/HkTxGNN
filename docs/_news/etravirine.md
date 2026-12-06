@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Etravirine 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/etravirine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Etravirine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Etravirine 有什麼相關新聞？">
-<strong>Etravirine</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Etravirine</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/etravirine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（8 則）
 
 ### [HIV感染者全网征婚生子 自称病毒清零无传播风险 7次相亲被骗 - 国际 - 即时国际 - Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNM013aV9CWHZQOEMwaG9scGRMNG1wVXNKa0tsUlpVdXR3LVBpMEdLWVQxM1FjTmpCU09zVDVvZW1GYjJUemZZZVB5dU1kcGkzZS1VQlVtUEwyS19hTlQ5Ylo1cWw4TWp1UXh5QmJFMzlEWjBGYzMxTFpRbTlCSUNJck5yMEU?oc=5)
 
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-03
 
 ---
 
+### [青島HIV感染者在連鎖健身房赤膊拍照遭全線封殺 發長文嘆可悲](https://news.google.com/rss/articles/CBMiswNBVV95cUxQank3bFJyZk10clZ1bVo1bUE2WDA4MzY5YkVURXE5OHFnaVZGSmtQY3JwZFhQZExvbnFvNTRPTGpEZkt2eS14ZlNMOXJiQzhqR2FfbnBOTGxCUFBSTzBqa1Q4RU85U0tYV09LLVhuYWZRdmJYSzIzRy04OER4bkhVbWhyaC1uUmFBZzJ1S0lFQjNFWW14V1RrRDdMOG13bmxPN3hTZUFuSkVUYzdXVnFweUhJSkE5Q0pkX3FRVmxYalZZVTVVek4yRUNjQi1nekFzcE1sODBCWHo0N2pXNk9yZzN0NFVuc0kxNkpza2JXUDJUT0lneXhzU3RXTFJQN1BkcFVaNHVIa3dIaTlTOGh4WjROTFV5anJhcG9lZGxfV0Qxbmdra3FuREF4MDg2QVNQU2tuS3JvZWdMREpOcnRidURzdXplQkJicjhydDdZMTVxRFpyWjlFNy1HYkwwdllETnI0QkI3V3d3b2dEalVpNEd2Q1ZFWE1XWFd1M2VYNWhVZW9mM2F4YkxQMWJ4MWVSdDJTeC1sd2RNZ1RVT2xRMTI2dldlSVhVUU4xTTFDd0cwTDg?oc=5)
+
+2026-12-01 <span class="news-indication-tag">HIV感染</span>
+
+<span class="news-basis">對應：「HIV感染」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiswNBVV95cUxQank3bFJyZk10clZ1bVo1bUE2WDA4MzY5YkVURXE5OHFnaVZGSmtQY3JwZFhQZExvbnFvNTRPTGpEZkt2eS14ZlNMOXJiQzhqR2FfbnBOTGxCUFBSTzBqa1Q4RU85U0tYV09LLVhuYWZRdmJYSzIzRy04OER4bkhVbWhyaC1uUmFBZzJ1S0lFQjNFWW14V1RrRDdMOG13bmxPN3hTZUFuSkVUYzdXVnFweUhJSkE5Q0pkX3FRVmxYalZZVTVVek4yRUNjQi1nekFzcE1sODBCWHo0N2pXNk9yZzN0NFVuc0kxNkpza2JXUDJUT0lneXhzU3RXTFJQN1BkcFVaNHVIa3dIaTlTOGh4WjROTFV5anJhcG9lZGxfV0Qxbmdra3FuREF4MDg2QVNQU2tuS3JvZWdMREpOcnRidURzdXplQkJicjhydDdZMTVxRFpyWjlFNy1HYkwwdllETnI0QkI3V3d3b2dEalVpNEd2Q1ZFWE1XWFd1M2VYNWhVZW9mM2F4YkxQMWJ4MWVSdDJTeC1sd2RNZ1RVT2xRMTI2dldlSVhVUU4xTTFDd0cwTDg?oc=5)
+
+---
+
 ### [衛生局舉辦“世界愛滋病日”活動 居民反應踴躍 多渠道推廣“三早”防控措施](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJVE9DUW0xTE4wdDA0QWxGd2l4UDVvU016Rk1naUZuRDhlc0JLcU9tUDR5cmRNWEFKUWNOdlR4czRzeGdmRDVZYTk4aUVCbzU1WUE?oc=5)
 
 2026-11-30 <span class="news-indication-tag">愛滋病</span>
@@ -59,6 +69,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">對應：「愛滋病」→ 原適應症</span>
 
 來源: [澳門特別行政區政府入口網站](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJVE9DUW0xTE4wdDA0QWxGd2l4UDVvU016Rk1naUZuRDhlc0JLcU9tUDR5cmRNWEFKUWNOdlR4czRzeGdmRDVZYTk4aUVCbzU1WUE?oc=5)
+
+---
+
+### [衞生署舉辦「全球同抗愛滋病運動2026」啓動禮 為觀塘海濱戶外藝術展覽和HIV測試月揭開序幕](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZTjB4NEhsMDhHTm5wLTFEZUVXdzBPS1R5Z0VmMEdHbHcyanNZUV9JMjRhZHRTX2xxVy1qMTY0QUt1LXZ2SHdrSTdxU1VmSDd3MkF2UEVpdFlTTVFrQno5S3ZNM01Xb0VZeHZ6eVFJZlI?oc=5)
+
+2026-11-30 <span class="news-indication-tag">愛滋病</span>
+
+<span class="news-basis">對應：「愛滋病」→ 原適應症</span>
+
+來源: [大公文匯網](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZTjB4NEhsMDhHTm5wLTFEZUVXdzBPS1R5Z0VmMEdHbHcyanNZUV9JMjRhZHRTX2xxVy1qMTY0QUt1LXZ2SHdrSTdxU1VmSDd3MkF2UEVpdFlTTVFrQno5S3ZNM01Xb0VZeHZ6eVFJZlI?oc=5)
 
 ---
 

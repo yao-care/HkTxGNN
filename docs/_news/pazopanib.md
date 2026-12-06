@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Pazopanib 有什麼相關新聞？">
-<strong>Pazopanib</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Pazopanib</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/pazopanib/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（26 則）
+
+### [癌症治療新策略高階熱治療打開抗癌新篇章- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmV3X3NjN1BEcFJvZXphT2FDVGt1aHJINUdoWWt0OG0tOTB4ZmNJUF92dGt2VmNjYmtpVzBKeTVIVTlVWUI1TDl1TlBMcGIwTnlOVWNvNFdRa3RhQXA2R0lCZEdiaU1HbF9OMHdhUjlZdEp6T1Vvd0RIY1RqYXdNaVVXVlJWaEY4MndnUGlWVW0?oc=5)
+
+2026-12-06 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「隆突性皮膚纖維肉瘤 (dermatofibrosarcoma protuberans)」（L2）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmV3X3NjN1BEcFJvZXphT2FDVGt1aHJINUdoWWt0OG0tOTB4ZmNJUF92dGt2VmNjYmtpVzBKeTVIVTlVWUI1TDl1TlBMcGIwTnlOVWNvNFdRa3RhQXA2R0lCZEdiaU1HbF9OMHdhUjlZdEp6T1Vvd0RIY1RqYXdNaVVXVlJWaEY4MndnUGlWVW0?oc=5)
+
+---
 
 ### [社區癌症診所擴大生物標記檢測 轉移性乳癌存活期大幅延長 8 個月 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPQjhnYjZMVm50NHlGc3R5OWwyWGtUbVpid0pGbVpKZWdudC1jb1hWUG5zUGEteGhlMHBHODVCZk5zS2lWT1gxZ0dQblpqdW1Fcy14dlo0QnFfVjdGcFJPZ1N1NzFaNHRISXY2U3d6UDRZLVU2VUxyb1JVSHlUM2Q2SURPaGtNSC1lS09NWlFGMVV0alpfeE42cGVhR0M5bC1Jc1VqSjBKRFpHVnA2OHcyU0RIazFrRzBhVnFURnFJMFhCazEtbnk3Rk0xd21oYkJkMHVNbVZFM1AtbXNZankyUERpa2Z1ZGF3ZmJEelBVNUhPMmlzQjZDcm8wb0EtZVJDVEJnZUtBbk1QbDJfektFRWdyLU5zc3pMUHdjMnFiMDZTQTYzRGJ4R2NtbFRnZGJYejF3cFJhcjJpbm91akZkeXI1WG1QNkhTOUprczlHalJfa2NKUW9xM2xsMkkxU1pCNW9jbk9rVnVXbGdCT1BGSW5LS0F1a0pvNzVVZ1A1aFJ2cFE?oc=5)
 
@@ -47,6 +57,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「癌症」→ 預測適應症「隆突性皮膚纖維肉瘤 (dermatofibrosarcoma protuberans)」（L2）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPQjhnYjZMVm50NHlGc3R5OWwyWGtUbVpid0pGbVpKZWdudC1jb1hWUG5zUGEteGhlMHBHODVCZk5zS2lWT1gxZ0dQblpqdW1Fcy14dlo0QnFfVjdGcFJPZ1N1NzFaNHRISXY2U3d6UDRZLVU2VUxyb1JVSHlUM2Q2SURPaGtNSC1lS09NWlFGMVV0alpfeE42cGVhR0M5bC1Jc1VqSjBKRFpHVnA2OHcyU0RIazFrRzBhVnFURnFJMFhCazEtbnk3Rk0xd21oYkJkMHVNbVZFM1AtbXNZankyUERpa2Z1ZGF3ZmJEelBVNUhPMmlzQjZDcm8wb0EtZVJDVEJnZUtBbk1QbDJfektFRWdyLU5zc3pMUHdjMnFiMDZTQTYzRGJ4R2NtbFRnZGJYejF3cFJhcjJpbm91akZkeXI1WG1QNkhTOUprczlHalJfa2NKUW9xM2xsMkkxU1pCNW9jbk9rVnVXbGdCT1BGSW5LS0F1a0pvNzVVZ1A1aFJ2cFE?oc=5) · [商傳媒](https://news.google.com/rss/articles/CBMizgJBVV95cUxPSjdkaDRTX2dXZUVHWnV6ZGQ4cDZwRkRETUhEMlQ3a0g4US12NTNtcVNoNUhDQ1NWSmx5alhRTXdiMnZQZVBzVUNFdnpBM0E1RXlsTG9xUjJVNWN2SWxmSHVTRDg0Z241Z3ItUDRFUmREaFNoMGNhaUdXbG4ySlNidG16S1ZjMEVVN2ZqbDM5Z0treGxHWjVnb2UzUWdFR0Z5YnpSY3U3Y3JLVnJXUGNLMm9fZHpnbHlGS0NoaENuTy1ha0M2SFM0ODdMdUpYZmhJSVkwMC0wdmJYRUJGYm1TaVFMckdnNzFHRWs4bDdIMHUxcEtoZnpLRXg3Wi1sRlZDQ3pMN0JzdkdNVmkyeXhIVS1JMGNDbGlNNjBPZFl0MlJvNFVfS3Q4X2ljVm1wRUpVeG9RZGtBTENnRHc2RkR2MnNnM1pwNUtERjVCTk9R?oc=5)
+
+---
+
+### [4歲男孩被姐姐踢一腳 意外發現8厘米惡性腫瘤](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfN1RHQUFhMXVZaGVvLUh6d3Z0MGlKZlVtX2toQ2ZiM0hpRmhkQ1BDb1hYNVpNX1JBbG9vcG9iSU1jRFlHN1R4OGNWdXNERDNSNG5WXzZEc1c3aWxyTDhSVEoySXdOZ9IBZkFVX3lxTFBfN1RHQUFhMXVZaGVvLUh6d3Z0MGlKZlVtX2toQ2ZiM0hpRmhkQ1BDb1hYNVpNX1JBbG9vcG9iSU1jRFlHN1R4OGNWdXNERDNSNG5WXzZEc1c3aWxyTDhSVEoySXdOZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">惡性腫瘤</span>
+
+<span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「隆突性皮膚纖維肉瘤 (dermatofibrosarcoma protuberans)」（L2）</span>
+
+來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfN1RHQUFhMXVZaGVvLUh6d3Z0MGlKZlVtX2toQ2ZiM0hpRmhkQ1BDb1hYNVpNX1JBbG9vcG9iSU1jRFlHN1R4OGNWdXNERDNSNG5WXzZEc1c3aWxyTDhSVEoySXdOZ9IBZkFVX3lxTFBfN1RHQUFhMXVZaGVvLUh6d3Z0MGlKZlVtX2toQ2ZiM0hpRmhkQ1BDb1hYNVpNX1JBbG9vcG9iSU1jRFlHN1R4OGNWdXNERDNSNG5WXzZEc1c3aWxyTDhSVEoySXdOZw?oc=5)
 
 ---
 
@@ -127,6 +147,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「癌症」→ 預測適應症「隆突性皮膚纖維肉瘤 (dermatofibrosarcoma protuberans)」（L2）</span>
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMi0ARBVV95cUxNSFRPX3oxaHRqLThheDVZdXlDeWVyV25Mem9oelZCUkhjN1kydC1hcjJaQnp0ZW12bm5HaDIyNWJfZG5OcEtsekZCRmctaWF5c0haSFB2RjZKWHJxM2VacVRuNWU2aE1sQ1FXbndGNGYzM1FhUGFsN1NTaW9Oc1hJNHk5M0luSl9NSExQRGFuOHpXRWlURm9FSEJ5MkRhSkJ5a3pXU01SVldjUk1ub2xsMUVBRVlKT0w3NFZJUktEWWxxVWNaRVEwWjhtYllMX2dVVlZXc1pHcnlQbEVqQ3pKenp2UTNBWTl3NXUwRWViVFlFd1poNG1hNUNmNzlkX19Gc0wzb2xyd1Rsb3YxYnJXVlJreDhsdU85SmRxUU1CTEVzdDZDVUl2QllVMjFNQ2ptTHlVZm93YzVmbTVuaTRQZXlDS1hhUzZ5eTJHT1VFZHI1SDJFUzFRYmFIOUFta1lyVWdyY3NMMXJLOUVLb1BLdFpNRTlLVjY2UXROUVQtaEw4QXVZT3VMbF9NRVlpN2V6dE0yRUtrTFNMeENSWU1HV3lWZE40U1FzbG9sLWVUQW00QzNQbDV1SXpsanVYdnN4NWJVTEdWbGcybGN1UTcxNzB5eTZjZ0txWjBEY1JuZkZoLU1XT1lPSXZxOHY3U05MYkNvdVM5RzdNR19mNGlCOTNGNlJrRFJjTlRFVFo5cXI3NDVhcjRZQmk0VW9Mdzlqazh1MmRkRGliR0xpWXMzVjdBMGZDVGU2RjZidGwzRWNWbi12Y0haTV9LUHRzSnk4?oc=5)
+
+---
+
+### [中醫醫院加推5專病項目 涵蓋柏金遜腫瘤協同治療](https://news.google.com/rss/articles/CBMid0FVX3lxTFBSeTdhRnUzZWJ4MmpBZG5sdW9aUm9DUnY2NWp4Mm02c3B1ZnZrWFlWUUpDSnd5TF9vSk91cFJub3duQlQ4dGpMVHhuNm45VHhTUnJzajZ0QWZtai1YTjNwQmRyYVR1aTh5MjV0VGROZFV1ZkJkYzV3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「隆突性皮膚纖維肉瘤 (dermatofibrosarcoma protuberans)」（L2）</span>
+
+來源: [香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTFBSeTdhRnUzZWJ4MmpBZG5sdW9aUm9DUnY2NWp4Mm02c3B1ZnZrWFlWUUpDSnd5TF9vSk91cFJub3duQlQ4dGpMVHhuNm45VHhTUnJzajZ0QWZtai1YTjNwQmRyYVR1aTh5MjV0VGROZFV1ZkJkYzV3?oc=5)
 
 ---
 

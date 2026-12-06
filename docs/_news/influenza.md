@@ -3,9 +3,9 @@ layout: default
 title: "流感 (influenza) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "流感 (influenza) 的相關健康新聞報導。2 則新聞、1 個相關藥物。"
+description: "流感 (influenza) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # 流感 (influenza) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="流感 (influenza) 有什麼相關新聞？">
-<strong>流感 (influenza)</strong> 目前有 <strong>2 則</strong>相關新聞報導，1 個相關藥物。
+<strong>流感 (influenza)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（4 則）
+
+### [面對H1N1新流感 中醫的治療防疫](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1h0NW5DS0MwdFhxX0RlYUQ1ekVHTGFudW91ampMM3E1OEhtVEFDYjJPdGJBRl8xR2E4anhhVmNiRng1SDNiTUt3MDNpZDZkMmpzY2RoNDR1RFdOSHhFN2Y0SFVHNUxQaDlFdTRDZUFiWmRhWUs0dkZNRWVmWTNJa0JQNkVHbGNhZTRsb1ZoOXZkMXYxMkJKeDR6cXZGNS1xc0NHWFU3cWdTcjMyeTBpT0tkZWRaUTdfLUM5RjBhSzY0dGk3dk5EVnFVYjlyRDBF?oc=5)
+
+2026-12-05
+
+來源: [台中慈濟醫院](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1h0NW5DS0MwdFhxX0RlYUQ1ekVHTGFudW91ampMM3E1OEhtVEFDYjJPdGJBRl8xR2E4anhhVmNiRng1SDNiTUt3MDNpZDZkMmpzY2RoNDR1RFdOSHhFN2Y0SFVHNUxQaDlFdTRDZUFiWmRhWUs0dkZNRWVmWTNJa0JQNkVHbGNhZTRsb1ZoOXZkMXYxMkJKeDR6cXZGNS1xc0NHWFU3cWdTcjMyeTBpT0tkZWRaUTdfLUM5RjBhSzY0dGk3dk5EVnFVYjlyRDBF?oc=5)
+
+---
+
+### [快速測試套裝推介︱精選6款高CP值流感快速抗原測試！最平$20入手便利妥/INDICAID 10分鐘極速出結果 - UHK 港生活](https://news.google.com/rss/articles/CBMi1gRBVV95cUxPdXlXd19aR294RjhxWWpDRFVkOW80ZFEzaFlDZkR1ZkJpZ1hxbk1sYzI2NUJFR2pEaG83TzRwSnNYY3d1c3lXM1pvQVlpLUxWdWZHZTJIWnNzX3JybWROOHJmcEpoalNiMGM1ckQtY01PR3ZDU2ZjYXFSNXhtY1lNS09obXZORlAxaWhKRW9wMVFSelBHbDZiVVdIN29uZEV5elRVdmpLZVVQeTBFbEk3dVlWbGtlODRzbHU4QnNlUXhGTWZ4VlpZQkd0QU1DcHlHU2NHc3F1cDdIOURsTk5QOF9RTTRRWS1lSFF0ZGQxaGl4QkJWR3J0eUpXc3VVU1NLemcxd2xVSVJ2ZjJHSi1IMEd3VDdycFZoNHhmNmp6ZGYwZjY5VHN1MWpWZWhVOHNtcFpEM0VlbUtFOE9sTzFTNzlnNDYwS3lsX0daVmU4aW8xRzJob05qSXJWNVlobUhNUTVLcGNiOERnY1VhUzNtSk1ndW1LUkY5SzZWTTdjaWxoQWNUZm8zcWRwVVpGWHZuMzdZc0VoSXkyQWpwem9SQnFTeGkyYXloQldmSzdOTWljUWZGQUJ3TWU3LWdIcTVnT0d1UWVxQ2MyNW1Ta2MtUDh2R1FDWHQ5UVhpTkg4OTRSYTBNZU1fWGRfdUU1X0x4LU0xM1NhcWNBenA0eFJIQXlvSXNoNHEtTG91ekExR0NqRi04RWo5SjEyenY1MEFZbHNIeGgwbmlHVFQxZGM4MDF2T1Z0Z2h5ZVlZREN4VHpmaVUyeFFzZWozaEZoVE9Rdmh2YVdB?oc=5)
+
+2026-12-04
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMi1gRBVV95cUxPdXlXd19aR294RjhxWWpDRFVkOW80ZFEzaFlDZkR1ZkJpZ1hxbk1sYzI2NUJFR2pEaG83TzRwSnNYY3d1c3lXM1pvQVlpLUxWdWZHZTJIWnNzX3JybWROOHJmcEpoalNiMGM1ckQtY01PR3ZDU2ZjYXFSNXhtY1lNS09obXZORlAxaWhKRW9wMVFSelBHbDZiVVdIN29uZEV5elRVdmpLZVVQeTBFbEk3dVlWbGtlODRzbHU4QnNlUXhGTWZ4VlpZQkd0QU1DcHlHU2NHc3F1cDdIOURsTk5QOF9RTTRRWS1lSFF0ZGQxaGl4QkJWR3J0eUpXc3VVU1NLemcxd2xVSVJ2ZjJHSi1IMEd3VDdycFZoNHhmNmp6ZGYwZjY5VHN1MWpWZWhVOHNtcFpEM0VlbUtFOE9sTzFTNzlnNDYwS3lsX0daVmU4aW8xRzJob05qSXJWNVlobUhNUTVLcGNiOERnY1VhUzNtSk1ndW1LUkY5SzZWTTdjaWxoQWNUZm8zcWRwVVpGWHZuMzdZc0VoSXkyQWpwem9SQnFTeGkyYXloQldmSzdOTWljUWZGQUJ3TWU3LWdIcTVnT0d1UWVxQ2MyNW1Ta2MtUDh2R1FDWHQ5UVhpTkg4OTRSYTBNZU1fWGRfdUU1X0x4LU0xM1NhcWNBenA0eFJIQXlvSXNoNHEtTG91ekExR0NqRi04RWo5SjEyenY1MEFZbHNIeGgwbmlHVFQxZGM4MDF2T1Z0Z2h5ZVlZREN4VHpmaVUyeFFzZWozaEZoVE9Rdmh2YVdB?oc=5)
+
+---
 
 ### [子曰論健康EP 35｜端午連假想出國玩！碰上感冒、流感怎麼辦？旅平險有賠嗎？](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFsUmR6SWhsZFZTdVRwcDJaQ0Uzd3QyMkdQajFUT3lQUkxFM2V5QUx5MUtqVWR6d1BDRlFiUHRNYWhmYi1xNHFBVFpYQml6elB3SWJuOXBNSEVVMGhuRENZT1VnVjkxTTlCU3RYU1VjVktEb0h3VTU0ZVVWb3k1VzdyU2RUUQ?oc=5)
 

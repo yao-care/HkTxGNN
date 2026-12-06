@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腎臟癌 (clear cell renal carcinoma) 相關新聞"
+title: "腎癌 (clear cell renal carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "腎臟癌 (clear cell renal carcinoma) 的相關健康新聞報導。1 則新聞、4 個相關藥物。"
+description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。2 則新聞、4 個相關藥物。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
-# 腎臟癌 (clear cell renal carcinoma) 相關新聞
+# 腎癌 (clear cell renal carcinoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腎臟癌 (clear cell renal carcinoma) 有什麼相關新聞？">
-<strong>腎臟癌 (clear cell renal carcinoma)</strong> 目前有 <strong>1 則</strong>相關新聞報導，4 個相關藥物。
+<p class="key-answer" data-question="腎癌 (clear cell renal carcinoma) 有什麼相關新聞？">
+<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>2 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腎臟癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腎癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [機械臂新技術 腎癌患者佳音 保留半個腎臟 續享健康生活](https://news.google.com/rss/articles/CBMiygRBVV95cUxNZ2FXMEdwOUtUdUFKNS1BZ09BWHdidFdoei1kdGdPSUNfU0pjY1VWZUVDNHZrS00tSjlNaHIzQVoxZ3F5MFc5YWVGTHZ3XzkwTVgwSzlaWC1MZEtuU1ZHMnhGRDBiZFZyYktiU3ZSRThJaWtFbkcwRmxUSHE4MV9rSlZPcU12QUd4d3lvaGpfWGZXSnRsN0pibDFTWlF1MWw2TkpMSHYtLUxWR0ZUaFZlRW1Da01id1hrWXNpZjBsSzVOWGFqQzQ5c1pwbURfSVhBZ0FZVFlBUXNaY05vQkhQRVUzZnA5cHBDMEtRenlQdVZXQW5kZGUtTGl1QUNFOG50V3hfUzgzVmpJY1JmYl94TU9vLXducmJsVEY4UlhxTlViZXFQaDhoSjJtMkdzWk55dkhGbzZwOFdkQVZnRHA4Q1FjNU5qSXQ5RVN1NmdOMlJaN1VLbEhlbVBHU3AxWWJJWGZtQXNCZ1gyMDh5djF0TnFuVkxNQnIxd05sanlHc3RlRGhqd1E1aUZxUW1sMllEMWR4WkJQSmZkZnNUSUhGTGJRUWVaenJud0lpbFBCMkpuSXhRVDJabTlUVDdRcnBqUGZraXhzWjVIWmVGTkJGMGpOMVZUbl92ZTVlbzNjYlhsUEY4UHdrYjVrM1VGLTdXRjliWjlrZWxCbTFtNlNrRXlEOGVwQS0yTEpFMENCQWx2OE50dUgtcGFadDdYdlIwb2VNOVd0d3JCWHV3LXJGdjVVdEl5eU1IbUV0d0xNUC1oR0I4Wll1VkV3?oc=5)
+
+2026-12-02
+
+來源: [信報網站](https://news.google.com/rss/articles/CBMiygRBVV95cUxNZ2FXMEdwOUtUdUFKNS1BZ09BWHdidFdoei1kdGdPSUNfU0pjY1VWZUVDNHZrS00tSjlNaHIzQVoxZ3F5MFc5YWVGTHZ3XzkwTVgwSzlaWC1MZEtuU1ZHMnhGRDBiZFZyYktiU3ZSRThJaWtFbkcwRmxUSHE4MV9rSlZPcU12QUd4d3lvaGpfWGZXSnRsN0pibDFTWlF1MWw2TkpMSHYtLUxWR0ZUaFZlRW1Da01id1hrWXNpZjBsSzVOWGFqQzQ5c1pwbURfSVhBZ0FZVFlBUXNaY05vQkhQRVUzZnA5cHBDMEtRenlQdVZXQW5kZGUtTGl1QUNFOG50V3hfUzgzVmpJY1JmYl94TU9vLXducmJsVEY4UlhxTlViZXFQaDhoSjJtMkdzWk55dkhGbzZwOFdkQVZnRHA4Q1FjNU5qSXQ5RVN1NmdOMlJaN1VLbEhlbVBHU3AxWWJJWGZtQXNCZ1gyMDh5djF0TnFuVkxNQnIxd05sanlHc3RlRGhqd1E1aUZxUW1sMllEMWR4WkJQSmZkZnNUSUhGTGJRUWVaenJud0lpbFBCMkpuSXhRVDJabTlUVDdRcnBqUGZraXhzWjVIWmVGTkJGMGpOMVZUbl92ZTVlbzNjYlhsUEY4UHdrYjVrM1VGLTdXRjliWjlrZWxCbTFtNlNrRXlEOGVwQS0yTEpFMENCQWx2OE50dUgtcGFadDdYdlIwb2VNOVd0d3JCWHV3LXJGdjVVdEl5eU1IbUV0d0xNUC1oR0I4Wll1VkV3?oc=5)
+
+---
 
 ### [陳水扁醫療召集人陳順勝病逝！腎臟癌早期難察覺2警訊別輕忽](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EYllReXgwbldQUXRidEEwQm1GU2M3aU5jeHNFTUtoYjZ6cGJjNDc0MVZLVTFFT1hUS2xTQVVQVF9CQU9Ddnc?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Zanubrutinib 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Zanubrutinib 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Zanubrutinib 有什麼相關新聞？">
-<strong>Zanubrutinib</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Zanubrutinib</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [罕見腦淋巴瘤迎首款標靶藥 小野藥品子公司新藥獲美FDA加速核准 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNUXB6NE9Nem1qaUFlWExHd2V3YlZkbzBrMGJvSDVZOVZGSjdyM3lnOG05NFY3WHZCM0FpYi14bE96SE1Tb2dKaVFqQkQ1bk9ZMGVuZFJQb0FXSnlIRFRNODBVWGpydk81MFlaMmNtMHkyTGlTQ0VIQk9GN2ljRk16WHM4ZjRzLXNyYmwxamxtN3RwZENJNUxIWTdaT0FUOUYzUmVRZ3N5OWlfdzZkVDd6UHZTa1laQjlpcDRoanExN3Rxai0yWE9Ud0FuOGcyRDd2emdTcjhvVG02RXE2c3dsVzlMVWthejZZa0w0dllORnZQdV9fNkV2Q3lESkdzSzBDcWZMUjNDaG9pZXd3N2NiaVE4Wi1Zbkw5QnJkNmd3Z1V2Y2RPUVdsMWpxRkdSSEkwQ180S3dRWVdhMWhGeGhqQXdDRHc1RlliV2l4OUppbXVPZmdsbVVjdzVsM1BRX0tQLWVSYjJkN0xxZ0hJRFdTSy1NeXRTeWswaHBDQTQwVVgzR0o0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNUXB6NE9Nem1qaUFlWExHd2V3YlZkbzBrMGJvSDVZOVZGSjdyM3lnOG05NFY3WHZCM0FpYi14bE96SE1Tb2dKaVFqQkQ1bk9ZMGVuZFJQb0FXSnlIRFRNODBVWGpydk81MFlaMmNtMHkyTGlTQ0VIQk9GN2ljRk16WHM4ZjRzLXNyYmwxamxtN3RwZENJNUxIWTdaT0FUOUYzUmVRZ3N5OWlfdzZkVDd6UHZTa1laQjlpcDRoanExN3Rxai0yWE9Ud0FuOGcyRDd2emdTcjhvVG02RXE2c3dsVzlMVWthejZZa0w0dllORnZQdV9fNkV2Q3lESkdzSzBDcWZMUjNDaG9pZXd3N2NiaVE4Wi1Zbkw5QnJkNmd3Z1V2Y2RPUVdsMWpxRkdSSEkwQ180S3dRWVdhMWhGeGhqQXdDRHc1RlliV2l4OUppbXVPZmdsbVVjdzVsM1BRX0tQLWVSYjJkN0xxZ0hJRFdTSy1NeXRTeWswaHBDQTQwVVgzR0o0?oc=5)
+
+---
 
 ### [殺癌也要保造血 白血病細胞療法新進展](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lRUs2dnNnMzR5ZFp5OFI2NDdiMzdQNy1WV2RjMF94Tzk3WXhUcjVjZTJBR1R6MjdSdDZFYXRiRDd1VVFMc1o5TS00TUswR0U3c3c?oc=5)
 
