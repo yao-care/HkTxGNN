@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ropinirole 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Ropinirole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Ropinirole 有什麼相關新聞？">
-<strong>Ropinirole</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ropinirole</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（7 則）
 
 ### [炎明熹首任School Tour司儀零怯場 劉浩龍唱《思覺失調》掀全場大合唱](https://news.google.com/rss/articles/CBMiigNBVV95cUxPcEJhY3h1MmMzOGRtWnVwTXI2TWhGLTdNTl85aVpMa1JpZWY2eG9maWQ5Y0NBclJmM2dpQ3VoWGp2b3JkdTEwbHJ0dDhmX1ZhWVNGZTlRSXItQWs1WUVKdjFzdS1NcGxTa0J3RnBVMXdxY3RhNU56QThidTJOc1VBWWkzbmFhamhicnJaRTY5anFrNG9WX3o1UFpnQ3VqLVlQTDVWa2w2QWVfbzl4NEc2U0NaWW52eGVNRzBrLTNhaEo3QnAwQ1Z4UTJvak95cHZxWWxmU1lxMmMzQTNBeUFWQkZvQmNpcUtIUmtXQ2FPM0JHMkxlNjNNZjZJV3RQWUxyaXJPRzNiSWpiMmREX08xX0NmdjdPajJPSHU2RE55UDBjUXVfWDhBT1ktb0VnMUlDS2dBWERSZHRmY1JEMVBId2MxdGd6RVctem1nQVdUbVRZQVBFb2VaVUFDSXRDVWt5d1M5bmJWdlNQemVBTFBjYWpaQ2NLWlJFM2h5aklLXzg3ckFXMGVHQ0Vn?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「思覺失調」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMiigNBVV95cUxPcEJhY3h1MmMzOGRtWnVwTXI2TWhGLTdNTl85aVpMa1JpZWY2eG9maWQ5Y0NBclJmM2dpQ3VoWGp2b3JkdTEwbHJ0dDhmX1ZhWVNGZTlRSXItQWs1WUVKdjFzdS1NcGxTa0J3RnBVMXdxY3RhNU56QThidTJOc1VBWWkzbmFhamhicnJaRTY5anFrNG9WX3o1UFpnQ3VqLVlQTDVWa2w2QWVfbzl4NEc2U0NaWW52eGVNRzBrLTNhaEo3QnAwQ1Z4UTJvak95cHZxWWxmU1lxMmMzQTNBeUFWQkZvQmNpcUtIUmtXQ2FPM0JHMkxlNjNNZjZJV3RQWUxyaXJPRzNiSWpiMmREX08xX0NmdjdPajJPSHU2RE55UDBjUXVfWDhBT1ktb0VnMUlDS2dBWERSZHRmY1JEMVBId2MxdGd6RVctem1nQVdUbVRZQVBFb2VaVUFDSXRDVWt5d1M5bmJWdlNQemVBTFBjYWpaQ2NLWlJFM2h5aklLXzg3ckFXMGVHQ0Vn?oc=5)
+
+---
+
+### [女睡覺雙腿不受控狂踢　醫揪「不寧腿症候群」天冷更嚴重](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVXN4TElBRk5qMnVSQ3pJVk9kX1dFSVlMSEJBOVlLSHJrdzMwdHdwV0d1Ml9PVUhvNDZwMl9kRUZvbnBDVUpOZW5IMUd2NzZh0gFPQVVfeXFMT3ZVYzVZMTNrSkVFV241dENkNlR6dS1SZGRaM1dDb3hzMG9DUFRGZ05ZUkVfU2N5TlN4cG5GWUVJck1mY0ExcmNYbXFzVzJmOA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">不寧腿症候群</span>
+
+<span class="news-basis">對應：「不寧腿症候群」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVXN4TElBRk5qMnVSQ3pJVk9kX1dFSVlMSEJBOVlLSHJrdzMwdHdwV0d1Ml9PVUhvNDZwMl9kRUZvbnBDVUpOZW5IMUd2NzZh0gFPQVVfeXFMT3ZVYzVZMTNrSkVFV241dENkNlR6dS1SZGRaM1dDb3hzMG9DUFRGZ05ZUkVfU2N5TlN4cG5GWUVJck1mY0ExcmNYbXFzVzJmOA?oc=5)
 
 ---
 
@@ -71,6 +81,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「思覺失調症」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
 
 來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcUlvSUx4anB4Nk5walpkUVU1RjhQMnJhV21xWUZRQU41SGJsOGdFYjBYbnJ2blVXbGVrR3NlZFZrOVY0enJXa2FkQjdka0JLUGFFb0p0N1Nqd3lPaC1NY1JLRnVjUHBLaDBVTQ?oc=5)
+
+---
+
+### [躺下腿痠麻像蟲爬別當失眠！冬天易誘發「不寧腿症候群」 醫教改善法](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
+
+2026-12-01 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">不寧腿症候群</span>
+
+<span class="news-basis">對應：「不寧腿症候群」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
 
 ---
 

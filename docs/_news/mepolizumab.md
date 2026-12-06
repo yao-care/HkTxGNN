@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Mepolizumab 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/mepolizumab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Mepolizumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Mepolizumab 有什麼相關新聞？">
-<strong>Mepolizumab</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Mepolizumab</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/mepolizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
 
 ### [「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
 
@@ -66,6 +66,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「肺炎」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XMlZmMEltZnpvOW1xN1VfbkNfOHBVNGl1THJVVDFONjhSVDQ4Nm9VNV9aTTVFeUxlLTZOaVNlVmtTLWZDbS1DSEZLR0c0dVFnTDJRSXFHeU15ZWhjbW8xdDFtSHQ?oc=5)
+
+---
+
+### [肺炎鏈球菌疫苗誰該打？50歲以上建議與疫苗種類整理- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnBPRXlSenJiNk12RzhUMjMxMjJfVEs1UzJNajFkNlE2Z2xGQ1hoYVJjc2tzRDFpbFRndGRuMk93UU13UjdKWk5yQVh4WnZmQmJ0dmVwdEtWbU54eGJSandxZ1dzX2ljVzhFamtvcjJIRmhINDlzXzFkNFg2MjFubWN5aGNZd1hhcTVGNHVYbTB6bVk?oc=5)
+
+2026-11-30 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnBPRXlSenJiNk12RzhUMjMxMjJfVEs1UzJNajFkNlE2Z2xGQ1hoYVJjc2tzRDFpbFRndGRuMk93UU13UjdKWk5yQVh4WnZmQmJ0dmVwdEtWbU54eGJSandxZ1dzX2ljVzhFamtvcjJIRmhINDlzXzFkNFg2MjFubWN5aGNZd1hhcTVGNHVYbTB6bVk?oc=5)
 
 ---
 
