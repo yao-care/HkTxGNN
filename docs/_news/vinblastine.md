@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Vinblastine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Vinblastine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Vinblastine 有什麼相關新聞？">
-<strong>Vinblastine</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Vinblastine</strong> 目前有 <strong>42 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/vinblastine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（42 則）
+
+### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMDdWWDJ6V1hYMWVLQ0h1TmZPYWJpbUdjd253MEVuV2w1b0N5U0VpZVN4bUQwS25IdmktS1ppWk10V3dDYnNiRV9EMW9FZ1BCVl9VanJJUmZfcFRteEtiMnRYUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
+
+來源: [Now 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMDdWWDJ6V1hYMWVLQ0h1TmZPYWJpbUdjd253MEVuV2w1b0N5U0VpZVN4bUQwS25IdmktS1ppWk10V3dDYnNiRV9EMW9FZ1BCVl9VanJJUmZfcFRteEtiMnRYUQ?oc=5)
+
+---
+
+### [肺結節、毛玻璃結節要開刀嗎？醫師提醒別慌張，大小、形態是關鍵｜肺癌｜癌症](https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTN4cHZQVm5HVFZqVGk2S2FxbW41bXdTaVdVNjFDdUxON2daSnFyWFRubC1JQnY5QmJSa0IyaWZoLUxqeHpHaUNsWTlxXzh6eHNjeXVXYzlCQTdKR01TNnU1WUVCVkNCdnlwTUpYZ2xSV1paMlFQZTZpTGpmVk9tUUtn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTN4cHZQVm5HVFZqVGk2S2FxbW41bXdTaVdVNjFDdUxON2daSnFyWFRubC1JQnY5QmJSa0IyaWZoLUxqeHpHaUNsWTlxXzh6eHNjeXVXYzlCQTdKR01TNnU1WUVCVkNCdnlwTUpYZ2xSV1paMlFQZTZpTGpmVk9tUUtn?oc=5)
+
+---
+
+### [【即時新聞】Verastem(VSTM)肺癌新藥見效，46%患者腫瘤縮小力拼二期試驗過關](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXpwU0ZacjBCX1FvMF9vOHRaWmMxUUU3NjdVV01TSjVwbTRZQUpfSmFoc0ttNGh1Y205c1BqRzY0QW15dW9CREZyaGFIcXJzM3BGanJVMWtHY0xoRHhjV0NQdUF5VXNrbWpkMGUxU0dIMzZvWE53cjc0MTZzMDhwXzVzcThYY2xCbjJyZUQ1cEk?oc=5)
+
+2026-12-06 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXpwU0ZacjBCX1FvMF9vOHRaWmMxUUU3NjdVV01TSjVwbTRZQUpfSmFoc0ttNGh1Y205c1BqRzY0QW15dW9CREZyaGFIcXJzM3BGanJVMWtHY0xoRHhjV0NQdUF5VXNrbWpkMGUxU0dIMzZvWE53cjc0MTZzMDhwXzVzcThYY2xCbjJyZUQ1cEk?oc=5)
+
+---
+
+### [實驗口服藥VS-7375對抗KRAS G12D肺癌現曙光？46%患者腫瘤縮小、但存樣本小與追蹤短疑慮](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXhEUW1UX1poaUwzTEFoT0R0WFowdFM2dEdORWltdW9RWmdaTEdfU1BsME1RWGVHSzExM0NJdkpsRHo5WmpwU3NNeXNxZ2hsSmNkdkpBYUljald2QTE3UTRPZnFOQzhzSkhsVlg3S2swZFhRZjdERF9rMEpaa01fVEtrQ29wQy02WVNFbmZn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXhEUW1UX1poaUwzTEFoT0R0WFowdFM2dEdORWltdW9RWmdaTEdfU1BsME1RWGVHSzExM0NJdkpsRHo5WmpwU3NNeXNxZ2hsSmNkdkpBYUljald2QTE3UTRPZnFOQzhzSkhsVlg3S2swZFhRZjdERF9rMEpaa01fVEtrQ29wQy02WVNFbmZn?oc=5)
+
+---
+
+### [討論牆 | B肝未追蹤慘了！他血尿就醫揪出「肝腎雙瘤」 肝腫瘤逾10公分 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TckR6N0d1Y3oyU0xTVk83Tm43bVBEeEJBUjhnU1F4VGQ3Y0tteFNjakNRNkpOSGJGcGxOT1V0RElWWlpqYS11ZVF3ZFZGOUppYWhDS2xmZzFNT1FEQVR4ZFlmQjY?oc=5)
+
+2026-12-06 <span class="news-indication-tag">肝腫瘤</span>
+
+<span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TckR6N0d1Y3oyU0xTVk83Tm43bVBEeEJBUjhnU1F4VGQ3Y0tteFNjakNRNkpOSGJGcGxOT1V0RElWWlpqYS11ZVF3ZFZGOUppYWhDS2xmZzFNT1FEQVR4ZFlmQjY?oc=5)
+
+---
 
 ### [醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5)
 
@@ -61,6 +111,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「癌症」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmV3X3NjN1BEcFJvZXphT2FDVGt1aHJINUdoWWt0OG0tOTB4ZmNJUF92dGt2VmNjYmtpVzBKeTVIVTlVWUI1TDl1TlBMcGIwTnlOVWNvNFdRa3RhQXA2R0lCZEdiaU1HbF9OMHdhUjlZdEp6T1Vvd0RIY1RqYXdNaVVXVlJWaEY4MndnUGlWVW0?oc=5)
+
+---
+
+### [B肝未追蹤慘了！他血尿就醫揪出「肝腎雙瘤」　肝腫瘤逾10公分](https://news.google.com/rss/articles/CBMiTEFVX3lxTE15ay15SFVCb1dfZ3B5d05lWVRsZmFhdHRCSTdNWVFrTHNDeGh0UXhWUmdseF9uNU1FcHBwcE1Ta0ZyMm9rcHp3bUxOSkfSAUxBVV95cUxNeWsteUhVQm9XX2dweXdOZVlUbGZhYXR0Qkk3TVlRa0xzQ3hodFF4VlJnbHhfbjVNRXBwcHBNU2tGcjJva3B6d21MTkpH?oc=5)
+
+2026-12-06 <span class="news-indication-tag">肝腫瘤</span>
+
+<span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE15ay15SFVCb1dfZ3B5d05lWVRsZmFhdHRCSTdNWVFrTHNDeGh0UXhWUmdseF9uNU1FcHBwcE1Ta0ZyMm9rcHp3bUxOSkfSAUxBVV95cUxNeWsteUhVQm9XX2dweXdOZVlUbGZhYXR0Qkk3TVlRa0xzQ3hodFF4VlJnbHhfbjVNRXBwcHBNU2tGcjJva3B6d21MTkpH?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE81WmFFLTlxbVVRd1Bac1dHdFRPYzZpV0lFMTgxZFJJaV9BUDRzOWI0blpOQVVBczk2U1NOY01iSkNROWlpazEyc9IBTEFVX3lxTE15ay15SFVCb1dfZ3B5d05lWVRsZmFhdHRCSTdNWVFrTHNDeGh0UXhWUmdseF9uNU1FcHBwcE1Ta0ZyMm9rcHp3bUxOSkc?oc=5)
 
 ---
 
@@ -114,6 +174,36 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [「脂肪肝.血糖異常」 C肝治癒後仍有肝癌風險](https://news.google.com/rss/articles/CBMifEFVX3lxTE9oV0FabnNhVFhfbVN6Y01rMGdZQ3VlUnJFY3JMREcyR3M3LWlCckMzLVBvUHFPZWw5anlkQWNJQmlNeFZNQjRKQzJFcTJwcmdpSzgyS3Vob1F3OU5VQThmbnA5RzhEV2VaVzl0WDI3VmJTUmRqMTVNVkJERUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE9oV0FabnNhVFhfbVN6Y01rMGdZQ3VlUnJFY3JMREcyR3M3LWlCckMzLVBvUHFPZWw5anlkQWNJQmlNeFZNQjRKQzJFcTJwcmdpSzgyS3Vob1F3OU5VQThmbnA5RzhEV2VaVzl0WDI3VmJTUmRqMTVNVkJERUQ?oc=5)
+
+---
+
+### [討論牆 | 長庚大學顧正崙、謝森永教授突破免疫缺失與肝癌致病機制 勇奪教育部第70屆學術獎 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95a0g5WC1HNGRDcEw1YXFlUEFjX1Q4T05fTXJiSUEzbHBUdUZsVm14WW9hMklFTHROUTZ6cW1iTVZIcG1YZ09od0lyTUxFMWZUMEdJWm5rWUZoNGxhejRJWDl4S0k?oc=5)
+
+2026-12-05 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95a0g5WC1HNGRDcEw1YXFlUEFjX1Q4T05fTXJiSUEzbHBUdUZsVm14WW9hMklFTHROUTZ6cW1iTVZIcG1YZ09od0lyTUxFMWZUMEdJWm5rWUZoNGxhejRJWDl4S0k?oc=5)
+
+---
+
+### [討論牆 | 共信-KY肝癌新藥治療成果獲刊國際期刊，預計Q3規劃全球三期臨床試驗 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yYnlFN2YwLTN4ZThtU2ZWeHBaQm8weFFKWTJGdjNtQjl3cTFfUXBJOVd5cV9SZ1F2eFctcE9LR0ltS0ozNEpKWWdtUlg4Y3g0bmJuMmpBSlFEeGFHRmZBNUZENHI?oc=5)
+
+2026-12-04 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yYnlFN2YwLTN4ZThtU2ZWeHBaQm8weFFKWTJGdjNtQjl3cTFfUXBJOVd5cV9SZ1F2eFctcE9LR0ltS0ozNEpKWWdtUlg4Y3g0bmJuMmpBSlFEeGFHRmZBNUZENHI?oc=5)
+
+---
+
 ### [殺癌也要保造血 白血病細胞療法新進展](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lRUs2dnNnMzR5ZFp5OFI2NDdiMzdQNy1WV2RjMF94Tzk3WXhUcjVjZTJBR1R6MjdSdDZFYXRiRDd1VVFMc1o5TS00TUswR0U3c3c?oc=5)
 
 2026-12-04 <span class="news-indication-tag">白血病</span>
@@ -121,6 +211,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lRUs2dnNnMzR5ZFp5OFI2NDdiMzdQNy1WV2RjMF94Tzk3WXhUcjVjZTJBR1R6MjdSdDZFYXRiRDd1VVFMc1o5TS00TUswR0U3c3c?oc=5)
+
+---
+
+### [脂肪肝近5成！不胖、不喝酒也可能中？肝基會年揪25例疑似肝癌，2027年新增1檢查 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GN0RDNVMzYnIwSkhUQTloRy1vNFVScjhjYXA5c3BkX2JXSEVHTWRaOEFRdC0xNS14dWJKdDVCQUh6cWZCLW9fX244aDhiMk5OOWhz?oc=5)
+
+2026-12-04 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GN0RDNVMzYnIwSkhUQTloRy1vNFVScjhjYXA5c3BkX2JXSEVHTWRaOEFRdC0xNS14dWJKdDVCQUh6cWZCLW9fX244aDhiMk5OOWhz?oc=5)
 
 ---
 

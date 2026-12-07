@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Zanamivir 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Zanamivir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Zanamivir 有什麼相關新聞？">
-<strong>Zanamivir</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Zanamivir</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（27 則）
 
 ### [兒童冬天頻感冒鼻塞？中醫提醒「脾土生肺金」 保暖護胃助斷尾](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRERZcTF1a3pUSGY2bU5UUUQ3VlE2WXBzTXVJb2lsQzN0eV9xYWx6TV9vZE55aDZpUkhLUlVNc094RmVGUmVObzBwTzZtZw?oc=5)
 
@@ -133,6 +133,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「流感」→ 原適應症；「普通感冒」→ 原適應症</span>
 
 來源: [東方新地](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNYk9xemFTclM3UUN5cTNCUEVBank3R0VId3h0NG9hSUVQRUFuUEZJM2NwNW15SE9hZ0FHUTBTOGZxNW0tRHVrWlJTX2Qtal9POWhDcEtTYURON2JxS0JFWDZMSVFuekVmbjNwRFFsYUdyVUlmcC1JOXZKcndzaVJCRmNNS3hNWi05MFZUb1dqQ0VCVUZadVBjS1NpU0lrbmx1TC1mR0ZjdGhlMnBkX0RXODVHdzA0WGdzeVpuekhCcmt5ZXFNUjFXS0pDZnMySFQycWN6SjlTNXdpUzdtLWVld1pkbHhwYWdyMHB2ZlU5Rm5xUzFSNlk1ejZVWlppdmlJMDFWdzlDcHRGT3EzRmJMWjU4TTM0Z2x2M1JoSldsOF9wX2VfQWZ6UDBaelBvdFlpNExzMl8yM2lBdnpVOGJfQ0lERjJxM1EwYnF0OGpnRmU?oc=5)
+
+---
+
+### [衛生局舉行“守護健康接種流感疫苗”新聞發佈會12月5日以“疫苗推廣與身心健康”為題辦健康社區推廣活動](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oUzdwYVY4VUZwWi1VWU5DUFB1QWF6YXZ3RHFveFNDZ210VWNienFEQkk0TUFxZzl4Y0xKbzllcVg4RnpTT0dRWTFWM0o3UmxHWFE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「流感」→ 原適應症</span>
+
+來源: [澳門特別行政區政府入口網站](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oUzdwYVY4VUZwWi1VWU5DUFB1QWF6YXZ3RHFveFNDZ210VWNienFEQkk0TUFxZzl4Y0xKbzllcVg4RnpTT0dRWTFWM0o3UmxHWFE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Dorzolamide 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Dorzolamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Dorzolamide 有什麼相關新聞？">
-<strong>Dorzolamide</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Dorzolamide</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,13 @@ last_modified_at: 2026-12-05
 <li>瀰漫性圓禿 (diffuse alopecia areata)</li>
 <li>congestive heart failure</li>
 <li>急性肺心病 (acute pulmonary heart disease)</li>
-<li>respiratory failure</li>
+<li class="indication-matched">respiratory failure<span class="indication-tag">📰 呼吸衰竭</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
 
 ### [討論牆 | 康康驚爆禿頭危機？自爆頭髮「是假的」靠髮片維持造型 他一句話戳中老化危機 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ENUpId2hNR3N3ZHU4bW9DQTFpMzRxY3gyM21FWGJsYlhYa3FqOEFSb2NJd1daQ2FydE9HcVdLVjE0bnloSExWdWpLTnZYM2FKaVJPVWFERHBzczk5MFc5c3VBamI?oc=5)
 
@@ -118,6 +118,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
 
 來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qdXBNbkZGWlpGT3pXVFdfUkxVUnFSbjJPNEZhZDVVVURpUFhha1J5a19pcGVVZVRFaDB6dHpDVWpkZTYtcVM5Vzg2WElFajZVdHfSAVJBVV95cUxPanVwTW5GRlpaRk96V1RXX1JMVVJxUm4yTzRGYWQ1VVVEaVBYYWtSeWtfaXBlVWVURWgwenR6Q1VqZGU2LXFTOVc4NlhJRWo2VXR3?oc=5)
+
+---
+
+### [肺纖維化影響呼吸 嚴重可致呼吸衰竭](https://news.google.com/rss/articles/CBMingJBVV95cUxQN3JWb1ZkTlp5ZVhLWGFtcW5Sd3Iwend4TW14eWVDNVRyZnA0QVVuV3RGaS01WTc4Q0hkWVZnVkFHRXYwaVRwS2Z1Qm5wS251M3Q5VGNXZ1hRaGMtQnFfZFdzNE1wbzlEOUFmdVFJVUFnUm1yYXZsenlNdHhmSEZjMjdIOW9SQ095TktsUnZxcVZzRUtLU3hiMnA0cVBZdnhCd0Z2cVg5SHE0eDJnb1VGWFlsMGlUUEpQa3Fka2hValJQWWoyUGl2M29RS1ZCelZTS3VUY29MeFZXaWU1Qm9zQl8wMWRVSWF6NTZqNnRBcXNlS3hYa2xoZ3FmZkpUMFlNQzg1SHI0YW84UGtWVnZIcjZ1MUtBN2xTanZVVENR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">呼吸衰竭</span>
+
+<span class="news-basis">對應：「呼吸衰竭」→ 預測適應症「respiratory failure」（L5）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMingJBVV95cUxQN3JWb1ZkTlp5ZVhLWGFtcW5Sd3Iwend4TW14eWVDNVRyZnA0QVVuV3RGaS01WTc4Q0hkWVZnVkFHRXYwaVRwS2Z1Qm5wS251M3Q5VGNXZ1hRaGMtQnFfZFdzNE1wbzlEOUFmdVFJVUFnUm1yYXZsenlNdHhmSEZjMjdIOW9SQ095TktsUnZxcVZzRUtLU3hiMnA0cVBZdnhCd0Z2cVg5SHE0eDJnb1VGWFlsMGlUUEpQa3Fka2hValJQWWoyUGl2M29RS1ZCelZTS3VUY29MeFZXaWU1Qm9zQl8wMWRVSWF6NTZqNnRBcXNlS3hYa2xoZ3FmZkpUMFlNQzg1SHI0YW84UGtWVnZIcjZ1MUtBN2xTanZVVENR?oc=5)
 
 ---
 

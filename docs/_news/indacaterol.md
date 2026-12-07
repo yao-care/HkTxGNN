@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Indacaterol 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Indacaterol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Indacaterol 有什麼相關新聞？">
-<strong>Indacaterol</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Indacaterol</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-05
 <li>calcific tendinitis</li>
 <li>多毛症 (hypertrichosis (disease))</li>
 <li>bronchial disease</li>
-<li>myositis</li>
+<li class="indication-matched">myositis<span class="indication-tag">📰 肌炎</span></li>
 <li>過敏性休克 (anaphylaxis)</li>
 <li>安布拉斯型全身性先天多毛症 (Ambras type hypertrichosis universalis congenita)</li>
 </ul></li>
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
 
 ### [討論牆 | 遭蜂螫後呼吸困難、喉嚨緊縮 醫：當心致命過敏性休克 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
+
+---
+
+### [以為太累竟是皮肌炎！46歲女手冒紫紅疹 醫示警恐傷心肺](https://news.google.com/rss/articles/CBMiUEFVX3lxTE42N0t2a0hjMFU2N3VQMGFVam53YzVBVURLV3hnYWxkZ2thdGpIVlVwWlAyLUVTWjdqQVBkMldJQ3dXbjg3V0VSU01RRkZrQ3Et?oc=5)
+
+2026-12-02 <span class="news-indication-tag">肌炎</span>
+
+<span class="news-basis">對應：「肌炎」→ 預測適應症「myositis」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE42N0t2a0hjMFU2N3VQMGFVam53YzVBVURLV3hnYWxkZ2thdGpIVlVwWlAyLUVTWjdqQVBkMldJQ3dXbjg3V0VSU01RRkZrQ3Et?oc=5)
 
 ---
 

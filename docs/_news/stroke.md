@@ -3,9 +3,9 @@ layout: default
 title: "中風 (stroke) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "中風 (stroke) 的相關健康新聞報導。20 則新聞、3 個相關藥物。"
+description: "中風 (stroke) 的相關健康新聞報導。22 則新聞、3 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # 中風 (stroke) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
-<strong>中風 (stroke)</strong> 目前有 <strong>20 則</strong>相關新聞報導，3 個相關藥物。
+<strong>中風 (stroke)</strong> 目前有 <strong>22 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（22 則）
+
+### [56歲男不明原因中風？隱形心律不正竟是元兇 出現3症狀及早就醫](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KVzZuNGt4TGVJd2t0TnE0VHJFRnBhTnJ2Yk4ydi0zZUdseEZnLThrNk01UjJ4aEhpUDFEY0lET1U2aUFwS1N1eGZtbDZkQQ?oc=5)
+
+2026-12-07
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KVzZuNGt4TGVJd2t0TnE0VHJFRnBhTnJ2Yk4ydi0zZUdseEZnLThrNk01UjJ4aEhpUDFEY0lET1U2aUFwS1N1eGZtbDZkQQ?oc=5)
+
+---
 
 ### [健康主題館／搶救中風 每一步都不能拖](https://news.google.com/rss/articles/CBMickFVX3lxTE9DbU01RXMxbmdoUTYwZEdONy1TcnVGbENwU0VaVlM4eUs2SjVfS29RdVBBOG1mX0VCWUZLNFk4YVhaVEZMZ014R2ZhaFFaRGpIYXdjTXNLTmU4YTlVNXJhTDdhbVl5Ym93Rmc3d2FTM2lkZ9IBVkFVX3lxTE9XZG4tcmJGNEt5Ym1GRkppOVpzQzRmUm41QWthVmRmTXdyaUJfVnU4VVBPUGg0b0tJYjRkWDhYLTVRZ1dPRUZoMG1meWVlUFk5eGEwQkVB?oc=5)
 
@@ -167,6 +175,14 @@ last_modified_at: 2026-12-06
 2026-12-05
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiLWw4WVYwaWl2LXJxRXVFLWEzUGF2Z2psT2VZNGk5QXFsYWVES3ZuRDkzQk5PZERYUWU1LUhBbUtqR1MybWwyWUIzYnM?oc=5)
+
+---
+
+### [年輕人也會中風！手麻、頭暈可能就是前兆，中西醫聯手把握黃金治療期](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xZE55UU82Rm9CUERXSy14WWk0WkJpQnZuc3d0ZUdKemItMVJ5ZUV4ckRCNzU4T29uNTlnbEJNdXc4NnVWaU1EYjdjZHFxc1IyaVNxS0prT2k?oc=5)
+
+2026-12-04
+
+來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xZE55UU82Rm9CUERXSy14WWk0WkJpQnZuc3d0ZUdKemItMVJ5ZUV4ckRCNzU4T29uNTlnbEJNdXc4NnVWaU1EYjdjZHFxc1IyaVNxS0prT2k?oc=5)
 
 ---
 
