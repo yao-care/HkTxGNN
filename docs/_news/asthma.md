@@ -3,9 +3,9 @@ layout: default
 title: "氣喘 (asthma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "氣喘 (asthma) 的相關健康新聞報導。1 則新聞、4 個相關藥物。"
+description: "氣喘 (asthma) 的相關健康新聞報導。3 則新聞、4 個相關藥物。"
 permalink: /news/asthma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # 氣喘 (asthma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="氣喘 (asthma) 有什麼相關新聞？">
-<strong>氣喘 (asthma)</strong> 目前有 <strong>1 則</strong>相關新聞報導，4 個相關藥物。
+<strong>氣喘 (asthma)</strong> 目前有 <strong>3 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（3 則）
+
+### [天冷咳不停別當感冒！醫示警肺阻塞、氣喘 3症狀應及早就醫](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QQ1g4NGdEWW5kY0F5aHk4OW5NR04wOU1MRDFqcWtsN2MxcC0xb3M2WWpDLXNtNTIycUwzbUxjcUNoTWNidDZuSlpuYnM3RFp30gFWQVVfeXFMUGhBX3JrVEc1Tlhya1NnTFFpWWV6Z3lTTEY1NVRUQ2IwZGREMDZzU3VVYmRVNGpTNzViMk1RUUxmZ1ByUWY5c3BkYWtRd3g3eE1EUlJnQ0E?oc=5)
+
+2026-12-08
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QQ1g4NGdEWW5kY0F5aHk4OW5NR04wOU1MRDFqcWtsN2MxcC0xb3M2WWpDLXNtNTIycUwzbUxjcUNoTWNidDZuSlpuYnM3RFp30gFWQVVfeXFMUGhBX3JrVEc1Tlhya1NnTFFpWWV6Z3lTTEY1NVRUQ2IwZGREMDZzU3VVYmRVNGpTNzViMk1RUUxmZ1ByUWY5c3BkYWtRd3g3eE1EUlJnQ0E?oc=5)
+
+---
+
+### [氣喘不喘別停藥 慢性發炎恐奪命](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWSU85RUkyc3B1RTRObnZscmsySGNKeXpjMFZ2UWUzcHJQbEtjNkhQQUQ5UUo3c3VaMU9pZXR2Yk5xTndYSUlBUUNwUXd6QkIzNG4yUno5eV9zOXZPZTRKWnBxNlBsN3fSAWdBVV95cUxQVklPOUVJMnNwdUU0Tm52bHJrMkhjSnl6YzBWdlFlM3ByUGxLYzZIUEFEOVFKN3N1WjFPaWV0dmJOcU53WElJQVFDcFF3ekJCMzRuMlJ6OXlfczl2T2U0SlpwcTZQbDd3?oc=5)
+
+2026-12-07
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWSU85RUkyc3B1RTRObnZscmsySGNKeXpjMFZ2UWUzcHJQbEtjNkhQQUQ5UUo3c3VaMU9pZXR2Yk5xTndYSUlBUUNwUXd6QkIzNG4yUno5eV9zOXZPZTRKWnBxNlBsN3fSAWdBVV95cUxQVklPOUVJMnNwdUU0Tm52bHJrMkhjSnl6YzBWdlFlM3ByUGxLYzZIUEFEOVFKN3N1WjFPaWV0dmJOcU53WElJQVFDcFF3ekJCMzRuMlJ6OXlfczl2T2U0SlpwcTZQbDd3?oc=5)
+
+---
 
 ### [氣喘與COPD照護制度持續完善 兩學會推動專科醫師培育與健保給付銜接](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEdUFyTGZuVVptZDBYRjc5dGtPblhUeUY3TWJqbWRFNDRMMzBTdFp6SEpUemhEakh0MnVQRVVFMzY4bjgxb0RSUkNkVVlRZw?oc=5)
 

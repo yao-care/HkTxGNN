@@ -3,9 +3,9 @@ layout: default
 title: "HIV感染 (HIV infection) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "HIV感染 (HIV infection) 的相關健康新聞報導。8 則新聞、11 個相關藥物。"
+description: "HIV感染 (HIV infection) 的相關健康新聞報導。9 則新聞、11 個相關藥物。"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # HIV感染 (HIV infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="HIV感染 (HIV infection) 有什麼相關新聞？">
-<strong>HIV感染 (HIV infection)</strong> 目前有 <strong>8 則</strong>相關新聞報導，11 個相關藥物。
+<strong>HIV感染 (HIV infection)</strong> 目前有 <strong>9 則</strong>相關新聞報導，11 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,21 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
 
 ### [HIV感染者全网征婚生子 自称病毒清零无传播风险 7次相亲被骗 - 国际 - 即时国际 - Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNM013aV9CWHZQOEMwaG9scGRMNG1wVXNKa0tsUlpVdXR3LVBpMEdLWVQxM1FjTmpCU09zVDVvZW1GYjJUemZZZVB5dU1kcGkzZS1VQlVtUEwyS19hTlQ5Ylo1cWw4TWp1UXh5QmJFMzlEWjBGYzMxTFpRbTlCSUNJck5yMEU?oc=5)
 
 2026-12-01
 
 來源: [Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNM013aV9CWHZQOEMwaG9scGRMNG1wVXNKa0tsUlpVdXR3LVBpMEdLWVQxM1FjTmpCU09zVDVvZW1GYjJUemZZZVB5dU1kcGkzZS1VQlVtUEwyS19hTlQ5Ylo1cWw4TWp1UXh5QmJFMzlEWjBGYzMxTFpRbTlCSUNJck5yMEU?oc=5)
+
+---
+
+### [衛生局辦「世界愛滋病日」活動 多渠道推廣「三早」防控措施](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40eGdfRkJxazRhcllWNDYwUG01ZS1KUzVFTlFxelgySFJnd0tmcXZ4YUpjcUllR3lXR0NVTFl6X0pULUVUNXl5VDRIWkVCTGNrY2E0?oc=5)
+
+2026-12-01
+
+來源: [力報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40eGdfRkJxazRhcllWNDYwUG01ZS1KUzVFTlFxelgySFJnd0tmcXZ4YUpjcUllR3lXR0NVTFl6X0pULUVUNXl5VDRIWkVCTGNrY2E0?oc=5)
 
 ---
 

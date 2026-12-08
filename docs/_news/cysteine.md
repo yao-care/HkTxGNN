@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cysteine 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/cysteine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Cysteine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Cysteine 有什麼相關新聞？">
-<strong>Cysteine</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cysteine</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [關燈看手機眼壓狂飆3倍！56歲婦急性青光眼險盲 醫生揭4大前兆](https://news.google.com/rss/articles/CBMilwNBVV95cUxPRS1saDFsOGp0SzhEWkdCQkVkS0pJZDU5NTdyeXAwcjIyS3Y4amE5dk9Ba0VRdklWY3V2R1dLQlNUeGt1ZXpIQUx2aTU4UTlnRWp5M0JjbHR0SnVVS01MOXN5dmZIYk8zWlVqYVVybnNYM2xqMWtXNFVyb0JleDkzVG5kUW9qMHE0cUlSd0U4Z19IdzV2RldRYmp5Tmh3TFlTSEVXdnJlc1h0NmhiQ2trTEFZT3RHUm80Wk9tbGZsYUsycXJ2dUR0S2FiSkpkT1pNSDNBc3hodnE3ZkZUaVN4bHhaRFJkcHNFX1dWSl9XaEVURTRWVmc0RzhKT1JEdWlmd2pxWmlJRzFEdnNoTlV4N0lESWV3YnV4OXpxbWxnRDc0SGlyTGVXdWRPVWZ4VXZUdnZ0QzR6R29jSDhWUXBZQlRTRnVwZXkyaDY3ZzVQb05CYno5TEFlSWZMV0hhQl8wSFFwMnNKcnZpaEgza25mbmI2WWZpWXIzUjJ2TEFhbHdldEpTR2lJYkU4bGdUT19wYjBhN0FJcw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">急性青光眼</span>
+
+<span class="news-basis">對應：「急性青光眼」→ 預測適應症「closed-angle glaucoma」（L5）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMilwNBVV95cUxPRS1saDFsOGp0SzhEWkdCQkVkS0pJZDU5NTdyeXAwcjIyS3Y4amE5dk9Ba0VRdklWY3V2R1dLQlNUeGt1ZXpIQUx2aTU4UTlnRWp5M0JjbHR0SnVVS01MOXN5dmZIYk8zWlVqYVVybnNYM2xqMWtXNFVyb0JleDkzVG5kUW9qMHE0cUlSd0U4Z19IdzV2RldRYmp5Tmh3TFlTSEVXdnJlc1h0NmhiQ2trTEFZT3RHUm80Wk9tbGZsYUsycXJ2dUR0S2FiSkpkT1pNSDNBc3hodnE3ZkZUaVN4bHhaRFJkcHNFX1dWSl9XaEVURTRWVmc0RzhKT1JEdWlmd2pxWmlJRzFEdnNoTlV4N0lESWV3YnV4OXpxbWxnRDc0SGlyTGVXdWRPVWZ4VXZUdnZ0QzR6R29jSDhWUXBZQlRTRnVwZXkyaDY3ZzVQb05CYno5TEFlSWZMV0hhQl8wSFFwMnNKcnZpaEgza25mbmI2WWZpWXIzUjJ2TEFhbHdldEpTR2lJYkU4bGdUT19wYjBhN0FJcw?oc=5)
+
+---
 
 ### [服用感冒藥 恐誘發急性青光眼 - 中國時報](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXl4bmV5bm9BNmxhLWpEY0xTUElHeGFqUDFQQ2V1Um5acmQtbXd3enEyMEUyanFGQ1pRem8xcWZPNVhjN3V1cEdPOXlpZWxfaXdBbGl6dnhuUlE0UTRpNXZyQ0hjMmdZNm8xWXBKU3lITzF2UkZFWk15M2FmdmtiamthYXNvUERv?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Travoprost 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Travoprost 有什麼相關新聞？">
-<strong>Travoprost</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Travoprost</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（10 則）
+
+### [食品包裝污染物與高血壓、糖尿病及心血管疾病相關 - 新聞與統計](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
+
+2026-12-08 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
+
+---
+
+### [額頭皺紋多不只是老化？頭臉3種外貌暗藏心血管疾病死亡風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OazROZ3E3dGdLUUlQdllXY1ZOZFRSdGN0bnVOUWlHLU9tdlhxRmlGVFBqNWZFZkRjN3FNUXNUWHhxSURXQk9zZFZlb280MkNQRWduQTVkekY5NWlHd21SbkpR0gFiQVVfeXFMTk5rNE5ncTd0Z0tRSVB2WVdjVk5kVFJ0Y3RudU5RaUctT212WHFGaUZUUGo1ZkVmRGM3cU1Rc1RYeHFJRFdCT3NkVmVvbzQyQ1BFZ25BNWR6Rjk1aUd3bVJuSlE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OazROZ3E3dGdLUUlQdllXY1ZOZFRSdGN0bnVOUWlHLU9tdlhxRmlGVFBqNWZFZkRjN3FNUXNUWHhxSURXQk9zZFZlb280MkNQRWduQTVkekY5NWlHd21SbkpR0gFiQVVfeXFMTk5rNE5ncTd0Z0tRSVB2WVdjVk5kVFJ0Y3RudU5RaUctT212WHFGaUZUUGo1ZkVmRGM3cU1Rc1RYeHFJRFdCT3NkVmVvbzQyQ1BFZ25BNWR6Rjk1aUd3bVJuSlE?oc=5)
+
+---
+
+### [WHO示警吸食大麻恐致癌 研究指心血管疾病與思覺失調風險同步攀升 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNVTRiSFNlcTVuUklSbFY5SkNXTkJwb3ZNeEJsZ1Q3T2NSZVUtY2xyTUJNbURxb3RreFZHcjljVWtHUlA4RTk0bUhMaE9xQzl6Q3JmbERpMGpWY09uaXNMM1RnRWM4M0tkTGNLc0IwZXI1NHppV1hidkxOSDdXNi1OQU9WWDRSTWpUSC1sR3dRZFZwbVMya1huY3YzNF96VjlmWFBpZjBTbUY2eHRxZDluVTRjbWpoOWdDemlPcUx2UzZ6Sk9hZ0JNWkdBVVlNMEw5UWp4MTkzNHNBdGhUamRuMGMzY2lQR2p3TmcyWlZVVFBhSG1qU19oSy1qS3IzWDJMdFF3eUJWU0ZQXzdjajZ2YUZQSkg3dGlBeVF1cE5kMEJFUC12N0JzRmxGcXEtLV80T1BiUmlTdXV0YlBMeGgwWDJ0Mkt5Q096d19DNXYwckFfSEI5ZUdEZ0hpTFRPRGhQNDNJQlNqZjZ2dGNjUGNtc3VoT2t1ZTFfdmxKNXoxVFhXWUlG?oc=5)
+
+2026-12-07 <span class="news-indication-tag">思覺失調</span> <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNVTRiSFNlcTVuUklSbFY5SkNXTkJwb3ZNeEJsZ1Q3T2NSZVUtY2xyTUJNbURxb3RreFZHcjljVWtHUlA4RTk0bUhMaE9xQzl6Q3JmbERpMGpWY09uaXNMM1RnRWM4M0tkTGNLc0IwZXI1NHppV1hidkxOSDdXNi1OQU9WWDRSTWpUSC1sR3dRZFZwbVMya1huY3YzNF96VjlmWFBpZjBTbUY2eHRxZDluVTRjbWpoOWdDemlPcUx2UzZ6Sk9hZ0JNWkdBVVlNMEw5UWp4MTkzNHNBdGhUamRuMGMzY2lQR2p3TmcyWlZVVFBhSG1qU19oSy1qS3IzWDJMdFF3eUJWU0ZQXzdjajZ2YUZQSkg3dGlBeVF1cE5kMEJFUC12N0JzRmxGcXEtLV80T1BiUmlTdXV0YlBMeGgwWDJ0Mkt5Q096d19DNXYwckFfSEI5ZUdEZ0hpTFRPRGhQNDNJQlNqZjZ2dGNjUGNtc3VoT2t1ZTFfdmxKNXoxVFhXWUlG?oc=5)
+
+---
+
+### [【下班經濟學】失明旺季就是現在？糖尿病患更要小心！眼科權威揭青光眼3大警訊、5招日常護眼秘訣](https://news.google.com/rss/articles/CBMirwRBVV95cUxPX2JiVXQyMERqcW9zUzZ3NEp5d04yRVdZYTNiZE4zZFVhcnJzeEc0Q0pmTGdXbUMtOXdSWXRQU1dEQURtcldTTHRfek9nLWszdDluZC1jaER4bzlfNlVzX2xtV0I3X1Z5MkVpTnJjeFVYeEV2MGlqa1dFUS1ieDdRcTF1MGRSMEpFWTd0SnRhZXBqbG5LRHU0anFvX180ZVZ3bjdZckdkaXprMEhIQVlodnNDWXpkQnJ5c01LbVdRa2stbEFodHlvWnpxSFF4Q3VQbkE5a2RhcVpzc2pWRndPY2d3UnFkb3k4RlpBUjR1YU5YbUxOTFhJbTZwLWwtOHlHMWp1V3RfZGVYTWpYdHl0SXF0Q0IyMndiTzl3RnhYbW5HcE1aLU5PMy14VUNfT0VGZ1FlV1UySmQ4QU1yWERHQng3VU4zZzY2UlJveDZ2NDRzempBX0lkVERyYUh1VEtUREhldmRrS2cyWGU4bGVGT29LdUN5cDlVOWtkcVlBV0ZWMDVtS1ZyWkJ0amdrdFdpdE9Wd3hsWWlLcXhGeVM1clhmTFNuX1ZPVXZ6NzFzXzNpRzJYNTVqM2NoaVJOeEx4bWg5X3FoQXU4ekFjci11RmI5b2UzNXlyYkIzUnloVnRCbU01amNVOTZsTk5aYTdZYmpyN0ZUcFhhU2N2bVNiTW5FRElYMnhaOWxFTlhmUEdBdEYxdFJFcE9UaWU1dHRDc1E3NVhrLXhzMlVvSmFv?oc=5)
+
+2026-12-04 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMirwRBVV95cUxPX2JiVXQyMERqcW9zUzZ3NEp5d04yRVdZYTNiZE4zZFVhcnJzeEc0Q0pmTGdXbUMtOXdSWXRQU1dEQURtcldTTHRfek9nLWszdDluZC1jaER4bzlfNlVzX2xtV0I3X1Z5MkVpTnJjeFVYeEV2MGlqa1dFUS1ieDdRcTF1MGRSMEpFWTd0SnRhZXBqbG5LRHU0anFvX180ZVZ3bjdZckdkaXprMEhIQVlodnNDWXpkQnJ5c01LbVdRa2stbEFodHlvWnpxSFF4Q3VQbkE5a2RhcVpzc2pWRndPY2d3UnFkb3k4RlpBUjR1YU5YbUxOTFhJbTZwLWwtOHlHMWp1V3RfZGVYTWpYdHl0SXF0Q0IyMndiTzl3RnhYbW5HcE1aLU5PMy14VUNfT0VGZ1FlV1UySmQ4QU1yWERHQng3VU4zZzY2UlJveDZ2NDRzempBX0lkVERyYUh1VEtUREhldmRrS2cyWGU4bGVGT29LdUN5cDlVOWtkcVlBV0ZWMDVtS1ZyWkJ0amdrdFdpdE9Wd3hsWWlLcXhGeVM1clhmTFNuX1ZPVXZ6NzFzXzNpRzJYNTVqM2NoaVJOeEx4bWg5X3FoQXU4ekFjci11RmI5b2UzNXlyYkIzUnloVnRCbU01amNVOTZsTk5aYTdZYmpyN0ZUcFhhU2N2bVNiTW5FRElYMnhaOWxFTlhmUEdBdEYxdFJFcE9UaWU1dHRDc1E3NVhrLXhzMlVvSmFv?oc=5) · [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kUkp3VUJNN3A5WkpkZThPSHlTYzEzNlZZRF9nTVJGN0g5U2FUSldOY01RbTU2Z2pZSWVWbVc3MEdXVXEyTUtiUGdCSTgzZw?oc=5)
+
+---
 
 ### [理大突破性研究揭示骨關節炎「血管病因」新機制 開拓治療新靶點](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVNtMlItanJkQkp3eTFlOGtsS0xQUzN2QmQ1eHd5dVR0UW5obE5SZGxmYjd2SDBxTGw3YkdrU1JfY3p6WG5adElRQXJ6OEtOcnRDbnFCR0ZKaGFWUEpMalFLZW9oaFBKSXdpV2ZyZTM0eGZYRUhwMWlybTVENkV5TVJQMTdyUVdyUV9Pc2l4NUM?oc=5)
 

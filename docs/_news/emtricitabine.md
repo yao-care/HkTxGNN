@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Emtricitabine 的相關健康新聞報導。預測適應症 3 個。"
 permalink: /news/emtricitabine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Emtricitabine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Emtricitabine 有什麼相關新聞？">
-<strong>Emtricitabine</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Emtricitabine</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/emtricitabine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
 
 ### [HIV感染者全网征婚生子 自称病毒清零无传播风险 7次相亲被骗 - 国际 - 即时国际 - Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNM013aV9CWHZQOEMwaG9scGRMNG1wVXNKa0tsUlpVdXR3LVBpMEdLWVQxM1FjTmpCU09zVDVvZW1GYjJUemZZZVB5dU1kcGkzZS1VQlVtUEwyS19hTlQ5Ylo1cWw4TWp1UXh5QmJFMzlEWjBGYzMxTFpRbTlCSUNJck5yMEU?oc=5)
 
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「HIV感染」→ 原適應症</span>
 
 來源: [Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNM013aV9CWHZQOEMwaG9scGRMNG1wVXNKa0tsUlpVdXR3LVBpMEdLWVQxM1FjTmpCU09zVDVvZW1GYjJUemZZZVB5dU1kcGkzZS1VQlVtUEwyS19hTlQ5Ylo1cWw4TWp1UXh5QmJFMzlEWjBGYzMxTFpRbTlCSUNJck5yMEU?oc=5)
+
+---
+
+### [衛生局辦「世界愛滋病日」活動 多渠道推廣「三早」防控措施](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40eGdfRkJxazRhcllWNDYwUG01ZS1KUzVFTlFxelgySFJnd0tmcXZ4YUpjcUllR3lXR0NVTFl6X0pULUVUNXl5VDRIWkVCTGNrY2E0?oc=5)
+
+2026-12-01 <span class="news-indication-tag">愛滋病</span>
+
+<span class="news-basis">對應：「愛滋病」→ 原適應症</span>
+
+來源: [力報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40eGdfRkJxazRhcllWNDYwUG01ZS1KUzVFTlFxelgySFJnd0tmcXZ4YUpjcUllR3lXR0NVTFl6X0pULUVUNXl5VDRIWkVCTGNrY2E0?oc=5)
 
 ---
 

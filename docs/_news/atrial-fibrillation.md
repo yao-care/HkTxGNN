@@ -3,9 +3,9 @@ layout: default
 title: "心房顫動 (atrial fibrillation) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心房顫動 (atrial fibrillation) 的相關健康新聞報導。1 則新聞、3 個相關藥物。"
+description: "心房顫動 (atrial fibrillation) 的相關健康新聞報導。6 則新聞、3 個相關藥物。"
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # 心房顫動 (atrial fibrillation) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="心房顫動 (atrial fibrillation) 有什麼相關新聞？">
-<strong>心房顫動 (atrial fibrillation)</strong> 目前有 <strong>1 則</strong>相關新聞報導，3 個相關藥物。
+<strong>心房顫動 (atrial fibrillation)</strong> 目前有 <strong>6 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,47 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（6 則）
+
+### [亞東醫院引進雙能量消融技術心房顫動治療添新選擇結合脈衝場與射頻消融提升複雜心律不整治療彈性](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOYk1ZX214aE94anR0NjRXU1lOc3hLLUh4WElJNWhvaVJzcm16bE94Z2lheUdlLUhFblhfMjB5b1RkYzlkZ2dYYy1hYnJIQXRTNkE?oc=5)
+
+2026-12-08
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOYk1ZX214aE94anR0NjRXU1lOc3hLLUh4WElJNWhvaVJzcm16bE94Z2lheUdlLUhFblhfMjB5b1RkYzlkZ2dYYy1hYnJIQXRTNkE?oc=5)
+
+---
+
+### [走路爬樓梯就喘小心了！心房顫動恐增5倍中風風險 亞東醫院引進新技術救心](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB4SWd1UDI0ZTNzaHVscURFT0JvRTVtM29lbkVLajZMa3ZnTUFmWlhUR1NSaHVVcWFVeHJGOFRyMGJkMzVSMWc?oc=5)
+
+2026-12-08
+
+來源: [暢NEWS](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB4SWd1UDI0ZTNzaHVscURFT0JvRTVtM29lbkVLajZMa3ZnTUFmWlhUR1NSaHVVcWFVeHJGOFRyMGJkMzVSMWc?oc=5)
+
+---
+
+### [心房顫動中風風險高5倍 亞東引進雙能量消融新科技](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJdmdybDVIenFSYUxnOUFNRzhvUDZYTmZud1VSZ05OQVpyOXNsT2J4ZGVvb2h0SkUyWlllclFkX01OQTFTUDJVUnpZSDFvUWdOcVE?oc=5)
+
+2026-12-07
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJdmdybDVIenFSYUxnOUFNRzhvUDZYTmZud1VSZ05OQVpyOXNsT2J4ZGVvb2h0SkUyWlllclFkX01OQTFTUDJVUnpZSDFvUWdOcVE?oc=5)
+
+---
+
+### [心房顫動反覆發作難控制 亞東醫院引進尖端雙能量消融技術，拓展治療新選擇 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQRDZpbHNiS0l6Tk1IZjd3cF9sTm1zNEp0MFpCdlQzdWNOVnBmZlpMcFVkeUY0ZzExNVlPTE12LWpOUHNxZl9CcVpEZXBiTGoxZ1V0UUdUUmxmTVo3eUIxSy1YeV85WnpuRjVKQ1ZiOE5iRXhIZkNNd0VpeGtQb3hESERDMHJ3OE91RC11OUVoYXhtQk93TzhNWU1GZWM0Q3VaSDVwUjk4WmVYRy1kMEQ0NmpwZFRLSnF1TV9QbjJwY1VYclEyeGs0cEJTQU9hNTdzbDZ4VnUzTlJUOFNabVU5QmVRMm9aRnk1TTNieFZIZ3NoZWdLdy04OFRiY3RqMXVyYUVqQkZGYzhKaUFaZHZRdWowVFRCV2RTR05nMXF6RGhBNEthZE9YMWpKWnJuZFYzd0FuN0l1dFlqcWR2Q1dPUHVKMUhUM0YwQkFBcXlDSVNXVWRCLVJfRUZiNTNNSmRGdzBMVjYxWQ?oc=5)
+
+2026-12-07
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQRDZpbHNiS0l6Tk1IZjd3cF9sTm1zNEp0MFpCdlQzdWNOVnBmZlpMcFVkeUY0ZzExNVlPTE12LWpOUHNxZl9CcVpEZXBiTGoxZ1V0UUdUUmxmTVo3eUIxSy1YeV85WnpuRjVKQ1ZiOE5iRXhIZkNNd0VpeGtQb3hESERDMHJ3OE91RC11OUVoYXhtQk93TzhNWU1GZWM0Q3VaSDVwUjk4WmVYRy1kMEQ0NmpwZFRLSnF1TV9QbjJwY1VYclEyeGs0cEJTQU9hNTdzbDZ4VnUzTlJUOFNabVU5QmVRMm9aRnk1TTNieFZIZ3NoZWdLdy04OFRiY3RqMXVyYUVqQkZGYzhKaUFaZHZRdWowVFRCV2RTR05nMXF6RGhBNEthZE9YMWpKWnJuZFYzd0FuN0l1dFlqcWR2Q1dPUHVKMUhUM0YwQkFBcXlDSVNXVWRCLVJfRUZiNTNNSmRGdzBMVjYxWQ?oc=5)
+
+---
+
+### [心房顫動反覆發作恐增中風風險 亞東醫院引進雙能量消融新技術](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UYzdOMmtYaDJ5ZkF4bzFZTDUwS0tEaEhvVnhiemhJTUJmcjZyUWg3MExIU0VvLVhYQnVVM2lLSE5PZ1paRV9mbHIwYlBSX0cwOUs4UFY4azJucEVVMGRN0gFfQVVfeXFMTlRjN04ya1hoMnlmQXhvMVlMNTBLS0RoSG9WeGJ6aElNQmZyNnJRaDcwTEhTRW8tWFhCdVUzaUtITk9nWlpFX2ZscjBiUFJfRzA5SzhQVjhrMm5wRVUwZE0?oc=5)
+
+2026-12-07
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UYzdOMmtYaDJ5ZkF4bzFZTDUwS0tEaEhvVnhiemhJTUJmcjZyUWg3MExIU0VvLVhYQnVVM2lLSE5PZ1paRV9mbHIwYlBSX0cwOUs4UFY4azJucEVVMGRN0gFfQVVfeXFMTlRjN04ya1hoMnlmQXhvMVlMNTBLS0RoSG9WeGJ6aElNQmZyNnJRaDcwTEhTRW8tWFhCdVUzaUtITk9nWlpFX2ZscjBiUFJfRzA5SzhQVjhrMm5wRVUwZE0?oc=5)
+
+---
 
 ### [Sick問識答｜患心房顫動「大中風」風險高6倍 醫生揭心律不正可瞬間奪命 3大治療方法對症下藥 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMijgRBVV95cUxQWDFpT0VIR3lTekRTbHA0MzdRUmZpRVcxMFdUdHR3aktocWZYdm9sZ1RKVHFxVENDSlc2dFVrRVNzUGpKRHgxaTdUb29IVkNPUG1yXzEzd2VFYWVidWFULXdHTVFYbzZ1dV9NTkdUd1kyQ1RpY2E0N2UteHU0UTZLTzNDRGI3dVRMb01BTzNQUm1hUGhFRElUNVRDMFVyZy1zbE1nRVBKQXZadVZqSGtDbUo1S3FFS283WnFpWTRRaEJNLVp4UDEtV3dYazI3XzBMRmlLaWllSlFlQjNQOHMySG8xdXlnWnRhVmNQQmFDaXo2MUdsOWl4Z2FCcmVQQzgtaDVRT1R2SkhKLUljcW0wc2lQb0R3QkZCbzVFb0RJSldISzB4LWtMWTdfRHp4c2xia0ozZWJySEhtN1hfUU92VnhVckRRS1o1WWpaN2U0b3RHSVRfalFqZE9zNmlaSHg4TEVXNUtSWTNVWmY2dVMzcVZZdUVIWlBicnNkbWNrOVVNT0dDY1JPcVBRMUFJT2NBYnpYUFVmRXh1bktoZU84Z2d2SmxnWUljbGJkRDQ1Q0pxVVRMWExTUElrdmFaUHFScnJJUVBTNVNyLVF0ZzhfTGlMNVFYSTZaU2dPN2IxbXhlYXo4eUdZRjBCZWxObmNjZ25DbnN1eGJJZlZDX0xSX1k3WWZ3VVo1RlJGWk13?oc=5)
 

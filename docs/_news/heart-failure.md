@@ -3,9 +3,9 @@ layout: default
 title: "心衰竭 (heart failure) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心衰竭 (heart failure) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
+description: "心衰竭 (heart failure) 的相關健康新聞報導。5 則新聞、2 個相關藥物。"
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-08
 ---
 
 # 心衰竭 (heart failure) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="心衰竭 (heart failure) 有什麼相關新聞？">
-<strong>心衰竭 (heart failure)</strong> 目前有 <strong>2 則</strong>相關新聞報導，2 個相關藥物。
+<strong>心衰竭 (heart failure)</strong> 目前有 <strong>5 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（5 則）
+
+### [美國最新研究：GLP-1 藥物降低心衰竭退伍軍人死亡與住院率達 22% - LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxOcTF5bGFKYmFJSU8xRlBfUzN3NXlBZXB6NGxLYS1VcWlSNTZSVUowbmxYS1RkeFlKWm8taDZ1QXBkR1lLTXNUQWE3c0dvZVBtWHdCc3Z0c0I4TWxuOWNkaHYwX3ZPblFYTkkwQVhyVEx4bjBBVGdTclRKYm1mTk1HQXFwbE1FT1EtYnQ2bW54blRSVGhUYWZLN3FITFNmejloWGxEdi1JazQwdHhGYTk5dUk0bjZJMlZKOHhaSmxrdVNIUWJsVGgxaW9HUDJDV085cnlqNVROSGU0a0g3WFh3dzFnVkdmem1ZM1RRN0UybW9iTkZmcnRGaFhDVmo3eDhFNUVjeElaYjlvRTUxeEYxaG1xMEh1bFJXdUp5ZDRwV1N2Z2cydzMyOU9CanJkektZWUNwNGlKSGxmYVFLZTJvOVJLM2p0R2g4NnBxZmh1ZXdjMExQZEVfVWpLa3lHM2FLZENTVA?oc=5)
+
+2026-12-08
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxOcTF5bGFKYmFJSU8xRlBfUzN3NXlBZXB6NGxLYS1VcWlSNTZSVUowbmxYS1RkeFlKWm8taDZ1QXBkR1lLTXNUQWE3c0dvZVBtWHdCc3Z0c0I4TWxuOWNkaHYwX3ZPblFYTkkwQVhyVEx4bjBBVGdTclRKYm1mTk1HQXFwbE1FT1EtYnQ2bW54blRSVGhUYWZLN3FITFNmejloWGxEdi1JazQwdHhGYTk5dUk0bjZJMlZKOHhaSmxrdVNIUWJsVGgxaW9HUDJDV085cnlqNVROSGU0a0g3WFh3dzFnVkdmem1ZM1RRN0UybW9iTkZmcnRGaFhDVmo3eDhFNUVjeElaYjlvRTUxeEYxaG1xMEh1bFJXdUp5ZDRwV1N2Z2cydzMyOU9CanJkektZWUNwNGlKSGxmYVFLZTJvOVJLM2p0R2g4NnBxZmh1ZXdjMExQZEVfVWpLa3lHM2FLZENTVA?oc=5) · [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPVVRVcXlyTW5mT2gzLVFXU0R0SWZSdFdhdDRzMUdtWlFsbEd6VmZvNHp1dGFCdEFXemFCaXhXb29MNUF5cHdwcEZYSWtFQi1Nb2dIN29EeXJwS3pjZzdmbFA5dmhaRDl1dldMNkp4cUUzNWZrTlB6MDlTT2lPbVZEa0w4VHNqeF80RWZzV0d1VzJzQWFlWjdPdHBGZHhsOTg4ejh4ZFJqUEsyY1lLUHluSnVaQkJkQy1xMUtMS3Ffak81amZfRkdrOE8zbUJhNmhhNWZLRjY1ejRNRXpHRVpkN3JVcHd0OHotbldJUjRlWnNlSG1ucC1nd2Q1RlJTRWwwVVJPdklzZW82UjdETnZKdmlDb24xYVNsSG0zRkNtNkp4ZUkxeFIwa3pGTjZyVmlacVgtUXdhcUZRd09JNXF6OVVKZw?oc=5)
+
+---
+
+### [末期心臟衰竭恐突惡化！會睡夢中離世？醫籲及早安排後事](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjVVRZeXZoeTRxTW5xR2h4ZGRVdWRyRDcxMEI0QnpoOFQzOTBNZmFycVRWQTQwSHJaM0RpdGlWZDZkamJkSzdDTVgtZzN0NExrQVhB?oc=5)
+
+2026-12-07
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjVVRZeXZoeTRxTW5xR2h4ZGRVdWRyRDcxMEI0QnpoOFQzOTBNZmFycVRWQTQwSHJaM0RpdGlWZDZkamJkSzdDTVgtZzN0NExrQVhB?oc=5)
+
+---
+
+### [睡覺不關燈當心傷心！研究：微光恐致心臟肥厚、增加心衰竭風險- 書房](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbnoxNmplTzNkTzZMT05ZVHBNNHR4ZURmY25NdGZDeUlhbWJ5dkhIbTFnTEFzeTVSQ2d5Zm1Nc1dQUGdadWM3V2M0TlN6NUNLUnIxdk14akFKUnlLU0FR?oc=5)
+
+2026-12-05
+
+來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbnoxNmplTzNkTzZMT05ZVHBNNHR4ZURmY25NdGZDeUlhbWJ5dkhIbTFnTEFzeTVSQ2d5Zm1Nc1dQUGdadWM3V2M0TlN6NUNLUnIxdk14akFKUnlLU0FR?oc=5)
+
+---
 
 ### [英國公立醫院推心衰竭流程數位化 半年省下45天醫師工時 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPR3NxZ0RSSDktUllpSnR2OGxKZ2lkUzA2bi1pblR4TEp5WFRjNkswblU2aWQxWk9GemhpZUpVcEFDTjh4NHQ5YzR6QklhbU81Wl9DckFEM2M2R2hXMktmRlhFRTlyUnB1SnRxazRiX2txMDJCN1hKNTBwZ1g4a3IwbS1CRU1nbzJQazBCQzNyaWU5YjFIOFh6aHpYYkg1UmZKTGlnT2VzTGZVa0Rsb2ZsLUpVMU50STNkWm80VW11ZkpCenlNbl9HMWdRUEw2bm9UWVNJWmNKU2E1MGRYSDdOOUlVdWZwYTBZOVc2TS1kSHc3cDR2QzVKS0ZHY2R3QzQ3Sk1rc0oxZkNLa1BYZzFfLXU2d19zcHB2bzVwcDd0TjNvMVQ2VkhwZUlqSVFzeXpUM3RueS1Ib2dQQlBpNGx3ZnlDMXFGUHhxbEtUSVU3UTBwYUl6RUc1QnVtR3dENFUwSHV2NmhjcEFWTlU?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "高血壓 (hypertension) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "高血壓 (hypertension) 的相關健康新聞報導。3 則新聞、7 個相關藥物。"
+description: "高血壓 (hypertension) 的相關健康新聞報導。4 則新聞、7 個相關藥物。"
 permalink: /news/hypertension/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # 高血壓 (hypertension) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="高血壓 (hypertension) 有什麼相關新聞？">
-<strong>高血壓 (hypertension)</strong> 目前有 <strong>3 則</strong>相關新聞報導，7 個相關藥物。
+<strong>高血壓 (hypertension)</strong> 目前有 <strong>4 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [食品包裝污染物與高血壓、糖尿病及心血管疾病相關 - 新聞與統計](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
+
+2026-12-08
+
+來源: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
+
+---
 
 ### [黃澤鋒太太高齡誕兩胎爆健康危機 陳麗麗零運動半年激減28磅逆轉高血壓脂肪肝](https://news.google.com/rss/articles/CBMijwJBVV95cUxNaXhQWlpFeUtBMGFRMkxpcW1PNEREcllZSkMyekh5dHF3OXZOb2VvRjJ3VEQtYVAyZUhhdDIwX0drQUZ2blgxOHFpdnNPdC1pdFBJTnFfLWpFLTQ5MVBma25KSkNPQjhlcU0zV3Q0WWhBNzZ3eENpZjFCdEJoT3VDcnViLWV0T0N6QzBFRnVPQndodlMzZ2RWQ0dUUzFNNDJFSWU1R1Z2c0xnYkRTczJSTzd2UmNsR0ZjSUtJdkVoZUdLdWZ4TUM1aXV3M0k5RXBOdnFXSDBCZWRTeXhibktHZTBMeGRGbDdycjBmdWx4eVQxek1OTUxPbkU4bjFsVTNNNzgtYW43V3hCUkdMLXAw0gGMAUFVX3lxTE11S3RIS0U3dHBVYnZJNkowMXRUNW1EWlNWMTl2UWZWQ2tKSURrUjZKSHBBNkQybkFQWS0tVFBGOTdkRExNWnhYel9scDRaY0VqQzNLMDVQZWpKWEYzNUpEQkFYaGlsSnNPRVlXekp3TnFRM01jT3NaU0ZDdkF6SU8wbl9FbHJEdk9KWnY3?oc=5)
 

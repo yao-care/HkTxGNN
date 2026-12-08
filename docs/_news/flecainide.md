@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Flecainide 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/flecainide/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Flecainide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Flecainide 有什麼相關新聞？">
-<strong>Flecainide</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Flecainide</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（32 則）
+
+### [亞東醫院引進雙能量消融技術心房顫動治療添新選擇結合脈衝場與射頻消融提升複雜心律不整治療彈性](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOYk1ZX214aE94anR0NjRXU1lOc3hLLUh4WElJNWhvaVJzcm16bE94Z2lheUdlLUhFblhfMjB5b1RkYzlkZ2dYYy1hYnJIQXRTNkE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">心房顫動</span>
+
+<span class="news-basis">對應：「心房顫動」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOYk1ZX214aE94anR0NjRXU1lOc3hLLUh4WElJNWhvaVJzcm16bE94Z2lheUdlLUhFblhfMjB5b1RkYzlkZ2dYYy1hYnJIQXRTNkE?oc=5)
+
+---
+
+### [走路爬樓梯就喘小心了！心房顫動恐增5倍中風風險 亞東醫院引進新技術救心](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB4SWd1UDI0ZTNzaHVscURFT0JvRTVtM29lbkVLajZMa3ZnTUFmWlhUR1NSaHVVcWFVeHJGOFRyMGJkMzVSMWc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">心房顫動</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心房顫動」→ 原適應症；「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
+
+來源: [暢NEWS](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB4SWd1UDI0ZTNzaHVscURFT0JvRTVtM29lbkVLajZMa3ZnTUFmWlhUR1NSaHVVcWFVeHJGOFRyMGJkMzVSMWc?oc=5)
+
+---
+
+### [食物健康｜4款邪惡食物實質超健康降三高！芝士預防中風糖尿病心臟病風險低8% 研究：被妖魔化- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMigAVBVV95cUxNY245RG16NEFJMVhmUTN2LV9XTG80enlGNEdtVDk5N0FnUVJILUNHUzVkVFAwVjZkUUpWNDFrc29MNWZmenJtdVFld21vX2lacHVXY1RkUUJzZzdrYUM3dE94NHhUMG9EdGM3UXF2ZlFsbVlmeWNwOThJZnVzTk5qQ09mc2FTT2JYX3VYMlJTcWVVX2QyX1VlWkNkemg4N2xabTdXVE03eGZuczNFRTRKOGVLTFFrSnFRZ21pRGZHQ19DREpnQ09lTmdudUMyVVRQYmZsc3JYMDlBQ3F6QnBGMmFTcTlPQ1pzTzRHM0o1b24zOGQySF8yT0NfZnp6aGVBVkUwaEw0bkRCaFp0bHhjSHhENmNBZ2FHVHljUm1rN2NJdWl0b21oTE5xU1ZCdXRGUzB0Y1NTbk5mSlE1cVYwUDlZWW5sRFhYX0haWjFxZTZpZXhNMlptUUJ3dTVOa3FUdGZ0SjN6emJ2cm9JNnZzM0NJTE9tcU5samM0djRTTklsWTZlaXFCc3BiS1VGU29BYjdzTmhwVGRmYVpjcVRDa045NlNVN0hCYVRtb2Y5TzdUWnZWbEhIYU9vNUVUVHc3QjlxYXhXYVh2UXhROHEwWE80blNHRU1YaFhsYnYzUEhZbUtNRVplVWRtc3BqZktLMUpiOFVXQVRLMF9pSHFHeFB5eHVIVUJqOVBKc25xbEVzeFVNQm9rZmloSzVCc21MWG1aa0dfR2dJYXNtZ0RULU14OHM3SGpjbmpESXFZUlhXcU1TX1VDNTdDdnZ3d3RxdjY4UkV4Vkh2Tk5iVUNScFJ4d3p5ZTJKZERFLVpGa21rMXh3N0FsLV8yQXFpWG01?oc=5)
+
+2026-12-08 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMigAVBVV95cUxNY245RG16NEFJMVhmUTN2LV9XTG80enlGNEdtVDk5N0FnUVJILUNHUzVkVFAwVjZkUUpWNDFrc29MNWZmenJtdVFld21vX2lacHVXY1RkUUJzZzdrYUM3dE94NHhUMG9EdGM3UXF2ZlFsbVlmeWNwOThJZnVzTk5qQ09mc2FTT2JYX3VYMlJTcWVVX2QyX1VlWkNkemg4N2xabTdXVE03eGZuczNFRTRKOGVLTFFrSnFRZ21pRGZHQ19DREpnQ09lTmdudUMyVVRQYmZsc3JYMDlBQ3F6QnBGMmFTcTlPQ1pzTzRHM0o1b24zOGQySF8yT0NfZnp6aGVBVkUwaEw0bkRCaFp0bHhjSHhENmNBZ2FHVHljUm1rN2NJdWl0b21oTE5xU1ZCdXRGUzB0Y1NTbk5mSlE1cVYwUDlZWW5sRFhYX0haWjFxZTZpZXhNMlptUUJ3dTVOa3FUdGZ0SjN6emJ2cm9JNnZzM0NJTE9tcU5samM0djRTTklsWTZlaXFCc3BiS1VGU29BYjdzTmhwVGRmYVpjcVRDa045NlNVN0hCYVRtb2Y5TzdUWnZWbEhIYU9vNUVUVHc3QjlxYXhXYVh2UXhROHEwWE80blNHRU1YaFhsYnYzUEhZbUtNRVplVWRtc3BqZktLMUpiOFVXQVRLMF9pSHFHeFB5eHVIVUJqOVBKc25xbEVzeFVNQm9rZmloSzVCc21MWG1aa0dfR2dJYXNtZ0RULU14OHM3SGpjbmpESXFZUlhXcU1TX1VDNTdDdnZ3d3RxdjY4UkV4Vkh2Tk5iVUNScFJ4d3p5ZTJKZERFLVpGa21rMXh3N0FsLV8yQXFpWG01?oc=5)
+
+---
+
+### [心房顫動中風風險高5倍 亞東引進雙能量消融新科技](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJdmdybDVIenFSYUxnOUFNRzhvUDZYTmZud1VSZ05OQVpyOXNsT2J4ZGVvb2h0SkUyWlllclFkX01OQTFTUDJVUnpZSDFvUWdOcVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">心房顫動</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心房顫動」→ 原適應症；「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJdmdybDVIenFSYUxnOUFNRzhvUDZYTmZud1VSZ05OQVpyOXNsT2J4ZGVvb2h0SkUyWlllclFkX01OQTFTUDJVUnpZSDFvUWdOcVE?oc=5)
+
+---
+
+### [心房顫動反覆發作難控制 亞東醫院引進尖端雙能量消融技術，拓展治療新選擇 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQRDZpbHNiS0l6Tk1IZjd3cF9sTm1zNEp0MFpCdlQzdWNOVnBmZlpMcFVkeUY0ZzExNVlPTE12LWpOUHNxZl9CcVpEZXBiTGoxZ1V0UUdUUmxmTVo3eUIxSy1YeV85WnpuRjVKQ1ZiOE5iRXhIZkNNd0VpeGtQb3hESERDMHJ3OE91RC11OUVoYXhtQk93TzhNWU1GZWM0Q3VaSDVwUjk4WmVYRy1kMEQ0NmpwZFRLSnF1TV9QbjJwY1VYclEyeGs0cEJTQU9hNTdzbDZ4VnUzTlJUOFNabVU5QmVRMm9aRnk1TTNieFZIZ3NoZWdLdy04OFRiY3RqMXVyYUVqQkZGYzhKaUFaZHZRdWowVFRCV2RTR05nMXF6RGhBNEthZE9YMWpKWnJuZFYzd0FuN0l1dFlqcWR2Q1dPUHVKMUhUM0YwQkFBcXlDSVNXVWRCLVJfRUZiNTNNSmRGdzBMVjYxWQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">心房顫動</span>
+
+<span class="news-basis">對應：「心房顫動」→ 原適應症</span>
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQRDZpbHNiS0l6Tk1IZjd3cF9sTm1zNEp0MFpCdlQzdWNOVnBmZlpMcFVkeUY0ZzExNVlPTE12LWpOUHNxZl9CcVpEZXBiTGoxZ1V0UUdUUmxmTVo3eUIxSy1YeV85WnpuRjVKQ1ZiOE5iRXhIZkNNd0VpeGtQb3hESERDMHJ3OE91RC11OUVoYXhtQk93TzhNWU1GZWM0Q3VaSDVwUjk4WmVYRy1kMEQ0NmpwZFRLSnF1TV9QbjJwY1VYclEyeGs0cEJTQU9hNTdzbDZ4VnUzTlJUOFNabVU5QmVRMm9aRnk1TTNieFZIZ3NoZWdLdy04OFRiY3RqMXVyYUVqQkZGYzhKaUFaZHZRdWowVFRCV2RTR05nMXF6RGhBNEthZE9YMWpKWnJuZFYzd0FuN0l1dFlqcWR2Q1dPUHVKMUhUM0YwQkFBcXlDSVNXVWRCLVJfRUZiNTNNSmRGdzBMVjYxWQ?oc=5)
+
+---
+
+### [心房顫動反覆發作恐增中風風險 亞東醫院引進雙能量消融新技術](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UYzdOMmtYaDJ5ZkF4bzFZTDUwS0tEaEhvVnhiemhJTUJmcjZyUWg3MExIU0VvLVhYQnVVM2lLSE5PZ1paRV9mbHIwYlBSX0cwOUs4UFY4azJucEVVMGRN0gFfQVVfeXFMTlRjN04ya1hoMnlmQXhvMVlMNTBLS0RoSG9WeGJ6aElNQmZyNnJRaDcwTEhTRW8tWFhCdVUzaUtITk9nWlpFX2ZscjBiUFJfRzA5SzhQVjhrMm5wRVUwZE0?oc=5)
+
+2026-12-07 <span class="news-indication-tag">心房顫動</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心房顫動」→ 原適應症；「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UYzdOMmtYaDJ5ZkF4bzFZTDUwS0tEaEhvVnhiemhJTUJmcjZyUWg3MExIU0VvLVhYQnVVM2lLSE5PZ1paRV9mbHIwYlBSX0cwOUs4UFY4azJucEVVMGRN0gFfQVVfeXFMTlRjN04ya1hoMnlmQXhvMVlMNTBLS0RoSG9WeGJ6aElNQmZyNnJRaDcwTEhTRW8tWFhCdVUzaUtITk9nWlpFX2ZscjBiUFJfRzA5SzhQVjhrMm5wRVUwZE0?oc=5)
+
+---
+
+### [有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍](https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5)
+
+---
 
 ### [56歲男不明原因中風？隱形心律不正竟是元兇 出現3症狀及早就醫](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KVzZuNGt4TGVJd2t0TnE0VHJFRnBhTnJ2Yk4ydi0zZUdseEZnLThrNk01UjJ4aEhpUDFEY0lET1U2aUFwS1N1eGZtbDZkQQ?oc=5)
 
@@ -50,6 +120,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KVzZuNGt4TGVJd2t0TnE0VHJFRnBhTnJ2Yk4ydi0zZUdseEZnLThrNk01UjJ4aEhpUDFEY0lET1U2aUFwS1N1eGZtbDZkQQ?oc=5)
+
+---
+
+### [「瘦瘦針」只能自費？健保給付方案曝光：曾中風、心肌梗塞者皆可申請| 專欄](https://news.google.com/rss/articles/CBMiSEFVX3lxTE16dHVEVUphRE95MVZPNXdXUzJvVGxuQXR5Z1p5T2VTcXFoSFBSak9KS0g3OVpTeC0xUkplbGpGQVZVNlRzejZZcw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE16dHVEVUphRE95MVZPNXdXUzJvVGxuQXR5Z1p5T2VTcXFoSFBSak9KS0g3OVpTeC0xUkplbGpGQVZVNlRzejZZcw?oc=5)
 
 ---
 
@@ -230,6 +310,26 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
 
 來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xZE55UU82Rm9CUERXSy14WWk0WkJpQnZuc3d0ZUdKemItMVJ5ZUV4ckRCNzU4T29uNTlnbEJNdXc4NnVWaU1EYjdjZHFxc1IyaVNxS0prT2k?oc=5)
+
+---
+
+### [膽固醇｜血管塞7成可以無痛感 常打瞌睡小心！5大警號恐中風先兆](https://news.google.com/rss/articles/CBMitANBVV95cUxPUUN5WnduaHhSSjJNajlEM2c0ZFlKY21OWjZ0a3hoUUE2MmRfWVFUVTRzTHVfdUVNTlV5MUtHMHU0azJMTXhaNzBTcDFzUGZPLUN2QlBETTdnT0hGUVc5UFBBLVVnMEpQUk96dzVOc2VpdExNaEpuRUZsUjM5YWY0OEJDWmhQSnZ3ZFpFTGoyYzlXTTM5bkxNNlZhNHNXSFVFZlZ4cnNCXzBWRDRqZTU0RTdrb0I3LWVwXzhqalhuSDNaWG5RQUxjaFBDeWFwSFdhZnE3MHh1MHV4THc0clVRX0ZGYVNLYnJONHlzdHN1MDE5V29VcGZuTHZSM1VOZC1CczlMcVBQZVg4WUw1NHVZc0lXb01sakRDTFphcElGWWxfM05CZ0VGVnlIRVhxbzh2cFFtS1BvRW1iTFl4S3NnVmhZQUV5WHh0OXQzVXJodWlsXzRVWnJBakpJN3RtNmhiOXBRS2hHdVNjaHlJYVZxREJybDF3LWotRjIyNXpBSWIwUENuVnVFQ3NtRnVCYVpyM3luTlVpWUp2dlhWSm9CUnFEMFZMYlpSRVVZMk1obE9NVjkz?oc=5)
+
+2026-12-03 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMitANBVV95cUxPUUN5WnduaHhSSjJNajlEM2c0ZFlKY21OWjZ0a3hoUUE2MmRfWVFUVTRzTHVfdUVNTlV5MUtHMHU0azJMTXhaNzBTcDFzUGZPLUN2QlBETTdnT0hGUVc5UFBBLVVnMEpQUk96dzVOc2VpdExNaEpuRUZsUjM5YWY0OEJDWmhQSnZ3ZFpFTGoyYzlXTTM5bkxNNlZhNHNXSFVFZlZ4cnNCXzBWRDRqZTU0RTdrb0I3LWVwXzhqalhuSDNaWG5RQUxjaFBDeWFwSFdhZnE3MHh1MHV4THc0clVRX0ZGYVNLYnJONHlzdHN1MDE5V29VcGZuTHZSM1VOZC1CczlMcVBQZVg4WUw1NHVZc0lXb01sakRDTFphcElGWWxfM05CZ0VGVnlIRVhxbzh2cFFtS1BvRW1iTFl4S3NnVmhZQUV5WHh0OXQzVXJodWlsXzRVWnJBakpJN3RtNmhiOXBRS2hHdVNjaHlJYVZxREJybDF3LWotRjIyNXpBSWIwUENuVnVFQ3NtRnVCYVpyM3luTlVpWUp2dlhWSm9CUnFEMFZMYlpSRVVZMk1obE9NVjkz?oc=5)
+
+---
+
+### [葛蘭素史克啓動Shingrix疫苗預防心臟病發作和中風的III期臨床試驗](https://news.google.com/rss/articles/CBMingFBVV95cUxPX3hJcjRUalJwa2YxUnRLblp5Mjh2SnpiY3htaTBEdXRqbnpMeFZxbV9TRXJQN2ZMVDJaTDA2V3JPYjlOcE93OW55aEMwS3prcEJVYzQteWVTdk5iYlZCZl90blpqNkI2M1BpSlVzRHprWjkxNDZMaUdBc0tpNEdaQ1ZUZEhVX1pZUF9XRTdzQ3VVYTRsc0NBSkxvaFpSZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">心臟病發</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
+
+來源: [富途牛牛](https://news.google.com/rss/articles/CBMingFBVV95cUxPX3hJcjRUalJwa2YxUnRLblp5Mjh2SnpiY3htaTBEdXRqbnpMeFZxbV9TRXJQN2ZMVDJaTDA2V3JPYjlOcE93OW55aEMwS3prcEJVYzQteWVTdk5iYlZCZl90blpqNkI2M1BpSlVzRHprWjkxNDZMaUdBc0tpNEdaQ1ZUZEhVX1pZUF9XRTdzQ3VVYTRsc0NBSkxvaFpSZw?oc=5)
 
 ---
 

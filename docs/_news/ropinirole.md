@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ropinirole 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Ropinirole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Ropinirole 有什麼相關新聞？">
-<strong>Ropinirole</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ropinirole</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（11 則）
+
+### [北角警員前年開槍擊斃思覺失調男子 監警會：案件仍待法庭處理 (19:38) - 20261208 - 港聞](https://news.google.com/rss/articles/CBMi1gNBVV95cUxQQlh0WnRBdXQtcTVkNC1HRFFDN041TmZwZGVSck52ZTlUazlKNm1id09VMC14YjZELTBBaVRUdkU3LWRjLUJzREpIcUdORk1KdmVQd1h5azR2TlA1cFNfYVptVWdUWUk0SlBJemo5bDJfbW91YnRWMXVJSGY5TFJxS2x3S2xoNk9maWVSTTZPODBnWW1EazVteWE5WWlBN2xNc2NnbnVHbmdMOUVGQk8tTUNYWWhkN1hSSUY3X040QjIzX25mZmlHNGNVX3Z2ZDNua0lhakJSUW5wWHNRMDJVTlV5XzRpMUgzczNoMWFGYjVQS3BkV2VXYWczLUpCVUpvdG5BbWpkZ1NXanBWSXFlZklQQWZXZDNrZkdtNXdaQ183Q1ZHODJYY3pydTB2VGVjdDVjdFB4ekZVVTlzdTVsc3UxS0pGOXEtU0w5VVhoVmJMNFBndXNrYWRfcVB4c2ZVSjZTd2ZWei1YbE5qdXZ2U1dGRExxamdWb3B2cmljcWhVS2xCS3ZTY2I0aXl6WVVkOGRCZWFST0JzZFlrTEhNT1l5eHNhQUkzQ2R3cFh0Q2pnWjN5MGMxR0cyV3ZuVjlCWVVoaEFPZU5JTUh2TF90ZWR2dnBjZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">思覺失調</span>
+
+<span class="news-basis">對應：「思覺失調」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
+
+來源: [明報新聞網](https://news.google.com/rss/articles/CBMi1gNBVV95cUxQQlh0WnRBdXQtcTVkNC1HRFFDN041TmZwZGVSck52ZTlUazlKNm1id09VMC14YjZELTBBaVRUdkU3LWRjLUJzREpIcUdORk1KdmVQd1h5azR2TlA1cFNfYVptVWdUWUk0SlBJemo5bDJfbW91YnRWMXVJSGY5TFJxS2x3S2xoNk9maWVSTTZPODBnWW1EazVteWE5WWlBN2xNc2NnbnVHbmdMOUVGQk8tTUNYWWhkN1hSSUY3X040QjIzX25mZmlHNGNVX3Z2ZDNua0lhakJSUW5wWHNRMDJVTlV5XzRpMUgzczNoMWFGYjVQS3BkV2VXYWczLUpCVUpvdG5BbWpkZ1NXanBWSXFlZklQQWZXZDNrZkdtNXdaQ183Q1ZHODJYY3pydTB2VGVjdDVjdFB4ekZVVTlzdTVsc3UxS0pGOXEtU0w5VVhoVmJMNFBndXNrYWRfcVB4c2ZVSjZTd2ZWei1YbE5qdXZ2U1dGRExxamdWb3B2cmljcWhVS2xCS3ZTY2I0aXl6WVVkOGRCZWFST0JzZFlrTEhNT1l5eHNhQUkzQ2R3cFh0Q2pnWjN5MGMxR0cyV3ZuVjlCWVVoaEFPZU5JTUh2TF90ZWR2dnBjZw?oc=5)
+
+---
+
+### [WHO示警吸食大麻恐致癌 研究指心血管疾病與思覺失調風險同步攀升 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNVTRiSFNlcTVuUklSbFY5SkNXTkJwb3ZNeEJsZ1Q3T2NSZVUtY2xyTUJNbURxb3RreFZHcjljVWtHUlA4RTk0bUhMaE9xQzl6Q3JmbERpMGpWY09uaXNMM1RnRWM4M0tkTGNLc0IwZXI1NHppV1hidkxOSDdXNi1OQU9WWDRSTWpUSC1sR3dRZFZwbVMya1huY3YzNF96VjlmWFBpZjBTbUY2eHRxZDluVTRjbWpoOWdDemlPcUx2UzZ6Sk9hZ0JNWkdBVVlNMEw5UWp4MTkzNHNBdGhUamRuMGMzY2lQR2p3TmcyWlZVVFBhSG1qU19oSy1qS3IzWDJMdFF3eUJWU0ZQXzdjajZ2YUZQSkg3dGlBeVF1cE5kMEJFUC12N0JzRmxGcXEtLV80T1BiUmlTdXV0YlBMeGgwWDJ0Mkt5Q096d19DNXYwckFfSEI5ZUdEZ0hpTFRPRGhQNDNJQlNqZjZ2dGNjUGNtc3VoT2t1ZTFfdmxKNXoxVFhXWUlG?oc=5)
+
+2026-12-07 <span class="news-indication-tag">思覺失調</span> <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「思覺失調」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNVTRiSFNlcTVuUklSbFY5SkNXTkJwb3ZNeEJsZ1Q3T2NSZVUtY2xyTUJNbURxb3RreFZHcjljVWtHUlA4RTk0bUhMaE9xQzl6Q3JmbERpMGpWY09uaXNMM1RnRWM4M0tkTGNLc0IwZXI1NHppV1hidkxOSDdXNi1OQU9WWDRSTWpUSC1sR3dRZFZwbVMya1huY3YzNF96VjlmWFBpZjBTbUY2eHRxZDluVTRjbWpoOWdDemlPcUx2UzZ6Sk9hZ0JNWkdBVVlNMEw5UWp4MTkzNHNBdGhUamRuMGMzY2lQR2p3TmcyWlZVVFBhSG1qU19oSy1qS3IzWDJMdFF3eUJWU0ZQXzdjajZ2YUZQSkg3dGlBeVF1cE5kMEJFUC12N0JzRmxGcXEtLV80T1BiUmlTdXV0YlBMeGgwWDJ0Mkt5Q096d19DNXYwckFfSEI5ZUdEZ0hpTFRPRGhQNDNJQlNqZjZ2dGNjUGNtc3VoT2t1ZTFfdmxKNXoxVFhXWUlG?oc=5)
+
+---
+
+### [《思覺失調症》神經精神疾病療法開發公司Neurosterix 獲得 1.05 億美元B 輪融資，並招募Karuna Therapeutics 前高管團隊，推進思覺失調症新藥二期臨床- 生技投資第一站](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcUlvSUx4anB4Nk5walpkUVU1RjhQMnJhV21xWUZRQU41SGJsOGdFYjBYbnJ2blVXbGVrR3NlZFZrOVY0enJXa2FkQjdka0JLUGFFb0p0N1Nqd3lPaC1NY1JLRnVjUHBLaDBVTQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">思覺失調症</span>
+
+<span class="news-basis">對應：「思覺失調症」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcUlvSUx4anB4Nk5walpkUVU1RjhQMnJhV21xWUZRQU41SGJsOGdFYjBYbnJ2blVXbGVrR3NlZFZrOVY0enJXa2FkQjdka0JLUGFFb0p0N1Nqd3lPaC1NY1JLRnVjUHBLaDBVTQ?oc=5)
+
+---
+
+### [有思覺失調症家族史 9成機率不發病](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPaklMdUwtRlJjc01wNzZKYlZvZ2hDd3Y0WmhwSEtHbGtwNS1mZDMxWDh5bjl3akZjUk10cFlUMVJTSDN4RWxHN092NnNoTUhwNjgtTnB5RHR5QTVnc1g2eVVR0gFnQVVfeXFMUEpBZllhWUpxNkdrVGxKTVY1bjVZeWdSdTVicDk1aV9NZXlNWjh1MjgzZnpSRVl6bFlOcG9zb3NaVlVCd1VYZEFPb2ZaNFY1SENfOGphLWFBVmVlUFA0ZDRRNVAxNEh4RQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">思覺失調症</span>
+
+<span class="news-basis">對應：「思覺失調症」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPaklMdUwtRlJjc01wNzZKYlZvZ2hDd3Y0WmhwSEtHbGtwNS1mZDMxWDh5bjl3akZjUk10cFlUMVJTSDN4RWxHN092NnNoTUhwNjgtTnB5RHR5QTVnc1g2eVVR0gFnQVVfeXFMUEpBZllhWUpxNkdrVGxKTVY1bjVZeWdSdTVicDk1aV9NZXlNWjh1MjgzZnpSRVl6bFlOcG9zb3NaVlVCd1VYZEFPb2ZaNFY1SENfOGphLWFBVmVlUFA0ZDRRNVAxNEh4RQ?oc=5)
+
+---
+
+### [思覺失調研究大突破 揪14遺傳風險區](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqeWZkMDU1WnBqZHlPbTRqaGZIZmpJdF96czJJUzIzVTdtVmNSTEFUQkJGOUF0Zl9IRG5XRnZxMXlucmxxVklOM1h6Um5qdmM4cGwxbWVoMkl1MDU4MkdMajBn0gFnQVVfeXFMTURnRXd3QmJjTWxuQmsycmJ5d3J0YlBqU2g2czVVMGEzNWl4aEZnNzBGYXFiNEhGTkloLXdKMjZ5Yy1vc2h4ODRXVF9VVUljcGFleDFiZ05jVVF5VENWS0tLclp6WHVBOA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">思覺失調</span>
+
+<span class="news-basis">對應：「思覺失調」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqeWZkMDU1WnBqZHlPbTRqaGZIZmpJdF96czJJUzIzVTdtVmNSTEFUQkJGOUF0Zl9IRG5XRnZxMXlucmxxVklOM1h6Um5qdmM4cGwxbWVoMkl1MDU4MkdMajBn0gFnQVVfeXFMTURnRXd3QmJjTWxuQmsycmJ5d3J0YlBqU2g2czVVMGEzNWl4aEZnNzBGYXFiNEhGTkloLXdKMjZ5Yy1vc2h4ODRXVF9VVUljcGFleDFiZ05jVVF5VENWS0tLclp6WHVBOA?oc=5)
+
+---
 
 ### [炎明熹首任School Tour司儀零怯場 劉浩龍唱《思覺失調》掀全場大合唱](https://news.google.com/rss/articles/CBMiigNBVV95cUxPcEJhY3h1MmMzOGRtWnVwTXI2TWhGLTdNTl85aVpMa1JpZWY2eG9maWQ5Y0NBclJmM2dpQ3VoWGp2b3JkdTEwbHJ0dDhmX1ZhWVNGZTlRSXItQWs1WUVKdjFzdS1NcGxTa0J3RnBVMXdxY3RhNU56QThidTJOc1VBWWkzbmFhamhicnJaRTY5anFrNG9WX3o1UFpnQ3VqLVlQTDVWa2w2QWVfbzl4NEc2U0NaWW52eGVNRzBrLTNhaEo3QnAwQ1Z4UTJvak95cHZxWWxmU1lxMmMzQTNBeUFWQkZvQmNpcUtIUmtXQ2FPM0JHMkxlNjNNZjZJV3RQWUxyaXJPRzNiSWpiMmREX08xX0NmdjdPajJPSHU2RE55UDBjUXVfWDhBT1ktb0VnMUlDS2dBWERSZHRmY1JEMVBId2MxdGd6RVctem1nQVdUbVRZQVBFb2VaVUFDSXRDVWt5d1M5bmJWdlNQemVBTFBjYWpaQ2NLWlJFM2h5aklLXzg3ckFXMGVHQ0Vn?oc=5)
 
@@ -71,16 +121,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「思覺失調症」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15X2Z2V25NaTR4TDlZTF9pU1pKVEgxYXVQWDZwTlVEYlg2Z0cwZ0ZSSlY5OGFwTE1fTVE4cHYtQWc0Vk5VMkt3WTJIRnpwSkc0Rk50cG13?oc=5)
-
----
-
-### [《思覺失調症》神經精神疾病療法開發公司Neurosterix 獲得1.05億美元B輪融資，並招募Karuna Therapeutics 前高管團隊，推進思覺失調症新藥二期臨床- 生技投資第一站](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcUlvSUx4anB4Nk5walpkUVU1RjhQMnJhV21xWUZRQU41SGJsOGdFYjBYbnJ2blVXbGVrR3NlZFZrOVY0enJXa2FkQjdka0JLUGFFb0p0N1Nqd3lPaC1NY1JLRnVjUHBLaDBVTQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">思覺失調症</span>
-
-<span class="news-basis">對應：「思覺失調症」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
-
-來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcUlvSUx4anB4Nk5walpkUVU1RjhQMnJhV21xWUZRQU41SGJsOGdFYjBYbnJ2blVXbGVrR3NlZFZrOVY0enJXa2FkQjdka0JLUGFFb0p0N1Nqd3lPaC1NY1JLRnVjUHBLaDBVTQ?oc=5)
 
 ---
 

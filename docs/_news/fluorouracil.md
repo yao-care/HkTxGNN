@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Fluorouracil 有什麼相關新聞？">
-<strong>Fluorouracil</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Fluorouracil</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/fluorouracil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [醫療室｜免疫治療近年起應用於肝癌 增加T細胞數量](https://news.google.com/rss/articles/CBMixAJBVV95cUxPdVV2TjBqbm1wSUs0emRBWDVQSlVyY1NaSGdJcW9QaEs2eDlDNjM5NVNpUDBVTS1oVFpXRnRBaENUWmxnTjBhM3l3a0NjVWdnNE41NEtnd2lIYWZQNmJqc25zdmZWYzBJUndvSVBYYjVHb21WeFpkLUFSVXk5Rk5pdzBOTmIzU3pmQ3drZkNQODg2eFpLcEV4QlFzbU1WTkpEOU9Fcnlvd2tpTmhYSFh3ZVY3bTVmRmpyUXV0ZHlsLThxd2ZJYWlsZ3JoclVrVXRDR1RkMzgtSnpqMklNVEN1U1o0RHJsNHZCWTBWb082UVgwRjBaN3FQZ0hhYU41bm1kSTJ0bUpnUVI0WVQtS1JaOEZJLU4wZ0g3aXNtVFFtT3NZYVNFaWJjbEc2cGJ3MTNNSmF4RmI1d0RCZF9PZWQzS2xXRnE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [TVB](https://news.google.com/rss/articles/CBMixAJBVV95cUxPdVV2TjBqbm1wSUs0emRBWDVQSlVyY1NaSGdJcW9QaEs2eDlDNjM5NVNpUDBVTS1oVFpXRnRBaENUWmxnTjBhM3l3a0NjVWdnNE41NEtnd2lIYWZQNmJqc25zdmZWYzBJUndvSVBYYjVHb21WeFpkLUFSVXk5Rk5pdzBOTmIzU3pmQ3drZkNQODg2eFpLcEV4QlFzbU1WTkpEOU9Fcnlvd2tpTmhYSFh3ZVY3bTVmRmpyUXV0ZHlsLThxd2ZJYWlsZ3JoclVrVXRDR1RkMzgtSnpqMklNVEN1U1o0RHJsNHZCWTBWb082UVgwRjBaN3FQZ0hhYU41bm1kSTJ0bUpnUVI0WVQtS1JaOEZJLU4wZ0g3aXNtVFFtT3NZYVNFaWJjbEc2cGJ3MTNNSmF4RmI1d0RCZF9PZWQzS2xXRnE?oc=5)
+
+---
 
 ### [醫療室｜疲倦乏力、食慾不振 或屬患肝癌警號](https://news.google.com/rss/articles/CBMinwJBVV95cUxNSWdibW1pYWpIWjNsS0lhTkhxMnFSaXhWVmE1bld0ZzFiaEd3QURuS3NJWi1yNm5zZk92NVltVWYtNGl0b2FTTlRrQS03MDFkTGVhNjZnXzcwaHJzMEl5dHM4N1lpalg5dWxWTU00czJuR0VCN2pvSXhnQ1ZJdnRBRlNGc0g3NUFnYzAxaHVRSVZkOXRELUt5MlpxRlJQOEpybVl3eTZaYllMcmJfenpPUTNPZUZCMnIybG55OUM4b2w1Vmdmd2VzZjNBNjJ2LUY4T2Y0Vk1nR05YczF0Z1A5c29OTzBwX1VFalNRU09aRDRzZWQtVkhyNW9qWk0zcGVrWUF1N1RKXzdGNGNCMVg0LWlsSlN0aDVvaE1Vc3B1RQ?oc=5)
 
