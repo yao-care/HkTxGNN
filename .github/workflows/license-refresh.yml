@@ -57,7 +57,11 @@ jobs:
         id: addreg
         run: |
           set -euo pipefail
-          curl -fsSL --retry 3 -o "$RUNNER_TEMP/DrugList.xml" https://www.drugoffice.gov.hk/eps/psi/DrugList.xml
+          # 2026-12-09：DrugList.xml 會回 200 但空檔，空的或不是 XML 就改抓 DrugList-v1.1.xml（同內容）
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/DrugList.xml" https://www.drugoffice.gov.hk/eps/psi/DrugList.xml || true
+          if ! python3 -c 'import sys,xml.etree.ElementTree as E; E.parse(sys.argv[1])' "$RUNNER_TEMP/DrugList.xml" 2>/dev/null; then
+            curl -fsSL --retry 3 -o "$RUNNER_TEMP/DrugList.xml" https://www.drugoffice.gov.hk/eps/psi/DrugList-v1.1.xml
+          fi
           out=$("$GITHUB_WORKSPACE/.venv/bin/python" scripts/add_current_registrations.py --xml "$RUNNER_TEMP/DrugList.xml")
           echo "$out"; echo "$out" >> "$GITHUB_STEP_SUMMARY"
           n=$(echo "$out" | sed -n 's/.*補收 \([0-9]*\) 筆.*/\1/p')

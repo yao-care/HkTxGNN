@@ -22,17 +22,33 @@ MIN_CURRENT = 10000    # 少於這個數＝下載或格式有問題，不判定
 ID_RE = re.compile(r"HK-\d{5}")
 
 
-def fetch():
+# 2026-12-09：DrugList.xml 回 200 但 0 位元組，改依序試 DrugList-v1.1.xml（同內容的另一個檔名）
+URLS = [URL, "https://www.drugoffice.gov.hk/eps/psi/DrugList-v1.1.xml"]
+
+
+def _download(url):
     for attempt in range(4):
         try:
-            r = requests.get(URL, timeout=300)
+            r = requests.get(url, timeout=300)
             r.raise_for_status()
-            break
+            return ET.fromstring(r.content)
         except Exception:
             if attempt == 3:
                 raise
             time.sleep(15 * (attempt + 1))
-    root = ET.fromstring(r.content)
+
+
+def fetch():
+    last = None
+    for url in URLS:
+        try:
+            root = _download(url)
+            break
+        except Exception as e:
+            last = e
+            print(f"{url} 讀不到或不是 XML，改試下一個：{e}")
+    else:
+        raise last
     out = [{"permit": (d.findtext("permitNo") or "").strip()} for d in root.iter("drug")]
     out = [x for x in out if x["permit"]]
     CURRENT.clear()
