@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cabazitaxel 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Cabazitaxel 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Cabazitaxel 有什麼相關新聞？">
-<strong>Cabazitaxel</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Cabazitaxel</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（27 則）
 
 ### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMDdWWDJ6V1hYMWVLQ0h1TmZPYWJpbUdjd253MEVuV2w1b0N5U0VpZVN4bUQwS25IdmktS1ppWk10V3dDYnNiRV9EMW9FZ1BCVl9VanJJUmZfcFRteEtiMnRYUQ?oc=5)
 
@@ -271,6 +271,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3azlyOTJBTnFEZ3FhSTRya0E1NzdlZVkzWHlwNjBhRkpHMXJUR1pPOFloRDVrd0wyTjNjM2dRVHE4dVp2Q3dFamxDV3lHV1lzM2ZDVA?oc=5)
+
+---
+
+### [7自體免疫疾病今起擴大給付 僵直性脊椎炎、類風濕性關節炎入列](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">僵直性脊椎炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
 
 ---
 

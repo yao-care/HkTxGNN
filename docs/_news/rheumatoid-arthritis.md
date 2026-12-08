@@ -3,9 +3,9 @@ layout: default
 title: "類風濕性關節炎 (rheumatoid arthritis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "類風濕性關節炎 (rheumatoid arthritis) 的相關健康新聞報導。4 則新聞、47 個相關藥物。"
+description: "類風濕性關節炎 (rheumatoid arthritis) 的相關健康新聞報導。5 則新聞、47 個相關藥物。"
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # 類風濕性關節炎 (rheumatoid arthritis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="類風濕性關節炎 (rheumatoid arthritis) 有什麼相關新聞？">
-<strong>類風濕性關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>4 則</strong>相關新聞報導，47 個相關藥物。
+<strong>類風濕性關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>5 則</strong>相關新聞報導，47 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -80,7 +80,7 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
 
 ### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
 
@@ -103,6 +103,14 @@ last_modified_at: 2026-12-06
 2026-12-03
 
 來源: [台灣大學醫學院附設醫院](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
+
+---
+
+### [7自體免疫疾病今起擴大給付 僵直性脊椎炎、類風濕性關節炎入列](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
+
+2026-12-01
+
+來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
 
 ---
 

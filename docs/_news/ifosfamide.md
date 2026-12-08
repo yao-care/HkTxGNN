@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ifosfamide 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Ifosfamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Ifosfamide 有什麼相關新聞？">
-<strong>Ifosfamide</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ifosfamide</strong> 目前有 <strong>25 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/ifosfamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（25 則）
 
 ### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMDdWWDJ6V1hYMWVLQ0h1TmZPYWJpbUdjd253MEVuV2w1b0N5U0VpZVN4bUQwS25IdmktS1ppWk10V3dDYnNiRV9EMW9FZ1BCVl9VanJJUmZfcFRteEtiMnRYUQ?oc=5)
 
@@ -144,6 +144,16 @@ last_modified_at: 2026-12-07
 
 ---
 
+### [獨居伯急性白血病路倒獲社工一路陪伴 家屬捐物資盼遺愛人間](https://news.google.com/rss/articles/CBMifkFVX3lxTFBleUJ5UlBIcHdmZE14SU9VRlYwYzJYVlQ3UEo3YmV4cldyN3YzRWkyRFBVbWx6MFY3QVdyTzIwR09waDVyMUJLZlJQTUIxdlBFckd0c2pFQU44RGlScGljSllCTjZ5azV3TTUxX1BCazNkYS03SEYzbUx3Q3oyQQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBleUJ5UlBIcHdmZE14SU9VRlYwYzJYVlQ3UEo3YmV4cldyN3YzRWkyRFBVbWx6MFY3QVdyTzIwR09waDVyMUJLZlJQTUIxdlBFckd0c2pFQU44RGlScGljSllCTjZ5azV3TTUxX1BCazNkYS03SEYzbUx3Q3oyQQ?oc=5)
+
+---
+
 ### [晚期乳癌腦膜轉移迎突破 實驗療法助患者中位存活期飆至36個月 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPN2dPOVFIMkRxSS1HbmxMMFlsQVRCUXdzbnA3LURBNHMzUkdzZzIyRzFGMDZBREFKVVV4cVFfOFJacmpSU3d5eEF5Vk9fTXJuUURqVDNucVFFT2l1Ny1DZUpLdm9oNUZlYWw3UEFqRV8zZmJuc0RCQklnZTVlYnA3aGRaVkZwNlNlMnZjbVl0OTQ5Zk9nQWRkNFVEQmZOc2ZtY2lQWENSaHdvN09pWFI4bmltU2FlSEhjNk5LRHBzRzl3MHR6SXJKQWVTNTFVbTdQNXhJV3hiUUF1eU4tQ01lSDAtSmxtaDhfUS1lanRRcm00cEdhUFBsZUo5cjJzTEs3U0dNam8tRFVGcWx1S0xyX2pFWUlpWWhiVlRHQzRNaWwxZklBbnVaVHBfT3d4a1BnZlVObFRZbkRpSkFpdEotVTdVcWl0bFg5cXJHTEU3aUEwVDZucGZaNFNoOUJsdndrcjRXUkc1MFU4Rmh1VXEyTzI3Uk1IVTYzY3daZnFYZTY1M1FBbHBOUU9HYloyakk?oc=5)
 
 2026-12-05 <span class="news-indication-tag">乳癌</span>
@@ -181,6 +191,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [幸福熟齡](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT19FdkZKT3U0V2wwb01OT3hwdE5KSmYtWFVvWlJuQXlKYUJmZGNzdUFUeG9zbDhMcUhGSGk1WUpZSWZHZXVqd09GRl9wa3ozRS04WEZSWTdQOHJHZ3Q1eFUzWGE1Sk9jU0psOEVJYTVHQ1U2b2I2d1BsTQ?oc=5)
+
+---
+
+### [瞄準急性骨髓性白血病治療市場！ 博研醫藥BYT-1007完成澳洲臨床啟動訪視、一期試驗收案展開](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCSEVmNXFZT203OVIwVlVvMTFJQzJDc1BiNHR5ekF1YkUtQTRNZkxaSDY1d1RfQnQxdkhVMmZvdU5RbENRZXRweEZ5aFFYLTdhejJLQWQ5WV9VQmo3aVZtT29Iejl1ZHA0?oc=5)
+
+2026-12-04 <span class="news-indication-tag">骨髓性白血病</span>
+
+<span class="news-basis">對應：「骨髓性白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCSEVmNXFZT203OVIwVlVvMTFJQzJDc1BiNHR5ekF1YkUtQTRNZkxaSDY1d1RfQnQxdkhVMmZvdU5RbENRZXRweEZ5aFFYLTdhejJLQWQ5WV9VQmo3aVZtT29Iejl1ZHA0?oc=5)
 
 ---
 

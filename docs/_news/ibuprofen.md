@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ibuprofen 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Ibuprofen 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Ibuprofen 有什麼相關新聞？">
-<strong>Ibuprofen</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Ibuprofen</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（9 則）
+
+### [磨牙、頭痛、醒來還是累與呼吸有關？牙醫結合中醫跨領域觀點：「形、氣、神」反映睡眠問題 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxPdzF5RWRhUllidm16TUU0WENGN0dmMTUwM1pEbE9pN0R5d1FmWjh0YWtRbHNhNVpucGRESl9rcUlwV0EyM2pqWWdoYXJsSmFZaENidU4yNG1DeTlkX0R3NjBxYVdXbVoyWXZHTkFQbTJocHZaSTRPbFNXOFIyTkdnaVM3amRhM0dGMzB1NFhLelZjUlJlekNTUnk5WldMdTIyLWxvVG1pMUxBZTZkel82SExINUJPTXdpWmhDaDlKMTN2dS1LLW53cVR3ampOd0R0MEVQeG9QZDEzSHpmZzZsZms5b2xKZnQ3TWxwNFhFR201Q1lTWEtObU9vMXlkdlBvSTBWQmhEb243MUVESmhWc0NrdExMWlFrcnVSR0g2VFhHQTFFaXZRQ2RvclN3Q3Y3X2RyejI1VHdCY3JHZTN0VVRiY21EVFJSOUduUGoxcHlYTFlGR2xXVmdPbzh4TUhGQ0xSTThCRmNiMTZKRTQtWXdYREJQZlVjMjFxYWtrV2FFelNz?oc=5)
+
+2026-12-07 <span class="news-indication-tag">頭痛</span>
+
+<span class="news-basis">對應：「頭痛」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxPdzF5RWRhUllidm16TUU0WENGN0dmMTUwM1pEbE9pN0R5d1FmWjh0YWtRbHNhNVpucGRESl9rcUlwV0EyM2pqWWdoYXJsSmFZaENidU4yNG1DeTlkX0R3NjBxYVdXbVoyWXZHTkFQbTJocHZaSTRPbFNXOFIyTkdnaVM3amRhM0dGMzB1NFhLelZjUlJlekNTUnk5WldMdTIyLWxvVG1pMUxBZTZkel82SExINUJPTXdpWmhDaDlKMTN2dS1LLW53cVR3ampOd0R0MEVQeG9QZDEzSHpmZzZsZms5b2xKZnQ3TWxwNFhFR201Q1lTWEtObU9vMXlkdlBvSTBWQmhEb243MUVESmhWc0NrdExMWlFrcnVSR0g2VFhHQTFFaXZRQ2RvclN3Q3Y3X2RyejI1VHdCY3JHZTN0VVRiY21EVFJSOUduUGoxcHlYTFlGR2xXVmdPbzh4TUhGQ0xSTThCRmNiMTZKRTQtWXdYREJQZlVjMjFxYWtrV2FFelNz?oc=5)
+
+---
 
 ### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
 
@@ -88,6 +98,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「風濕」→ 原適應症</span>
 
 來源: [台灣大學醫學院附設醫院](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
+
+---
+
+### [7自體免疫疾病今起擴大給付 僵直性脊椎炎、類風濕性關節炎入列](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">僵直性脊椎炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
+
+來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
 
 ---
 

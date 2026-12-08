@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Atenolol 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/atenolol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Atenolol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Atenolol 有什麼相關新聞？">
-<strong>Atenolol</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Atenolol</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [糖尿病越瘦越致命！研究曝心梗風險增69％ 醫揭保命關鍵- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tQWNfcU05YVpSTTdjUFdDWGtIaEt4LVVNMXZ0RlBqcXRKajNaWEpWVHJWSTk3bnJrZ0RpbkxlRjQwRGt6ZzJ6ZjRDOFlTTVFKNFFidUJoM1hZSlJQV3lOcS1rOEVPUzM1ejJqN1Nn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tQWNfcU05YVpSTTdjUFdDWGtIaEt4LVVNMXZ0RlBqcXRKajNaWEpWVHJWSTk3bnJrZ0RpbkxlRjQwRGt6ZzJ6ZjRDOFlTTVFKNFFidUJoM1hZSlJQV3lOcS1rOEVPUzM1ejJqN1Nn?oc=5)
+
+---
 
 ### [黃澤鋒太太高齡誕兩胎爆健康危機 陳麗麗零運動半年激減28磅逆轉高血壓脂肪肝](https://news.google.com/rss/articles/CBMijwJBVV95cUxNaXhQWlpFeUtBMGFRMkxpcW1PNEREcllZSkMyekh5dHF3OXZOb2VvRjJ3VEQtYVAyZUhhdDIwX0drQUZ2blgxOHFpdnNPdC1pdFBJTnFfLWpFLTQ5MVBma25KSkNPQjhlcU0zV3Q0WWhBNzZ3eENpZjFCdEJoT3VDcnViLWV0T0N6QzBFRnVPQndodlMzZ2RWQ0dUUzFNNDJFSWU1R1Z2c0xnYkRTczJSTzd2UmNsR0ZjSUtJdkVoZUdLdWZ4TUM1aXV3M0k5RXBOdnFXSDBCZWRTeXhibktHZTBMeGRGbDdycjBmdWx4eVQxek1OTUxPbkU4bjFsVTNNNzgtYW43V3hCUkdMLXAw0gGMAUFVX3lxTE11S3RIS0U3dHBVYnZJNkowMXRUNW1EWlNWMTl2UWZWQ2tKSURrUjZKSHBBNkQybkFQWS0tVFBGOTdkRExNWnhYel9scDRaY0VqQzNLMDVQZWpKWEYzNUpEQkFYaGlsSnNPRVlXekp3TnFRM01jT3NaU0ZDdkF6SU8wbl9FbHJEdk9KWnY3?oc=5)
 

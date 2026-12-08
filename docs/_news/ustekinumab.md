@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ustekinumab 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Ustekinumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Ustekinumab 有什麼相關新聞？">
-<strong>Ustekinumab</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ustekinumab</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（15 則）
+
+### [嬰兒乳液與乳霜市場展望2035：高階化與異位性皮膚炎照護推動成長 - 新聞與統計](https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGYtUUp0SWFSN0p0LVNyTUFMNHE0WXNHbUhDb3o2T0JoRk1iZGx2MlFyOWxITTB4cEJzNXp3ejVUc0NSR1BZX1prNWZSZ19qdWh5SWcwdTRRRDZ1T0lQOGpSZ1lFLTJ0MDZJUnBPZ3BJTDhWa1J0QjRyZVZXbGMxZ2RqTnRnM2xEenRqLWpLQ1p3eklyVmtjSmhtSEphS3daZzlMaTltTlNLU0RTU3k0NXN1SlFkSVJzT2JLUjVCa2dlNVQ4NUE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 預測適應症「皮膚炎 (dermatitis)」（L2）</span>
+
+來源: [IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGYtUUp0SWFSN0p0LVNyTUFMNHE0WXNHbUhDb3o2T0JoRk1iZGx2MlFyOWxITTB4cEJzNXp3ejVUc0NSR1BZX1prNWZSZ19qdWh5SWcwdTRRRDZ1T0lQOGpSZ1lFLTJ0MDZJUnBPZ3BJTDhWa1J0QjRyZVZXbGMxZ2RqTnRnM2xEenRqLWpLQ1p3eklyVmtjSmhtSEphS3daZzlMaTltTlNLU0RTU3k0NXN1SlFkSVJzT2JLUjVCa2dlNVQ4NUE?oc=5)
+
+---
+
+### [討論牆| 告別反覆搔癢！中重度異位性皮膚炎治療目標邁向長期穩控，新型生物製劑助重拾自在人生，皮膚科醫師圖文解析 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE80UFZHYTlOcFQtSlFod1VMcG5FQ3JvUXJCWDhnRWpaRnVBaV9VTXNvSTZNNFZHX21PU05EWlJGVnE4Qnlfek1HNUVIUFVVRllHS0JBQ0RCTmx6OUUyUWdFQ1U2WjM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 預測適應症「皮膚炎 (dermatitis)」（L2）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE80UFZHYTlOcFQtSlFod1VMcG5FQ3JvUXJCWDhnRWpaRnVBaV9VTXNvSTZNNFZHX21PU05EWlJGVnE4Qnlfek1HNUVIUFVVRllHS0JBQ0RCTmx6OUUyUWdFQ1U2WjM?oc=5)
+
+---
 
 ### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
 
@@ -51,6 +71,36 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
+
+---
+
+### [搭飛機千萬別點枕頭 空姐警告枕芯從不洗！專家揭皮膚炎恐怖真相](https://news.google.com/rss/articles/CBMisANBVV95cUxOTG5PeHRqSVBDUG9wSGxkMk94RzZLeFdMeHRQcDBxT1JKVkY5UUxhd0RHU0hVNTYxSGotR1dvckFuY3Q1M3Y2TF9sYlhreUVEUzRIeGVya00tblZhaFZDRkJSeWd2VUZOY1hiQmE3NVhKTzV5V1gxWVNCM3VYdDBoQlBPeVFMTWZjS0Mzc1dWTjdzOVVBWGFyTU5ub1ZTbVVQY2E2QXUyUzYyX1NzRTBPZkowaDlBYXItV01Lb19hcHppUWZEZmJRR3lmUVdBSUFsRVhiVm9UUzBsT3doU1VhTlp2TEtObTRYOTR4bW1aNHR6QlFPc1R4RElWNTZPQ2tWT0Fsbm1sQzRHSktJajZ4RGtOZndkMHFzT2dMVjJUZ3JVMFF2T1o4MnpfUVJWdXlVaXZ3cFN0Mm5OMVpiRmJZREdGSDgxQ2ZaY3BfSnduelNpNUtrTXZuQU5RWEsyRHlwd1BWV3drbTljV0huMWwzTElKRTVsU3dsbklMVE0xTnhlYXJWcGNaRHk3RU5XdkJCdkExdENjbHVrRFRnSWFPRmZEQ1V3d0Z6ZkdGNVZlVlY?oc=5)
+
+2026-12-04 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 預測適應症「皮膚炎 (dermatitis)」（L2）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMisANBVV95cUxOTG5PeHRqSVBDUG9wSGxkMk94RzZLeFdMeHRQcDBxT1JKVkY5UUxhd0RHU0hVNTYxSGotR1dvckFuY3Q1M3Y2TF9sYlhreUVEUzRIeGVya00tblZhaFZDRkJSeWd2VUZOY1hiQmE3NVhKTzV5V1gxWVNCM3VYdDBoQlBPeVFMTWZjS0Mzc1dWTjdzOVVBWGFyTU5ub1ZTbVVQY2E2QXUyUzYyX1NzRTBPZkowaDlBYXItV01Lb19hcHppUWZEZmJRR3lmUVdBSUFsRVhiVm9UUzBsT3doU1VhTlp2TEtObTRYOTR4bW1aNHR6QlFPc1R4RElWNTZPQ2tWT0Fsbm1sQzRHSktJajZ4RGtOZndkMHFzT2dMVjJUZ3JVMFF2T1o4MnpfUVJWdXlVaXZ3cFN0Mm5OMVpiRmJZREdGSDgxQ2ZaY3BfSnduelNpNUtrTXZuQU5RWEsyRHlwd1BWV3drbTljV0huMWwzTElKRTVsU3dsbklMVE0xTnhlYXJWcGNaRHk3RU5XdkJCdkExdENjbHVrRFRnSWFPRmZEQ1V3d0Z6ZkdGNVZlVlY?oc=5)
+
+---
+
+### [討論牆 | 合一異位性皮膚炎抗體新藥完成臨床二期收案 2027年7月公布解盲數據 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SWWxwdFJ0UHJfSnhtTTdDcU1WeG9JZklBR2tEd2JkSlNDRmdUZVNRaTgzaXNxQWNWZGhtY1FHb3ZqSXRaRDlzX3liYnZqRWxZLUMtbC1zQnduTGhiV1l2Q0E3Nk8?oc=5)
+
+2026-12-04 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 預測適應症「皮膚炎 (dermatitis)」（L2）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SWWxwdFJ0UHJfSnhtTTdDcU1WeG9JZklBR2tEd2JkSlNDRmdUZVNRaTgzaXNxQWNWZGhtY1FHb3ZqSXRaRDlzX3liYnZqRWxZLUMtbC1zQnduTGhiV1l2Q0E3Nk8?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSdEIxUTNEWVprT1hUR21mVjRMZGU4eHFYVUpONXdkclNWRUhtTy0zeDdkRksyWnRjWi1OME9PUndHOEQwSUxiVERCaUtVenZDdXJROWRvV0dxdVprOXAxNHp0dXI?oc=5)
+
+---
+
+### [4743 合一- 合一異位性皮膚炎抗體新藥完成臨床二期收案2027年7月公布解盲數據- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wN2d0UEtKMmVpUG9OQlNsVVgxSXBnT3FzZ1JmR1Vma1c3S3RiZ21WUmprcWlfYk9PZ0lvbkkwcERoWnlxNHUzUXZVLTFvZXpoMjZmRmFWUkY?oc=5)
+
+2026-12-04 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 預測適應症「皮膚炎 (dermatitis)」（L2）</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wN2d0UEtKMmVpUG9OQlNsVVgxSXBnT3FzZ1JmR1Vma1c3S3RiZ21WUmprcWlfYk9PZ0lvbkkwcERoWnlxNHUzUXZVLTFvZXpoMjZmRmFWUkY?oc=5)
 
 ---
 
@@ -74,6 +124,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMisgJBVV95cUxNQXZSMFBNeHYtOTB4Tk8tc3hOWnhmOGJVbGE5MDR6eDZGd213a1lvLWJwSHRiZHZ0VUlIcF9xV1Q4V1NxZjlaazhzb2xQU3F5VGluQXQ2U2tRNl9KODIwSGNabXVLR0RQbjNEc3R0aEJJX1JoZFBWeWJ6NkNELWtQMHl1aFQzYmVNQWptOUU4QVAxTWF0bU9VTmYwT1BEcjB0SGI4cnhjdlg1Z0NJQXROZkVna0pXajVQYy1ZMDFfejBXM1lsNk1oWnluUFZ1NEZ3em4wSjBuWkVzN1J3cGJZYlVwWnRRVjkzT1Q2SFJRSmx2QUQ1R2xmX2Y3ejdRS2pOX1FpQnNjX19zd1ZVQVVBcW9oZ2hjYWxGSk1XWGhUN2cwaTdYMEpTWl9Tc25zaGtRVmc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMisgJBVV95cUxNQXZSMFBNeHYtOTB4Tk8tc3hOWnhmOGJVbGE5MDR6eDZGd213a1lvLWJwSHRiZHZ0VUlIcF9xV1Q4V1NxZjlaazhzb2xQU3F5VGluQXQ2U2tRNl9KODIwSGNabXVLR0RQbjNEc3R0aEJJX1JoZFBWeWJ6NkNELWtQMHl1aFQzYmVNQWptOUU4QVAxTWF0bU9VTmYwT1BEcjB0SGI4cnhjdlg1Z0NJQXROZkVna0pXajVQYy1ZMDFfejBXM1lsNk1oWnluUFZ1NEZ3em4wSjBuWkVzN1J3cGJZYlVwWnRRVjkzT1Q2SFJRSmx2QUQ1R2xmX2Y3ejdRS2pOX1FpQnNjX19zd1ZVQVVBcW9oZ2hjYWxGSk1XWGhUN2cwaTdYMEpTWl9Tc25zaGtRVmc?oc=5)
+
+---
+
 ### [45歲男嚴重乾癬需靠輪椅代步 生物製劑助成功穩控病情](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95dnpmUTNEZl9nLVhfbXhYQU9ZMk5zRFdVMHFiNDZhLTV2NU5zTm1mdm1USGtuUGJjTDV5Wk4taHcyZlJqVHA1aVhqZlNub3I3Y2l6czdTLU9vU3gyOXRaVk5IZ2w?oc=5)
 
 2026-12-02 <span class="news-indication-tag">乾癬</span>
@@ -91,6 +151,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「銀屑病」→ 原適應症</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1UekhzdC1yZ0hJdzM3UlI4dEdOdTc3NElQODAyWjR5SDdBRHo3ZXVSOGJoN1laYk9XQWFGdk1kdEE0eFIxTFFXSHVrLVFSNEszbUVfRlNVVG1mblVjQVZHUWItc2NILUV4TkIxdEpjWm51UFJv?oc=5)
+
+---
+
+### [7自體免疫疾病今起擴大給付 僵直性脊椎炎、類風濕性關節炎入列](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">僵直性脊椎炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
+
+來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
 
 ---
 

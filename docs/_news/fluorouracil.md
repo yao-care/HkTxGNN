@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Fluorouracil 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Fluorouracil 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Fluorouracil 有什麼相關新聞？">
-<strong>Fluorouracil</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Fluorouracil</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/fluorouracil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（9 則）
+
+### [醫療室｜疲倦乏力、食慾不振 或屬患肝癌警號](https://news.google.com/rss/articles/CBMinwJBVV95cUxNSWdibW1pYWpIWjNsS0lhTkhxMnFSaXhWVmE1bld0ZzFiaEd3QURuS3NJWi1yNm5zZk92NVltVWYtNGl0b2FTTlRrQS03MDFkTGVhNjZnXzcwaHJzMEl5dHM4N1lpalg5dWxWTU00czJuR0VCN2pvSXhnQ1ZJdnRBRlNGc0g3NUFnYzAxaHVRSVZkOXRELUt5MlpxRlJQOEpybVl3eTZaYllMcmJfenpPUTNPZUZCMnIybG55OUM4b2w1Vmdmd2VzZjNBNjJ2LUY4T2Y0Vk1nR05YczF0Z1A5c29OTzBwX1VFalNRU09aRDRzZWQtVkhyNW9qWk0zcGVrWUF1N1RKXzdGNGNCMVg0LWlsSlN0aDVvaE1Vc3B1RQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [TVB](https://news.google.com/rss/articles/CBMinwJBVV95cUxNSWdibW1pYWpIWjNsS0lhTkhxMnFSaXhWVmE1bld0ZzFiaEd3QURuS3NJWi1yNm5zZk92NVltVWYtNGl0b2FTTlRrQS03MDFkTGVhNjZnXzcwaHJzMEl5dHM4N1lpalg5dWxWTU00czJuR0VCN2pvSXhnQ1ZJdnRBRlNGc0g3NUFnYzAxaHVRSVZkOXRELUt5MlpxRlJQOEpybVl3eTZaYllMcmJfenpPUTNPZUZCMnIybG55OUM4b2w1Vmdmd2VzZjNBNjJ2LUY4T2Y0Vk1nR05YczF0Z1A5c29OTzBwX1VFalNRU09aRDRzZWQtVkhyNW9qWk0zcGVrWUF1N1RKXzdGNGNCMVg0LWlsSlN0aDVvaE1Vc3B1RQ?oc=5)
+
+---
+
+### [銅鑼灣香港管理專業協會｜香港醫護聯盟推介【免費健康講座】：解碼肝癌新希望講座 - etnet 經濟通](https://news.google.com/rss/articles/CBMipARBVV95cUxNdkVwcFY3VzBKaGFlaDc1YXRQcDlLWWZ5VUxleGtEYWZZMDJNWndEUWVTVDllcktOc1p6Tmp4c0dEMGU0RUJhMkdNV1pFMmN3Nmtma2tOR3ZEV3ZGNkhBUHJlTzVKYUFLdGFqZElrM1R4X0F6RzdPWmhnQWFLSmdGeUpFT2FISHFraGZLWTNIVmUzMUgzU2ZYaTh0QVVtajRvdG9RaXl0TUhOWHpSTDQ4Um9ldTRrdGlraGRleEFROUMxRjlKUklXNjcxR2gtSE5JaE1CT0hTVmNvLXJkSXJWQlJTOFRiZ2tWV01HUlpST2U5VDQtMXI1dFVmRDhBa1JDOEduTFcwaWRIaXlvWkpzY2h4R1dYWVA5V2k5YXNnRU0wLVJsZElWZFluYTBVUDhNMGJqVmZxMEEwUmFRaW5MSXN2ZUdPbUx4MHpKZE82SnJDal9IYWdJbFlHSVpoZzVVWXljY2F5R2ZWd3gzS1lkbXNXbm5GLUVIZ2t5UEJfT3NCUmZ3RkFuUkQzcTAxd3BRWW5SSUZtOFJFVUNpMVktbjgtc2d6OHZRWURGT3NaWFAzZE5fSzc4U3dtT055N1lSOHYwSHdHOG1pUW5EaW5uOG9aU3RiR21FelRNUktCN0gtb253VXZWdkY0cW51N1VfMzlQa1l3eFpNWExxTzdwd0xOUnBWR3dVczM4b3hhRGRZdHJ2M2pRa1ZRUG5xOF95TGlWdw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMipARBVV95cUxNdkVwcFY3VzBKaGFlaDc1YXRQcDlLWWZ5VUxleGtEYWZZMDJNWndEUWVTVDllcktOc1p6Tmp4c0dEMGU0RUJhMkdNV1pFMmN3Nmtma2tOR3ZEV3ZGNkhBUHJlTzVKYUFLdGFqZElrM1R4X0F6RzdPWmhnQWFLSmdGeUpFT2FISHFraGZLWTNIVmUzMUgzU2ZYaTh0QVVtajRvdG9RaXl0TUhOWHpSTDQ4Um9ldTRrdGlraGRleEFROUMxRjlKUklXNjcxR2gtSE5JaE1CT0hTVmNvLXJkSXJWQlJTOFRiZ2tWV01HUlpST2U5VDQtMXI1dFVmRDhBa1JDOEduTFcwaWRIaXlvWkpzY2h4R1dYWVA5V2k5YXNnRU0wLVJsZElWZFluYTBVUDhNMGJqVmZxMEEwUmFRaW5MSXN2ZUdPbUx4MHpKZE82SnJDal9IYWdJbFlHSVpoZzVVWXljY2F5R2ZWd3gzS1lkbXNXbm5GLUVIZ2t5UEJfT3NCUmZ3RkFuUkQzcTAxd3BRWW5SSUZtOFJFVUNpMVktbjgtc2d6OHZRWURGT3NaWFAzZE5fSzc4U3dtT055N1lSOHYwSHdHOG1pUW5EaW5uOG9aU3RiR21FelRNUktCN0gtb253VXZWdkY0cW51N1VfMzlQa1l3eFpNWExxTzdwd0xOUnBWR3dVczM4b3hhRGRZdHJ2M2pRa1ZRUG5xOF95TGlWdw?oc=5)
+
+---
 
 ### [討論牆 | B肝未追蹤慘了！他血尿就醫揪出「肝腎雙瘤」 肝腫瘤逾10公分 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TckR6N0d1Y3oyU0xTVk83Tm43bVBEeEJBUjhnU1F4VGQ3Y0tteFNjakNRNkpOSGJGcGxOT1V0RElWWlpqYS11ZVF3ZFZGOUppYWhDS2xmZzFNT1FEQVR4ZFlmQjY?oc=5)
 

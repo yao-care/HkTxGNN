@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cefoperazone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/cefoperazone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Cefoperazone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Cefoperazone 有什麼相關新聞？">
-<strong>Cefoperazone</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Cefoperazone</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/cefoperazone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（10 則）
+
+### [Monte Rosa啟動痛風二期臨床試驗，首批患者已完成入組 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5CWDdXbWZNbEVsUkNfVFY4VlYxS2tQLXRYSGprR3VscGtpMnM1QVQ5bUh3NzEtNGRZeWQwR1lCdEFRT1JuMHYzck04V09tZmtOTlplMVN3WGNzeXRJRl9CX3hMdzl6Zi10UWNTXzR6bXQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5CWDdXbWZNbEVsUkNfVFY4VlYxS2tQLXRYSGprR3VscGtpMnM1QVQ5bUh3NzEtNGRZeWQwR1lCdEFRT1JuMHYzck04V09tZmtOTlplMVN3WGNzeXRJRl9CX3hMdzl6Zi10UWNTXzR6bXQ?oc=5)
+
+---
+
+### [皮蛋醬搭青龍椒超台味！週末炸雞漢堡俱樂部聯名痛風老饕，端出5款海底龍宮美味 - Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOSjQ2MEM2d3VtTmQyWHlmbmFWZEI1RHlkUVJoLW8wSWR4Yk9uU3lRekIyeHBMTlNMSnJZVkI2WDNoRXZwUGtqT0RYQV95RWlzYmM5eHBhcU5KTDJlU1VKWm9R?oc=5)
+
+2026-12-07 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOSjQ2MEM2d3VtTmQyWHlmbmFWZEI1RHlkUVJoLW8wSWR4Yk9uU3lRekIyeHBMTlNMSnJZVkI2WDNoRXZwUGtqT0RYQV95RWlzYmM5eHBhcU5KTDJlU1VKWm9R?oc=5)
+
+---
 
 ### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
 
@@ -50,6 +70,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
+
+---
+
+### [「痛風系漢堡」挑戰你的味蕾！痛風老饕x週末炸雞聯名「青龍搗蛋炸雞堡」期間限定嘗鮮 - Harper's BAZAAR](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWFETXNXM3RHMkVwU01mMHBqZ3Vwc2wzMkswQmpjQ09nS1c2c2p3NFQyTi1LdEctQklpZzItM09BZkpPMEpnRHN5MU9GX3FSRTZJQkdFR2l3NGs2VGxQZnI1dVF6UnVweEg1U0dFZkhkOUlieGpYVmxRdXBzZjZPZHhkWHFEY294d2NaWHlrMnY2dw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [Harper's BAZAAR](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWFETXNXM3RHMkVwU01mMHBqZ3Vwc2wzMkswQmpjQ09nS1c2c2p3NFQyTi1LdEctQklpZzItM09BZkpPMEpnRHN5MU9GX3FSRTZJQkdFR2l3NGs2VGxQZnI1dVF6UnVweEg1U0dFZkhkOUlieGpYVmxRdXBzZjZPZHhkWHFEY294d2NaWHlrMnY2dw?oc=5)
 
 ---
 
@@ -70,6 +100,36 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「風濕」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [台灣大學醫學院附設醫院](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
+
+---
+
+### [豆製品害人痛風？研究給驚人答案：「這2飲品」真會釀慘劇](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDTWhXS25EekNVZlZsQ3hOZzZMZmJNVDh1aW00Sk1XdThRWURxV01laGRsMVpoVndFdnRDOTRVY0FJVUJ0SXprMlFlYzg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDTWhXS25EekNVZlZsQ3hOZzZMZmJNVDh1aW00Sk1XdThRWURxV01laGRsMVpoVndFdnRDOTRVY0FJVUJ0SXprMlFlYzg?oc=5)
+
+---
+
+### [皮蛋與青龍椒塞進炸雞堡！週末炸雞漢堡俱樂部聯名痛風老饕開吃|美食 - WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
+
+---
+
+### [7自體免疫疾病今起擴大給付 僵直性脊椎炎、類風濕性關節炎入列](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">僵直性脊椎炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
 
 ---
 

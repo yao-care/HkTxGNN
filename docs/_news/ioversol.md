@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ioversol 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/ioversol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Ioversol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Ioversol 有什麼相關新聞？">
-<strong>Ioversol</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ioversol</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（18 則）
+
+### [跟男友連結到一半假髮掉下來發現是「地中海禿頭」怎麼辦| 專欄](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MdlVSNmNYR015cDQzTnlaNUlPdUw3bDJRV1AtT1hNVEQySmhkelNtV29fN2ZGN3dqZ3hGZlgyUXg5NE14T1NhRQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MdlVSNmNYR015cDQzTnlaNUlPdUw3bDJRV1AtT1hNVEQySmhkelNtV29fN2ZGN3dqZ3hGZlgyUXg5NE14T1NhRQ?oc=5)
+
+---
+
+### [戴資穎擔心變禿頭　改變造型中還一度成為「包租婆」](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yRTlObEdXb1hpWjhhVnlmTnpaV2Nzb1luNkZpc2Rjanp1ODVubTkzRjN1Mjc2V1FOUXdLWUx1YjhDenhxMm1j0gFLQVVfeXFMTkZlaTVGbDFOanVzaUdhUmxkRUF6Q296NHpUcEJEUFF4RHU1czNRZ0VUOFJuZUZUU3JwZ0lPZVVtNkNjNlVSeHhxNGRv?oc=5)
+
+2026-12-06 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yRTlObEdXb1hpWjhhVnlmTnpaV2Nzb1luNkZpc2Rjanp1ODVubTkzRjN1Mjc2V1FOUXdLWUx1YjhDenhxMm1j0gFLQVVfeXFMTkZlaTVGbDFOanVzaUdhUmxkRUF6Q296NHpUcEJEUFF4RHU1czNRZ0VUOFJuZUZUU3JwZ0lPZVVtNkNjNlVSeHhxNGRv?oc=5)
+
+---
+
+### [米克拉減弱中颱「禿頭」 氣象粉專：掀天靈蓋【最新快訊】](https://news.google.com/rss/articles/CBMifEFVX3lxTFBNODNyQVBRbjZqNHZhWnNLQzJjalNUYlhnS2tjU0I3QkI4cnVBcERYTUhhcU1IeTB6OHZPMFF2Mk1QWkFRbVBfNlpBT0FHTElCUU5FSGVTbEkyU0VwQjlya2VmaXprM2x0RnhpWk92aEhmV3F1bE5YckYyMWI?oc=5)
+
+2026-12-05 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTFBNODNyQVBRbjZqNHZhWnNLQzJjalNUYlhnS2tjU0I3QkI4cnVBcERYTUhhcU1IeTB6OHZPMFF2Mk1QWkFRbVBfNlpBT0FHTElCUU5FSGVTbEkyU0VwQjlya2VmaXprM2x0RnhpWk92aEhmV3F1bE5YckYyMWI?oc=5)
+
+---
 
 ### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
 
@@ -90,16 +120,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxQaXNMeGtzZE1KR3picmE1bVZ0Q1A2Sm1yRGsyajJQU2pQNEJJVEVJMGhlTzcxZjV3NERVUHNxQy1RejlmTUNDSmhiQkZjX3R4UDFyTTAydXlkX01IXzJYTFM2aHk3ODZ5S0tKRUVCNmdBRDhUa2ZYYkw4YUVEWlhxcXF5ZTNVWGYwa3o0R3hEclpyQ0xRSE91NklwVEpXSFRvdm1LVDliSzAzM2VxcVZqRTdMRDB6SWsxS1FVaDhDbG02bE90RXZkdzZ4NEtSb1lLeERxQ3c0WUNvbW5WLVpoOEVUdjZsM24td2dYbTJMTG5PUnpYTHk5SFl3V0JwcVN1M2cyUjJFVktHenpfOHR3aDN2amYtblFrVlNDOGFkSl9hTnIxcDJOZXZsaGZmb0U4NVY2YW1TOVliUjJxdU5vdXVocHVyYWZJcmRIMWJ4ajVOU3Uza1MyZG80Sll2eDlQVGsyVnNZQlJiT2RJdHVWbnhFTHFQeDVGQjNCdkJOMzFfN25fTlVTV2V6SEszeEliV3V3RWFOS2g5Q3Y2OXc5MQ?oc=5)
-
----
-
-### [戴資穎擔心變禿頭　改變造型中還一度成為「包租婆」](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yRTlObEdXb1hpWjhhVnlmTnpaV2Nzb1luNkZpc2Rjanp1ODVubTkzRjN1Mjc2V1FOUXdLWUx1YjhDenhxMm1j0gFLQVVfeXFMTkZlaTVGbDFOanVzaUdhUmxkRUF6Q296NHpUcEJEUFF4RHU1czNRZ0VUOFJuZUZUU3JwZ0lPZVVtNkNjNlVSeHhxNGRv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">禿頭</span>
-
-<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yRTlObEdXb1hpWjhhVnlmTnpaV2Nzb1luNkZpc2Rjanp1ODVubTkzRjN1Mjc2V1FOUXdLWUx1YjhDenhxMm1j0gFLQVVfeXFMTkZlaTVGbDFOanVzaUdhUmxkRUF6Q296NHpUcEJEUFF4RHU1czNRZ0VUOFJuZUZUU3JwZ0lPZVVtNkNjNlVSeHhxNGRv?oc=5)
 
 ---
 
@@ -180,6 +200,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
 
 來源: [噓！星聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xQ3lTMmpzM0JtS1J0NDZmTl9VY2JHMTdpYlhuTFpOcTBHZnlST29rdnJtRXhRa2dFem81eF9ITUIwdXQ4YkpGY29CcWNSa3hRX2dhcG1odDlmd9IBX0FVX3lxTE5HRDEySUJzdms3Q0lwbzJCLW4yc2VEYlRJWjRjTnRNVjBoQ2RLVW9CbkFlbWdOVktEQzlSRkE1OENzLWRZbWhWODJqeWl5cGhiRU1GQ1F1LWdFSmVCTjJF?oc=5)
+
+---
+
+### [7自體免疫疾病今起擴大給付 僵直性脊椎炎、類風濕性關節炎入列](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">僵直性脊椎炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
 
 ---
 

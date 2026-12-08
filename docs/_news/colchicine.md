@@ -1,16 +1,133 @@
 ---
-layout: id_redirect
-permalink: /news/colchicine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Colchicine 相關新聞"
+parent: 健康新聞
 nav_exclude: true
+description: "Colchicine 的相關健康新聞報導。預測適應症 2 個。"
+permalink: /news/colchicine/
+last_modified_at: 2026-12-08
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/colchicine/">
-<meta http-equiv="refresh" content="0; url=/drugs/colchicine/">
-<script>location="/drugs/colchicine/"</script>
-<a href="/drugs/colchicine/">/drugs/colchicine/</a>
-</html>
+
+# Colchicine 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Colchicine 有什麼相關新聞？">
+<strong>Colchicine</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 2 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Colchicine 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（2 個）</strong>:<ul>
+<li>惡性瘧原蟲瘧疾 (Plasmodium falciparum malaria)</li>
+<li>隆突性皮膚纖維肉瘤 (dermatofibrosarcoma protuberans)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/colchicine/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（5 則）
+
+### [Monte Rosa啟動痛風二期臨床試驗，首批患者已完成入組 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5CWDdXbWZNbEVsUkNfVFY4VlYxS2tQLXRYSGprR3VscGtpMnM1QVQ5bUh3NzEtNGRZeWQwR1lCdEFRT1JuMHYzck04V09tZmtOTlplMVN3WGNzeXRJRl9CX3hMdzl6Zi10UWNTXzR6bXQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5CWDdXbWZNbEVsUkNfVFY4VlYxS2tQLXRYSGprR3VscGtpMnM1QVQ5bUh3NzEtNGRZeWQwR1lCdEFRT1JuMHYzck04V09tZmtOTlplMVN3WGNzeXRJRl9CX3hMdzl6Zi10UWNTXzR6bXQ?oc=5)
+
+---
+
+### [皮蛋醬搭青龍椒超台味！週末炸雞漢堡俱樂部聯名痛風老饕，端出5款海底龍宮美味 - Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOSjQ2MEM2d3VtTmQyWHlmbmFWZEI1RHlkUVJoLW8wSWR4Yk9uU3lRekIyeHBMTlNMSnJZVkI2WDNoRXZwUGtqT0RYQV95RWlzYmM5eHBhcU5KTDJlU1VKWm9R?oc=5)
+
+2026-12-07 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOSjQ2MEM2d3VtTmQyWHlmbmFWZEI1RHlkUVJoLW8wSWR4Yk9uU3lRekIyeHBMTlNMSnJZVkI2WDNoRXZwUGtqT0RYQV95RWlzYmM5eHBhcU5KTDJlU1VKWm9R?oc=5)
+
+---
+
+### [「痛風系漢堡」挑戰你的味蕾！痛風老饕x週末炸雞聯名「青龍搗蛋炸雞堡」期間限定嘗鮮 - Harper's BAZAAR](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWFETXNXM3RHMkVwU01mMHBqZ3Vwc2wzMkswQmpjQ09nS1c2c2p3NFQyTi1LdEctQklpZzItM09BZkpPMEpnRHN5MU9GX3FSRTZJQkdFR2l3NGs2VGxQZnI1dVF6UnVweEg1U0dFZkhkOUlieGpYVmxRdXBzZjZPZHhkWHFEY294d2NaWHlrMnY2dw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [Harper's BAZAAR](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWFETXNXM3RHMkVwU01mMHBqZ3Vwc2wzMkswQmpjQ09nS1c2c2p3NFQyTi1LdEctQklpZzItM09BZkpPMEpnRHN5MU9GX3FSRTZJQkdFR2l3NGs2VGxQZnI1dVF6UnVweEg1U0dFZkhkOUlieGpYVmxRdXBzZjZPZHhkWHFEY294d2NaWHlrMnY2dw?oc=5)
+
+---
+
+### [豆製品害人痛風？研究給驚人答案：「這2飲品」真會釀慘劇](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDTWhXS25EekNVZlZsQ3hOZzZMZmJNVDh1aW00Sk1XdThRWURxV01laGRsMVpoVndFdnRDOTRVY0FJVUJ0SXprMlFlYzg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDTWhXS25EekNVZlZsQ3hOZzZMZmJNVDh1aW00Sk1XdThRWURxV01laGRsMVpoVndFdnRDOTRVY0FJVUJ0SXprMlFlYzg?oc=5)
+
+---
+
+### [皮蛋與青龍椒塞進炸雞堡！週末炸雞漢堡俱樂部聯名痛風老饕開吃|美食 - WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

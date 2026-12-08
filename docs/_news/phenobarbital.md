@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Phenobarbital 的相關健康新聞報導。預測適應症 3 個。"
 permalink: /news/phenobarbital/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Phenobarbital 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Phenobarbital 有什麼相關新聞？">
-<strong>Phenobarbital</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Phenobarbital</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
+
+### [磨牙、頭痛、醒來還是累與呼吸有關？牙醫結合中醫跨領域觀點：「形、氣、神」反映睡眠問題 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxPdzF5RWRhUllidm16TUU0WENGN0dmMTUwM1pEbE9pN0R5d1FmWjh0YWtRbHNhNVpucGRESl9rcUlwV0EyM2pqWWdoYXJsSmFZaENidU4yNG1DeTlkX0R3NjBxYVdXbVoyWXZHTkFQbTJocHZaSTRPbFNXOFIyTkdnaVM3amRhM0dGMzB1NFhLelZjUlJlekNTUnk5WldMdTIyLWxvVG1pMUxBZTZkel82SExINUJPTXdpWmhDaDlKMTN2dS1LLW53cVR3ampOd0R0MEVQeG9QZDEzSHpmZzZsZms5b2xKZnQ3TWxwNFhFR201Q1lTWEtObU9vMXlkdlBvSTBWQmhEb243MUVESmhWc0NrdExMWlFrcnVSR0g2VFhHQTFFaXZRQ2RvclN3Q3Y3X2RyejI1VHdCY3JHZTN0VVRiY21EVFJSOUduUGoxcHlYTFlGR2xXVmdPbzh4TUhGQ0xSTThCRmNiMTZKRTQtWXdYREJQZlVjMjFxYWtrV2FFelNz?oc=5)
+
+2026-12-07 <span class="news-indication-tag">頭痛</span>
+
+<span class="news-basis">對應：「頭痛」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxPdzF5RWRhUllidm16TUU0WENGN0dmMTUwM1pEbE9pN0R5d1FmWjh0YWtRbHNhNVpucGRESl9rcUlwV0EyM2pqWWdoYXJsSmFZaENidU4yNG1DeTlkX0R3NjBxYVdXbVoyWXZHTkFQbTJocHZaSTRPbFNXOFIyTkdnaVM3amRhM0dGMzB1NFhLelZjUlJlekNTUnk5WldMdTIyLWxvVG1pMUxBZTZkel82SExINUJPTXdpWmhDaDlKMTN2dS1LLW53cVR3ampOd0R0MEVQeG9QZDEzSHpmZzZsZms5b2xKZnQ3TWxwNFhFR201Q1lTWEtObU9vMXlkdlBvSTBWQmhEb243MUVESmhWc0NrdExMWlFrcnVSR0g2VFhHQTFFaXZRQ2RvclN3Q3Y3X2RyejI1VHdCY3JHZTN0VVRiY21EVFJSOUduUGoxcHlYTFlGR2xXVmdPbzh4TUhGQ0xSTThCRmNiMTZKRTQtWXdYREJQZlVjMjFxYWtrV2FFelNz?oc=5)
+
+---
 
 ### [討論牆 | 腦轉移、三叉神經痛有哪些治療選擇？不可不知精準放射手術...關鍵是它 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kdnNrcmpnb0QzdDF6VUpJeWQxVW1kaERwaHh2Y1ZHdTlzeVdlTWpBZTVKOEdyeVpCX25VVnNwRTVXSVlsNGNHZXlmcE1veV9jX3pkWTl5c19mZUV6OGhXTVhtZ00?oc=5)
 

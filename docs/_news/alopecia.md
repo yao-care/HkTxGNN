@@ -3,9 +3,9 @@ layout: default
 title: "禿頭 (alopecia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "禿頭 (alopecia) 的相關健康新聞報導。9 則新聞、17 個相關藥物。"
+description: "禿頭 (alopecia) 的相關健康新聞報導。11 則新聞、17 個相關藥物。"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # 禿頭 (alopecia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="禿頭 (alopecia) 有什麼相關新聞？">
-<strong>禿頭 (alopecia)</strong> 目前有 <strong>9 則</strong>相關新聞報導，17 個相關藥物。
+<strong>禿頭 (alopecia)</strong> 目前有 <strong>11 則</strong>相關新聞報導，17 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -44,21 +44,37 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（11 則）
+
+### [跟男友連結到一半假髮掉下來發現是「地中海禿頭」怎麼辦| 專欄](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MdlVSNmNYR015cDQzTnlaNUlPdUw3bDJRV1AtT1hNVEQySmhkelNtV29fN2ZGN3dqZ3hGZlgyUXg5NE14T1NhRQ?oc=5)
+
+2026-12-07
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MdlVSNmNYR015cDQzTnlaNUlPdUw3bDJRV1AtT1hNVEQySmhkelNtV29fN2ZGN3dqZ3hGZlgyUXg5NE14T1NhRQ?oc=5)
+
+---
+
+### [戴資穎擔心變禿頭　改變造型中還一度成為「包租婆」](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yRTlObEdXb1hpWjhhVnlmTnpaV2Nzb1luNkZpc2Rjanp1ODVubTkzRjN1Mjc2V1FOUXdLWUx1YjhDenhxMm1j0gFLQVVfeXFMTkZlaTVGbDFOanVzaUdhUmxkRUF6Q296NHpUcEJEUFF4RHU1czNRZ0VUOFJuZUZUU3JwZ0lPZVVtNkNjNlVSeHhxNGRv?oc=5)
+
+2026-12-06
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yRTlObEdXb1hpWjhhVnlmTnpaV2Nzb1luNkZpc2Rjanp1ODVubTkzRjN1Mjc2V1FOUXdLWUx1YjhDenhxMm1j0gFLQVVfeXFMTkZlaTVGbDFOanVzaUdhUmxkRUF6Q296NHpUcEJEUFF4RHU1czNRZ0VUOFJuZUZUU3JwZ0lPZVVtNkNjNlVSeHhxNGRv?oc=5)
+
+---
+
+### [米克拉減弱中颱「禿頭」 氣象粉專：掀天靈蓋【最新快訊】](https://news.google.com/rss/articles/CBMifEFVX3lxTFBNODNyQVBRbjZqNHZhWnNLQzJjalNUYlhnS2tjU0I3QkI4cnVBcERYTUhhcU1IeTB6OHZPMFF2Mk1QWkFRbVBfNlpBT0FHTElCUU5FSGVTbEkyU0VwQjlya2VmaXprM2x0RnhpWk92aEhmV3F1bE5YckYyMWI?oc=5)
+
+2026-12-05
+
+來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTFBNODNyQVBRbjZqNHZhWnNLQzJjalNUYlhnS2tjU0I3QkI4cnVBcERYTUhhcU1IeTB6OHZPMFF2Mk1QWkFRbVBfNlpBT0FHTElCUU5FSGVTbEkyU0VwQjlya2VmaXprM2x0RnhpWk92aEhmV3F1bE5YckYyMWI?oc=5)
+
+---
 
 ### [討論牆 | 康康驚爆禿頭危機？自爆頭髮「是假的」靠髮片維持造型 他一句話戳中老化危機 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ENUpId2hNR3N3ZHU4bW9DQTFpMzRxY3gyM21FWGJsYlhYa3FqOEFSb2NJd1daQ2FydE9HcVdLVjE0bnloSExWdWpLTnZYM2FKaVJPVWFERHBzczk5MFc5c3VBamI?oc=5)
 
 2026-12-04
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ENUpId2hNR3N3ZHU4bW9DQTFpMzRxY3gyM21FWGJsYlhYa3FqOEFSb2NJd1daQ2FydE9HcVdLVjE0bnloSExWdWpLTnZYM2FKaVJPVWFERHBzczk5MFc5c3VBamI?oc=5)
-
----
-
-### [戴資穎擔心變禿頭　改變造型中還一度成為「包租婆」](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yRTlObEdXb1hpWjhhVnlmTnpaV2Nzb1luNkZpc2Rjanp1ODVubTkzRjN1Mjc2V1FOUXdLWUx1YjhDenhxMm1j0gFLQVVfeXFMTkZlaTVGbDFOanVzaUdhUmxkRUF6Q296NHpUcEJEUFF4RHU1czNRZ0VUOFJuZUZUU3JwZ0lPZVVtNkNjNlVSeHhxNGRv?oc=5)
-
-2026-12-03
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yRTlObEdXb1hpWjhhVnlmTnpaV2Nzb1luNkZpc2Rjanp1ODVubTkzRjN1Mjc2V1FOUXdLWUx1YjhDenhxMm1j0gFLQVVfeXFMTkZlaTVGbDFOanVzaUdhUmxkRUF6Q296NHpUcEJEUFF4RHU1czNRZ0VUOFJuZUZUU3JwZ0lPZVVtNkNjNlVSeHhxNGRv?oc=5)
 
 ---
 

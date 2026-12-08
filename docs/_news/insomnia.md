@@ -3,9 +3,9 @@ layout: default
 title: "失眠 (insomnia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia) 的相關健康新聞報導。9 則新聞、19 個相關藥物。"
+description: "失眠 (insomnia) 的相關健康新聞報導。11 則新聞、19 個相關藥物。"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # 失眠 (insomnia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia) 有什麼相關新聞？">
-<strong>失眠 (insomnia)</strong> 目前有 <strong>9 則</strong>相關新聞報導，19 個相關藥物。
+<strong>失眠 (insomnia)</strong> 目前有 <strong>11 則</strong>相關新聞報導，19 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -55,7 +55,23 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（11 則）
+
+### [冬天熱成夏天！煩躁、疲倦、失眠… 小心經前症候群大爆發- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDhVdDRLVVpNei12SnpnenR1Z3dGWkVJd000c1JENVNMc0s5UUxmd0FIdF9IOWFNQllsLVRRb3JnNFV6MDJsTktTN1g1cE1XMEhSZjk1N0dVNldFZXJUc3VDTDN0Znd4eTRRTEI1LUZDNlhoMVBzejliemgySmtGRUhBZ1lBX0I5Z3NGbg?oc=5)
+
+2026-12-07
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDhVdDRLVVpNei12SnpnenR1Z3dGWkVJd000c1JENVNMc0s5UUxmd0FIdF9IOWFNQllsLVRRb3JnNFV6MDJsTktTN1g1cE1XMEhSZjk1N0dVNldFZXJUc3VDTDN0Znd4eTRRTEI1LUZDNlhoMVBzejliemgySmtGRUhBZ1lBX0I5Z3NGbg?oc=5)
+
+---
+
+### [睡眠障礙揮不去？研究：「接地睡眠」有助改善](https://news.google.com/rss/articles/CBMiYEFVX3lxTE96amhYNTdIUHVzX0hRUExDdGNMMFZwWjExb1FZMTVBM3lSdmhsUVFIcVlGV2xMMEZtR0daanJJSEpxT2F4Y3MwUHREWDNRR1FvRXZhVVpJNTFZV05uN0x3cdIBZkFVX3lxTE5fRVgxTnNSRmVXTFpyUTNGTXZIM0Y4M0g5SVZCY1Q4WGw3X09mdGxwbUszOTE5eHF6NlJVUnktdWh2N1hQbFAtVFI2Nkp4YWNBS3g4YWtXcWttNC1TLS1laTEtSVY2dw?oc=5)
+
+2026-12-06
+
+來源: [大紀元](https://news.google.com/rss/articles/CBMiYEFVX3lxTE96amhYNTdIUHVzX0hRUExDdGNMMFZwWjExb1FZMTVBM3lSdmhsUVFIcVlGV2xMMEZtR0daanJJSEpxT2F4Y3MwUHREWDNRR1FvRXZhVVpJNTFZV05uN0x3cdIBZkFVX3lxTE5fRVgxTnNSRmVXTFpyUTNGTXZIM0Y4M0g5SVZCY1Q4WGw3X09mdGxwbUszOTE5eHF6NlJVUnktdWh2N1hQbFAtVFI2Nkp4YWNBS3g4YWtXcWttNC1TLS1laTEtSVY2dw?oc=5)
+
+---
 
 ### [每月花幾千元買助眠保健品還是睡不好？醫揭6大盲點：先找出失眠真正原因 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE96M1JqT29nT0gzTTZJMXNVdnd2R1gwck5IRVkwZVBZX2VyTnNoZGhoQUxUT09DdWhmRThiODUwanZtSEJyV1diMEM4cVdqbmcxZ01vWnR3VS1oVEFBUnBEMjhjTzI?oc=5)
 
