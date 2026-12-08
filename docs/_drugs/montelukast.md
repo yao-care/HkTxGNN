@@ -5,10 +5,10 @@ parent: 高證據等級 (L1-L2)
 nav_order: 597
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-09
 monitor_inn: "MONTELUKAST"
 predicted_indications: ["bronchitis", "atopic eczema"]
-description: "Montelukast：預測新適應症為支氣管炎 (bronchitis)（證據等級 L2）。香港藥劑製品註冊：57 張（有效 53 張）"
+description: "Montelukast：預測新適應症為支氣管炎 (bronchitis)（證據等級 L2）。香港藥劑製品註冊：57 張（有效 54 張）"
 ---
 
 # Montelukast
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**支氣管炎 (bronchitis)** 有效，
 | 預測新適應症 | 支氣管炎 (bronchitis) |
 | TxGNN 預測分數 | 0.9995 |
 | 證據等級 | L2 |
-| 香港上市 | 上市中（有效許可證 53 張／共 57 張） |
-| 許可證數 | 57 張（有效 53 張） |
+| 香港上市 | 上市中（有效許可證 54 張／共 57 張） |
+| 許可證數 | 57 張（有效 54 張） |
 | 建議決策 | Proceed with Guardrails |
 
 ## 為什麼這個預測合理？

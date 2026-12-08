@@ -7,8 +7,8 @@ evidence_level: L4
 indication_count: 7
 monitor_inn: "BETAMETHASONE"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions"]
-last_modified_at: 2026-11-24
-description: "Betamethasone：預測新適應症為黏液性禿髮 (alopecia mucinosa)（證據等級 L4）。香港藥劑製品註冊：241 張（有效 238 張）"
+last_modified_at: 2026-12-09
+description: "Betamethasone：預測新適應症為黏液性禿髮 (alopecia mucinosa)（證據等級 L4）。香港藥劑製品註冊：241 張（有效 239 張）"
 ---
 
 # Betamethasone
@@ -49,8 +49,8 @@ TxGNN 模型預測它可能對**黏液性禿髮 (alopecia mucinosa)** 有效，�
 | 預測新適應症 | 黏液性禿髮 (alopecia mucinosa) |
 | TxGNN 預測分數 | 0.9997 |
 | 證據等級 | L4 |
-| 香港上市 | 上市中（有效許可證 238 張／共 241 張） |
-| 許可證數 | 241 張（有效 238 張） |
+| 香港上市 | 上市中（有效許可證 239 張／共 241 張） |
+| 許可證數 | 241 張（有效 239 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -89,7 +89,7 @@ TxGNN 模型預測它可能對**黏液性禿髮 (alopecia mucinosa)** 有效，�
 | HK-06910 | BETNOVATE SCALP APPLICATION 0.1% | 單一成分 | GLAXOSMITHKLINE LIMITED | 有效 |
 | HK-34326 | SYNMETHASONE FORTE SYRUP 0.5MG/5ML | 單一成分 | MARCHING PHARMACEUTICAL LIMITED | 有效 |
 | HK-02811 | BETNOVATE OINT 0.1% | 單一成分 | GLAXOSMITHKLINE LIMITED | 有效 |
-| HK-35263 | BETAMETHASONE SYRUP 1MG/5ML (QUALITY) | 單一成分 | QUALITY PHARM LAB LTD | 已註銷 |
+| HK-35263 | BETAMETHASONE SYRUP 1MG/5ML (QUALITY) | 單一成分 | QUALITY PHARM LAB LTD | 有效 |
 
 上表列出其中 5 張（共 241 張）。
 
