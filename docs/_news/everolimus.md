@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Everolimus 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/everolimus/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Everolimus 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-08
 </div>
 
 ## 相關新聞（50 則）
+
+### [張文宏：未來二十年，很多人不是死於腫瘤，而是死於這種疾病](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnJDN2pIdmVHdzJ1ZXRoVnBqX04tWnItUTZFbWdCd2EwTVFQMDJwcFY2VFBvSVFiUWZxaDNYcGpOS2FzaTJHaVpuTi1SN3p1OUl1bzFKTTNEQ2JpOXF6cnh4azA1UnU5eWRibjB5MGlhMHdkay1oMWg3bzhLeUZqREFmTVlHV2FfS29lLXRYMA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [鉅亨號](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnJDN2pIdmVHdzJ1ZXRoVnBqX04tWnItUTZFbWdCd2EwTVFQMDJwcFY2VFBvSVFiUWZxaDNYcGpOS2FzaTJHaVpuTi1SN3p1OUl1bzFKTTNEQ2JpOXF6cnh4azA1UnU5eWRibjB5MGlhMHdkay1oMWg3bzhLeUZqREFmTVlHV2FfS29lLXRYMA?oc=5)
+
+---
 
 ### [乳房腫瘤追蹤7年倍增卻怕開刀留疤？ 醫：真空輔助微創手術兼顧治療與美觀 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaWJ4OHBUSmo2Q2w2aUJIdXhPY3J2QmJJWDBiY2lsTG55MktGMHJwcFlyR0lKOE9RdkxfY1B4RXAtVERPTWJJMmZDaGotTlFUeHY5RkpZTVBCMjdHU2FtbFhqNmxNWmdfV3lTdHVoOE9jUEdiMlc5WXJKcjdhalhoVm80YWF2QTYzS0ZTMzBBQWNnXzgxT205WmY0alNac0dqa0RicW5qd2dBNWRtaGtOeTczQjFtRkZHa0tOR1VoX1VEeDEzT3k5LTYtclViZXdDektNZG9uUjFma2ZqWmlRdncwa2FkaXdmN1otUHEwNmZ3VkNqLWNPWEJtSzBSVzhzRmxkX25uYkNfNjNnN0xGM2NvZTAwcGJhX19KTHlrUXg0NlNiZmJyWVJEU3c4dlZoRnRIdXNTaldNUU5IeEZVRWVYMnc1dUpKb1RCYjdFYXF0OGNSc0tYc3UySDlRR3RtTTd4VkFXQmE?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMi0ARBVV95cUxNSFRPX3oxaHRqLThheDVZdXlDeWVyV25Mem9oelZCUkhjN1kydC1hcjJaQnp0ZW12bm5HaDIyNWJfZG5OcEtsekZCRmctaWF5c0haSFB2RjZKWHJxM2VacVRuNWU2aE1sQ1FXbndGNGYzM1FhUGFsN1NTaW9Oc1hJNHk5M0luSl9NSExQRGFuOHpXRWlURm9FSEJ5MkRhSkJ5a3pXU01SVldjUk1ub2xsMUVBRVlKT0w3NFZJUktEWWxxVWNaRVEwWjhtYllMX2dVVlZXc1pHcnlQbEVqQ3pKenp2UTNBWTl3NXUwRWViVFlFd1poNG1hNUNmNzlkX19Gc0wzb2xyd1Rsb3YxYnJXVlJreDhsdU85SmRxUU1CTEVzdDZDVUl2QllVMjFNQ2ptTHlVZm93YzVmbTVuaTRQZXlDS1hhUzZ5eTJHT1VFZHI1SDJFUzFRYmFIOUFta1lyVWdyY3NMMXJLOUVLb1BLdFpNRTlLVjY2UXROUVQtaEw4QXVZT3VMbF9NRVlpN2V6dE0yRUtrTFNMeENSWU1HV3lWZE40U1FzbG9sLWVUQW00QzNQbDV1SXpsanVYdnN4NWJVTEdWbGcybGN1UTcxNzB5eTZjZ0txWjBEY1JuZkZoLU1XT1lPSXZxOHY3U05MYkNvdVM5RzdNR19mNGlCOTNGNlJrRFJjTlRFVFo5cXI3NDVhcjRZQmk0VW9Mdzlqazh1MmRkRGliR0xpWXMzVjdBMGZDVGU2RjZidGwzRWNWbi12Y0haTV9LUHRzSnk4?oc=5)
-
----
-
-### [陳水扁醫療召集人陳順勝病逝！腎臟癌早期難察覺2警訊別輕忽](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EYllReXgwbldQUXRidEEwQm1GU2M3aU5jeHNFTUtoYjZ6cGJjNDc0MVZLVTFFT1hUS2xTQVVQVF9CQU9Ddnc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">腎臟癌</span>
-
-<span class="news-basis">對應：「腎臟癌」→ 原適應症</span>
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EYllReXgwbldQUXRidEEwQm1GU2M3aU5jeHNFTUtoYjZ6cGJjNDc0MVZLVTFFT1hUS2xTQVVQVF9CQU9Ddnc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Enrofloxacin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/enrofloxacin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Enrofloxacin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Enrofloxacin 有什麼相關新聞？">
-<strong>Enrofloxacin</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Enrofloxacin</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/enrofloxacin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
 
 ### [一牆之隔兩世界 給5歲心臟病童乾淨的家](https://news.google.com/rss/articles/CBMikwJBVV95cUxQNFRMZUNfNjFOS283X1d5OXN6VXowR2ViTlZpbUttOWRETEpGNDJxVjNfMlVCR0VoZ2F4RTJtYkpwMFZUWUt0U0RmM21JVDBnYWFIaGViQTFWQ2EtbkRzU1dVa0lmbzNSVkRMa21zdU5WM1BXUHJhRld0anVZSUgtOC1IWVhMRFlITXBYbld5Mlc5dWxURWExSWE1M0p2YVNQZW5DRlJSVEE0Qm5PM2x5QjVaN3V2T24tbzZ0aG9CREVvdUxFVVVXczQySXFDSjlyZWFGNnlRTDBMZEpTeVJMYmJKVmw3aUJYSjZHbUJXamhxb1N4aFhvQkpabDF2WnU3NU4zNGtXWk5YaFVXaVNpS3dyTQ?oc=5)
 
@@ -111,6 +111,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMi_gNBVV95cUxNb0RleVZJdTlicDZyUGNlVlVmTUR1S1Y0RmJiaFBZT09udGw4ejZfN3IyZWFJQ0hfWkQ0TjMySU5lM3pmWUR2U1BaZG1CdTJhUHRUcUtvTmx3Nk5TZFFRNTdxUzVGb01Yc3dNekpnM3VIZU1EeU9wbV84Z242U05YZmVseUppN0s4eTdCMjlYeWNuSUFlNkhVOHMwcC1lb015QjFFWTRnREtKaG8yZm5yeGdmRlR3ODRldU14QUs0X0RIOTgtZkIyMHpGd2ZadDZrZkUyWUJWZURiWmR1WjVoRGRYcl9PaktvLW80M0NvR0JFR3gwMW00OEhfOThzTnFsTUJveXV3U3ZsT2xtb2dMekx2VGlTLURjTnUyOTNZMzBPTTZiQWRNY3d4ZGltbnktQndra3gwUmRzZDExNnJJdi1QRE1EVEJrMk9sWFNtNUtFTVl0ZlpjNDJoR0VyUXo0T0xkRFdvakNOMzZvNDY4cUVvTjJYXzBwRHRPeVBHczFEXy1yLXZ5N0ljZ3ZXVDdoaU1Jd21uMG9qNldsWUs5c3p6N2JCVVJlWDNMVGNzcHBERFd2TzE0amJla0pRZVNzNjJ5SVBjMG1ybmtQNDNnbUNDRXg3aDk2YzgyZ0FzMTlIblJ3TzRzV0JHZ2NwNG9VSnV3cXVDYW56UTF0cGc?oc=5)
+
+---
+
+### [耳垂出現斜向皺褶是心臟病警訊？醫揭6種易忽略心血管疾病徵兆](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bGk1ei1ldFF1VFhWLTZFeDVCUGJBR3haZ01SdWsyQWEwcHZxdU9EWGZjb09pREpLRHBzeHg5Vi16ZHJtNWN5TkxjZGoxYW4tOXAxaHh6czNMV3YwR21DeGVR0gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bGk1ei1ldFF1VFhWLTZFeDVCUGJBR3haZ01SdWsyQWEwcHZxdU9EWGZjb09pREpLRHBzeHg5Vi16ZHJtNWN5TkxjZGoxYW4tOXAxaHh6czNMV3YwR21DeGVR0gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
 
 ---
 

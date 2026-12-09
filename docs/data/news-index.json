@@ -1,7 +1,576 @@
 {
-  "generated": "2026-12-08T18:54:58.145949+00:00",
-  "count": 314,
+  "generated": "2026-12-09T11:48:32.645095+00:00",
+  "count": 323,
   "news": [
+    {
+      "id": "9b792be21afc",
+      "title": "張文宏：未來二十年，很多人不是死於腫瘤，而是死於這種疾病",
+      "published": "2026-12-09T00:54:41+00:00",
+      "sources": [
+        {
+          "name": "鉅亨號",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnJDN2pIdmVHdzJ1ZXRoVnBqX04tWnItUTZFbWdCd2EwTVFQMDJwcFY2VFBvSVFiUWZxaDNYcGpOS2FzaTJHaVpuTi1SN3p1OUl1bzFKTTNEQ2JpOXF6cnh4azA1UnU5eWRibjB5MGlhMHdkay1oMWg3bzhLeUZqREFmTVlHV2FfS29lLXRYMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "腫瘤",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "crizotinib",
+              "name": "Crizotinib",
+              "url": "/drugs/crizotinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "559be408e684",
+      "title": "生病｜喉嚨痕流鼻涕作病 頭兩日必做6件事抵抗感冒！戒三類發炎食物縮短病程 服鋅/維他命C有用？ - myTV SUPER",
+      "published": "2026-12-09T00:15:00+00:00",
+      "sources": [
+        {
+          "name": "myTV SUPER",
+          "link": "https://news.google.com/rss/articles/CBMijgVBVV95cUxQZm5pVFBxc0plZWd5NmlSS0NvZHJfNFNhdVpKdnBWdHVqbnIwSW1wOFhBREZRUUZFeU9lNHUxT2JidHFKM0RDa0F4bjFyOU9iY0ZweVVWWEpSamRlOUdUVFFFdEkzT3VOWmNIMUl6ejc3X2ZwV3B6cXJNXzFodXpvVnc4VU1rcDFXVE90TFhrZEdsTkJhcG51ek5KN1FPcUxnckwyUjBoMFg1Q1lpZDdyM1lBMXAtU2JNZ0s2OFYxVG9qQ0NyanZ5NlU1TFBHeEtaZHBoY1NJeko5SDdSTE1QaHcyTmJ0czdCV3NUQnFWRHBGTEpmOC01THlOQldCemMyem5OWGZZZU1aSnRIYzVNZzFZNzBIQW9ZMHlGNVgxX3h6bWhvemkwOHFEY05zZS1KUXljNmNYYTN1N3RYM3QzaXRvLWV5aUZEb3NFSVpRaldGVVpmbi1TOWtTRXdDU3FIcEh1dC1hb0prVG1vUGw4bC14MXJZa3pPWnpwTHo5MlhJZnpnanUxa0R0RHQtd2sxWmNiUkkxTkRQQjNqcW1fT2FFeGkzcnItZW5jcXlVR2poQjhGTUI3UHk0dDhYZkJ0bHpUU2pKOXlSZTFvM2NOcGl5VWZGLUdqY2xZX01mNXY4VnpYRjZ0alRDRUU0TzUxZjFLR3dGSjdCaGs1aFV1MnEtSHoxQlhFT1RGWV9aT3lvTkpibWdJZE81bkRFNkw2em9aR2FUTk9vOWFqbDNSWUlLazV6eDFteG0wanBKRW9heEJuR0p3cTRQamllYW5CTzBhdGtZdTh1M000d3kyR1dRZVdiZTRMMXRZVkt2d3NtN1FzVF9EbmxkUlJKUmZYdXZVYlZrREpna0FHM0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baa17c9fa827",
+      "title": "【QITC 2026 入圍大賞】守護健康品質！偵脈科技推動血管疾病早篩、奧曜科技精準解讀健檢報告",
+      "published": "2026-12-09T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "數位時代",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43dWZSbGlXV2tQcFNXek5VZ19obkszMW5RX2FGMG1OZ3BRRjc4RDJuVU44c1NFR3pxVHVoemt0UVhWOHowLVE0ejVhbmpzaTRsbjVhc0J2Z05HWVBMc0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "血管疾病",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "128a02ac41f2",
+      "title": "「1零食」每週吃5次 糖尿病風險降21%！醫：還能護血管",
+      "published": "2026-12-08T09:48:00+00:00",
+      "sources": [
+        {
+          "name": "鏡報",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IQ1NUTXoya1I0R1FDOFdWdFk3dmw3cVUxUHduRUNIblZwSmczYUtwOFAwUFF1VlNkcmpwc0hpSzNRWExld3ZkUEpPbldPaUViOVdv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "34fa74481a24",
+      "title": "腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險",
+      "published": "2026-12-07T14:50:05+00:00",
+      "sources": [
+        {
+          "name": "警政時報",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44bmlyWmR1ajg1TDdPc2ItMVpCV1plclFGQkV1b3Bva3RiWmlQSFpCeVdTWlBpemxYTnRGeW81VU9BWk1xTzk3ekYwSWZIdjhnTWxKRm9BSmc4QkhuWVQwWFJoVGJ2WThGa3VmcWlYS19YQXZFd1E?oc=5"
+        },
+        {
+          "name": "觀傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YWFNFcU1hZEZXQTRQZzdZU3RBOEZYa1gwN3h1VGRSRE1ZenlQbjZ1NUQ3a19MdXpiZWE3b1d0ZDhuV3NZQ2JRYjA5NmpiaWZCUWFMQjN4TQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "過敏性休克",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "nonivamide",
+              "name": "Nonivamide",
+              "url": "/drugs/nonivamide/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0123771f5832",
+      "title": "穩交女友爸媽竟逼娶越配！還祭「1扯蛋條件」 他壓力大到鬼剃頭 醫傻眼：八點檔都不敢這樣演",
+      "published": "2026-12-08T04:23:00+00:00",
+      "sources": [
+        {
+          "name": "鏡報",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5a08xYmlSWEVZVFBLeEVoTVB1SjRvdnB6R1UyV0lhekN0S2tROEI0LWxJZXhLQVpya0RVUE5SWWNtVDQyUE1kZURrdVhlTUpqdnRV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "鬼剃頭",
+          "related_drugs": [
+            {
+              "slug": "desoximetasone",
+              "name": "Desoximetasone",
+              "url": "/drugs/desoximetasone/"
+            },
+            {
+              "slug": "hydrocortisone",
+              "name": "Hydrocortisone",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "Prednisolone",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "prednisone",
+              "name": "Prednisone",
+              "url": "/drugs/prednisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "922a5f2f0bce",
+      "title": "RSV不只是感冒！嬰幼兒感染恐呼吸衰竭 醫：喝奶中斷、睡不好都是警訊",
+      "published": "2026-12-07T08:14:00+00:00",
+      "sources": [
+        {
+          "name": "自由健康網",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zRjhjR0prZ2xCOUh6Z0dONk5vdFF2VTE2QkNuYTh3WE9VbmNhUVV1V1RmeXZ1dXVKbmtLVWhfRVg5aUxBQlp5STlJODUtaDBfSXNKZEdoNWhud01tTnM1dG1fMGE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "呼吸衰竭",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b76d9d76d3df",
+      "title": "氣喘不喘別停藥 慢性發炎恐奪命",
+      "published": "2026-12-07T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWSU85RUkyc3B1RTRObnZscmsySGNKeXpjMFZ2UWUzcHJQbEtjNkhQQUQ5UUo3c3VaMU9pZXR2Yk5xTndYSUlBUUNwUXd6QkIzNG4yUno5eV9zOXZPZTRKWnBxNlBsN3fSAWdBVV95cUxQVklPOUVJMnNwdUU0Tm52bHJrMkhjSnl6YzBWdlFlM3ByUGxLYzZIUEFEOVFKN3N1WjFPaWV0dmJOcU53WElJQVFDcFF3ekJCMzRuMlJ6OXlfczl2T2U0SlpwcTZQbDd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "氣喘",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6d8a98f63d0a",
+      "title": "耳垂出現斜向皺褶是心臟病警訊？醫揭6種易忽略心血管疾病徵兆",
+      "published": "2026-12-07T00:09:19+00:00",
+      "sources": [
+        {
+          "name": "元氣網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bGk1ei1ldFF1VFhWLTZFeDVCUGJBR3haZ01SdWsyQWEwcHZxdU9EWGZjb09pREpLRHBzeHg5Vi16ZHJtNWN5TkxjZGoxYW4tOXAxaHh6czNMV3YwR21DeGVR0gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "血管疾病",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "094f954de461",
+      "title": "消委會喉糖檢測︱8成喉糖實為糖果？使立消/得果定等11款含藥性食錯隨時面腫/氣喘/愈食愈多痰！ - U Food",
+      "published": "2026-12-04T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "U Food",
+          "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxPLUhXbUlRbnZ6UUZISEExbEV4NzUydVAwaVF6YTg4bWtLakZicHpja0xsdXI3azlHYWJLSC1CQUlMdktiaUh3UXpCWml5SERTQ1VZazRmYzhCazdMQ3VxeENqZnJneGpTSnlZb0RaUnR4WHlRZW1ucmlQYTlJcE1kVGhyWTFIek9BcFdCcUo3RXVVUWRORmEtWHhNNmhXZXVBRk9KZzY3RHp0WnpmeFdYV3JVSUM1VjRwQ1lHUzM5bnFxWmRqVHRHcEEzaHJ0Z3JERjN0UzZHbTZRcEZyd01jUG55aHNEbW1LSmw3eHhsTUpnOE5EclQxdC1fYzIyOTdZNjNPcVdiTGo5YlVqTmJyQm82UmNaQS1nakY0Y0szcEhIQ2dZS3lLT1JleXRrV0lIZE5mTV9xX3FOMjQwVFlwS2t0S3lRTEpmV05CcENESXQ4TkR0V2JacEt2V0xvYUs5YTItWHJpOW5NMkRXNndFU0xVM09RYmt2QThiYzJCaGVfUjVTMlhjNjloZ002aDVFSGw1QnMzODkwNzJNWVVYd2VVS1g4TWVDNnJiTEsxWnJoRTdDZjZPV3pGNU1DcDBIZDBxSGZGUUttdVV6Sjc1RGJGVTExbm9PcWk2YzhUTVhnVnNMSjN2c0RPQ3FXMURPMFI1em52V2k5d0J6OG5aNDNJWlFJQmI3MUNXcXFsWm9vdnBtMVJZMFJOckFYU3pDZTdJUFFwRHpsRkdPTWxtUHlKcUVlNjFV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "氣喘",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e5f8ed70b99d",
+      "title": "衛生局舉行“守護健康接種流感疫苗”新聞發佈會12月5日以“疫苗推廣與身心健康”為題辦健康社區推廣活動",
+      "published": "2026-12-03T10:46:00+00:00",
+      "sources": [
+        {
+          "name": "澳門特別行政區政府入口網站",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oUzdwYVY4VUZwWi1VWU5DUFB1QWF6YXZ3RHFveFNDZ210VWNienFEQkk0TUFxZzl4Y0xKbzllcVg4RnpTT0dRWTFWM0o3UmxHWFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7e3ff509035a",
+      "title": "肺纖維化影響呼吸 嚴重可致呼吸衰竭",
+      "published": "2026-12-03T03:24:36+00:00",
+      "sources": [
+        {
+          "name": "香港經濟日報HKET",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQN3JWb1ZkTlp5ZVhLWGFtcW5Sd3Iwend4TW14eWVDNVRyZnA0QVVuV3RGaS01WTc4Q0hkWVZnVkFHRXYwaVRwS2Z1Qm5wS251M3Q5VGNXZ1hRaGMtQnFfZFdzNE1wbzlEOUFmdVFJVUFnUm1yYXZsenlNdHhmSEZjMjdIOW9SQ095TktsUnZxcVZzRUtLU3hiMnA0cVBZdnhCd0Z2cVg5SHE0eDJnb1VGWFlsMGlUUEpQa3Fka2hValJQWWoyUGl2M29RS1ZCelZTS3VUY29MeFZXaWU1Qm9zQl8wMWRVSWF6NTZqNnRBcXNlS3hYa2xoZ3FmZkpUMFlNQzg1SHI0YW84UGtWVnZIcjZ1MUtBN2xTanZVVENR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "呼吸衰竭",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1cd8335f9f12",
+      "title": "喉嚨痛狂流口水？小心會厭炎奪命",
+      "published": "2026-12-03T00:38:00+00:00",
+      "sources": [
+        {
+          "name": "東森新聞",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wZjU3QUlZV29KVFBlNXRDQW9hUWdaeDVkNXhCYjdOMnNEZFduM1NlVzdVWkNRSko3ZkphMjliVDlsSThHWnpob3JiWXlFZzVWU2dHYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "epiglottitis",
+          "keyword": "會厭炎",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "aztreonam",
+              "name": "Aztreonam",
+              "url": "/drugs/aztreonam/"
+            },
+            {
+              "slug": "ceftazidime",
+              "name": "Ceftazidime",
+              "url": "/drugs/ceftazidime/"
+            },
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "fosfomycin",
+              "name": "Fosfomycin",
+              "url": "/drugs/fosfomycin/"
+            },
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "phenoxymethylpenicillin",
+              "name": "Phenoxymethylpenicillin",
+              "url": "/drugs/phenoxymethylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "9d83468af5e2",
       "title": "食品包裝污染物與高血壓、糖尿病及心血管疾病相關 - 新聞與統計",
@@ -1725,25 +2294,6 @@
       ]
     },
     {
-      "id": "b76d9d76d3df",
-      "title": "氣喘不喘別停藥 慢性發炎恐奪命",
-      "published": "2026-12-07T06:00:00+00:00",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWSU85RUkyc3B1RTRObnZscmsySGNKeXpjMFZ2UWUzcHJQbEtjNkhQQUQ5UUo3c3VaMU9pZXR2Yk5xTndYSUlBUUNwUXd6QkIzNG4yUno5eV9zOXZPZTRKWnBxNlBsN3fSAWdBVV95cUxQVklPOUVJMnNwdUU0Tm52bHJrMkhjSnl6YzBWdlFlM3ByUGxLYzZIUEFEOVFKN3N1WjFPaWV0dmJOcU53WElJQVFDcFF3ekJCMzRuMlJ6OXlfczl2T2U0SlpwcTZQbDd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "氣喘",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "f81b3e755d95",
       "title": "末期心臟衰竭恐突惡化！會睡夢中離世？醫籲及早安排後事",
       "published": "2026-12-07T04:37:44+00:00",
@@ -2916,66 +3466,6 @@
           "name": "hypertension",
           "keyword": "高血壓",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1cd8335f9f12",
-      "title": "喉嚨痛狂流口水？小心會厭炎奪命",
-      "published": "2026-12-03T00:38:00+00:00",
-      "sources": [
-        {
-          "name": "東森新聞",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wZjU3QUlZV29KVFBlNXRDQW9hUWdaeDVkNXhCYjdOMnNEZFduM1NlVzdVWkNRSko3ZkphMjliVDlsSThHWnpob3JiWXlFZzVWU2dHYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "epiglottitis",
-          "keyword": "會厭炎",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "aztreonam",
-              "name": "Aztreonam",
-              "url": "/drugs/aztreonam/"
-            },
-            {
-              "slug": "ceftazidime",
-              "name": "Ceftazidime",
-              "url": "/drugs/ceftazidime/"
-            },
-            {
-              "slug": "dexrazoxane",
-              "name": "Dexrazoxane",
-              "url": "/drugs/dexrazoxane/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "fosfomycin",
-              "name": "Fosfomycin",
-              "url": "/drugs/fosfomycin/"
-            },
-            {
-              "slug": "meropenem",
-              "name": "Meropenem",
-              "url": "/drugs/meropenem/"
-            },
-            {
-              "slug": "phenoxymethylpenicillin",
-              "name": "Phenoxymethylpenicillin",
-              "url": "/drugs/phenoxymethylpenicillin/"
-            }
-          ]
         }
       ]
     },
@@ -8896,50 +9386,6 @@
               "slug": "warfarin",
               "name": "Warfarin",
               "url": "/drugs/warfarin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e5f8ed70b99d",
-      "title": "衛生局舉行“守護健康接種流感疫苗”新聞發佈會12月5日以“疫苗推廣與身心健康”為題辦健康社區推廣活動",
-      "published": "2026-12-03T10:46:00+00:00",
-      "sources": [
-        {
-          "name": "澳門特別行政區政府入口網站",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oUzdwYVY4VUZwWi1VWU5DUFB1QWF6YXZ3RHFveFNDZ210VWNienFEQkk0TUFxZzl4Y0xKbzllcVg4RnpTT0dRWTFWM0o3UmxHWFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "7e3ff509035a",
-      "title": "肺纖維化影響呼吸 嚴重可致呼吸衰竭",
-      "published": "2026-12-03T03:24:36+00:00",
-      "sources": [
-        {
-          "name": "香港經濟日報HKET",
-          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQN3JWb1ZkTlp5ZVhLWGFtcW5Sd3Iwend4TW14eWVDNVRyZnA0QVVuV3RGaS01WTc4Q0hkWVZnVkFHRXYwaVRwS2Z1Qm5wS251M3Q5VGNXZ1hRaGMtQnFfZFdzNE1wbzlEOUFmdVFJVUFnUm1yYXZsenlNdHhmSEZjMjdIOW9SQ095TktsUnZxcVZzRUtLU3hiMnA0cVBZdnhCd0Z2cVg5SHE0eDJnb1VGWFlsMGlUUEpQa3Fka2hValJQWWoyUGl2M29RS1ZCelZTS3VUY29MeFZXaWU1Qm9zQl8wMWRVSWF6NTZqNnRBcXNlS3hYa2xoZ3FmZkpUMFlNQzg1SHI0YW84UGtWVnZIcjZ1MUtBN2xTanZVVENR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "呼吸衰竭",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
             }
           ]
         }

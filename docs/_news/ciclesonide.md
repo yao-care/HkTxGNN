@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ciclesonide 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/ciclesonide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Ciclesonide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Ciclesonide 有什麼相關新聞？">
-<strong>Ciclesonide</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Ciclesonide</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
 
 ### [天冷咳不停別當感冒！醫示警肺阻塞、氣喘 3症狀應及早就醫](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QQ1g4NGdEWW5kY0F5aHk4OW5NR04wOU1MRDFqcWtsN2MxcC0xb3M2WWpDLXNtNTIycUwzbUxjcUNoTWNidDZuSlpuYnM3RFp30gFWQVVfeXFMUGhBX3JrVEc1Tlhya1NnTFFpWWV6Z3lTTEY1NVRUQ2IwZGREMDZzU3VVYmRVNGpTNzViMk1RUUxmZ1ByUWY5c3BkYWtRd3g3eE1EUlJnQ0E?oc=5)
 
@@ -56,6 +56,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWSU85RUkyc3B1RTRObnZscmsySGNKeXpjMFZ2UWUzcHJQbEtjNkhQQUQ5UUo3c3VaMU9pZXR2Yk5xTndYSUlBUUNwUXd6QkIzNG4yUno5eV9zOXZPZTRKWnBxNlBsN3fSAWdBVV95cUxQVklPOUVJMnNwdUU0Tm52bHJrMkhjSnl6YzBWdlFlM3ByUGxLYzZIUEFEOVFKN3N1WjFPaWV0dmJOcU53WElJQVFDcFF3ekJCMzRuMlJ6OXlfczl2T2U0SlpwcTZQbDd3?oc=5)
+
+---
+
+### [消委會喉糖檢測︱8成喉糖實為糖果？使立消/得果定等11款含藥性食錯隨時面腫/氣喘/愈食愈多痰！ - U Food](https://news.google.com/rss/articles/CBMiuARBVV95cUxPLUhXbUlRbnZ6UUZISEExbEV4NzUydVAwaVF6YTg4bWtLakZicHpja0xsdXI3azlHYWJLSC1CQUlMdktiaUh3UXpCWml5SERTQ1VZazRmYzhCazdMQ3VxeENqZnJneGpTSnlZb0RaUnR4WHlRZW1ucmlQYTlJcE1kVGhyWTFIek9BcFdCcUo3RXVVUWRORmEtWHhNNmhXZXVBRk9KZzY3RHp0WnpmeFdYV3JVSUM1VjRwQ1lHUzM5bnFxWmRqVHRHcEEzaHJ0Z3JERjN0UzZHbTZRcEZyd01jUG55aHNEbW1LSmw3eHhsTUpnOE5EclQxdC1fYzIyOTdZNjNPcVdiTGo5YlVqTmJyQm82UmNaQS1nakY0Y0szcEhIQ2dZS3lLT1JleXRrV0lIZE5mTV9xX3FOMjQwVFlwS2t0S3lRTEpmV05CcENESXQ4TkR0V2JacEt2V0xvYUs5YTItWHJpOW5NMkRXNndFU0xVM09RYmt2QThiYzJCaGVfUjVTMlhjNjloZ002aDVFSGw1QnMzODkwNzJNWVVYd2VVS1g4TWVDNnJiTEsxWnJoRTdDZjZPV3pGNU1DcDBIZDBxSGZGUUttdVV6Sjc1RGJGVTExbm9PcWk2YzhUTVhnVnNMSjN2c0RPQ3FXMURPMFI1em52V2k5d0J6OG5aNDNJWlFJQmI3MUNXcXFsWm9vdnBtMVJZMFJOckFYU3pDZTdJUFFwRHpsRkdPTWxtUHlKcUVlNjFV?oc=5)
+
+2026-12-04 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [U Food](https://news.google.com/rss/articles/CBMiuARBVV95cUxPLUhXbUlRbnZ6UUZISEExbEV4NzUydVAwaVF6YTg4bWtLakZicHpja0xsdXI3azlHYWJLSC1CQUlMdktiaUh3UXpCWml5SERTQ1VZazRmYzhCazdMQ3VxeENqZnJneGpTSnlZb0RaUnR4WHlRZW1ucmlQYTlJcE1kVGhyWTFIek9BcFdCcUo3RXVVUWRORmEtWHhNNmhXZXVBRk9KZzY3RHp0WnpmeFdYV3JVSUM1VjRwQ1lHUzM5bnFxWmRqVHRHcEEzaHJ0Z3JERjN0UzZHbTZRcEZyd01jUG55aHNEbW1LSmw3eHhsTUpnOE5EclQxdC1fYzIyOTdZNjNPcVdiTGo5YlVqTmJyQm82UmNaQS1nakY0Y0szcEhIQ2dZS3lLT1JleXRrV0lIZE5mTV9xX3FOMjQwVFlwS2t0S3lRTEpmV05CcENESXQ4TkR0V2JacEt2V0xvYUs5YTItWHJpOW5NMkRXNndFU0xVM09RYmt2QThiYzJCaGVfUjVTMlhjNjloZ002aDVFSGw1QnMzODkwNzJNWVVYd2VVS1g4TWVDNnJiTEsxWnJoRTdDZjZPV3pGNU1DcDBIZDBxSGZGUUttdVV6Sjc1RGJGVTExbm9PcWk2YzhUTVhnVnNMSjN2c0RPQ3FXMURPMFI1em52V2k5d0J6OG5aNDNJWlFJQmI3MUNXcXFsWm9vdnBtMVJZMFJOckFYU3pDZTdJUFFwRHpsRkdPTWxtUHlKcUVlNjFV?oc=5)
 
 ---
 
