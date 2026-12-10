@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Fludarabine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Fludarabine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Fludarabine 有什麼相關新聞？">
-<strong>Fludarabine</strong> 目前有 <strong>48 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Fludarabine</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（48 則）
+## 相關新聞（50 則）
+
+### [HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUVkwZm1MRV9GVm5kWXhhS2tSLV9tMTROOV85bjFFZGhxVHhXRy1XTEZHRm1tRmQ1bWpHeFlnOGxtbW1OWm9TS3dKU25faFp4dEE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUVkwZm1MRV9GVm5kWXhhS2tSLV9tMTROOV85bjFFZGhxVHhXRy1XTEZHRm1tRmQ1bWpHeFlnOGxtbW1OWm9TS3dKU25faFp4dEE?oc=5)
+
+---
+
+### [乳癌術前使用 Enhertu 快速清除腫瘤 DNA 者預後更佳 - LIFE 生活網](https://news.google.com/rss/articles/CBMimgJBVV95cUxNU0kxQ1gxX1gwMXQwNzhudmM1QzVEa3BzWW1HbmFUaGlhU0J2bXRiaG1pemR2XzE5aEt0VnpVOFdTcjlJOHB1cW1kcHF4MVVsMHk4YUlscEFnbEM5dW5Jc0R5RjBGRjJ3SGstYzBkWkVhbWtOczhyTENMSzZyeXZBUTdtLWFLSTBiS2JsSE9GalJvVERfQk1PS2RWcXZzX0Q3Zncyc1RYelpwYVpTRERnaklEZENWSmlONmw3cEZTbDJCaVNrWmNpeDBaejB0MEpRMTM4SXEwTnVlSGhtWlNlNUZCYzFRUWlaZ21oSndNRHJhRE5USDh3ZmRPa1NoYUpvcVBTMmxWSXM1UnhORHNvNE54OUZudFR6dGc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgJBVV95cUxNU0kxQ1gxX1gwMXQwNzhudmM1QzVEa3BzWW1HbmFUaGlhU0J2bXRiaG1pemR2XzE5aEt0VnpVOFdTcjlJOHB1cW1kcHF4MVVsMHk4YUlscEFnbEM5dW5Jc0R5RjBGRjJ3SGstYzBkWkVhbWtOczhyTENMSzZyeXZBUTdtLWFLSTBiS2JsSE9GalJvVERfQk1PS2RWcXZzX0Q3Zncyc1RYelpwYVpTRERnaklEZENWSmlONmw3cEZTbDJCaVNrWmNpeDBaejB0MEpRMTM4SXEwTnVlSGhtWlNlNUZCYzFRUWlaZ21oSndNRHJhRE5USDh3ZmRPa1NoYUpvcVBTMmxWSXM1UnhORHNvNE54OUZudFR6dGc?oc=5)
+
+---
+
+### [HER2陽性乳癌術後殘存腫瘤 抗體藥物複合體成升級治療關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeGtLdEJ4WkVFbVJWU21wTDhmd21uclczX0FBUTlCWVktNVJSTWJTVGlIUGxvZXFicVdvaTBvcXhhUVRyX3pkUEJnbUFfbGdNVXB5aFlhRWhObTNDdTZJNzhnTnFOQWcyZG9ZdjBnaEN6bUJhVEtaN3VrNnFKd0xmX05Pc3pTd1ZnTHVmWS1KazlROHd2VHJfSW1NemU3aVgzZFQzczJlZGVMVlphc0Y3bm9jLVhHUmFLM1Z6WkdSYmFXN2dLMkM5dThTSTR2anpvRm91bzBxTTFaeUZnTEJCT1ZGMnE3OUpuZUxmYjV5RWdyZGx0QlM2dTViVkJCQUw1NlQ0QjVrZXp2aC1MT3RPWm9uNkNKUWszZXk3NVdxNkxjNzJnY1NOWG55ellKRmo4TmNNbU1SOWFUNlZhQnFrSFJ2dDZ2c2FnNWllOVZ3aC1rcVIwTVZqbVNQdFhtVFUtckZ0MERSRUo5R3NEZHc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">HER2陽性乳癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeGtLdEJ4WkVFbVJWU21wTDhmd21uclczX0FBUTlCWVktNVJSTWJTVGlIUGxvZXFicVdvaTBvcXhhUVRyX3pkUEJnbUFfbGdNVXB5aFlhRWhObTNDdTZJNzhnTnFOQWcyZG9ZdjBnaEN6bUJhVEtaN3VrNnFKd0xmX05Pc3pTd1ZnTHVmWS1KazlROHd2VHJfSW1NemU3aVgzZFQzczJlZGVMVlphc0Y3bm9jLVhHUmFLM1Z6WkdSYmFXN2dLMkM5dThTSTR2anpvRm91bzBxTTFaeUZnTEJCT1ZGMnE3OUpuZUxmYjV5RWdyZGx0QlM2dTViVkJCQUw1NlQ0QjVrZXp2aC1MT3RPWm9uNkNKUWszZXk3NVdxNkxjNzJnY1NOWG55ellKRmo4TmNNbU1SOWFUNlZhQnFrSFJ2dDZ2c2FnNWllOVZ3aC1rcVIwTVZqbVNQdFhtVFUtckZ0MERSRUo5R3NEZHc?oc=5)
+
+---
 
 ### [張文宏：未來二十年，很多人不是死於腫瘤，而是死於這種疾病](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnJDN2pIdmVHdzJ1ZXRoVnBqX04tWnItUTZFbWdCd2EwTVFQMDJwcFY2VFBvSVFiUWZxaDNYcGpOS2FzaTJHaVpuTi1SN3p1OUl1bzFKTTNEQ2JpOXF6cnh4azA1UnU5eWRibjB5MGlhMHdkay1oMWg3bzhLeUZqREFmTVlHV2FfS29lLXRYMA?oc=5)
 
@@ -84,6 +114,16 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [日本研發合成糖導航奈米顆粒 mRNA 癌症疫苗精準直擊免疫細胞 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNUlpFT2NTNWFvaWVNb041UEc5YTB6ZHk4bDBpd0FSa3M0SFhVc1FvUU1uZFRfYkZseENHTnNwdFhFMjVvUGxpNXY4NGRvOVE2WXUyS0poVU5sVGxJX05hSmc3b3JyV19OYTRFYWYyQWE2Q2FkaDhYazhHZGsyMXRYbjNCajhQLXF4REd6QWhDcUt5SWd4TW9DREVNRmJXUi05ck5BS2xORllPOC1qZ3JCOHVyTE4wUFhaZUhfRm1XMmMzakJCRTlxWDk4UWEybnE1SjlaMTJCMFhiSWJLcG9OXy04VjlKdkJYbnBXVE93UjNPdlRjTVZQM0FKcGNqcmZCSUJlVVBFZzlmamJsWGhKS3BiRWNQN3pRNVF0Vm5BVmY1YV8xRkRWbU5FZURDMVVwNVJ4czBJT0h5OG8yQ1RtM0k0bGY2XzREaVEtZzNWRmxPWUExZUZ2aU9xcmVKTkhFQm9XMU16RmxsWHFDSlNV?oc=5)
+
+2026-12-08 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNUlpFT2NTNWFvaWVNb041UEc5YTB6ZHk4bDBpd0FSa3M0SFhVc1FvUU1uZFRfYkZseENHTnNwdFhFMjVvUGxpNXY4NGRvOVE2WXUyS0poVU5sVGxJX05hSmc3b3JyV19OYTRFYWYyQWE2Q2FkaDhYazhHZGsyMXRYbjNCajhQLXF4REd6QWhDcUt5SWd4TW9DREVNRmJXUi05ck5BS2xORllPOC1qZ3JCOHVyTE4wUFhaZUhfRm1XMmMzakJCRTlxWDk4UWEybnE1SjlaMTJCMFhiSWJLcG9OXy04VjlKdkJYbnBXVE93UjNPdlRjTVZQM0FKcGNqcmZCSUJlVVBFZzlmamJsWGhKS3BiRWNQN3pRNVF0Vm5BVmY1YV8xRkRWbU5FZURDMVVwNVJ4czBJT0h5OG8yQ1RtM0k0bGY2XzREaVEtZzNWRmxPWUExZUZ2aU9xcmVKTkhFQm9XMU16RmxsWHFDSlNV?oc=5)
+
+---
+
 ### [惡性腦瘤免疫治療露曙光 美研究啟動蛋白開關助殺腫瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPaVA2cUM0akZWYTZwVWtyT1ZPeW9BcTdGMEJ0Z1AxQWdhNkRDZjkxbGdTZThxZHUzQklFemdMZXgzX0JCMENFLXloTU1TdnV3SXVtVVJQOHpxTmpBWVM3U1h5bHd2M1Q5a2ptSlB4YzNpUlBXZ21ncFNzX2lEOFlJc1ZPYlB6SkJiMThaamd2emdnTHNzQ2IyU004bE5QSmRLcUpoQkI0N2ZUeG5Ta2RIMVZCUVNZVThEdy1sdFpnbjZWZlNSR3JDZkhHakpoUzFxR3gwUjlVd294SjVnRm4wY0xEUjBEejU5QTJYXzNjOHl5czJPZkFJTW1oeUh1dHRDWW14Z3liaWVBaDJVWDZUTHUxTWZHU1ZMN2FWanNIQnN5UFVveW83eU1faWs5Ukx1WTVwWEZFXzZmMmlHclYwWlUxV0pzcmF3MHU3U3loTVFUdDlGazIwcWhXSVNTTXZHMDRVSWxtcDc?oc=5)
 
 2026-12-08 <span class="news-indication-tag">腫瘤</span>
@@ -91,6 +131,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPaVA2cUM0akZWYTZwVWtyT1ZPeW9BcTdGMEJ0Z1AxQWdhNkRDZjkxbGdTZThxZHUzQklFemdMZXgzX0JCMENFLXloTU1TdnV3SXVtVVJQOHpxTmpBWVM3U1h5bHd2M1Q5a2ptSlB4YzNpUlBXZ21ncFNzX2lEOFlJc1ZPYlB6SkJiMThaamd2emdnTHNzQ2IyU004bE5QSmRLcUpoQkI0N2ZUeG5Ta2RIMVZCUVNZVThEdy1sdFpnbjZWZlNSR3JDZkhHakpoUzFxR3gwUjlVd294SjVnRm4wY0xEUjBEejU5QTJYXzNjOHl5czJPZkFJTW1oeUh1dHRDWW14Z3liaWVBaDJVWDZUTHUxTWZHU1ZMN2FWanNIQnN5UFVveW83eU1faWs5Ukx1WTVwWEZFXzZmMmlHclYwWlUxV0pzcmF3MHU3U3loTVFUdDlGazIwcWhXSVNTTXZHMDRVSWxtcDc?oc=5)
+
+---
+
+### [愛爾蘭研究揪出乳癌擴散幫凶 阻斷凝血蛋白讓腫瘤轉移大降近八成 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNNkNqSm5NcURsYW5uZmRESXlWb095VVFmaWxZVGpSU0VKSG9WUk4zY3dWdThHb2MtWnhsNDcyaDhFeDl2R3hUU0w4cnQ4Rm55UEF5TE9DMkVudGNMLVpiRVRIZnFIR0JMMXNKZTQ1am9XaGxEUk80cEk5QVdZTnljeE9iS3JTODg2Umo1Y25zOHFZV1VmeGJfMkVPeEJjVkNGTXNoZnFEN0FNcDJIeTBOUTloa2FIMnZkTkptX0ZrVmJLM3JqYkZ4bEQ2eDRmX0NPRXlmQjJLTDFrVVpkajEyVVZHMWZmSFozazZNMmlBYUl3Q0tYVTNUWl9qWHJXNFdyRWpnZEkzRmRCbU5UTlNKa0NmTkpyRHpIMnFta1FqZVluX0VMejkxelhwY01UMUJ1Zk9rcC1TMXdYTE5IbzVVRmhiWTMxODZZMG9xTWV1MjVCcmtpLUxqNnJIaFFoQWQzZFM5T18yM1RGVFJwamRJWVBiZzlZV0lGTzRBeE9jLVlqMXZRU1E4SFBsLWFYcE5QVVlVOHJqT2pxRWwzS3k2U0MyTDA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNNkNqSm5NcURsYW5uZmRESXlWb095VVFmaWxZVGpSU0VKSG9WUk4zY3dWdThHb2MtWnhsNDcyaDhFeDl2R3hUU0w4cnQ4Rm55UEF5TE9DMkVudGNMLVpiRVRIZnFIR0JMMXNKZTQ1am9XaGxEUk80cEk5QVdZTnljeE9iS3JTODg2Umo1Y25zOHFZV1VmeGJfMkVPeEJjVkNGTXNoZnFEN0FNcDJIeTBOUTloa2FIMnZkTkptX0ZrVmJLM3JqYkZ4bEQ2eDRmX0NPRXlmQjJLTDFrVVpkajEyVVZHMWZmSFozazZNMmlBYUl3Q0tYVTNUWl9qWHJXNFdyRWpnZEkzRmRCbU5UTlNKa0NmTkpyRHpIMnFta1FqZVluX0VMejkxelhwY01UMUJ1Zk9rcC1TMXdYTE5IbzVVRmhiWTMxODZZMG9xTWV1MjVCcmtpLUxqNnJIaFFoQWQzZFM5T18yM1RGVFJwamRJWVBiZzlZV0lGTzRBeE9jLVlqMXZRU1E4SFBsLWFYcE5QVVlVOHJqT2pxRWwzS3k2U0MyTDA?oc=5)
 
 ---
 
@@ -250,7 +300,7 @@ last_modified_at: 2026-12-09
 
 <span class="news-basis">對應：「癌症」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
 
-來源: [商傳媒](https://news.google.com/rss/articles/CBMizgJBVV95cUxPSjdkaDRTX2dXZUVHWnV6ZGQ4cDZwRkRETUhEMlQ3a0g4US12NTNtcVNoNUhDQ1NWSmx5alhRTXdiMnZQZVBzVUNFdnpBM0E1RXlsTG9xUjJVNWN2SWxmSHVTRDg0Z241Z3ItUDRFUmREaFNoMGNhaUdXbG4ySlNidG16S1ZjMEVVN2ZqbDM5Z0treGxHWjVnb2UzUWdFR0Z5YnpSY3U3Y3JLVnJXUGNLMm9fZHpnbHlGS0NoaENuTy1ha0M2SFM0ODdMdUpYZmhJSVkwMC0wdmJYRUJGYm1TaVFMckdnNzFHRWs4bDdIMHUxcEtoZnpLRXg3Wi1sRlZDQ3pMN0JzdkdNVmkyeXhIVS1JMGNDbGlNNjBPZFl0MlJvNFVfS3Q4X2ljVm1wRUpVeG9RZGtBTENnRHc2RkR2MnNnM1pwNUtERjVCTk9R?oc=5) · [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPQjhnYjZMVm50NHlGc3R5OWwyWGtUbVpid0pGbVpKZWdudC1jb1hWUG5zUGEteGhlMHBHODVCZk5zS2lWT1gxZ0dQblpqdW1Fcy14dlo0QnFfVjdGcFJPZ1N1NzFaNHRISXY2U3d6UDRZLVU2VUxyb1JVSHlUM2Q2SURPaGtNSC1lS09NWlFGMVV0alpfeE42cGVhR0M5bC1Jc1VqSjBKRFpHVnA2OHcyU0RIazFrRzBhVnFURnFJMFhCazEtbnk3Rk0xd21oYkJkMHVNbVZFM1AtbXNZankyUERpa2Z1ZGF3ZmJEelBVNUhPMmlzQjZDcm8wb0EtZVJDVEJnZUtBbk1QbDJfektFRWdyLU5zc3pMUHdjMnFiMDZTQTYzRGJ4R2NtbFRnZGJYejF3cFJhcjJpbm91akZkeXI1WG1QNkhTOUprczlHalJfa2NKUW9xM2xsMkkxU1pCNW9jbk9rVnVXbGdCT1BGSW5LS0F1a0pvNzVVZ1A1aFJ2cFE?oc=5)
+來源: [商傳媒](https://news.google.com/rss/articles/CBMizgJBVV95cUxPSjdkaDRTX2dXZUVHWnV6ZGQ4cDZwRkRETUhEMlQ3a0g4US12NTNtcVNoNUhDQ1NWSmx5alhRTXdiMnZQZVBzVUNFdnpBM0E1RXlsTG9xUjJVNWN2SWxmSHVTRDg0Z241Z3ItUDRFUmREaFNoMGNhaUdXbG4ySlNidG16S1ZjMEVVN2ZqbDM5Z0treGxHWjVnb2UzUWdFR0Z5YnpSY3U3Y3JLVnJXUGNLMm9fZHpnbHlGS0NoaENuTy1ha0M2SFM0ODdMdUpYZmhJSVkwMC0wdmJYRUJGYm1TaVFMckdnNzFHRWs4bDdIMHUxcEtoZnpLRXg3Wi1sRlZDQ3pMN0JzdkdNVmkyeXhIVS1JMGNDbGlNNjBPZFl0MlJvNFVfS3Q4X2ljVm1wRUpVeG9RZGtBTENnRHc2RkR2MnNnM1pwNUtERjVCTk9R?oc=5)
 
 ---
 
@@ -491,36 +541,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「癌症」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNRUdlTkJGYjhaXzlMU1R0dkw3ZjNpT2VnM2JaM08yTjFFZGFaLXdxdWprZERaak4wOTF3d3kzN0VtRzg2SGt2ZjFwaFR1a19XTEliOHVRT0IxXzVUZVhHT25B0gFnQVVfeXFMTnhhUFhrZEVDME84YlA2M0Itd0N1cmFURVNtOWZwUk16WkttaG5NeVk2dGhreDhLVFh5aHBIdzNLMEdwLUZVVzM2YnA3ak5KU0NRZ2ZNRV9rdkVMNmNFcG42cnlwRXNMcw?oc=5)
-
----
-
-### [David Sinclair 的抗老研究更新：人類老化逆轉、癌症治癒與AI 藥物開發#317｜Peter Diamandis - BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXM0FkR0MxTmowaGNRY2RMNlNVNWp2N1lrRDhiaGlyUEZhVEh6SHgtQXpBU1F1MFBSUFRKVmwyY21xbWZuWWhfUldaWG5lTm9RNktEaVpwZ0Exc3ZiZjZCOU84RQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXM0FkR0MxTmowaGNRY2RMNlNVNWp2N1lrRDhiaGlyUEZhVEh6SHgtQXpBU1F1MFBSUFRKVmwyY21xbWZuWWhfUldaWG5lTm9RNktEaVpwZ0Exc3ZiZjZCOU84RQ?oc=5)
-
----
-
-### [乳房腫瘤明明是良性！38歲女「半年後竟確診乳癌」醫揭關鍵原因](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IVVlvUHJkbEd4cnctMFVXbUdFWjFDUlhKYmRQSEVscV9TMkR4aUVka1Fod0ZTeHlkWS1wclZTMDQzZXNXOVFJM2hyaEpza2lIS3RYS25n?oc=5)
-
-2026-11-27 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IVVlvUHJkbEd4cnctMFVXbUdFWjFDUlhKYmRQSEVscV9TMkR4aUVka1Fod0ZTeHlkWS1wclZTMDQzZXNXOVFJM2hyaEpza2lIS3RYS25n?oc=5)
-
----
-
-### [揪出1成分致癌率飆升18%！15歲少女驚見拳頭大腫瘤，常吃3種食物恐增風險 - TVBS 女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nVUJYZHNEdER1RVhvQlZPb3l3b2h0ajNfLXBoRWNBNFRLMjNrbGhZdGs4a3o1VlNDaGx1QWVtcVNWcE1Ucmx0VTYwQ0ZDeDQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
-
-來源: [TVBS 女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nVUJYZHNEdER1RVhvQlZPb3l3b2h0ajNfLXBoRWNBNFRLMjNrbGhZdGs4a3o1VlNDaGx1QWVtcVNWcE1Ucmx0VTYwQ0ZDeDQ?oc=5)
 
 ---
 

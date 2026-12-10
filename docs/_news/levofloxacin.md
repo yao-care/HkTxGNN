@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Levofloxacin 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/levofloxacin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Levofloxacin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Levofloxacin 有什麼相關新聞？">
-<strong>Levofloxacin</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Levofloxacin</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/levofloxacin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（10 則）
+
+### [鼻竇炎、中耳炎多是「肺炎鏈球菌」惹禍 醫示警染「侵襲性血清型」恐奪命](https://news.google.com/rss/articles/CBMi4ANBVV95cUxQN3lMOXJaVGRza2lfWTdsZWxndkt5dUZGaFNiemt0eWJFQ1lTTmZwbmNyVzBGR3ZiYXV3cW9zNHZHM3pmTFhQNGVXYlZ1QkptUWlraE5vMzhxeUEtNzdMX3hzcElhUVZwYVEza1NtRWM1dzZsbWU5cjRRTDd5TGFtVXJNV09DbVc4d3J5NnlJemFWT2lYajdTalVOZHh4SFJJbXh6bTRwRTJKRU1lbmFobkE5S2wzWF9ZRXR5RnVpS3F5VVl3SURmczR5SEVNZlJqckpZUV9aUDhWcVQ4V3ZMeDRDR1V6UGh0Y1RqQ0FkdnMyT0JDaXFSekFoQ2M2UmtpSXZlS1pmVERBZjF3eG5KVTdqUG9qZ2JVT1JWRi1YRXdlZk4yOHNNRGFjQ2x4WVJVcVc4Ty1PcDB0UUFHbjZwMmh0bWV0OC01LWVMaDhnbl9jMFhLLXQzcXI3dkpwMXJ2Qy12YktPOVBOellvNXdGd1pXR2hkdUNvdHpwMFhWbjRycmJuWFIwRmhaSWxqNEgxMHoyLUVmVHVYQjNLZExpVnRUYm9DOFhDNjk3a1JqOFJ4RDBsakkzUC1HZzdyOC1IX0ZMZ1RlcXZ0RTdzVi1KNmtlQjluRnhGaGQ1bVJYY0w?oc=5)
+
+2026-12-09 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">中耳炎</span> <span class="news-indication-tag">鼻竇炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症；「鼻竇炎」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi4ANBVV95cUxQN3lMOXJaVGRza2lfWTdsZWxndkt5dUZGaFNiemt0eWJFQ1lTTmZwbmNyVzBGR3ZiYXV3cW9zNHZHM3pmTFhQNGVXYlZ1QkptUWlraE5vMzhxeUEtNzdMX3hzcElhUVZwYVEza1NtRWM1dzZsbWU5cjRRTDd5TGFtVXJNV09DbVc4d3J5NnlJemFWT2lYajdTalVOZHh4SFJJbXh6bTRwRTJKRU1lbmFobkE5S2wzWF9ZRXR5RnVpS3F5VVl3SURmczR5SEVNZlJqckpZUV9aUDhWcVQ4V3ZMeDRDR1V6UGh0Y1RqQ0FkdnMyT0JDaXFSekFoQ2M2UmtpSXZlS1pmVERBZjF3eG5KVTdqUG9qZ2JVT1JWRi1YRXdlZk4yOHNNRGFjQ2x4WVJVcVc4Ty1PcDB0UUFHbjZwMmh0bWV0OC01LWVMaDhnbl9jMFhLLXQzcXI3dkpwMXJ2Qy12YktPOVBOellvNXdGd1pXR2hkdUNvdHpwMFhWbjRycmJuWFIwRmhaSWxqNEgxMHoyLUVmVHVYQjNLZExpVnRUYm9DOFhDNjk3a1JqOFJ4RDBsakkzUC1HZzdyOC1IX0ZMZ1RlcXZ0RTdzVi1KNmtlQjluRnhGaGQ1bVJYY0w?oc=5)
+
+---
+
+### [「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">鼻竇炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症；「鼻竇炎」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
+
+---
 
 ### [討論牆 | 鼻竇炎會自己好嗎？感冒後黃綠鼻涕、臉頰痛何時要就醫 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WM2g0YWdMMGp2M2l0OVZFUE90M25kWkVUQXZfbG94ZkxOaGhNYzMtaE9aaVhhcDhERjBLbXdwQUMyWGhReFFTRlF1TXhpeEp4a0JEMFVwVkRrWXRsbzl3d2t0U3k?oc=5)
 
@@ -53,6 +73,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [流感病毒破防線　醫示警「肺炎鏈球菌」入侵恐引腦膜炎](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WajdzYnhMbFBmcWhWOWFLVDhOdElvazh0RUNoRlFkbmhoVUFVbkEzckU4N2pBX0xDMDRJOEpjR3Q5R3BscmxneVZCR3JuUjhy0gFPQVVfeXFMUEFUcHVqeERnallUM1ZMOHNoaVE3amQybEtRWDMzQ3lOM3VLZXl6ODN6MHF1ZVh0UE9TOXB0aWcyUU82enM3YkZPUVUtS3pFZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WajdzYnhMbFBmcWhWOWFLVDhOdElvazh0RUNoRlFkbmhoVUFVbkEzckU4N2pBX0xDMDRJOEpjR3Q5R3BscmxneVZCR3JuUjhy0gFPQVVfeXFMUEFUcHVqeERnallUM1ZMOHNoaVE3amQybEtRWDMzQ3lOM3VLZXl6ODN6MHF1ZVh0UE9TOXB0aWcyUU82enM3YkZPUVUtS3pFZw?oc=5)
+
+---
+
 ### [鼻竇炎會自己好嗎？感冒後黃綠鼻涕、臉頰痛何時要就醫](https://news.google.com/rss/articles/CBMiUkFVX3lxTE10cGFGUjRuWUxZM1J6dGplYW5TWVhOdTZXRXRwcXJGN2JTQVFhblFVOGN5ZUJ3a3Y3ZVBoMVBTeGxkMWo4MXIxb3hDemV4WGdZNHc?oc=5)
 
 2026-12-08 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">鼻竇炎</span>
@@ -60,16 +90,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「鼻竇炎」→ 原適應症</span>
 
 來源: [華人健康網](https://news.google.com/rss/articles/CBMiUkFVX3lxTE10cGFGUjRuWUxZM1J6dGplYW5TWVhOdTZXRXRwcXJGN2JTQVFhblFVOGN5ZUJ3a3Y3ZVBoMVBTeGxkMWo4MXIxb3hDemV4WGdZNHc?oc=5)
-
----
-
-### [「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">鼻竇炎</span>
-
-<span class="news-basis">對應：「肺炎」→ 原適應症；「鼻竇炎」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
 
 ---
 

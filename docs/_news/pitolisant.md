@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pitolisant 的相關健康新聞報導。預測適應症 3 個。"
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Pitolisant 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Pitolisant 有什麼相關新聞？">
-<strong>Pitolisant</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Pitolisant</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/pitolisant/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [天冷不寧腿更難受！半夜痠麻難眠，別誤當失眠- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
+
+---
 
 ### [冬天熱成夏天！煩躁、疲倦、失眠… 小心經前症候群大爆發- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDhVdDRLVVpNei12SnpnenR1Z3dGWkVJd000c1JENVNMc0s5UUxmd0FIdF9IOWFNQllsLVRRb3JnNFV6MDJsTktTN1g1cE1XMEhSZjk1N0dVNldFZXJUc3VDTDN0Znd4eTRRTEI1LUZDNlhoMVBzejliemgySmtGRUhBZ1lBX0I5Z3NGbg?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Xylometazoline 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Xylometazoline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Xylometazoline 有什麼相關新聞？">
-<strong>Xylometazoline</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Xylometazoline</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/xylometazoline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（34 則）
+
+### [小朋友轉季流鼻水咳唔停？拆解感冒/鼻敏感分別 附噴鼻劑使用貼士｜健康專訪](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVkxtQm5tTFNnZUx1MW92NHExTTl0VnNIbEFHUHVVMm9hS3VudmxKZXJhMm9MV19oa1I4akpMcHVGemZZUDIwcUU3R29FT1J4c0tjYmZVSHFqSS1fVWN6TTBDWUh3REg1SE01UERMTFQ5enMwT0ZPTUxiZi11Z3ljVGZHc054UVhCdHNfS3Q3X1ZlMktJc3djeGxsR0NSdExQYWpCVDhYUEpWMFVBUnFZUzFSSjNNZXk4UV9FNkV4RUtNYWd5TlltV19UcVExcUxHdG1Bd3B6b0otZV9YTFQ0bjMxUFdkbDN2d1hQODhva0FEbWt1cnA2MURDdjYtTlcyY0xnMnFGUmtqQnZiN1JPS1RWd0xpb2kyMGVRbW5SS0hTSWpDaEpkSEIyS0Z1bmJaYmd0N3JISFhKYUpXOHVaRkU4U3ktcllNVzI2N0RqQTUyWDlaNHZxSNIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVkxtQm5tTFNnZUx1MW92NHExTTl0VnNIbEFHUHVVMm9hS3VudmxKZXJhMm9MV19oa1I4akpMcHVGemZZUDIwcUU3R29FT1J4c0tjYmZVSHFqSS1fVWN6TTBDWUh3REg1SE01UERMTFQ5enMwT0ZPTUxiZi11Z3ljVGZHc054UVhCdHNfS3Q3X1ZlMktJc3djeGxsR0NSdExQYWpCVDhYUEpWMFVBUnFZUzFSSjNNZXk4UV9FNkV4RUtNYWd5TlltV19UcVExcUxHdG1Bd3B6b0otZV9YTFQ0bjMxUFdkbDN2d1hQODhva0FEbWt1cnA2MURDdjYtTlcyY0xnMnFGUmtqQnZiN1JPS1RWd0xpb2kyMGVRbW5SS0hTSWpDaEpkSEIyS0Z1bmJaYmd0N3JISFhKYUpXOHVaRkU4U3ktcllNVzI2N0RqQTUyWDlaNHZxSNIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
+
+---
+
+### [天氣劇烈變化 感冒後咳不停要小心 醫：恐誘發支氣管過敏、氣喘發作](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rTHdkTkkxNFpFcmo0bG9LMXBmOUVMc1JlTko3LXVyTGZUdUVmdUJzTjFZNjhDZ1lFdzhRV1NwTTBBYi1SdEk1bDlKZXpndEtv0gFWQVVfeXFMTXpCUHRwUjJCTS0zbVBLTEUzMGppN2plU0VJNDc4R1F1Ty1wVFM1dXFwWTBZUWpRTENZMEpnTGNscWx0OXpkeVBUYWVMMGhxYUJfVzREOGc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rTHdkTkkxNFpFcmo0bG9LMXBmOUVMc1JlTko3LXVyTGZUdUVmdUJzTjFZNjhDZ1lFdzhRV1NwTTBBYi1SdEk1bDlKZXpndEtv0gFWQVVfeXFMTXpCUHRwUjJCTS0zbVBLTEUzMGppN2plU0VJNDc4R1F1Ty1wVFM1dXFwWTBZUWpRTENZMEpnTGNscWx0OXpkeVBUYWVMMGhxYUJfVzREOGc?oc=5)
+
+---
 
 ### [生病｜喉嚨痕流鼻涕作病 頭兩日必做6件事抵抗感冒！戒三類發炎食物縮短病程 服鋅/維他命C有用？ - myTV SUPER](https://news.google.com/rss/articles/CBMijgVBVV95cUxQZm5pVFBxc0plZWd5NmlSS0NvZHJfNFNhdVpKdnBWdHVqbnIwSW1wOFhBREZRUUZFeU9lNHUxT2JidHFKM0RDa0F4bjFyOU9iY0ZweVVWWEpSamRlOUdUVFFFdEkzT3VOWmNIMUl6ejc3X2ZwV3B6cXJNXzFodXpvVnc4VU1rcDFXVE90TFhrZEdsTkJhcG51ek5KN1FPcUxnckwyUjBoMFg1Q1lpZDdyM1lBMXAtU2JNZ0s2OFYxVG9qQ0NyanZ5NlU1TFBHeEtaZHBoY1NJeko5SDdSTE1QaHcyTmJ0czdCV3NUQnFWRHBGTEpmOC01THlOQldCemMyem5OWGZZZU1aSnRIYzVNZzFZNzBIQW9ZMHlGNVgxX3h6bWhvemkwOHFEY05zZS1KUXljNmNYYTN1N3RYM3QzaXRvLWV5aUZEb3NFSVpRaldGVVpmbi1TOWtTRXdDU3FIcEh1dC1hb0prVG1vUGw4bC14MXJZa3pPWnpwTHo5MlhJZnpnanUxa0R0RHQtd2sxWmNiUkkxTkRQQjNqcW1fT2FFeGkzcnItZW5jcXlVR2poQjhGTUI3UHk0dDhYZkJ0bHpUU2pKOXlSZTFvM2NOcGl5VWZGLUdqY2xZX01mNXY4VnpYRjZ0alRDRUU0TzUxZjFLR3dGSjdCaGs1aFV1MnEtSHoxQlhFT1RGWV9aT3lvTkpibWdJZE81bkRFNkw2em9aR2FUTk9vOWFqbDNSWUlLazV6eDFteG0wanBKRW9heEJuR0p3cTRQamllYW5CTzBhdGtZdTh1M000d3kyR1dRZVdiZTRMMXRZVkt2d3NtN1FzVF9EbmxkUlJKUmZYdXZVYlZrREpna0FHM0E?oc=5)
 

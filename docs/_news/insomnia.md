@@ -3,9 +3,9 @@ layout: default
 title: "失眠 (insomnia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia) 的相關健康新聞報導。11 則新聞、19 個相關藥物。"
+description: "失眠 (insomnia) 的相關健康新聞報導。12 則新聞、19 個相關藥物。"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # 失眠 (insomnia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia) 有什麼相關新聞？">
-<strong>失眠 (insomnia)</strong> 目前有 <strong>11 則</strong>相關新聞報導，19 個相關藥物。
+<strong>失眠 (insomnia)</strong> 目前有 <strong>12 則</strong>相關新聞報導，19 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -55,7 +55,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [天冷不寧腿更難受！半夜痠麻難眠，別誤當失眠- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
+
+2026-12-09
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
+
+---
 
 ### [冬天熱成夏天！煩躁、疲倦、失眠… 小心經前症候群大爆發- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDhVdDRLVVpNei12SnpnenR1Z3dGWkVJd000c1JENVNMc0s5UUxmd0FIdF9IOWFNQllsLVRRb3JnNFV6MDJsTktTN1g1cE1XMEhSZjk1N0dVNldFZXJUc3VDTDN0Znd4eTRRTEI1LUZDNlhoMVBzejliemgySmtGRUhBZ1lBX0I5Z3NGbg?oc=5)
 

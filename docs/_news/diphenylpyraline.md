@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Diphenylpyraline 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/diphenylpyraline/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Diphenylpyraline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Diphenylpyraline 有什麼相關新聞？">
-<strong>Diphenylpyraline</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Diphenylpyraline</strong> 目前有 <strong>37 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/diphenylpyraline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（37 則）
+
+### [小朋友轉季流鼻水咳唔停？拆解感冒/鼻敏感分別 附噴鼻劑使用貼士｜健康專訪](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVkxtQm5tTFNnZUx1MW92NHExTTl0VnNIbEFHUHVVMm9hS3VudmxKZXJhMm9MV19oa1I4akpMcHVGemZZUDIwcUU3R29FT1J4c0tjYmZVSHFqSS1fVWN6TTBDWUh3REg1SE01UERMTFQ5enMwT0ZPTUxiZi11Z3ljVGZHc054UVhCdHNfS3Q3X1ZlMktJc3djeGxsR0NSdExQYWpCVDhYUEpWMFVBUnFZUzFSSjNNZXk4UV9FNkV4RUtNYWd5TlltV19UcVExcUxHdG1Bd3B6b0otZV9YTFQ0bjMxUFdkbDN2d1hQODhva0FEbWt1cnA2MURDdjYtTlcyY0xnMnFGUmtqQnZiN1JPS1RWd0xpb2kyMGVRbW5SS0hTSWpDaEpkSEIyS0Z1bmJaYmd0N3JISFhKYUpXOHVaRkU4U3ktcllNVzI2N0RqQTUyWDlaNHZxSNIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVkxtQm5tTFNnZUx1MW92NHExTTl0VnNIbEFHUHVVMm9hS3VudmxKZXJhMm9MV19oa1I4akpMcHVGemZZUDIwcUU3R29FT1J4c0tjYmZVSHFqSS1fVWN6TTBDWUh3REg1SE01UERMTFQ5enMwT0ZPTUxiZi11Z3ljVGZHc054UVhCdHNfS3Q3X1ZlMktJc3djeGxsR0NSdExQYWpCVDhYUEpWMFVBUnFZUzFSSjNNZXk4UV9FNkV4RUtNYWd5TlltV19UcVExcUxHdG1Bd3B6b0otZV9YTFQ0bjMxUFdkbDN2d1hQODhva0FEbWt1cnA2MURDdjYtTlcyY0xnMnFGUmtqQnZiN1JPS1RWd0xpb2kyMGVRbW5SS0hTSWpDaEpkSEIyS0Z1bmJaYmd0N3JISFhKYUpXOHVaRkU4U3ktcllNVzI2N0RqQTUyWDlaNHZxSNIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
+
+---
+
+### [天氣劇烈變化 感冒後咳不停要小心 醫：恐誘發支氣管過敏、氣喘發作](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rTHdkTkkxNFpFcmo0bG9LMXBmOUVMc1JlTko3LXVyTGZUdUVmdUJzTjFZNjhDZ1lFdzhRV1NwTTBBYi1SdEk1bDlKZXpndEtv0gFWQVVfeXFMTXpCUHRwUjJCTS0zbVBLTEUzMGppN2plU0VJNDc4R1F1Ty1wVFM1dXFwWTBZUWpRTENZMEpnTGNscWx0OXpkeVBUYWVMMGhxYUJfVzREOGc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rTHdkTkkxNFpFcmo0bG9LMXBmOUVMc1JlTko3LXVyTGZUdUVmdUJzTjFZNjhDZ1lFdzhRV1NwTTBBYi1SdEk1bDlKZXpndEtv0gFWQVVfeXFMTXpCUHRwUjJCTS0zbVBLTEUzMGppN2plU0VJNDc4R1F1Ty1wVFM1dXFwWTBZUWpRTENZMEpnTGNscWx0OXpkeVBUYWVMMGhxYUJfVzREOGc?oc=5)
+
+---
 
 ### [生病｜喉嚨痕流鼻涕作病 頭兩日必做6件事抵抗感冒！戒三類發炎食物縮短病程 服鋅/維他命C有用？ - myTV SUPER](https://news.google.com/rss/articles/CBMijgVBVV95cUxQZm5pVFBxc0plZWd5NmlSS0NvZHJfNFNhdVpKdnBWdHVqbnIwSW1wOFhBREZRUUZFeU9lNHUxT2JidHFKM0RDa0F4bjFyOU9iY0ZweVVWWEpSamRlOUdUVFFFdEkzT3VOWmNIMUl6ejc3X2ZwV3B6cXJNXzFodXpvVnc4VU1rcDFXVE90TFhrZEdsTkJhcG51ek5KN1FPcUxnckwyUjBoMFg1Q1lpZDdyM1lBMXAtU2JNZ0s2OFYxVG9qQ0NyanZ5NlU1TFBHeEtaZHBoY1NJeko5SDdSTE1QaHcyTmJ0czdCV3NUQnFWRHBGTEpmOC01THlOQldCemMyem5OWGZZZU1aSnRIYzVNZzFZNzBIQW9ZMHlGNVgxX3h6bWhvemkwOHFEY05zZS1KUXljNmNYYTN1N3RYM3QzaXRvLWV5aUZEb3NFSVpRaldGVVpmbi1TOWtTRXdDU3FIcEh1dC1hb0prVG1vUGw4bC14MXJZa3pPWnpwTHo5MlhJZnpnanUxa0R0RHQtd2sxWmNiUkkxTkRQQjNqcW1fT2FFeGkzcnItZW5jcXlVR2poQjhGTUI3UHk0dDhYZkJ0bHpUU2pKOXlSZTFvM2NOcGl5VWZGLUdqY2xZX01mNXY4VnpYRjZ0alRDRUU0TzUxZjFLR3dGSjdCaGs1aFV1MnEtSHoxQlhFT1RGWV9aT3lvTkpibWdJZE81bkRFNkw2em9aR2FUTk9vOWFqbDNSWUlLazV6eDFteG0wanBKRW9heEJuR0p3cTRQamllYW5CTzBhdGtZdTh1M000d3kyR1dRZVdiZTRMMXRZVkt2d3NtN1FzVF9EbmxkUlJKUmZYdXZVYlZrREpna0FHM0E?oc=5)
 
@@ -65,6 +85,16 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [鼻水鼻塞夜夜難眠 長安醫院複合手術改善頑固型鼻炎](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HZ3ZIdjdxc1pnZUJqS3V1X25sNFVzYnVvSGxHODB2Q1dXTjdDMEc5eFpFbzZXcUYwMFViWkxMeVhTc0RGMEJjYTNJcGpSRnBMNlBmTVJZUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「鼻炎」→ 原適應症</span>
+
+來源: [觀傳媒](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HZ3ZIdjdxc1pnZUJqS3V1X25sNFVzYnVvSGxHODB2Q1dXTjdDMEc5eFpFbzZXcUYwMFViWkxMeVhTc0RGMEJjYTNJcGpSRnBMNlBmTVJZUQ?oc=5)
+
+---
+
 ### [越南境外移入麻疹！男子被當腸胃型感冒 三度就醫才確診](https://news.google.com/rss/articles/CBMi9gJBVV95cUxOVHFYY0h5T1dnTFRkMVNSakNfanpsb2oyZ3IxWC0xaDZacnNfVDU2MlhSU3BiUnVvRkRUQjNQNkpXdEVob3hrdWkxenBiTGVDTVFsRDl5ckdocnVrLTlScXUwU1pRRE9FeGFYYkFvWUVmSzdyV3N6dEttUlY2YmZnNm9ueVM0RWdOdXlseUdwNURGMmRwX2JmTVVaU21rbGF5T1FfTGpCM1lBVm1hZDQxcXFtWUM1bnBkZ0NlME9IR3ZvU09lOENKRF9scy1fVzdXV3VYbEdEeVpnYmZFSS1JOExuWkhFMnF2U1NLTFF0RlpXalplcnBsZ2MxR3FYNWl2QVhEZXJqaXZWOWJ3cDltSnU4Rk5TaUhfTVBkNmRXU19DM2hqS2ZmUTdNa3M2R1lyYlRfczNTRnBzajh4QkdmakJ4RVI1OXE0TXFhUmtmVnhidm44cXVkSkMzdGI4YVQ3VjllSnFXT2dlMjQzRXhCbTIxUFZmUQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">感冒</span>
@@ -75,6 +105,16 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [鼻水關不住、鼻塞睡不好？ 複合手術住院一晚終結多年鼻炎「後鼻神經阻斷」精準降敏「微創下鼻甲術」暢通鼻道](https://news.google.com/rss/articles/CBMiTkFVX3lxTE12YmgxVHV6c2VJUkJqV2huY3kxMldESzZ1clBXZWxGcFRvWjhmSlRoQWxzWE9RVmNhOXgyN19VS1JFSmdmTWhENnExMEZndw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「鼻炎」→ 原適應症</span>
+
+來源: [newsdaily.tw](https://news.google.com/rss/articles/CBMiTkFVX3lxTE12YmgxVHV6c2VJUkJqV2huY3kxMldESzZ1clBXZWxGcFRvWjhmSlRoQWxzWE9RVmNhOXgyN19VS1JFSmdmTWhENnExMEZndw?oc=5)
+
+---
+
 ### [鼻竇炎會自己好嗎？感冒後黃綠鼻涕、臉頰痛何時要就醫](https://news.google.com/rss/articles/CBMiUkFVX3lxTE10cGFGUjRuWUxZM1J6dGplYW5TWVhOdTZXRXRwcXJGN2JTQVFhblFVOGN5ZUJ3a3Y3ZVBoMVBTeGxkMWo4MXIxb3hDemV4WGdZNHc?oc=5)
 
 2026-12-08 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">鼻竇炎</span>
@@ -82,6 +122,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [華人健康網](https://news.google.com/rss/articles/CBMiUkFVX3lxTE10cGFGUjRuWUxZM1J6dGplYW5TWVhOdTZXRXRwcXJGN2JTQVFhblFVOGN5ZUJ3a3Y3ZVBoMVBTeGxkMWo4MXIxb3hDemV4WGdZNHc?oc=5)
+
+---
+
+### [鼻水關不住、鼻塞睡不好？ 複合手術住院一晚終結多年鼻炎](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mYm5QdlBoOGlMSHV0NEJQTEpGZmt1dUNKMi1xbXctdFVuRVpzX09mXzhJMThad0dKWWlaZ1hDbEZKS2pkLWo4QVRtZ2VVMndZY0E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「鼻炎」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mYm5QdlBoOGlMSHV0NEJQTEpGZmt1dUNKMi1xbXctdFVuRVpzX09mXzhJMThad0dKWWlaZ1hDbEZKS2pkLWo4QVRtZ2VVMndZY0E?oc=5) · [LIFE 生活網](https://news.google.com/rss/articles/CBMi6gJBVV95cUxNYlp2OEdZNFpURFR6a2tEbjFyUF94aWlxcjg4MDk2Q3lMZHBVV09PS3RmOTVaQVVlcnkxcjloTjV0dUlYbDhxbG45aUdRdy1SMWhOMmhZUG8xSkxiZ2xWdzJ6NHk4cjQtTGpDd0xRWUtHTmdEeW9sT2tfaWpQQmRlX3VrWkJEWEthTUUwVWwyejFIQVBrOEt0ZzNXOWpGWkFadVFQTjVoSGpoUjVhcE9tQldfRGVfdkRKRXNOMmN4anNRaHNtTXJFMmZncTdTckd4bEpRNkd5SkJpVlpYUTRYZ3RYX1Y3bFFYYXh4ZktrcFVFYVlRdFRhOUZiNHVjXy1RelJqQ2RzUU1kWFAtNlRwUlZiS2VadXJiemhVRWNQM1ZmOUF4ZnY2eEFOZXp3RTlWSW9EQjZPR3MzTTFfNW5fV1Blc3YxcENDYmV1SExaQVFFOFhlNGFFRHJZUmZSUnNqYlBKUTlEc3g4Zw?oc=5)
 
 ---
 
