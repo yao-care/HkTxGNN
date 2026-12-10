@@ -3,9 +3,9 @@ layout: default
 title: "丙型肝炎 (hepatitis c virus infection) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "丙型肝炎 (hepatitis c virus infection) 的相關健康新聞報導。1 則新聞、3 個相關藥物。"
+description: "丙型肝炎 (hepatitis c virus infection) 的相關健康新聞報導。2 則新聞、3 個相關藥物。"
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # 丙型肝炎 (hepatitis c virus infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="丙型肝炎 (hepatitis c virus infection) 有什麼相關新聞？">
-<strong>丙型肝炎 (hepatitis c virus infection)</strong> 目前有 <strong>1 則</strong>相關新聞報導，3 個相關藥物。
+<strong>丙型肝炎 (hepatitis c virus infection)</strong> 目前有 <strong>2 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [諾貝爾獎｜與港結下半世紀深厚情緣 諾獎得主霍頓加盟浸大 研全球首支丙型肝炎疫苗](https://news.google.com/rss/articles/CBMijwRBVV95cUxPeGJiaHg5VXZfZHdzdzU3SmFObDJyU0YzOVFyY1pKeGtQOWNPX2IxSHlqUkZEdzhxX1VOaEtaa1NVVXRJSnZ4NUVBM19jdEw0aVNnVE1RRXJFZm8zaUhfaHU1cUMtZ3h4b2lPeThkU1Q4SEk5eEJsOGJuQ0VraHB2NE9YN1NiVFI5UGk4RS14NGNNdzBya0JLY1JMMkRtRTIwM3RhZW1ZNnBwVDZVeUgxN0QtUW9hSHNxVnNJdkZrejVQc3UwRTdCQ0JsQkhHcGY2UmsxRUhPUmRrZ0YwcjVDZm1TYU5ua1R2Vmc4enVNclM0ZlJuZEVndEk5eC1OcXhHTEU2NDBRVkxJbTd4c1lqV09lWnpDRVo4WEhPVXo4c1p6aFFmQ250T0V6SlIzX0RERllJXy1YSDFwLVRRLVlkdGNqOGJoRVJTbkFpVWJDMHRqODYwVThFdkV5X1RxUUxzQ0EzV0VjSWhWX3JaN3FhTENUYkhMY0JIUmkyUFllclZrd0RnUDBSUnJvOVdXR3Z2S191dEdwNFlPTHdNRExSdWk1VnZXNGdhWU9QU3JhdVM2VngxQWNEa3hBR0xFUGctbmtNcmZZTTBMZVNweld5N1gzS3ZXYnBVdGtmZUZMTzlLZ1ZXZ2pZNWM4MGUwWlA1NERpajZ4YkQ1ZVpDWFFwZFZ6eHdrRVlBdDh4MTE1aw?oc=5)
+
+2026-12-10
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMijwRBVV95cUxPeGJiaHg5VXZfZHdzdzU3SmFObDJyU0YzOVFyY1pKeGtQOWNPX2IxSHlqUkZEdzhxX1VOaEtaa1NVVXRJSnZ4NUVBM19jdEw0aVNnVE1RRXJFZm8zaUhfaHU1cUMtZ3h4b2lPeThkU1Q4SEk5eEJsOGJuQ0VraHB2NE9YN1NiVFI5UGk4RS14NGNNdzBya0JLY1JMMkRtRTIwM3RhZW1ZNnBwVDZVeUgxN0QtUW9hSHNxVnNJdkZrejVQc3UwRTdCQ0JsQkhHcGY2UmsxRUhPUmRrZ0YwcjVDZm1TYU5ua1R2Vmc4enVNclM0ZlJuZEVndEk5eC1OcXhHTEU2NDBRVkxJbTd4c1lqV09lWnpDRVo4WEhPVXo4c1p6aFFmQ250T0V6SlIzX0RERllJXy1YSDFwLVRRLVlkdGNqOGJoRVJTbkFpVWJDMHRqODYwVThFdkV5X1RxUUxzQ0EzV0VjSWhWX3JaN3FhTENUYkhMY0JIUmkyUFllclZrd0RnUDBSUnJvOVdXR3Z2S191dEdwNFlPTHdNRExSdWk1VnZXNGdhWU9QU3JhdVM2VngxQWNEa3hBR0xFUGctbmtNcmZZTTBMZVNweld5N1gzS3ZXYnBVdGtmZUZMTzlLZ1ZXZ2pZNWM4MGUwWlA1NERpajZ4YkQ1ZVpDWFFwZFZ6eHdrRVlBdDh4MTE1aw?oc=5)
+
+---
 
 ### [諾貝爾獎得主在浸大啟動丙型肝炎疫苗研發 - Hong Kong Baptist University](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeGtFdlNzbWU4eDREQjFTMENrN25tcVpMZm5IbDY5aTFsenNnbkVnbTJFbzRHR1hIUzZTVnR3aGZkTmxWVXFhQkxSMUxhRERkTGo1Y0xvT2p0RlkxRzhYdXNzdXVQVFVadkdwX0g3b05yNGxvT0o2YjREa3dSLXVBNmNzUFRkc1JCZTlUYVZLd2w0TUZvM3ItdnJvMjhvV1gzZy03OHV3T29tWEg0VTYxcnk3aktHd0dxNEFrdHd2WGNYUkZCZHQ5QUREQ1p6XzNLeXB1MERZemd6YXRyZ3otbA?oc=5)
 

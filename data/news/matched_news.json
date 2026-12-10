@@ -1,36 +1,198 @@
 {
-  "last_updated": "2026-12-10T03:27:36.367115+00:00",
-  "total_count": 404,
-  "matched_count": 343,
+  "last_updated": "2026-12-10T23:17:58.429888+00:00",
+  "total_count": 427,
+  "matched_count": 355,
   "news": [
     {
-      "id": "64802abb8f99",
-      "title": "三陰性乳癌術前化療奏效 患者復發風險驟降逾八成 - LIFE 生活網",
-      "published": "2026-12-10T02:30:17+00:00",
-      "summary": "三陰性乳癌術前化療奏效 患者復發風險驟降逾八成&nbsp;&nbsp;LIFE 生活網",
+      "id": "e95c998ccbdd",
+      "title": "全面改革醫委會守護市民健康- 評論",
+      "published": "2026-12-10T20:39:01+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOWW9Dd2NGVGJ0UGE2RHctT2JCaUlnNkFWM0Q1MWhGNV9DR3JYWUN3dkVwTEVUMzUzc3Y0eThqLUFjc09qV05UV1Fxb2hxNmtYRE9jYm11TGI0WFNDRUR0YmxYZk1lU0Nyb0drVXpJZ1NsMmpKeFg2Y0NDVnZtS0RSelJrZ3FJVVdvZlIycVh1eVExaTk0VU9qVUlEVEFRLVc0MzRxSkJ4Xy1WRjhrcTNWWU1KQm9Xc0VuMTBuM1U3MExxZTFOYzFlNlpRTm9XZVlNMVhMc2p2UUdyUW9GWFFtbEowblJCeGczTXdFel9HRzcxeGI3YVlMandfU0ItT1VnSFY0ejZEWW5qaWd4UkRnTnJ2U2ZMWGRNMllaNl83MlRKRU93eV9YMUNhb21rWjJnMVM1ZklSckVYS2UweTVMd3MzcWxyRzJjYUlsWXI2OUw?oc=5"
+          "name": "香港文匯報",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pcEh0Q04wbV8xXzd3czFMY3BqTFp3NFJjTF9ZclUwejlmQkJXWFI1WVdjdi0xa21lVUI3YWMtQ1l4RmIyTzZqeWJSQjNVLTRwejVpTllVOG1qWnItSnREbkxvcmFObFNWclNCb1pJXzBwOFBpZnVv?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "454663851165",
+      "title": "「健康快車」29年資助26萬內地患者重見光明",
+      "published": "2026-12-10T20:29:55+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港文匯報",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDYldUUi03Zm1XS0F2LVNrdGhfdnVnMlNBb0xXNlRpa1RWQlJLR0RrX0R3R25ySlhFbTVyOXF4TVRTaERfMkxheDVXeHlvX25yTGpTOTFrbllMMm1McV85RDI3RkdEcmVLeTItR1lvelVIZnQ5blQw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ca4bda527562",
+      "title": "回饋香港免費為基層做白內障手術- 香港",
+      "published": "2026-12-10T20:29:47+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港文匯報",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nOU9KREVnSzFrWDBpak5fOUk5ZDRaRTk0NFJBWmREZE5YNmlvLW5hMi01OHpTZnhkazZFSHFBQWxQSU1HQjVMTGtyNkpvOTlPczcway1MNGNuRzJqdEhwNGZtOVdwcC1ZNzgxSUhyWWFNRDM5djVF?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "eb23ec2b3f5a",
+      "title": "別把異常出血當成亂經！醫師解析子宮內膜癌的警訊、篩檢與預防",
+      "published": "2026-12-10T20:07:21+00:00",
+      "summary": "別把異常出血當成亂經！醫師解析子宮內膜癌的警訊、篩檢與預防&nbsp;&nbsp;蕃新聞",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hcnhxZ1M1TURTaldhZTNzM0hDTWlxWlN5aUZlNmxHQU14VURDZ0xDZGxZc2NmclF1ZTFWMjRFQkFVRXlzV2trcnVUVzdiajdlQlE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ea7e053b8b36",
+      "title": "衞署夥中大醫學院推動醫療器械規管高質素發展",
+      "published": "2026-12-10T19:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "星島頭條",
+          "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWHVXLTd4LUZ6d3Y4TGhlOUNIRE5JWk9nNnBmZ205VVZOOVpyaGJ0ZWlvaEhUTEktbTVNc0JobWcxWG9QWG5OUFE3Q3JOU1ZSLUJEMnY2WEVCY2QtMVRZMnduVEFENlFfNEpCamo0aHBZYVJJSG5SaUItZmZwaEk3b0NEZHdlRm5vSkQ5N3NhRTd1b2x0MTJoaHRYR2hrZzVnX05IZ21EVGl0VlRiaEFPcU8xS3Y3NkVkbU1Ocnl3b2R4dGh2WEY0R0xJWVZBckdqQ29VdDhnRHQzQjVzbnhCS1ZsV0E1VFFwZUZrR2JTemZ2U3U3OHpWc21DZVNLdUROQ08xcTZoaVkyM1VVTl9lb2laa0tCc0RKRy1PaUZ1MGpianNGM3VIRDZrbnBCM000aW8zQzhTWGNCZm9kR3pIRXlrdUVSSmpPV2g2QTdGNnZJX2ZSN09uSmRtZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2dc918b4d138",
+      "title": "討論牆 | 慢性鼻炎藥物難控制！「低溫射頻鼻甲消融術」併「後鼻神經燒灼」解除大患 - LINE TODAY",
+      "published": "2026-12-10T15:30:12+00:00",
+      "summary": "討論牆 | 慢性鼻炎藥物難控制！「低溫射頻鼻甲消融術」併「後鼻神經燒灼」解除大患&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LN0hHQlMzVU1Dc1lOQ0daQmJwMHZ4RGE1S3FsSklpMTYyNGNuR213a3daQTJiSTRPM2plZUZldmNFdUtNa0ctMndLVkN3a2VldW8tYVlzR2wyVndKV3dqY0hsbko?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "estrogen-receptor negative breast cancer",
-          "keyword": "三陰性乳癌"
+          "name": "rhinitis",
+          "keyword": "鼻炎"
         }
       ]
     },
     {
-      "id": "35d30a0c59f7",
-      "title": "HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療",
-      "published": "2026-12-10T02:16:01+00:00",
-      "summary": "HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療&nbsp;&nbsp;蕃新聞",
+      "id": "76d39154cbc5",
+      "title": "美國Aligos Therapeutics裁員60%，押注兩款B型肝炎候選藥物 - BigGo 財經",
+      "published": "2026-12-10T14:36:00+00:00",
+      "summary": "美國Aligos Therapeutics裁員60%，押注兩款B型肝炎候選藥物&nbsp;&nbsp;BigGo 財經",
       "sources": [
         {
-          "name": "蕃新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUVkwZm1MRV9GVm5kWXhhS2tSLV9tMTROOV85bjFFZGhxVHhXRy1XTEZHRm1tRmQ1bWpHeFlnOGxtbW1OWm9TS3dKU25faFp4dEE?oc=5"
+          "name": "BigGo 財經",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WVUVBdVNDZWl1RWZrc0FLaVdkbXUzNFlWME9ZYmYxc1dnR3NCWHNmY2RfdU02Q091aUdHang0QW5OOGZ4V2hTd3NkakIwNkh1MU0tbHEyVE84alQ4cEZaVUI0SXZQam9vdGFicGFxQllueEVQc1NjX2hB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4753307b0596",
+      "title": "衞生署搜查一美容院涉供應未經註冊藥物針劑療程包括懷疑人胎精華",
+      "published": "2026-12-10T13:15:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港電台新聞網",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40bjZoSGJLeXNyUzNSVVlEcHdxam9DN0RwM0RGYVBQMzBSMlZRQU1YRGJpVldNQVVYY1A1a0J0TkVGcTZEOHFhcVMzYVZzNHltRmdDNy1PSXBuWDdycTBwZ2lFVWJWYTJsS203WldoOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c0c50172aaed",
+      "title": "涉提供未經註冊藥物針劑療程 衞生署搜尖沙咀美容院檢大批藥劑製品",
+      "published": "2026-12-10T13:00:06+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港文匯報",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TZW5Sd0FhRUlkMzJHMkNNWFdmV3BxdFE0aWpKSHBZMk9ERkVTUmVvZkllYXNkWURJZGdfbGszRkl5VVJxVjl5Mk51R2k5M01UN29QR2kwMDFfOVhPQTVwXzMzUEh0OFgyLTFZcDhEUTM5WWNKTVIw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "66a0b7559ac2",
+      "title": "印度爆發尼帕病毒 衞生署：傳入香港風險低、已加強來自印度旅客健康篩查",
+      "published": "2026-12-10T12:35:28+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "星島頭條",
+          "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNY0VRbF9FeHVYU1BqQXd1Q0pLd3dwd2Z3WUhnUU85SW9DZGcwYy00Nk5uT3FFWGJvMWdJOGctVUd2VEJpeVZMNTlzNGtVOW5pMUtZMUEwVmVwekFuQWpMaFdLM0N0ZXQ0Uk15VlBWcnlzZW5HdHMyYnM3dVNkUmV1ekFNTlpVS2w5WC1vaGc3QXFxYkFSUnVWNng5cUlXZGJtQVc1cXdXVWlrUkhqb3M0Q3JGM1pDNVBDZ1RUUmh3LWdLTE93eV9ORWItemwwdjZWaFpFSDFhaC1CRzhHWFAxMXlOa05Lektfd2hzcmpyYms5SFk2TmZjb04zVDk1ck44eXVta01BSWR1a3VOMkVoSGUtekctbU1ZWXJSZUtlTzBBb1duMmo4RHM5R3Y3WVBFTFg4TlRvS2Qzd0E4N2dCVF9VS3I5aS1DblFDUFdDNlgtcVRyaHZrZTBDLUVtdjUzaS1NTmk5cHdfOWhILVlCcXc4LUpTNHh4S2s1LUlYdndKU0lnbVF1RVZQYWFSRzVSX3ByNms2SEhXUi1jcGFHSWtFTFBnanVHXzg0a3VqMEpCNkxlSjlOMlMxY1dKNzJkWXZmZG92NXF2cEE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "be865d01252c",
+      "title": "衞生署與中大醫學院簽署合作備忘錄 加強促進醫療器械發展協作",
+      "published": "2026-12-10T09:48:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港電台新聞網",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54c2RlakdKZGVFekVBRnFSTzZpT1pQc0huUVY3M3h6ZWN2elU5X2E4QTkzWTF0Uk1JTmRtMG9wTVZvdUxROXY2Z0g0R2I2YjhQSVI3aHhlcHlUUGczaTBPbkJERFNLYUVMSkN1VFVObw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9ed147f5d1cc",
+      "title": "健康網》流鼻水不一定是感冒！ 醫揭2關鍵恐是鼻過敏",
+      "published": "2026-12-10T09:13:00+00:00",
+      "summary": "健康網》流鼻水不一定是感冒！ 醫揭2關鍵恐是鼻過敏&nbsp;&nbsp;自由健康網",
+      "sources": [
+        {
+          "name": "自由健康網",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55NF9GZkpqVF9STVhwaEhlV2ZYRHFqeDE2TXZYeWx0ZlJfTkpkbEQ4X2g2N2dTS2pjb1lCY2hkZGhZeVNIZktqeGVpNHNUZUdidzNJcUNldUdhU3l2MHJuVVUxWUo?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒"
+        }
+      ]
+    },
+    {
+      "id": "fc04d1a39ff3",
+      "title": "衞生署與中大醫學院簽署合作備忘錄 合力推動本港醫療器械規管的高質素發展（附圖）",
+      "published": "2026-12-10T09:09:11+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港政府資訊中心",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0WkUtaHdtYk5JRm1TeW9pZldnSllGRmxBTUhFT2M4aTlKLXVQeEJ3UDdFVmpXeEN0cnV5WGNWTjRnY3JZTWZpdGhDTTRXQjBwWmVkTmJVYkF2X3prSDA0c3JEYjVQbEktS2VSRTRpNHd6Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d1d9eb2c1c2c",
+      "title": "HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療",
+      "published": "2026-12-10T08:58:41+00:00",
+      "summary": "HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療&nbsp;&nbsp;四季線上4gTV",
+      "sources": [
+        {
+          "name": "四季線上4gTV",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5"
         }
       ],
       "matched_keywords": [
@@ -47,27 +209,161 @@
       ]
     },
     {
-      "id": "da5133c9c54d",
-      "title": "激戰吐「帶痰口水」抹私處！她發炎還發燒慘被男友丟包",
-      "published": "2026-12-10T01:40:00+00:00",
-      "summary": "激戰吐「帶痰口水」抹私處！她發炎還發燒慘被男友丟包&nbsp;&nbsp;東森新聞",
+      "id": "e167c7f7e129",
+      "title": "美癌症五年存活率達七成創新高 標靶與疫苗迎醫療轉折點 - LIFE 生活網",
+      "published": "2026-12-10T06:38:35+00:00",
+      "summary": "美癌症五年存活率達七成創新高 標靶與疫苗迎醫療轉折點&nbsp;&nbsp;LIFE 生活網",
       "sources": [
         {
-          "name": "東森新聞",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUdW1ISVVyZHNlcURjOHhCZHBNdG9QS1ZfanhEZUhvdjdxazRsOW5rWDIzbVVGQlNjQzJOc3QwV25iZVJYRW9PY2JubTIyQXpqR21kVg?oc=5"
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPZDBJcUJZc2tid1BZdGJ6WGtSd1c1VVhJY1Y0UTRxc1QtclM3Tmh5cXpPOEQ3YllqbHhJMXJZZXRneXVFczZXYUpXTklydWZYTHpBRHg0aHlfdXJmdG1xSXVmZDVVZ29zcDI4cUFtUU9nVzFVNG1sdnRHRGgzZWRPdXpwZTlEaG5zay1kT251YkladmJ3MGhPMnY0QnJ6NzVfSFY4dWxEbTNwa001c3MzOVhveE5XSmZiN0s2RFNiRmcyQVIyVjhCdmZQa21DeG1WZUFYSTRGcmpIOWRMZGxMUDdURWNqVUJkbFRTUDY2bEpMZFpVQ3gxazdKaGE2U1FBRVdQYXpDV3JzTlNNZVJESTZNSWVGbTc0UVBzclFYZzQxX3FyQWdxN21ucEpqQmsxaW9ickFNckdKQktTYmpXdjU3ck8wWUNJdEQ0N294WnRWVXFOY2E1U25jbVNzYWFYRWtlajdacm9kUENYYUQ0TThpSUE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症"
+        }
+      ]
+    },
+    {
+      "id": "699ffdbaa12b",
+      "title": "香港中醫院上路1年門診逾14萬人次將推24小時住院服務| 大陸傳真| 兩岸",
+      "published": "2026-12-10T06:09:37+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "UDN",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qVEprRnY5RVR6Ql9SeDFmei1zNExRRGV5UmVoQTRRc0tnVHB4VVRWaVFLdnpjVWxRSzRMWUNTamVPQlNhb2tGTUh1bjMyWWRa?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "3ff758b0dc13",
-      "title": "醫療通脹索償頻率增 同類手術理賠額差五成 友邦推「全方位醫療夥伴」 梁莉斯：兼顧質素與可負擔性",
-      "published": "2026-12-10T01:06:34+00:00",
+      "id": "c47971277c0c",
+      "title": "吳傑莊｜落實改革醫委會推動基層醫療高質量發展- 個人號",
+      "published": "2026-12-10T05:42:53+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxQYWNIbmFfaTJIbmN3cE5uOTdUSlhlTlZocXJQcVZ6YnJjYU43YmZVUkVGU1VfM1dTeURUbDlwYThMa051Y3UxZUhrNkpMUUkxR0I2UmJhUHJMTVY5UlFpdEhpZWJvcUphM1ZFemlTTTdLWEtxdVdLb3V4LUlqeS1DN01ibHJEelBZY1FJTmp4V2VXNENxb2h5NWZVNEprZkZBVFRObGdDOWpKZmxELVR0NFpEU0t6Y3JFb1p4NllLSktQYXlnU3FuTkNhLU5qZWdSZ2Y1UktQNFY0ODFiZ3Y1MUJjbmtXQlRYeU5kaGgyVzVFckZQSko5Rk9QY0FJZFhiV0xERWtqMmlXT1pMdGZpQ3lpVW93SXdidUdxZnplcWdfN2xITHVnVmxaQjVjUXZQeG1UQkMyMEVxOW1BbUVwX0ZDbWJzeWhHQUpiM2hVbHctS0UxWHBfaGlBaWR1cWRMUEZiZ09QczY3dHF0bDlMbHVDQjFnSXk5ZHJJb2RhTUk4WFFiSG1EanM4VDYzNzFXbF9hR3BEZmg1MDhTZ3lfUDhOeDNmZU5ldTBDUXJIQUtQVnZHbWlBVlIxSDU2TU8xWEROWTNCZUxLRmF6YmswRjR4c25iWTdkRXZMUExrZVI3blNNcTBsWS1Ecjdhc3BuRjZwN1FoNDZqenl5R3Y5X3BQR01Bdi00MmhxbWhCSFBnclgyRnZxVHhPb3BUcnQ0YnRGaUtER2JURW9tVVdfbTI1RTZ5N2hHNXF1ZjhUQWNnd0k0MGppdU8xbGptSGo3S2s4NlJDWERxcHROcUVMZ3NSbFNaUmNSVUJIQzlidkXSAYoBQVVfeXFMTVhZSjJQSXdDUVR0ZkJYUGQydDhqb3JvSzZxX2NYTldEMktWRGJUNDNxbllIN2RGZmVaLUFoUE9XaWdyVkVuck1QWUZkekhaT0hFenM2NTdYc1ZtUEFMQjFndDVkSkFORzNQazBZUzVGcnVYMkJ6Uk9TU2VTdlQteWJmdjZOS3FXRjZB?oc=5"
+          "name": "大公文匯網",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wU2NtZjdKczB3a25DT2V6cm5KajFud3JwTzhVVnVxUnEza3Exdjk1cld3UlJiZTN3WGdKOHVGTlNZSXptVE5aSk10OGQ5ZG5RSHZ0Q0xLYzVyb1VXbkE3VVNNTHRjMEdram02WndRbHM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0b5a627d4ca0",
+      "title": "中醫醫院周五起推24小時住院服務！首批32張病床4類病人適用 同步推出長者門診半價優惠 - UHK 港生活",
+      "published": "2026-12-10T05:15:33+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "UHK 港生活",
+          "link": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxNMlBobWtXcDZRTXppX2Y0a0dkMEVIa0lXRlhJRHZpNktFMm9TcFV6Q3J0ZFNPdTlDX1lYY2VfWE9nRk82cWpMZ0xYMnZCeTFxSmV2MW0xc1ZKMzBvbGtYenluMVVya0xBdFJUM3dZYWpXWUNsUXVrS1RVTXJLQnM1SHAwQ2NJMHR6clRVZVhCRjVwMFJVVW84cXBqckRzeXBhZERKSU1HTlFDTE9fbllzb1hVR1pfc1NiNUVmVjNlck82Q2hDRVMyUDBKNm1SNGNiNzlobFlWXzRJNXlFZ2xTNzJya3lfRHN1X3Y0dWFfbHg5cWpCVGNJRVNMNGRqQ01LMkNlX080V09iNjBuZDlhdEdSWEUyOW9wOExqMlNpSkJkM2syNk95TGVqWTYxNFZ4dUFNY0ZyakZLREg0dDMzb2xMYVpzbzZWNVRUN28wLXRpVzZqbjM5bkkySVkydERHQ2ZjM1JuUmV1d3U4S0FRVHNReUxvSkZodUlCMVhaZlludXREdmZuWHQwX1BXYXJWcElxQmZFVTZLMW1qMW9DX3h3VUhEbVJRU19TX2JaOVlyQzYxVDNTUWEzRlp1aE9aUERtTjBCcHNxVWRMSHJlUC04T21mMVkxd25jR1NiVjhMLXNZRndXTkNvdl9FSi1lQlc5UFBWNnRXLVhGdTFvRWFVRWR1Z0NFa1dvM3haN09xd0h1RTRfSlMxTVVSZDdINTR3a3lLMGxhdjg1aHF2NWJkdFRmZzhwVkZjQ1dZYkRtLXZ6VEl3MUQ1dzc3TzJDRFNIWVFZR2FkT09JYnRwN1JEXzEydw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a5483a2b998a",
+      "title": "轉移性乳癌現「卓越反應者」 研究揭兩大基因突變關鍵 - LIFE 生活網",
+      "published": "2026-12-10T03:46:22+00:00",
+      "summary": "轉移性乳癌現「卓越反應者」 研究揭兩大基因突變關鍵&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQS2tWZ1RoT0lsbWR6UWFKekFrT2pDUjAtZ0RCXzZZYUxPcm1yQU1Fbjh6UmpRd2dVRUNRNHY2c3dBSGZ5Y3V1NV9vVHdwdjE2X2ZnbzZyaWduQzNPS1Q5azNFT2dtRUtBMzJxSFZ0RVZlOFFIX1M3dVkyOUYzbUI4X1dsajdNOGlCVkc4a1hyVzEtQU05RmNneGRkbDR1RHpYN3NtQy1zVTQ2dHY4VU85d2hPTWdvUTlsQk9tZ2NPTko4NmJCR204bUxPaDJWMVRGS2J3d05DWm5tMnpWN2dFTGhXR0dIQS1hNlBIR19Ob0QxWS1kbEdBQTlMNTdvbUxES0tqYWhOYkxoRFJVenBSZ29hYzBCOTNVNTFmdzBKdDlQMGtycVRnd2cxUExId1Y4Vk12V3laa09BX2R2QTZTSzdzRS1QZkpXZTVuRldaMzF0dw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌"
+        }
+      ]
+    },
+    {
+      "id": "9e1bc1dc86c9",
+      "title": "三陰性乳癌術前化療奏效 患者復發風險驟降逾八成",
+      "published": "2026-12-10T02:30:17+00:00",
+      "summary": "三陰性乳癌術前化療奏效 患者復發風險驟降逾八成&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQmlSbGZIb2pBbVBXdVdtSEFQN1FQbURwNVAzT3MybGJLV0xmc25ZTHBrWDYtUGpzZGlQOTEyUWZodVJKYkdQcXJ2dHE4Sk52R2hnOEdhVXltTWRJNm9CY2VVb1dQRmdoNVFsZFFhNTJvUDB2VHh3bEl2REVrb1RmU0J4bHZmVDVxUlV1TVUzaGh2aXlyd3NxNU82SVZnUXphVXJweVlJV2F5UmdvQXdwb2g1UTV2Rm5LcFJ4Ulc0SWt1WDl0aXNuRDNQU1UxZFdVRXM4X0FOMlNPa2lGSV9QcmdFUXZsQ1ZkQzJ3Mnk4QTh5aWd6cnBLZGZXOE5SSTJXVkJpNVBxRHBXYWVnb21ycGpncWd1OHhFYVRyclRpa3hXOHg3ZFFUZg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "estrogen-receptor negative breast cancer",
+          "keyword": "三陰性乳癌"
+        }
+      ]
+    },
+    {
+      "id": "0c31dad1e8d6",
+      "title": "癌症成因｜壓力大常發嬲會生癌？營養師拆解迷思 一文睇清8大癌症真正元兇 燒賣餃子是加工食品？ - myTV SUPER",
+      "published": "2026-12-10T02:15:00+00:00",
+      "summary": "癌症成因｜壓力大常發嬲會生癌？營養師拆解迷思 一文睇清8大癌症真正元兇 燒賣餃子是加工食品？&nbsp;&nbsp;myTV SUPER",
+      "sources": [
+        {
+          "name": "myTV SUPER",
+          "link": "https://news.google.com/rss/articles/CBMilgVBVV95cUxQa0l1WXl1VlJ4VUVGY2RnU3lSTl84a2hhSlhXd2tEY3psd2ZjRDdjNHFJaEFxWFlNNXRtb09IZmVRTE1YcWpHYjVEWlBOZ2dpa2FqOWRyNzBvbUNCVkJQOUZNUzA5ZDdVMmN3YktXWS1tZVI5NWhCUnZMWlNtV0pUYWFyNHItM1A0c0o4V2FjaWJiaEI1bXp6U0dNNktaRFJwNjdKNlYzMklMdGI0bXhNbUhkdmUyaEctTW9ScGJ4cUVYaFlZb1FHUGc5dmw2VVhJZ21sUXB4Zm04Tzg5MWZsOWxjTV9PU2p0Tzcwa242WVJHZm1DemJoN1B6Y2dCY2Q5dTcyb2VIXzFpbHl1VmVhOVBmRlBNNDl5WjVENDZWNEpYTUFKVHFNUFJJcnVZRWMwTktLcktaTWRWMG9odDFQeHc0MHpnU1lzSUYyLWp4T2QteGVqWGxOSVRBSF9KUFh3aVppNmY0ZV9aSlFiZGlkRVJRZkJmd19vbW5RMzhRYzZRQXZQRG9XSldRWEN5eGlfSmFiaXJxQ2xYbkhjTlJfa1FDMnJxQjV2NFd5cE9GT0FtTEIwU2VtSEdIREU0QkJtV3RWendNb213Z3JQcm82UzVGYkVuMjlfa1Flb1dQdV9nbjAxeE9rSWZfT0VMdlJWRk5PLVpZMG5PTG5NeGhFbmc1ZGZvbDRzRHhKZ3poOEdvaUlmU1VBWWtJOHN1U3pNTlFQNHcxczg2dkFUUTlRS2hzNTEzamstRGZ0SXJ5NWdoYTh4VFJ4dEVFSW9yNk5vSFBlYldtZVpoM1RmRHhVTWp3MkRYNEdMYkpxaXJ5Vm1xTkVCZmJLYVdVcm1xMXEtd2lwcWVCQkRDX1BRQUtSUGNVY0ZfQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症"
+        }
+      ]
+    },
+    {
+      "id": "95235cb65836",
+      "title": "激戰吐「帶痰口水」抹私處！她發炎還發燒慘被男友丟包 | EBC 東森新聞 - LINE TODAY",
+      "published": "2026-12-10T02:06:13+00:00",
+      "summary": "激戰吐「帶痰口水」抹私處！她發炎還發燒慘被男友丟包 | EBC 東森新聞&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaeDRROXRLM3BEVUxOTWpfYVIyTmk2c1Y4OEpTUGRSal9sNVhDOVRGWXRxcUN6WnJrVHltaWlvU2pNaTgtdDhTRU1wNm5QZHVEZUdvNjZn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "125cf2cdbcc7",
+      "title": "諾貝爾獎｜與港結下半世紀深厚情緣 諾獎得主霍頓加盟浸大 研全球首支丙型肝炎疫苗",
+      "published": "2026-12-10T01:17:42+00:00",
+      "summary": "諾貝爾獎｜與港結下半世紀深厚情緣 諾獎得主霍頓加盟浸大 研全球首支丙型肝炎疫苗&nbsp;&nbsp;星島頭條",
+      "sources": [
+        {
+          "name": "星島頭條",
+          "link": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPeGJiaHg5VXZfZHdzdzU3SmFObDJyU0YzOVFyY1pKeGtQOWNPX2IxSHlqUkZEdzhxX1VOaEtaa1NVVXRJSnZ4NUVBM19jdEw0aVNnVE1RRXJFZm8zaUhfaHU1cUMtZ3h4b2lPeThkU1Q4SEk5eEJsOGJuQ0VraHB2NE9YN1NiVFI5UGk4RS14NGNNdzBya0JLY1JMMkRtRTIwM3RhZW1ZNnBwVDZVeUgxN0QtUW9hSHNxVnNJdkZrejVQc3UwRTdCQ0JsQkhHcGY2UmsxRUhPUmRrZ0YwcjVDZm1TYU5ua1R2Vmc4enVNclM0ZlJuZEVndEk5eC1OcXhHTEU2NDBRVkxJbTd4c1lqV09lWnpDRVo4WEhPVXo4c1p6aFFmQ250T0V6SlIzX0RERllJXy1YSDFwLVRRLVlkdGNqOGJoRVJTbkFpVWJDMHRqODYwVThFdkV5X1RxUUxzQ0EzV0VjSWhWX3JaN3FhTENUYkhMY0JIUmkyUFllclZrd0RnUDBSUnJvOVdXR3Z2S191dEdwNFlPTHdNRExSdWk1VnZXNGdhWU9QU3JhdVM2VngxQWNEa3hBR0xFUGctbmtNcmZZTTBMZVNweld5N1gzS3ZXYnBVdGtmZUZMTzlLZ1ZXZ2pZNWM4MGUwWlA1NERpajZ4YkQ1ZVpDWFFwZFZ6eHdrRVlBdDh4MTE1aw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "丙型肝炎"
+        }
+      ]
+    },
+    {
+      "id": "40aa0a4d67c6",
+      "title": "Results from the Phase III OptiTROP-Breast03 Study of Sacituzumab Tirumotecan (sac-TMT) in First-line TNBC Presented at the 2026 SABCS – Company Announcement - FT.com|英國・Financial Times怎麼報導台灣 - The Taiwan Times",
+      "published": "2026-12-10T01:00:00+00:00",
+      "summary": "Results from the Phase III OptiTROP-Breast03 Study of Sacituzumab Tirumotecan (sac-TMT) in First-line TNBC Presented at the 2026 SABCS – Company Announcement - FT.com|英國・Financial Times怎麼報導台灣&nbsp;&nbsp;The Taiwan Times",
+      "sources": [
+        {
+          "name": "The Taiwan Times",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOanJJVTZ1RG83UExFd1EybHhjUjRzRzNRcEYyZmhrcnBlWGtObk1IamptWTNQdlBiNm1say04b0RvNG5FRnRGNnBvQWpWdUcybUE1UW9Xd05MTnZmaTAtV2xEVzlNSWpBYVBxR09hSE9BTGJSZjRDR21WczA1bmcyOV84QXVKNkhYM1NSSGYtSHEyckxJeFRrWUpzU1FEeWd2bFdGcURMV1BCNVBLR3d5N1hMWQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -129,27 +425,40 @@
       "matched_keywords": []
     },
     {
-      "id": "9cb1521df5f2",
-      "title": "中醫醫院開院近一年 明起推24小時住院服務",
-      "published": "2026-12-09T20:30:13+00:00",
-      "summary": "",
+      "id": "f7097a1f6598",
+      "title": "諾貝爾獎得主加盟浸大 研發全球首款丙肝疫苗",
+      "published": "2026-12-09T22:00:00+00:00",
+      "summary": "諾貝爾獎得主加盟浸大 研發全球首款丙肝疫苗&nbsp;&nbsp;metrohk.com.hk",
       "sources": [
         {
-          "name": "香港文匯報",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oV3ZULXVsVmRwWDR2RXFLbjQzWHZleDZ3MHQ3Z3FuZmlmMWpxVTUxQ2ZhWmp6OVhCd2RobFJKNWpDc2w5Q0JUTVoyN21EQkdGQmdPMk5OTm5wNWZ3S084UE1CX1N1UmtGa3Y5a1QycmRGa3FFazdN?oc=5"
+          "name": "metrohk.com.hk",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOYzd3c0hkcjBWYVBUWTZfQVUzVEZKYTVYak1vM0JlNkJSYmNtRkw3bEFYYU80WUtZOGRxU3U5N013d3FDS29OZ25kN1pxdXhKT2VDd25Oa282Y081blRUd09RckQ2YkEyTWR6bWxMcll4QTROak5TeHVuWE40YTRpZnF5eW1jRWVYRTZFVnRyeWlrNzdMNjA5U0psU3lzVzBvUm5RbFk3WFpUYXl4ZjJiNThJQnJuWmh1YXJxYkN0cDVrdmZvN2N0V1V0b2pWa1hzWUNjVzdBOTY1d2xLc0Flc24wYUNEck5FeTFQZklLdGxEMXl3SVFjR0ZnYV9OS2w2UlNvak1tQUZTQ3pBTFhaLWpYRXU3dTFIV2UwLTd4RnFNTmdfODZIMDdwNkZ6WmVpTGxyV0lOSDN6eC1xVHBvUnhLdVdVZFFacXdOS2J3aw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "200f38bd6756",
-      "title": "陳茂波抵重慶訪醫療科技企業 鼓勵善用香港平台拓展國際市場",
-      "published": "2026-12-09T15:50:02+00:00",
+      "id": "ef1a152d6c6f",
+      "title": "桃園 仲平市場熄燈 投藥防鼠患",
+      "published": "2026-12-09T20:10:00+00:00",
+      "summary": "桃園 仲平市場熄燈 投藥防鼠患&nbsp;&nbsp;中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xRFBoaFJVSVFpd05YMmk3bXYwLVJvX1VlV2M5Q3Mtc29SRkZGcndSSDRWSXEzZnpiMDlWcWFubmYtak45TEFwSVpIR0xTUVhZc2tmQmpQN3NaSHZIY2tpczR0MlR0eUYyUDdr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ee2168ccdab1",
+      "title": "JD Health International Stock Slides 2.6% in Hong Kong",
+      "published": "2026-12-09T17:56:47+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "巴士的報",
-          "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQcG55a2R4dkZQV2VNTTZReWphWVptUWZaTUMtWkNrcFNZanlibEcyczFmS2FKVHRrckpCQVNnOGN1b1Zod3ZhMXhsQzFEbndKSGJzTWtXNXU4c0FXZ1ZPaWJseHV0cjJ5UG9OS19HM2gyVDFEOC1ycEFFSDBOSks1LUI3RlEyVDdhY0tFRmZoLTFyRG5Bbjh5R1ZlaWRZV0ZFNlM4MnJDZzFqekRyRmV0SldmRkhrMjR1RTRldnF0VVo5NW1kVktmb3MtMURobXRVVzJOa09YcGZYalFKbGh4ZnExYW1vcUs3RFpHMU16c2lQcmZjeVlReWtIaUxGQTk3VWczVlYzcTdsWlZiOGZVYkxLQUI2NkF4UTJ0ZjlEczd4MFBkU2ZoNEZEWDRuS0JxZVl1VTVReTNvSGxOdjU0SWdXT2RESENLNWc5c2Y5cllLZDNVQkR6TkVVR2UzZklRcHE0eXVxajZyLVpBUTg4?oc=5"
+          "name": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWE5HWWpvai1sODlka1paclJUZ1o0MEhmMFVMc1owUDZVM3lNY0RDRHd3WVFhRlh6Vk1QS0VkeXpjUG1CZmZGcmlJdGpuX29DVDFkQXhnM2VTLTVFTTgxQXpFYXRycTBaUGxneXNoajl4Q1dQOXJoZDdqSWE0R1NuTlZDZmthRWJWRVhTeUU2SmhsWlFLX1FBQXlCeGdScHY5eTRIaA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -200,40 +509,14 @@
       "matched_keywords": []
     },
     {
-      "id": "86facb7daf41",
-      "title": "中醫醫院周五起推24小時住院 首階段設93張病床",
-      "published": "2026-12-09T12:05:39+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "on.cc東網",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb1VVZVVJWjNLSzNvZC1aVGxvSE5OLTNBbU9ONlg2c21hdDRIMlNfRThlNzdoVmR2bVZUMUViN2ZQM0NrWmZxaGQ5WmhRV2hsUUY4U2d5QUhLaDB6QjFULVdYemZFcklCMWg5cF9RZmZGNHlCUjhPQmFpekRhSERwbFBPaGIwblpGYmdN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d71900af314e",
-      "title": "中醫醫院周五起提供24小時住院服務",
-      "published": "2026-12-09T11:23:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港電台新聞網",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43SjBKWksxREYwRHpFTTdMYWhmbUhqSTRsU01kZDZDYzRBVC1MOURfQS0yUEplcFczNnFBd1BFQ1cwVVBQQlk1TGtScFJIc2hSSjhBWlJIb1pQTzR1QUk2NV9kUkdKczA3LVR4X0VnWQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2af9a5a1e7f1",
+      "id": "ee88bf5a4628",
       "title": "香港政府新聞網- 中醫醫院周五開展24小時住院服務",
       "published": "2026-12-09T11:21:23+00:00",
       "summary": "",
       "sources": [
         {
           "name": "香港政府新聞網",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ja0oybEpMakNuZmVZVWVvNEZmRjV3ejhJSXUxanozX3hmOGRnTExMcWRVQmphYUpyOW54RUp0czBXUmYzQ2JTcnVWeXpOVlVDTXEzM0gtOGtiby1jRW1XTnI0TlpSeWFWcm9RSmRlSkswbXlYcEwtNQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQy1zb1Nfa1ZXNkx3STBQUEF0Y2NTdDBMcmswNmw5SGVyQ3MzS1hBR1FkNVhCRG5SdWExTG54MDZ1ZUVPYlJPaEZzdnA4UjB5ZHRGSnh6S0RueG82QzhfcUZmVFhpekxoZFplbzhNRWtlblBNdmtaUlF3UmIzR2ttbHZOR3BEalBB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -310,19 +593,6 @@
       ]
     },
     {
-      "id": "c3af30464471",
-      "title": "中醫醫院周五起提供24小時住院服務 - Now 新聞",
-      "published": "2026-12-09T08:17:33+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Now 新聞",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyUGhmLWtrZUhReE56cl9PamJuLVVQZUJCRTFPd0RzS1NrTkY4LTAxakRXLVd6RU9MMk5vNExTS1BqQW9sdW03UzA0X0tCZWRRTm9Sdy15YnRlOXJBM1lTX2JR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "90ef492c47b7",
       "title": "屈臣氏｜夥HYROX爭取注重健康美容消費群 先攻香港及大馬",
       "published": "2026-12-09T07:54:18+00:00",
@@ -336,28 +606,9 @@
       "matched_keywords": []
     },
     {
-      "id": "1d1479f2302d",
-      "title": "小孩得流感全家接著倒！醫提醒：7大族群應重視肺鏈防護、選疫苗關鍵？",
-      "published": "2026-12-09T07:06:08+00:00",
-      "summary": "小孩得流感全家接著倒！醫提醒：7大族群應重視肺鏈防護、選疫苗關鍵？&nbsp;&nbsp;三立新聞",
-      "sources": [
-        {
-          "name": "三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ONDl2dFhpZEhjeVJFN0NTVkdIRmZqR3FGOE9YS0w2Q3BnMUUxclU1X1NHcmVFQ0M0VFk5b2hJejUwcDJsNVF2UjFGY2Y?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感"
-        }
-      ]
-    },
-    {
       "id": "908282b4bf5d",
       "title": "鼻竇炎、中耳炎多是「肺炎鏈球菌」惹禍 醫示警染「侵襲性血清型」恐奪命",
-      "published": "2026-12-09T06:21:31+00:00",
+      "published": "2026-12-09T06:35:37+00:00",
       "summary": "鼻竇炎、中耳炎多是「肺炎鏈球菌」惹禍 醫示警染「侵襲性血清型」恐奪命&nbsp;&nbsp;Yahoo新聞",
       "sources": [
         {
@@ -406,6 +657,43 @@
           "keyword": "感冒"
         }
       ]
+    },
+    {
+      "id": "7f4bb9bc7247",
+      "title": "全球抗癌資助新進展 乳癌獲逾90萬美元助攻、美軍肝癌成焦點 - LIFE 生活網",
+      "published": "2026-12-09T03:36:07+00:00",
+      "summary": "全球抗癌資助新進展 乳癌獲逾90萬美元助攻、美軍肝癌成焦點&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQbUduMWxOSWYteklNRHo3eEs5VmgzTXlwcDE5QlJLUllvdHdEZ202em9kckVsdHl3QTdNdXMxeEViU2lJSUhGMmkxcHVNT1piQXdVU0EzNDI5S3pMTF9pR19wNEF6dGkycFdMYTNTeUZPVVg1TFJkU3hubHJLQkU2MVA5blFfOWtzLTJUX19ibmxKWGVjUVlOVjdfclgwblVtc1dLb3NFT0xDMVRNVnpoVnFzRTlpaVJ3ZGxwRGFHYU9HMmJPellRZl9QTS1kbTYxMlloUm9QOE0yRlNEVWxOT2YyQUpOQlZfU191dGhSWU82cW9mbzRqTWltRFhoUmZhYl8xZnlCclgzUW55ekxKdThHNWtiRnprcmI2VGlUcU1HTEg4Mjl5ZU5oQVgxb2dGUS0yNGhRNkJnWDFITFotNkUtd0dITm56Wk9JZzZIb2F4eDYtTU42Znp0QlRBWEtmeWQ1S2xhNkNHZ29ZRjNnR2Z5MTdvTlhJ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌"
+        },
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "肝癌"
+        }
+      ]
+    },
+    {
+      "id": "699ca0497894",
+      "title": "紐約市乙肝病例五年來首次下降",
+      "published": "2026-12-09T02:44:00+00:00",
+      "summary": "紐約市乙肝病例五年來首次下降&nbsp;&nbsp;大紀元",
+      "sources": [
+        {
+          "name": "大紀元",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoTGl5UktMSFliUmVzN3Q3YVY0NUdadkdsQmxlcjVZZzd5YlpqZHpTeUZ5Si1XNnRHS2Y1dFZlbmRwVG9SOTRXMGp1OXZaWlpRME1xZElCbUwybFFVMFRxNkc3OVZkZ9IBZkFVX3lxTFBoTGl5UktMSFliUmVzN3Q3YVY0NUdadkdsQmxlcjVZZzd5YlpqZHpTeUZ5Si1XNnRHS2Y1dFZlbmRwVG9SOTRXMGp1OXZaWlpRME1xZElCbUwybFFVMFRxNkc3OVZkZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "71a4dd3e7d39",
@@ -483,27 +771,14 @@
       ]
     },
     {
-      "id": "f5777a5f35e0",
-      "title": "過敏與鼻竇市場展望2035：全年照護與高階劑型推升需求 - 新聞與統計",
-      "published": "2026-12-08T22:31:05+00:00",
-      "summary": "過敏與鼻竇市場展望2035：全年照護與高階劑型推升需求 - 新聞與統計&nbsp;&nbsp;IndexBox",
+      "id": "fccc7f87bd0a",
+      "title": "香港政府新聞網- 全球醫療器械法規協調會年會揭幕",
+      "published": "2026-12-08T18:25:50+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQXVQVHJoRmYtSFhzRUFWWHhhWGIyem05eG5lX0ZOVEEtVDBTM25tVlJtLUtlYmZXNms5MTFNU3R4WFdKZWp6RGZ1TXY3dEJHZEtZN1Vjd1Y2SDJRWHpCNkNOMml5QlRUZGo5YzBiMk5uVWUxS0tWT0R0QTk2aW96bEZEUnZFWTJUcUpIMWZlWkJhZU5tTEF3ckJfMFUycS1VYVJFWmpDajVMbl9yT0NNenE3ZkEzNkppTktiWW91azd5c2t3aVBfTkUtUXNsOXZ2c3U3OHBMRExlX1pCSXFSSGp3dW85c1k?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b76b30396b56",
-      "title": "Electrocore LLC出席虛擬最佳創意冬季投資會議：聚焦增長與利潤率提升 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
-      "published": "2026-12-08T22:25:35+00:00",
-      "summary": "Electrocore LLC出席虛擬最佳創意冬季投資會議：聚焦增長與利潤率提升 作者 Investing.com&nbsp;&nbsp;Investing.com 香港 - 股市報價& 財經新聞",
-      "sources": [
-        {
-          "name": "Investing.com 香港 - 股市報價& 財經新聞",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LMG5xWWpBZGd2MjQwRkh0T01pZHVpR2tMdXU0RU96Q0k2Rk8xZ0FlVW1POWJYb1hwWThoUUMzN1NDZE5YQ1RlbXpsQ09vcE01bHdRVmU5b1dQbXdpWmxrWnI3UFVOMmdDejBUYXFYbw?oc=5"
+          "name": "香港政府新聞網",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yQUEwZ19JTmNpUkVuandSTlhxX1BaUDZDVmwwMFVvSGpJc1NEQ0hZTzFSV1lNYU9lTFctN3pOTUY1SjBZNUVjV185OEJrNWdXWm9oaERyWDFpRlBVeERQYlZ1UE8wQlBkZ21pYi1KS2sxS0Y2N1o5Tw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -596,27 +871,14 @@
       "matched_keywords": []
     },
     {
-      "id": "8528ad5b26b4",
-      "title": "「運動即良藥」—從「身」到「心」的健康 - Ming Pao Weekly",
-      "published": "2026-12-08T09:33:41+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Ming Pao Weekly",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPMXhweWVfQklZOVNMTXNaUXdZUDlfQ2dRbzRkbTZhWWZwWC1oLTBMaU5Ca2lXSG9hdEtCU2ZQc1hOV000VEdOd2U1TVpWRENyUXRUMkh4SFVGNHdudE1zdGhTZUN2N0ZxOXNvTXJaUUl6R25iUHJHU2k1VzRNOThmY3BFVGg5bDRkaFpsMUpDd1hpLVBlUVZSbDkxUHV1eHdUYkdIaFNXR1ZTdzZzYUhJUVE3ZjZ5RHJNeHQxaUpxUzBXOGRsbnJHTTBTUzlMUWhMcFdHelZvYktvYlJtUnlTMlZxYl9yOUJtel85LWlSeERqU194MG1lR0dqOXR2aHItbDhwcDBhamxIMHNiclJNV1hQaWNxOU04OWZ5UnV3MThQSEVELTNjZHJyLWZQbDVKbFp0RDRXT3FOSWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "12f64ba3b14e",
-      "title": "鼻水鼻塞夜夜難眠 長安醫院複合手術改善頑固型鼻炎",
+      "id": "64765111c89c",
+      "title": "鼻水鼻塞夜夜難眠 長安醫院複合手術改善頑固型鼻炎 - LIFE 生活網",
       "published": "2026-12-08T08:53:40+00:00",
-      "summary": "鼻水鼻塞夜夜難眠 長安醫院複合手術改善頑固型鼻炎&nbsp;&nbsp;觀傳媒",
+      "summary": "鼻水鼻塞夜夜難眠 長安醫院複合手術改善頑固型鼻炎&nbsp;&nbsp;LIFE 生活網",
       "sources": [
         {
-          "name": "觀傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HZ3ZIdjdxc1pnZUJqS3V1X25sNFVzYnVvSGxHODB2Q1dXTjdDMEc5eFpFbzZXcUYwMFViWkxMeVhTc0RGMEJjYTNJcGpSRnBMNlBmTVJZUQ?oc=5"
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQby1IMkw1NWpRTU5hSnZGX2ExUmZvb002RlVybEJfWUkxVVA5cXFqdFRNVk1Na3ZJX19uYUwzVjhVSXRXZ1d0WG5zc0NVc25vNURfdzZMVHVOZVNPUllkVlE4WmhtMlY1eExGU0JqbW16VlE4U3IzVXF1TWQyYVJBdWdCemg0X3FhQmFIeG03eWFhMjNlNTJscXh0NGNJQTc0Mk1ZbGg1b3dFQ1ZSOUxxWTZMaGFRN2VpYmpXdFdfamhMdk9CWVdiZWQxQ0k5MF9PY2o3c1F0TGNySFlLQk9iUXhjQjJJNHVYcV9GcDRnWGpqaU9OMUdMdWdpUHR1dGp0Sm0tdjYyMnpDRGtIa092eDRaajFCWFphQmVJS2ZhNkJiWkw1eWF0aWZkTVNZR0NOUWFDeVczVDJQcHI5S2tiWk5icEFaSDZ5Qm9SLWdvc1BTZWhlNXNaY294Zmg?oc=5"
         }
       ],
       "matched_keywords": [
@@ -626,6 +888,19 @@
           "keyword": "鼻炎"
         }
       ]
+    },
+    {
+      "id": "3c7e4ac78a30",
+      "title": "「三伏天」意思是什麼？2015年日期是哪3天？",
+      "published": "2026-12-08T08:51:25+00:00",
+      "summary": "「三伏天」意思是什麼？2015年日期是哪3天？&nbsp;&nbsp;三立新聞",
+      "sources": [
+        {
+          "name": "三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE92OFZQR19Md1pDX1U4UE1UUE5tanh5M0stczRiSkMtRndSMzhzZkF4MVVlOGdpc0Mta25WY1VlMnNsQmR4NGc?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "665c1b6de394",
@@ -665,6 +940,19 @@
       "matched_keywords": []
     },
     {
+      "id": "62336c8d143b",
+      "title": "標題：「台積電、鴻海員工被資遣」攏是假！經濟部示警：誘加LINE投資全是詐騙",
+      "published": "2026-12-08T07:14:20+00:00",
+      "summary": "標題：「台積電、鴻海員工被資遣」攏是假！經濟部示警：誘加LINE投資全是詐騙&nbsp;&nbsp;行銷人",
+      "sources": [
+        {
+          "name": "行銷人",
+          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPUTJxQ1FXZUJwLUpaSXBLX1N6S0d0aW9zMC1uTVM2azZCd3pib29leHl2LTV5TXp3ZVAyTHpzRGdRSTRUb25ZUTFHMVl1SUNmRW5BZWhxSEM2SlJyd0RMaktDMHpiX3hmby1VX2I0cnU5Z2phRDZ0c2dlOVRjZ2hHNjhTV3Jldi1LdE5oX3diNmxvSmFXM1oySXU1QVJtdTB3aTdhd19pTUJFRU84bTNVOWNGU1Q5MExUOXNId29uSWVZZ0dXbW5jNHVzVDNwTXR0Nm5uQ0w2alRTVVBJb0FxYU5YV2xVVlBMN2dGMFJEWGVkMnhOTWlzeWxJVWJzdkphenVGWkZ5U3ppczNYLXhmM0JGaE9ObU9mUjl1ZjFVZ0FfME5sRGVFdTBfVV9tWVJxVW5wczR2bS1uZFZLMFhxNWNtcjlsNkJPOXVGTGJKcnVjSEMyV21WVUZibWFhMVozWDZncTk4MA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "1fbdcfdba451",
       "title": "公司打贏官司反遭補稅加罰280餘萬元！ 千萬賠償金判決確定就須認列未收款恐先繳稅",
       "published": "2026-12-08T06:54:36+00:00",
@@ -678,55 +966,21 @@
       "matched_keywords": []
     },
     {
-      "id": "e8144a0bd51b",
-      "title": "鼻水關不住、鼻塞睡不好？ 複合手術住院一晚終結多年鼻炎「後鼻神經阻斷」精準降敏「微創下鼻甲術」暢通鼻道",
-      "published": "2026-12-08T06:37:00+00:00",
-      "summary": "鼻水關不住、鼻塞睡不好？ 複合手術住院一晚終結多年鼻炎「後鼻神經阻斷」精準降敏「微創下鼻甲術」暢通鼻道&nbsp;&nbsp;newsdaily.tw",
-      "sources": [
-        {
-          "name": "newsdaily.tw",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12YmgxVHV6c2VJUkJqV2huY3kxMldESzZ1clBXZWxGcFRvWjhmSlRoQWxzWE9RVmNhOXgyN19VS1JFSmdmTWhENnExMEZndw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "鼻炎"
-        }
-      ]
-    },
-    {
       "id": "8e9bcbe2815b",
       "title": "NASDAQ Hong Kong Health Care TR (^NQHK20T) 成份 - Yahoo 財經",
-      "published": "2026-12-08T06:25:55+00:00",
+      "published": "2026-12-08T06:25:24+00:00",
       "summary": "",
       "sources": [
         {
           "name": "Yahoo 財經",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mdHR1ekxfd3JkdVhHdjZXRm9CNXRHMks5Y3RteFVFRWkxM0VGUF9ESnRQQmVqbDNXckREVGoybmVMVmpMWWYwdmotYWZ4VEZMaEN5dlpXX1BLUmhWQmF4NjRhd0JzWDVo?oc=5"
+        },
+        {
+          "name": "Yahoo 財經",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UX2ExZUxYd3dXRVVhNllqSjdnR25BdkRzTFB2OU0xbk4tNkJ5WUJMMTVoVXJGc2dKMFRVLWlFQm50WF9TWlV5R0pPTG12Q19aVWNJay1Cdjk4aGZvWmN6V2Y4U0g?oc=5"
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "569ed1a66881",
-      "title": "日本研發合成糖導航奈米顆粒 mRNA 癌症疫苗精準直擊免疫細胞 - LIFE 生活網",
-      "published": "2026-12-08T06:20:29+00:00",
-      "summary": "日本研發合成糖導航奈米顆粒 mRNA 癌症疫苗精準直擊免疫細胞&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNUlpFT2NTNWFvaWVNb041UEc5YTB6ZHk4bDBpd0FSa3M0SFhVc1FvUU1uZFRfYkZseENHTnNwdFhFMjVvUGxpNXY4NGRvOVE2WXUyS0poVU5sVGxJX05hSmc3b3JyV19OYTRFYWYyQWE2Q2FkaDhYazhHZGsyMXRYbjNCajhQLXF4REd6QWhDcUt5SWd4TW9DREVNRmJXUi05ck5BS2xORllPOC1qZ3JCOHVyTE4wUFhaZUhfRm1XMmMzakJCRTlxWDk4UWEybnE1SjlaMTJCMFhiSWJLcG9OXy04VjlKdkJYbnBXVE93UjNPdlRjTVZQM0FKcGNqcmZCSUJlVVBFZzlmamJsWGhKS3BiRWNQN3pRNVF0Vm5BVmY1YV8xRkRWbU5FZURDMVVwNVJ4czBJT0h5OG8yQ1RtM0k0bGY2XzREaVEtZzNWRmxPWUExZUZ2aU9xcmVKTkhFQm9XMU16RmxsWHFDSlNV?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症"
-        }
-      ]
     },
     {
       "id": "54fad5a687a9",
@@ -762,29 +1016,6 @@
           "type": "indication",
           "name": "sinusitis",
           "keyword": "鼻竇炎"
-        }
-      ]
-    },
-    {
-      "id": "67227cf89e92",
-      "title": "鼻水關不住、鼻塞睡不好？ 複合手術住院一晚終結多年鼻炎",
-      "published": "2026-12-08T04:30:32+00:00",
-      "summary": "鼻水關不住、鼻塞睡不好？ 複合手術住院一晚終結多年鼻炎&nbsp;&nbsp;蕃新聞",
-      "sources": [
-        {
-          "name": "蕃新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mYm5QdlBoOGlMSHV0NEJQTEpGZmt1dUNKMi1xbXctdFVuRVpzX09mXzhJMThad0dKWWlaZ1hDbEZKS2pkLWo4QVRtZ2VVMndZY0E?oc=5"
-        },
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNYlp2OEdZNFpURFR6a2tEbjFyUF94aWlxcjg4MDk2Q3lMZHBVV09PS3RmOTVaQVVlcnkxcjloTjV0dUlYbDhxbG45aUdRdy1SMWhOMmhZUG8xSkxiZ2xWdzJ6NHk4cjQtTGpDd0xRWUtHTmdEeW9sT2tfaWpQQmRlX3VrWkJEWEthTUUwVWwyejFIQVBrOEt0ZzNXOWpGWkFadVFQTjVoSGpoUjVhcE9tQldfRGVfdkRKRXNOMmN4anNRaHNtTXJFMmZncTdTckd4bEpRNkd5SkJpVlpYUTRYZ3RYX1Y3bFFYYXh4ZktrcFVFYVlRdFRhOUZiNHVjXy1RelJqQ2RzUU1kWFAtNlRwUlZiS2VadXJiemhVRWNQM1ZmOUF4ZnY2eEFOZXp3RTlWSW9EQjZPR3MzTTFfNW5fV1Blc3YxcENDYmV1SExaQVFFOFhlNGFFRHJZUmZSUnNqYlBKUTlEc3g4Zw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "鼻炎"
         }
       ]
     },
@@ -826,64 +1057,6 @@
       ]
     },
     {
-      "id": "7357f2379741",
-      "title": "老宅延壽砸50億元！透天申請占94.6% 山哥： 老屋修繕將成房產業新商機",
-      "published": "2026-12-08T01:21:00+00:00",
-      "summary": "老宅延壽砸50億元！透天申請占94.6% 山哥： 老屋修繕將成房產業新商機&nbsp;&nbsp;newsdaily.tw",
-      "sources": [
-        {
-          "name": "newsdaily.tw",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXWl9SekUwcWpwT2pvUnNjazJibWNGWmlKb0RSM3BXMi0zRWNmV21jamp2NkNGaWs3dkdnNDVWb0d6RlRHRGF4czRIck9MQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f97dc9336d32",
-      "title": "乳癌轉移腦膜新療法突破 中位存活期從4個月大幅拉長至3年 - LIFE 生活網",
-      "published": "2026-12-08T01:07:32+00:00",
-      "summary": "乳癌轉移腦膜新療法突破 中位存活期從4個月大幅拉長至3年&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNa1ZvQzJXaGh5a2pqWEQwdlFrVkJLTk1PdDkweFRqMmNOdFd1aTIxVDdjR25yVXUySDlpUjZIbldxcGw1Y1FRNHdWc2g3d2RkTmJHZmtYd0l0QlVPWGJrMXFQU19DZzZlWC1zb1ByMWt0ZHZvWG56YTJnZnBYUDhkaFpPVWJveEVXVlF6a3lJZWhnOGlBbWU0enJYUEZ3V0p1a2t3UGpseVJ3anlRTXBXaHktQmlBbXZwQWZwNGpQUnNYczNKNVJkbWpTS1N1bDNhWWpBQzRPZWN6SVMyM1pWX1IyaWRZbGNlRDZRX0FzQ0NnQW04N245cmMzVno5dnAwWThMR1BFV182cEU4MUt5NGZLbGVrSFI2VVpzV18tX2pqd2ZfbWJBcUwxRjZQcC1Rd1VyS2J3dGxDM21oVEtVLVY5bHYtdzhXYS1NNWMzc0F1bzl6WndOMkRPcFdGb2hQdGxZbkt1Q1I1OGtad0lOaGdiLWdBaDQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳癌"
-        }
-      ]
-    },
-    {
-      "id": "9d41487356d5",
-      "title": "張新悅13歲大女險死獲救經過被質疑發聲明淚揭3大真相公開師父鬼門關救女關鍵：女兒本來已經離世",
-      "published": "2026-12-08T00:25:04+00:00",
-      "summary": "張新悅13歲大女險死獲救經過被質疑發聲明淚揭3大真相公開師父鬼門關救女關鍵：女兒本來已經離世&nbsp;&nbsp;Sundaykiss",
-      "sources": [
-        {
-          "name": "Sundaykiss",
-          "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQZ205Z3lweWJGeUplWVdwSXNibmpNM0gxSVNZMmEwQmJ6NkZucm9sSHJKOTdKX1BVMlE2NThnQ2dKSE9LS1JHNnRCdnRtM3k0QUNhM1hoSHZEVkt4b2hNd3hYQy1FT2dBTEJUVV9pdklsRjMxUkZSM2VNLWdvYlNNOFJYTU56QXJibnM0VXotR1hYZ0R1UFRnT18tUFZESllSN190Q0hPRUFDZXVsMTA0WkhxSTJzWkkyTVg3WnpXZzg4UDM5Mmc3c01UZ3RwOGRGMmMyaFF0U0t3YmNmUlhlZFlTY0tEOWh0azZicVduMlV1d3YtYURscy16bkh0ZVFPY01ZVXJtaDhydFBTTDJTdG0zYnhoeTc3dV9VbjFnczNSMlNCSS1ERjhwZHNKWE45MkEyZExxLXZyUk8zUnVxSjZhSkktWXVNd0o1dTZFdG9MVmhRQXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d34956ceee93",
-      "title": "藥物及醫療器械監督管理中心昨成立 總監分享策略願景：中心將推動修例賦予授權上市法定權力",
-      "published": "2026-12-07T20:47:27+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港文匯報",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41NDExcjZBZnB3eHp5b19yZmpqd2MtQ2plUF9NM3BMTFkxRzFYX3BKbG42a3otSTB2cXN2dDR0dmptYzJQV2hKNHhfTEVLS0o2cU1xUVpQYlF2czVLVmpTVTdQRTNhemUxZ1pfRDl6cjlEWUdKR19F?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "204dba7095f1",
       "title": "李家超：為建設「健康中國」貢獻更多香港力量藥械監管中心成立推動自主審批新藥- 港聞",
       "published": "2026-12-07T20:30:31+00:00",
@@ -892,6 +1065,19 @@
         {
           "name": "大公文匯網",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LR0Y0LTEyYWhGamw2eWFJTGdoOFJ0cVk4RWxqeklqMi1JS1R4SUJrUzIyU3U1Q3pTTTdmWEd1NWFIamt4Y2ZabUd0NGhiZHBpRWt4YTZ1UUdUMC1KbDhTS05KQnJMcGQ3TEZIclRuTkNOeXo3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3aec5f6d7305",
+      "title": "陳家亮將任浸大新校長稱深感榮幸 有校董料會按部就班推展工作",
+      "published": "2026-12-07T16:05:24+00:00",
+      "summary": "陳家亮將任浸大新校長稱深感榮幸 有校董料會按部就班推展工作&nbsp;&nbsp;TVB",
+      "sources": [
+        {
+          "name": "TVB",
+          "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQUWdmR3RHcDVOTjBTSjktd1NxNzBFLVg4ZWxmTVN2NFFoaEh1Sm5TcE1DVmp1R2REckNUVmQ4RkFBV3MybHlwTm1tNnBmUW1FNldocFJpYnNPb0ZNYUwzV0lzdWxZOFBYY2hTRWpmZ0l4blZ4cGFPaUlZNFVIWDNRaXRIeC1fTG5BQjU2anFPRTN0anNhVERsLVdWeFJaQlJMNFhwXy1NQ2dteEZvT2lPVUJoNkNwclJzdEc1cXUwTVJPc3MtWU5fdW5iY3JFVjlrS0NTbUtwZGRnQTYzSVhLdjJFMkp1NVVvR0RBV2hMWkpfc1BhYUpOZGs1WWtrTFF2b2swNnN3Y0YxdzBWV1o0SDlxOXFFUmlNMVAxU1FOSzhmaXBEYjJBeEllcTNYazNfLXhoNmNIbDJLRUgzT0VFc0VXVlpZN0dYUnI0Zm81N0hFR3VYOGp6Tm9BeTVEcmV1R3F6ZlVLLU5DYnpnMkk3NlZqZ0R6TkVUc05PS1U2c3VNUG5fTTVvWEd4ZF9XTm1fWi1md1ZIOA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -923,15 +1109,50 @@
       "matched_keywords": []
     },
     {
-      "id": "5adb639a5041",
-      "title": "藥物及醫療器械監督管理中心成立",
-      "published": "2026-12-07T07:22:00+00:00",
+      "id": "e8656fb61fe7",
+      "title": "陳家亮將任浸大新校長 稱深感榮幸冀開拓新篇章",
+      "published": "2026-12-07T10:35:00+00:00",
+      "summary": "陳家亮將任浸大新校長 稱深感榮幸冀開拓新篇章&nbsp;&nbsp;TVB",
+      "sources": [
+        {
+          "name": "TVB",
+          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOUEZWTmpMTVlZdm1mb0p1VzdRTEJZeFdTc040YktmMm56WDlTQ0VhTnRNdUV4OTY4QmZPb3BCWC1YeGE1b1hRMGNyckRBMkFSMXRwVXdEZFNwV2VyUUtpaXZXNEZFZHVrVXRjZkJidWlfSzVadlU0NFI0S0hmMGM2U3pxbzdVUGF6NWZXc3lGR3RsZWlLZkRjR1VKQmFYSXVuQ1JYdTROVEQ4N1Y4V3JHVHpLU05abE1rMld6bUpabXYzNnQxVkhKTjZaalEzcG1qbUFNSHpQZ0VxV01SMzFKRWlMNXhveVkzN3hSVVlqTXBDcVVJSEVXNmVuWGJoMGtsSzlTdXZudm1NUGpLNXNkQXEzYVV2TWVfaFRERDZ0ajNneG1tR2FLbEUwc0NLN2I1UzBiaExXSkJrYU1fWUFrMlY5TQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7bf6224e10da",
+      "title": "浸大任命陳家亮為下任校長 正式到任安排適時公布",
+      "published": "2026-12-07T09:18:00+00:00",
+      "summary": "浸大任命陳家亮為下任校長 正式到任安排適時公布&nbsp;&nbsp;TVB",
+      "sources": [
+        {
+          "name": "TVB",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPMU5YWlNkZjlpUVdyZWEtOVFIN1ZlczRyYVhBV2ZwdElkandzLXZhUklURWN4aHdrRUdmWDJTMmFrRXphN2QxRGtZcGo0NHdjMW85OFM3QjNvaER4dC1HU2ZmQmFHVl9ILVNJX2Z0TFlXa2Vxd2pwSGlCRnVDWURlWHQ1ekVNNFI2TUIzRnJfMDNLbXh2UGIxNGpZQm5nbG5xM3RyN3A3amZaS1NHZGw1bU1GZTA4UkRPODRDQ0VzZ3gwbEZoalNDYTRiWUotV0xsdktFdU5SOWdUZVZzTFZNYmltdWJTT0Y1RG12b2M1WVZJWlVOQzl6MWtUaTZiVmZoM2lNU1VBM0JkV0JpcGU2QVBsbmNtNVFBRlA5MFJpeTJXbGQwUjE4R3lwSWZOUWZvYVNqWFktN3FZVG5GY251ZzJDcG9DdEpCRjZnQm5Tbw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "094e9193b7e2",
+      "title": "港台電視 31 凝聚香港 - 第1166集 臘味煲仔飯熱量極易爆錶！拆解臘味飯焦高卡陷阱，教你健康揀餸法！",
+      "published": "2026-12-07T08:00:00+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "香港電台新聞網",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSUEZTa3NvVWltSXRidVdDS09lWEhGdW5mdHBiY2ZBNHZnLW92a0s5N3dZbmVLOEt4R3Nxc2NNZEdsVXMzX05mWkJqTVR6Uk9DUFc2VGZTZnVjM3UxV2hSUXdzM09QNFNIOTFmZThSMA?oc=5"
-        },
+          "name": "香港電台",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZYTRnMTdfUDRvcHNjMFZKUkJLbWp5NUM5NW11THlEd3JEcDQxeU9VTlFBYTBuSkJ0VXc1eHNqbnJLWnpqcVJiX3hXS1h1bkE5eG9FMjlENjE1VmJFcG9mbWRwMGJKVkNKTENqSHZvTTM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0c04e899fea9",
+      "title": "香港藥物及醫療器械監督管理中心舉行成立典禮",
+      "published": "2026-12-07T07:22:00+00:00",
+      "summary": "",
+      "sources": [
         {
           "name": "hkcna.hk",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBadm1XQWM4X082ekpERXNfUDBHOThkU2RLWEdmLVMySklFTXdhcFhoUjJxdzlaNU81YlkxeXg5NGdpb3RHUEtYSFpTU3N4Z1pRTlp1QlAxeVBoZXZmXzk4dVVCMmJlNzRRUDVWLWx0VQ?oc=5"
@@ -968,12 +1189,16 @@
     {
       "id": "7326acabc776",
       "title": "行政長官主持藥物及醫療器械監督管理中心成立暨首屆會議（附圖／短片）",
-      "published": "2026-12-07T04:32:19+00:00",
+      "published": "2026-12-07T02:37:18+00:00",
       "summary": "",
       "sources": [
         {
           "name": "香港政府資訊中心",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0bUd5enkteHR5c3VpcEN6MGVHWG9Uc21tRDZONVpPZ19tSndnN2JzSnFiSHBOb3lSWXVRcWJfdmo5UGFnZk9SU1JaQzRGeDdEZnVfekZPekRHTUl3UEw4SHVkTXpSNnRZMFJIVjB5NTM0Zw?oc=5"
+        },
+        {
+          "name": "香港政府資訊中心",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FN25tWUo0dFQ0RUFkVVZzVGQ4cjdIWm9ja2NrQU9uQlFWTXRfN2VralZPdHFURTQ1ckdINzF3Nm1oaF96YUFDMlI4N0s3OWlyVDgxNjRwb3dydEIzYWltSVJJU3I2aEFIdmczdzVBYXc2UQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -992,31 +1217,14 @@
       "matched_keywords": []
     },
     {
-      "id": "0beab221f218",
-      "title": "香港藥械監管中心正式成立助力打造國際醫療創新樞紐- 香港",
-      "published": "2026-12-07T04:20:55+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港文匯報",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45UXM4UE1LdDJJdjhvQzQ3NGlOSlZ6bGxDSDNHWlh1QzVaZ1RtT2QxWVA0RmVRdXNFYzhuSllDbTJzaEV0TUJKTzJSR0dZa1lLLTZjdnNja0tSODI2SzRuUjFEd1RVaFJBOHBPbk9pOEo4V2ZJcWk4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "4b757fe50cf4",
       "title": "香港藥械監管中心正式成立 李家超：縮短創新藥物臨床應用時間更早惠及病人",
-      "published": "2026-12-07T03:43:27+00:00",
+      "published": "2026-12-07T04:00:31+00:00",
       "summary": "",
       "sources": [
         {
           "name": "Yahoo",
           "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxOREprdkFsWi1MOHNEYTlhWC1lX2VsOHF2RlJGRFhNOFdxZFF5SjJpT0lrdGFkLUUwa0cxSmNzQk5OZG4tOXlSZC11Qmxla2oxa3FmRFZXanVfR2pUdEdiOXZMSl81SjZtNHJldGpfcHRkVjQxUWVHY2Q1d2YwVHhxeGNSMlRXcHpqZlpDdkVYcEdjWm1mN0RhenFLT1ZlS1Jtbl9yWWtBS0pkVlc4NWhDOXpPTmVQbnhTa1NVVkdLZmxUSEhEYXl1ZGltajNHRGRBSDhrX2JMSTV5WG0zUWFES0RfazdjUFlaVUhyaHpkcUdBckdTbkotOGJ4WjBlX3Y5NElYMmI0djlqTGxBNUlTNXNOYkpLM05tMzkxZDYzRGlSSXljVHMxQ1J0TV96d093Yl9XSDRLRFN3M2RVUi1OclVnaDY1ODFxb05pd3pHV2JFR1Y3bXVkUXRfeHVlU1RVMjhkWFdkdWdGN2s3Tl9LV0phdEllZXNxa1BoNkV0aVluTk16dVZVOVVNOTl4elQ0SmhVakl3WEVxWWk1OVBDRWpTZ1FnNWJpWHBaOFh6MXZwU21KUjBuRXRJZjRLRnk3dTc4WVMwRFJfdGc3TUFKTzd6eUZOMlROQ2h6elR5UXRfdw?oc=5"
-        },
-        {
-          "name": "Now 新聞",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5weG4xc29uZ1NXbDNLd09JckQ0ellDQklJY2FCdHJzeEpZTGxuZXh2endnV3Vxc2R6TlUwZFp6LS1BTFF3X1ptWmY1MzZlUGpxZ25HVDZwcDZGY2JoUEwyblpn?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1061,36 +1269,30 @@
       "matched_keywords": []
     },
     {
-      "id": "d09ac045d1b8",
-      "title": "國家藥監局稱與港方在藥械監管法規等領域持續深化合作",
-      "published": "2026-12-07T03:21:00+00:00",
+      "id": "9052a0ba1d53",
+      "title": "李家超：藥械監管中心成立推動香港自主審批新藥註冊",
+      "published": "2026-12-07T03:32:00+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "香港電台新聞網",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqN09kS3ZrWUtMRHBOS2RhV25hVHFOZHdiY045RVJ5eXBmclZFcEswblRVR2lHS3ZGWm9mT1hsUnFyQlJqVHg4cEVmZkxzNnpoS3JXTkg3X0haWUw3WTl2TjlfUVVHUVVKNkdHeklOdw?oc=5"
+          "name": "www.hkcna.hk",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lcG9qckRCX1pjTGlkaXJLaGdlUWtJNXhnNW1FYjEwS1FwRWRReS1JVW94SXA0TkwtZnUwSUdGcEI1bU1lQWNyUUVqMU94eldIb3MzYVlDVS00MjhrWTkzTnFuX1hPWWViYnhILXhXaw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d3fd9060cca0",
-      "title": "乳癌免挨刀成新趨勢？美法頂尖醫學中心探討冷凍消融取代手術",
-      "published": "2026-12-07T02:05:25+00:00",
-      "summary": "乳癌免挨刀成新趨勢？美法頂尖醫學中心探討冷凍消融取代手術&nbsp;&nbsp;商傳媒",
+      "id": "ccba1e163949",
+      "title": "健檢報告中的EOS，你注意過嗎？萬芳醫院以衛教策展帶民眾認識嗜酸性白血球與全身發炎警訊 - Hello 醫師",
+      "published": "2026-12-06T22:39:09+00:00",
+      "summary": "健檢報告中的EOS，你注意過嗎？萬芳醫院以衛教策展帶民眾認識嗜酸性白血球與全身發炎警訊&nbsp;&nbsp;Hello 醫師",
       "sources": [
         {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxORENDUUtYa0pld0YwQzA0SGtwTVRmT1ZNekZWVXhvZm9iN29LdTc4YjBidTVzem9KUG05cXNJYVg4ZGRud3Y1U25DZ3Q2cG9CcTU4TnhFMGtGWjBRUmx0SlV5RERHZkFYaVdwZ19QSHNqNzgxXzVuZ1UxSlh0MDUtenRsV0hBRHFKRFNyancwMGRMaWNrbHpiZWRRdTZwZkFXeFhDMmRTWWtiOXpvQkRqXzUwaFFfUjRrWVVsOXl2R2QteWZsVFFkT2tEVnNPZHFESk9iQXhqMWxhNkFSa0VJNXd1N2swQlVwREYzSlFVYW1iVVU5RXpaOFo3Q09HU3JqdEtQOFlQU2JjeDhCSi1ISmZfWllDY0RmTnhfd1ktTnRvTTN4N1dVRmk1S0dBTjZ0QUJLb0F0UHNWS3Y1bm9keWsxbw?oc=5"
+          "name": "Hello 醫師",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeXI2OFRYdDVFVXZ6UHlQNEhNZ0E3dUJWdVFQcVZrVkFYb21vbVRfOERxdXdrSHI4WW5pVjJtOUpmS2xqdzdqX3lUcUpHTDVKTUM0eEZDNVBhV0dOTzh2anBWLWlKVElFVUxHSWExOTMydlBuNDNBZU83OVF4bG5LbGlaWTdubFNH?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳癌"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "ac5f9a418c9f",
@@ -1106,6 +1308,29 @@
       "matched_keywords": []
     },
     {
+      "id": "140a68fa92e8",
+      "title": "眼睛腫到打不開！8歲女童鼻竇炎入侵腦部 險失明 | TVBS - LINE TODAY",
+      "published": "2026-12-06T11:42:11+00:00",
+      "summary": "眼睛腫到打不開！8歲女童鼻竇炎入侵腦部 險失明 | TVBS&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TOVc0WTdKUjRFMjhudWhlY19yUk1Fdk10UndzbGg2UkNBY1NkMVUweUFGSnpfRlJUaWx4SmExTWkyMlE2VjZ5VkNJaS1KcVhWdFZqWXBOVkFkRy1VSTFiQ0M4dWxESktGTmN6cVZPVWk?oc=5"
+        },
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RQklNYnFWekh5eEx6aW11YVBOajNuQ2kxMmI1SEY3ckd5em5jbWhzLWdSQURldmdBZndZVU1yZm9FV2RXWmFvcXlaM1lXMDVFWF9IVzNUWnhVQk1MV0x2elV6UWk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "鼻竇炎"
+        }
+      ]
+    },
+    {
       "id": "6217f398e3d4",
       "title": "香港政府新聞網- 跟進浸會醫院網絡安全事件",
       "published": "2026-12-06T14:51:14+00:00",
@@ -1114,6 +1339,19 @@
         {
           "name": "香港政府新聞網",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVZYaUtJVFBCVTllMDBVLUNVTFNiQUhaT0FrQ080bEdWdlRaODAyTDY1T3RlTDlKT2ZuSXU0OHAwRjUyZkNVcm96aVFCZ0EwRDFmX2U1WDEtSVFuSGZXdk15djA1NHRwbXlDa3MyMGE4OVRpREd3Y3V3X2JnUFlpbHhFMms3WmhY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c1624a587677",
+      "title": "Baptist Hospital website hit by unauthorised personal data access",
+      "published": "2026-12-06T14:42:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "TVB",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFU1aERCclpCQTJudEVzR1FYZnVjUzlOSVFSMjdPbE1sczE2YjA3TGx4Tk0tWm5mUmFoRlU1aHl4YXR4eEhlYTFZSlRQYW1GNmdIYW9tdklZRjI3cy0wdzhIRDlOU0E3TVZDQVUwMjJYSTZ6LWRKSWJPMVVSNHJuRGVUNUlCNk1PSlJwTVVIcDV4V00?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1145,34 +1383,21 @@
       "matched_keywords": []
     },
     {
-      "id": "fc06d681cef9",
-      "title": "香港新聞聯：堅決維護香港清朗健康的傳媒生態- 香港",
-      "published": "2026-12-06T12:51:52+00:00",
-      "summary": "",
+      "id": "83062ea53d79",
+      "title": "眼睛腫到打不開！8歲女童鼻竇炎入侵腦部 險失明",
+      "published": "2026-12-06T10:37:00+00:00",
+      "summary": "眼睛腫到打不開！8歲女童鼻竇炎入侵腦部 險失明&nbsp;&nbsp;TVBS新聞",
       "sources": [
         {
-          "name": "香港文匯報",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43dkc0MXRsZ0JVRE8yeXlIdXJnYXYzVXZzRW4tNDZkZFRHOWRNU2F5cEZXM19LcEpIYzBqUHVfVGxya1I1VUhoVk5tYThXM2VwTUdNRGdtZ1BlUmpBZ2lGd2VFME1yM195bnhmTzdfUFFYV0NCN21Z?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c08f6e72b068",
-      "title": "醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天",
-      "published": "2026-12-06T07:41:56+00:00",
-      "summary": "醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天&nbsp;&nbsp;民報",
-      "sources": [
-        {
-          "name": "民報",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5"
+          "name": "TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iNEctcmNueXVZS051SlBCTVRWVnpnem96Tmk1LUczSzBTZ2t6NkQxRmdHZFBJTmEyZVRGeHdHblRCUzBRMUdhY0tDX2RXS3lW?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症"
+          "name": "sinusitis",
+          "keyword": "鼻竇炎"
         }
       ]
     },
@@ -1203,15 +1428,11 @@
       "matched_keywords": []
     },
     {
-      "id": "850d0d2176a1",
-      "title": "天氣越冷半夜雙腿痠麻？ 醫：夜間腿部不適恐「病」作怪",
+      "id": "3f40a6fa2399",
+      "title": "天氣越冷半夜雙腿痠麻？ 醫：夜間腿部不適恐「病」作怪 - LIFE 生活網",
       "published": "2026-12-06T02:00:27+00:00",
-      "summary": "天氣越冷半夜雙腿痠麻？ 醫：夜間腿部不適恐「病」作怪&nbsp;&nbsp;Yahoo",
+      "summary": "天氣越冷半夜雙腿痠麻？ 醫：夜間腿部不適恐「病」作怪&nbsp;&nbsp;LIFE 生活網",
       "sources": [
-        {
-          "name": "Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNT0JBQW0zY1E4Q2JDMDF0N05ueW1KdFhhSWRfdU5rWmhmbUpUUVBRX3ZnQzU3NHRMS2pWckFiMmczZTlHOWZ4bDIySnRZa3NIMndKM3U0S2VEZmxkRk5zc3h4b3RhRl9EeGJ3akV4YTh1MWNLdkMtY2FiVjFKZnF6YXJReXV4cmZRXzRldl9UZjJocm5KcVJCMTVPclJlMHBxMXFHS3JPZ05RdnJxeVZNZTRvcHo4QmlxQUxBVTltYVJYdEt6T0lNY1J1d1ppaVVFbHM1ZmFGa01DVTZzdkJjcDBYeDU2dmNoMmFWWTVFZmxMcy0tYnVyWWZ6VDRzaE1HMFVDeUJ3MEtfSlp6Y0w5OHV5YmZuNG9RRGRBTGptQnc1WEJrQXJBVHlZNFZQbGtNTmtKOTRnd1ZFS21ZM24zbHlMZkc0YlJMc3dSRVJR?oc=5"
-        },
         {
           "name": "LIFE 生活網",
           "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPa2dsU0sxRFBuY1RCeG9QSkQ0S1JWMnd4aHZUbzdyeGZpVm90UDBlRUJscDFiaXBEbkhGN01yWG8yVDU4YklmTzduXzBCQUQ5bG81RHJnLXExdkQ0VmdNM2txUjlvbk1jRTVPMnNodE52Ujd5N1BBT05ETGx1Z3J0OVhYeUFEQm9iY1hXU1lGeV9xOEo2ZXZxWGhEUW1GczFqaG4zVFhvOW4zVVhPcVpGZUJrSDQ4YmVicWY4dG83enA2T1haVlRTSWIzb1g5OWRxTWJzbnhveDI4Qjc3QURRVHhMVDVxdFV0dWhyZEhBaEFycVFIWE1IUU9sQlJLNS1HMnFwaHNYdzAteU5PanVUVWhsRTRUcVg1OGhOZ0c0Vm5vZ0FWVUNOV1pOa3VNV0hrZHh6bnZjX1plQ0hia1duZEphV2M2WFJn?oc=5"
@@ -1220,41 +1441,30 @@
       "matched_keywords": []
     },
     {
-      "id": "3368a51e7b21",
-      "title": "香港明年再多兩間醫院進行國際標準認證",
-      "published": "2026-12-05T07:12:00+00:00",
-      "summary": "",
+      "id": "162060323db8",
+      "title": "子宮頸抹片正常卻罹癌！婦科癌王年輕化 醫揭「3警訊」保命",
+      "published": "2026-12-05T04:33:00+00:00",
+      "summary": "子宮頸抹片正常卻罹癌！婦科癌王年輕化 醫揭「3警訊」保命&nbsp;&nbsp;TVBS新聞",
       "sources": [
         {
-          "name": "www.hkcna.hk",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wSU5DWVI0MHhJWVBibll1ZGNWUTQ3bjg4Wk9lNm9tZUpFSlE3TUhlZ191dTZTVDZPdWN6WGZ0OXdSeDM0V2p5ZkV6QVJOYUF6Z2NMNDdhbV9LaUgyTFk0Y1A2eVdKMWNDbXB1MDRGZw?oc=5"
+          "name": "TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53aEtacGJ4bXkwMWl4T0RNU19JSjktWDRBM3JPcUJWdGY5d1V3STBubG1RdFREeVRQMWFjMEYxeV9wZS1lSjl4Vy0wMUlMUQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "db408fc83d10",
-      "title": "社區癌症診所擴大生物標記檢測 轉移性乳癌存活期大幅延長 8 個月",
-      "published": "2026-12-05T06:31:15+00:00",
-      "summary": "社區癌症診所擴大生物標記檢測 轉移性乳癌存活期大幅延長 8 個月&nbsp;&nbsp;商傳媒",
+      "id": "53f15f115eaa",
+      "title": "盧寵茂：推進國際醫院評審認證 讓香港發揮醫療衞生國際化影響力",
+      "published": "2026-12-05T03:57:00+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPSjdkaDRTX2dXZUVHWnV6ZGQ4cDZwRkRETUhEMlQ3a0g4US12NTNtcVNoNUhDQ1NWSmx5alhRTXdiMnZQZVBzVUNFdnpBM0E1RXlsTG9xUjJVNWN2SWxmSHVTRDg0Z241Z3ItUDRFUmREaFNoMGNhaUdXbG4ySlNidG16S1ZjMEVVN2ZqbDM5Z0treGxHWjVnb2UzUWdFR0Z5YnpSY3U3Y3JLVnJXUGNLMm9fZHpnbHlGS0NoaENuTy1ha0M2SFM0ODdMdUpYZmhJSVkwMC0wdmJYRUJGYm1TaVFMckdnNzFHRWs4bDdIMHUxcEtoZnpLRXg3Wi1sRlZDQ3pMN0JzdkdNVmkyeXhIVS1JMGNDbGlNNjBPZFl0MlJvNFVfS3Q4X2ljVm1wRUpVeG9RZGtBTENnRHc2RkR2MnNnM1pwNUtERjVCTk9R?oc=5"
+          "name": "香港電台新聞網",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80N2VMY1hubmxMV3Z6dHlPZWE0QkxOekhmbGo2TGxEZ0tvVFhTdjJhbmduLXkwNkdyNzB3OWF2cjZmZ3hQSnhsUnlZaE9MbVV4MXdzcGRpVjVsU212bUEzblBXdUFJOWxtMVh1Mk9rZw?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症"
-        },
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳癌"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "e6a30353ac0f",
@@ -1270,17 +1480,23 @@
       "matched_keywords": []
     },
     {
-      "id": "5c42b4895746",
-      "title": "緊貼 香港吸煙與健康委員會 最新情報",
-      "published": "2026-12-04T23:32:04+00:00",
-      "summary": "",
+      "id": "fd352c436d8c",
+      "title": "討論牆 | 擤鼻涕做錯恐害中耳炎！醫示警「2現象」代表過頭 正確3擤法曝 - LINE TODAY",
+      "published": "2026-12-04T14:58:21+00:00",
+      "summary": "討論牆 | 擤鼻涕做錯恐害中耳炎！醫示警「2現象」代表過頭 正確3擤法曝&nbsp;&nbsp;LINE TODAY",
       "sources": [
         {
-          "name": "utravel.com.hk",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNU1ZVGNlbFBicXRSbkxvR2JzV1JRVnotWW5ueHByWlptTHo1LTExaEN3U1dRa2tWNkw5ZXBaMjU5a0RhQ2Y1cGdMSHJiVmhRUVh6OGVhVVNsTldwS3N6dm40RDJDRlIyOXBqX1I0eTNiaVJqRWZUYzc5VEcxY2JvMnRaRXdCUTZOMklLM1dlcENnRzZQblJHZTNwNExBYktuQWFtN1NyZTkwT1o3ZjgtQTJtUV84b293TVhtTm9TSUY?oc=5"
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rZlVkZ3RqanpTMDhqd2lTeG9McVZxQkJObEc2OVZRWWlvRGlCS3Vvb2xNQ3d1Z05TTmdrYjBGWFFyTi1GQ2M5MVd4Zm9pcUdSWHphWDlzR1NDQTNmTU9WOUdMWEg?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "中耳炎"
+        }
+      ]
     },
     {
       "id": "f6f7fbf4b934",
@@ -1340,40 +1556,14 @@
       ]
     },
     {
-      "id": "98e67f24903b",
-      "title": "中醫大暨醫療體系進軍2026醫療科技展陪伴型AI機器人首度亮相- 健康新聞 - PChome Online 新聞",
-      "published": "2026-12-03T07:05:28+00:00",
-      "summary": "中醫大暨醫療體系進軍2026醫療科技展陪伴型AI機器人首度亮相- 健康新聞&nbsp;&nbsp;PChome Online 新聞",
-      "sources": [
-        {
-          "name": "PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRGtJQTZvU3pCaEplZmxFYjVUSVJRUUZTMnk3bWxvTHJnLXAtc0ZuR1JLTkZhWXZwTXI5VDRQYm82MVBmclZFVGtPejBQNjlqYkZiRW1lMXBybTlPbHkza04xYV9RWnBrOGtrdWZpY0E5a05hQU45VlNWM2RldXJzNXR5cDNYaFRrazhmYzVpTEs?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a7abc21d2715",
-      "title": "鼻塞狂吸薄荷棒緩解？醫曝真相：常用恐害鼻黏膜乾裂流鼻血",
-      "published": "2026-12-03T07:02:41+00:00",
-      "summary": "鼻塞狂吸薄荷棒緩解？醫曝真相：常用恐害鼻黏膜乾裂流鼻血&nbsp;&nbsp;三立新聞",
-      "sources": [
-        {
-          "name": "三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93ZnhlVW9NN1FaYnFvUHpfLVdoa2xaSlVfMTY0eG1XblU0YkFvSW9adDltRUJoY01hV0p4OVZlTHhnOEhTTElGTm1XODA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a2dd29bd663b",
-      "title": "中大發表第四份香港兒童及青少年體力活動報告卡過去十年「整體體力活動水平」及「健康體適能」持續欠佳學校支持見改善| 香港中文大學傳訊及公共關係處 - CUHK Communications and Public Relations Office",
-      "published": "2026-11-30T10:45:13+00:00",
+      "id": "ecd6ce613de8",
+      "title": "港怡醫院手機程式病人姓名等資料遭未經授權存取 消息指涉49萬人",
+      "published": "2026-11-24T08:00:00+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "CUHK Communications and Public Relations Office",
-          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQQTNJTWNhNFNDNDQ3RWVhNFpuUzFsZkVvVXdFRzhQYUdvbkFoOVlTSEFGOE1xeVZqUnB1SDZUdmdOcDd1eUtQNkd3RnV6aVE4MVRzRTNqMWdRU0x2VFJXeWVfT1lnVTZEakRzUmVjMFJVUm1KTTVrSzloQ3FXLXJLV0o1NTdxcWdkVEtFVzlSN2hTc2hfYTAxR09HLWJ1WXRJcWRhQ2wyZ01STUdudVQ1ZUJ1RE1GVkNXOW82aXJHa21xdEJNZS0yRHh5eXR1dWphQXRfb21UV2NjZFJucXpjTzB0bHFkV05CaHE1Qk13bUM5c0xCaWR1TVBLTnluTGRiWVE1SWJTc2NyRXhyQ0d1ZFdIU1BuY0hPSmlQTHhUTnJHNjF6b2JtVzhRbjROLVdGY2xHQW85OGxnV0NfSG9SZHFFOHBKNkJS?oc=5"
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPeFVpcDdGNU1iQ2dRUE0yakZqWXVsc0wwSUlvZjllc25ka0Rxb2hYQjdCZTVzTldHWDVvNl9RVjkySjZySWlxRVJOenU3c0VjZGJ1UlNweFBGM29oN1VTNGhoa1lkbnpBUmhhVTFSOGQ1Q3VoTTVuVG55NWpISFdwS0pxMURpalp6a01lX3ltRlFqOUZ1X1l0a0syb1g2SzJQc2UyekpnUENiMmpvNzdLbnBTbGRSSG1yaFB4U1FJOUtKSzJuMjYxeHlpSnVrWEpiZ1J6OXRQUU9XUWx0SlRZWE5pWnhMMzV6WEFodnJrOC1MN19HelRpM3VQemM0SjZoZ255aW83N2ZLMkNaTnRSSnpOUnlWU1dUZmUzWmFOWVBwNE9iTlVQZGFUSkdVTTE2LXByVEFtMVZpb3AybWExeDV0S1E4VmxXb1R1MzdhNHl4eVFTdTBVal9wMEJ6UGJySTVYTW9CbC0xbDV2WkhkbEM1YmM2Yl8wS0k5eXJVRmFrMEE2S0VUb0RtdEFXNzR5bXBsMHFKQmhuaUxfdHBxQ2xKV095Yk5PcVVPN0QyTFFtWWhfMkVZV2tlQmhyNzZoU1JVc0pROUkzZw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1392,17 +1582,227 @@
       "matched_keywords": []
     },
     {
-      "id": "44e78e8f7ca1",
-      "title": "Nick Chan Hiu-fung, Legislative Councillor",
-      "published": "2026-11-17T15:30:00+00:00",
-      "summary": "",
+      "id": "64802abb8f99",
+      "title": "三陰性乳癌術前化療奏效 患者復發風險驟降逾八成 - LIFE 生活網",
+      "published": "2026-12-10T02:30:17+00:00",
+      "summary": "三陰性乳癌術前化療奏效 患者復發風險驟降逾八成&nbsp;&nbsp;LIFE 生活網",
       "sources": [
         {
-          "name": "TVB",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNclc4LTlPaUJQYnJiQi02dHpuMHQwR1V4TXd6ZnpJSTQzMU1kRVo2VDdTX1dVNVluQ1pYZGJJWmtCeWtsdGo3bGxxdENZQjdPb0VyWi1KaFFkVWxWYzZTNlhsWkFyeXVwenZET3d5Wm1BVzJtd29Ta0xDMHZyTmRzVUwtLTBjZ1ZTMVZnZGhhWWE?oc=5"
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOWW9Dd2NGVGJ0UGE2RHctT2JCaUlnNkFWM0Q1MWhGNV9DR3JYWUN3dkVwTEVUMzUzc3Y0eThqLUFjc09qV05UV1Fxb2hxNmtYRE9jYm11TGI0WFNDRUR0YmxYZk1lU0Nyb0drVXpJZ1NsMmpKeFg2Y0NDVnZtS0RSelJrZ3FJVVdvZlIycVh1eVExaTk0VU9qVUlEVEFRLVc0MzRxSkJ4Xy1WRjhrcTNWWU1KQm9Xc0VuMTBuM1U3MExxZTFOYzFlNlpRTm9XZVlNMVhMc2p2UUdyUW9GWFFtbEowblJCeGczTXdFel9HRzcxeGI3YVlMandfU0ItT1VnSFY0ejZEWW5qaWd4UkRnTnJ2U2ZMWGRNMllaNl83MlRKRU93eV9YMUNhb21rWjJnMVM1ZklSckVYS2UweTVMd3MzcWxyRzJjYUlsWXI2OUw?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "estrogen-receptor negative breast cancer",
+          "keyword": "三陰性乳癌"
+        }
+      ]
+    },
+    {
+      "id": "35d30a0c59f7",
+      "title": "HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療",
+      "published": "2026-12-10T02:16:01+00:00",
+      "summary": "HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療&nbsp;&nbsp;蕃新聞",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUVkwZm1MRV9GVm5kWXhhS2tSLV9tMTROOV85bjFFZGhxVHhXRy1XTEZHRm1tRmQ1bWpHeFlnOGxtbW1OWm9TS3dKU25faFp4dEE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "腫瘤"
+        },
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌"
+        }
+      ]
+    },
+    {
+      "id": "1d1479f2302d",
+      "title": "小孩得流感全家接著倒！醫提醒：7大族群應重視肺鏈防護、選疫苗關鍵？",
+      "published": "2026-12-09T07:06:08+00:00",
+      "summary": "小孩得流感全家接著倒！醫提醒：7大族群應重視肺鏈防護、選疫苗關鍵？&nbsp;&nbsp;三立新聞",
+      "sources": [
+        {
+          "name": "三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ONDl2dFhpZEhjeVJFN0NTVkdIRmZqR3FGOE9YS0w2Q3BnMUUxclU1X1NHcmVFQ0M0VFk5b2hJejUwcDJsNVF2UjFGY2Y?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感"
+        }
+      ]
+    },
+    {
+      "id": "12f64ba3b14e",
+      "title": "鼻水鼻塞夜夜難眠 長安醫院複合手術改善頑固型鼻炎",
+      "published": "2026-12-08T08:53:40+00:00",
+      "summary": "鼻水鼻塞夜夜難眠 長安醫院複合手術改善頑固型鼻炎&nbsp;&nbsp;觀傳媒",
+      "sources": [
+        {
+          "name": "觀傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HZ3ZIdjdxc1pnZUJqS3V1X25sNFVzYnVvSGxHODB2Q1dXTjdDMEc5eFpFbzZXcUYwMFViWkxMeVhTc0RGMEJjYTNJcGpSRnBMNlBmTVJZUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "鼻炎"
+        }
+      ]
+    },
+    {
+      "id": "e8144a0bd51b",
+      "title": "鼻水關不住、鼻塞睡不好？ 複合手術住院一晚終結多年鼻炎「後鼻神經阻斷」精準降敏「微創下鼻甲術」暢通鼻道",
+      "published": "2026-12-08T06:37:00+00:00",
+      "summary": "鼻水關不住、鼻塞睡不好？ 複合手術住院一晚終結多年鼻炎「後鼻神經阻斷」精準降敏「微創下鼻甲術」暢通鼻道&nbsp;&nbsp;newsdaily.tw",
+      "sources": [
+        {
+          "name": "newsdaily.tw",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12YmgxVHV6c2VJUkJqV2huY3kxMldESzZ1clBXZWxGcFRvWjhmSlRoQWxzWE9RVmNhOXgyN19VS1JFSmdmTWhENnExMEZndw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "鼻炎"
+        }
+      ]
+    },
+    {
+      "id": "569ed1a66881",
+      "title": "日本研發合成糖導航奈米顆粒 mRNA 癌症疫苗精準直擊免疫細胞 - LIFE 生活網",
+      "published": "2026-12-08T06:20:29+00:00",
+      "summary": "日本研發合成糖導航奈米顆粒 mRNA 癌症疫苗精準直擊免疫細胞&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNUlpFT2NTNWFvaWVNb041UEc5YTB6ZHk4bDBpd0FSa3M0SFhVc1FvUU1uZFRfYkZseENHTnNwdFhFMjVvUGxpNXY4NGRvOVE2WXUyS0poVU5sVGxJX05hSmc3b3JyV19OYTRFYWYyQWE2Q2FkaDhYazhHZGsyMXRYbjNCajhQLXF4REd6QWhDcUt5SWd4TW9DREVNRmJXUi05ck5BS2xORllPOC1qZ3JCOHVyTE4wUFhaZUhfRm1XMmMzakJCRTlxWDk4UWEybnE1SjlaMTJCMFhiSWJLcG9OXy04VjlKdkJYbnBXVE93UjNPdlRjTVZQM0FKcGNqcmZCSUJlVVBFZzlmamJsWGhKS3BiRWNQN3pRNVF0Vm5BVmY1YV8xRkRWbU5FZURDMVVwNVJ4czBJT0h5OG8yQ1RtM0k0bGY2XzREaVEtZzNWRmxPWUExZUZ2aU9xcmVKTkhFQm9XMU16RmxsWHFDSlNV?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症"
+        }
+      ]
+    },
+    {
+      "id": "67227cf89e92",
+      "title": "鼻水關不住、鼻塞睡不好？ 複合手術住院一晚終結多年鼻炎",
+      "published": "2026-12-08T04:30:32+00:00",
+      "summary": "鼻水關不住、鼻塞睡不好？ 複合手術住院一晚終結多年鼻炎&nbsp;&nbsp;蕃新聞",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mYm5QdlBoOGlMSHV0NEJQTEpGZmt1dUNKMi1xbXctdFVuRVpzX09mXzhJMThad0dKWWlaZ1hDbEZKS2pkLWo4QVRtZ2VVMndZY0E?oc=5"
+        },
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNYlp2OEdZNFpURFR6a2tEbjFyUF94aWlxcjg4MDk2Q3lMZHBVV09PS3RmOTVaQVVlcnkxcjloTjV0dUlYbDhxbG45aUdRdy1SMWhOMmhZUG8xSkxiZ2xWdzJ6NHk4cjQtTGpDd0xRWUtHTmdEeW9sT2tfaWpQQmRlX3VrWkJEWEthTUUwVWwyejFIQVBrOEt0ZzNXOWpGWkFadVFQTjVoSGpoUjVhcE9tQldfRGVfdkRKRXNOMmN4anNRaHNtTXJFMmZncTdTckd4bEpRNkd5SkJpVlpYUTRYZ3RYX1Y3bFFYYXh4ZktrcFVFYVlRdFRhOUZiNHVjXy1RelJqQ2RzUU1kWFAtNlRwUlZiS2VadXJiemhVRWNQM1ZmOUF4ZnY2eEFOZXp3RTlWSW9EQjZPR3MzTTFfNW5fV1Blc3YxcENDYmV1SExaQVFFOFhlNGFFRHJZUmZSUnNqYlBKUTlEc3g4Zw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "鼻炎"
+        }
+      ]
+    },
+    {
+      "id": "f97dc9336d32",
+      "title": "乳癌轉移腦膜新療法突破 中位存活期從4個月大幅拉長至3年 - LIFE 生活網",
+      "published": "2026-12-08T01:07:32+00:00",
+      "summary": "乳癌轉移腦膜新療法突破 中位存活期從4個月大幅拉長至3年&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNa1ZvQzJXaGh5a2pqWEQwdlFrVkJLTk1PdDkweFRqMmNOdFd1aTIxVDdjR25yVXUySDlpUjZIbldxcGw1Y1FRNHdWc2g3d2RkTmJHZmtYd0l0QlVPWGJrMXFQU19DZzZlWC1zb1ByMWt0ZHZvWG56YTJnZnBYUDhkaFpPVWJveEVXVlF6a3lJZWhnOGlBbWU0enJYUEZ3V0p1a2t3UGpseVJ3anlRTXBXaHktQmlBbXZwQWZwNGpQUnNYczNKNVJkbWpTS1N1bDNhWWpBQzRPZWN6SVMyM1pWX1IyaWRZbGNlRDZRX0FzQ0NnQW04N245cmMzVno5dnAwWThMR1BFV182cEU4MUt5NGZLbGVrSFI2VVpzV18tX2pqd2ZfbWJBcUwxRjZQcC1Rd1VyS2J3dGxDM21oVEtVLVY5bHYtdzhXYS1NNWMzc0F1bzl6WndOMkRPcFdGb2hQdGxZbkt1Q1I1OGtad0lOaGdiLWdBaDQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌"
+        }
+      ]
+    },
+    {
+      "id": "d3fd9060cca0",
+      "title": "乳癌免挨刀成新趨勢？美法頂尖醫學中心探討冷凍消融取代手術",
+      "published": "2026-12-07T02:05:25+00:00",
+      "summary": "乳癌免挨刀成新趨勢？美法頂尖醫學中心探討冷凍消融取代手術&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxORENDUUtYa0pld0YwQzA0SGtwTVRmT1ZNekZWVXhvZm9iN29LdTc4YjBidTVzem9KUG05cXNJYVg4ZGRud3Y1U25DZ3Q2cG9CcTU4TnhFMGtGWjBRUmx0SlV5RERHZkFYaVdwZ19QSHNqNzgxXzVuZ1UxSlh0MDUtenRsV0hBRHFKRFNyancwMGRMaWNrbHpiZWRRdTZwZkFXeFhDMmRTWWtiOXpvQkRqXzUwaFFfUjRrWVVsOXl2R2QteWZsVFFkT2tEVnNPZHFESk9iQXhqMWxhNkFSa0VJNXd1N2swQlVwREYzSlFVYW1iVVU5RXpaOFo3Q09HU3JqdEtQOFlQU2JjeDhCSi1ISmZfWllDY0RmTnhfd1ktTnRvTTN4N1dVRmk1S0dBTjZ0QUJLb0F0UHNWS3Y1bm9keWsxbw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌"
+        }
+      ]
+    },
+    {
+      "id": "c08f6e72b068",
+      "title": "醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天",
+      "published": "2026-12-06T07:41:56+00:00",
+      "summary": "醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天&nbsp;&nbsp;民報",
+      "sources": [
+        {
+          "name": "民報",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症"
+        }
+      ]
+    },
+    {
+      "id": "db408fc83d10",
+      "title": "社區癌症診所擴大生物標記檢測 轉移性乳癌存活期大幅延長 8 個月",
+      "published": "2026-12-05T06:31:15+00:00",
+      "summary": "社區癌症診所擴大生物標記檢測 轉移性乳癌存活期大幅延長 8 個月&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPSjdkaDRTX2dXZUVHWnV6ZGQ4cDZwRkRETUhEMlQ3a0g4US12NTNtcVNoNUhDQ1NWSmx5alhRTXdiMnZQZVBzVUNFdnpBM0E1RXlsTG9xUjJVNWN2SWxmSHVTRDg0Z241Z3ItUDRFUmREaFNoMGNhaUdXbG4ySlNidG16S1ZjMEVVN2ZqbDM5Z0treGxHWjVnb2UzUWdFR0Z5YnpSY3U3Y3JLVnJXUGNLMm9fZHpnbHlGS0NoaENuTy1ha0M2SFM0ODdMdUpYZmhJSVkwMC0wdmJYRUJGYm1TaVFMckdnNzFHRWs4bDdIMHUxcEtoZnpLRXg3Wi1sRlZDQ3pMN0JzdkdNVmkyeXhIVS1JMGNDbGlNNjBPZFl0MlJvNFVfS3Q4X2ljVm1wRUpVeG9RZGtBTENnRHc2RkR2MnNnM1pwNUtERjVCTk9R?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症"
+        },
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌"
+        }
+      ]
     },
     {
       "id": "9b792be21afc",
@@ -4824,25 +5224,6 @@
           "type": "indication",
           "name": "generic_cancer",
           "keyword": "癌症"
-        }
-      ]
-    },
-    {
-      "id": "fd352c436d8c",
-      "title": "討論牆 | 擤鼻涕做錯恐害中耳炎！醫示警「2現象」代表過頭 正確3擤法曝 - LINE TODAY",
-      "published": "2026-12-04T14:58:21+00:00",
-      "summary": "討論牆 | 擤鼻涕做錯恐害中耳炎！醫示警「2現象」代表過頭 正確3擤法曝&nbsp;&nbsp;LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rZlVkZ3RqanpTMDhqd2lTeG9McVZxQkJObEc2OVZRWWlvRGlCS3Vvb2xNQ3d1Z05TTmdrYjBGWFFyTi1GQ2M5MVd4Zm9pcUdSWHphWDlzR1NDQTNmTU9WOUdMWEg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "infectious otitis media",
-          "keyword": "中耳炎"
         }
       ]
     },

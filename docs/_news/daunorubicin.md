@@ -44,6 +44,26 @@ last_modified_at: 2026-12-10
 
 ## 相關新聞（50 則）
 
+### [HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L3）、預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）、預測適應症「ALK-positive large B-cell lymphoma」（L4）</span>
+
+來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
+
+---
+
+### [美癌症五年存活率達七成創新高 標靶與疫苗迎醫療轉折點 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPZDBJcUJZc2tid1BZdGJ6WGtSd1c1VVhJY1Y0UTRxc1QtclM3Tmh5cXpPOEQ3YllqbHhJMXJZZXRneXVFczZXYUpXTklydWZYTHpBRHg0aHlfdXJmdG1xSXVmZDVVZ29zcDI4cUFtUU9nVzFVNG1sdnRHRGgzZWRPdXpwZTlEaG5zay1kT251YkladmJ3MGhPMnY0QnJ6NzVfSFY4dWxEbTNwa001c3MzOVhveE5XSmZiN0s2RFNiRmcyQVIyVjhCdmZQa21DeG1WZUFYSTRGcmpIOWRMZGxMUDdURWNqVUJkbFRTUDY2bEpMZFpVQ3gxazdKaGE2U1FBRVdQYXpDV3JzTlNNZVJESTZNSWVGbTc0UVBzclFYZzQxX3FyQWdxN21ucEpqQmsxaW9ickFNckdKQktTYmpXdjU3ck8wWUNJdEQ0N294WnRWVXFOY2E1U25jbVNzYWFYRWtlajdacm9kUENYYUQ0TThpSUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L3）、預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）、預測適應症「ALK-positive large B-cell lymphoma」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPZDBJcUJZc2tid1BZdGJ6WGtSd1c1VVhJY1Y0UTRxc1QtclM3Tmh5cXpPOEQ3YllqbHhJMXJZZXRneXVFczZXYUpXTklydWZYTHpBRHg0aHlfdXJmdG1xSXVmZDVVZ29zcDI4cUFtUU9nVzFVNG1sdnRHRGgzZWRPdXpwZTlEaG5zay1kT251YkladmJ3MGhPMnY0QnJ6NzVfSFY4dWxEbTNwa001c3MzOVhveE5XSmZiN0s2RFNiRmcyQVIyVjhCdmZQa21DeG1WZUFYSTRGcmpIOWRMZGxMUDdURWNqVUJkbFRTUDY2bEpMZFpVQ3gxazdKaGE2U1FBRVdQYXpDV3JzTlNNZVJESTZNSWVGbTc0UVBzclFYZzQxX3FyQWdxN21ucEpqQmsxaW9ickFNckdKQktTYmpXdjU3ck8wWUNJdEQ0N294WnRWVXFOY2E1U25jbVNzYWFYRWtlajdacm9kUENYYUQ0TThpSUE?oc=5)
+
+---
+
 ### [HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUVkwZm1MRV9GVm5kWXhhS2tSLV9tMTROOV85bjFFZGhxVHhXRy1XTEZHRm1tRmQ1bWpHeFlnOGxtbW1OWm9TS3dKU25faFp4dEE?oc=5)
 
 2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
@@ -51,6 +71,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L3）、預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）、預測適應症「ALK-positive large B-cell lymphoma」（L4）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUVkwZm1MRV9GVm5kWXhhS2tSLV9tMTROOV85bjFFZGhxVHhXRy1XTEZHRm1tRmQ1bWpHeFlnOGxtbW1OWm9TS3dKU25faFp4dEE?oc=5)
+
+---
+
+### [癌症成因｜壓力大常發嬲會生癌？營養師拆解迷思 一文睇清8大癌症真正元兇 燒賣餃子是加工食品？ - myTV SUPER](https://news.google.com/rss/articles/CBMilgVBVV95cUxQa0l1WXl1VlJ4VUVGY2RnU3lSTl84a2hhSlhXd2tEY3psd2ZjRDdjNHFJaEFxWFlNNXRtb09IZmVRTE1YcWpHYjVEWlBOZ2dpa2FqOWRyNzBvbUNCVkJQOUZNUzA5ZDdVMmN3YktXWS1tZVI5NWhCUnZMWlNtV0pUYWFyNHItM1A0c0o4V2FjaWJiaEI1bXp6U0dNNktaRFJwNjdKNlYzMklMdGI0bXhNbUhkdmUyaEctTW9ScGJ4cUVYaFlZb1FHUGc5dmw2VVhJZ21sUXB4Zm04Tzg5MWZsOWxjTV9PU2p0Tzcwa242WVJHZm1DemJoN1B6Y2dCY2Q5dTcyb2VIXzFpbHl1VmVhOVBmRlBNNDl5WjVENDZWNEpYTUFKVHFNUFJJcnVZRWMwTktLcktaTWRWMG9odDFQeHc0MHpnU1lzSUYyLWp4T2QteGVqWGxOSVRBSF9KUFh3aVppNmY0ZV9aSlFiZGlkRVJRZkJmd19vbW5RMzhRYzZRQXZQRG9XSldRWEN5eGlfSmFiaXJxQ2xYbkhjTlJfa1FDMnJxQjV2NFd5cE9GT0FtTEIwU2VtSEdIREU0QkJtV3RWendNb213Z3JQcm82UzVGYkVuMjlfa1Flb1dQdV9nbjAxeE9rSWZfT0VMdlJWRk5PLVpZMG5PTG5NeGhFbmc1ZGZvbDRzRHhKZ3poOEdvaUlmU1VBWWtJOHN1U3pNTlFQNHcxczg2dkFUUTlRS2hzNTEzamstRGZ0SXJ5NWdoYTh4VFJ4dEVFSW9yNk5vSFBlYldtZVpoM1RmRHhVTWp3MkRYNEdMYkpxaXJ5Vm1xTkVCZmJLYVdVcm1xMXEtd2lwcWVCQkRDX1BRQUtSUGNVY0ZfQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L3）、預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）、預測適應症「ALK-positive large B-cell lymphoma」（L4）</span>
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMilgVBVV95cUxQa0l1WXl1VlJ4VUVGY2RnU3lSTl84a2hhSlhXd2tEY3psd2ZjRDdjNHFJaEFxWFlNNXRtb09IZmVRTE1YcWpHYjVEWlBOZ2dpa2FqOWRyNzBvbUNCVkJQOUZNUzA5ZDdVMmN3YktXWS1tZVI5NWhCUnZMWlNtV0pUYWFyNHItM1A0c0o4V2FjaWJiaEI1bXp6U0dNNktaRFJwNjdKNlYzMklMdGI0bXhNbUhkdmUyaEctTW9ScGJ4cUVYaFlZb1FHUGc5dmw2VVhJZ21sUXB4Zm04Tzg5MWZsOWxjTV9PU2p0Tzcwa242WVJHZm1DemJoN1B6Y2dCY2Q5dTcyb2VIXzFpbHl1VmVhOVBmRlBNNDl5WjVENDZWNEpYTUFKVHFNUFJJcnVZRWMwTktLcktaTWRWMG9odDFQeHc0MHpnU1lzSUYyLWp4T2QteGVqWGxOSVRBSF9KUFh3aVppNmY0ZV9aSlFiZGlkRVJRZkJmd19vbW5RMzhRYzZRQXZQRG9XSldRWEN5eGlfSmFiaXJxQ2xYbkhjTlJfa1FDMnJxQjV2NFd5cE9GT0FtTEIwU2VtSEdIREU0QkJtV3RWendNb213Z3JQcm82UzVGYkVuMjlfa1Flb1dQdV9nbjAxeE9rSWZfT0VMdlJWRk5PLVpZMG5PTG5NeGhFbmc1ZGZvbDRzRHhKZ3poOEdvaUlmU1VBWWtJOHN1U3pNTlFQNHcxczg2dkFUUTlRS2hzNTEzamstRGZ0SXJ5NWdoYTh4VFJ4dEVFSW9yNk5vSFBlYldtZVpoM1RmRHhVTWp3MkRYNEdMYkpxaXJ5Vm1xTkVCZmJLYVdVcm1xMXEtd2lwcWVCQkRDX1BRQUtSUGNVY0ZfQQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「癌症」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L3）、預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）、預測適應症「ALK-positive large B-cell lymphoma」（L4）</span>
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMi0ARBVV95cUxNSFRPX3oxaHRqLThheDVZdXlDeWVyV25Mem9oelZCUkhjN1kydC1hcjJaQnp0ZW12bm5HaDIyNWJfZG5OcEtsekZCRmctaWF5c0haSFB2RjZKWHJxM2VacVRuNWU2aE1sQ1FXbndGNGYzM1FhUGFsN1NTaW9Oc1hJNHk5M0luSl9NSExQRGFuOHpXRWlURm9FSEJ5MkRhSkJ5a3pXU01SVldjUk1ub2xsMUVBRVlKT0w3NFZJUktEWWxxVWNaRVEwWjhtYllMX2dVVlZXc1pHcnlQbEVqQ3pKenp2UTNBWTl3NXUwRWViVFlFd1poNG1hNUNmNzlkX19Gc0wzb2xyd1Rsb3YxYnJXVlJreDhsdU85SmRxUU1CTEVzdDZDVUl2QllVMjFNQ2ptTHlVZm93YzVmbTVuaTRQZXlDS1hhUzZ5eTJHT1VFZHI1SDJFUzFRYmFIOUFta1lyVWdyY3NMMXJLOUVLb1BLdFpNRTlLVjY2UXROUVQtaEw4QXVZT3VMbF9NRVlpN2V6dE0yRUtrTFNMeENSWU1HV3lWZE40U1FzbG9sLWVUQW00QzNQbDV1SXpsanVYdnN4NWJVTEdWbGcybGN1UTcxNzB5eTZjZ0txWjBEY1JuZkZoLU1XT1lPSXZxOHY3U05MYkNvdVM5RzdNR19mNGlCOTNGNlJrRFJjTlRFVFo5cXI3NDVhcjRZQmk0VW9Mdzlqazh1MmRkRGliR0xpWXMzVjdBMGZDVGU2RjZidGwzRWNWbi12Y0haTV9LUHRzSnk4?oc=5)
-
----
-
-### [中醫醫院加推5專病項目 涵蓋柏金遜腫瘤協同治療](https://news.google.com/rss/articles/CBMid0FVX3lxTFBSeTdhRnUzZWJ4MmpBZG5sdW9aUm9DUnY2NWp4Mm02c3B1ZnZrWFlWUUpDSnd5TF9vSk91cFJub3duQlQ4dGpMVHhuNm45VHhTUnJzajZ0QWZtai1YTjNwQmRyYVR1aTh5MjV0VGROZFV1ZkJkYzV3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L3）、預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）、預測適應症「ALK-positive large B-cell lymphoma」（L4）</span>
-
-來源: [香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTFBSeTdhRnUzZWJ4MmpBZG5sdW9aUm9DUnY2NWp4Mm02c3B1ZnZrWFlWUUpDSnd5TF9vSk91cFJub3duQlQ4dGpMVHhuNm45VHhTUnJzajZ0QWZtai1YTjNwQmRyYVR1aTh5MjV0VGROZFV1ZkJkYzV3?oc=5)
-
----
-
-### [癌細胞為何不肯死？科學家尋找「死亡開關」，為癌症治療開啟新希望](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwVG8xejlDX043djJnaXRKa25DWnNJUVdZbkpFRmNnSVhtSERCdjRjSnpfT0hUcG9iam10TlZTcWpwSktPODdHWG14Q2xla0g2dklB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L3）、預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）、預測適應症「ALK-positive large B-cell lymphoma」（L4）</span>
-
-來源: [康健雜誌](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwVG8xejlDX043djJnaXRKa25DWnNJUVdZbkpFRmNnSVhtSERCdjRjSnpfT0hUcG9iam10TlZTcWpwSktPODdHWG14Q2xla0g2dklB?oc=5)
-
----
-
-### [香港中醫醫院增腫瘤治療及帕金森等五個專病項目](https://news.google.com/rss/articles/CBMib0FVX3lxTFBOQVpUUXhNelpmYXJsY1V5YUhMZ2RyZ09udThaczRpSjRHd21wSURUTmhqOHlfeE1LTXdIM3NIMFRHX2FicEUxNWVqZTZibUJqOUtRV0hSN0FqR0lhX3pNR3ZNZk9rWmtwQnJNU2hoZw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L3）、預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）、預測適應症「ALK-positive large B-cell lymphoma」（L4）</span>
-
-來源: [www.hkcna.hk](https://news.google.com/rss/articles/CBMib0FVX3lxTFBOQVpUUXhNelpmYXJsY1V5YUhMZ2RyZ09udThaczRpSjRHd21wSURUTmhqOHlfeE1LTXdIM3NIMFRHX2FicEUxNWVqZTZibUJqOUtRV0hSN0FqR0lhX3pNR3ZNZk9rWmtwQnJNU2hoZw?oc=5)
 
 ---
 

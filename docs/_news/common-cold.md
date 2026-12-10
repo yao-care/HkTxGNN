@@ -3,7 +3,7 @@ layout: default
 title: "感冒 (common cold) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "感冒 (common cold) 的相關健康新聞報導。34 則新聞、11 個相關藥物。"
+description: "感冒 (common cold) 的相關健康新聞報導。35 則新聞、11 個相關藥物。"
 permalink: /news/common-cold/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="感冒 (common cold) 有什麼相關新聞？">
-<strong>感冒 (common cold)</strong> 目前有 <strong>34 則</strong>相關新聞報導，11 個相關藥物。
+<strong>感冒 (common cold)</strong> 目前有 <strong>35 則</strong>相關新聞報導，11 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 相關新聞（34 則）
+## 相關新聞（35 則）
+
+### [健康網》流鼻水不一定是感冒！ 醫揭2關鍵恐是鼻過敏](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55NF9GZkpqVF9STVhwaEhlV2ZYRHFqeDE2TXZYeWx0ZlJfTkpkbEQ4X2g2N2dTS2pjb1lCY2hkZGhZeVNIZktqeGVpNHNUZUdidzNJcUNldUdhU3l2MHJuVVUxWUo?oc=5)
+
+2026-12-10
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55NF9GZkpqVF9STVhwaEhlV2ZYRHFqeDE2TXZYeWx0ZlJfTkpkbEQ4X2g2N2dTS2pjb1lCY2hkZGhZeVNIZktqeGVpNHNUZUdidzNJcUNldUdhU3l2MHJuVVUxWUo?oc=5)
+
+---
 
 ### [小朋友轉季流鼻水咳唔停？拆解感冒/鼻敏感分別 附噴鼻劑使用貼士｜健康專訪](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVkxtQm5tTFNnZUx1MW92NHExTTl0VnNIbEFHUHVVMm9hS3VudmxKZXJhMm9MV19oa1I4akpMcHVGemZZUDIwcUU3R29FT1J4c0tjYmZVSHFqSS1fVWN6TTBDWUh3REg1SE01UERMTFQ5enMwT0ZPTUxiZi11Z3ljVGZHc054UVhCdHNfS3Q3X1ZlMktJc3djeGxsR0NSdExQYWpCVDhYUEpWMFVBUnFZUzFSSjNNZXk4UV9FNkV4RUtNYWd5TlltV19UcVExcUxHdG1Bd3B6b0otZV9YTFQ0bjMxUFdkbDN2d1hQODhva0FEbWt1cnA2MURDdjYtTlcyY0xnMnFGUmtqQnZiN1JPS1RWd0xpb2kyMGVRbW5SS0hTSWpDaEpkSEIyS0Z1bmJaYmd0N3JISFhKYUpXOHVaRkU4U3ktcllNVzI2N0RqQTUyWDlaNHZxSNIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
 

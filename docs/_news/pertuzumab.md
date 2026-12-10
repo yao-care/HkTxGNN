@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Pertuzumab 有什麼相關新聞？">
-<strong>Pertuzumab</strong> 目前有 <strong>31 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Pertuzumab</strong> 目前有 <strong>35 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/pertuzumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（31 則）
+## 相關新聞（35 則）
+
+### [HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
+
+---
+
+### [轉移性乳癌現「卓越反應者」 研究揭兩大基因突變關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQS2tWZ1RoT0lsbWR6UWFKekFrT2pDUjAtZ0RCXzZZYUxPcm1yQU1Fbjh6UmpRd2dVRUNRNHY2c3dBSGZ5Y3V1NV9vVHdwdjE2X2ZnbzZyaWduQzNPS1Q5azNFT2dtRUtBMzJxSFZ0RVZlOFFIX1M3dVkyOUYzbUI4X1dsajdNOGlCVkc4a1hyVzEtQU05RmNneGRkbDR1RHpYN3NtQy1zVTQ2dHY4VU85d2hPTWdvUTlsQk9tZ2NPTko4NmJCR204bUxPaDJWMVRGS2J3d05DWm5tMnpWN2dFTGhXR0dIQS1hNlBIR19Ob0QxWS1kbEdBQTlMNTdvbUxES0tqYWhOYkxoRFJVenBSZ29hYzBCOTNVNTFmdzBKdDlQMGtycVRnd2cxUExId1Y4Vk12V3laa09BX2R2QTZTSzdzRS1QZkpXZTVuRldaMzF0dw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQS2tWZ1RoT0lsbWR6UWFKekFrT2pDUjAtZ0RCXzZZYUxPcm1yQU1Fbjh6UmpRd2dVRUNRNHY2c3dBSGZ5Y3V1NV9vVHdwdjE2X2ZnbzZyaWduQzNPS1Q5azNFT2dtRUtBMzJxSFZ0RVZlOFFIX1M3dVkyOUYzbUI4X1dsajdNOGlCVkc4a1hyVzEtQU05RmNneGRkbDR1RHpYN3NtQy1zVTQ2dHY4VU85d2hPTWdvUTlsQk9tZ2NPTko4NmJCR204bUxPaDJWMVRGS2J3d05DWm5tMnpWN2dFTGhXR0dIQS1hNlBIR19Ob0QxWS1kbEdBQTlMNTdvbUxES0tqYWhOYkxoRFJVenBSZ29hYzBCOTNVNTFmdzBKdDlQMGtycVRnd2cxUExId1Y4Vk12V3laa09BX2R2QTZTSzdzRS1QZkpXZTVuRldaMzF0dw?oc=5)
+
+---
+
+### [三陰性乳癌術前化療奏效 患者復發風險驟降逾八成](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQmlSbGZIb2pBbVBXdVdtSEFQN1FQbURwNVAzT3MybGJLV0xmc25ZTHBrWDYtUGpzZGlQOTEyUWZodVJKYkdQcXJ2dHE4Sk52R2hnOEdhVXltTWRJNm9CY2VVb1dQRmdoNVFsZFFhNTJvUDB2VHh3bEl2REVrb1RmU0J4bHZmVDVxUlV1TVUzaGh2aXlyd3NxNU82SVZnUXphVXJweVlJV2F5UmdvQXdwb2g1UTV2Rm5LcFJ4Ulc0SWt1WDl0aXNuRDNQU1UxZFdVRXM4X0FOMlNPa2lGSV9QcmdFUXZsQ1ZkQzJ3Mnk4QTh5aWd6cnBLZGZXOE5SSTJXVkJpNVBxRHBXYWVnb21ycGpncWd1OHhFYVRyclRpa3hXOHg3ZFFUZg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">三陰性乳癌</span>
+
+<span class="news-basis">對應：「三陰性乳癌」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQmlSbGZIb2pBbVBXdVdtSEFQN1FQbURwNVAzT3MybGJLV0xmc25ZTHBrWDYtUGpzZGlQOTEyUWZodVJKYkdQcXJ2dHE4Sk52R2hnOEdhVXltTWRJNm9CY2VVb1dQRmdoNVFsZFFhNTJvUDB2VHh3bEl2REVrb1RmU0J4bHZmVDVxUlV1TVUzaGh2aXlyd3NxNU82SVZnUXphVXJweVlJV2F5UmdvQXdwb2g1UTV2Rm5LcFJ4Ulc0SWt1WDl0aXNuRDNQU1UxZFdVRXM4X0FOMlNPa2lGSV9QcmdFUXZsQ1ZkQzJ3Mnk4QTh5aWd6cnBLZGZXOE5SSTJXVkJpNVBxRHBXYWVnb21ycGpncWd1OHhFYVRyclRpa3hXOHg3ZFFUZg?oc=5)
+
+---
 
 ### [三陰性乳癌術前化療奏效 患者復發風險驟降逾八成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOWW9Dd2NGVGJ0UGE2RHctT2JCaUlnNkFWM0Q1MWhGNV9DR3JYWUN3dkVwTEVUMzUzc3Y0eThqLUFjc09qV05UV1Fxb2hxNmtYRE9jYm11TGI0WFNDRUR0YmxYZk1lU0Nyb0drVXpJZ1NsMmpKeFg2Y0NDVnZtS0RSelJrZ3FJVVdvZlIycVh1eVExaTk0VU9qVUlEVEFRLVc0MzRxSkJ4Xy1WRjhrcTNWWU1KQm9Xc0VuMTBuM1U3MExxZTFOYzFlNlpRTm9XZVlNMVhMc2p2UUdyUW9GWFFtbEowblJCeGczTXdFel9HRzcxeGI3YVlMandfU0ItT1VnSFY0ejZEWW5qaWd4UkRnTnJ2U2ZMWGRNMllaNl83MlRKRU93eV9YMUNhb21rWjJnMVM1ZklSckVYS2UweTVMd3MzcWxyRzJjYUlsWXI2OUw?oc=5)
 
@@ -77,6 +107,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「三陰性乳癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiswJBVV95cUxNOVB4TFdCelBkWHpfUy1ZYWxEaTVyLVhDWkhYZWpGbklHbFpjcEZQWkt4RW5nVHJ4MUtMMkVWamtHaWN6WEpVU1NWRHB4VEk0VXA2c1pOSmF3Z1JJb2hkUE1hTl9sZFg4bDFfMTlzc2VSMlkyX3F1X0ZvTUYycXhVSnJrR0lEWEZqb2ZIQ3liQU9wbVE4eWpsOGVPY3E3V0ZsNi1acDc3Z2tTUFVqVTNYR05JZndOb0UtVW9iS2pjcndvandGT2lOd0ZvWkRLc0I0T04zWGNydVFJUDRNdHFTb3d4SFFUUVoxclY2WERWV1I2WUk0aF8yWkgzeU95QmxCUXhqdmo0bTVNRFhHTnFpWEdNY0N5cXRFT0RHdzBQRUdHR3YzNXlNVm9tWDE4MVNBSW8w?oc=5)
+
+---
+
+### [全球抗癌資助新進展 乳癌獲逾90萬美元助攻、美軍肝癌成焦點 - LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQbUduMWxOSWYteklNRHo3eEs5VmgzTXlwcDE5QlJLUllvdHdEZ202em9kckVsdHl3QTdNdXMxeEViU2lJSUhGMmkxcHVNT1piQXdVU0EzNDI5S3pMTF9pR19wNEF6dGkycFdMYTNTeUZPVVg1TFJkU3hubHJLQkU2MVA5blFfOWtzLTJUX19ibmxKWGVjUVlOVjdfclgwblVtc1dLb3NFT0xDMVRNVnpoVnFzRTlpaVJ3ZGxwRGFHYU9HMmJPellRZl9QTS1kbTYxMlloUm9QOE0yRlNEVWxOT2YyQUpOQlZfU191dGhSWU82cW9mbzRqTWltRFhoUmZhYl8xZnlCclgzUW55ekxKdThHNWtiRnprcmI2VGlUcU1HTEg4Mjl5ZU5oQVgxb2dGUS0yNGhRNkJnWDFITFotNkUtd0dITm56Wk9JZzZIb2F4eDYtTU42Znp0QlRBWEtmeWQ1S2xhNkNHZ29ZRjNnR2Z5MTdvTlhJ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQbUduMWxOSWYteklNRHo3eEs5VmgzTXlwcDE5QlJLUllvdHdEZ202em9kckVsdHl3QTdNdXMxeEViU2lJSUhGMmkxcHVNT1piQXdVU0EzNDI5S3pMTF9pR19wNEF6dGkycFdMYTNTeUZPVVg1TFJkU3hubHJLQkU2MVA5blFfOWtzLTJUX19ibmxKWGVjUVlOVjdfclgwblVtc1dLb3NFT0xDMVRNVnpoVnFzRTlpaVJ3ZGxwRGFHYU9HMmJPellRZl9QTS1kbTYxMlloUm9QOE0yRlNEVWxOT2YyQUpOQlZfU191dGhSWU82cW9mbzRqTWltRFhoUmZhYl8xZnlCclgzUW55ekxKdThHNWtiRnprcmI2VGlUcU1HTEg4Mjl5ZU5oQVgxb2dGUS0yNGhRNkJnWDFITFotNkUtd0dITm56Wk9JZzZIb2F4eDYtTU42Znp0QlRBWEtmeWQ1S2xhNkNHZ29ZRjNnR2Z5MTdvTlhJ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Levofloxacin 有什麼相關新聞？">
-<strong>Levofloxacin</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Levofloxacin</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/levofloxacin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（12 則）
 
 ### [鼻竇炎、中耳炎多是「肺炎鏈球菌」惹禍 醫示警染「侵襲性血清型」恐奪命](https://news.google.com/rss/articles/CBMi4ANBVV95cUxQN3lMOXJaVGRza2lfWTdsZWxndkt5dUZGaFNiemt0eWJFQ1lTTmZwbmNyVzBGR3ZiYXV3cW9zNHZHM3pmTFhQNGVXYlZ1QkptUWlraE5vMzhxeUEtNzdMX3hzcElhUVZwYVEza1NtRWM1dzZsbWU5cjRRTDd5TGFtVXJNV09DbVc4d3J5NnlJemFWT2lYajdTalVOZHh4SFJJbXh6bTRwRTJKRU1lbmFobkE5S2wzWF9ZRXR5RnVpS3F5VVl3SURmczR5SEVNZlJqckpZUV9aUDhWcVQ4V3ZMeDRDR1V6UGh0Y1RqQ0FkdnMyT0JDaXFSekFoQ2M2UmtpSXZlS1pmVERBZjF3eG5KVTdqUG9qZ2JVT1JWRi1YRXdlZk4yOHNNRGFjQ2x4WVJVcVc4Ty1PcDB0UUFHbjZwMmh0bWV0OC01LWVMaDhnbl9jMFhLLXQzcXI3dkpwMXJ2Qy12YktPOVBOellvNXdGd1pXR2hkdUNvdHpwMFhWbjRycmJuWFIwRmhaSWxqNEgxMHoyLUVmVHVYQjNLZExpVnRUYm9DOFhDNjk3a1JqOFJ4RDBsakkzUC1HZzdyOC1IX0ZMZ1RlcXZ0RTdzVi1KNmtlQjluRnhGaGQ1bVJYY0w?oc=5)
 
@@ -90,6 +90,26 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「鼻竇炎」→ 原適應症</span>
 
 來源: [華人健康網](https://news.google.com/rss/articles/CBMiUkFVX3lxTE10cGFGUjRuWUxZM1J6dGplYW5TWVhOdTZXRXRwcXJGN2JTQVFhblFVOGN5ZUJ3a3Y3ZVBoMVBTeGxkMWo4MXIxb3hDemV4WGdZNHc?oc=5)
+
+---
+
+### [眼睛腫到打不開！8歲女童鼻竇炎入侵腦部 險失明 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMicEFVX3lxTE5TOVc0WTdKUjRFMjhudWhlY19yUk1Fdk10UndzbGg2UkNBY1NkMVUweUFGSnpfRlJUaWx4SmExTWkyMlE2VjZ5VkNJaS1KcVhWdFZqWXBOVkFkRy1VSTFiQ0M4dWxESktGTmN6cVZPVWk?oc=5)
+
+2026-12-06 <span class="news-indication-tag">鼻竇炎</span>
+
+<span class="news-basis">對應：「鼻竇炎」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMicEFVX3lxTE5TOVc0WTdKUjRFMjhudWhlY19yUk1Fdk10UndzbGg2UkNBY1NkMVUweUFGSnpfRlJUaWx4SmExTWkyMlE2VjZ5VkNJaS1KcVhWdFZqWXBOVkFkRy1VSTFiQ0M4dWxESktGTmN6cVZPVWk?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RQklNYnFWekh5eEx6aW11YVBOajNuQ2kxMmI1SEY3ckd5em5jbWhzLWdSQURldmdBZndZVU1yZm9FV2RXWmFvcXlaM1lXMDVFWF9IVzNUWnhVQk1MV0x2elV6UWk?oc=5)
+
+---
+
+### [眼睛腫到打不開！8歲女童鼻竇炎入侵腦部 險失明](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iNEctcmNueXVZS051SlBCTVRWVnpnem96Tmk1LUczSzBTZ2t6NkQxRmdHZFBJTmEyZVRGeHdHblRCUzBRMUdhY0tDX2RXS3lW?oc=5)
+
+2026-12-06 <span class="news-indication-tag">鼻竇炎</span>
+
+<span class="news-basis">對應：「鼻竇炎」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iNEctcmNueXVZS051SlBCTVRWVnpnem96Tmk1LUczSzBTZ2t6NkQxRmdHZFBJTmEyZVRGeHdHblRCUzBRMUdhY0tDX2RXS3lW?oc=5)
 
 ---
 

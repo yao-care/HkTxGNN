@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Cocaine 有什麼相關新聞？">
-<strong>Cocaine</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Cocaine</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（8 則）
+
+### [討論牆 | 慢性鼻炎藥物難控制！「低溫射頻鼻甲消融術」併「後鼻神經燒灼」解除大患 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LN0hHQlMzVU1Dc1lOQ0daQmJwMHZ4RGE1S3FsSklpMTYyNGNuR213a3daQTJiSTRPM2plZUZldmNFdUtNa0ctMndLVkN3a2VldW8tYVlzR2wyVndKV3dqY0hsbko?oc=5)
+
+2026-12-10 <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「鼻炎」→ 預測適應症「rhinitis」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LN0hHQlMzVU1Dc1lOQ0daQmJwMHZ4RGE1S3FsSklpMTYyNGNuR213a3daQTJiSTRPM2plZUZldmNFdUtNa0ctMndLVkN3a2VldW8tYVlzR2wyVndKV3dqY0hsbko?oc=5)
+
+---
+
+### [鼻水鼻塞夜夜難眠 長安醫院複合手術改善頑固型鼻炎 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQby1IMkw1NWpRTU5hSnZGX2ExUmZvb002RlVybEJfWUkxVVA5cXFqdFRNVk1Na3ZJX19uYUwzVjhVSXRXZ1d0WG5zc0NVc25vNURfdzZMVHVOZVNPUllkVlE4WmhtMlY1eExGU0JqbW16VlE4U3IzVXF1TWQyYVJBdWdCemg0X3FhQmFIeG03eWFhMjNlNTJscXh0NGNJQTc0Mk1ZbGg1b3dFQ1ZSOUxxWTZMaGFRN2VpYmpXdFdfamhMdk9CWVdiZWQxQ0k5MF9PY2o3c1F0TGNySFlLQk9iUXhjQjJJNHVYcV9GcDRnWGpqaU9OMUdMdWdpUHR1dGp0Sm0tdjYyMnpDRGtIa092eDRaajFCWFphQmVJS2ZhNkJiWkw1eWF0aWZkTVNZR0NOUWFDeVczVDJQcHI5S2tiWk5icEFaSDZ5Qm9SLWdvc1BTZWhlNXNaY294Zmg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「鼻炎」→ 預測適應症「rhinitis」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQby1IMkw1NWpRTU5hSnZGX2ExUmZvb002RlVybEJfWUkxVVA5cXFqdFRNVk1Na3ZJX19uYUwzVjhVSXRXZ1d0WG5zc0NVc25vNURfdzZMVHVOZVNPUllkVlE4WmhtMlY1eExGU0JqbW16VlE4U3IzVXF1TWQyYVJBdWdCemg0X3FhQmFIeG03eWFhMjNlNTJscXh0NGNJQTc0Mk1ZbGg1b3dFQ1ZSOUxxWTZMaGFRN2VpYmpXdFdfamhMdk9CWVdiZWQxQ0k5MF9PY2o3c1F0TGNySFlLQk9iUXhjQjJJNHVYcV9GcDRnWGpqaU9OMUdMdWdpUHR1dGp0Sm0tdjYyMnpDRGtIa092eDRaajFCWFphQmVJS2ZhNkJiWkw1eWF0aWZkTVNZR0NOUWFDeVczVDJQcHI5S2tiWk5icEFaSDZ5Qm9SLWdvc1BTZWhlNXNaY294Zmg?oc=5)
+
+---
 
 ### [鼻水鼻塞夜夜難眠 長安醫院複合手術改善頑固型鼻炎](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HZ3ZIdjdxc1pnZUJqS3V1X25sNFVzYnVvSGxHODB2Q1dXTjdDMEc5eFpFbzZXcUYwMFViWkxMeVhTc0RGMEJjYTNJcGpSRnBMNlBmTVJZUQ?oc=5)
 

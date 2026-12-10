@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Guaiacol 有什麼相關新聞？">
-<strong>Guaiacol</strong> 目前有 <strong>37 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Guaiacol</strong> 目前有 <strong>40 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/guaiacol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（37 則）
+## 相關新聞（40 則）
+
+### [討論牆 | 慢性鼻炎藥物難控制！「低溫射頻鼻甲消融術」併「後鼻神經燒灼」解除大患 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LN0hHQlMzVU1Dc1lOQ0daQmJwMHZ4RGE1S3FsSklpMTYyNGNuR213a3daQTJiSTRPM2plZUZldmNFdUtNa0ctMndLVkN3a2VldW8tYVlzR2wyVndKV3dqY0hsbko?oc=5)
+
+2026-12-10 <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「鼻炎」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LN0hHQlMzVU1Dc1lOQ0daQmJwMHZ4RGE1S3FsSklpMTYyNGNuR213a3daQTJiSTRPM2plZUZldmNFdUtNa0ctMndLVkN3a2VldW8tYVlzR2wyVndKV3dqY0hsbko?oc=5)
+
+---
+
+### [健康網》流鼻水不一定是感冒！ 醫揭2關鍵恐是鼻過敏](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55NF9GZkpqVF9STVhwaEhlV2ZYRHFqeDE2TXZYeWx0ZlJfTkpkbEQ4X2g2N2dTS2pjb1lCY2hkZGhZeVNIZktqeGVpNHNUZUdidzNJcUNldUdhU3l2MHJuVVUxWUo?oc=5)
+
+2026-12-10 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55NF9GZkpqVF9STVhwaEhlV2ZYRHFqeDE2TXZYeWx0ZlJfTkpkbEQ4X2g2N2dTS2pjb1lCY2hkZGhZeVNIZktqeGVpNHNUZUdidzNJcUNldUdhU3l2MHJuVVUxWUo?oc=5)
+
+---
 
 ### [小朋友轉季流鼻水咳唔停？拆解感冒/鼻敏感分別 附噴鼻劑使用貼士｜健康專訪](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVkxtQm5tTFNnZUx1MW92NHExTTl0VnNIbEFHUHVVMm9hS3VudmxKZXJhMm9MV19oa1I4akpMcHVGemZZUDIwcUU3R29FT1J4c0tjYmZVSHFqSS1fVWN6TTBDWUh3REg1SE01UERMTFQ5enMwT0ZPTUxiZi11Z3ljVGZHc054UVhCdHNfS3Q3X1ZlMktJc3djeGxsR0NSdExQYWpCVDhYUEpWMFVBUnFZUzFSSjNNZXk4UV9FNkV4RUtNYWd5TlltV19UcVExcUxHdG1Bd3B6b0otZV9YTFQ0bjMxUFdkbDN2d1hQODhva0FEbWt1cnA2MURDdjYtTlcyY0xnMnFGUmtqQnZiN1JPS1RWd0xpb2kyMGVRbW5SS0hTSWpDaEpkSEIyS0Z1bmJaYmd0N3JISFhKYUpXOHVaRkU4U3ktcllNVzI2N0RqQTUyWDlaNHZxSNIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
 
@@ -82,6 +102,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QQ1g4NGdEWW5kY0F5aHk4OW5NR04wOU1MRDFqcWtsN2MxcC0xb3M2WWpDLXNtNTIycUwzbUxjcUNoTWNidDZuSlpuYnM3RFp30gFWQVVfeXFMUGhBX3JrVEc1Tlhya1NnTFFpWWV6Z3lTTEY1NVRUQ2IwZGREMDZzU3VVYmRVNGpTNzViMk1RUUxmZ1ByUWY5c3BkYWtRd3g3eE1EUlJnQ0E?oc=5)
+
+---
+
+### [鼻水鼻塞夜夜難眠 長安醫院複合手術改善頑固型鼻炎 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQby1IMkw1NWpRTU5hSnZGX2ExUmZvb002RlVybEJfWUkxVVA5cXFqdFRNVk1Na3ZJX19uYUwzVjhVSXRXZ1d0WG5zc0NVc25vNURfdzZMVHVOZVNPUllkVlE4WmhtMlY1eExGU0JqbW16VlE4U3IzVXF1TWQyYVJBdWdCemg0X3FhQmFIeG03eWFhMjNlNTJscXh0NGNJQTc0Mk1ZbGg1b3dFQ1ZSOUxxWTZMaGFRN2VpYmpXdFdfamhMdk9CWVdiZWQxQ0k5MF9PY2o3c1F0TGNySFlLQk9iUXhjQjJJNHVYcV9GcDRnWGpqaU9OMUdMdWdpUHR1dGp0Sm0tdjYyMnpDRGtIa092eDRaajFCWFphQmVJS2ZhNkJiWkw1eWF0aWZkTVNZR0NOUWFDeVczVDJQcHI5S2tiWk5icEFaSDZ5Qm9SLWdvc1BTZWhlNXNaY294Zmg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「鼻炎」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQby1IMkw1NWpRTU5hSnZGX2ExUmZvb002RlVybEJfWUkxVVA5cXFqdFRNVk1Na3ZJX19uYUwzVjhVSXRXZ1d0WG5zc0NVc25vNURfdzZMVHVOZVNPUllkVlE4WmhtMlY1eExGU0JqbW16VlE4U3IzVXF1TWQyYVJBdWdCemg0X3FhQmFIeG03eWFhMjNlNTJscXh0NGNJQTc0Mk1ZbGg1b3dFQ1ZSOUxxWTZMaGFRN2VpYmpXdFdfamhMdk9CWVdiZWQxQ0k5MF9PY2o3c1F0TGNySFlLQk9iUXhjQjJJNHVYcV9GcDRnWGpqaU9OMUdMdWdpUHR1dGp0Sm0tdjYyMnpDRGtIa092eDRaajFCWFphQmVJS2ZhNkJiWkw1eWF0aWZkTVNZR0NOUWFDeVczVDJQcHI5S2tiWk5icEFaSDZ5Qm9SLWdvc1BTZWhlNXNaY294Zmg?oc=5)
 
 ---
 
