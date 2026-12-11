@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Atenolol 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/atenolol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Atenolol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Atenolol 有什麼相關新聞？">
-<strong>Atenolol</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Atenolol</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,77 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（29 則）
+
+### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
+
+---
+
+### [討論牆 | 心血管疾病「年輕化」？4旬男心肌梗塞住加護 醫一看嘆：全身乾癬未治療 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZEo0T3FkdENoTF9aWmNxd0MxRU14bWhUXzdxYTJILU9jd0Y5a0pnN2ZXOVZVSDN3ZWFhQXhDYjc5R2lvY3VHbUNYOTdIelhGd3V3VUZpZ3hVaGlKOUJTNElMMlI?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZEo0T3FkdENoTF9aWmNxd0MxRU14bWhUXzdxYTJILU9jd0Y5a0pnN2ZXOVZVSDN3ZWFhQXhDYjc5R2lvY3VHbUNYOTdIelhGd3V3VUZpZ3hVaGlKOUJTNElMMlI?oc=5)
+
+---
+
+### [以為皮膚不好！40多歲男乾癬拖10年沒治 突發心肌梗塞進ICU](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hcmtzLTFTcjlxWXAwOVVjcGYxd1FLUUF1V1Q2SU1qcjI2V2dNbWRKYVk1dF83bFBvZVNUR2pnRzZCR0FNSHNnS21CaVFzUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hcmtzLTFTcjlxWXAwOVVjcGYxd1FLUUF1V1Q2SU1qcjI2V2dNbWRKYVk1dF83bFBvZVNUR2pnRzZCR0FNSHNnS21CaVFzUQ?oc=5)
+
+---
+
+### [食品包裝與加工化學物恐傷心血管 法國大型研究示警高血壓風險增14% - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPQUdQaGtuM0IzVlNVY3VSSjl5OFhkU2R3eGVQc2dvb3d1TDdnMWRtOEhvTlRNQTFWUXQ1ZlIzenFqbzBpZkdQenB1Ql9BOVl3cXRRMDZ5aGxndHl2bjZfLV9vY3hLQ1ppaFhlMDJxbTFVX3FnMDJxUjVKNnkzSElmQW1ZMVRvR3lIWmV0eF9NTEpCbWpRdUo2VVZCZHRGclEwdFNnVXRNUHdQRGh6bEhad3NCclFoWEZ2Q3dqOVd4ZW5QQ1ZtbUd1SmpRbkREZTNwV2dodGNCelFxOWpDQzFZb0FOTmRyR0lPM0lwU2NJRnVoVkZBZmVTU2hWMkdxNUM1Qy1sdU1NZUpHZl9fdnk2ZzhPcy1GdWRiS0stOVRLZzJYUWJGVjdXN2tKTld0UzNDQkV1Q2RuXzRUZ2JXR0pRQXRETExvd1Nmb2R6Z0F6UERCaHhfNFBobG9ScHJTVGt4LVdiM0poVzNnUG9tQ0FfVkdxTjd1d1cwVTNuR3BzcDVOZDlZZ0RVbkxVajVyYlpzR2xfRXhObW1kSFlPbnpONDVmTHQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPQUdQaGtuM0IzVlNVY3VSSjl5OFhkU2R3eGVQc2dvb3d1TDdnMWRtOEhvTlRNQTFWUXQ1ZlIzenFqbzBpZkdQenB1Ql9BOVl3cXRRMDZ5aGxndHl2bjZfLV9vY3hLQ1ppaFhlMDJxbTFVX3FnMDJxUjVKNnkzSElmQW1ZMVRvR3lIWmV0eF9NTEpCbWpRdUo2VVZCZHRGclEwdFNnVXRNUHdQRGh6bEhad3NCclFoWEZ2Q3dqOVd4ZW5QQ1ZtbUd1SmpRbkREZTNwV2dodGNCelFxOWpDQzFZb0FOTmRyR0lPM0lwU2NJRnVoVkZBZmVTU2hWMkdxNUM1Qy1sdU1NZUpHZl9fdnk2ZzhPcy1GdWRiS0stOVRLZzJYUWJGVjdXN2tKTld0UzNDQkV1Q2RuXzRUZ2JXR0pRQXRETExvd1Nmb2R6Z0F6UERCaHhfNFBobG9ScHJTVGt4LVdiM0poVzNnUG9tQ0FfVkdxTjd1d1cwVTNuR3BzcDVOZDlZZ0RVbkxVajVyYlpzR2xfRXhObW1kSFlPbnpONDVmTHQ?oc=5)
+
+---
+
+### [40歲男乾癬竟引發心肌梗塞　醫揭關聯：風險增2倍](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qYTVabDI3dEsxZzN2Vjd6RUdJWWJJOXBmeHlPY2g4YVhrWEZBREF1aTVpOVhRREsyMUN6NG80N3N0dGtJV2hZbFh2S0dyMVls0gFPQVVfeXFMTkxqZ2pJZ1RhSmM5Vm1SdFpRakNOaW9neXFKYTVrS3hNd1NvdFhtVVJ5SHZ6cjdUd3dXcXoxZE1mUHVBTkdZYVUzaEdrbWRvSQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qYTVabDI3dEsxZzN2Vjd6RUdJWWJJOXBmeHlPY2g4YVhrWEZBREF1aTVpOVhRREsyMUN6NG80N3N0dGtJV2hZbFh2S0dyMVls0gFPQVVfeXFMTkxqZ2pJZ1RhSmM5Vm1SdFpRakNOaW9neXFKYTVrS3hNd1NvdFhtVVJ5SHZ6cjdUd3dXcXoxZE1mUHVBTkdZYVUzaEdrbWRvSQ?oc=5)
+
+---
+
+### [皮膚乾癬竟釀心肌梗塞！醫：50歲以下乾癬患者常見](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GOUN0VVR2Q2M0X3RqNHJDUFhYMTljVWtWOWRQZk1UbnlFQWU2OVpIYkxqeVNQRlozWmlIUEM1dThid3pIM1ZkcEs5LU1xcGZtUXpoMl9hNUFMZkFWeV9SZV9CSEg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GOUN0VVR2Q2M0X3RqNHJDUFhYMTljVWtWOWRQZk1UbnlFQWU2OVpIYkxqeVNQRlozWmlIUEM1dThid3pIM1ZkcEs5LU1xcGZtUXpoMl9hNUFMZkFWeV9SZV9CSEg?oc=5)
+
+---
+
+### [心血管疾病「年輕化」？4旬男心肌梗塞住加護 醫一看嘆：全身乾癬未治療](https://news.google.com/rss/articles/CBMiTEFVX3lxTE02YkV2SDRGdVlycUFFYkJIeDc2bGppUnNCRGtpZ1BIanRldHFmVjkxbGtvTzktRENRUmt1VldGSFJ6WUl5OFUzeC1XYWE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE02YkV2SDRGdVlycUFFYkJIeDc2bGppUnNCRGtpZ1BIanRldHFmVjkxbGtvTzktRENRUmt1VldGSFJ6WUl5OFUzeC1XYWE?oc=5)
+
+---
 
 ### [食品包裝污染物與高血壓、糖尿病及心血管疾病相關 - 新聞與統計](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
 

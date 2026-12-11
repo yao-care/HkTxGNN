@@ -1,0 +1,46 @@
+---
+layout: default
+title: "血友病 (hemophilia) 相關新聞"
+parent: 健康新聞
+nav_exclude: true
+description: "血友病 (hemophilia) 的相關健康新聞報導。1 則新聞、7 個相關藥物。"
+permalink: /news/hemophilia/
+last_modified_at: 2026-12-11
+---
+
+# 血友病 (hemophilia) 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="血友病 (hemophilia) 有什麼相關新聞？">
+<strong>血友病 (hemophilia)</strong> 目前有 <strong>1 則</strong>相關新聞報導，7 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「血友病」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
+<ul>
+<li><a href="{{ '/drugs/hemin/' | relative_url }}">Hemin</a></li>
+</ul>
+</div>
+
+## 相關新聞（1 則）
+
+### [神州細胞(688520.SH)：SCT810擬用於A型/B型血友病](https://news.google.com/rss/articles/CBMiakFVX3lxTE44eEFtYmZfS2pNQUhBUTZBbXE1YmtsbDhVV3Y4d3pDTjhVcS03T3dzb2N3MGJNNXV1cTFXMWFCajRMV1hJV3JnN2szWklSYTBXTGpxNTFURGtkSGpkSUpodkJqMHF6RzFDc0E?oc=5)
+
+2026-12-07
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE44eEFtYmZfS2pNQUhBUTZBbXE1YmtsbDhVV3Y4d3pDTjhVcS03T3dzb2N3MGJNNXV1cTFXMWFCajRMV1hJV3JnN2szWklSYTBXTGpxNTFURGtkSGpkSUpodkJqMHF6RzFDc0E?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE5IRWxvemdfOF8tS3BxZDNWRjVjbHV6Y0NSRDF4b2NoZ0JsLWl5WG52OVJfRDVhd2U3TS1jTS0xcEdvSFJfX3VYVlhvQjBSSlN4UW9sU2Y2LVpTeUdHRl9fTFdFdmtWU3Uya2c?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BM20wWl9ER0JQYXJvbWE1NEc2TjlEQjNSblU1TGlkbXE4S3hiZEQxeDhUQTlZT2VTV182cEdVQnkyNUZlNXowNGptblBxMkFYWmdVUzFOUklWWnE3LW5UQ2U2UUhnRmQtZ05V?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RTWFtNjNVd1VwOTdJcWI2THA1WkRTc2gzdjVxTzFIVW5wb1M1MzJ6WElOLW9oTFQ0STRaVUpMYzNNdTlEX0h1a3RZYzRyS0ZKYjY5T2tETUcwN0Z0OWV0SlBFcGllTXgwM2c?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>

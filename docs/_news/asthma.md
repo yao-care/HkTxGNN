@@ -3,9 +3,9 @@ layout: default
 title: "氣喘 (asthma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "氣喘 (asthma) 的相關健康新聞報導。5 則新聞、4 個相關藥物。"
+description: "氣喘 (asthma) 的相關健康新聞報導。6 則新聞、4 個相關藥物。"
 permalink: /news/asthma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # 氣喘 (asthma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="氣喘 (asthma) 有什麼相關新聞？">
-<strong>氣喘 (asthma)</strong> 目前有 <strong>5 則</strong>相關新聞報導，4 個相關藥物。
+<strong>氣喘 (asthma)</strong> 目前有 <strong>6 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [易氣喘是心血管病警號？10大強心肺有氧運動排名 榜首好過散步！](https://news.google.com/rss/articles/CBMiswNBVV95cUxOam1sTHBPMFZJV1VTOUVINU5CZjk2cFpYMTlEd0h3ODhIOHZDWjdHb3VYeDI4TmYxano3Vy0ycndqS2tBSk5VejNJcTVzeGRTRm5heWJicDVIWVFoQWRMYzRsYmxYVmhOOTdZZ3hBeWNQRFNDS3RseldoVk9Ra0ZvMThPNFBxRGFXWEw1STMtUE5teHFydnFRc0hmX0ZPSU9ieU9NVmxEZlFudHp3ZFVOWTVhbGRHU3o0THU4U0hqTkM0Z282VHEwQmNmOHBPbUVDVHozcDRfNnRBVUh4SnFOekhGTVdfbUtOZ1lmRGdvYVFqSV9mcUlFd3JIYU5NWkdES3ZPaGc2ekNLcjRubnhqeTlKbDFXUm83R0VTcllrYUtwQlNBWXdPOUNRWHVtdkl2ZHBvbjNUYjFvVU1fSFI5bVB0V3RFQ01lMnIzYXYwT1FXYTlIYmIzQjF6WVNKWnV3QVNlZXJrU0F6QVZWb01kRlRaZEppTnJqVnRvRFlqX2RhSHFrUTRQUk41dHVLRlZKLWtIN2c1emRLN1VJOG11bWZudWdLM0t1NUxJRU9rNTRTWjA?oc=5)
+
+2026-12-10
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiswNBVV95cUxOam1sTHBPMFZJV1VTOUVINU5CZjk2cFpYMTlEd0h3ODhIOHZDWjdHb3VYeDI4TmYxano3Vy0ycndqS2tBSk5VejNJcTVzeGRTRm5heWJicDVIWVFoQWRMYzRsYmxYVmhOOTdZZ3hBeWNQRFNDS3RseldoVk9Ra0ZvMThPNFBxRGFXWEw1STMtUE5teHFydnFRc0hmX0ZPSU9ieU9NVmxEZlFudHp3ZFVOWTVhbGRHU3o0THU4U0hqTkM0Z282VHEwQmNmOHBPbUVDVHozcDRfNnRBVUh4SnFOekhGTVdfbUtOZ1lmRGdvYVFqSV9mcUlFd3JIYU5NWkdES3ZPaGc2ekNLcjRubnhqeTlKbDFXUm83R0VTcllrYUtwQlNBWXdPOUNRWHVtdkl2ZHBvbjNUYjFvVU1fSFI5bVB0V3RFQ01lMnIzYXYwT1FXYTlIYmIzQjF6WVNKWnV3QVNlZXJrU0F6QVZWb01kRlRaZEppTnJqVnRvRFlqX2RhSHFrUTRQUk41dHVLRlZKLWtIN2c1emRLN1VJOG11bWZudWdLM0t1NUxJRU9rNTRTWjA?oc=5)
+
+---
 
 ### [天氣劇烈變化 感冒後咳不停要小心 醫：恐誘發支氣管過敏、氣喘發作](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rTHdkTkkxNFpFcmo0bG9LMXBmOUVMc1JlTko3LXVyTGZUdUVmdUJzTjFZNjhDZ1lFdzhRV1NwTTBBYi1SdEk1bDlKZXpndEtv0gFWQVVfeXFMTXpCUHRwUjJCTS0zbVBLTEUzMGppN2plU0VJNDc4R1F1Ty1wVFM1dXFwWTBZUWpRTENZMEpnTGNscWx0OXpkeVBUYWVMMGhxYUJfVzREOGc?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ciclesonide 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/ciclesonide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Ciclesonide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Ciclesonide 有什麼相關新聞？">
-<strong>Ciclesonide</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Ciclesonide</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
 
 ### [討論牆 | 慢性鼻炎藥物難控制！「低溫射頻鼻甲消融術」併「後鼻神經燒灼」解除大患 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LN0hHQlMzVU1Dc1lOQ0daQmJwMHZ4RGE1S3FsSklpMTYyNGNuR213a3daQTJiSTRPM2plZUZldmNFdUtNa0ctMndLVkN3a2VldW8tYVlzR2wyVndKV3dqY0hsbko?oc=5)
 
@@ -46,6 +46,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「鼻炎」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LN0hHQlMzVU1Dc1lOQ0daQmJwMHZ4RGE1S3FsSklpMTYyNGNuR213a3daQTJiSTRPM2plZUZldmNFdUtNa0ctMndLVkN3a2VldW8tYVlzR2wyVndKV3dqY0hsbko?oc=5)
+
+---
+
+### [易氣喘是心血管病警號？10大強心肺有氧運動排名 榜首好過散步！](https://news.google.com/rss/articles/CBMiswNBVV95cUxOam1sTHBPMFZJV1VTOUVINU5CZjk2cFpYMTlEd0h3ODhIOHZDWjdHb3VYeDI4TmYxano3Vy0ycndqS2tBSk5VejNJcTVzeGRTRm5heWJicDVIWVFoQWRMYzRsYmxYVmhOOTdZZ3hBeWNQRFNDS3RseldoVk9Ra0ZvMThPNFBxRGFXWEw1STMtUE5teHFydnFRc0hmX0ZPSU9ieU9NVmxEZlFudHp3ZFVOWTVhbGRHU3o0THU4U0hqTkM0Z282VHEwQmNmOHBPbUVDVHozcDRfNnRBVUh4SnFOekhGTVdfbUtOZ1lmRGdvYVFqSV9mcUlFd3JIYU5NWkdES3ZPaGc2ekNLcjRubnhqeTlKbDFXUm83R0VTcllrYUtwQlNBWXdPOUNRWHVtdkl2ZHBvbjNUYjFvVU1fSFI5bVB0V3RFQ01lMnIzYXYwT1FXYTlIYmIzQjF6WVNKWnV3QVNlZXJrU0F6QVZWb01kRlRaZEppTnJqVnRvRFlqX2RhSHFrUTRQUk41dHVLRlZKLWtIN2c1emRLN1VJOG11bWZudWdLM0t1NUxJRU9rNTRTWjA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiswNBVV95cUxOam1sTHBPMFZJV1VTOUVINU5CZjk2cFpYMTlEd0h3ODhIOHZDWjdHb3VYeDI4TmYxano3Vy0ycndqS2tBSk5VejNJcTVzeGRTRm5heWJicDVIWVFoQWRMYzRsYmxYVmhOOTdZZ3hBeWNQRFNDS3RseldoVk9Ra0ZvMThPNFBxRGFXWEw1STMtUE5teHFydnFRc0hmX0ZPSU9ieU9NVmxEZlFudHp3ZFVOWTVhbGRHU3o0THU4U0hqTkM0Z282VHEwQmNmOHBPbUVDVHozcDRfNnRBVUh4SnFOekhGTVdfbUtOZ1lmRGdvYVFqSV9mcUlFd3JIYU5NWkdES3ZPaGc2ekNLcjRubnhqeTlKbDFXUm83R0VTcllrYUtwQlNBWXdPOUNRWHVtdkl2ZHBvbjNUYjFvVU1fSFI5bVB0V3RFQ01lMnIzYXYwT1FXYTlIYmIzQjF6WVNKWnV3QVNlZXJrU0F6QVZWb01kRlRaZEppTnJqVnRvRFlqX2RhSHFrUTRQUk41dHVLRlZKLWtIN2c1emRLN1VJOG11bWZudWdLM0t1NUxJRU9rNTRTWjA?oc=5)
 
 ---
 

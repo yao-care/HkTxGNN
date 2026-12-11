@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pramipexole 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Pramipexole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Pramipexole 有什麼相關新聞？">
-<strong>Pramipexole</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Pramipexole</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/pramipexole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
 
 ### [北角警員前年開槍擊斃思覺失調男子 監警會：案件仍待法庭處理 (19:38) - 20261208 - 港聞](https://news.google.com/rss/articles/CBMi1gNBVV95cUxQQlh0WnRBdXQtcTVkNC1HRFFDN041TmZwZGVSck52ZTlUazlKNm1id09VMC14YjZELTBBaVRUdkU3LWRjLUJzREpIcUdORk1KdmVQd1h5azR2TlA1cFNfYVptVWdUWUk0SlBJemo5bDJfbW91YnRWMXVJSGY5TFJxS2x3S2xoNk9maWVSTTZPODBnWW1EazVteWE5WWlBN2xNc2NnbnVHbmdMOUVGQk8tTUNYWWhkN1hSSUY3X040QjIzX25mZmlHNGNVX3Z2ZDNua0lhakJSUW5wWHNRMDJVTlV5XzRpMUgzczNoMWFGYjVQS3BkV2VXYWczLUpCVUpvdG5BbWpkZ1NXanBWSXFlZklQQWZXZDNrZkdtNXdaQ183Q1ZHODJYY3pydTB2VGVjdDVjdFB4ekZVVTlzdTVsc3UxS0pGOXEtU0w5VVhoVmJMNFBndXNrYWRfcVB4c2ZVSjZTd2ZWei1YbE5qdXZ2U1dGRExxamdWb3B2cmljcWhVS2xCS3ZTY2I0aXl6WVVkOGRCZWFST0JzZFlrTEhNT1l5eHNhQUkzQ2R3cFh0Q2pnWjN5MGMxR0cyV3ZuVjlCWVVoaEFPZU5JTUh2TF90ZWR2dnBjZw?oc=5)
 
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「思覺失調症」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
 
 來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcUlvSUx4anB4Nk5walpkUVU1RjhQMnJhV21xWUZRQU41SGJsOGdFYjBYbnJ2blVXbGVrR3NlZFZrOVY0enJXa2FkQjdka0JLUGFFb0p0N1Nqd3lPaC1NY1JLRnVjUHBLaDBVTQ?oc=5)
+
+---
+
+### [資深男星手抖7年疑患帕金森氏症 67歲前夕「開始放下厭世」](https://news.google.com/rss/articles/CBMibkFVX3lxTE41YXhBWnhSaXJWcEV0cGpFdG5jSWZieHYyOUt6V3R3dVNuR19PS2tJaXM5VjdPYUp0djl6Vmk4a0s5Y3BvU2FBdS1EMmdzM0loalhiZDB6RlAyYXNTU21uZEF0dUNneU43UWtleWdR?oc=5)
+
+2026-12-06 <span class="news-indication-tag">帕金森氏症</span>
+
+<span class="news-basis">對應：「帕金森氏症」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE41YXhBWnhSaXJWcEV0cGpFdG5jSWZieHYyOUt6V3R3dVNuR19PS2tJaXM5VjdPYUp0djl6Vmk4a0s5Y3BvU2FBdS1EMmdzM0loalhiZDB6RlAyYXNTU21uZEF0dUNneU43UWtleWdR?oc=5)
 
 ---
 

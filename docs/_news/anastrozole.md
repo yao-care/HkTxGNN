@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Anastrozole 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Anastrozole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Anastrozole 有什麼相關新聞？">
-<strong>Anastrozole</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Anastrozole</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,97 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/anastrozole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（12 則）
+
+### [破解血癌抗藥性密碼 歐洲研究委員會挹注 200 萬歐元探討細胞記憶 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNb2dXUmRoSVlZa0ppWEJtMV9UU1lpeDEtNDFIVkZHWlN6QjdTOXROcEFIZjEtQWduZGFwZG5KVmNiZDdJdEEtX2wzY2dpMWxQYTNzcVFmVWJzMkcxNjBWU1dXLVBVUE52MDdJRmw4ekI4eHVVU2M4UFBzSTVaWHRYeTJ4bFZ2ZDcydFZsR0dyaHBIMnNueE1ZZnFBRFczM2tldm5SQTM2bmRJZklBSy1jWXhEeWkweGFMWVlnRUUtZGNGT2FZMHZNcWR2SlVITzJOWWVMZ2FMaGlzbzVGUGZuN042V3FScmJTZ1pVT1RSUDd3Z2xJZlV0bFAtU1gtZ2JkVXZqemlJVTVTWTExbTh1VWFSSGtMYkdMbkFyLXMtakl3cUdyRVBuenZ4N3I4TlZNUHBiT2liVkk3T0pvek9CN2lCZ0VzZlpYNEdOSVl4UVhXSnRmU3N1NlYtcm40N3lrUC0xZGZROEprVGtLV2xF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNb2dXUmRoSVlZa0ppWEJtMV9UU1lpeDEtNDFIVkZHWlN6QjdTOXROcEFIZjEtQWduZGFwZG5KVmNiZDdJdEEtX2wzY2dpMWxQYTNzcVFmVWJzMkcxNjBWU1dXLVBVUE52MDdJRmw4ekI4eHVVU2M4UFBzSTVaWHRYeTJ4bFZ2ZDcydFZsR0dyaHBIMnNueE1ZZnFBRFczM2tldm5SQTM2bmRJZklBSy1jWXhEeWkweGFMWVlnRUUtZGNGT2FZMHZNcWR2SlVITzJOWWVMZ2FMaGlzbzVGUGZuN042V3FScmJTZ1pVT1RSUDd3Z2xJZlV0bFAtU1gtZ2JkVXZqemlJVTVTWTExbTh1VWFSSGtMYkdMbkFyLXMtakl3cUdyRVBuenZ4N3I4TlZNUHBiT2liVkk3T0pvek9CN2lCZ0VzZlpYNEdOSVl4UVhXSnRmU3N1NlYtcm40N3lrUC0xZGZROEprVGtLV2xF?oc=5)
+
+---
+
+### [才23歲就走了！越南美妝網紅血癌病逝 生前揭2大壞習慣](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX1lPc0lzdGxQV29ERDR5NGQ5VHFuS3Q3cDM0SktsTEZIaGlad0g5aUZNZy0tR1BBSlQybXhiME1OSzZ2cGlFZ2kyNFNXRnU3WGxGNnM1X1BxemxvNXF1a2NrRzdIc2dzdU01b29RdTQ0aHJyLWgtYUgtWm5nQUJ5aXJhUmN4MG9qcUE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX1lPc0lzdGxQV29ERDR5NGQ5VHFuS3Q3cDM0SktsTEZIaGlad0g5aUZNZy0tR1BBSlQybXhiME1OSzZ2cGlFZ2kyNFNXRnU3WGxGNnM1X1BxemxvNXF1a2NrRzdIc2dzdU01b29RdTQ0aHJyLWgtYUgtWm5nQUJ5aXJhUmN4MG9qcUE?oc=5)
+
+---
+
+### [23歲美妝網紅血癌病逝！生前曾揭「2壞習慣」 1700萬粉絲不捨慟別](https://news.google.com/rss/articles/CBMiSkFVX3lxTE03TnpuYi1XNU5HcEVZWTlBUG9IM01WakRHRzBpNVFuSUVoLTExM1VyWXJHVHYzVnpkYkhpTUpsUmxBalBlSHhhRmJR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE03TnpuYi1XNU5HcEVZWTlBUG9IM01WakRHRzBpNVFuSUVoLTExM1VyWXJHVHYzVnpkYkhpTUpsUmxBalBlSHhhRmJR?oc=5)
+
+---
+
+### [23歲千萬美妝網紅血癌病逝！生前曾曝「2大壞習慣」 抗癌7個月仍不敵病魔](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pR3pTOXNxNlhDVzlWZjd5RmswMkdpWEExVWhjSXhUOFRTSUJETXpvczl3dERlb2VDWGZHUks5Y3JEbFNWaUlaQWp2TW81TUVYc3JmOXp5TXJEYXMy0gFiQVVfeXFMTUFDVFRtS2tybjR1TVlEbHhQSjNoZ3FOU2t5YkJBeHRUd1JINVZRT0FPaWxES0dnN3czNmw4LWxpR2JoOXRFczVPQUFkdHItTmx4Mzl5dW82WXhLZXRRcFN4cFE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pR3pTOXNxNlhDVzlWZjd5RmswMkdpWEExVWhjSXhUOFRTSUJETXpvczl3dERlb2VDWGZHUks5Y3JEbFNWaUlaQWp2TW81TUVYc3JmOXp5TXJEYXMy0gFiQVVfeXFMTUFDVFRtS2tybjR1TVlEbHhQSjNoZ3FOU2t5YkJBeHRUd1JINVZRT0FPaWxES0dnN3czNmw4LWxpR2JoOXRFczVPQUFkdHItTmx4Mzl5dW82WXhLZXRRcFN4cFE?oc=5) · [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lWkU4TVhRRzVhOGZYVjYzQW5ZQkVfZ3BJa1BtNldyQmowbm9zWF9OcDZPbThXTmRvODVON3ZuVVJGMkNZZ3VKMVVtOGdCRnVrMEpXNVRmd21tZw?oc=5)
+
+---
+
+### [美國必治妥施貴寶18億美元現金收購Halia Therapeutics，押注血癌新藥 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1sSW1yR054WC0tUnllNnRZV2h0MWE3Ym16UlhDTVdxczQydWljR0RLSnlPdjlWdWtQb0N5bzQyQVl0NVVtY0xQeDQ1X2JtSHhvMVFHNng3YjU4M2c1Q21HTmVMN1p0NkFTQjY2TmNnTUxQbVdYT2tMb1BR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1sSW1yR054WC0tUnllNnRZV2h0MWE3Ym16UlhDTVdxczQydWljR0RLSnlPdjlWdWtQb0N5bzQyQVl0NVVtY0xQeDQ1X2JtSHhvMVFHNng3YjU4M2c1Q21HTmVMN1p0NkFTQjY2TmNnTUxQbVdYT2tMb1BR?oc=5)
+
+---
+
+### [討論牆| 戰勝血癌強勢回歸！「巧克力歐巴」車炫承抗癌成功，合體宣美重現Waterbomb 經典名場面 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rc3ljSTlRWkpBU3dyY0w2ZjFMRy1Md3FxcWx4Z19HVmZHTDZBMGdCOVJJYk9weEpldl9aWlo3dzJRMHRQQ2luaW1ySURDSG00Wi0yTzBONWVXN2RNMjVVVGJhZ2Q?oc=5)
+
+2026-12-10 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rc3ljSTlRWkpBU3dyY0w2ZjFMRy1Md3FxcWx4Z19HVmZHTDZBMGdCOVJJYk9weEpldl9aWlo3dzJRMHRQQ2luaW1ySURDSG00Wi0yTzBONWVXN2RNMjVVVGJhZ2Q?oc=5)
+
+---
+
+### [【即時新聞】傳必治妥施貴寶(BMY)擬斥資20億美元，併購血癌生技公司！](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZnBMZVRlcndJQUpBZ0ctajVRanRtcGpybDdObl81a3YzeVVhbTNHdEtuc0F6OVV1cVAzSU5WQ3U5ejNleUF4U3FZUktzQUdubnE0SGlicl9lUmQyY1N2S1d0Z04yTzVXdWUxczdRbXNRUllzWlN6V3Q2LTh5MjMtMFJKaTV6U0hybnkxU29PcUs?oc=5)
+
+2026-12-10 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZnBMZVRlcndJQUpBZ0ctajVRanRtcGpybDdObl81a3YzeVVhbTNHdEtuc0F6OVV1cVAzSU5WQ3U5ejNleUF4U3FZUktzQUdubnE0SGlicl9lUmQyY1N2S1d0Z04yTzVXdWUxczdRbXNRUllzWlN6V3Q2LTh5MjMtMFJKaTV6U0hybnkxU29PcUs?oc=5)
+
+---
+
+### [Bristol-Myers Squibb 擬斥逾20億美元收購血癌新藥公司 Halia，併購案最快週四公告](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFpZaGlXMHY4d25heV9UZ19pSEtBSXU5UUdibk1qTkxiTDE0UGtLdGQ0eXVUVEp1bE9xRVdnVU1qX1pMX0laRTY4MUEwYnR3Z2ZsUG5VN2JBNVIybDR0bEhpMzRpSjJTR01hSVJXZXdDVzVRdjl2cFgyNHVJRXc4ZjNuV0hlQklzUlRidmNR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFpZaGlXMHY4d25heV9UZ19pSEtBSXU5UUdibk1qTkxiTDE0UGtLdGQ0eXVUVEp1bE9xRVdnVU1qX1pMX0laRTY4MUEwYnR3Z2ZsUG5VN2JBNVIybDR0bEhpMzRpSjJTR01hSVJXZXdDVzVRdjl2cFgyNHVJRXc4ZjNuV0hlQklzUlRidmNR?oc=5)
+
+---
+
+### [美妝網紅血癌離世，年僅23歲！生前曾自曝「2大生活壞習慣」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wZVRsclUtVS1SdjNaYzFNUVd3OXZYVjUyYkdPSmpGZF90ZXhHemx1TlZwSXRuRHJ6WjVRbFU2eTdLUjg4anBwVXRqVEFOX1VSb2FJ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [造咖](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wZVRsclUtVS1SdjNaYzFNUVd3OXZYVjUyYkdPSmpGZF90ZXhHemx1TlZwSXRuRHJ6WjVRbFU2eTdLUjg4anBwVXRqVEFOX1VSb2FJ?oc=5)
+
+---
 
 ### [獨居伯急性白血病路倒獲社工一路陪伴 家屬捐物資盼遺愛人間](https://news.google.com/rss/articles/CBMifkFVX3lxTFBleUJ5UlBIcHdmZE14SU9VRlYwYzJYVlQ3UEo3YmV4cldyN3YzRWkyRFBVbWx6MFY3QVdyTzIwR09waDVyMUJLZlJQTUIxdlBFckd0c2pFQU44RGlScGljSllCTjZ5azV3TTUxX1BCazNkYS03SEYzbUx3Q3oyQQ?oc=5)
 

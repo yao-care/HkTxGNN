@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "肥胖症 (obesity) 相關新聞"
+title: "肥胖 (obesity) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肥胖症 (obesity) 的相關健康新聞報導。2 則新聞、1 個相關藥物。"
+description: "肥胖 (obesity) 的相關健康新聞報導。3 則新聞、1 個相關藥物。"
 permalink: /news/obesity/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 ---
 
-# 肥胖症 (obesity) 相關新聞
+# 肥胖 (obesity) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="肥胖症 (obesity) 有什麼相關新聞？">
-<strong>肥胖症 (obesity)</strong> 目前有 <strong>2 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="肥胖 (obesity) 有什麼相關新聞？">
+<strong>肥胖 (obesity)</strong> 目前有 <strong>3 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「肥胖症」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「肥胖」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [職安局推「零時間運動」 久坐增肥胖心血管病風險](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOc0pPVy1HX0xWWU9YYlcyM0RYSnFrSXRSOFRZblhkZ3dXdDFlWUNXNUxIczZfYkJZOE1RbnpJWlJYTFllbkozd0NBX3BXTTdIb0M0MkZpZTFvZllNWm53NktuWEZsUkM3Y2JsRkxDY0VRUVQtM0xmMHZZMVBfZlFTMlVvcWJIOUphLUZkLThkQmFTLXVEZVpWRkxrVHZCanhNZnQ0aG84S1l5UURJcmJXUklmMmcxeFJpMGtaT1BHTjBaam1xZFZDcnJxYU40RjRpOGd2eUdnTDZXNDhuUEktVzcxRHYxY1BBdVp2REtkcFNBY1BFeFRLT0MyeFQ0WmhsRjUxVHZLS3R6UHFSYVVQS01ZSEFIYkFHSlAzWm5XSXJiYlRNaHBpdkN3ZzhPd3lEclNONEZDZ0ZvejRKeVdmUnh5VTRXSHZUaDVGTXJzYmg5eFpDdzZnYnNQaWt4YzVIclF1c3BPekJHQzJWYkdZ?oc=5)
+
+2026-12-11
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOc0pPVy1HX0xWWU9YYlcyM0RYSnFrSXRSOFRZblhkZ3dXdDFlWUNXNUxIczZfYkJZOE1RbnpJWlJYTFllbkozd0NBX3BXTTdIb0M0MkZpZTFvZllNWm53NktuWEZsUkM3Y2JsRkxDY0VRUVQtM0xmMHZZMVBfZlFTMlVvcWJIOUphLUZkLThkQmFTLXVEZVpWRkxrVHZCanhNZnQ0aG84S1l5UURJcmJXUklmMmcxeFJpMGtaT1BHTjBaam1xZFZDcnJxYU40RjRpOGd2eUdnTDZXNDhuUEktVzcxRHYxY1BBdVp2REtkcFNBY1BFeFRLT0MyeFQ0WmhsRjUxVHZLS3R6UHFSYVVQS01ZSEFIYkFHSlAzWm5XSXJiYlRNaHBpdkN3ZzhPd3lEclNONEZDZ0ZvejRKeVdmUnh5VTRXSHZUaDVGTXJzYmg5eFpDdzZnYnNQaWt4YzVIclF1c3BPekJHQzJWYkdZ?oc=5)
+
+---
 
 ### [英矽智能提名ISM3167臨床前候選藥　具肥胖症等廣泛適應症潛力](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCemFvZ0hRRmVJdFJKTnlGeXVucklob2FkczRPeEJQM2lIVXl0clBnX0Z5bVpBNDNYR21jZTU1RjRBdjNWY2NfQUlyeFFtT0JydGpTZVd30gFbQVVfeXFMUDMwLTdvX2tZNE1XZ3p6YzBLZk1sNlJUYi1lX2drdDVfc2ZxU3VMWHNtMXJpMVpPTFZnb19DOXBQVE5wLUNEZ3hnYVduOW9qeEdCSXRBX0wyY0RfWQ?oc=5)
 

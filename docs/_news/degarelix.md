@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Degarelix 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/degarelix/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Degarelix 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Degarelix 有什麼相關新聞？">
-<strong>Degarelix</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Degarelix</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/degarelix/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [蕁麻疹是什麼引起的？皮膚起疹塊很癢與冷蕁麻疹就醫警訊- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVU9CTGZYZ0wtQmZKVlFNU0JhNUJCRWhaUi1GYU1DVVV4bFFxcGZ5Y2dwb3FnaWpnLThkQ3E4eWZGcXhLVWNrMmxJQUZQa25COEVCRENQLW1zTkZERkhhSzE5SjRhdG1xUVVsRFdUZ0k3OTVnRTh0Y3I2NjRYQURVV25xemZaNnhTOGZpTnZFTFFrY0U?oc=5)
+
+2026-12-05 <span class="news-indication-tag">冷蕁麻疹</span>
+
+<span class="news-basis">對應：「冷蕁麻疹」→ 預測適應症「寒冷性蕁麻疹 (cold urticaria)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVU9CTGZYZ0wtQmZKVlFNU0JhNUJCRWhaUi1GYU1DVVV4bFFxcGZ5Y2dwb3FnaWpnLThkQ3E4eWZGcXhLVWNrMmxJQUZQa25COEVCRENQLW1zTkZERkhhSzE5SjRhdG1xUVVsRFdUZ0k3OTVnRTh0Y3I2NjRYQURVV25xemZaNnhTOGZpTnZFTFFrY0U?oc=5)
+
+---
 
 ### [恆瑞醫藥(01276)：氟唑帕利膠囊獲批新增前列腺癌領域首個適應症 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9uMmc1TGJYX2dIb3FBN2N3QzlkaDM4czlLMnBYeENZV0FPM2R6bURYVDg5RHJtMVhUSDJ5bmtJbzV2NGNsd243M2hBbGtLeXVHenlTR2xJUUY5XzR1WGtlQ1FCZ09KMmVXYVJ1M0M1UXY?oc=5)
 

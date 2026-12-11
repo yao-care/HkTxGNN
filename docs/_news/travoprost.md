@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Travoprost 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Travoprost 有什麼相關新聞？">
-<strong>Travoprost</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Travoprost</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（15 則）
+
+### [討論牆 | 心血管疾病「年輕化」？4旬男心肌梗塞住加護 醫一看嘆：全身乾癬未治療 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZEo0T3FkdENoTF9aWmNxd0MxRU14bWhUXzdxYTJILU9jd0Y5a0pnN2ZXOVZVSDN3ZWFhQXhDYjc5R2lvY3VHbUNYOTdIelhGd3V3VUZpZ3hVaGlKOUJTNElMMlI?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZEo0T3FkdENoTF9aWmNxd0MxRU14bWhUXzdxYTJILU9jd0Y5a0pnN2ZXOVZVSDN3ZWFhQXhDYjc5R2lvY3VHbUNYOTdIelhGd3V3VUZpZ3hVaGlKOUJTNElMMlI?oc=5)
+
+---
+
+### [心血管疾病「年輕化」？4旬男心肌梗塞住加護 醫一看嘆：全身乾癬未治療](https://news.google.com/rss/articles/CBMiTEFVX3lxTE02YkV2SDRGdVlycUFFYkJIeDc2bGppUnNCRGtpZ1BIanRldHFmVjkxbGtvTzktRENRUmt1VldGSFJ6WUl5OFUzeC1XYWE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE02YkV2SDRGdVlycUFFYkJIeDc2bGppUnNCRGtpZ1BIanRldHFmVjkxbGtvTzktRENRUmt1VldGSFJ6WUl5OFUzeC1XYWE?oc=5)
+
+---
 
 ### [【QITC 2026 入圍大賞】守護健康品質！偵脈科技推動血管疾病早篩、奧曜科技精準解讀健檢報告](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43dWZSbGlXV2tQcFNXek5VZ19obkszMW5RX2FGMG1OZ3BRRjc4RDJuVU44c1NFR3pxVHVoemt0UVhWOHowLVE0ejVhbmpzaTRsbjVhc0J2Z05HWVBMc0E?oc=5)
 
@@ -61,6 +81,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
 
 來源: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
+
+---
+
+### [額頭皺紋多不只是老化？頭臉3種外貌暗藏心血管疾病死亡風險](https://news.google.com/rss/articles/CBMickFVX3lxTE5GNkpPcndSbm1yb2lOZGpyUV9vdkg2VGV3clBFUUhXbEh5eERlMi0yRGs4WEJZZHpSUHlTQlVWcTNTcnBINi1kaTlBMFJmSWwzOHZDVk41VlMwc2dKOEVxX1JTbU1STkJ3dGcxd0V4V2hUd9IBYkFVX3lxTE5OazROZ3E3dGdLUUlQdllXY1ZOZFRSdGN0bnVOUWlHLU9tdlhxRmlGVFBqNWZFZkRjN3FNUXNUWHhxSURXQk9zZFZlb280MkNQRWduQTVkekY5NWlHd21SbkpR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMickFVX3lxTE5GNkpPcndSbm1yb2lOZGpyUV9vdkg2VGV3clBFUUhXbEh5eERlMi0yRGs4WEJZZHpSUHlTQlVWcTNTcnBINi1kaTlBMFJmSWwzOHZDVk41VlMwc2dKOEVxX1JTbU1STkJ3dGcxd0V4V2hUd9IBYkFVX3lxTE5OazROZ3E3dGdLUUlQdllXY1ZOZFRSdGN0bnVOUWlHLU9tdlhxRmlGVFBqNWZFZkRjN3FNUXNUWHhxSURXQk9zZFZlb280MkNQRWduQTVkekY5NWlHd21SbkpR?oc=5)
 
 ---
 

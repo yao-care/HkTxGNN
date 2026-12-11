@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "HIV感染 (HIV infection) 相關新聞"
+title: "愛滋病 (HIV infection) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "HIV感染 (HIV infection) 的相關健康新聞報導。9 則新聞、11 個相關藥物。"
+description: "愛滋病 (HIV infection) 的相關健康新聞報導。10 則新聞、11 個相關藥物。"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
-# HIV感染 (HIV infection) 相關新聞
+# 愛滋病 (HIV infection) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="HIV感染 (HIV infection) 有什麼相關新聞？">
-<strong>HIV感染 (HIV infection)</strong> 目前有 <strong>9 則</strong>相關新聞報導，11 個相關藥物。
+<p class="key-answer" data-question="愛滋病 (HIV infection) 有什麼相關新聞？">
+<strong>愛滋病 (HIV infection)</strong> 目前有 <strong>10 則</strong>相關新聞報導，11 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「HIV感染」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「愛滋病」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [政府申注資4500萬元 維持5個年度愛滋病信託基金運作](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQTNMYk1qZ0MwOHk4QXNrODcwQXVhSFZsZ1BhblhOdURaTmNIaXgwamtEV1pReTIwazhwWG90MF9NWlY1Y1BUTm5FdC1kWkc1YzhHWlkweDFSU1lvb1pOdDZFbmxzY2hmZXYySjJLckNYMENpMEVmY3gzYnR0RWRsLWRMREV1VHBEX0pR?oc=5)
+
+2026-12-11
+
+來源: [on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQTNMYk1qZ0MwOHk4QXNrODcwQXVhSFZsZ1BhblhOdURaTmNIaXgwamtEV1pReTIwazhwWG90MF9NWlY1Y1BUTm5FdC1kWkc1YzhHWlkweDFSU1lvb1pOdDZFbmxzY2hmZXYySjJLckNYMENpMEVmY3gzYnR0RWRsLWRMREV1VHBEX0pR?oc=5)
+
+---
 
 ### [HIV感染者全网征婚生子 自称病毒清零无传播风险 7次相亲被骗 - 国际 - 即时国际 - Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNM013aV9CWHZQOEMwaG9scGRMNG1wVXNKa0tsUlpVdXR3LVBpMEdLWVQxM1FjTmpCU09zVDVvZW1GYjJUemZZZVB5dU1kcGkzZS1VQlVtUEwyS19hTlQ5Ylo1cWw4TWp1UXh5QmJFMzlEWjBGYzMxTFpRbTlCSUNJck5yMEU?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "乾癬 (psoriasis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "乾癬 (psoriasis) 的相關健康新聞報導。5 則新聞、3 個相關藥物。"
+description: "乾癬 (psoriasis) 的相關健康新聞報導。12 則新聞、3 個相關藥物。"
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # 乾癬 (psoriasis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="乾癬 (psoriasis) 有什麼相關新聞？">
-<strong>乾癬 (psoriasis)</strong> 目前有 <strong>5 則</strong>相關新聞報導，3 個相關藥物。
+<strong>乾癬 (psoriasis)</strong> 目前有 <strong>12 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,63 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（12 則）
+
+### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
+
+2026-12-11
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
+
+---
+
+### [討論牆 | 心血管疾病「年輕化」？4旬男心肌梗塞住加護 醫一看嘆：全身乾癬未治療 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZEo0T3FkdENoTF9aWmNxd0MxRU14bWhUXzdxYTJILU9jd0Y5a0pnN2ZXOVZVSDN3ZWFhQXhDYjc5R2lvY3VHbUNYOTdIelhGd3V3VUZpZ3hVaGlKOUJTNElMMlI?oc=5)
+
+2026-12-11
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZEo0T3FkdENoTF9aWmNxd0MxRU14bWhUXzdxYTJILU9jd0Y5a0pnN2ZXOVZVSDN3ZWFhQXhDYjc5R2lvY3VHbUNYOTdIelhGd3V3VUZpZ3hVaGlKOUJTNElMMlI?oc=5)
+
+---
+
+### [以為皮膚不好！40多歲男乾癬拖10年沒治 突發心肌梗塞進ICU](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hcmtzLTFTcjlxWXAwOVVjcGYxd1FLUUF1V1Q2SU1qcjI2V2dNbWRKYVk1dF83bFBvZVNUR2pnRzZCR0FNSHNnS21CaVFzUQ?oc=5)
+
+2026-12-11
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hcmtzLTFTcjlxWXAwOVVjcGYxd1FLUUF1V1Q2SU1qcjI2V2dNbWRKYVk1dF83bFBvZVNUR2pnRzZCR0FNSHNnS21CaVFzUQ?oc=5)
+
+---
+
+### [40歲男乾癬竟引發心肌梗塞　醫揭關聯：風險增2倍](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qYTVabDI3dEsxZzN2Vjd6RUdJWWJJOXBmeHlPY2g4YVhrWEZBREF1aTVpOVhRREsyMUN6NG80N3N0dGtJV2hZbFh2S0dyMVls0gFPQVVfeXFMTkxqZ2pJZ1RhSmM5Vm1SdFpRakNOaW9neXFKYTVrS3hNd1NvdFhtVVJ5SHZ6cjdUd3dXcXoxZE1mUHVBTkdZYVUzaEdrbWRvSQ?oc=5)
+
+2026-12-11
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qYTVabDI3dEsxZzN2Vjd6RUdJWWJJOXBmeHlPY2g4YVhrWEZBREF1aTVpOVhRREsyMUN6NG80N3N0dGtJV2hZbFh2S0dyMVls0gFPQVVfeXFMTkxqZ2pJZ1RhSmM5Vm1SdFpRakNOaW9neXFKYTVrS3hNd1NvdFhtVVJ5SHZ6cjdUd3dXcXoxZE1mUHVBTkdZYVUzaEdrbWRvSQ?oc=5)
+
+---
+
+### [皮膚乾癬竟釀心肌梗塞！醫：50歲以下乾癬患者常見](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GOUN0VVR2Q2M0X3RqNHJDUFhYMTljVWtWOWRQZk1UbnlFQWU2OVpIYkxqeVNQRlozWmlIUEM1dThid3pIM1ZkcEs5LU1xcGZtUXpoMl9hNUFMZkFWeV9SZV9CSEg?oc=5)
+
+2026-12-11
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GOUN0VVR2Q2M0X3RqNHJDUFhYMTljVWtWOWRQZk1UbnlFQWU2OVpIYkxqeVNQRlozWmlIUEM1dThid3pIM1ZkcEs5LU1xcGZtUXpoMl9hNUFMZkFWeV9SZV9CSEg?oc=5)
+
+---
+
+### [心血管疾病「年輕化」？4旬男心肌梗塞住加護 醫一看嘆：全身乾癬未治療](https://news.google.com/rss/articles/CBMiTEFVX3lxTE02YkV2SDRGdVlycUFFYkJIeDc2bGppUnNCRGtpZ1BIanRldHFmVjkxbGtvTzktRENRUmt1VldGSFJ6WUl5OFUzeC1XYWE?oc=5)
+
+2026-12-11
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE02YkV2SDRGdVlycUFFYkJIeDc2bGppUnNCRGtpZ1BIanRldHFmVjkxbGtvTzktRENRUmt1VldGSFJ6WUl5OFUzeC1XYWE?oc=5)
+
+---
+
+### [皮膚乾癬恐增心血管風險 醫年遇5名50歲以下患者心臟出問題](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RVDFmeFFxekx3c3BpTnliaE1DMGNwbWFCeHFQM2lsN2tEbHdnUUNheF9TemlPVWlmLUhJMjNYSDhLOVFiQ0dsWmRvVmF4aDBNV2phb3BR0gFWQVVfeXFMTVFUMWZ4UXF6THdzcGlOeWJoTUMwY3BtYUJ4cVAzaWw3a0Rsd2dRQ2F4X1N6aU9VaWYtSEkyM1hIOEs5UWJDR2xaZG9WYXhoME1XamFvcFE?oc=5)
+
+2026-12-11
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RVDFmeFFxekx3c3BpTnliaE1DMGNwbWFCeHFQM2lsN2tEbHdnUUNheF9TemlPVWlmLUhJMjNYSDhLOVFiQ0dsWmRvVmF4aDBNV2phb3BR0gFWQVVfeXFMTVFUMWZ4UXF6THdzcGlOeWJoTUMwY3BtYUJ4cVAzaWw3a0Rsd2dRQ2F4X1N6aU9VaWYtSEkyM1hIOEs5UWJDR2xaZG9WYXhoME1XamFvcFE?oc=5)
+
+---
 
 ### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMisgJBVV95cUxNQXZSMFBNeHYtOTB4Tk8tc3hOWnhmOGJVbGE5MDR6eDZGd213a1lvLWJwSHRiZHZ0VUlIcF9xV1Q4V1NxZjlaazhzb2xQU3F5VGluQXQ2U2tRNl9KODIwSGNabXVLR0RQbjNEc3R0aEJJX1JoZFBWeWJ6NkNELWtQMHl1aFQzYmVNQWptOUU4QVAxTWF0bU9VTmYwT1BEcjB0SGI4cnhjdlg1Z0NJQXROZkVna0pXajVQYy1ZMDFfejBXM1lsNk1oWnluUFZ1NEZ3em4wSjBuWkVzN1J3cGJZYlVwWnRRVjkzT1Q2SFJRSmx2QUQ1R2xmX2Y3ejdRS2pOX1FpQnNjX19zd1ZVQVVBcW9oZ2hjYWxGSk1XWGhUN2cwaTdYMEpTWl9Tc25zaGtRVmc?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ipratropium 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Ipratropium 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Ipratropium 有什麼相關新聞？">
-<strong>Ipratropium</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ipratropium</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xcmlHN21uRlZRMDIybHMyQlZXdEliR3NCTHUxNGdXLV9tOFlaLU9pZU51WjM5TzlRR3dnVmNyMU5LX3lwLUROVzZ4RFJVQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">過敏性休克</span>
+
+<span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L4）</span>
+
+來源: [享新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xcmlHN21uRlZRMDIybHMyQlZXdEliR3NCTHUxNGdXLV9tOFlaLU9pZU51WjM5TzlRR3dnVmNyMU5LX3lwLUROVzZ4RFJVQQ?oc=5)
+
+---
 
 ### [腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險](https://news.google.com/rss/articles/CBMidkFVX3lxTE44bmlyWmR1ajg1TDdPc2ItMVpCV1plclFGQkV1b3Bva3RiWmlQSFpCeVdTWlBpemxYTnRGeW81VU9BWk1xTzk3ekYwSWZIdjhnTWxKRm9BSmc4QkhuWVQwWFJoVGJ2WThGa3VmcWlYS19YQXZFd1E?oc=5)
 

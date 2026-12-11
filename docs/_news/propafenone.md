@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Propafenone 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/propafenone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Propafenone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Propafenone 有什麼相關新聞？">
-<strong>Propafenone</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Propafenone</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
+
+### [量腰圍抓出心血管警訊 研究指胰島素阻抗增1.5倍心臟病風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUJMTGZpNmtZN1R0MmY3YUZpc21SRFctQWtQY09MeXVJc0FwUFNmS0lkYXg0S3JPTWx3YmRrRGNWeEFiS3c4UnZzMmdJVVVTZkYtVmZOTmotdEN3WTZYMTYtOVFWcmQyY1VWSUZhZE5mcFFWN3JselFkbnE3WmQzWVR5azZoQ3ZJRktRR1JCUkQxTVlyci0tZ25QNlRyeUJKV0c2aUUxZjl6TTNIUWRNeWEwQjVySS1RWk4wcndpUXExZUpRcmhmQTVRLTBiMGtlMWg5dndwZ1V2eGVwNTY4V0lyYW85Y0hCWnpRc0JSSzhMdk42UGFOZXBISkhvUjhQX2N3UzUtYzk2YXNLMkRXdFV6WjhIZjNmQktaekpTQS1GMndMMVFPZmtMendYOEhSY3czNVQ4VzRSUzlFRjRxYThqeVBrZTJ4bUR5V0hIMkhGbHZqcm9XclJKQTVrTUpycXl2LUw5aVB0YlZLaGs4RkIydThQRFk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUJMTGZpNmtZN1R0MmY3YUZpc21SRFctQWtQY09MeXVJc0FwUFNmS0lkYXg0S3JPTWx3YmRrRGNWeEFiS3c4UnZzMmdJVVVTZkYtVmZOTmotdEN3WTZYMTYtOVFWcmQyY1VWSUZhZE5mcFFWN3JselFkbnE3WmQzWVR5azZoQ3ZJRktRR1JCUkQxTVlyci0tZ25QNlRyeUJKV0c2aUUxZjl6TTNIUWRNeWEwQjVySS1RWk4wcndpUXExZUpRcmhmQTVRLTBiMGtlMWg5dndwZ1V2eGVwNTY4V0lyYW85Y0hCWnpRc0JSSzhMdk42UGFOZXBISkhvUjhQX2N3UzUtYzk2YXNLMkRXdFV6WjhIZjNmQktaekpTQS1GMndMMVFPZmtMendYOEhSY3czNVQ4VzRSUzlFRjRxYThqeVBrZTJ4bUR5V0hIMkhGbHZqcm9XclJKQTVrTUpycXl2LUw5aVB0YlZLaGs4RkIydThQRFk?oc=5)
+
+---
 
 ### [一牆之隔兩世界 給5歲心臟病童乾淨的家](https://news.google.com/rss/articles/CBMikwJBVV95cUxQNFRMZUNfNjFOS283X1d5OXN6VXowR2ViTlZpbUttOWRETEpGNDJxVjNfMlVCR0VoZ2F4RTJtYkpwMFZUWUt0U0RmM21JVDBnYWFIaGViQTFWQ2EtbkRzU1dVa0lmbzNSVkRMa21zdU5WM1BXUHJhRld0anVZSUgtOC1IWVhMRFlITXBYbld5Mlc5dWxURWExSWE1M0p2YVNQZW5DRlJSVEE0Qm5PM2x5QjVaN3V2T24tbzZ0aG9CREVvdUxFVVVXczQySXFDSjlyZWFGNnlRTDBMZEpTeVJMYmJKVmw3aUJYSjZHbUJXamhxb1N4aFhvQkpabDF2WnU3NU4zNGtXWk5YaFVXaVNpS3dyTQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "失眠 (insomnia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia) 的相關健康新聞報導。12 則新聞、19 個相關藥物。"
+description: "失眠 (insomnia) 的相關健康新聞報導。13 則新聞、19 個相關藥物。"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # 失眠 (insomnia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia) 有什麼相關新聞？">
-<strong>失眠 (insomnia)</strong> 目前有 <strong>12 則</strong>相關新聞報導，19 個相關藥物。
+<strong>失眠 (insomnia)</strong> 目前有 <strong>13 則</strong>相關新聞報導，19 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -55,7 +55,7 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
 
 ### [天冷不寧腿更難受！半夜痠麻難眠，別誤當失眠- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
 
@@ -78,6 +78,14 @@ last_modified_at: 2026-12-10
 2026-12-06
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYEFVX3lxTE96amhYNTdIUHVzX0hRUExDdGNMMFZwWjExb1FZMTVBM3lSdmhsUVFIcVlGV2xMMEZtR0daanJJSEpxT2F4Y3MwUHREWDNRR1FvRXZhVVpJNTFZV05uN0x3cdIBZkFVX3lxTE5fRVgxTnNSRmVXTFpyUTNGTXZIM0Y4M0g5SVZCY1Q4WGw3X09mdGxwbUszOTE5eHF6NlJVUnktdWh2N1hQbFAtVFI2Nkp4YWNBS3g4YWtXcWttNC1TLS1laTEtSVY2dw?oc=5)
+
+---
+
+### [半夜熱醒、失眠好痛苦！醫揭更年期「5大困擾」 對症解方曝](https://news.google.com/rss/articles/CBMiUEFVX3lxTE83dW5ZMVBrWkcybVZiLXp2VDRWSWROLXZtRlBBRU40VE14WmlvbkZfSE5OYnktRFpHXzRlTDlqM1NFMFVMYWxNMVNHeDRvOHJ0?oc=5)
+
+2026-12-05
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE83dW5ZMVBrWkcybVZiLXp2VDRWSWROLXZtRlBBRU40VE14WmlvbkZfSE5OYnktRFpHXzRlTDlqM1NFMFVMYWxNMVNHeDRvOHJ0?oc=5)
 
 ---
 

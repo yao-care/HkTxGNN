@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Tiletamine 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/tiletamine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Tiletamine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Tiletamine 有什麼相關新聞？">
-<strong>Tiletamine</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Tiletamine</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/tiletamine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
 
 ### [天冷不寧腿更難受！半夜痠麻難眠，別誤當失眠- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
 
@@ -62,6 +62,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「睡眠障礙」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYEFVX3lxTE96amhYNTdIUHVzX0hRUExDdGNMMFZwWjExb1FZMTVBM3lSdmhsUVFIcVlGV2xMMEZtR0daanJJSEpxT2F4Y3MwUHREWDNRR1FvRXZhVVpJNTFZV05uN0x3cdIBZkFVX3lxTE5fRVgxTnNSRmVXTFpyUTNGTXZIM0Y4M0g5SVZCY1Q4WGw3X09mdGxwbUszOTE5eHF6NlJVUnktdWh2N1hQbFAtVFI2Nkp4YWNBS3g4YWtXcWttNC1TLS1laTEtSVY2dw?oc=5)
+
+---
+
+### [半夜熱醒、失眠好痛苦！醫揭更年期「5大困擾」 對症解方曝](https://news.google.com/rss/articles/CBMiUEFVX3lxTE83dW5ZMVBrWkcybVZiLXp2VDRWSWROLXZtRlBBRU40VE14WmlvbkZfSE5OYnktRFpHXzRlTDlqM1NFMFVMYWxNMVNHeDRvOHJ0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE83dW5ZMVBrWkcybVZiLXp2VDRWSWROLXZtRlBBRU40VE14WmlvbkZfSE5OYnktRFpHXzRlTDlqM1NFMFVMYWxNMVNHeDRvOHJ0?oc=5)
 
 ---
 

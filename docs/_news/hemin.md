@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/hemin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Hemin 相關新聞"
+parent: 健康新聞
 nav_exclude: true
+description: "Hemin 的相關健康新聞報導。預測適應症 10 個。"
+permalink: /news/hemin/
+last_modified_at: 2026-12-11
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/hemin/">
-<meta http-equiv="refresh" content="0; url=/drugs/hemin/">
-<script>location="/drugs/hemin/"</script>
-<a href="/drugs/hemin/">/drugs/hemin/</a>
-</html>
+
+# Hemin 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hemin 有什麼相關新聞？">
+<strong>Hemin</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 10 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Hemin 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（10 個）</strong>:<ul>
+<li>血小板減少性紫斑症 (thrombocytopenic purpura)</li>
+<li class="indication-matched">hemophilia<span class="indication-tag">📰 血友病</span></li>
+<li>C1 抑制物缺乏症 (C1 inhibitor deficiency)</li>
+<li>後天性凝血因子缺乏 (acquired coagulation factor deficiency)</li>
+<li>serpinopathy with toxic serpin polymerization</li>
+<li>遺傳性血管性水腫併 C1 抑制劑缺乏 (hereditary angioedema with C1Inh deficiency)</li>
+<li>inherited thrombophilia</li>
+<li>女性帶因者的症狀型血友病 (symptomatic form of hemophilia in female carriers)</li>
+<li>hereditary von Willebrand disease</li>
+<li>congenital factor XI deficiency</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/hemin/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（1 則）
+
+### [神州細胞(688520.SH)：SCT810擬用於A型/B型血友病](https://news.google.com/rss/articles/CBMiakFVX3lxTE44eEFtYmZfS2pNQUhBUTZBbXE1YmtsbDhVV3Y4d3pDTjhVcS03T3dzb2N3MGJNNXV1cTFXMWFCajRMV1hJV3JnN2szWklSYTBXTGpxNTFURGtkSGpkSUpodkJqMHF6RzFDc0E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE44eEFtYmZfS2pNQUhBUTZBbXE1YmtsbDhVV3Y4d3pDTjhVcS03T3dzb2N3MGJNNXV1cTFXMWFCajRMV1hJV3JnN2szWklSYTBXTGpxNTFURGtkSGpkSUpodkJqMHF6RzFDc0E?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE5IRWxvemdfOF8tS3BxZDNWRjVjbHV6Y0NSRDF4b2NoZ0JsLWl5WG52OVJfRDVhd2U3TS1jTS0xcEdvSFJfX3VYVlhvQjBSSlN4UW9sU2Y2LVpTeUdHRl9fTFdFdmtWU3Uya2c?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BM20wWl9ER0JQYXJvbWE1NEc2TjlEQjNSblU1TGlkbXE4S3hiZEQxeDhUQTlZT2VTV182cEdVQnkyNUZlNXowNGptblBxMkFYWmdVUzFOUklWWnE3LW5UQ2U2UUhnRmQtZ05V?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RTWFtNjNVd1VwOTdJcWI2THA1WkRTc2gzdjVxTzFIVW5wb1M1MzJ6WElOLW9oTFQ0STRaVUpMYzNNdTlEX0h1a3RZYzRyS0ZKYjY5T2tETUcwN0Z0OWV0SlBFcGllTXgwM2c?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

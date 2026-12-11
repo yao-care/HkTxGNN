@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Triamterene 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/triamterene/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Triamterene 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Triamterene 有什麼相關新聞？">
-<strong>Triamterene</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Triamterene</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/triamterene/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [食品包裝與加工化學物恐傷心血管 法國大型研究示警高血壓風險增14% - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPQUdQaGtuM0IzVlNVY3VSSjl5OFhkU2R3eGVQc2dvb3d1TDdnMWRtOEhvTlRNQTFWUXQ1ZlIzenFqbzBpZkdQenB1Ql9BOVl3cXRRMDZ5aGxndHl2bjZfLV9vY3hLQ1ppaFhlMDJxbTFVX3FnMDJxUjVKNnkzSElmQW1ZMVRvR3lIWmV0eF9NTEpCbWpRdUo2VVZCZHRGclEwdFNnVXRNUHdQRGh6bEhad3NCclFoWEZ2Q3dqOVd4ZW5QQ1ZtbUd1SmpRbkREZTNwV2dodGNCelFxOWpDQzFZb0FOTmRyR0lPM0lwU2NJRnVoVkZBZmVTU2hWMkdxNUM1Qy1sdU1NZUpHZl9fdnk2ZzhPcy1GdWRiS0stOVRLZzJYUWJGVjdXN2tKTld0UzNDQkV1Q2RuXzRUZ2JXR0pRQXRETExvd1Nmb2R6Z0F6UERCaHhfNFBobG9ScHJTVGt4LVdiM0poVzNnUG9tQ0FfVkdxTjd1d1cwVTNuR3BzcDVOZDlZZ0RVbkxVajVyYlpzR2xfRXhObW1kSFlPbnpONDVmTHQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPQUdQaGtuM0IzVlNVY3VSSjl5OFhkU2R3eGVQc2dvb3d1TDdnMWRtOEhvTlRNQTFWUXQ1ZlIzenFqbzBpZkdQenB1Ql9BOVl3cXRRMDZ5aGxndHl2bjZfLV9vY3hLQ1ppaFhlMDJxbTFVX3FnMDJxUjVKNnkzSElmQW1ZMVRvR3lIWmV0eF9NTEpCbWpRdUo2VVZCZHRGclEwdFNnVXRNUHdQRGh6bEhad3NCclFoWEZ2Q3dqOVd4ZW5QQ1ZtbUd1SmpRbkREZTNwV2dodGNCelFxOWpDQzFZb0FOTmRyR0lPM0lwU2NJRnVoVkZBZmVTU2hWMkdxNUM1Qy1sdU1NZUpHZl9fdnk2ZzhPcy1GdWRiS0stOVRLZzJYUWJGVjdXN2tKTld0UzNDQkV1Q2RuXzRUZ2JXR0pRQXRETExvd1Nmb2R6Z0F6UERCaHhfNFBobG9ScHJTVGt4LVdiM0poVzNnUG9tQ0FfVkdxTjd1d1cwVTNuR3BzcDVOZDlZZ0RVbkxVajVyYlpzR2xfRXhObW1kSFlPbnpONDVmTHQ?oc=5)
+
+---
 
 ### [食品包裝污染物與高血壓、糖尿病及心血管疾病相關 - 新聞與統計](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
 
