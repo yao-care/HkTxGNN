@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Clofarabine 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Clofarabine 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-11
 </div>
 
 ## 相關新聞（50 則）
+
+### [英國核准新型肺癌標靶藥 初治患者腫瘤縮小率達九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
+
+---
 
 ### [破解血癌抗藥性密碼 歐洲研究委員會挹注 200 萬歐元探討細胞記憶 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNb2dXUmRoSVlZa0ppWEJtMV9UU1lpeDEtNDFIVkZHWlN6QjdTOXROcEFIZjEtQWduZGFwZG5KVmNiZDdJdEEtX2wzY2dpMWxQYTNzcVFmVWJzMkcxNjBWU1dXLVBVUE52MDdJRmw4ekI4eHVVU2M4UFBzSTVaWHRYeTJ4bFZ2ZDcydFZsR0dyaHBIMnNueE1ZZnFBRFczM2tldm5SQTM2bmRJZklBSy1jWXhEeWkweGFMWVlnRUUtZGNGT2FZMHZNcWR2SlVITzJOWWVMZ2FMaGlzbzVGUGZuN042V3FScmJTZ1pVT1RSUDd3Z2xJZlV0bFAtU1gtZ2JkVXZqemlJVTVTWTExbTh1VWFSSGtMYkdMbkFyLXMtakl3cUdyRVBuenZ4N3I4TlZNUHBiT2liVkk3T0pvek9CN2lCZ0VzZlpYNEdOSVl4UVhXSnRmU3N1NlYtcm40N3lrUC0xZGZROEprVGtLV2xF?oc=5)
 
@@ -392,6 +402,16 @@ last_modified_at: 2026-12-11
 
 ---
 
+### [醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天](https://news.google.com/rss/articles/CBMiiANBVV95cUxPSGdCTGctSkNVUld1TlJEWjVnaXBfaVB2dFlFb2xyM3NQTG1XS3d2aWRpcWxIQXA3T0RPOUdtdTh2c2hJMEcwR0tVWnJCTEg3N2I0dVBhLTNhNERia1A2VGNzaWQ4Mjd3U1JwNExwLVVuLW91TjNSZUYwel8zM3M5Y1ZsNWNYRlpUX1pLY3VyOFlXdlg0cWd6dWpsR01YUEo2MHcwUkgwbTAzd2xYNVVUZE5GdGlMNTloNVBrdWVZTzJkUXRHVzRqYjNsTjhxdWpvT1RxYzYzSm9Ia1VQQWkzT3pERF9XLVFRMU9vb3lHaW9tVVpKX2J4TFFRbjJDZ2RKNy1QaWMzVW9ucGFmNG1FZjExWEhNMGY2d00zQXdPR3lzXzAxSElsUFl6N1NWaDhGLTNKSXN5UFk1ZGhESjBBa1NLbklWX1FJY2trMmVDckQySFpVZTdIcjdDOEZLNU1UNHZCb2czai1EalVUVkphYXNIaW1hUU9yb2xqYTQzY09HcDFkVkxWYQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiANBVV95cUxPSGdCTGctSkNVUld1TlJEWjVnaXBfaVB2dFlFb2xyM3NQTG1XS3d2aWRpcWxIQXA3T0RPOUdtdTh2c2hJMEcwR0tVWnJCTEg3N2I0dVBhLTNhNERia1A2VGNzaWQ4Mjd3U1JwNExwLVVuLW91TjNSZUYwel8zM3M5Y1ZsNWNYRlpUX1pLY3VyOFlXdlg0cWd6dWpsR01YUEo2MHcwUkgwbTAzd2xYNVVUZE5GdGlMNTloNVBrdWVZTzJkUXRHVzRqYjNsTjhxdWpvT1RxYzYzSm9Ia1VQQWkzT3pERF9XLVFRMU9vb3lHaW9tVVpKX2J4TFFRbjJDZ2RKNy1QaWMzVW9ucGFmNG1FZjExWEhNMGY2d00zQXdPR3lzXzAxSElsUFl6N1NWaDhGLTNKSXN5UFk1ZGhESjBBa1NLbklWX1FJY2trMmVDckQySFpVZTdIcjdDOEZLNU1UNHZCb2czai1EalVUVkphYXNIaW1hUU9yb2xqYTQzY09HcDFkVkxWYQ?oc=5)
+
+---
+
 ### [醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5)
 
 2026-12-06 <span class="news-indication-tag">癌症</span>
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-11
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE00TkgzbjN0bjFRbGc0VXhaOUpRNDNpQTEwUURzQmkyVDhPdjV2a1REYUV1anpOMTU5SmY0ME1pZl9BMWdIdW10dkhtZ0hQM2VJT25pMDNaUXNKalhxb3otUjRZSFEzRGZ3ZnhwVmFEdw?oc=5)
-
----
-
-### [10大防癌食材清單曝光 椰菜/蘑菇/海藻都上榜？ 日本癌症專家力推慢燉煮法 - UHK 港生活](https://news.google.com/rss/articles/CBMizARBVV95cUxNUHVKUl9NS19FaFFZZFFaenozN1JkZW01c0podVNrTG85bUFZZmtGLXNNTl9xeHVGc2RDS0Q3elRqMndDRm9pUEhVSW15Q1R5TkdSYlFnRXJrbkVXYWxFcGozbEh1TmpmeEJyMXo3TWVqcF81Rl9zQmItYWF4XzFNOTAwMEhKcmNZR0c5aWJFRjVIMF8zR1g5TTBTQldtdFNQV3dZY0RYdjQzWXpab0VKNE5taXotNjQweXZrVW9rUTR1Yzc0NWwtRFh0bnhndnV6dW9adEROSF9hZjdwbDhrWUYwcVZfUVVGNGJ3NFRnMm0tVUE0UGRYMG1ybjZHUmJKTEM0LXRrdnZpUjJZUUpOMjRNVTctU1JULVgxaDMtS1ZBNGEyWFhTZnNiNE1PUjdpVHVtQVduNlNBY2dJX0w3alBSYzBSR3FpT1BkX1VsN1c3UnNYYy1uUnpfbTJpbVI4T1hqQkVkb09PM3lNRjI1MUZVWkJrcTN3ZUZkbFFnNkRJWUxpSlNzUGlwT3FJVlI3QVR4T0RXdXNfa2hJSmVlMElvYkZGYkxPT1hqYmpERmdGMkM5Y1BqdzM0el9LTFJwcUdLMXRwSU50TnJYdnZrb2JwQjNHaW55TjlPREVSbWVXM1lnY2NYZkZwWEJiQTV2dlA0VHpaZ2pub3VCZFhLVmtFdV85eS12S2trM0Zsa0sxTE1LbG4xZHBfOHc1cExzTmdvNGw0aVZGSGFETWZRcDE4MGcyUW5TVllqT3FENGZkT0ZGR3F4VFJ5RUc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）</span>
-
-來源: [UHK 港生活](https://news.google.com/rss/articles/CBMizARBVV95cUxNUHVKUl9NS19FaFFZZFFaenozN1JkZW01c0podVNrTG85bUFZZmtGLXNNTl9xeHVGc2RDS0Q3elRqMndDRm9pUEhVSW15Q1R5TkdSYlFnRXJrbkVXYWxFcGozbEh1TmpmeEJyMXo3TWVqcF81Rl9zQmItYWF4XzFNOTAwMEhKcmNZR0c5aWJFRjVIMF8zR1g5TTBTQldtdFNQV3dZY0RYdjQzWXpab0VKNE5taXotNjQweXZrVW9rUTR1Yzc0NWwtRFh0bnhndnV6dW9adEROSF9hZjdwbDhrWUYwcVZfUVVGNGJ3NFRnMm0tVUE0UGRYMG1ybjZHUmJKTEM0LXRrdnZpUjJZUUpOMjRNVTctU1JULVgxaDMtS1ZBNGEyWFhTZnNiNE1PUjdpVHVtQVduNlNBY2dJX0w3alBSYzBSR3FpT1BkX1VsN1c3UnNYYy1uUnpfbTJpbVI4T1hqQkVkb09PM3lNRjI1MUZVWkJrcTN3ZUZkbFFnNkRJWUxpSlNzUGlwT3FJVlI3QVR4T0RXdXNfa2hJSmVlMElvYkZGYkxPT1hqYmpERmdGMkM5Y1BqdzM0el9LTFJwcUdLMXRwSU50TnJYdnZrb2JwQjNHaW55TjlPREVSbWVXM1lnY2NYZkZwWEJiQTV2dlA0VHpaZ2pub3VCZFhLVmtFdV85eS12S2trM0Zsa0sxTE1LbG4xZHBfOHc1cExzTmdvNGw0aVZGSGFETWZRcDE4MGcyUW5TVllqT3FENGZkT0ZGR3F4VFJ5RUc?oc=5)
-
----
-
-### [死亡率激增83%！「這癌症」成婦癌第1名 醫：別把異常出血當亂經](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHS01UVk41SkxPdzJEMkJieVRvZjBKd09JRnc4ay00bDc5R2RXVVNXZFNNZmxfWlRWdG1FS3FYLWUtYWZoY0dWVlZHSVk?oc=5)
-
-2026-12-03 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「神經母細胞瘤 (neuroblastoma)」（L4）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHS01UVk41SkxPdzJEMkJieVRvZjBKd09JRnc4ay00bDc5R2RXVVNXZFNNZmxfWlRWdG1FS3FYLWUtYWZoY0dWVlZHSVk?oc=5)
 
 ---
 

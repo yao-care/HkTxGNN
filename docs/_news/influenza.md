@@ -3,9 +3,9 @@ layout: default
 title: "流感 (influenza) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "流感 (influenza) 的相關健康新聞報導。9 則新聞、1 個相關藥物。"
+description: "流感 (influenza) 的相關健康新聞報導。10 則新聞、1 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # 流感 (influenza) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="流感 (influenza) 有什麼相關新聞？">
-<strong>流感 (influenza)</strong> 目前有 <strong>9 則</strong>相關新聞報導，1 個相關藥物。
+<strong>流感 (influenza)</strong> 目前有 <strong>10 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [流感疫苗、肺癌藥、心臟噴劑齊過關，三家美國上市藥廠獲歐盟小組支持 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdmZQbHRxMWxwS2NzMnptaXFyOXotdXhUekIxRGFrQk05UDdLZ2FmOUx5ODFSZ3JyM0NzZkJ1cEVVZ09XMml0LWY4aHo5dmlRNkw5UjZsMGMzbE14QkFNRmh1TkRDVEpNM21JN1g4RFprdm45QTFET1ln?oc=5)
+
+2026-12-11
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdmZQbHRxMWxwS2NzMnptaXFyOXotdXhUekIxRGFrQk05UDdLZ2FmOUx5ODFSZ3JyM0NzZkJ1cEVVZ09XMml0LWY4aHo5dmlRNkw5UjZsMGMzbE14QkFNRmh1TkRDVEpNM21JN1g4RFprdm45QTFET1ln?oc=5)
+
+---
 
 ### [小孩得流感全家接著倒！醫提醒：7大族群應重視肺鏈防護、選疫苗關鍵？](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ONDl2dFhpZEhjeVJFN0NTVkdIRmZqR3FGOE9YS0w2Q3BnMUUxclU1X1NHcmVFQ0M0VFk5b2hJejUwcDJsNVF2UjFGY2Y?oc=5)
 

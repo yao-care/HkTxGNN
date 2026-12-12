@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Rifampicin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Rifampicin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Rifampicin 有什麼相關新聞？">
-<strong>Rifampicin</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Rifampicin</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（7 則）
+
+### [兒童肺結核療程縮短至4個月 無國界醫生研究證實完治率達95% - LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQQzlaSnVGaktyTURTaW5jWGthdEEtbFA3RXlnRjh0Rkh6M3Z4dlVNTkdkWm04WXR0R3IybTYyOW4xNDNfdTFlVW1aUmtEMk0zLVNGTTV4R0lSc19DcEVqaDJ1blhqUTQyMGZmQm4waEhZbExaVUdOY3lWWnFJM3d2MG5XRkV0cno3N1VZTnc2Z0FOTVlwS0V2MVlkc0R0ZGJna08xWTV1R3ZUeGZSOFRubEdBNFlEVDZkbm5mM1VPdzVFMFNnZnhNTk5reWhleHRYYmQ1N1JPaDNjNzFweVVVQXJRWktRWEltMVRYRmY3MUl3VHlHQTN0X2RjSC1FdDJKYzVranZjaXVBTlJBZElUX2VjYlF4eV9ldDAzNmZudGdXay1OcTJGS3p2cFppeXA2X0l2SlBpU1RVZ2ZVaFltV1RSQVB1MFpBSnVHcmlzd1dCMHdoaVZSNDZkRGU4TDE1QXh1U1RtNEFPYjN3NGhwSWd2Ql9ZRmJO?oc=5)
+
+2026-12-12 <span class="news-indication-tag">肺結核</span>
+
+<span class="news-basis">對應：「肺結核」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQQzlaSnVGaktyTURTaW5jWGthdEEtbFA3RXlnRjh0Rkh6M3Z4dlVNTkdkWm04WXR0R3IybTYyOW4xNDNfdTFlVW1aUmtEMk0zLVNGTTV4R0lSc19DcEVqaDJ1blhqUTQyMGZmQm4waEhZbExaVUdOY3lWWnFJM3d2MG5XRkV0cno3N1VZTnc2Z0FOTVlwS0V2MVlkc0R0ZGJna08xWTV1R3ZUeGZSOFRubEdBNFlEVDZkbm5mM1VPdzVFMFNnZnhNTk5reWhleHRYYmQ1N1JPaDNjNzFweVVVQXJRWktRWEltMVRYRmY3MUl3VHlHQTN0X2RjSC1FdDJKYzVranZjaXVBTlJBZElUX2VjYlF4eV9ldDAzNmZudGdXay1OcTJGS3p2cFppeXA2X0l2SlBpU1RVZ2ZVaFltV1RSQVB1MFpBSnVHcmlzd1dCMHdoaVZSNDZkRGU4TDE1QXh1U1RtNEFPYjN3NGhwSWd2Ql9ZRmJO?oc=5)
+
+---
+
+### [血清素代謝異常與反應性關節炎關聯性研究取得新進展](https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5)
+
+---
 
 ### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
 

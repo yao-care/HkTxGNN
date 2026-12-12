@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Rivaroxaban 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Rivaroxaban 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Rivaroxaban 有什麼相關新聞？">
-<strong>Rivaroxaban</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Rivaroxaban</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [血清素代謝異常與反應性關節炎關聯性研究取得新進展](https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5)
+
+---
 
 ### [Monte Rosa啟動痛風二期臨床試驗，首批患者已完成入組 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5CWDdXbWZNbEVsUkNfVFY4VlYxS2tQLXRYSGprR3VscGtpMnM1QVQ5bUh3NzEtNGRZeWQwR1lCdEFRT1JuMHYzck04V09tZmtOTlplMVN3WGNzeXRJRl9CX3hMdzl6Zi10UWNTXzR6bXQ?oc=5)
 

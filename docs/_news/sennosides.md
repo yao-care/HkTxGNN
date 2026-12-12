@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Sennosides 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/sennosides/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Sennosides 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Sennosides 有什麼相關新聞？">
-<strong>Sennosides</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Sennosides</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,77 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/sennosides/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（18 則）
+
+### [韓國Olive Young必買護髮/洗頭水10大推介！$52起護髮油／角蛋白護髮噴霧／防脫髮洗髮水 - U Travel](https://news.google.com/rss/articles/CBMiyANBVV95cUxPdV9ZOW9QTVpkeXdRUl8wNnd4THczNHN6OW1peGt3eTQ1N1dUN2RCMXRFWVJ1REF4M0F1eVhSY3FGNjQtX1JDM0p3ZVpjaHhWS0RRMDRsQzgtY04yRnFqVXVtakM5ellDUzhHSm5LUUdXUkdFZlZ2Z2lMOEsxUmxtZkEwMFRBZ2F4SExlWV9PQlAwTWYwelVrcFFoa1FrRW9OSkJ3emdzUlFCU0JuX01tLVVBQVBYLWtmX09tVTBUaW52WHNSRHVvNEZhYzlLUGk3bzdLU1QxS1BJVm1RRGVBU1h5QU1HbDdhcTVpQk5PbVU5Ym1jOXhTSXJYREZDdkd0WDRDVWZaaUJsTDZ2aVNNUUtrbWwtUEVfZ0ZNSW1Pa1hxVE1SWTRZeGZZV2dJaUVvdGw5QjVmMlRfTDA1TDltNG00SDVENEgxQWpad1lrSEZXaEd4YjB2RUF0NzM1ajZZeGRuQ21pZ0oycUt3YkVCa0M5V0ZtbzZyWTVsTHFGY1FSTk1zYlRvdllXRTQ4bUx0M29iYUdNZF9tSmJZdUg3SVU3Ml9RZ2JGRm5QYVZfOENiMXFfNTViMFJEWWtwQUpBX0xoRGxVd0g?oc=5)
+
+2026-12-12 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [U Travel](https://news.google.com/rss/articles/CBMiyANBVV95cUxPdV9ZOW9QTVpkeXdRUl8wNnd4THczNHN6OW1peGt3eTQ1N1dUN2RCMXRFWVJ1REF4M0F1eVhSY3FGNjQtX1JDM0p3ZVpjaHhWS0RRMDRsQzgtY04yRnFqVXVtakM5ellDUzhHSm5LUUdXUkdFZlZ2Z2lMOEsxUmxtZkEwMFRBZ2F4SExlWV9PQlAwTWYwelVrcFFoa1FrRW9OSkJ3emdzUlFCU0JuX01tLVVBQVBYLWtmX09tVTBUaW52WHNSRHVvNEZhYzlLUGk3bzdLU1QxS1BJVm1RRGVBU1h5QU1HbDdhcTVpQk5PbVU5Ym1jOXhTSXJYREZDdkd0WDRDVWZaaUJsTDZ2aVNNUUtrbWwtUEVfZ0ZNSW1Pa1hxVE1SWTRZeGZZV2dJaUVvdGw5QjVmMlRfTDA1TDltNG00SDVENEgxQWpad1lrSEZXaEd4YjB2RUF0NzM1ajZZeGRuQ21pZ0oycUt3YkVCa0M5V0ZtbzZyWTVsTHFGY1FSTk1zYlRvdllXRTQ4bUx0M29iYUdNZF9tSmJZdUg3SVU3Ml9RZ2JGRm5QYVZfOENiMXFfNTViMFJEWWtwQUpBX0xoRGxVd0g?oc=5)
+
+---
+
+### [禿頭有救了？中國研發「生髮電梳」 禿鼠28天變毛茸茸](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iRkR5T3h4TlU3cEM3NFNtRG5Pd29yemlDN0NIc0xZQ0o2bHFhM1M4bC1hcHlsTnRSbWN4eVQ5LVVvZk5VQjktVGRVTUw3OE1oWVVETWZUZG9HUHdjTWJIYWxn0gFnQVVfeXFMT09Jd21VNUo5M1hPdDQyYnhFemVJX3dEbVprNFU0NjdJcHh6bTRIbVR1cXl4OFhKNkQ5Y2IxOE1RS2pvM1VjNDZWQkwySlowQ2xEb0V6T0tjUmFkanltN2xOS2xWa3kxMA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iRkR5T3h4TlU3cEM3NFNtRG5Pd29yemlDN0NIc0xZQ0o2bHFhM1M4bC1hcHlsTnRSbWN4eVQ5LVVvZk5VQjktVGRVTUw3OE1oWVVETWZUZG9HUHdjTWJIYWxn0gFnQVVfeXFMT09Jd21VNUo5M1hPdDQyYnhFemVJX3dEbVprNFU0NjdJcHh6bTRIbVR1cXl4OFhKNkQ5Y2IxOE1RS2pvM1VjNDZWQkwySlowQ2xEb0V6T0tjUmFkanltN2xOS2xWa3kxMA?oc=5)
+
+---
+
+### [開拓藥業(09939)：治療雄激素脫髮產品獲頒藥品生產許可證](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3MtRFhENUdGdjAxZ2Zycmw4OXFzYXVVdmUtMmdHNWk4d1lZRXFVcWRublBRVDlJdnZ4UmZHVlY0cnBfTXB1UFFpSk1JbXJWWl9LMVR0eVA4bVl5U3JUNFNOLXI2bGR5eDRjSUpMTEstLWhhczYzU29EelNyQ01ONGFzVWF4QQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3MtRFhENUdGdjAxZ2Zycmw4OXFzYXVVdmUtMmdHNWk4d1lZRXFVcWRublBRVDlJdnZ4UmZHVlY0cnBfTXB1UFFpSk1JbXJWWl9LMVR0eVA4bVl5U3JUNFNOLXI2bGR5eDRjSUpMTEstLWhhczYzU29EelNyQ01ONGFzVWF4QQ?oc=5)
+
+---
+
+### [曾展望認壓力大脫髮 額角有個窿大受打擊](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOG9ESi1jVDBTbWx1S2l1VnZiTTVIUFdMUEczLWs0ZWxjRW51LUJjaEcydE9qTUJKUlFidm0zSmpFQTFEcFBsdEFkcU45dzBuN1J3NzQ4M25aQXhFbk5xalpXdnpZV2Vnc2w5V0haTGZFODFnejJEQ2hSTmRHc2U4dUVwaFdIbmY3NVd5LXpvTno4YTNveGdB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [on.cc東網](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOG9ESi1jVDBTbWx1S2l1VnZiTTVIUFdMUEczLWs0ZWxjRW51LUJjaEcydE9qTUJKUlFidm0zSmpFQTFEcFBsdEFkcU45dzBuN1J3NzQ4M25aQXhFbk5xalpXdnpZV2Vnc2w5V0haTGZFODFnejJEQ2hSTmRHc2U4dUVwaFdIbmY3NVd5LXpvTno4YTNveGdB?oc=5)
+
+---
+
+### [【即時新聞】生技股Veradermics上市狂飆逾600%！分析師看好脫髮新藥潛力，目標價上看188美元！](https://news.google.com/rss/articles/CBMikAFBVV95cUxPeEMtbU5KRXF3SWZURVpEajNWM3dLWGdhdUtROHpUV1pXbnJNQmdrWGZuVkotVnhNLXFBZm1yMEVReEVBd2RYV1Baay1SOUdmUXM2YUgwOE8yQTh1WEp6czBmZ3Q3R1FIMFhqc2tLelFFbXczVUlraHdqUkExNms4WUNQUmFTR3lGdGY1NEl5aUo?oc=5)
+
+2026-12-10 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxPeEMtbU5KRXF3SWZURVpEajNWM3dLWGdhdUtROHpUV1pXbnJNQmdrWGZuVkotVnhNLXFBZm1yMEVReEVBd2RYV1Baay1SOUdmUXM2YUgwOE8yQTh1WEp6czBmZ3Q3R1FIMFhqc2tLelFFbXczVUlraHdqUkExNms4WUNQUmFTR3lGdGY1NEl5aUo?oc=5)
+
+---
+
+### [Cally - 暢銷40國瑞典護髮王牌 每日一粒9大草本營養 臨床實證兩個月防脫髮 | 商界講呢啲](https://news.google.com/rss/articles/CBMi8gNBVV95cUxOTjk5bXZ0dUdWWlhkVkdxY3ZtaWJubDMtQ21GTWpZRTB5MjNUVWYxUFZXY0ljZ1d3cFZSajhxczE5cHFGMV9RSVM0VGNXU2U1V2VEbGNjYkt5cTB6OW03QTdPb3lURVFoamFwbGRveHhoNEdqdnhkakM2ZDc5OXUweXdmaFQzTmRUT002MGN6bjBYejUwYXVZNnIxRHp2dS12RzU4WEdyOXVvc2dTZUdzWnpDbEdCSE1wcW93S0x1UHNsZ2JsaWg4djA3M1VBR2JlVnlzN2NQTzhrcFZrRFF2OFZzYVp0Z1lBZFR1REk4bDBoNXBnX2N1bGFSekg0MlhwYjlxNEEtYWQxR0pTSS1zWGhkRHp5SDJhcHZZaFdSY0RYY0ltUGdaOHJuREU3WjhhLUU2ZUJuS2tHNWdoLWd5SEhCaDg4c043czBDbEUyMVUtMlc2T211YWdldXBJVHZqN09DYk1tNlFCd21ZRkVIZ2ZEWFdNdmQxOV9RcFF6NXJHUjIwamdoNTN6a1lKRU5MWlZqQkZ5TnBZa29tdzhTVXdIZElxRDh0VVY1M2k2S2FWWDZ3OEZ5aHZkQ3huNnEzdFB1OEhBZGs3dkV4ZXBha05DbGxzTlBXSzhOaWpoUHNsR0RoNkFJaUZRdENNT0RzTGc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMi8gNBVV95cUxOTjk5bXZ0dUdWWlhkVkdxY3ZtaWJubDMtQ21GTWpZRTB5MjNUVWYxUFZXY0ljZ1d3cFZSajhxczE5cHFGMV9RSVM0VGNXU2U1V2VEbGNjYkt5cTB6OW03QTdPb3lURVFoamFwbGRveHhoNEdqdnhkakM2ZDc5OXUweXdmaFQzTmRUT002MGN6bjBYejUwYXVZNnIxRHp2dS12RzU4WEdyOXVvc2dTZUdzWnpDbEdCSE1wcW93S0x1UHNsZ2JsaWg4djA3M1VBR2JlVnlzN2NQTzhrcFZrRFF2OFZzYVp0Z1lBZFR1REk4bDBoNXBnX2N1bGFSekg0MlhwYjlxNEEtYWQxR0pTSS1zWGhkRHp5SDJhcHZZaFdSY0RYY0ltUGdaOHJuREU3WjhhLUU2ZUJuS2tHNWdoLWd5SEhCaDg4c043czBDbEUyMVUtMlc2T211YWdldXBJVHZqN09DYk1tNlFCd21ZRkVIZ2ZEWFdNdmQxOV9RcFF6NXJHUjIwamdoNTN6a1lKRU5MWlZqQkZ5TnBZa29tdzhTVXdIZElxRDh0VVY1M2k2S2FWWDZ3OEZ5aHZkQ3huNnEzdFB1OEhBZGs3dkV4ZXBha05DbGxzTlBXSzhOaWpoUHNsR0RoNkFJaUZRdENNT0RzTGc?oc=5)
+
+---
+
+### [一日到底能食幾隻蛋？「無毒教母」譚敦慈揭正確數量 揭「1種食法」恐致脫髮兼發燒！ - U Food](https://news.google.com/rss/articles/CBMi6gNBVV95cUxNbnJZb0xJR3poRDRxQWlRX0RkMFZzQ3c2Um1xNUxxbGdOMXVEM0pBeS1jdl9vUkY5SXE5Z0ZScWc0RDRlck55cHNJUTQwdko2SzByeDlHbk9wVVhsQ1R4cWFZVkxMT1BOczRLQkZfS3VZdmRGMXBzdWdVSjJiSWwxbGJlZHZ0R1hkSzh1TGFBb2lOQm53cUJfdEVHMWtYNWVWOTR0ZDJMazAtQjdxSFM3Tk5xb0lEVlh5TXE3U2RsaGRocXRLMlZTUWpOY29EY3d3RjRRM3lVYjZzSWphNlhPX2dwaGtxVmZLRTdiSU1iejBRUy1jcVRkTzdFSU5mNkpBUEt0UkVBbUhrM1lYbjc2TFZoaG01SjBpSFg2TWhUWk1wZF94SUpTRVVzNWk3SUtaRFlPMUd4bjNxeV9KTUJqWkxvRnRZb3RWX25aMUItLTNnTHcyX0VTV2FQR1picVlGeGM2YVA4ZlRtMDNkcUdndS1jcVI5VzdVZ0lpUkcyeE1SR3pFdmdyeXl1OVZuV2RBblRKWDVhTlVDbGZmektreURvTVMzLVlqNGp3SDhpVHVyZlF6ZEU4X1dKcFliNmxCTFV2cEExYm92dGRmUXA3SmNON3hMTDI1dUxPanpncDh2Xy1yQ1YzNHZ3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [U Food](https://news.google.com/rss/articles/CBMi6gNBVV95cUxNbnJZb0xJR3poRDRxQWlRX0RkMFZzQ3c2Um1xNUxxbGdOMXVEM0pBeS1jdl9vUkY5SXE5Z0ZScWc0RDRlck55cHNJUTQwdko2SzByeDlHbk9wVVhsQ1R4cWFZVkxMT1BOczRLQkZfS3VZdmRGMXBzdWdVSjJiSWwxbGJlZHZ0R1hkSzh1TGFBb2lOQm53cUJfdEVHMWtYNWVWOTR0ZDJMazAtQjdxSFM3Tk5xb0lEVlh5TXE3U2RsaGRocXRLMlZTUWpOY29EY3d3RjRRM3lVYjZzSWphNlhPX2dwaGtxVmZLRTdiSU1iejBRUy1jcVRkTzdFSU5mNkpBUEt0UkVBbUhrM1lYbjc2TFZoaG01SjBpSFg2TWhUWk1wZF94SUpTRVVzNWk3SUtaRFlPMUd4bjNxeV9KTUJqWkxvRnRZb3RWX25aMUItLTNnTHcyX0VTV2FQR1picVlGeGM2YVA4ZlRtMDNkcUdndS1jcVI5VzdVZ0lpUkcyeE1SR3pFdmdyeXl1OVZuV2RBblRKWDVhTlVDbGZmektreURvTVMzLVlqNGp3SDhpVHVyZlF6ZEU4X1dKcFliNmxCTFV2cEExYm92dGRmUXA3SmNON3hMTDI1dUxPanpncDh2Xy1yQ1YzNHZ3?oc=5)
+
+---
 
 ### [跟男友連結到一半假髮掉下來發現是「地中海禿頭」怎麼辦| 專欄](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MdlVSNmNYR015cDQzTnlaNUlPdUw3bDJRV1AtT1hNVEQySmhkelNtV29fN2ZGN3dqZ3hGZlgyUXg5NE14T1NhRQ?oc=5)
 

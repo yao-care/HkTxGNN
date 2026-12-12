@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Everolimus 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/everolimus/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Everolimus 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [英國核准新型肺癌標靶藥 初治患者腫瘤縮小率達九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
+
+---
 
 ### [HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
 
@@ -402,6 +412,16 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天](https://news.google.com/rss/articles/CBMiiANBVV95cUxPSGdCTGctSkNVUld1TlJEWjVnaXBfaVB2dFlFb2xyM3NQTG1XS3d2aWRpcWxIQXA3T0RPOUdtdTh2c2hJMEcwR0tVWnJCTEg3N2I0dVBhLTNhNERia1A2VGNzaWQ4Mjd3U1JwNExwLVVuLW91TjNSZUYwel8zM3M5Y1ZsNWNYRlpUX1pLY3VyOFlXdlg0cWd6dWpsR01YUEo2MHcwUkgwbTAzd2xYNVVUZE5GdGlMNTloNVBrdWVZTzJkUXRHVzRqYjNsTjhxdWpvT1RxYzYzSm9Ia1VQQWkzT3pERF9XLVFRMU9vb3lHaW9tVVpKX2J4TFFRbjJDZ2RKNy1QaWMzVW9ucGFmNG1FZjExWEhNMGY2d00zQXdPR3lzXzAxSElsUFl6N1NWaDhGLTNKSXN5UFk1ZGhESjBBa1NLbklWX1FJY2trMmVDckQySFpVZTdIcjdDOEZLNU1UNHZCb2czai1EalVUVkphYXNIaW1hUU9yb2xqYTQzY09HcDFkVkxWYQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiANBVV95cUxPSGdCTGctSkNVUld1TlJEWjVnaXBfaVB2dFlFb2xyM3NQTG1XS3d2aWRpcWxIQXA3T0RPOUdtdTh2c2hJMEcwR0tVWnJCTEg3N2I0dVBhLTNhNERia1A2VGNzaWQ4Mjd3U1JwNExwLVVuLW91TjNSZUYwel8zM3M5Y1ZsNWNYRlpUX1pLY3VyOFlXdlg0cWd6dWpsR01YUEo2MHcwUkgwbTAzd2xYNVVUZE5GdGlMNTloNVBrdWVZTzJkUXRHVzRqYjNsTjhxdWpvT1RxYzYzSm9Ia1VQQWkzT3pERF9XLVFRMU9vb3lHaW9tVVpKX2J4TFFRbjJDZ2RKNy1QaWMzVW9ucGFmNG1FZjExWEhNMGY2d00zQXdPR3lzXzAxSElsUFl6N1NWaDhGLTNKSXN5UFk1ZGhESjBBa1NLbklWX1FJY2trMmVDckQySFpVZTdIcjdDOEZLNU1UNHZCb2czai1EalVUVkphYXNIaW1hUU9yb2xqYTQzY09HcDFkVkxWYQ?oc=5)
+
+---
+
 ### [醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5)
 
 2026-12-06 <span class="news-indication-tag">癌症</span>
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFByb3FqQXpQTUZ1TFpSdllPbEhXWGNmS1NqSXRLZS1hOVVBYUdaaVJYem40emhUZG9rbDl5aW03WDZac0hMUlBSWG1xeGllRzFFWVVZYmhlTk1EYkZ1c2g2RUhjUWI?oc=5)
-
----
-
-### [加拿大曼尼托巴省調降乳癌公費篩檢年齡至40歲 加速早期診斷 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOa3ZKV2d6ZUtVU0xzUF83b0NQcXZ1MWNudGNmTlNCb2pWWm1hSFhlVGRoLWlDN014YmRHcl9uVUJBdnFkX0RHaTMxWi03Z1RfVl8yd0J4V0FEQXNmMjRBNmJyUUVlcEtmODVBaWV6a3BoaGU5eU1ZTlJ3QkFsSnpHM3lNMXhNYkpJRzUydUR1WHhpNkRTejJFUTJhZzMwNUE4OGFuZVIwaHVTekhDQ1hsdUo1Qnlta2ZqdTIxUkRqMmREWUJKbW1peTRpNDUySVhkb3NmN1V0ZG8wVWg2bG9FNklZbVdPTTh4bnZndkJXWXVqelVod2VGWXQxQ1kwZUQ2T0VaQUZrMEUyZWJxUEpvR1JCSzhzZV9LZUtIejVxdnJWU0FseGc4V1BUeG82QkZjZVl1bHdxRmp2dGxGNHBEeXF5Zy1waFBxYWZtVExEVXktQk1hZ3d0Sk9zZEdDZTc1anYxX0lnejFuMjBaeERkTEk2RnJzaHhXYllCU2kwVnB2UEk?oc=5)
-
-2026-12-05 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOa3ZKV2d6ZUtVU0xzUF83b0NQcXZ1MWNudGNmTlNCb2pWWm1hSFhlVGRoLWlDN014YmRHcl9uVUJBdnFkX0RHaTMxWi03Z1RfVl8yd0J4V0FEQXNmMjRBNmJyUUVlcEtmODVBaWV6a3BoaGU5eU1ZTlJ3QkFsSnpHM3lNMXhNYkpJRzUydUR1WHhpNkRTejJFUTJhZzMwNUE4OGFuZVIwaHVTekhDQ1hsdUo1Qnlta2ZqdTIxUkRqMmREWUJKbW1peTRpNDUySVhkb3NmN1V0ZG8wVWg2bG9FNklZbVdPTTh4bnZndkJXWXVqelVod2VGWXQxQ1kwZUQ2T0VaQUZrMEUyZWJxUEpvR1JCSzhzZV9LZUtIejVxdnJWU0FseGc4V1BUeG82QkZjZVl1bHdxRmp2dGxGNHBEeXF5Zy1waFBxYWZtVExEVXktQk1hZ3d0Sk9zZEdDZTc1anYxX0lnejFuMjBaeERkTEk2RnJzaHhXYllCU2kwVnB2UEk?oc=5)
-
----
-
-### [癌症防治再升級！陳志鴻：估每年增萬人受惠- 政治新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2ZHLTJrZkpIdUlKZDhCbEpROEJSNXBOZzZINkMyOGN6MkF1MFhJNzJKSEJ1RWw1bmlYOS1FNVNsZzJFZGZ1elJUUXVIT1JBWHJnNjJHMXJUbmdtbkkxa3diNkJXdmNNc1NWNXNmMDloSF9PVWxFTEVMaVl0STlEbzc5S0xPSlFoeENsdw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2ZHLTJrZkpIdUlKZDhCbEpROEJSNXBOZzZINkMyOGN6MkF1MFhJNzJKSEJ1RWw1bmlYOS1FNVNsZzJFZGZ1elJUUXVIT1JBWHJnNjJHMXJUbmdtbkkxa3diNkJXdmNNc1NWNXNmMDloSF9PVWxFTEVMaVl0STlEbzc5S0xPSlFoeENsdw?oc=5)
 
 ---
 

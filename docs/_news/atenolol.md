@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Atenolol 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/atenolol/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Atenolol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Atenolol 有什麼相關新聞？">
-<strong>Atenolol</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Atenolol</strong> 目前有 <strong>30 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（30 則）
 
 ### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
 
@@ -116,6 +116,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
+
+---
+
+### [女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Oxaliplatin 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Oxaliplatin 相關新聞
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [英國核准新型肺癌標靶藥 初治患者腫瘤縮小率達九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「惡性胸膜間皮瘤 (malignant pleural mesothelioma)」（L2）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
+
+---
 
 ### [HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
 
@@ -298,6 +308,16 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天](https://news.google.com/rss/articles/CBMiiANBVV95cUxPSGdCTGctSkNVUld1TlJEWjVnaXBfaVB2dFlFb2xyM3NQTG1XS3d2aWRpcWxIQXA3T0RPOUdtdTh2c2hJMEcwR0tVWnJCTEg3N2I0dVBhLTNhNERia1A2VGNzaWQ4Mjd3U1JwNExwLVVuLW91TjNSZUYwel8zM3M5Y1ZsNWNYRlpUX1pLY3VyOFlXdlg0cWd6dWpsR01YUEo2MHcwUkgwbTAzd2xYNVVUZE5GdGlMNTloNVBrdWVZTzJkUXRHVzRqYjNsTjhxdWpvT1RxYzYzSm9Ia1VQQWkzT3pERF9XLVFRMU9vb3lHaW9tVVpKX2J4TFFRbjJDZ2RKNy1QaWMzVW9ucGFmNG1FZjExWEhNMGY2d00zQXdPR3lzXzAxSElsUFl6N1NWaDhGLTNKSXN5UFk1ZGhESjBBa1NLbklWX1FJY2trMmVDckQySFpVZTdIcjdDOEZLNU1UNHZCb2czai1EalVUVkphYXNIaW1hUU9yb2xqYTQzY09HcDFkVkxWYQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「惡性胸膜間皮瘤 (malignant pleural mesothelioma)」（L2）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiANBVV95cUxPSGdCTGctSkNVUld1TlJEWjVnaXBfaVB2dFlFb2xyM3NQTG1XS3d2aWRpcWxIQXA3T0RPOUdtdTh2c2hJMEcwR0tVWnJCTEg3N2I0dVBhLTNhNERia1A2VGNzaWQ4Mjd3U1JwNExwLVVuLW91TjNSZUYwel8zM3M5Y1ZsNWNYRlpUX1pLY3VyOFlXdlg0cWd6dWpsR01YUEo2MHcwUkgwbTAzd2xYNVVUZE5GdGlMNTloNVBrdWVZTzJkUXRHVzRqYjNsTjhxdWpvT1RxYzYzSm9Ia1VQQWkzT3pERF9XLVFRMU9vb3lHaW9tVVpKX2J4TFFRbjJDZ2RKNy1QaWMzVW9ucGFmNG1FZjExWEhNMGY2d00zQXdPR3lzXzAxSElsUFl6N1NWaDhGLTNKSXN5UFk1ZGhESjBBa1NLbklWX1FJY2trMmVDckQySFpVZTdIcjdDOEZLNU1UNHZCb2czai1EalVUVkphYXNIaW1hUU9yb2xqYTQzY09HcDFkVkxWYQ?oc=5)
+
+---
+
 ### [醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5)
 
 2026-12-06 <span class="news-indication-tag">癌症</span>
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「惡性胸膜間皮瘤 (malignant pleural mesothelioma)」（L2）</span>
 
 來源: [大紀元時報香港](https://news.google.com/rss/articles/CBMiX0FVX3lxTE84THBCcVBta3ZicFgyTklLS2w2WWZYald4YTlYWURqVVFFbHc2RG92blVDZmNoeVM5WTM1bTJvY3hQeTIzbGU0eXJFUHlsSnhlbjY2MHh3cmdUcHNvejNz?oc=5)
-
----
-
-### [重磅|合源生物源瑞達®兒童復發或難治性B細胞急性淋巴細胞白血病適應症獲批，實現三大血液腫瘤適應症全覆蓋](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNdERpbWZZSk16WnB4R1BDMUxEWjNDZkpwdTA5VnBXc0tvTDM5WDZVTFpyRlo5QUxSVGduMXplMkktRDJoejFIOC1VandDTnlULWJRVWtKZjV6T2xnYU5IMFIta1liZDNndnlBcFJBMmxmbUNYTEdINVRlQ2huTVdLMWlFcUQ2UFRJdkxNYVZCYmNfbGNPYms5MW9vdlRNTklBOW5IekVraUlWSWZ2WVFWeXBwZXBtX3hIYlAzSGlXb19sdFc3SGUydG5hM0RQZjc5R1lfY2xoQTZoQkh2RXhqVFZLVVZZVmZhS1A2SEVOcUh0ekdiVTlNMndZbWdpQlBscFNMYU0yUmxJSGZvcWhRR3dqNmg1dlhsS1hlVGZZLThoeUgyVkJENFJROTQ4TExMc1VKcm80ZVhtLWRIR2hrVkJrb2hUWVJPb21iUTRTU1M4eEl1OVNkM1hNVWxfN3Q0V0cw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">急性淋巴細胞白血病</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「惡性胸膜間皮瘤 (malignant pleural mesothelioma)」（L2）</span>
-
-來源: [巴士的報](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNdERpbWZZSk16WnB4R1BDMUxEWjNDZkpwdTA5VnBXc0tvTDM5WDZVTFpyRlo5QUxSVGduMXplMkktRDJoejFIOC1VandDTnlULWJRVWtKZjV6T2xnYU5IMFIta1liZDNndnlBcFJBMmxmbUNYTEdINVRlQ2huTVdLMWlFcUQ2UFRJdkxNYVZCYmNfbGNPYms5MW9vdlRNTklBOW5IekVraUlWSWZ2WVFWeXBwZXBtX3hIYlAzSGlXb19sdFc3SGUydG5hM0RQZjc5R1lfY2xoQTZoQkh2RXhqVFZLVVZZVmZhS1A2SEVOcUh0ekdiVTlNMndZbWdpQlBscFNMYU0yUmxJSGZvcWhRR3dqNmg1dlhsS1hlVGZZLThoeUgyVkJENFJROTQ4TExMc1VKcm80ZVhtLWRIR2hrVkJrb2hUWVJPb21iUTRTU1M4eEl1OVNkM1hNVWxfN3Q0V0cw?oc=5)
-
----
-
-### [中醫醫院丨推5個新專病項目 包括腫瘤及柏金遜病等治療](https://news.google.com/rss/articles/CBMihANBVV95cUxNVjZRaUp2LS1IMDRULUZZZURvNWRuV3FtcVpLMWtHVmkyQjNEX08yVzhlQ0JPWFdVZUNyNDgyTmpNTUhwbzVXT3hDUnp6T2JYQTBrX2Nha01UX2R0aTYxQVh5VDk0UmZPVkhLd083ZHZNWTVWZC1jYkNDUC1jdzI5di1KN0FYR25aU1BZbElmbXB2TEVwN0lBOWh0SVJsdlZUa2Mya0xtM09vcE9TRUk5bU9hdFYtdWJYMXRNdWVEMFU4amcwWjRhZmVZWkZyNW9LVzMzbVlCczBQM2Noc18xMFVEVlNvM256S2hxRnllcnlxSmxWeXlzY2k3QWZocC1BWHFCRGxIQUsyXzFLRFVGS3RFQTZ5UEdsY002bk00NFBPdkIzT3JTYjNxOHJBUndlai1Pc0xiU3dGR2NEU2h3SmtWdTM0MWV3Qno2NHNkVDJ6ZS0yRVFyeGQ1Tmdram82ZS1NMHNpM3lnOVpnZ19VN2tmVFVqcUdfMzVWaXpFVnpGSnVo?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「惡性胸膜間皮瘤 (malignant pleural mesothelioma)」（L2）</span>
-
-來源: [信報網站](https://news.google.com/rss/articles/CBMihANBVV95cUxNVjZRaUp2LS1IMDRULUZZZURvNWRuV3FtcVpLMWtHVmkyQjNEX08yVzhlQ0JPWFdVZUNyNDgyTmpNTUhwbzVXT3hDUnp6T2JYQTBrX2Nha01UX2R0aTYxQVh5VDk0UmZPVkhLd083ZHZNWTVWZC1jYkNDUC1jdzI5di1KN0FYR25aU1BZbElmbXB2TEVwN0lBOWh0SVJsdlZUa2Mya0xtM09vcE9TRUk5bU9hdFYtdWJYMXRNdWVEMFU4amcwWjRhZmVZWkZyNW9LVzMzbVlCczBQM2Noc18xMFVEVlNvM256S2hxRnllcnlxSmxWeXlzY2k3QWZocC1BWHFCRGxIQUsyXzFLRFVGS3RFQTZ5UEdsY002bk00NFBPdkIzT3JTYjNxOHJBUndlai1Pc0xiU3dGR2NEU2h3SmtWdTM0MWV3Qno2NHNkVDJ6ZS0yRVFyeGQ1Tmdram82ZS1NMHNpM3lnOVpnZ19VN2tmVFVqcUdfMzVWaXpFVnpGSnVo?oc=5)
 
 ---
 

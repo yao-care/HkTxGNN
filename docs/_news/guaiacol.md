@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Guaiacol 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/guaiacol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Guaiacol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Guaiacol 有什麼相關新聞？">
-<strong>Guaiacol</strong> 目前有 <strong>40 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Guaiacol</strong> 目前有 <strong>41 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/guaiacol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（40 則）
+## 相關新聞（41 則）
+
+### [感冒好了卻仍咳嗽？醫警告：這些食物是誘咳劑 維生素Ｃ發泡錠也NG - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiTkFVX3lxTE83T2pQX3ZtVzAzMUlFSzR3N0MwaXZVMU9hMktwSVQ1U3FpczZGYmx4dGlLZ0drZl9EaDBfTFVNamRWaG9LODB4V3ZmS3V1UQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiTkFVX3lxTE83T2pQX3ZtVzAzMUlFSzR3N0MwaXZVMU9hMktwSVQ1U3FpczZGYmx4dGlLZ0drZl9EaDBfTFVNamRWaG9LODB4V3ZmS3V1UQ?oc=5)
+
+---
 
 ### [討論牆 | 慢性鼻炎藥物難控制！「低溫射頻鼻甲消融術」併「後鼻神經燒灼」解除大患 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LN0hHQlMzVU1Dc1lOQ0daQmJwMHZ4RGE1S3FsSklpMTYyNGNuR213a3daQTJiSTRPM2plZUZldmNFdUtNa0ctMndLVkN3a2VldW8tYVlzR2wyVndKV3dqY0hsbko?oc=5)
 

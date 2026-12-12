@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Serine 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/serine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Serine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Serine 有什麼相關新聞？">
-<strong>Serine</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Serine</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/serine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [兒童肺結核療程縮短至4個月 無國界醫生研究證實完治率達95% - LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQQzlaSnVGaktyTURTaW5jWGthdEEtbFA3RXlnRjh0Rkh6M3Z4dlVNTkdkWm04WXR0R3IybTYyOW4xNDNfdTFlVW1aUmtEMk0zLVNGTTV4R0lSc19DcEVqaDJ1blhqUTQyMGZmQm4waEhZbExaVUdOY3lWWnFJM3d2MG5XRkV0cno3N1VZTnc2Z0FOTVlwS0V2MVlkc0R0ZGJna08xWTV1R3ZUeGZSOFRubEdBNFlEVDZkbm5mM1VPdzVFMFNnZnhNTk5reWhleHRYYmQ1N1JPaDNjNzFweVVVQXJRWktRWEltMVRYRmY3MUl3VHlHQTN0X2RjSC1FdDJKYzVranZjaXVBTlJBZElUX2VjYlF4eV9ldDAzNmZudGdXay1OcTJGS3p2cFppeXA2X0l2SlBpU1RVZ2ZVaFltV1RSQVB1MFpBSnVHcmlzd1dCMHdoaVZSNDZkRGU4TDE1QXh1U1RtNEFPYjN3NGhwSWd2Ql9ZRmJO?oc=5)
+
+2026-12-12 <span class="news-indication-tag">肺結核</span>
+
+<span class="news-basis">對應：「肺結核」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQQzlaSnVGaktyTURTaW5jWGthdEEtbFA3RXlnRjh0Rkh6M3Z4dlVNTkdkWm04WXR0R3IybTYyOW4xNDNfdTFlVW1aUmtEMk0zLVNGTTV4R0lSc19DcEVqaDJ1blhqUTQyMGZmQm4waEhZbExaVUdOY3lWWnFJM3d2MG5XRkV0cno3N1VZTnc2Z0FOTVlwS0V2MVlkc0R0ZGJna08xWTV1R3ZUeGZSOFRubEdBNFlEVDZkbm5mM1VPdzVFMFNnZnhNTk5reWhleHRYYmQ1N1JPaDNjNzFweVVVQXJRWktRWEltMVRYRmY3MUl3VHlHQTN0X2RjSC1FdDJKYzVranZjaXVBTlJBZElUX2VjYlF4eV9ldDAzNmZudGdXay1OcTJGS3p2cFppeXA2X0l2SlBpU1RVZ2ZVaFltV1RSQVB1MFpBSnVHcmlzd1dCMHdoaVZSNDZkRGU4TDE1QXh1U1RtNEFPYjN3NGhwSWd2Ql9ZRmJO?oc=5)
+
+---
 
 ### [【下班經濟學】失明旺季就是現在？糖尿病患更要小心！眼科權威揭青光眼3大警訊、5招日常護眼秘訣](https://news.google.com/rss/articles/CBMirwRBVV95cUxPX2JiVXQyMERqcW9zUzZ3NEp5d04yRVdZYTNiZE4zZFVhcnJzeEc0Q0pmTGdXbUMtOXdSWXRQU1dEQURtcldTTHRfek9nLWszdDluZC1jaER4bzlfNlVzX2xtV0I3X1Z5MkVpTnJjeFVYeEV2MGlqa1dFUS1ieDdRcTF1MGRSMEpFWTd0SnRhZXBqbG5LRHU0anFvX180ZVZ3bjdZckdkaXprMEhIQVlodnNDWXpkQnJ5c01LbVdRa2stbEFodHlvWnpxSFF4Q3VQbkE5a2RhcVpzc2pWRndPY2d3UnFkb3k4RlpBUjR1YU5YbUxOTFhJbTZwLWwtOHlHMWp1V3RfZGVYTWpYdHl0SXF0Q0IyMndiTzl3RnhYbW5HcE1aLU5PMy14VUNfT0VGZ1FlV1UySmQ4QU1yWERHQng3VU4zZzY2UlJveDZ2NDRzempBX0lkVERyYUh1VEtUREhldmRrS2cyWGU4bGVGT29LdUN5cDlVOWtkcVlBV0ZWMDVtS1ZyWkJ0amdrdFdpdE9Wd3hsWWlLcXhGeVM1clhmTFNuX1ZPVXZ6NzFzXzNpRzJYNTVqM2NoaVJOeEx4bWg5X3FoQXU4ekFjci11RmI5b2UzNXlyYkIzUnloVnRCbU01amNVOTZsTk5aYTdZYmpyN0ZUcFhhU2N2bVNiTW5FRElYMnhaOWxFTlhmUEdBdEYxdFJFcE9UaWU1dHRDc1E3NVhrLXhzMlVvSmFv?oc=5)
 

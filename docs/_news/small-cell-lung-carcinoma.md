@@ -3,9 +3,9 @@ layout: default
 title: "肺癌 (small cell lung carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。13 則新聞、9 個相關藥物。"
+description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。21 則新聞、9 個相關藥物。"
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # 肺癌 (small cell lung carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="肺癌 (small cell lung carcinoma) 有什麼相關新聞？">
-<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>13 則</strong>相關新聞報導，9 個相關藥物。
+<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>21 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,71 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（21 則）
+
+### [諾斯韋爾攜手富康 推廣肺癌篩檢 免費講座聚焦早期發現與治療新進展](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5obS01MHdMUHZOc05yYXBWS1JsaUFRVFo4ZThLUThyaXliM2JfMk1lTkczMnpHQmpENUxiUjczQnhNNVlmOW5wOUpVdTAtQnJKbkFhTncxUDFWeTVJcTFOVW4yXzMycVnSAWdBVV95cUxOaG0tNTB3TFB2TnNOcmFwVktSbGlBUVRaOGU4S1E4cml5YjNiXzJNZU5HMzJ6R0JqRDVMYlI3M0J4TTVZZjlucDlKVXUwLUJySm5BYU53MVAxVnk1SXExTlVuMl8zMnFZ?oc=5)
+
+2026-12-12
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5obS01MHdMUHZOc05yYXBWS1JsaUFRVFo4ZThLUThyaXliM2JfMk1lTkczMnpHQmpENUxiUjczQnhNNVlmOW5wOUpVdTAtQnJKbkFhTncxUDFWeTVJcTFOVW4yXzMycVnSAWdBVV95cUxOaG0tNTB3TFB2TnNOcmFwVktSbGlBUVRaOGU4S1E4cml5YjNiXzJNZU5HMzJ6R0JqRDVMYlI3M0J4TTVZZjlucDlKVXUwLUJySm5BYU53MVAxVnk1SXExTlVuMl8zMnFZ?oc=5)
+
+---
+
+### [英國核准新型肺癌標靶藥 初治患者腫瘤縮小率達九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
+
+2026-12-11
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
+
+---
+
+### [7旬婦全身痠痛半年 頸椎斷層驚見「肺癌骨轉移」](https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cXl1cDRuRFZ3bTIwYU9SaTFubERxV0x5TmhPbk9OaHZ1c1kxVWRXQ2JicW8xZjdQV05kVzJ0VXJiWjhlUWJoVXFiNHN6amZscEE3ZEw2dVJ3NlU?oc=5)
+
+2026-12-11
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cXl1cDRuRFZ3bTIwYU9SaTFubERxV0x5TmhPbk9OaHZ1c1kxVWRXQ2JicW8xZjdQV05kVzJ0VXJiWjhlUWJoVXFiNHN6amZscEE3ZEw2dVJ3NlU?oc=5)
+
+---
+
+### [流感疫苗、肺癌藥、心臟噴劑齊過關，三家美國上市藥廠獲歐盟小組支持 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdmZQbHRxMWxwS2NzMnptaXFyOXotdXhUekIxRGFrQk05UDdLZ2FmOUx5ODFSZ3JyM0NzZkJ1cEVVZ09XMml0LWY4aHo5dmlRNkw5UjZsMGMzbE14QkFNRmh1TkRDVEpNM21JN1g4RFprdm45QTFET1ln?oc=5)
+
+2026-12-11
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdmZQbHRxMWxwS2NzMnptaXFyOXotdXhUekIxRGFrQk05UDdLZ2FmOUx5ODFSZ3JyM0NzZkJ1cEVVZ09XMml0LWY4aHo5dmlRNkw5UjZsMGMzbE14QkFNRmh1TkRDVEpNM21JN1g4RFprdm45QTFET1ln?oc=5)
+
+---
+
+### [Nuvation Bio Inc股價上漲近5%，歐盟藥品委員會支持其肺癌新藥 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1uXy1vbXd1ZGNTTUtaQWtzSEFMaHZGZklMcnhKZ1R2R19peDBzM3BMdG03TXdGWE9EQmtsbENNdmRIdmJSdnJOcFk0TDgxcDVGdGI5dER4VlBqMkpIMExSMlpobG1fUm1oMTFOV09zMVA?oc=5)
+
+2026-12-11
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1uXy1vbXd1ZGNTTUtaQWtzSEFMaHZGZklMcnhKZ1R2R19peDBzM3BMdG03TXdGWE9EQmtsbENNdmRIdmJSdnJOcFk0TDgxcDVGdGI5dER4VlBqMkpIMExSMlpobG1fUm1oMTFOV09zMVA?oc=5)
+
+---
+
+### [歐盟藥品委員會支持Nuvation Bio的taletrectinib用於肺癌治療 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1nSFBOQjh0VEFJaEgwY2hlMVRqTl81TnFfR3BfY2ZjaEEyWThyTjFFRTBBcE53MUJRbmtMczRfT3Q5SkFjTlczN2QyZjZnSjV3WWlfUUE3SzlHeFZoNHFrWWpxeFZNX0oxeENKcmttWFY?oc=5)
+
+2026-12-11
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1nSFBOQjh0VEFJaEgwY2hlMVRqTl81TnFfR3BfY2ZjaEEyWThyTjFFRTBBcE53MUJRbmtMczRfT3Q5SkFjTlczN2QyZjZnSjV3WWlfUUE3SzlHeFZoNHFrWWpxeFZNX0oxeENKcmttWFY?oc=5)
+
+---
+
+### [全身痠痛數月跑遍多家醫院未改善 員榮醫院檢查揪出婦人肺癌骨轉移](https://news.google.com/rss/articles/CBMivANBVV95cUxPT3ZhT1d5X194bGdWYm5BZk5KMGlpQkRtbUtEU292N0J0T0p2UzlyMEtaWUF2X2hhNTg2VXZUdTNfSXdHc0tfaVJHdU9QQy0ySlpLNHotNGxCbkV4ZTJGTkFmY0pxRnhpZGlmZzBqbUFoUkp0dDVMQmlsbFRHUS01WHNIMS1pZTR3a3RmbUVYTTdBT1dyM0toR2Z3WDhxNHMyc2ZsVWk1T05YMjlIZjgxZjhqZ0FDSjR1YlNVd25kSjlLQzlWWnJJa3BHUmFTdjFnVERrcERZUWpDTVpfYUlsX3lldkd5SExjM2kxdkVTSkxLNXdDTEJvcWtneGFGeUt3cDJfbnBBWi1tTmtScUk4SldKT3JucVdSbWFnSkVWYjRBYjFTWHBBVVZFOHpKQnB3WDBWdlp4UGRqcXlqOW16OHAyNE1ULUJSOEZvNnRLd2NQRW1GSEJXcUg5a3p3R3hvck9sNFI1a05wZk4wbmhmMmpuc1hqdnRfN3V6NjN4eUFjbVJaa1ZiYXFUV3dTOVJ3VjhZRkFkcHlobFVuRjhDQ19DX2FtYkUwMjJ6bDBEN3l3dXRISy12bVBJNXQ?oc=5)
+
+2026-12-11
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivANBVV95cUxPT3ZhT1d5X194bGdWYm5BZk5KMGlpQkRtbUtEU292N0J0T0p2UzlyMEtaWUF2X2hhNTg2VXZUdTNfSXdHc0tfaVJHdU9QQy0ySlpLNHotNGxCbkV4ZTJGTkFmY0pxRnhpZGlmZzBqbUFoUkp0dDVMQmlsbFRHUS01WHNIMS1pZTR3a3RmbUVYTTdBT1dyM0toR2Z3WDhxNHMyc2ZsVWk1T05YMjlIZjgxZjhqZ0FDSjR1YlNVd25kSjlLQzlWWnJJa3BHUmFTdjFnVERrcERZUWpDTVpfYUlsX3lldkd5SExjM2kxdkVTSkxLNXdDTEJvcWtneGFGeUt3cDJfbnBBWi1tTmtScUk4SldKT3JucVdSbWFnSkVWYjRBYjFTWHBBVVZFOHpKQnB3WDBWdlp4UGRqcXlqOW16OHAyNE1ULUJSOEZvNnRLd2NQRW1GSEJXcUg5a3p3R3hvck9sNFI1a05wZk4wbmhmMmpuc1hqdnRfN3V6NjN4eUFjbVJaa1ZiYXFUV3dTOVJ3VjhZRkFkcHlobFVuRjhDQ19DX2FtYkUwMjJ6bDBEN3l3dXRISy12bVBJNXQ?oc=5)
+
+---
+
+### [全身肢痠痛 七旬婦就醫揪出肺癌骨骼轉移作祟](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1obEZhcmNfUlVvZWs1OVliRHpfdmZEUUlkX1lWR2tjUjU1bDFnZklmSnAwem41SVRvQl9nM21IVUdCNFAtWW9Wa0ZoUnI3dw?oc=5)
+
+2026-12-11
+
+來源: [記者爆料網](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1obEZhcmNfUlVvZWs1OVliRHpfdmZEUUlkX1lWR2tjUjU1bDFnZklmSnAwem41SVRvQl9nM21IVUdCNFAtWW9Wa0ZoUnI3dw?oc=5)
+
+---
 
 ### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMDdWWDJ6V1hYMWVLQ0h1TmZPYWJpbUdjd253MEVuV2w1b0N5U0VpZVN4bUQwS25IdmktS1ppWk10V3dDYnNiRV9EMW9FZ1BCVl9VanJJUmZfcFRteEtiMnRYUQ?oc=5)
 

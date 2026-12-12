@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Amantadine 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Amantadine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Amantadine 有什麼相關新聞？">
-<strong>Amantadine</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Amantadine</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/amantadine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [一次復發重創未來！陳錫洲醫師籲罕病泛視神經脊髓炎重新思考給付制度](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xX3EyTEtaVDFPQTRwYV9jWlhrRGRKeTFwc2JqR0haWEUzYUZCc0NRaFIzVlFpQ1V0eHRkSG4zNFg2SHdrWmkzMHVFeEhicGZ6bEln?oc=5)
+
+2026-12-12 <span class="news-indication-tag">脊髓炎</span>
+
+<span class="news-basis">對應：「脊髓炎」→ 預測適應症「脊髓炎 (myelitis)」（L5）</span>
+
+來源: [台灣好報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xX3EyTEtaVDFPQTRwYV9jWlhrRGRKeTFwc2JqR0haWEUzYUZCc0NRaFIzVlFpQ1V0eHRkSG4zNFg2SHdrWmkzMHVFeEhicGZ6bEln?oc=5)
+
+---
 
 ### [資深男星手抖7年疑患帕金森氏症 67歲前夕「開始放下厭世」](https://news.google.com/rss/articles/CBMibkFVX3lxTE41YXhBWnhSaXJWcEV0cGpFdG5jSWZieHYyOUt6V3R3dVNuR19PS2tJaXM5VjdPYUp0djl6Vmk4a0s5Y3BvU2FBdS1EMmdzM0loalhiZDB6RlAyYXNTU21uZEF0dUNneU43UWtleWdR?oc=5)
 
