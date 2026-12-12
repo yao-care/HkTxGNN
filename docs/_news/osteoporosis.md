@@ -3,9 +3,9 @@ layout: default
 title: "骨鬆 (osteoporosis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "骨鬆 (osteoporosis) 的相關健康新聞報導。3 則新聞、2 個相關藥物。"
+description: "骨鬆 (osteoporosis) 的相關健康新聞報導。4 則新聞、2 個相關藥物。"
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # 骨鬆 (osteoporosis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="骨鬆 (osteoporosis) 有什麼相關新聞？">
-<strong>骨鬆 (osteoporosis)</strong> 目前有 <strong>3 則</strong>相關新聞報導，2 個相關藥物。
+<strong>骨鬆 (osteoporosis)</strong> 目前有 <strong>4 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [健康網》防骨鬆別只靠補鈣！ 醫：少做1事腎結石風險恐增加](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92VzFyMzIxQWpCcVhKVWdITlVjQmtPMUZiYlZSN2Z3QkJNSkJhVldmODF0bkctSGFGQ25GME5CdFliWUhQNUdkRWpvU2IwdjVFbkxZWi00RmtiWF9IVVgzQmpmN0M?oc=5)
+
+2026-12-11
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92VzFyMzIxQWpCcVhKVWdITlVjQmtPMUZiYlZSN2Z3QkJNSkJhVldmODF0bkctSGFGQ25GME5CdFliWUhQNUdkRWpvU2IwdjVFbkxZWi00RmtiWF9IVVgzQmpmN0M?oc=5) · [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rMGdxR0VSdkFaRGdzRGpTRzFJNkpjVlY0Y1VjVjZucHdlaHVsRnI5SGZLNzlhQk1HRDNqRFNSM0xyMk5uX3F5UjJRci1HY3hNWnExcjQ0ejZQdw?oc=5)
+
+---
 
 ### [眼疾骨鬆生物相似藥 冰島廠1天獲准3項](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zd1VSbzEyZHZCbk5hQUYtTzRMVDc3YlQtbWVGUF85TGZIUlcwZzlVNXNzZGQzODQyT0ptQ0ZCT0ZuZHJ3SXQwa2JBOWF6dXk1TGtlTw?oc=5)
 

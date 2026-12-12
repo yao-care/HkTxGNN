@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Travoprost 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Travoprost 有什麼相關新聞？">
-<strong>Travoprost</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Travoprost</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
 
 ### [討論牆 | 心血管疾病「年輕化」？4旬男心肌梗塞住加護 醫一看嘆：全身乾癬未治療 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZEo0T3FkdENoTF9aWmNxd0MxRU14bWhUXzdxYTJILU9jd0Y5a0pnN2ZXOVZVSDN3ZWFhQXhDYjc5R2lvY3VHbUNYOTdIelhGd3V3VUZpZ3hVaGlKOUJTNElMMlI?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE02YkV2SDRGdVlycUFFYkJIeDc2bGppUnNCRGtpZ1BIanRldHFmVjkxbGtvTzktRENRUmt1VldGSFJ6WUl5OFUzeC1XYWE?oc=5)
+
+---
+
+### [英國失智症死亡人數25年暴增1.65倍 心血管疾病反降半 - LIFE 生活網](https://news.google.com/rss/articles/CBMiywJBVV95cUxOVndXUzYtWEZKelNUUmd4RERTMlVOMFJ0RnZFZktqVjdvVHhUQlR1QlRvTDBFVDFnMzg1VjVOWnNaQjc1b1F0eUdpUC1YMW9US3lGcDlWcmFnMWZVM0FZZTZtNm82SV9GS0xOTmFiR200Wm91VmxMUGVoTWdWa0VidVFSY25HVUF6c2d0MjlEc1Q4akJJdDF3c29WRlU5YnNlWG1WMHJybEhuM0RLV1Jldi1pRU1qN204Ym9tdjNvZjg1SFc3eV9kaFNleTE1TXdsUkxEVUM2R0NsMm9iWlV6QU01dWhyZ08wOEpUa1RwSk95ZWVGRTk1RHU4YVZ4UVZZNnFQR1VQVVdwVFc4SmJHbmZvWGxub05vMV9qRjF3ZHB0WTk0OElLekxVNmpIcjJRRHRIcmhUaDVRcXh5bDc2TEpMYmQtakdxMjNV?oc=5)
+
+2026-12-10 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiywJBVV95cUxOVndXUzYtWEZKelNUUmd4RERTMlVOMFJ0RnZFZktqVjdvVHhUQlR1QlRvTDBFVDFnMzg1VjVOWnNaQjc1b1F0eUdpUC1YMW9US3lGcDlWcmFnMWZVM0FZZTZtNm82SV9GS0xOTmFiR200Wm91VmxMUGVoTWdWa0VidVFSY25HVUF6c2d0MjlEc1Q4akJJdDF3c29WRlU5YnNlWG1WMHJybEhuM0RLV1Jldi1pRU1qN204Ym9tdjNvZjg1SFc3eV9kaFNleTE1TXdsUkxEVUM2R0NsMm9iWlV6QU01dWhyZ08wOEpUa1RwSk95ZWVGRTk1RHU4YVZ4UVZZNnFQR1VQVVdwVFc4SmJHbmZvWGxub05vMV9qRjF3ZHB0WTk0OElLekxVNmpIcjJRRHRIcmhUaDVRcXh5bDc2TEpMYmQtakdxMjNV?oc=5)
 
 ---
 

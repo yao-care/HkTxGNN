@@ -3,9 +3,9 @@ layout: default
 title: "血癌 (myeloid leukemia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "血癌 (myeloid leukemia) 的相關健康新聞報導。12 則新聞、24 個相關藥物。"
+description: "血癌 (myeloid leukemia) 的相關健康新聞報導。13 則新聞、24 個相關藥物。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # 血癌 (myeloid leukemia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="血癌 (myeloid leukemia) 有什麼相關新聞？">
-<strong>血癌 (myeloid leukemia)</strong> 目前有 <strong>12 則</strong>相關新聞報導，24 個相關藥物。
+<strong>血癌 (myeloid leukemia)</strong> 目前有 <strong>13 則</strong>相關新聞報導，24 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -58,7 +58,7 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
 
 ### [破解血癌抗藥性密碼 歐洲研究委員會挹注 200 萬歐元探討細胞記憶 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNb2dXUmRoSVlZa0ppWEJtMV9UU1lpeDEtNDFIVkZHWlN6QjdTOXROcEFIZjEtQWduZGFwZG5KVmNiZDdJdEEtX2wzY2dpMWxQYTNzcVFmVWJzMkcxNjBWU1dXLVBVUE52MDdJRmw4ekI4eHVVU2M4UFBzSTVaWHRYeTJ4bFZ2ZDcydFZsR0dyaHBIMnNueE1ZZnFBRFczM2tldm5SQTM2bmRJZklBSy1jWXhEeWkweGFMWVlnRUUtZGNGT2FZMHZNcWR2SlVITzJOWWVMZ2FMaGlzbzVGUGZuN042V3FScmJTZ1pVT1RSUDd3Z2xJZlV0bFAtU1gtZ2JkVXZqemlJVTVTWTExbTh1VWFSSGtMYkdMbkFyLXMtakl3cUdyRVBuenZ4N3I4TlZNUHBiT2liVkk3T0pvek9CN2lCZ0VzZlpYNEdOSVl4UVhXSnRmU3N1NlYtcm40N3lrUC0xZGZROEprVGtLV2xF?oc=5)
 
@@ -129,6 +129,14 @@ last_modified_at: 2026-12-11
 2026-12-10
 
 來源: [造咖](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wZVRsclUtVS1SdjNaYzFNUVd3OXZYVjUyYkdPSmpGZF90ZXhHemx1TlZwSXRuRHJ6WjVRbFU2eTdLUjg4anBwVXRqVEFOX1VSb2FJ?oc=5)
+
+---
+
+### [美准血癌藥治狼瘡 76.7%病情改善](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GZjduN2hQVDNSZS02QkYyVkllM21PVUY4OGg3cW96dUtDLW1KUVZPczFjUjZaTFRVdGNzTURwc21fQk1EdTNodlBSUUVkdkFDckE?oc=5)
+
+2026-12-07
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GZjduN2hQVDNSZS02QkYyVkllM21PVUY4OGg3cW96dUtDLW1KUVZPczFjUjZaTFRVdGNzTURwc21fQk1EdTNodlBSUUVkdkFDckE?oc=5)
 
 ---
 

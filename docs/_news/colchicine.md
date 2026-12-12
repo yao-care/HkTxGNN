@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Colchicine 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/colchicine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Colchicine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Colchicine 有什麼相關新聞？">
-<strong>Colchicine</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Colchicine</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/colchicine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [痛風發作靠止痛藥「硬撐」10年 30歲男確診末期腎病 需終身洗腎](https://news.google.com/rss/articles/CBMioANBVV95cUxQZHNYRnZabFVjY3VEc0thQU1rYXI1aXAyVG42aGVjbFU0dnlCSlBTd1FhUEQ0LTMyTS1XT3BMM0xJSTRteTd6RV9kM2ZVeHNKbHN0MTJwQnN5bjZyRkwzNGN2VTZ2anROQ2pXaVAwam5sSzZMRFBmVERRdUVnakl5bHBpMThRRG53V3pQWndCRk85MTh2U2JrTGpZWUZveS02aENfQXlnbm5XdXAtbUY0a254dlYwbnhzS3N6TnhySHltY0JqcVh3MVFsUUJTTUpRYnlvZmg2UGZrWmR1c05QX1YzQUFYdWduM1lKZUNCRlR6MzhhTDkySWFiaVFzckxIWTQzMjFRVHRGcWQ4bFltSldYSjZOcXBNZnRWMWEwOWkxMmxHME9tZGF6WkJ5VG5Tc0JYN2pnQWROYzhrSDM1RFNzWmE4TWtGbmt3TXQxOGViaXExVzIzYnBZLUl5UlZCbE44LXI3dnUzWloxWndKZ3ROQXJZamlRbjNtSU9mZ3dIVElUbTQwNW0zUmVWUGtIN0RqZG9sWC1HZ1NQcTFPRA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxQZHNYRnZabFVjY3VEc0thQU1rYXI1aXAyVG42aGVjbFU0dnlCSlBTd1FhUEQ0LTMyTS1XT3BMM0xJSTRteTd6RV9kM2ZVeHNKbHN0MTJwQnN5bjZyRkwzNGN2VTZ2anROQ2pXaVAwam5sSzZMRFBmVERRdUVnakl5bHBpMThRRG53V3pQWndCRk85MTh2U2JrTGpZWUZveS02aENfQXlnbm5XdXAtbUY0a254dlYwbnhzS3N6TnhySHltY0JqcVh3MVFsUUJTTUpRYnlvZmg2UGZrWmR1c05QX1YzQUFYdWduM1lKZUNCRlR6MzhhTDkySWFiaVFzckxIWTQzMjFRVHRGcWQ4bFltSldYSjZOcXBNZnRWMWEwOWkxMmxHME9tZGF6WkJ5VG5Tc0JYN2pnQWROYzhrSDM1RFNzWmE4TWtGbmt3TXQxOGViaXExVzIzYnBZLUl5UlZCbE44LXI3dnUzWloxWndKZ3ROQXJZamlRbjNtSU9mZ3dIVElUbTQwNW0zUmVWUGtIN0RqZG9sWC1HZ1NQcTFPRA?oc=5)
+
+---
 
 ### [Monte Rosa啟動痛風二期臨床試驗，首批患者已完成入組 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5CWDdXbWZNbEVsUkNfVFY4VlYxS2tQLXRYSGprR3VscGtpMnM1QVQ5bUh3NzEtNGRZeWQwR1lCdEFRT1JuMHYzck04V09tZmtOTlplMVN3WGNzeXRJRl9CX3hMdzl6Zi10UWNTXzR6bXQ?oc=5)
 

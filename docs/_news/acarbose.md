@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Acarbose 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/acarbose/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Acarbose 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Acarbose 有什麼相關新聞？">
-<strong>Acarbose</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Acarbose</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [糖尿病婦頻尿不適沒就醫！數日後竟併發敗血症](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBydnNGVG95MGxGMC1VZDdFVXpHbUhIeEdCUGFidEo2RkFfTllyYWZyZDF6RXlwUXRmTHp0RGZkSk9SRExpMmpHTi1zVlMzd0NiVEt3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBydnNGVG95MGxGMC1VZDdFVXpHbUhIeEdCUGFidEo2RkFfTllyYWZyZDF6RXlwUXRmTHp0RGZkSk9SRExpMmpHTi1zVlMzd0NiVEt3?oc=5)
+
+---
 
 ### [食品包裝污染物與高血壓、糖尿病及心血管疾病相關 - 新聞與統計](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
 

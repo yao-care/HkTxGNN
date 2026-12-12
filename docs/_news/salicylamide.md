@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Salicylamide 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Salicylamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Salicylamide 有什麼相關新聞？">
-<strong>Salicylamide</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Salicylamide</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [經常頭痛恐是腦動脈瘤警訊？吳明珠曝降壓祕訣 喝菊花茶護血管防中風 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
+
+2026-12-10 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦動脈瘤</span>
+
+<span class="news-basis">對應：「頭痛」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
+
+---
 
 ### [磨牙、頭痛、醒來還是累與呼吸有關？牙醫結合中醫跨領域觀點：「形、氣、神」反映睡眠問題 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxPdzF5RWRhUllidm16TUU0WENGN0dmMTUwM1pEbE9pN0R5d1FmWjh0YWtRbHNhNVpucGRESl9rcUlwV0EyM2pqWWdoYXJsSmFZaENidU4yNG1DeTlkX0R3NjBxYVdXbVoyWXZHTkFQbTJocHZaSTRPbFNXOFIyTkdnaVM3amRhM0dGMzB1NFhLelZjUlJlekNTUnk5WldMdTIyLWxvVG1pMUxBZTZkel82SExINUJPTXdpWmhDaDlKMTN2dS1LLW53cVR3ampOd0R0MEVQeG9QZDEzSHpmZzZsZms5b2xKZnQ3TWxwNFhFR201Q1lTWEtObU9vMXlkdlBvSTBWQmhEb243MUVESmhWc0NrdExMWlFrcnVSR0g2VFhHQTFFaXZRQ2RvclN3Q3Y3X2RyejI1VHdCY3JHZTN0VVRiY21EVFJSOUduUGoxcHlYTFlGR2xXVmdPbzh4TUhGQ0xSTThCRmNiMTZKRTQtWXdYREJQZlVjMjFxYWtrV2FFelNz?oc=5)
 

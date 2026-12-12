@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Nitrofurantoin 有什麼相關新聞？">
-<strong>Nitrofurantoin</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Nitrofurantoin</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [痛風發作靠止痛藥「硬撐」10年 30歲男確診末期腎病 需終身洗腎](https://news.google.com/rss/articles/CBMioANBVV95cUxQZHNYRnZabFVjY3VEc0thQU1rYXI1aXAyVG42aGVjbFU0dnlCSlBTd1FhUEQ0LTMyTS1XT3BMM0xJSTRteTd6RV9kM2ZVeHNKbHN0MTJwQnN5bjZyRkwzNGN2VTZ2anROQ2pXaVAwam5sSzZMRFBmVERRdUVnakl5bHBpMThRRG53V3pQWndCRk85MTh2U2JrTGpZWUZveS02aENfQXlnbm5XdXAtbUY0a254dlYwbnhzS3N6TnhySHltY0JqcVh3MVFsUUJTTUpRYnlvZmg2UGZrWmR1c05QX1YzQUFYdWduM1lKZUNCRlR6MzhhTDkySWFiaVFzckxIWTQzMjFRVHRGcWQ4bFltSldYSjZOcXBNZnRWMWEwOWkxMmxHME9tZGF6WkJ5VG5Tc0JYN2pnQWROYzhrSDM1RFNzWmE4TWtGbmt3TXQxOGViaXExVzIzYnBZLUl5UlZCbE44LXI3dnUzWloxWndKZ3ROQXJZamlRbjNtSU9mZ3dIVElUbTQwNW0zUmVWUGtIN0RqZG9sWC1HZ1NQcTFPRA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxQZHNYRnZabFVjY3VEc0thQU1rYXI1aXAyVG42aGVjbFU0dnlCSlBTd1FhUEQ0LTMyTS1XT3BMM0xJSTRteTd6RV9kM2ZVeHNKbHN0MTJwQnN5bjZyRkwzNGN2VTZ2anROQ2pXaVAwam5sSzZMRFBmVERRdUVnakl5bHBpMThRRG53V3pQWndCRk85MTh2U2JrTGpZWUZveS02aENfQXlnbm5XdXAtbUY0a254dlYwbnhzS3N6TnhySHltY0JqcVh3MVFsUUJTTUpRYnlvZmg2UGZrWmR1c05QX1YzQUFYdWduM1lKZUNCRlR6MzhhTDkySWFiaVFzckxIWTQzMjFRVHRGcWQ4bFltSldYSjZOcXBNZnRWMWEwOWkxMmxHME9tZGF6WkJ5VG5Tc0JYN2pnQWROYzhrSDM1RFNzWmE4TWtGbmt3TXQxOGViaXExVzIzYnBZLUl5UlZCbE44LXI3dnUzWloxWndKZ3ROQXJZamlRbjNtSU9mZ3dIVElUbTQwNW0zUmVWUGtIN0RqZG9sWC1HZ1NQcTFPRA?oc=5)
+
+---
 
 ### [血清素代謝異常與反應性關節炎關聯性研究取得新進展](https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5)
 

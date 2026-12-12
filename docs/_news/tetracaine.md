@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Tetracaine 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/tetracaine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Tetracaine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Tetracaine 有什麼相關新聞？">
-<strong>Tetracaine</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Tetracaine</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/tetracaine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
 
 ### [嬰兒乳液與乳霜市場展望2035：高階化與異位性皮膚炎照護推動成長 - 新聞與統計](https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGYtUUp0SWFSN0p0LVNyTUFMNHE0WXNHbUhDb3o2T0JoRk1iZGx2MlFyOWxITTB4cEJzNXp3ejVUc0NSR1BZX1prNWZSZ19qdWh5SWcwdTRRRDZ1T0lQOGpSZ1lFLTJ0MDZJUnBPZ3BJTDhWa1J0QjRyZVZXbGMxZ2RqTnRnM2xEenRqLWpLQ1p3eklyVmtjSmhtSEphS3daZzlMaTltTlNLU0RTU3k0NXN1SlFkSVJzT2JLUjVCa2dlNVQ4NUE?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
 
 來源: [IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGYtUUp0SWFSN0p0LVNyTUFMNHE0WXNHbUhDb3o2T0JoRk1iZGx2MlFyOWxITTB4cEJzNXp3ejVUc0NSR1BZX1prNWZSZ19qdWh5SWcwdTRRRDZ1T0lQOGpSZ1lFLTJ0MDZJUnBPZ3BJTDhWa1J0QjRyZVZXbGMxZ2RqTnRnM2xEenRqLWpLQ1p3eklyVmtjSmhtSEphS3daZzlMaTltTlNLU0RTU3k0NXN1SlFkSVJzT2JLUjVCa2dlNVQ4NUE?oc=5)
+
+---
+
+### [從「間諜氣球」到「晶片獵巫」：華盛頓患上「唐老鴨腸躁症」](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQelpjTzFJTWNoaVN1ZDRGTjMwcDlTXy0yaUI2U3ZGY1kwQktqMlRVdjRwdmQ2Tk03cTVySEctZ01tMTFNTFJLVGo5QmxyWTc0VXp4ZVNtWFBmWEVYcEVwT3JyVTRjemt3MWdIWnM4T212dy1PSkRPdVJqZUNtQ0RDdUZfVEp1NEpEbVlnbVN0NjhmUURmNEktNWotSEpJZDI3U2NnQnVFTkg4T2VvQW15c0ZyTGtibE5INmZVaXJFWVVKeTNmXzZWd01CVFliampsMmdYSWlROTJoMzRFWDFjbEJXeEpHNGRyNzYtRGdHNktUQ013VTdqeHUwY0dyUDhlOFJWeXN1eFo0b2lIN3ZuU0JQYi1tTVZ4SlhUVUdRQks4Uk9QZGNtdUVnaFQ1SnlwQmNkLTJLQTJnSktyUFowaUVobWtvOTVLeFJhX1hCYUI5ODlBYnNOUW9jM0NpYWFReGpwbjQ5WkZGcmdiWkJQR0I3cDFDazln?oc=5)
+
+2026-12-06 <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「腸躁症」→ 預測適應症「腸躁症 (irritable bowel syndrome)」（L5）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQelpjTzFJTWNoaVN1ZDRGTjMwcDlTXy0yaUI2U3ZGY1kwQktqMlRVdjRwdmQ2Tk03cTVySEctZ01tMTFNTFJLVGo5QmxyWTc0VXp4ZVNtWFBmWEVYcEVwT3JyVTRjemt3MWdIWnM4T212dy1PSkRPdVJqZUNtQ0RDdUZfVEp1NEpEbVlnbVN0NjhmUURmNEktNWotSEpJZDI3U2NnQnVFTkg4T2VvQW15c0ZyTGtibE5INmZVaXJFWVVKeTNmXzZWd01CVFliampsMmdYSWlROTJoMzRFWDFjbEJXeEpHNGRyNzYtRGdHNktUQ013VTdqeHUwY0dyUDhlOFJWeXN1eFo0b2lIN3ZuU0JQYi1tTVZ4SlhUVUdRQks4Uk9QZGNtdUVnaFQ1SnlwQmNkLTJLQTJnSktyUFowaUVobWtvOTVLeFJhX1hCYUI5ODlBYnNOUW9jM0NpYWFReGpwbjQ5WkZGcmdiWkJQR0I3cDFDazln?oc=5)
 
 ---
 
