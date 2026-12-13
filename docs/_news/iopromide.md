@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Iopromide 有什麼相關新聞？">
-<strong>Iopromide</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Iopromide</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/iopromide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（32 則）
+
+### [影音／紐約女童罹患脫髮症 巧遇同病舞者「摘帽相認」 共舞影片按讚破千萬](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HbHNNMDVNcjh5aWUySE9jdENyOEptZF96Y3JMV0t5ZmhnYmFkRXU2TkIzRElUY3lDYVNxU2c4a0k3OE9mcENBc1VYNnM2Qnc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HbHNNMDVNcjh5aWUySE9jdENyOEptZF96Y3JMV0t5ZmhnYmFkRXU2TkIzRElUY3lDYVNxU2c4a0k3OE9mcENBc1VYNnM2Qnc?oc=5)
+
+---
+
+### [哪國男生最容易禿頭？不是日本美國！冠軍「每2人就有近1人中招」，亞洲1 國家頭髮最多](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xU0VqZXNpSHZOR0JTbmtXdVFoNW5IZk5yYTA0SEl6cUs2dS03cGkyYTRwYlZCb3A4WHMtcXdpVHlabUdua2lTb004MER1RW5C?oc=5)
+
+2026-12-13 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [風傳媒](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xU0VqZXNpSHZOR0JTbmtXdVFoNW5IZk5yYTA0SEl6cUs2dS03cGkyYTRwYlZCb3A4WHMtcXdpVHlabUdua2lTb004MER1RW5C?oc=5)
+
+---
 
 ### [日本LDK實測9款A級生髮劑！MUJI上榜 揭4大脫髮傷頭皮真兇 - UHK 港生活](https://news.google.com/rss/articles/CBMiugRBVV95cUxPWDFCWUNEZFNJcUluWjJnVmZOMXNJSTA0UFltZ0xzUmRZODFmTDVRMmdiY0dPTDk5enBOSlNYakt6aXNHNEpVamJGd2NjNjNjYXRmQ3kwVXNuVjFLT0k4dnFCU0FJQXVYakt2UHJDQURmUUFtakFUMWxpdFd5aUFxZGQ0Z1ZVb3pkNWdEdXN1YU1iX21kWUt0QUUybXc5MEp6bDVqX2Q1eUJVZmVQR1ZRbjdGTGNqNEJudVgzN2xmQUlHTGFCc2k1YVRTYUJEYlR5OTF5SDNQU2c5VjUtbHFvamJiNWF5RVpWa3pzZ0QwWFlJUERfN3lJa2dXdHhWZkNXRzVCN1V0Qks4bjYwdUNNODBYZmVQSlU3WjZudXRIazFlb0ZtOTVtVFVfaUg2Mng1TTFpclB3Y3FWeFE2T1BvamNiWUktajB0bTZjYnlmaGRMNlZhc1hoZm52N05ud2JqdTNYVnVtQlo3c25xYTM0ZVdETWJPc1JQMmtHcS1xV1lRLXRBN3hJMlZ5ZHNQbFQ4SlF4U0Q0aUJpVmxMOXFPZjF2bE1VNGVyMWVWVnZpYU1UNnpBZjZpeUQtYnNpeWNvc1VvbHpPcXlzbXVpYlV6VkRBU29yUmsyZWtCSk44YnJMdHdIdTdXVjJUUUlXM3A1UUs0U3FJdmlVVzNFeFoyZjh1eGhWYm54bnVrZklsMTFHYUl3TGgtQ08xSXJkR3NSUzFsVk1sbV8yREE2MWQ5YzN1OWMydm4xNEE?oc=5)
 
@@ -60,6 +80,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
 
 來源: [U Travel](https://news.google.com/rss/articles/CBMiyANBVV95cUxPdV9ZOW9QTVpkeXdRUl8wNnd4THczNHN6OW1peGt3eTQ1N1dUN2RCMXRFWVJ1REF4M0F1eVhSY3FGNjQtX1JDM0p3ZVpjaHhWS0RRMDRsQzgtY04yRnFqVXVtakM5ellDUzhHSm5LUUdXUkdFZlZ2Z2lMOEsxUmxtZkEwMFRBZ2F4SExlWV9PQlAwTWYwelVrcFFoa1FrRW9OSkJ3emdzUlFCU0JuX01tLVVBQVBYLWtmX09tVTBUaW52WHNSRHVvNEZhYzlLUGk3bzdLU1QxS1BJVm1RRGVBU1h5QU1HbDdhcTVpQk5PbVU5Ym1jOXhTSXJYREZDdkd0WDRDVWZaaUJsTDZ2aVNNUUtrbWwtUEVfZ0ZNSW1Pa1hxVE1SWTRZeGZZV2dJaUVvdGw5QjVmMlRfTDA1TDltNG00SDVENEgxQWpad1lrSEZXaEd4YjB2RUF0NzM1ajZZeGRuQ21pZ0oycUt3YkVCa0M5V0ZtbzZyWTVsTHFGY1FSTk1zYlRvdllXRTQ4bUx0M29iYUdNZF9tSmJZdUg3SVU3Ml9RZ2JGRm5QYVZfOENiMXFfNTViMFJEWWtwQUpBX0xoRGxVd0g?oc=5)
+
+---
+
+### [討論牆 | 自慰會讓人禿頭、長痘痘嗎？ 科學家澄清：缺乏科學實證！「反覆摩擦」才是落髮關鍵 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VUHI5NmltQ19LcFV1R3RQaEVwM2poeFM1ZW1YOHY3R1g4VGdId2NyRkh6TjV6QTBzVDFUZ0plZGpqN2xPR3dCZWFRVzdaSEVNUEduT0FxUS04UlZza0tLa2owZ0Y?oc=5)
+
+2026-12-11 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VUHI5NmltQ19LcFV1R3RQaEVwM2poeFM1ZW1YOHY3R1g4VGdId2NyRkh6TjV6QTBzVDFUZ0plZGpqN2xPR3dCZWFRVzdaSEVNUEduT0FxUS04UlZza0tLa2owZ0Y?oc=5)
 
 ---
 
@@ -103,6 +133,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [自慰會讓人禿頭、長痘痘嗎？ 科學家澄清：缺乏科學實證！「反覆摩擦」才是落髮關鍵](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95LWlLMnBDbHhGTDhDV2lIX08zZWpuZGxQLWxKR1RXSTF2UjFwdzBYMU0wTXdIUG9JUHhBenhpamZTUGpqTWtRMmY3ZG1iQXBxQnc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95LWlLMnBDbHhGTDhDV2lIX08zZWpuZGxQLWxKR1RXSTF2UjFwdzBYMU0wTXdIUG9JUHhBenhpamZTUGpqTWtRMmY3ZG1iQXBxQnc?oc=5)
+
+---
+
 ### [血清素代謝異常與反應性關節炎關聯性研究取得新進展](https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5)
 
 2026-12-09 <span class="news-indication-tag">關節炎</span>
@@ -130,6 +170,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
 
 來源: [U Food](https://news.google.com/rss/articles/CBMi6gNBVV95cUxNbnJZb0xJR3poRDRxQWlRX0RkMFZzQ3c2Um1xNUxxbGdOMXVEM0pBeS1jdl9vUkY5SXE5Z0ZScWc0RDRlck55cHNJUTQwdko2SzByeDlHbk9wVVhsQ1R4cWFZVkxMT1BOczRLQkZfS3VZdmRGMXBzdWdVSjJiSWwxbGJlZHZ0R1hkSzh1TGFBb2lOQm53cUJfdEVHMWtYNWVWOTR0ZDJMazAtQjdxSFM3Tk5xb0lEVlh5TXE3U2RsaGRocXRLMlZTUWpOY29EY3d3RjRRM3lVYjZzSWphNlhPX2dwaGtxVmZLRTdiSU1iejBRUy1jcVRkTzdFSU5mNkpBUEt0UkVBbUhrM1lYbjc2TFZoaG01SjBpSFg2TWhUWk1wZF94SUpTRVVzNWk3SUtaRFlPMUd4bjNxeV9KTUJqWkxvRnRZb3RWX25aMUItLTNnTHcyX0VTV2FQR1picVlGeGM2YVA4ZlRtMDNkcUdndS1jcVI5VzdVZ0lpUkcyeE1SR3pFdmdyeXl1OVZuV2RBblRKWDVhTlVDbGZmektreURvTVMzLVlqNGp3SDhpVHVyZlF6ZEU4X1dKcFliNmxCTFV2cEExYm92dGRmUXA3SmNON3hMTDI1dUxPanpncDh2Xy1yQ1YzNHZ3?oc=5)
+
+---
+
+### [禿頭山步道關閉5個月 闖入最高罰5000元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nY3BhUnlOOVRKWUk2QnNEc2sySkRLVFd0VGxpSkJvaklhbWZNRFJOMHFnWXU5NklfcDlsYWVxcFFjN05mSHc2aEtlbFVXMWpuTHV6MWZkZGhURFBFQ3BaR0hR0gFnQVVfeXFMTkVtZFdWOW9yTmVXSTdaYUJMN2Z1M3BxTHZzUGZ1enJISkFGZDFUdnpnZkNPNGx2c0VTZDI2QUNBQl82c2I0d25UNWRxUTIyTDFIRk5pYV93cWJrWFFGMXg3ZEVFR3BlMA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">禿頭</span>
+
+<span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nY3BhUnlOOVRKWUk2QnNEc2sySkRLVFd0VGxpSkJvaklhbWZNRFJOMHFnWXU5NklfcDlsYWVxcFFjN05mSHc2aEtlbFVXMWpuTHV6MWZkZGhURFBFQ3BaR0hR0gFnQVVfeXFMTkVtZFdWOW9yTmVXSTdaYUJMN2Z1M3BxTHZzUGZ1enJISkFGZDFUdnpnZkNPNGx2c0VTZDI2QUNBQl82c2I0d25UNWRxUTIyTDFIRk5pYV93cWJrWFFGMXg3ZEVFR3BlMA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Flecainide 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/flecainide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Flecainide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Flecainide 有什麼相關新聞？">
-<strong>Flecainide</strong> 目前有 <strong>48 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Flecainide</strong> 目前有 <strong>49 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（48 則）
+## 相關新聞（49 則）
 
 ### [寒流沖涼溫差大易誘發腦中風！ 30歲壯男浴後踩冰冷地板致爆血管](https://news.google.com/rss/articles/CBMiqwNBVV95cUxNNUpsQVFGNDV5bzJqcS1TOW5iSDNTMV9EdThtTl8zdGJoWnJ6YTkxV3NVWGhhQVpXQlozTjFCRFBjYUNVNWlTUG1tbmMwaEVXOW5fZW1YUm8zLTdvY2ozSG1nMGd0eEloZE1XemJqaElMM0hiOThmbnRiYktKWmNSaXRmOENsUEtlTTIwT1VvNlNhVXRTaDdQUVdPQTNZRkV1TnE3WFdnaDVrdjhOc0R3UWN2Q0JQeGM0MF9lb0tzdG9KTzBVLVFzWDJxVGRyY2UyLVN1eGJCaldsdFNFLUlwN2k4N0tybFA1cnNrTnpoLVZyWWJ6aGFrY2VtSHFnUkRBYlVHWWFKZ09hdHpiRHBJalJiZFZmN19CN0dZU2YwOFctcWU0ckh2bXFpR2lpemR0U0J6RWlia1ZvOHA0eXljUm5OcFlfckhZZ0FkWWk4RHU1QzQtbFdTS2tQdEg2N1hZSDVHSTItZjBlWWYzX0t4cUtKaWlSaXlOcXFLb3hqQ2loQUVkNXRNcHhYb2NMSEVlaXl3aEx6c2FuTDR4ZUZPM0dXZ184M3k0cFg4?oc=5)
 
@@ -90,6 +90,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9RQ2lySzhRdHBpWV9nalZmY1ItSEhpcVlsYVJPaDhxb1dYZVJRUU5iRENVWEZfUlQwdndxRlJvXzhkZzFBajN0NGpaNl85MFhMR0JTZnV4ZlFLUVMxR1Y2OUp6X2dRb0lPZ1djcjh3?oc=5)
+
+---
+
+### [肌肉量成抗病盾牌 研究：多11公斤中風與糖尿病風險降兩成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQTF8wa3ZHNVo2dzBFMnptVlVURmgtbGtCX2RkbGh3RE00SGpuZU0ySnQwR292N2liRW1oWW84elRVeUtwLTVDREhPcW9lZ3RLU283a1gzYkFieVJZOFdZQl8wMUhyM3E5UklFbGlxc1R2bEIxTFVVVmM4WmhVSmxxZWZiVGR6MHFhSWRJSm9xaEI1S0F2MTF6T1dObk9CemlNeVVSS2tWOHl2eHhicm9kNlNlZGZBUUwxdGI3bmNmbnRxcnoxZmJ3bXJwOTMtd0hVOEo1Mzd5S0ozY21QaXdvTnpqUnBJWlVORXJZd3JBa0U2QUFZN2FxRlgyZC1jMzNlWnBQZ2pOREFzXy1GTmdtcjM5ZExwSE5ndTR1VzA1MjRjUm41c3RWYVhNTHJzcW5kWF9CNDdlajlLaUdOOGlfZkp3WGdzRmF4WTZtOVhndFVybEJfX1ByRTdBQ1FCVDVYQ3VSd1NuWlpHYk5B?oc=5)
+
+2026-12-11 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQTF8wa3ZHNVo2dzBFMnptVlVURmgtbGtCX2RkbGh3RE00SGpuZU0ySnQwR292N2liRW1oWW84elRVeUtwLTVDREhPcW9lZ3RLU283a1gzYkFieVJZOFdZQl8wMUhyM3E5UklFbGlxc1R2bEIxTFVVVmM4WmhVSmxxZWZiVGR6MHFhSWRJSm9xaEI1S0F2MTF6T1dObk9CemlNeVVSS2tWOHl2eHhicm9kNlNlZGZBUUwxdGI3bmNmbnRxcnoxZmJ3bXJwOTMtd0hVOEo1Mzd5S0ozY21QaXdvTnpqUnBJWlVORXJZd3JBa0U2QUFZN2FxRlgyZC1jMzNlWnBQZ2pOREFzXy1GTmdtcjM5ZExwSE5ndTR1VzA1MjRjUm41c3RWYVhNTHJzcW5kWF9CNDdlajlLaUdOOGlfZkp3WGdzRmF4WTZtOVhndFVybEJfX1ByRTdBQ1FCVDVYQ3VSd1NuWlpHYk5B?oc=5)
 
 ---
 

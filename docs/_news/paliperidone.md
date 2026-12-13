@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Paliperidone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/paliperidone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Paliperidone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Paliperidone 有什麼相關新聞？">
-<strong>Paliperidone</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Paliperidone</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/paliperidone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（19 則）
+
+### [綠葉製藥(02186)：美國FDA批准ERZOFRI®補充新藥申請新增六週一次維持給藥方案用於精神分裂症和分裂情感性障礙成人患者作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWTM3TU9zMXkxa3hsZDlZT2tLdzFuLXZkV3pjMjlKNUVockFnRXJ6UkJYTllOVTF2MXpvbFFxdFFWOXF4OEZ2enh6VEZrLXdDYW52R0hkX2RFMDRxRjBFRW1fUFF0NFp0QmZVMEFVc2g?oc=5)
+
+2026-12-13 <span class="news-indication-tag">精神分裂症</span>
+
+<span class="news-basis">對應：「精神分裂症」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWTM3TU9zMXkxa3hsZDlZT2tLdzFuLXZkV3pjMjlKNUVockFnRXJ6UkJYTllOVTF2MXpvbFFxdFFWOXF4OEZ2enh6VEZrLXdDYW52R0hkX2RFMDRxRjBFRW1fUFF0NFp0QmZVMEFVc2g?oc=5)
+
+---
+
+### [綠葉製藥(02186)：美FDA批准精神病藥ERZOFRI補充新藥申請財經新聞Financial News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa01mYmtBSWpyUGtUZEtQWXU4SmdMcl9TSnhCR1pCTFE0Z0NxY1lxaTd5WjJyc2wxQnJvQnJ2bTBuUGRzNnFmWFNpYXdXTGM4MG9qSDQyLTdmMGtUVzlEVDFQeS1SSmlQU3hMTm9McklKNGRwbFUxcU03RzhiZ0d4NkhYUkJneEhC?oc=5)
+
+2026-12-13 <span class="news-indication-tag">精神病</span>
+
+<span class="news-basis">對應：「精神病」→ 原適應症</span>
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa01mYmtBSWpyUGtUZEtQWXU4SmdMcl9TSnhCR1pCTFE0Z0NxY1lxaTd5WjJyc2wxQnJvQnJ2bTBuUGRzNnFmWFNpYXdXTGM4MG9qSDQyLTdmMGtUVzlEVDFQeS1SSmlQU3hMTm9McklKNGRwbFUxcU03RzhiZ0d4NkhYUkJneEhC?oc=5)
+
+---
+
+### [煲劇迷之反思系列-《精神病房也會迎來清晨》 - U Lifestyle](https://news.google.com/rss/articles/CBMivAFBVV95cUxQbks0czNxZnZUNEdFMjUxRzRlbzhNQWhlU2FCVFhDa2JJZUxCQ1JMS0w0V3NCVGQzVGlXTnRXVi1XUUJILWZFRVc1NE5Bb2wyaGoxUkJ5RnhCWWpZT2ZEQmdRX1A1SjdUeUlXTjBfdU9neU1IcHhkMVEyNURxdWg5Qk1RWFlhdDlHcXRKbDk1Y1UybzJQeVZOaVNMWnR6NVpYV2xCcUpUU0tzYjlJTEhFUUwwMHNSYXkxajJvMA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">精神病</span>
+
+<span class="news-basis">對應：「精神病」→ 原適應症</span>
+
+來源: [U Lifestyle](https://news.google.com/rss/articles/CBMivAFBVV95cUxQbks0czNxZnZUNEdFMjUxRzRlbzhNQWhlU2FCVFhDa2JJZUxCQ1JMS0w0V3NCVGQzVGlXTnRXVi1XUUJILWZFRVc1NE5Bb2wyaGoxUkJ5RnhCWWpZT2ZEQmdRX1A1SjdUeUlXTjBfdU9neU1IcHhkMVEyNURxdWg5Qk1RWFlhdDlHcXRKbDk1Y1UybzJQeVZOaVNMWnR6NVpYV2xCcUpUU0tzYjlJTEhFUUwwMHNSYXkxajJvMA?oc=5)
+
+---
+
+### [深圳男遭精神病患持刀追砍 發千份傳單尋目擊證人](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMREhsY0FaRzNJNkhaN0h2ZGVLaVZFRHpRSC1scXFsRVZRbGtxVFVmcHA2d3RqM21UcWJ1NGxqR2pmYmpQUlEzYzZwQkVmejBp?oc=5)
+
+2026-12-11 <span class="news-indication-tag">精神病</span>
+
+<span class="news-basis">對應：「精神病」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMREhsY0FaRzNJNkhaN0h2ZGVLaVZFRHpRSC1scXFsRVZRbGtxVFVmcHA2d3RqM21UcWJ1NGxqR2pmYmpQUlEzYzZwQkVmejBp?oc=5)
+
+---
+
+### [深圳男遭精神病漢追斬恐殘廢 憂兇徒獲輕判 派逾千傳單尋證人](https://news.google.com/rss/articles/CBMivANBVV95cUxPM3A2c2JuZXgxX0FTaWdOU0lvdk9vRUgwcDZoUzg2eTRnbmFtdmlsMGxqZDRtaE1JQ3A0dklEMXVvd1JOSDNZM2Ywd1hqdnBDUlZFb0h6dEdacnZrQ1VfVHpzS29KM284ckxVeTBwM0s5WnJyU0loWkQ5NklwWF9ZcTd4Z1pjQ19QbEZEZTZoQndsSEFwdWFzU3dFelBHQ3VDWHVTOG56TnFqam9GU0pHLW9mdXZhWjJpdDFhRFJFTENiUnBEd0g3UVFQUzBhMFh5SnVvWGNGLXR2ejQwc1pwX0ZOLUtsVHNYNFJxN0prY25UU3B2ZFhyWDE1QzZlMHhjSHNBem1HVXFCazh0ZHRPbFlGa19xeEVrekNjVGVjZzFDY09CSXRSVWhTcTY3M1pJdHlZSjM1SVkzcTBSWnFMQUpFOTk4c040S3RoWWFXUkpmYnRsX0tIQktqaFVaY254dUpmWklDc0tsWGpDdGhnVjBxdF92WE1lX1pTODFCcW14SVFrUGtpZFJUTzhtQllTRlZtdnN6ZW9mcnhfVTdyM0FDUVFrUUsyc1dWa2R5cFpaQlVWSTNLaTZQeXc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">精神病</span>
+
+<span class="news-basis">對應：「精神病」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMivANBVV95cUxPM3A2c2JuZXgxX0FTaWdOU0lvdk9vRUgwcDZoUzg2eTRnbmFtdmlsMGxqZDRtaE1JQ3A0dklEMXVvd1JOSDNZM2Ywd1hqdnBDUlZFb0h6dEdacnZrQ1VfVHpzS29KM284ckxVeTBwM0s5WnJyU0loWkQ5NklwWF9ZcTd4Z1pjQ19QbEZEZTZoQndsSEFwdWFzU3dFelBHQ3VDWHVTOG56TnFqam9GU0pHLW9mdXZhWjJpdDFhRFJFTENiUnBEd0g3UVFQUzBhMFh5SnVvWGNGLXR2ejQwc1pwX0ZOLUtsVHNYNFJxN0prY25UU3B2ZFhyWDE1QzZlMHhjSHNBem1HVXFCazh0ZHRPbFlGa19xeEVrekNjVGVjZzFDY09CSXRSVWhTcTY3M1pJdHlZSjM1SVkzcTBSWnFMQUpFOTk4c040S3RoWWFXUkpmYnRsX0tIQktqaFVaY254dUpmWklDc0tsWGpDdGhnVjBxdF92WE1lX1pTODFCcW14SVFrUGtpZFJUTzhtQllTRlZtdnN6ZW9mcnhfVTdyM0FDUVFrUUsyc1dWa2R5cFpaQlVWSTNLaTZQeXc?oc=5)
+
+---
+
+### [青山醫院推VR社交認知訓練 助精神病患者「讀心」](https://news.google.com/rss/articles/CBMisgNBVV95cUxNWUh5MkN5UGJ1LVh1Y3ZwNDhFUXltelN4X2t6SUEtWl9taXM1RmItc3NIczc3bUJROWJnRXJsYk5zZmRHc0lfMUNiQUJIWkNTbE44X1Eza19CNnFsODRwSXZ1UFpqU3hnUXpTb25wRG84NkpSVUNseFg4U2o0TGlWZmlERXItWGFfRVFiVGJObjEtUGxGeThvNGMzSzZodF9FeGhZRkZXeWZIanN3b0tFYTg5NmxGS0w5VWFLN3M5enNZTVRBMklEeG9Fc0J1Si1NXzg1dWVlNGZuNVZYcE5QcDJmanNKZnlnYzZ6bEJEMV83WkhRRklHZV9FRW9YejBsak5OdE9LQnc0NUJIbVVxdEZTOXdqdnJONlFTNFU4WmE2YURaaGQzS2ZjZ0VHMlJFNHJHQ0pQNk1lV1hRMWwyQ1c0NFJXZWozYl81YVNLZ1h6RDRaX0lDbjVYWHhtZkhSSENBYkVNOUVxSHdJbm9wNkhXTUtrMnZ6OGJyNDROcHYwMVJkbmpua21fNzR5Q0dtYUsyU2FYWU1UcFZYM2RTNVpNaXZoUmV4VzRMTnB5YTdYQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">精神病</span>
+
+<span class="news-basis">對應：「精神病」→ 原適應症</span>
+
+來源: [東方新地](https://news.google.com/rss/articles/CBMisgNBVV95cUxNWUh5MkN5UGJ1LVh1Y3ZwNDhFUXltelN4X2t6SUEtWl9taXM1RmItc3NIczc3bUJROWJnRXJsYk5zZmRHc0lfMUNiQUJIWkNTbE44X1Eza19CNnFsODRwSXZ1UFpqU3hnUXpTb25wRG84NkpSVUNseFg4U2o0TGlWZmlERXItWGFfRVFiVGJObjEtUGxGeThvNGMzSzZodF9FeGhZRkZXeWZIanN3b0tFYTg5NmxGS0w5VWFLN3M5enNZTVRBMklEeG9Fc0J1Si1NXzg1dWVlNGZuNVZYcE5QcDJmanNKZnlnYzZ6bEJEMV83WkhRRklHZV9FRW9YejBsak5OdE9LQnc0NUJIbVVxdEZTOXdqdnJONlFTNFU4WmE2YURaaGQzS2ZjZ0VHMlJFNHJHQ0pQNk1lV1hRMWwyQ1c0NFJXZWozYl81YVNLZ1h6RDRaX0lDbjVYWHhtZkhSSENBYkVNOUVxSHdJbm9wNkhXTUtrMnZ6OGJyNDROcHYwMVJkbmpua21fNzR5Q0dtYUsyU2FYWU1UcFZYM2RTNVpNaXZoUmV4VzRMTnB5YTdYQQ?oc=5)
+
+---
 
 ### [北角警員前年開槍擊斃思覺失調男子 監警會：案件仍待法庭處理 (19:38) - 20261208 - 港聞](https://news.google.com/rss/articles/CBMi1gNBVV95cUxQQlh0WnRBdXQtcTVkNC1HRFFDN041TmZwZGVSck52ZTlUazlKNm1id09VMC14YjZELTBBaVRUdkU3LWRjLUJzREpIcUdORk1KdmVQd1h5azR2TlA1cFNfYVptVWdUWUk0SlBJemo5bDJfbW91YnRWMXVJSGY5TFJxS2x3S2xoNk9maWVSTTZPODBnWW1EazVteWE5WWlBN2xNc2NnbnVHbmdMOUVGQk8tTUNYWWhkN1hSSUY3X040QjIzX25mZmlHNGNVX3Z2ZDNua0lhakJSUW5wWHNRMDJVTlV5XzRpMUgzczNoMWFGYjVQS3BkV2VXYWczLUpCVUpvdG5BbWpkZ1NXanBWSXFlZklQQWZXZDNrZkdtNXdaQ183Q1ZHODJYY3pydTB2VGVjdDVjdFB4ekZVVTlzdTVsc3UxS0pGOXEtU0w5VVhoVmJMNFBndXNrYWRfcVB4c2ZVSjZTd2ZWei1YbE5qdXZ2U1dGRExxamdWb3B2cmljcWhVS2xCS3ZTY2I0aXl6WVVkOGRCZWFST0JzZFlrTEhNT1l5eHNhQUkzQ2R3cFh0Q2pnWjN5MGMxR0cyV3ZuVjlCWVVoaEFPZU5JTUh2TF90ZWR2dnBjZw?oc=5)
 

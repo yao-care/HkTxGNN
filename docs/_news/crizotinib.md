@@ -203,6 +203,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [港大研發 | 通過工程化成纖維細胞囊泡，實現腫瘤多模態靶向](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「lung germ cell tumor」（L4）、預測適應症「pulmonary sulcus neoplasm」（L4）</span>
+
+來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
+
+---
+
 ### [HER2陽性乳癌術後殘存腫瘤 抗體藥物複合體成升級治療關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeGtLdEJ4WkVFbVJWU21wTDhmd21uclczX0FBUTlCWVktNVJSTWJTVGlIUGxvZXFicVdvaTBvcXhhUVRyX3pkUEJnbUFfbGdNVXB5aFlhRWhObTNDdTZJNzhnTnFOQWcyZG9ZdjBnaEN6bUJhVEtaN3VrNnFKd0xmX05Pc3pTd1ZnTHVmWS1KazlROHd2VHJfSW1NemU3aVgzZFQzczJlZGVMVlphc0Y3bm9jLVhHUmFLM1Z6WkdSYmFXN2dLMkM5dThTSTR2anpvRm91bzBxTTFaeUZnTEJCT1ZGMnE3OUpuZUxmYjV5RWdyZGx0QlM2dTViVkJCQUw1NlQ0QjVrZXp2aC1MT3RPWm9uNkNKUWszZXk3NVdxNkxjNzJnY1NOWG55ellKRmo4TmNNbU1SOWFUNlZhQnFrSFJ2dDZ2c2FnNWllOVZ3aC1rcVIwTVZqbVNQdFhtVFUtckZ0MERSRUo5R3NEZHc?oc=5)
 
 2026-12-09 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">HER2陽性乳癌</span>
@@ -300,6 +310,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「癌症」→ 預測適應症「lung germ cell tumor」（L4）、預測適應症「pulmonary sulcus neoplasm」（L4）</span>
 
 來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFByZFZ3STlaazdnOTllSGJXbzhIVzZXZzZnZS0zOUo4c2gySnhBbkhDbmRwZUxuSE5GQU00Q0JZUVBuVXlPTjJwMzAxUGJRS1dSdFRzakdDN0lDNnhYSjlJdEhB0gFnQVVfeXFMTWFzdUZhRGpSbE9qanNmTGhWN1JXY18ybFdDc1RySDBjUXY2ek9oUnpVRlh2Y3Y1U1RzSkdJOElEdl9BdWREUXhyRVVNZnZaY3B5cEt3QVU2aVNJZ0trLWhtVFBOdjd4dw?oc=5)
+
+---
+
+### [Agenus在2026年ESMO亞洲大會上報告BOT+BAL在五種過去對免疫治療抗藥之癌症中的長期生存獲益與廣泛臨床活性 - Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「lung germ cell tumor」（L4）、預測適應症「pulmonary sulcus neoplasm」（L4）</span>
+
+來源: [Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「癌症」→ 預測適應症「lung germ cell tumor」（L4）、預測適應症「pulmonary sulcus neoplasm」（L4）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2ZHLTJrZkpIdUlKZDhCbEpROEJSNXBOZzZINkMyOGN6MkF1MFhJNzJKSEJ1RWw1bmlYOS1FNVNsZzJFZGZ1elJUUXVIT1JBWHJnNjJHMXJUbmdtbkkxa3diNkJXdmNNc1NWNXNmMDloSF9PVWxFTEVMaVl0STlEbzc5S0xPSlFoeENsdw?oc=5)
-
----
-
-### [罕見腺樣囊狀癌迎新曙光 美臨床試驗抗體藥物腫瘤縮小率達36% - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOSkJRUFY0UWJkLWJocW54dzVVZkJ5ZWo3ZmdTdmxsdndRdXVkZ0lTM2R0RVhTLVY4MzI2UTNxSkdIZFVCd09JY3FURGJ2Qk0zRms1OWhsYjVfUE9DdUs3VWxmU2o1Ri1vUmpYTGdPN1ZwZTBFLTNCM1ExMFRUYzh1V05acTgzYzMzTk14WXNmVTlWTUZkM2VEWWNWNWdxWkVrZVNzaUpwSDdTTVBzbmg3UG13SVZrMEE3QzB4c3RiUFpSWEhXdVhLVXVlT3VTQ0FlQW5ROTNiZzZvX0tkQWJWalVUWklxXzlyVjd5TTd0UlB5RFFaTk9hQk1Ea3p0U1hVTU9rMzlWSHlmTklKVThzLVdPYmtmM05NbjFnS1dfcDl5bk9WWk1odUVlaDl5YWVxWV9uXzBoeTg5dUlpVG80R2FleWwxRGxadERUQ0pPeW9YcXIyallFa1hmc2t4QkJERWxrRjlIbW12Rm1sZkduR3JGcmxnTVcyeFoyNHprc3dMVEU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「lung germ cell tumor」（L4）、預測適應症「pulmonary sulcus neoplasm」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOSkJRUFY0UWJkLWJocW54dzVVZkJ5ZWo3ZmdTdmxsdndRdXVkZ0lTM2R0RVhTLVY4MzI2UTNxSkdIZFVCd09JY3FURGJ2Qk0zRms1OWhsYjVfUE9DdUs3VWxmU2o1Ri1vUmpYTGdPN1ZwZTBFLTNCM1ExMFRUYzh1V05acTgzYzMzTk14WXNmVTlWTUZkM2VEWWNWNWdxWkVrZVNzaUpwSDdTTVBzbmg3UG13SVZrMEE3QzB4c3RiUFpSWEhXdVhLVXVlT3VTQ0FlQW5ROTNiZzZvX0tkQWJWalVUWklxXzlyVjd5TTd0UlB5RFFaTk9hQk1Ea3p0U1hVTU9rMzlWSHlmTklKVThzLVdPYmtmM05NbjFnS1dfcDl5bk9WWk1odUVlaDl5YWVxWV9uXzBoeTg5dUlpVG80R2FleWwxRGxadERUQ0pPeW9YcXIyallFa1hmc2t4QkJERWxrRjlIbW12Rm1sZkduR3JGcmxnTVcyeFoyNHprc3dMVEU?oc=5)
-
----
-
-### [Faeth Therapeutics出席花旗年度全球醫療健康會議：口服癌症療法備受關注 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE45NDRjSkZKTzlEaVFaQS1kejJ5M215MkFEbThDeWhIVWRDbHVVdVZkTmJCNDZRS19KSEtmZ3Bka2FlRjJmVmdwc3NvR0l1RUlWZ0FsSWZ3Rkp6djVmWFlxelFxTDlBMjNpMHNrOHYwbw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「lung germ cell tumor」（L4）、預測適應症「pulmonary sulcus neoplasm」（L4）</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE45NDRjSkZKTzlEaVFaQS1kejJ5M215MkFEbThDeWhIVWRDbHVVdVZkTmJCNDZRS19KSEtmZ3Bka2FlRjJmVmdwc3NvR0l1RUlWZ0FsSWZ3Rkp6djVmWFlxelFxTDlBMjNpMHNrOHYwbw?oc=5)
 
 ---
 

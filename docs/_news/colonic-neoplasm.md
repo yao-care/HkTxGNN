@@ -3,7 +3,7 @@ layout: default
 title: "大腸癌 (colonic neoplasm) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "大腸癌 (colonic neoplasm) 的相關健康新聞報導。16 則新聞、5 個相關藥物。"
+description: "大腸癌 (colonic neoplasm) 的相關健康新聞報導。17 則新聞、5 個相關藥物。"
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="大腸癌 (colonic neoplasm) 有什麼相關新聞？">
-<strong>大腸癌 (colonic neoplasm)</strong> 目前有 <strong>16 則</strong>相關新聞報導，5 個相關藥物。
+<strong>大腸癌 (colonic neoplasm)</strong> 目前有 <strong>17 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -41,13 +41,21 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（17 則）
 
 ### [「吃辣必拉」容易胃潰瘍、大腸癌？四川、泰國人愛吃辣，胃癌卻沒比較多！醫揭麻辣鍋「2地雷」才傷胃 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObkFWdVZDWlp4MnpGVVI3Z2pUMDhPbEVUamNNR1JkcHhlaVdFNE1VM1haSWFJTkpDWnFwN0EtX0MxR0xWNDBxUnNsT1N4VzdkWnBuei1pa09Bak5VWnVVaWRCMTU?oc=5)
 
 2026-12-12
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObkFWdVZDWlp4MnpGVVI3Z2pUMDhPbEVUamNNR1JkcHhlaVdFNE1VM1haSWFJTkpDWnFwN0EtX0MxR0xWNDBxUnNsT1N4VzdkWnBuei1pa09Bak5VWnVVaWRCMTU?oc=5)
+
+---
+
+### [常吃7類食物降低大腸癌風險！鮮奶、優格、青菜都入列](https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUFJCWlNTMVBRbTJObjNoRnJ0b1p2Nm5nbWdvakxLU1FDN1hNaVFSdEhkeE9VSzJ3SHNOeWEwOU9Dc1d6UU9zOGZaVGxEbnEtWXdMT2xqTWRrYjJ0MXRnb1NxUzNPWEMwSHAxSDhYQVNhT3FTUmNWVmRnb09ISXQ2cXI3R3pKMm1hdjNTWnVIcWliMUFTZzlUbHNDTFEwbndNbmh3aFF0emtKaTI5ekJPVEdnQlJndFJFRWc4V2owUExjVExvV2ozWnMtNEx0bjNfNGxEdzB6TEtyOU04UUsxY3FxcWxZRmxCLXFRbG5JRHZ6WS10LWdNMUg5SS1meUVMOFY0ejVmcnlEOVZPYWZkQkhzcVhYQ0ZvUVppcnJfNVZGbWV6QkE1NndjdWRURUVUeXUzQWZGSzJGaS15MXVPVnBQZXlzdks1UXlybUQwQ0FvVk1h?oc=5)
+
+2026-12-12
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUFJCWlNTMVBRbTJObjNoRnJ0b1p2Nm5nbWdvakxLU1FDN1hNaVFSdEhkeE9VSzJ3SHNOeWEwOU9Dc1d6UU9zOGZaVGxEbnEtWXdMT2xqTWRrYjJ0MXRnb1NxUzNPWEMwSHAxSDhYQVNhT3FTUmNWVmRnb09ISXQ2cXI3R3pKMm1hdjNTWnVIcWliMUFTZzlUbHNDTFEwbndNbmh3aFF0emtKaTI5ekJPVEdnQlJndFJFRWc4V2owUExjVExvV2ozWnMtNEx0bjNfNGxEdzB6TEtyOU04UUsxY3FxcWxZRmxCLXFRbG5JRHZ6WS10LWdNMUg5SS1meUVMOFY0ejVmcnlEOVZPYWZkQkhzcVhYQ0ZvUVppcnJfNVZGbWV6QkE1NndjdWRURUVUeXUzQWZGSzJGaS15MXVPVnBQZXlzdks1UXlybUQwQ0FvVk1h?oc=5)
 
 ---
 

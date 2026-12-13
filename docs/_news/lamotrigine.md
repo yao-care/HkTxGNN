@@ -196,6 +196,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [港大研發 | 通過工程化成纖維細胞囊泡，實現腫瘤多模態靶向](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
+
+---
+
 ### [HER2陽性乳癌術後殘存腫瘤 抗體藥物複合體成升級治療關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeGtLdEJ4WkVFbVJWU21wTDhmd21uclczX0FBUTlCWVktNVJSTWJTVGlIUGxvZXFicVdvaTBvcXhhUVRyX3pkUEJnbUFfbGdNVXB5aFlhRWhObTNDdTZJNzhnTnFOQWcyZG9ZdjBnaEN6bUJhVEtaN3VrNnFKd0xmX05Pc3pTd1ZnTHVmWS1KazlROHd2VHJfSW1NemU3aVgzZFQzczJlZGVMVlphc0Y3bm9jLVhHUmFLM1Z6WkdSYmFXN2dLMkM5dThTSTR2anpvRm91bzBxTTFaeUZnTEJCT1ZGMnE3OUpuZUxmYjV5RWdyZGx0QlM2dTViVkJCQUw1NlQ0QjVrZXp2aC1MT3RPWm9uNkNKUWszZXk3NVdxNkxjNzJnY1NOWG55ellKRmo4TmNNbU1SOWFUNlZhQnFrSFJ2dDZ2c2FnNWllOVZ3aC1rcVIwTVZqbVNQdFhtVFUtckZ0MERSRUo5R3NEZHc?oc=5)
 
 2026-12-09 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">HER2陽性乳癌</span>
@@ -293,6 +303,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
 
 來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFByZFZ3STlaazdnOTllSGJXbzhIVzZXZzZnZS0zOUo4c2gySnhBbkhDbmRwZUxuSE5GQU00Q0JZUVBuVXlPTjJwMzAxUGJRS1dSdFRzakdDN0lDNnhYSjlJdEhB0gFnQVVfeXFMTWFzdUZhRGpSbE9qanNmTGhWN1JXY18ybFdDc1RySDBjUXY2ek9oUnpVRlh2Y3Y1U1RzSkdJOElEdl9BdWREUXhyRVVNZnZaY3B5cEt3QVU2aVNJZ0trLWhtVFBOdjd4dw?oc=5)
+
+---
+
+### [Agenus在2026年ESMO亞洲大會上報告BOT+BAL在五種過去對免疫治療抗藥之癌症中的長期生存獲益與廣泛臨床活性 - Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2ZHLTJrZkpIdUlKZDhCbEpROEJSNXBOZzZINkMyOGN6MkF1MFhJNzJKSEJ1RWw1bmlYOS1FNVNsZzJFZGZ1elJUUXVIT1JBWHJnNjJHMXJUbmdtbkkxa3diNkJXdmNNc1NWNXNmMDloSF9PVWxFTEVMaVl0STlEbzc5S0xPSlFoeENsdw?oc=5)
-
----
-
-### [討論牆 | 腦轉移、三叉神經痛有哪些治療選擇？不可不知精準放射手術...關鍵是它 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kdnNrcmpnb0QzdDF6VUpJeWQxVW1kaERwaHh2Y1ZHdTlzeVdlTWpBZTVKOEdyeVpCX25VVnNwRTVXSVlsNGNHZXlmcE1veV9jX3pkWTl5c19mZUV6OGhXTVhtZ00?oc=5)
-
-2026-12-04 <span class="news-indication-tag">三叉神經痛</span>
-
-<span class="news-basis">對應：「三叉神經痛」→ 預測適應症「三叉神經痛 (trigeminal neuralgia)」（L2）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kdnNrcmpnb0QzdDF6VUpJeWQxVW1kaERwaHh2Y1ZHdTlzeVdlTWpBZTVKOEdyeVpCX25VVnNwRTVXSVlsNGNHZXlmcE1veV9jX3pkWTl5c19mZUV6OGhXTVhtZ00?oc=5)
-
----
-
-### [腦轉移、三叉神經痛有哪些治療選擇？不可不知精準放射手術...關鍵是它](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TWVprMUpEMjFheHpLa3gwNUtoY2xXdDJ1ajNCRkFrbWh6MFFXNktvY2dzRnNFNXRHOGQtZFFiQmV6X2xBdHRfNFlqUzFNZDlV?oc=5)
-
-2026-12-04 <span class="news-indication-tag">三叉神經痛</span>
-
-<span class="news-basis">對應：「三叉神經痛」→ 預測適應症「三叉神經痛 (trigeminal neuralgia)」（L2）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TWVprMUpEMjFheHpLa3gwNUtoY2xXdDJ1ajNCRkFrbWh6MFFXNktvY2dzRnNFNXRHOGQtZFFiQmV6X2xBdHRfNFlqUzFNZDlV?oc=5)
 
 ---
 

@@ -313,6 +313,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [港大研發 | 通過工程化成纖維細胞囊泡，實現腫瘤多模態靶向](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
+
+來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
+
+---
+
 ### [打新冠mRNA疫苗助攻肺癌免疫治療 研究：存活期可延長逾3個月 - LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxNcllPM1Nqcl9HWDlDb3lRT0xObzlCQUZsRWRMT1NLOVRzazZRelV4UHU2THRDeW5VUDZMV1NHMjVUZFU5TzVNTTZiMDdoYWNENkFpUXE3bkk2a1hsem1wZ01qUDNyaUpRaHZzSEhlZlNUT3VERHRYcVF5cFV0eTRnSmp0N3V1eUNVZU0ybXRhWW1vLW1YSXI3Wnd4OHpPbmxFWFFHejBwZE9mUVREZzN5QlhjMzg3WHlGbUdfSC05Q01YTndscFVVRzZ0SmJDNExqV2VNMzdNSHAtWldIazlMTVp1WWkwQ0lXazI2ZmVsUFhuRmI2QnM4NGxibjhoYjY3N2FKakdFdEJlRTRkd2NzUzY1SjV2T01udTc3YnJOaWMtUUpncHUzYzVvMEdlaWF6QWhuV3prYzZmUlphQWpjemt6dkdCZHIweDlnbm1raXhwc3UyTVJ3bkoyUVdYbDRmUkZNaQ?oc=5)
 
 2026-12-09 <span class="news-indication-tag">肺癌</span>
@@ -423,6 +433,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [Agenus在2026年ESMO亞洲大會上報告BOT+BAL在五種過去對免疫治療抗藥之癌症中的長期生存獲益與廣泛臨床活性 - Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
+
+來源: [Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
+
+---
+
 ### [Agenus在2026年ESMO亞洲大會上報告BOT+BAL在五種過去對免疫治療抗藥之癌症中的長期生存獲益與廣泛臨床活性](https://news.google.com/rss/articles/CBMiywRBVV95cUxNX1JwbGUyWDU4UFlpUnlLZUtuOUR3a1VXSlR4ZFk4aC0tVVU1RUVhR1AtRnd3RjhIbWVxVGs2Y3RxZFo0a3hMOVdVazZQbjNhY1pLZ1RsT3FJbkJVcTJiXzc3cE01YmNkZFlHa0tCazl4RGcxenBzRUM0aGFqSngyLWRpUHMxNGdldUFnanJOQlp3S2theVBxTkNKQmJSMUhYb3dFcmNOVGV5N0QzY3lFWFJDRTluandROXIwTVFhUXN3ekxncVJGUkYwZVZmYXRGbFB5SFhVV2dGamhFOC1teFdkcXBodzFxU1lwbTFlMVVzME10R0dxRDZ1alh6ckJkYXJyU09razd6YW9MUTBvZVdtS3hUMktXVEsxOEREWVFDa3RIckxsekYwRDBRc05zRER4LV95SFJ2WjNVcldNTTB6WlpvaVh3a0E3NzVrR2dxWmVhRjVmaUtZd3JYSmFYY1B3Qmx2NmhWVUxMMUZMeThNcWk3U0Z6WG5WMnBla19fSlIzZ0RZRzA0U1A5b0xTc0Vkd1RPOVlOOXVGX2FCdzQ5ajFlOHhGVU8zenJXRGtteFVtQ1EtZzNwYjNHZHgtcF9jMjdNU29tYm5zLXVPVjNkR3NyczNOeEZ1Y0R3SEcxdkhhMkxLQ1dnVVBDZVZJc09EMThCOWRrMnBZVkRKUTU5aGRGX1FxdXhIUVpadG93VXROM1BoOGU5SWliWXFaWmJhWmJRb2p6dlk3MnBiRUI2Zl9qdWhyZVpFSFBHaG1ReFRXazBsZGxjdw?oc=5)
 
 2026-12-07 <span class="news-indication-tag">癌症</span>
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「癌症」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）；「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTN4cHZQVm5HVFZqVGk2S2FxbW41bXdTaVdVNjFDdUxON2daSnFyWFRubC1JQnY5QmJSa0IyaWZoLUxqeHpHaUNsWTlxXzh6eHNjeXVXYzlCQTdKR01TNnU1WUVCVkNCdnlwTUpYZ2xSV1paMlFQZTZpTGpmVk9tUUtn?oc=5)
-
----
-
-### [全球兩成癌症藏共通弱點 跨國研究揪出腫瘤結構重組關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNZGpfb3FQSTU5VW9fYUhKLVlvU2x4VTNBSEJUbThRWnRHWm1NZmN4bHh2WlJrU2dWcl8wRWRiU3pNRzVqYV9lZ2F1cF80MXEtVUx0eWFYUjByUndvR00zTjF2SEdXNWtKWFVUME1uVFVGSFJMVFhsZG1xU2YtNml6bndDUFVaZjhYbzZOd1NjOHYwUDEtMWNPRWhveEpZU09qaTkybGZ1LWVUTlQyaUs4aHYtNnpOakpORkxwZDctYU1GanRST0NrNWdoWXBobWRkcVZZc3JxX0pPQnB0TmI1QUhEdHNSYzJLaUVadGVmdjgtaVVqWkNiMUgyVlFTdDZRcFJrRlBMZ3ZMcThEd2ZidzdjbVE5OE83YVFRbTFyOVlUZ2IwRGRQM1E0MjhOSy1CclRYeHQxay12SGhuN2x5dll0dG9PTmpiTWJXUmtQTUxKb2JLX2NvM3ZOUEVlRTZONHUxMU03cV9HbHhfVFQyT3lvdVA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNZGpfb3FQSTU5VW9fYUhKLVlvU2x4VTNBSEJUbThRWnRHWm1NZmN4bHh2WlJrU2dWcl8wRWRiU3pNRzVqYV9lZ2F1cF80MXEtVUx0eWFYUjByUndvR00zTjF2SEdXNWtKWFVUME1uVFVGSFJMVFhsZG1xU2YtNml6bndDUFVaZjhYbzZOd1NjOHYwUDEtMWNPRWhveEpZU09qaTkybGZ1LWVUTlQyaUs4aHYtNnpOakpORkxwZDctYU1GanRST0NrNWdoWXBobWRkcVZZc3JxX0pPQnB0TmI1QUhEdHNSYzJLaUVadGVmdjgtaVVqWkNiMUgyVlFTdDZRcFJrRlBMZ3ZMcThEd2ZidzdjbVE5OE83YVFRbTFyOVlUZ2IwRGRQM1E0MjhOSy1CclRYeHQxay12SGhuN2x5dll0dG9PTmpiTWJXUmtQTUxKb2JLX2NvM3ZOUEVlRTZONHUxMU03cV9HbHhfVFQyT3lvdVA?oc=5)
-
----
-
-### [英國常規篩檢揪出無症狀肺癌 早期發現率衝破七成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNRDg3eHMyeWplbDdyQWtOblVHUkJ4aGlaWHRodS1NcGJKeUJmeG1xNUlzUnM1RG0wVG80N3VnT3Z5X3RweEF2UjZtck1hdU5oaWtGR2pDcHBqX0I1U0dUWVRUUU9zYmlBN0E5MWJWeUcwdWdqVzB3eTluQ1dGckdyRzlieVIyb0N4UmJFVmRtSVR0dHlEbExyWmZNSWRrOUx3OTM4N0hRa3hmcktVbHItaHkwYnEtZnNYMVZxb1JxUmtnRFFldDVHb3NoU2o5QkRUdzdBN2k1My1iZS1NUjUyN3NlRml2aFZSU2xyYXBHN3hyeU9SMGpzeldWUUhGaFFmaHNRVlp1WENVeEw1Sm14RU9VWUY5WEJLVC0ydnRJV2hWNU54Ukt5djJrSTFER2RDYkZsVEZQS29fQ3N5YkVBLVh2VnBnM2pxdHhvc0xVWlM?oc=5)
-
-2026-12-07 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNRDg3eHMyeWplbDdyQWtOblVHUkJ4aGlaWHRodS1NcGJKeUJmeG1xNUlzUnM1RG0wVG80N3VnT3Z5X3RweEF2UjZtck1hdU5oaWtGR2pDcHBqX0I1U0dUWVRUUU9zYmlBN0E5MWJWeUcwdWdqVzB3eTluQ1dGckdyRzlieVIyb0N4UmJFVmRtSVR0dHlEbExyWmZNSWRrOUx3OTM4N0hRa3hmcktVbHItaHkwYnEtZnNYMVZxb1JxUmtnRFFldDVHb3NoU2o5QkRUdzdBN2k1My1iZS1NUjUyN3NlRml2aFZSU2xyYXBHN3hyeU9SMGpzeldWUUhGaFFmaHNRVlp1WENVeEw1Sm14RU9VWUY5WEJLVC0ydnRJV2hWNU54Ukt5djJrSTFER2RDYkZsVEZQS29fQ3N5YkVBLVh2VnBnM2pxdHhvc0xVWlM?oc=5)
 
 ---
 

@@ -235,6 +235,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [港大研發 | 通過工程化成纖維細胞囊泡，實現腫瘤多模態靶向](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
+
+來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
+
+---
+
 ### [HER2陽性乳癌術後殘存腫瘤 抗體藥物複合體成升級治療關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeGtLdEJ4WkVFbVJWU21wTDhmd21uclczX0FBUTlCWVktNVJSTWJTVGlIUGxvZXFicVdvaTBvcXhhUVRyX3pkUEJnbUFfbGdNVXB5aFlhRWhObTNDdTZJNzhnTnFOQWcyZG9ZdjBnaEN6bUJhVEtaN3VrNnFKd0xmX05Pc3pTd1ZnTHVmWS1KazlROHd2VHJfSW1NemU3aVgzZFQzczJlZGVMVlphc0Y3bm9jLVhHUmFLM1Z6WkdSYmFXN2dLMkM5dThTSTR2anpvRm91bzBxTTFaeUZnTEJCT1ZGMnE3OUpuZUxmYjV5RWdyZGx0QlM2dTViVkJCQUw1NlQ0QjVrZXp2aC1MT3RPWm9uNkNKUWszZXk3NVdxNkxjNzJnY1NOWG55ellKRmo4TmNNbU1SOWFUNlZhQnFrSFJ2dDZ2c2FnNWllOVZ3aC1rcVIwTVZqbVNQdFhtVFUtckZ0MERSRUo5R3NEZHc?oc=5)
 
 2026-12-09 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">HER2陽性乳癌</span>
@@ -352,6 +362,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
 
 來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMEY1ZzJqemV0N01jS3JxcE12cWxhZTVpVERPc0tQSUM3cTRSOEhOU0V4dXR4X3dnMXZmcEN4ZzU3NVJWVmFGSENvNFpBLVVNc0FRLU5fSGQ5YzhDR2xlX09sYzhvOU9FTUpYQURCWkhEZzlmSF9jMUc5eWhSa2Q4em41bDdvcm9f?oc=5)
+
+---
+
+### [Agenus在2026年ESMO亞洲大會上報告BOT+BAL在五種過去對免疫治療抗藥之癌症中的長期生存獲益與廣泛臨床活性 - Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
+
+來源: [Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「癌症」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
 
 來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5)
-
----
-
-### [癌症治療新策略高階熱治療打開抗癌新篇章- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmV3X3NjN1BEcFJvZXphT2FDVGt1aHJINUdoWWt0OG0tOTB4ZmNJUF92dGt2VmNjYmtpVzBKeTVIVTlVWUI1TDl1TlBMcGIwTnlOVWNvNFdRa3RhQXA2R0lCZEdiaU1HbF9OMHdhUjlZdEp6T1Vvd0RIY1RqYXdNaVVXVlJWaEY4MndnUGlWVW0?oc=5)
-
-2026-12-06 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmV3X3NjN1BEcFJvZXphT2FDVGt1aHJINUdoWWt0OG0tOTB4ZmNJUF92dGt2VmNjYmtpVzBKeTVIVTlVWUI1TDl1TlBMcGIwTnlOVWNvNFdRa3RhQXA2R0lCZEdiaU1HbF9OMHdhUjlZdEp6T1Vvd0RIY1RqYXdNaVVXVlJWaEY4MndnUGlWVW0?oc=5)
-
----
-
-### [罕見腦淋巴瘤迎首款標靶藥 小野藥品子公司新藥獲美FDA加速核准 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNUXB6NE9Nem1qaUFlWExHd2V3YlZkbzBrMGJvSDVZOVZGSjdyM3lnOG05NFY3WHZCM0FpYi14bE96SE1Tb2dKaVFqQkQ1bk9ZMGVuZFJQb0FXSnlIRFRNODBVWGpydk81MFlaMmNtMHkyTGlTQ0VIQk9GN2ljRk16WHM4ZjRzLXNyYmwxamxtN3RwZENJNUxIWTdaT0FUOUYzUmVRZ3N5OWlfdzZkVDd6UHZTa1laQjlpcDRoanExN3Rxai0yWE9Ud0FuOGcyRDd2emdTcjhvVG02RXE2c3dsVzlMVWthejZZa0w0dllORnZQdV9fNkV2Q3lESkdzSzBDcWZMUjNDaG9pZXd3N2NiaVE4Wi1Zbkw5QnJkNmd3Z1V2Y2RPUVdsMWpxRkdSSEkwQ180S3dRWVdhMWhGeGhqQXdDRHc1RlliV2l4OUppbXVPZmdsbVVjdzVsM1BRX0tQLWVSYjJkN0xxZ0hJRFdTSy1NeXRTeWswaHBDQTQwVVgzR0o0?oc=5)
-
-2026-12-05 <span class="news-indication-tag">淋巴瘤</span>
-
-<span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNUXB6NE9Nem1qaUFlWExHd2V3YlZkbzBrMGJvSDVZOVZGSjdyM3lnOG05NFY3WHZCM0FpYi14bE96SE1Tb2dKaVFqQkQ1bk9ZMGVuZFJQb0FXSnlIRFRNODBVWGpydk81MFlaMmNtMHkyTGlTQ0VIQk9GN2ljRk16WHM4ZjRzLXNyYmwxamxtN3RwZENJNUxIWTdaT0FUOUYzUmVRZ3N5OWlfdzZkVDd6UHZTa1laQjlpcDRoanExN3Rxai0yWE9Ud0FuOGcyRDd2emdTcjhvVG02RXE2c3dsVzlMVWthejZZa0w0dllORnZQdV9fNkV2Q3lESkdzSzBDcWZMUjNDaG9pZXd3N2NiaVE4Wi1Zbkw5QnJkNmd3Z1V2Y2RPUVdsMWpxRkdSSEkwQ180S3dRWVdhMWhGeGhqQXdDRHc1RlliV2l4OUppbXVPZmdsbVVjdzVsM1BRX0tQLWVSYjJkN0xxZ0hJRFdTSy1NeXRTeWswaHBDQTQwVVgzR0o0?oc=5)
 
 ---
 

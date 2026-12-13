@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Mitoxantrone 有什麼相關新聞？">
-<strong>Mitoxantrone</strong> 目前有 <strong>43 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Mitoxantrone</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -32,14 +32,14 @@ last_modified_at: 2026-12-13
 <li>原發性肺淋巴瘤 (primary pulmonary lymphoma)</li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 <li>肺母細胞瘤 (pulmonary blastoma)</li>
-<li>head and neck cancer</li>
+<li class="indication-matched">head and neck cancer<span class="indication-tag">📰 頭頸癌</span></li>
 <li>bladder exstrophy-epispadias-cloacal exstrophy complex</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（43 則）
+## 相關新聞（44 則）
 
 ### [肺癌基因檢測不用等3周！新技術最快4天出報告](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOTFJJMnBKUV9ESG5OUTlvSjUxYzNObDlOZEZHV0JzRERJN2dHa0xDSWRQTmlUdEZQZTVLM2o0eXVrWXU3bnY1d1l2S2ktaHlIRGQ3Q1pZTExFYnNiNUlqTGRMRnpWZGNyZzNzTVlnUnJmc1UwbnlzbUU4cE5aOWZFamQ0SEYxejZUMnRleHB0cjhJSjB5R0UzazZBNUVRYlFVT1JRRnAxOW45elZJOWFTUTdId2pzdUh6X1hRN05YSGlMMllneEtZSEQyR0N2ZGgxTmFZTXU5d1J5X1hleFNhdmc5X21BUEVGRFN2aWxoN3lYeWlVV1NGTDBJT0Z2dWlTNmtoaE1xTlNwY3lPdmFjdU1sYmYtdkdjVHlTRERUaUFFT19meDBuQ1pFUVljMGFLdFh3d1JaSEN6bjg?oc=5)
 
@@ -278,6 +278,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「白血病」→ 原適應症</span>
 
 來源: [AAstocks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2kyY0FqOHNTaHFZWGwxRF9wX0pxY0R6TWFvNkRhNEp6MHJxNnpSdC1nSlZqbThKaW9EMk1OYUtHLThabDBKM0kxYm5ndURRNDhqdExnWDZCbG9ZRzZJTzNFUExtUngwWUZPRk5XZEpyOWtRbFRtczVhc1IxakF3ZmYxak52SlotdVVIUFdnWWdYb2Z3RXByVllzSjd5X0tnZjlhQ21nTVA?oc=5)
+
+---
+
+### [頭頸癌治療新曙光「光免疫療法」，結合標靶藥物與照光醫材精準破壞癌細胞，第三期收案進度已破五成](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HZTdwZXV5SWtPQmZGZV9HQ0xVMVJ5bERMMS1NVHMtUnlnUV95RlJnTjRNWEVZbll1VEY1SG43dHlIbmlRNTgyMnliOUdDdTZuNFE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">頭頸癌</span>
+
+<span class="news-basis">對應：「頭頸癌」→ 預測適應症「head and neck cancer」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HZTdwZXV5SWtPQmZGZV9HQ0xVMVJ5bERMMS1NVHMtUnlnUV95RlJnTjRNWEVZbll1VEY1SG43dHlIbmlRNTgyMnliOUdDdTZuNFE?oc=5)
 
 ---
 

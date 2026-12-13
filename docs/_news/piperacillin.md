@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Piperacillin 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/piperacillin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Piperacillin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Piperacillin 有什麼相關新聞？">
-<strong>Piperacillin</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Piperacillin</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/piperacillin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（8 則）
 
 ### [血清素代謝異常與反應性關節炎關聯性研究取得新進展](https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5)
 
@@ -49,6 +49,26 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5)
+
+---
+
+### [運動能防糖尿病腎病變與神經損傷 國際期刊統合分析255萬人數據 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxQTW9BQnNhUjI5QmtsR0c4UXExbld6S2k0cWVIYlFuRFNVV2hfYndqT1BjSFhGYk5qRlVTSHIzak9ELUtGMFJqZkw3d3V4TzhvTjRBV2NGSm1yRE9zb3JBU1lESl9kZXVMT21wX1M1Y2Y0LTZNQ3MtZVZqMFJlT2wzS05ITjlsNTB0eVJWZnBtSWtNVDZSaUxPbXJoZl9ERWVBRXltSG1NRG9HT1N0Z2l6THo2MFlyM3Qxb0htQ1VKaTY5S0hDQTF5SWExMU9VeXNORm1KN3l1U2FOMy1IVnVlQ2JMc3BaNFpkTUpiX29Yd1dUbjA0SXFHRFotTkJDZTh1RUFEREJ1d0NkZ0dUNnR2ak1HZ21OdlVmbmhXMGRlSHViUXFndVlaNTBCV1cwS1BpQlN0RHRSSl9DLV9tT3A5T2pMRVFDOGlQSkZfYlN2OVNpWDBtNVpSNFlZQzVrRFJmOTRXY3FkR1FBR1J4M3o0c1E2Y3A1azU3NVFlczlUakpwdGUw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">糖尿病腎病變</span>
+
+<span class="news-basis">對應：「糖尿病腎病變」→ 預測適應症「糖尿病腎病變 (diabetic nephropathy)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxQTW9BQnNhUjI5QmtsR0c4UXExbld6S2k0cWVIYlFuRFNVV2hfYndqT1BjSFhGYk5qRlVTSHIzak9ELUtGMFJqZkw3d3V4TzhvTjRBV2NGSm1yRE9zb3JBU1lESl9kZXVMT21wX1M1Y2Y0LTZNQ3MtZVZqMFJlT2wzS05ITjlsNTB0eVJWZnBtSWtNVDZSaUxPbXJoZl9ERWVBRXltSG1NRG9HT1N0Z2l6THo2MFlyM3Qxb0htQ1VKaTY5S0hDQTF5SWExMU9VeXNORm1KN3l1U2FOMy1IVnVlQ2JMc3BaNFpkTUpiX29Yd1dUbjA0SXFHRFotTkJDZTh1RUFEREJ1d0NkZ0dUNnR2ak1HZ21OdlVmbmhXMGRlSHViUXFndVlaNTBCV1cwS1BpQlN0RHRSSl9DLV9tT3A5T2pMRVFDOGlQSkZfYlN2OVNpWDBtNVpSNFlZQzVrRFJmOTRXY3FkR1FBR1J4M3o0c1E2Y3A1azU3NVFlczlUakpwdGUw?oc=5)
+
+---
+
+### [台灣研究團隊揭示糖尿病腎病變之臨床成果](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IU3VTdFg2X3l0SkVxMHVUQ1oxaGw3UzQ4dGlHVFRGbGZqcTFaS3RWS08xTDBlR1RIaTNtRlBVSnE3Y2pUcUkxXy1NSklORVJGQWNrUEtQWnlibmFMMU1IYQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">糖尿病腎病變</span>
+
+<span class="news-basis">對應：「糖尿病腎病變」→ 預測適應症「糖尿病腎病變 (diabetic nephropathy)」（L5）</span>
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IU3VTdFg2X3l0SkVxMHVUQ1oxaGw3UzQ4dGlHVFRGbGZqcTFaS3RWS08xTDBlR1RIaTNtRlBVSnE3Y2pUcUkxXy1NSklORVJGQWNrUEtQWnlibmFMMU1IYQ?oc=5)
 
 ---
 

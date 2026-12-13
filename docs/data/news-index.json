@@ -1,7 +1,1369 @@
 {
-  "generated": "2026-12-13T04:48:19.295651+00:00",
-  "count": 513,
+  "generated": "2026-12-13T22:02:31.609458+00:00",
+  "count": 535,
   "news": [
+    {
+      "id": "2081abfa07b5",
+      "title": "綠葉製藥(02186)：美國FDA批准ERZOFRI®補充新藥申請新增六週一次維持給藥方案用於精神分裂症和分裂情感性障礙成人患者作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
+      "published": "2026-12-13T11:35:50+00:00",
+      "sources": [
+        {
+          "name": "Investing.com 香港 - 股市報價& 財經新聞",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWTM3TU9zMXkxa3hsZDlZT2tLdzFuLXZkV3pjMjlKNUVockFnRXJ6UkJYTllOVTF2MXpvbFFxdFFWOXF4OEZ2enh6VEZrLXdDYW52R0hkX2RFMDRxRjBFRW1fUFF0NFp0QmZVMEFVc2g?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "精神分裂症",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f06317591d5d",
+      "title": "綠葉製藥(02186)：美FDA批准精神病藥ERZOFRI補充新藥申請財經新聞Financial News",
+      "published": "2026-12-13T10:42:00+00:00",
+      "sources": [
+        {
+          "name": "AAstocks",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa01mYmtBSWpyUGtUZEtQWXU4SmdMcl9TSnhCR1pCTFE0Z0NxY1lxaTd5WjJyc2wxQnJvQnJ2bTBuUGRzNnFmWFNpYXdXTGM4MG9qSDQyLTdmMGtUVzlEVDFQeS1SSmlQU3hMTm9McklKNGRwbFUxcU03RzhiZ0d4NkhYUkJneEhC?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psychotic disorder",
+          "keyword": "精神病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4319945ce0c4",
+      "title": "影音／紐約女童罹患脫髮症 巧遇同病舞者「摘帽相認」 共舞影片按讚破千萬",
+      "published": "2026-12-13T09:25:00+00:00",
+      "sources": [
+        {
+          "name": "TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HbHNNMDVNcjh5aWUySE9jdENyOEptZF96Y3JMV0t5ZmhnYmFkRXU2TkIzRElUY3lDYVNxU2c4a0k3OE9mcENBc1VYNnM2Qnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "脫髮",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9af32e022731",
+      "title": "哪國男生最容易禿頭？不是日本美國！冠軍「每2人就有近1人中招」，亞洲1 國家頭髮最多",
+      "published": "2026-12-13T02:00:00+00:00",
+      "sources": [
+        {
+          "name": "風傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xU0VqZXNpSHZOR0JTbmtXdVFoNW5IZk5yYTA0SEl6cUs2dS03cGkyYTRwYlZCb3A4WHMtcXdpVHlabUdua2lTb004MER1RW5C?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "禿頭",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "658848124184",
+      "title": "常吃7類食物降低大腸癌風險！鮮奶、優格、青菜都入列",
+      "published": "2026-12-12T06:54:54+00:00",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUFJCWlNTMVBRbTJObjNoRnJ0b1p2Nm5nbWdvakxLU1FDN1hNaVFSdEhkeE9VSzJ3SHNOeWEwOU9Dc1d6UU9zOGZaVGxEbnEtWXdMT2xqTWRrYjJ0MXRnb1NxUzNPWEMwSHAxSDhYQVNhT3FTUmNWVmRnb09ISXQ2cXI3R3pKMm1hdjNTWnVIcWliMUFTZzlUbHNDTFEwbndNbmh3aFF0emtKaTI5ekJPVEdnQlJndFJFRWc4V2owUExjVExvV2ozWnMtNEx0bjNfNGxEdzB6TEtyOU04UUsxY3FxcWxZRmxCLXFRbG5JRHZ6WS10LWdNMUg5SS1meUVMOFY0ejVmcnlEOVZPYWZkQkhzcVhYQ0ZvUVppcnJfNVZGbWV6QkE1NndjdWRURUVUeXUzQWZGSzJGaS15MXVPVnBQZXlzdks1UXlybUQwQ0FvVk1h?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸癌",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a961d600f18",
+      "title": "煲劇迷之反思系列-《精神病房也會迎來清晨》 - U Lifestyle",
+      "published": "2026-12-12T06:32:36+00:00",
+      "sources": [
+        {
+          "name": "U Lifestyle",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbks0czNxZnZUNEdFMjUxRzRlbzhNQWhlU2FCVFhDa2JJZUxCQ1JMS0w0V3NCVGQzVGlXTnRXVi1XUUJILWZFRVc1NE5Bb2wyaGoxUkJ5RnhCWWpZT2ZEQmdRX1A1SjdUeUlXTjBfdU9neU1IcHhkMVEyNURxdWg5Qk1RWFlhdDlHcXRKbDk1Y1UybzJQeVZOaVNMWnR6NVpYV2xCcUpUU0tzYjlJTEhFUUwwMHNSYXkxajJvMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psychotic disorder",
+          "keyword": "精神病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "05dcf1ba183b",
+      "title": "瑞典成立健康實驗室 結合AI馬匹研究跨足兒童糖尿病 - LIFE 生活網",
+      "published": "2026-12-12T02:14:51+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEw1X0VyQnJpZVg3c0RvQkpFc2ZOenZybEFkakx3X2l6T2g4VFBvSTNDd04xNm9ncFlfMHI0MWdBdmNJWEFMUy1wTkk2c1lCN1ozVmxVM1NwWkVkT3hlMll0TnRKMERpUmlGWllaOVY1SXU5R21jS2wyeEotNmJMcmZSbXNHZkRpTXMwOHozU3Z2b1hrSlNlQVlzdDZCYXpTYzhYUTNxY0JaQUNZTkpabjB6VTJtOXJuR2Q2SDRDU3hya0wxb19WM0drSVVTU3psQ281QVZrYU80NGZQNEJuQ1lvM3JoNlhNUGY0T2RnWERJS2IyYmh1VEZFRHgyTlNiQ09PVlNxdVZjV1ExcThWWk11WERPNzl6bE9DUXp4eERDcnhpM0xwT2dQYS1XYU5Wb0poSnFmRmcwNjRNamx4MHZfMXFuekdoRER3R20tZ3ZtV3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fc8687b94bc0",
+      "title": "討論牆 | 自慰會讓人禿頭、長痘痘嗎？ 科學家澄清：缺乏科學實證！「反覆摩擦」才是落髮關鍵 - LINE TODAY",
+      "published": "2026-12-11T19:58:50+00:00",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VUHI5NmltQ19LcFV1R3RQaEVwM2poeFM1ZW1YOHY3R1g4VGdId2NyRkh6TjV6QTBzVDFUZ0plZGpqN2xPR3dCZWFRVzdaSEVNUEduT0FxUS04UlZza0tLa2owZ0Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "禿頭",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc2075202db8",
+      "title": "禿頭有救了？中國研發「生髮電梳」 禿鼠28天變毛茸茸",
+      "published": "2026-12-11T12:30:00+00:00",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iRkR5T3h4TlU3cEM3NFNtRG5Pd29yemlDN0NIc0xZQ0o2bHFhM1M4bC1hcHlsTnRSbWN4eVQ5LVVvZk5VQjktVGRVTUw3OE1oWVVETWZUZG9HUHdjTWJIYWxn0gFnQVVfeXFMT09Jd21VNUo5M1hPdDQyYnhFemVJX3dEbVprNFU0NjdJcHh6bTRIbVR1cXl4OFhKNkQ5Y2IxOE1RS2pvM1VjNDZWQkwySlowQ2xEb0V6T0tjUmFkanltN2xOS2xWa3kxMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "禿頭",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "831108d90998",
+      "title": "深圳男遭精神病患持刀追砍 發千份傳單尋目擊證人",
+      "published": "2026-12-11T09:18:58+00:00",
+      "sources": [
+        {
+          "name": "香港經濟日報HKET",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMREhsY0FaRzNJNkhaN0h2ZGVLaVZFRHpRSC1scXFsRVZRbGtxVFVmcHA2d3RqM21UcWJ1NGxqR2pmYmpQUlEzYzZwQkVmejBp?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psychotic disorder",
+          "keyword": "精神病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "25537e39d5b6",
+      "title": "肌肉量成抗病盾牌 研究：多11公斤中風與糖尿病風險降兩成 - LIFE 生活網",
+      "published": "2026-12-11T05:04:30+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQTF8wa3ZHNVo2dzBFMnptVlVURmgtbGtCX2RkbGh3RE00SGpuZU0ySnQwR292N2liRW1oWW84elRVeUtwLTVDREhPcW9lZ3RLU283a1gzYkFieVJZOFdZQl8wMUhyM3E5UklFbGlxc1R2bEIxTFVVVmM4WmhVSmxxZWZiVGR6MHFhSWRJSm9xaEI1S0F2MTF6T1dObk9CemlNeVVSS2tWOHl2eHhicm9kNlNlZGZBUUwxdGI3bmNmbnRxcnoxZmJ3bXJwOTMtd0hVOEo1Mzd5S0ozY21QaXdvTnpqUnBJWlVORXJZd3JBa0U2QUFZN2FxRlgyZC1jMzNlWnBQZ2pOREFzXy1GTmdtcjM5ZExwSE5ndTR1VzA1MjRjUm41c3RWYVhNTHJzcW5kWF9CNDdlajlLaUdOOGlfZkp3WGdzRmF4WTZtOVhndFVybEJfX1ByRTdBQ1FCVDVYQ3VSd1NuWlpHYk5B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf8fc7f9307b",
+      "title": "深圳男遭精神病漢追斬恐殘廢 憂兇徒獲輕判 派逾千傳單尋證人",
+      "published": "2026-12-11T02:30:05+00:00",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxPM3A2c2JuZXgxX0FTaWdOU0lvdk9vRUgwcDZoUzg2eTRnbmFtdmlsMGxqZDRtaE1JQ3A0dklEMXVvd1JOSDNZM2Ywd1hqdnBDUlZFb0h6dEdacnZrQ1VfVHpzS29KM284ckxVeTBwM0s5WnJyU0loWkQ5NklwWF9ZcTd4Z1pjQ19QbEZEZTZoQndsSEFwdWFzU3dFelBHQ3VDWHVTOG56TnFqam9GU0pHLW9mdXZhWjJpdDFhRFJFTENiUnBEd0g3UVFQUzBhMFh5SnVvWGNGLXR2ejQwc1pwX0ZOLUtsVHNYNFJxN0prY25UU3B2ZFhyWDE1QzZlMHhjSHNBem1HVXFCazh0ZHRPbFlGa19xeEVrekNjVGVjZzFDY09CSXRSVWhTcTY3M1pJdHlZSjM1SVkzcTBSWnFMQUpFOTk4c040S3RoWWFXUkpmYnRsX0tIQktqaFVaY254dUpmWklDc0tsWGpDdGhnVjBxdF92WE1lX1pTODFCcW14SVFrUGtpZFJUTzhtQllTRlZtdnN6ZW9mcnhfVTdyM0FDUVFrUUsyc1dWa2R5cFpaQlVWSTNLaTZQeXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psychotic disorder",
+          "keyword": "精神病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a51febf8190c",
+      "title": "第二型糖尿病運動指引時隔14年大翻修 專家示警光走路不夠 - LIFE 生活網",
+      "published": "2026-12-11T01:16:20+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQSzctQzVSdHNIY0w5b09sZEZIQTlhUFU2aXo0OHNFOTZrdElldFZaRktOaUswclpaWWpaU1VoanNXTUdCZmhhMi1SazY4dzBqd3ZqVTJ1dE41WW5Yd1ZNdHgwTm14WFdzcVNXcFZpMllnTHlQSGtES3JRT09QVE9VNTZuUTVuRndwVndIaWRFeG9xRVNyS1ZOOFNwR0RoVDc2NFRtX183QWRSVURmYVgyakkxRjB1cG92eDdTX29SSWN4STVDZ1FpY2tieHRrTzlmY1pJY25kTlgybFlId0F1LUlETHFHMHREZ29MbTVNMU1wMHVYeUVSeFlQUEt5NFVFLXBTTlMxbTFDTXhzTVpUZ3VQZkxqaU4zejVua1FEcWZodGRCNU1YZmY5YnhBaXk3dVlaRTg5elJvUlVrZklzZFU4cEhrY2NYVm41YnFsQmFnbFFnQmJ5RDNzUFRrakV0SGczZ2FiSWFkaHBDaTg1ZHJKMDVwcHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "type 2 diabetes mellitus",
+          "keyword": "第二型糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f3a18f958e48",
+      "title": "青山醫院推VR社交認知訓練 助精神病患者「讀心」",
+      "published": "2026-12-10T23:59:33+00:00",
+      "sources": [
+        {
+          "name": "東方新地",
+          "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNWUh5MkN5UGJ1LVh1Y3ZwNDhFUXltelN4X2t6SUEtWl9taXM1RmItc3NIczc3bUJROWJnRXJsYk5zZmRHc0lfMUNiQUJIWkNTbE44X1Eza19CNnFsODRwSXZ1UFpqU3hnUXpTb25wRG84NkpSVUNseFg4U2o0TGlWZmlERXItWGFfRVFiVGJObjEtUGxGeThvNGMzSzZodF9FeGhZRkZXeWZIanN3b0tFYTg5NmxGS0w5VWFLN3M5enNZTVRBMklEeG9Fc0J1Si1NXzg1dWVlNGZuNVZYcE5QcDJmanNKZnlnYzZ6bEJEMV83WkhRRklHZV9FRW9YejBsak5OdE9LQnc0NUJIbVVxdEZTOXdqdnJONlFTNFU4WmE2YURaaGQzS2ZjZ0VHMlJFNHJHQ0pQNk1lV1hRMWwyQ1c0NFJXZWozYl81YVNLZ1h6RDRaX0lDbjVYWHhtZkhSSENBYkVNOUVxSHdJbm9wNkhXTUtrMnZ6OGJyNDROcHYwMVJkbmpua21fNzR5Q0dtYUsyU2FYWU1UcFZYM2RTNVpNaXZoUmV4VzRMTnB5YTdYQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psychotic disorder",
+          "keyword": "精神病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "64e1a6f62a08",
+      "title": "無症狀不代表沒罹病 專家解析第一型與第二型糖尿病關鍵差異 - LIFE 生活網",
+      "published": "2026-12-10T07:35:21+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxPTFhsSzdSY09ueUpXTUhuazFSU3p1WkppdmRrS3U3S3kyYzBDVmN4OElHUk01RWZRU0VUU2FLMklXazNYRDM3aUpSdE41NVlDR29DOExrcjI4Qm5aOHhRQVJzSFlUVk1wcGVfSW1rWjZLRVNUSmc5TkhlZjFMeVBTa2E1Zzl5NE0yMFZwUHJ2cG5GU3ZOVThXOTlDLUZXTHQtc0pRUjQ4eXVSQUVROGotVU9nazJLVTNYbmU4ZFUzbXdUekI2N3VDaGRNR3A3MVl2U1R5OV9Jd2F6WEEyMDYzV2VNU0hOeDRxNktCWVZQV09udGVJa3lXbWdjeFd3VjNFTmc1QXM1OE1mY0xjbUR6UDdwTU1ocENlcVo5RjUwdnQ4di1yeE9MLVc2NmNwUmNjRS1LY1BQTHlISklQM2tuQlA4RUt5SFhXVVhPWTJHZXZ6a1VJMmR2c2NLY3JWWlJiaDFEWlpqVlVzamJIOVB3OFBRQVdXeGx5N0NGWlk3bEVvTEc0NktNRXlVUEg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "type 2 diabetes mellitus",
+          "keyword": "第二型糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ccf672452b25",
+      "title": "自慰會讓人禿頭、長痘痘嗎？ 科學家澄清：缺乏科學實證！「反覆摩擦」才是落髮關鍵",
+      "published": "2026-12-09T11:11:40+00:00",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95LWlLMnBDbHhGTDhDV2lIX08zZWpuZGxQLWxKR1RXSTF2UjFwdzBYMU0wTXdIUG9JUHhBenhpamZTUGpqTWtRMmY3ZG1iQXBxQnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "禿頭",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40088d3382f6",
+      "title": "港大研發 | 通過工程化成纖維細胞囊泡，實現腫瘤多模態靶向",
+      "published": "2026-12-09T09:01:00+00:00",
+      "sources": [
+        {
+          "name": "京港學術交流中心",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "腫瘤",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "crizotinib",
+              "name": "Crizotinib",
+              "url": "/drugs/crizotinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d64a03ebf918",
+      "title": "逾六成糖尿病患因配戴器材遭異樣眼光 外媒示警社會污名重創控糖成效 - LIFE 生活網",
+      "published": "2026-12-09T06:09:42+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxQYnNjTFVBZU9KcjZMdTNKN3MyME9KME9QVXpSZldoLTdDYmRIanAyQmVQTFJRWWhjWlZpZThSVTFoNlBtLWg0SGM5Z3Uxa2YtZkdxN19tMmhGdXZxeFVxZ1JzcEdqZmdCZXpXczBMNm91WG9ZcU9fOUcxMURMbGNmRS04bkZZTXplenZqTm5BMkFZTU5RSDNWSDFmcHlEWWRkb2VTS09pLU1falJzZ1AyMEwzUjJfX2FzdG9qVjV1cDE2OWUwQjEwRkFhYUNyRTZSUnYwLXpRR0luTy1CTHNCMlNnYjI0c3FHMHlnamx2Qnh4eW1RN3hKelNGRUhVSXRkZWRrR2g4TkVxUnZZakNBeHVmUlgyTURwTDlaWU96amZSQk9rYTJmaWszN003ajEyQ3E2TGpxaHJ1X051SjUzaHpYaEsxdjh1dTZkMlctUEx2TEJqelhaSGRBSHVmTUhPU1c4RDYzSVRIRXpnSUttMGFmV0MxVnJTak96bFpLcjRjdms4RW9lc2RiVkNuVkppXzBCZkx2NGJibGVDbldQc0d2ckE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a20d90649339",
+      "title": "運動能防糖尿病腎病變與神經損傷 國際期刊統合分析255萬人數據 - LIFE 生活網",
+      "published": "2026-12-09T04:47:40+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxQTW9BQnNhUjI5QmtsR0c4UXExbld6S2k0cWVIYlFuRFNVV2hfYndqT1BjSFhGYk5qRlVTSHIzak9ELUtGMFJqZkw3d3V4TzhvTjRBV2NGSm1yRE9zb3JBU1lESl9kZXVMT21wX1M1Y2Y0LTZNQ3MtZVZqMFJlT2wzS05ITjlsNTB0eVJWZnBtSWtNVDZSaUxPbXJoZl9ERWVBRXltSG1NRG9HT1N0Z2l6THo2MFlyM3Qxb0htQ1VKaTY5S0hDQTF5SWExMU9VeXNORm1KN3l1U2FOMy1IVnVlQ2JMc3BaNFpkTUpiX29Yd1dUbjA0SXFHRFotTkJDZTh1RUFEREJ1d0NkZ0dUNnR2ak1HZ21OdlVmbmhXMGRlSHViUXFndVlaNTBCV1cwS1BpQlN0RHRSSl9DLV9tT3A5T2pMRVFDOGlQSkZfYlN2OVNpWDBtNVpSNFlZQzVrRFJmOTRXY3FkR1FBR1J4M3o0c1E2Y3A1azU3NVFlczlUakpwdGUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "糖尿病腎病變",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd57c3ca9398",
+      "title": "台灣研究團隊揭示糖尿病腎病變之臨床成果",
+      "published": "2026-12-09T04:46:27+00:00",
+      "sources": [
+        {
+          "name": "民視新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IU3VTdFg2X3l0SkVxMHVUQ1oxaGw3UzQ4dGlHVFRGbGZqcTFaS3RWS08xTDBlR1RIaTNtRlBVSnE3Y2pUcUkxXy1NSklORVJGQWNrUEtQWnlibmFMMU1IYQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "糖尿病腎病變",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "302f9ecc130e",
+      "title": "禿頭山步道關閉5個月 闖入最高罰5000元",
+      "published": "2026-12-08T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nY3BhUnlOOVRKWUk2QnNEc2sySkRLVFd0VGxpSkJvaklhbWZNRFJOMHFnWXU5NklfcDlsYWVxcFFjN05mSHc2aEtlbFVXMWpuTHV6MWZkZGhURFBFQ3BaR0hR0gFnQVVfeXFMTkVtZFdWOW9yTmVXSTdaYUJMN2Z1M3BxTHZzUGZ1enJISkFGZDFUdnpnZkNPNGx2c0VTZDI2QUNBQl82c2I0d25UNWRxUTIyTDFIRk5pYV93cWJrWFFGMXg3ZEVFR3BlMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "禿頭",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b6811ba6f32",
+      "title": "額頭皺紋多不只是老化？頭臉3種外貌暗藏心血管疾病死亡風險",
+      "published": "2026-12-08T00:07:26+00:00",
+      "sources": [
+        {
+          "name": "元氣網",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GNkpPcndSbm1yb2lOZGpyUV9vdkg2VGV3clBFUUhXbEh5eERlMi0yRGs4WEJZZHpSUHlTQlVWcTNTcnBINi1kaTlBMFJmSWwzOHZDVk41VlMwc2dKOEVxX1JTbU1STkJ3dGcxd0V4V2hUd9IBYkFVX3lxTE5OazROZ3E3dGdLUUlQdllXY1ZOZFRSdGN0bnVOUWlHLU9tdlhxRmlGVFBqNWZFZkRjN3FNUXNUWHhxSURXQk9zZFZlb280MkNQRWduQTVkekY5NWlHd21SbkpR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "血管疾病",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "66eb20937061",
+      "title": "Agenus在2026年ESMO亞洲大會上報告BOT+BAL在五種過去對免疫治療抗藥之癌症中的長期生存獲益與廣泛臨床活性 - Business Wire",
+      "published": "2026-12-07T20:47:00+00:00",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "crizotinib",
+              "name": "Crizotinib",
+              "url": "/drugs/crizotinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cef00c7cca71",
+      "title": "大腸癌｜12歲男童驚患晚期大腸癌揭三餐飲食肇禍 家屬極後悔：以為腸胃炎",
+      "published": "2026-12-07T12:48:00+00:00",
+      "sources": [
+        {
+          "name": "香港經濟日報HKET",
+          "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxPdXVwamthTXVMMUIxMkt6NUZhd0ZfVFFZQnBQT3A3U2VIMWYtLUpXRlJNN3MzMWhlOEhlQUFVeHNRekM0emE1SENRc0xpWFJQNC1USl9pUU5meTdJZzJ1MFQ4Ui12Z3p6RXNRUkpGcWRMV3hRLV9OemtmU3NNdlZwdlpGbnY2MmJ1Z1YtT25EZ1V1dUJ4U2dWS3h5SWJnem5YS3FxQmlMN1Q3b2ZkYS1rWFZHWnczZ0dUYkVDZ3NaWkI2MENfZ2l3OHI4SGdhcnhsNTlad0xBNEZhdUZUWlUtTXdTZ09YUkw4d1ZneFVCTmdvbG9oVWdSbUtYR2R2bDltNzFFMkNRX3dPT3JsN2VHbldla2gtay12RTctM2pfSFRLbTFSRXFyNVdQd0VDZ3RLZFJXTnlCUUJEMUFJUWhad2NGNzdYSkYyRm1jM2E0QUtqMEE2ZWJpXzlmbnpGdVM2X3VWVGg3ektjOFRxMjVCMklwaElFVHg2eUVtdGt5dTRMNWdKbThHUWc5eTQwQU1tZl9Lc054U0pmaE9pdnd5bzhNN0VkSmd6Tm41N2lGZGMzeXRGTmZfSWJmQi1nNUR4U1RGeGQwNFNPWjByTkt2UldXc0pWM1BGenpnb3pFa3Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸癌",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d462c3b5cb6b",
+      "title": "頭頸癌治療新曙光「光免疫療法」，結合標靶藥物與照光醫材精準破壞癌細胞，第三期收案進度已破五成",
+      "published": "2026-12-07T10:33:05+00:00",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HZTdwZXV5SWtPQmZGZV9HQ0xVMVJ5bERMMS1NVHMtUnlnUV95RlJnTjRNWEVZbll1VEY1SG43dHlIbmlRNTgyMnliOUdDdTZuNFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "head and neck cancer",
+          "keyword": "頭頸癌",
+          "related_drugs": [
+            {
+              "slug": "mitoxantrone",
+              "name": "Mitoxantrone",
+              "url": "/drugs/mitoxantrone/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "c1f28a2c77f0",
       "title": "打邊爐打出病？小心「幽門螺旋菌」從口入！醫生拆解胃癌隱形殺手 附4大護胃關鍵",
@@ -984,101 +2346,6 @@
           "name": "influenza",
           "keyword": "流感",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "cc2075202db8",
-      "title": "禿頭有救了？中國研發「生髮電梳」 禿鼠28天變毛茸茸",
-      "published": "2026-12-11T12:30:00+00:00",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iRkR5T3h4TlU3cEM3NFNtRG5Pd29yemlDN0NIc0xZQ0o2bHFhM1M4bC1hcHlsTnRSbWN4eVQ5LVVvZk5VQjktVGRVTUw3OE1oWVVETWZUZG9HUHdjTWJIYWxn0gFnQVVfeXFMT09Jd21VNUo5M1hPdDQyYnhFemVJX3dEbVprNFU0NjdJcHh6bTRIbVR1cXl4OFhKNkQ5Y2IxOE1RS2pvM1VjNDZWQkwySlowQ2xEb0V6T0tjUmFkanltN2xOS2xWa3kxMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "禿頭",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "nitroprusside",
-              "name": "Nitroprusside",
-              "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "sennosides",
-              "name": "Sennosides",
-              "url": "/drugs/sennosides/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
         }
       ]
     },
@@ -6974,46 +8241,6 @@
       ]
     },
     {
-      "id": "cef00c7cca71",
-      "title": "大腸癌｜12歲男童驚患晚期大腸癌揭三餐飲食肇禍 家屬極後悔：以為腸胃炎",
-      "published": "2026-12-07T12:48:00+00:00",
-      "sources": [
-        {
-          "name": "香港經濟日報HKET",
-          "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxPdXVwamthTXVMMUIxMkt6NUZhd0ZfVFFZQnBQT3A3U2VIMWYtLUpXRlJNN3MzMWhlOEhlQUFVeHNRekM0emE1SENRc0xpWFJQNC1USl9pUU5meTdJZzJ1MFQ4Ui12Z3p6RXNRUkpGcWRMV3hRLV9OemtmU3NNdlZwdlpGbnY2MmJ1Z1YtT25EZ1V1dUJ4U2dWS3h5SWJnem5YS3FxQmlMN1Q3b2ZkYS1rWFZHWnczZ0dUYkVDZ3NaWkI2MENfZ2l3OHI4SGdhcnhsNTlad0xBNEZhdUZUWlUtTXdTZ09YUkw4d1ZneFVCTmdvbG9oVWdSbUtYR2R2bDltNzFFMkNRX3dPT3JsN2VHbldla2gtay12RTctM2pfSFRLbTFSRXFyNVdQd0VDZ3RLZFJXTnlCUUJEMUFJUWhad2NGNzdYSkYyRm1jM2E0QUtqMEE2ZWJpXzlmbnpGdVM2X3VWVGg3ektjOFRxMjVCMklwaElFVHg2eUVtdGt5dTRMNWdKbThHUWc5eTQwQU1tZl9Lc054U0pmaE9pdnd5bzhNN0VkSmd6Tm41N2lGZGMzeXRGTmZfSWJmQi1nNUR4U1RGeGQwNFNPWjByTkt2UldXc0pWM1BGenpnb3pFa3Q?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "大腸癌",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            },
-            {
-              "slug": "hydroxyurea",
-              "name": "Hydroxyurea",
-              "url": "/drugs/hydroxyurea/"
-            },
-            {
-              "slug": "melphalan",
-              "name": "Melphalan",
-              "url": "/drugs/melphalan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c479ea83a396",
       "title": "腎癌早期近9成沒症狀！AI判讀免顯影劑CT 13例確診全辨識",
       "published": "2026-12-07T09:14:00+00:00",
@@ -9459,36 +10686,6 @@
           "name": "diabetes mellitus",
           "keyword": "糖尿病",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "9b6811ba6f32",
-      "title": "額頭皺紋多不只是老化？頭臉3種外貌暗藏心血管疾病死亡風險",
-      "published": "2026-12-08T00:07:26+00:00",
-      "sources": [
-        {
-          "name": "元氣網",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GNkpPcndSbm1yb2lOZGpyUV9vdkg2VGV3clBFUUhXbEh5eERlMi0yRGs4WEJZZHpSUHlTQlVWcTNTcnBINi1kaTlBMFJmSWwzOHZDVk41VlMwc2dKOEVxX1JTbU1STkJ3dGcxd0V4V2hUd9IBYkFVX3lxTE5OazROZ3E3dGdLUUlQdllXY1ZOZFRSdGN0bnVOUWlHLU9tdlhxRmlGVFBqNWZFZkRjN3FNUXNUWHhxSURXQk9zZFZlb280MkNQRWduQTVkekY5NWlHd21SbkpR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vascular disease",
-          "keyword": "血管疾病",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
         }
       ]
     },

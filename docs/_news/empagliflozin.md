@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Empagliflozin 有什麼相關新聞？">
-<strong>Empagliflozin</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Empagliflozin</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/empagliflozin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（17 則）
+
+### [瑞典成立健康實驗室 結合AI馬匹研究跨足兒童糖尿病 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEw1X0VyQnJpZVg3c0RvQkpFc2ZOenZybEFkakx3X2l6T2g4VFBvSTNDd04xNm9ncFlfMHI0MWdBdmNJWEFMUy1wTkk2c1lCN1ozVmxVM1NwWkVkT3hlMll0TnRKMERpUmlGWllaOVY1SXU5R21jS2wyeEotNmJMcmZSbXNHZkRpTXMwOHozU3Z2b1hrSlNlQVlzdDZCYXpTYzhYUTNxY0JaQUNZTkpabjB6VTJtOXJuR2Q2SDRDU3hya0wxb19WM0drSVVTU3psQ281QVZrYU80NGZQNEJuQ1lvM3JoNlhNUGY0T2RnWERJS2IyYmh1VEZFRHgyTlNiQ09PVlNxdVZjV1ExcThWWk11WERPNzl6bE9DUXp4eERDcnhpM0xwT2dQYS1XYU5Wb0poSnFmRmcwNjRNamx4MHZfMXFuekdoRER3R20tZ3ZtV3M?oc=5)
+
+2026-12-12 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEw1X0VyQnJpZVg3c0RvQkpFc2ZOenZybEFkakx3X2l6T2g4VFBvSTNDd04xNm9ncFlfMHI0MWdBdmNJWEFMUy1wTkk2c1lCN1ozVmxVM1NwWkVkT3hlMll0TnRKMERpUmlGWllaOVY1SXU5R21jS2wyeEotNmJMcmZSbXNHZkRpTXMwOHozU3Z2b1hrSlNlQVlzdDZCYXpTYzhYUTNxY0JaQUNZTkpabjB6VTJtOXJuR2Q2SDRDU3hya0wxb19WM0drSVVTU3psQ281QVZrYU80NGZQNEJuQ1lvM3JoNlhNUGY0T2RnWERJS2IyYmh1VEZFRHgyTlNiQ09PVlNxdVZjV1ExcThWWk11WERPNzl6bE9DUXp4eERDcnhpM0xwT2dQYS1XYU5Wb0poSnFmRmcwNjRNamx4MHZfMXFuekdoRER3R20tZ3ZtV3M?oc=5)
+
+---
 
 ### [禮來口服GLP-1新藥Foundayo獲美核准！免空腹服用攻第二型糖尿病 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFBZemtORFRUcHU5Zjd3YUQ3VGk0eXZXUkpKc29WUVBoUC13dEV3OUVFSmEyV3A4alVhd2RaYjRBTnZQR3JLZFdEYnFsVlBOZ2p5ME9iLU94WWR3OTAzX0Zhc3gyMDhBbVZBSVFkZFVjank3UTVQZDJZ?oc=5)
 
@@ -47,6 +57,36 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [肌肉量成抗病盾牌 研究：多11公斤中風與糖尿病風險降兩成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQTF8wa3ZHNVo2dzBFMnptVlVURmgtbGtCX2RkbGh3RE00SGpuZU0ySnQwR292N2liRW1oWW84elRVeUtwLTVDREhPcW9lZ3RLU283a1gzYkFieVJZOFdZQl8wMUhyM3E5UklFbGlxc1R2bEIxTFVVVmM4WmhVSmxxZWZiVGR6MHFhSWRJSm9xaEI1S0F2MTF6T1dObk9CemlNeVVSS2tWOHl2eHhicm9kNlNlZGZBUUwxdGI3bmNmbnRxcnoxZmJ3bXJwOTMtd0hVOEo1Mzd5S0ozY21QaXdvTnpqUnBJWlVORXJZd3JBa0U2QUFZN2FxRlgyZC1jMzNlWnBQZ2pOREFzXy1GTmdtcjM5ZExwSE5ndTR1VzA1MjRjUm41c3RWYVhNTHJzcW5kWF9CNDdlajlLaUdOOGlfZkp3WGdzRmF4WTZtOVhndFVybEJfX1ByRTdBQ1FCVDVYQ3VSd1NuWlpHYk5B?oc=5)
+
+2026-12-11 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQTF8wa3ZHNVo2dzBFMnptVlVURmgtbGtCX2RkbGh3RE00SGpuZU0ySnQwR292N2liRW1oWW84elRVeUtwLTVDREhPcW9lZ3RLU283a1gzYkFieVJZOFdZQl8wMUhyM3E5UklFbGlxc1R2bEIxTFVVVmM4WmhVSmxxZWZiVGR6MHFhSWRJSm9xaEI1S0F2MTF6T1dObk9CemlNeVVSS2tWOHl2eHhicm9kNlNlZGZBUUwxdGI3bmNmbnRxcnoxZmJ3bXJwOTMtd0hVOEo1Mzd5S0ozY21QaXdvTnpqUnBJWlVORXJZd3JBa0U2QUFZN2FxRlgyZC1jMzNlWnBQZ2pOREFzXy1GTmdtcjM5ZExwSE5ndTR1VzA1MjRjUm41c3RWYVhNTHJzcW5kWF9CNDdlajlLaUdOOGlfZkp3WGdzRmF4WTZtOVhndFVybEJfX1ByRTdBQ1FCVDVYQ3VSd1NuWlpHYk5B?oc=5)
+
+---
+
+### [第二型糖尿病運動指引時隔14年大翻修 專家示警光走路不夠 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQSzctQzVSdHNIY0w5b09sZEZIQTlhUFU2aXo0OHNFOTZrdElldFZaRktOaUswclpaWWpaU1VoanNXTUdCZmhhMi1SazY4dzBqd3ZqVTJ1dE41WW5Yd1ZNdHgwTm14WFdzcVNXcFZpMllnTHlQSGtES3JRT09QVE9VNTZuUTVuRndwVndIaWRFeG9xRVNyS1ZOOFNwR0RoVDc2NFRtX183QWRSVURmYVgyakkxRjB1cG92eDdTX29SSWN4STVDZ1FpY2tieHRrTzlmY1pJY25kTlgybFlId0F1LUlETHFHMHREZ29MbTVNMU1wMHVYeUVSeFlQUEt5NFVFLXBTTlMxbTFDTXhzTVpUZ3VQZkxqaU4zejVua1FEcWZodGRCNU1YZmY5YnhBaXk3dVlaRTg5elJvUlVrZklzZFU4cEhrY2NYVm41YnFsQmFnbFFnQmJ5RDNzUFRrakV0SGczZ2FiSWFkaHBDaTg1ZHJKMDVwcHM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">第二型糖尿病</span>
+
+<span class="news-basis">對應：「第二型糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQSzctQzVSdHNIY0w5b09sZEZIQTlhUFU2aXo0OHNFOTZrdElldFZaRktOaUswclpaWWpaU1VoanNXTUdCZmhhMi1SazY4dzBqd3ZqVTJ1dE41WW5Yd1ZNdHgwTm14WFdzcVNXcFZpMllnTHlQSGtES3JRT09QVE9VNTZuUTVuRndwVndIaWRFeG9xRVNyS1ZOOFNwR0RoVDc2NFRtX183QWRSVURmYVgyakkxRjB1cG92eDdTX29SSWN4STVDZ1FpY2tieHRrTzlmY1pJY25kTlgybFlId0F1LUlETHFHMHREZ29MbTVNMU1wMHVYeUVSeFlQUEt5NFVFLXBTTlMxbTFDTXhzTVpUZ3VQZkxqaU4zejVua1FEcWZodGRCNU1YZmY5YnhBaXk3dVlaRTg5elJvUlVrZklzZFU4cEhrY2NYVm41YnFsQmFnbFFnQmJ5RDNzUFRrakV0SGczZ2FiSWFkaHBDaTg1ZHJKMDVwcHM?oc=5)
+
+---
+
+### [無症狀不代表沒罹病 專家解析第一型與第二型糖尿病關鍵差異 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPTFhsSzdSY09ueUpXTUhuazFSU3p1WkppdmRrS3U3S3kyYzBDVmN4OElHUk01RWZRU0VUU2FLMklXazNYRDM3aUpSdE41NVlDR29DOExrcjI4Qm5aOHhRQVJzSFlUVk1wcGVfSW1rWjZLRVNUSmc5TkhlZjFMeVBTa2E1Zzl5NE0yMFZwUHJ2cG5GU3ZOVThXOTlDLUZXTHQtc0pRUjQ4eXVSQUVROGotVU9nazJLVTNYbmU4ZFUzbXdUekI2N3VDaGRNR3A3MVl2U1R5OV9Jd2F6WEEyMDYzV2VNU0hOeDRxNktCWVZQV09udGVJa3lXbWdjeFd3VjNFTmc1QXM1OE1mY0xjbUR6UDdwTU1ocENlcVo5RjUwdnQ4di1yeE9MLVc2NmNwUmNjRS1LY1BQTHlISklQM2tuQlA4RUt5SFhXVVhPWTJHZXZ6a1VJMmR2c2NLY3JWWlJiaDFEWlpqVlVzamJIOVB3OFBRQVdXeGx5N0NGWlk3bEVvTEc0NktNRXlVUEg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">第二型糖尿病</span>
+
+<span class="news-basis">對應：「第二型糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPTFhsSzdSY09ueUpXTUhuazFSU3p1WkppdmRrS3U3S3kyYzBDVmN4OElHUk01RWZRU0VUU2FLMklXazNYRDM3aUpSdE41NVlDR29DOExrcjI4Qm5aOHhRQVJzSFlUVk1wcGVfSW1rWjZLRVNUSmc5TkhlZjFMeVBTa2E1Zzl5NE0yMFZwUHJ2cG5GU3ZOVThXOTlDLUZXTHQtc0pRUjQ4eXVSQUVROGotVU9nazJLVTNYbmU4ZFUzbXdUekI2N3VDaGRNR3A3MVl2U1R5OV9Jd2F6WEEyMDYzV2VNU0hOeDRxNktCWVZQV09udGVJa3lXbWdjeFd3VjNFTmc1QXM1OE1mY0xjbUR6UDdwTU1ocENlcVo5RjUwdnQ4di1yeE9MLVc2NmNwUmNjRS1LY1BQTHlISklQM2tuQlA4RUt5SFhXVVhPWTJHZXZ6a1VJMmR2c2NLY3JWWlJiaDFEWlpqVlVzamJIOVB3OFBRQVdXeGx5N0NGWlk3bEVvTEc0NktNRXlVUEg?oc=5)
+
+---
+
 ### [糖尿病婦頻尿不適沒就醫！數日後竟併發敗血症](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBydnNGVG95MGxGMC1VZDdFVXpHbUhIeEdCUGFidEo2RkFfTllyYWZyZDF6RXlwUXRmTHp0RGZkSk9SRExpMmpHTi1zVlMzd0NiVEt3?oc=5)
 
 2026-12-09 <span class="news-indication-tag">糖尿病</span>
@@ -54,6 +94,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「糖尿病」→ 原適應症</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBydnNGVG95MGxGMC1VZDdFVXpHbUhIeEdCUGFidEo2RkFfTllyYWZyZDF6RXlwUXRmTHp0RGZkSk9SRExpMmpHTi1zVlMzd0NiVEt3?oc=5)
+
+---
+
+### [逾六成糖尿病患因配戴器材遭異樣眼光 外媒示警社會污名重創控糖成效 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxQYnNjTFVBZU9KcjZMdTNKN3MyME9KME9QVXpSZldoLTdDYmRIanAyQmVQTFJRWWhjWlZpZThSVTFoNlBtLWg0SGM5Z3Uxa2YtZkdxN19tMmhGdXZxeFVxZ1JzcEdqZmdCZXpXczBMNm91WG9ZcU9fOUcxMURMbGNmRS04bkZZTXplenZqTm5BMkFZTU5RSDNWSDFmcHlEWWRkb2VTS09pLU1falJzZ1AyMEwzUjJfX2FzdG9qVjV1cDE2OWUwQjEwRkFhYUNyRTZSUnYwLXpRR0luTy1CTHNCMlNnYjI0c3FHMHlnamx2Qnh4eW1RN3hKelNGRUhVSXRkZWRrR2g4TkVxUnZZakNBeHVmUlgyTURwTDlaWU96amZSQk9rYTJmaWszN003ajEyQ3E2TGpxaHJ1X051SjUzaHpYaEsxdjh1dTZkMlctUEx2TEJqelhaSGRBSHVmTUhPU1c4RDYzSVRIRXpnSUttMGFmV0MxVnJTak96bFpLcjRjdms4RW9lc2RiVkNuVkppXzBCZkx2NGJibGVDbldQc0d2ckE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxQYnNjTFVBZU9KcjZMdTNKN3MyME9KME9QVXpSZldoLTdDYmRIanAyQmVQTFJRWWhjWlZpZThSVTFoNlBtLWg0SGM5Z3Uxa2YtZkdxN19tMmhGdXZxeFVxZ1JzcEdqZmdCZXpXczBMNm91WG9ZcU9fOUcxMURMbGNmRS04bkZZTXplenZqTm5BMkFZTU5RSDNWSDFmcHlEWWRkb2VTS09pLU1falJzZ1AyMEwzUjJfX2FzdG9qVjV1cDE2OWUwQjEwRkFhYUNyRTZSUnYwLXpRR0luTy1CTHNCMlNnYjI0c3FHMHlnamx2Qnh4eW1RN3hKelNGRUhVSXRkZWRrR2g4TkVxUnZZakNBeHVmUlgyTURwTDlaWU96amZSQk9rYTJmaWszN003ajEyQ3E2TGpxaHJ1X051SjUzaHpYaEsxdjh1dTZkMlctUEx2TEJqelhaSGRBSHVmTUhPU1c4RDYzSVRIRXpnSUttMGFmV0MxVnJTak96bFpLcjRjdms4RW9lc2RiVkNuVkppXzBCZkx2NGJibGVDbldQc0d2ckE?oc=5)
 
 ---
 

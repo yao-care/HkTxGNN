@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ranibizumab 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Ranibizumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Ranibizumab 有什麼相關新聞？">
-<strong>Ranibizumab</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ranibizumab</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/ranibizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（13 則）
+
+### [瑞典成立健康實驗室 結合AI馬匹研究跨足兒童糖尿病 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEw1X0VyQnJpZVg3c0RvQkpFc2ZOenZybEFkakx3X2l6T2g4VFBvSTNDd04xNm9ncFlfMHI0MWdBdmNJWEFMUy1wTkk2c1lCN1ozVmxVM1NwWkVkT3hlMll0TnRKMERpUmlGWllaOVY1SXU5R21jS2wyeEotNmJMcmZSbXNHZkRpTXMwOHozU3Z2b1hrSlNlQVlzdDZCYXpTYzhYUTNxY0JaQUNZTkpabjB6VTJtOXJuR2Q2SDRDU3hya0wxb19WM0drSVVTU3psQ281QVZrYU80NGZQNEJuQ1lvM3JoNlhNUGY0T2RnWERJS2IyYmh1VEZFRHgyTlNiQ09PVlNxdVZjV1ExcThWWk11WERPNzl6bE9DUXp4eERDcnhpM0xwT2dQYS1XYU5Wb0poSnFmRmcwNjRNamx4MHZfMXFuekdoRER3R20tZ3ZtV3M?oc=5)
+
+2026-12-12 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEw1X0VyQnJpZVg3c0RvQkpFc2ZOenZybEFkakx3X2l6T2g4VFBvSTNDd04xNm9ncFlfMHI0MWdBdmNJWEFMUy1wTkk2c1lCN1ozVmxVM1NwWkVkT3hlMll0TnRKMERpUmlGWllaOVY1SXU5R21jS2wyeEotNmJMcmZSbXNHZkRpTXMwOHozU3Z2b1hrSlNlQVlzdDZCYXpTYzhYUTNxY0JaQUNZTkpabjB6VTJtOXJuR2Q2SDRDU3hya0wxb19WM0drSVVTU3psQ281QVZrYU80NGZQNEJuQ1lvM3JoNlhNUGY0T2RnWERJS2IyYmh1VEZFRHgyTlNiQ09PVlNxdVZjV1ExcThWWk11WERPNzl6bE9DUXp4eERDcnhpM0xwT2dQYS1XYU5Wb0poSnFmRmcwNjRNamx4MHZfMXFuekdoRER3R20tZ3ZtV3M?oc=5)
+
+---
+
+### [肌肉量成抗病盾牌 研究：多11公斤中風與糖尿病風險降兩成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQTF8wa3ZHNVo2dzBFMnptVlVURmgtbGtCX2RkbGh3RE00SGpuZU0ySnQwR292N2liRW1oWW84elRVeUtwLTVDREhPcW9lZ3RLU283a1gzYkFieVJZOFdZQl8wMUhyM3E5UklFbGlxc1R2bEIxTFVVVmM4WmhVSmxxZWZiVGR6MHFhSWRJSm9xaEI1S0F2MTF6T1dObk9CemlNeVVSS2tWOHl2eHhicm9kNlNlZGZBUUwxdGI3bmNmbnRxcnoxZmJ3bXJwOTMtd0hVOEo1Mzd5S0ozY21QaXdvTnpqUnBJWlVORXJZd3JBa0U2QUFZN2FxRlgyZC1jMzNlWnBQZ2pOREFzXy1GTmdtcjM5ZExwSE5ndTR1VzA1MjRjUm41c3RWYVhNTHJzcW5kWF9CNDdlajlLaUdOOGlfZkp3WGdzRmF4WTZtOVhndFVybEJfX1ByRTdBQ1FCVDVYQ3VSd1NuWlpHYk5B?oc=5)
+
+2026-12-11 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQTF8wa3ZHNVo2dzBFMnptVlVURmgtbGtCX2RkbGh3RE00SGpuZU0ySnQwR292N2liRW1oWW84elRVeUtwLTVDREhPcW9lZ3RLU283a1gzYkFieVJZOFdZQl8wMUhyM3E5UklFbGlxc1R2bEIxTFVVVmM4WmhVSmxxZWZiVGR6MHFhSWRJSm9xaEI1S0F2MTF6T1dObk9CemlNeVVSS2tWOHl2eHhicm9kNlNlZGZBUUwxdGI3bmNmbnRxcnoxZmJ3bXJwOTMtd0hVOEo1Mzd5S0ozY21QaXdvTnpqUnBJWlVORXJZd3JBa0U2QUFZN2FxRlgyZC1jMzNlWnBQZ2pOREFzXy1GTmdtcjM5ZExwSE5ndTR1VzA1MjRjUm41c3RWYVhNTHJzcW5kWF9CNDdlajlLaUdOOGlfZkp3WGdzRmF4WTZtOVhndFVybEJfX1ByRTdBQ1FCVDVYQ3VSd1NuWlpHYk5B?oc=5)
+
+---
 
 ### [糖尿病婦頻尿不適沒就醫！數日後竟併發敗血症](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBydnNGVG95MGxGMC1VZDdFVXpHbUhIeEdCUGFidEo2RkFfTllyYWZyZDF6RXlwUXRmTHp0RGZkSk9SRExpMmpHTi1zVlMzd0NiVEt3?oc=5)
 
@@ -50,6 +70,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「糖尿病」→ 原適應症</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBydnNGVG95MGxGMC1VZDdFVXpHbUhIeEdCUGFidEo2RkFfTllyYWZyZDF6RXlwUXRmTHp0RGZkSk9SRExpMmpHTi1zVlMzd0NiVEt3?oc=5)
+
+---
+
+### [逾六成糖尿病患因配戴器材遭異樣眼光 外媒示警社會污名重創控糖成效 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxQYnNjTFVBZU9KcjZMdTNKN3MyME9KME9QVXpSZldoLTdDYmRIanAyQmVQTFJRWWhjWlZpZThSVTFoNlBtLWg0SGM5Z3Uxa2YtZkdxN19tMmhGdXZxeFVxZ1JzcEdqZmdCZXpXczBMNm91WG9ZcU9fOUcxMURMbGNmRS04bkZZTXplenZqTm5BMkFZTU5RSDNWSDFmcHlEWWRkb2VTS09pLU1falJzZ1AyMEwzUjJfX2FzdG9qVjV1cDE2OWUwQjEwRkFhYUNyRTZSUnYwLXpRR0luTy1CTHNCMlNnYjI0c3FHMHlnamx2Qnh4eW1RN3hKelNGRUhVSXRkZWRrR2g4TkVxUnZZakNBeHVmUlgyTURwTDlaWU96amZSQk9rYTJmaWszN003ajEyQ3E2TGpxaHJ1X051SjUzaHpYaEsxdjh1dTZkMlctUEx2TEJqelhaSGRBSHVmTUhPU1c4RDYzSVRIRXpnSUttMGFmV0MxVnJTak96bFpLcjRjdms4RW9lc2RiVkNuVkppXzBCZkx2NGJibGVDbldQc0d2ckE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxQYnNjTFVBZU9KcjZMdTNKN3MyME9KME9QVXpSZldoLTdDYmRIanAyQmVQTFJRWWhjWlZpZThSVTFoNlBtLWg0SGM5Z3Uxa2YtZkdxN19tMmhGdXZxeFVxZ1JzcEdqZmdCZXpXczBMNm91WG9ZcU9fOUcxMURMbGNmRS04bkZZTXplenZqTm5BMkFZTU5RSDNWSDFmcHlEWWRkb2VTS09pLU1falJzZ1AyMEwzUjJfX2FzdG9qVjV1cDE2OWUwQjEwRkFhYUNyRTZSUnYwLXpRR0luTy1CTHNCMlNnYjI0c3FHMHlnamx2Qnh4eW1RN3hKelNGRUhVSXRkZWRrR2g4TkVxUnZZakNBeHVmUlgyTURwTDlaWU96amZSQk9rYTJmaWszN003ajEyQ3E2TGpxaHJ1X051SjUzaHpYaEsxdjh1dTZkMlctUEx2TEJqelhaSGRBSHVmTUhPU1c4RDYzSVRIRXpnSUttMGFmV0MxVnJTak96bFpLcjRjdms4RW9lc2RiVkNuVkppXzBCZkx2NGJibGVDbldQc0d2ckE?oc=5)
 
 ---
 
