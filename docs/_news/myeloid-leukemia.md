@@ -3,9 +3,9 @@ layout: default
 title: "血癌 (myeloid leukemia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "血癌 (myeloid leukemia) 的相關健康新聞報導。13 則新聞、24 個相關藥物。"
+description: "血癌 (myeloid leukemia) 的相關健康新聞報導。15 則新聞、24 個相關藥物。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 血癌 (myeloid leukemia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="血癌 (myeloid leukemia) 有什麼相關新聞？">
-<strong>血癌 (myeloid leukemia)</strong> 目前有 <strong>13 則</strong>相關新聞報導，24 個相關藥物。
+<strong>血癌 (myeloid leukemia)</strong> 目前有 <strong>15 則</strong>相關新聞報導，24 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -58,7 +58,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（15 則）
+
+### [洛加大研究：洛杉磯富裕社區血癌激增 或與這設施有關](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rbUJnN0oxY051bEdQWnBpTDNDWWRhZkFPWUYyVmRPd0ZSSW1KQzk0QmlVT1MzeU1QWXI2RDJ6SXZCQk41QjZDNkFIRWRUZ0dRUzNsQXhNZ2tJU1NhSGZ0R0dGUV9ISVHSAWdBVV95cUxOa21CZzdKMWNOdWxHUFpwaUwzQ1lkYWZBT1lGMlZkT3dGUkltSkM5NEJpVU9TM3lNUFlyNkQyekl2QkJONUI2QzZBSEVkVGdHUVMzbEF4TWdrSVNTYUhmdEdHRlFfSElR?oc=5)
+
+2026-12-12
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rbUJnN0oxY051bEdQWnBpTDNDWWRhZkFPWUYyVmRPd0ZSSW1KQzk0QmlVT1MzeU1QWXI2RDJ6SXZCQk41QjZDNkFIRWRUZ0dRUzNsQXhNZ2tJU1NhSGZ0R0dGUV9ISVHSAWdBVV95cUxOa21CZzdKMWNOdWxHUFpwaUwzQ1lkYWZBT1lGMlZkT3dGUkltSkM5NEJpVU9TM3lNUFlyNkQyekl2QkJONUI2QzZBSEVkVGdHUVMzbEF4TWdrSVNTYUhmdEdHRlFfSElR?oc=5)
+
+---
 
 ### [破解血癌抗藥性密碼 歐洲研究委員會挹注 200 萬歐元探討細胞記憶 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNb2dXUmRoSVlZa0ppWEJtMV9UU1lpeDEtNDFIVkZHWlN6QjdTOXROcEFIZjEtQWduZGFwZG5KVmNiZDdJdEEtX2wzY2dpMWxQYTNzcVFmVWJzMkcxNjBWU1dXLVBVUE52MDdJRmw4ekI4eHVVU2M4UFBzSTVaWHRYeTJ4bFZ2ZDcydFZsR0dyaHBIMnNueE1ZZnFBRFczM2tldm5SQTM2bmRJZklBSy1jWXhEeWkweGFMWVlnRUUtZGNGT2FZMHZNcWR2SlVITzJOWWVMZ2FMaGlzbzVGUGZuN042V3FScmJTZ1pVT1RSUDd3Z2xJZlV0bFAtU1gtZ2JkVXZqemlJVTVTWTExbTh1VWFSSGtMYkdMbkFyLXMtakl3cUdyRVBuenZ4N3I4TlZNUHBiT2liVkk3T0pvek9CN2lCZ0VzZlpYNEdOSVl4UVhXSnRmU3N1NlYtcm40N3lrUC0xZGZROEprVGtLV2xF?oc=5)
 
@@ -129,6 +137,14 @@ last_modified_at: 2026-12-12
 2026-12-10
 
 來源: [造咖](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wZVRsclUtVS1SdjNaYzFNUVd3OXZYVjUyYkdPSmpGZF90ZXhHemx1TlZwSXRuRHJ6WjVRbFU2eTdLUjg4anBwVXRqVEFOX1VSb2FJ?oc=5)
+
+---
+
+### [迪哲醫藥(688192.SH)：比瑞替尼治療慢性淋巴細胞白血病/小淋巴細胞淋巴瘤最新研究成果獲國際期刊《信號轉導與靶向治療》發表](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2kyY0FqOHNTaHFZWGwxRF9wX0pxY0R6TWFvNkRhNEp6MHJxNnpSdC1nSlZqbThKaW9EMk1OYUtHLThabDBKM0kxYm5ndURRNDhqdExnWDZCbG9ZRzZJTzNFUExtUngwWUZPRk5XZEpyOWtRbFRtczVhc1IxakF3ZmYxak52SlotdVVIUFdnWWdYb2Z3RXByVllzSjd5X0tnZjlhQ21nTVA?oc=5)
+
+2026-12-08
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2kyY0FqOHNTaHFZWGwxRF9wX0pxY0R6TWFvNkRhNEp6MHJxNnpSdC1nSlZqbThKaW9EMk1OYUtHLThabDBKM0kxYm5ndURRNDhqdExnWDZCbG9ZRzZJTzNFUExtUngwWUZPRk5XZEpyOWtRbFRtczVhc1IxakF3ZmYxak52SlotdVVIUFdnWWdYb2Z3RXByVllzSjd5X0tnZjlhQ21nTVA?oc=5)
 
 ---
 

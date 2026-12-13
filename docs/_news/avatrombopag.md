@@ -1,16 +1,120 @@
 ---
-layout: id_redirect
-permalink: /news/avatrombopag/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Avatrombopag 相關新聞"
+parent: 健康新聞
 nav_exclude: true
+description: "Avatrombopag 的相關健康新聞報導。預測適應症 9 個。"
+permalink: /news/avatrombopag/
+last_modified_at: 2026-12-13
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/avatrombopag/">
-<meta http-equiv="refresh" content="0; url=/drugs/avatrombopag/">
-<script>location="/drugs/avatrombopag/"</script>
-<a href="/drugs/avatrombopag/">/drugs/avatrombopag/</a>
-</html>
+
+# Avatrombopag 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Avatrombopag 有什麼相關新聞？">
+<strong>Avatrombopag</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 9 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Avatrombopag 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（9 個）</strong>:<ul>
+<li>巨型血小板低下合併二尖瓣閉鎖不全 (marcothrombocytopenia with mitral valve insufficiency)</li>
+<li>hereditary thrombocytopenia with normal platelets</li>
+<li>transient neonatal thrombocytopenia</li>
+<li>緻密顆粒病 (dense granule disease)</li>
+<li class="indication-matched">amyotrophic lateral sclerosis<span class="indication-tag">📰 漸凍症</span></li>
+<li>雙側矢狀旁頂枕多小腦回症 (bilateral parasagittal parieto-occipital polymicrogyria)</li>
+<li>lower motor neuron syndrome with late-adult onset</li>
+<li>Mills syndrome</li>
+<li>monomelic amyotrophy</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（3 則）
+
+### [鍾麗淇近況丨9月傳患漸凍人症入ICU 梁靖琪每周探望鍾麗淇揭近況：一直給予陪伴與支持](https://news.google.com/rss/articles/CBMinwRBVV95cUxObzlvNTJNSTA0VFJ4eFo5cFRveEs5SDR5a3VGNlpsMFF3SEdjMXVYUWdfTlZiQ1lmUjBwUmNQWE10UzN2VGxfWGl4WFRkMkJqUUs1QXMtaHNsZ18wNnRvdFpENkhrMGwyMEQ4QUNXclp2dGM4MzZBQnJFeUk0dklianRFczgyTlExSTI2NmFmMkN1TENIMU9MbjdWa3Y3V253V29CLW9NY1U1TW5XMi11dXcyeE1vNXVwdkozV29odGV4U1lYd09rbl81MUZKSUFyaTZQSHh3T0JLdHFOT2JBVVdSS1V3N0lDLU4tRVZCTkVQTmZwR25EcUxfS2xvTHI5UExickRPOTIxcGFoZ3JyVzRCTGRpZEpQSVg3WEpYaGZXZWpVMU5XcFpTTGMyVWI5X0R4Z0JWR1hjTENwVko5akY4TF9sa0ZTZi1QbmdvNjJOeXMtdXNTbXlwRVVkaF90RkRXOWFoeUFycW5oanhlaVlTUk1maFlmM29ETV90R3dzUWpZcDZmU3VyQk9sLWxTaWlTQ0UwU1dGUmRZUHg0Z2dPYk5nQU8xdnRUc25mVjhlYXRCSWxmajhVWVcxWUl2SEJQVGszOTctRlBfVHkzYU51bVphR1RqVUNXdXd3RW0xTk8tNFN5YWJWckx3TzJaQTROd3hLajhJQ0hCNnlUMEVsNExuNFBJenQ4YXBmc2RXWExtY285VFpLQWVFOGs?oc=5)
+
+2026-12-10 <span class="news-indication-tag">漸凍人症</span>
+
+<span class="news-basis">對應：「漸凍人症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMinwRBVV95cUxObzlvNTJNSTA0VFJ4eFo5cFRveEs5SDR5a3VGNlpsMFF3SEdjMXVYUWdfTlZiQ1lmUjBwUmNQWE10UzN2VGxfWGl4WFRkMkJqUUs1QXMtaHNsZ18wNnRvdFpENkhrMGwyMEQ4QUNXclp2dGM4MzZBQnJFeUk0dklianRFczgyTlExSTI2NmFmMkN1TENIMU9MbjdWa3Y3V253V29CLW9NY1U1TW5XMi11dXcyeE1vNXVwdkozV29odGV4U1lYd09rbl81MUZKSUFyaTZQSHh3T0JLdHFOT2JBVVdSS1V3N0lDLU4tRVZCTkVQTmZwR25EcUxfS2xvTHI5UExickRPOTIxcGFoZ3JyVzRCTGRpZEpQSVg3WEpYaGZXZWpVMU5XcFpTTGMyVWI5X0R4Z0JWR1hjTENwVko5akY4TF9sa0ZTZi1QbmdvNjJOeXMtdXNTbXlwRVVkaF90RkRXOWFoeUFycW5oanhlaVlTUk1maFlmM29ETV90R3dzUWpZcDZmU3VyQk9sLWxTaWlTQ0UwU1dGUmRZUHg0Z2dPYk5nQU8xdnRUc25mVjhlYXRCSWxmajhVWVcxWUl2SEJQVGszOTctRlBfVHkzYU51bVphR1RqVUNXdXd3RW0xTk8tNFN5YWJWckx3TzJaQTROd3hLajhJQ0hCNnlUMEVsNExuNFBJenQ4YXBmc2RXWExtY285VFpLQWVFOGs?oc=5)
+
+---
+
+### [鍾麗淇傳患漸凍人症已出院 細女生日都冇露面 梁靖琪揭病況：能自理生活、有外出](https://news.google.com/rss/articles/CBMi9ANBVV95cUxNOEZscl82WGVNMnVpUHc3Z0dSeWVPaEVGTFVhMzI2WUowTVZsZWtxWDdKQWxuT1NIQzY0aldqVlBGT3VZOV9XSEFaYnFaS1NKNnVidVRPQkd6TTJ1LVh6TUU3bU1FQ2NRTnU3MUFnN3dMMXBKQnB2Vkc0eTN0SUxLSmRudl80RkgySFdGTEdQNmtaOGJ4SFRGMDlfaXctRDJ1UloxeExpdjZ0c2JHb2N6SzNYOGF2cU5kZHNhV1lUand3RkE4Z2h2M3ZWdDVESGNLOUUtNGg1ZWFZbno3SnVmUVhkSEFyQ1o4RTNuSHR5MVhOTFdsaGNHQUtFNzlSUzhsY1BNMURDNUZrUVRrY2JTempQLUZiWDJyNEYzQUU2ZWJjdndTQ1gzUjdiTDhxU2h5dFBGYlNNSEtYQ25peVhNZm1FdC1oUnh2Q3V0SVBnTEZZQkhHcTBpUUg3NDZhTGFWUkg1S0lkTGo1Q2NhT2NON0x0WU1BMFUwc0NueVdWbHNPOVIyM3JreUlkT0tRXy1MQkpwdkxPMEZwMUFEYlhYd01UVXhUM1FPZzFTVEhsVnBfQmJxQU9Gc25tVlFpejJ6MzZEUnZ5aXJfSUtVTFhhdUhidGhBMTdEcUl3MGp1WlVtWkxtTXVyenZyREhBU1ZQa2R5WQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">漸凍人症</span>
+
+<span class="news-basis">對應：「漸凍人症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMi9ANBVV95cUxNOEZscl82WGVNMnVpUHc3Z0dSeWVPaEVGTFVhMzI2WUowTVZsZWtxWDdKQWxuT1NIQzY0aldqVlBGT3VZOV9XSEFaYnFaS1NKNnVidVRPQkd6TTJ1LVh6TUU3bU1FQ2NRTnU3MUFnN3dMMXBKQnB2Vkc0eTN0SUxLSmRudl80RkgySFdGTEdQNmtaOGJ4SFRGMDlfaXctRDJ1UloxeExpdjZ0c2JHb2N6SzNYOGF2cU5kZHNhV1lUand3RkE4Z2h2M3ZWdDVESGNLOUUtNGg1ZWFZbno3SnVmUVhkSEFyQ1o4RTNuSHR5MVhOTFdsaGNHQUtFNzlSUzhsY1BNMURDNUZrUVRrY2JTempQLUZiWDJyNEYzQUU2ZWJjdndTQ1gzUjdiTDhxU2h5dFBGYlNNSEtYQ25peVhNZm1FdC1oUnh2Q3V0SVBnTEZZQkhHcTBpUUg3NDZhTGFWUkg1S0lkTGo1Q2NhT2NON0x0WU1BMFUwc0NueVdWbHNPOVIyM3JreUlkT0tRXy1MQkpwdkxPMEZwMUFEYlhYd01UVXhUM1FPZzFTVEhsVnBfQmJxQU9Gc25tVlFpejJ6MzZEUnZ5aXJfSUtVTFhhdUhidGhBMTdEcUl3MGp1WlVtWkxtTXVyenZyREhBU1ZQa2R5WQ?oc=5)
+
+---
+
+### [討論牆 | 漸凍症病程急猛！醫盼放寬檢測標準 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0VzhhSnFGSF9YZk1zMjFHRXFKWFV6STBmal9Hek9qRkdFTWJzc2NVSFpPbEhKVWdINXhydnFyQ2lvR0VMZ0s1bGRBTElVS19Ta1ZvcWYtak11RmdMcVFWTmxESXQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">漸凍症</span>
+
+<span class="news-basis">對應：「漸凍症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0VzhhSnFGSF9YZk1zMjFHRXFKWFV6STBmal9Hek9qRkdFTWJzc2NVSFpPbEhKVWdINXhydnFyQ2lvR0VMZ0s1bGRBTElVS19Ta1ZvcWYtak11RmdMcVFWTmxESXQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

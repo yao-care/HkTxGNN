@@ -3,9 +3,9 @@ layout: default
 title: "心梗 (myocardial infarction) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心梗 (myocardial infarction) 的相關健康新聞報導。25 則新聞、2 個相關藥物。"
+description: "心梗 (myocardial infarction) 的相關健康新聞報導。26 則新聞、2 個相關藥物。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 心梗 (myocardial infarction) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="心梗 (myocardial infarction) 有什麼相關新聞？">
-<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>25 則</strong>相關新聞報導，2 個相關藥物。
+<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>26 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（25 則）
+## 相關新聞（26 則）
 
 ### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
 
@@ -77,6 +77,14 @@ last_modified_at: 2026-12-12
 2026-12-11
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE02YkV2SDRGdVlycUFFYkJIeDc2bGppUnNCRGtpZ1BIanRldHFmVjkxbGtvTzktRENRUmt1VldGSFJ6WUl5OFUzeC1XYWE?oc=5)
+
+---
+
+### [聖誕節、尾牙聚餐小心心肌梗塞！胸悶、冒冷汗別當成吃太飽，醫教急救與自保關鍵- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ25wdGROLTNIQXB1aThCck51UzczUEIyTERWNTByLUZVYWJzUmtoX2tsNzlKQkJ2Z0Z5RnQtVDFLT3FxZl94RHEzOW53NmV5MlNTMXhuTTEzSnBCQkc4RkRCMEFFN3otc3h2cGwzQ0dQU0FnYm56ZmlFZlFZYTllbUlDOFI2ZzlqWFlvREYtNXF0Zw?oc=5)
+
+2026-12-10
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ25wdGROLTNIQXB1aThCck51UzczUEIyTERWNTByLUZVYWJzUmtoX2tsNzlKQkJ2Z0Z5RnQtVDFLT3FxZl94RHEzOW53NmV5MlNTMXhuTTEzSnBCQkc4RkRCMEFFN3otc3h2cGwzQ0dQU0FnYm56ZmlFZlFZYTllbUlDOFI2ZzlqWFlvREYtNXF0Zw?oc=5)
 
 ---
 

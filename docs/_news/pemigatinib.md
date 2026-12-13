@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pemigatinib 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/pemigatinib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Pemigatinib 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Pemigatinib 有什麼相關新聞？">
-<strong>Pemigatinib</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Pemigatinib</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-10
 <li>巨細胞病毒感染 (cytomegalovirus infection)</li>
 <li>malignant catarrh</li>
 <li>infectious bovine rhinotracheitis</li>
-<li>amyotrophic lateral sclerosis</li>
+<li class="indication-matched">amyotrophic lateral sclerosis<span class="indication-tag">📰 漸凍症</span></li>
 <li>amyotrohpic lateral sclerosis type 22</li>
 <li>軸向脊椎骨幹骺端發育不良 (axial spondylometaphyseal dysplasia)</li>
 </ul></li>
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/pemigatinib/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（4 則）
+
+### [鍾麗淇近況丨9月傳患漸凍人症入ICU 梁靖琪每周探望鍾麗淇揭近況：一直給予陪伴與支持](https://news.google.com/rss/articles/CBMinwRBVV95cUxObzlvNTJNSTA0VFJ4eFo5cFRveEs5SDR5a3VGNlpsMFF3SEdjMXVYUWdfTlZiQ1lmUjBwUmNQWE10UzN2VGxfWGl4WFRkMkJqUUs1QXMtaHNsZ18wNnRvdFpENkhrMGwyMEQ4QUNXclp2dGM4MzZBQnJFeUk0dklianRFczgyTlExSTI2NmFmMkN1TENIMU9MbjdWa3Y3V253V29CLW9NY1U1TW5XMi11dXcyeE1vNXVwdkozV29odGV4U1lYd09rbl81MUZKSUFyaTZQSHh3T0JLdHFOT2JBVVdSS1V3N0lDLU4tRVZCTkVQTmZwR25EcUxfS2xvTHI5UExickRPOTIxcGFoZ3JyVzRCTGRpZEpQSVg3WEpYaGZXZWpVMU5XcFpTTGMyVWI5X0R4Z0JWR1hjTENwVko5akY4TF9sa0ZTZi1QbmdvNjJOeXMtdXNTbXlwRVVkaF90RkRXOWFoeUFycW5oanhlaVlTUk1maFlmM29ETV90R3dzUWpZcDZmU3VyQk9sLWxTaWlTQ0UwU1dGUmRZUHg0Z2dPYk5nQU8xdnRUc25mVjhlYXRCSWxmajhVWVcxWUl2SEJQVGszOTctRlBfVHkzYU51bVphR1RqVUNXdXd3RW0xTk8tNFN5YWJWckx3TzJaQTROd3hLajhJQ0hCNnlUMEVsNExuNFBJenQ4YXBmc2RXWExtY285VFpLQWVFOGs?oc=5)
+
+2026-12-10 <span class="news-indication-tag">漸凍人症</span>
+
+<span class="news-basis">對應：「漸凍人症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMinwRBVV95cUxObzlvNTJNSTA0VFJ4eFo5cFRveEs5SDR5a3VGNlpsMFF3SEdjMXVYUWdfTlZiQ1lmUjBwUmNQWE10UzN2VGxfWGl4WFRkMkJqUUs1QXMtaHNsZ18wNnRvdFpENkhrMGwyMEQ4QUNXclp2dGM4MzZBQnJFeUk0dklianRFczgyTlExSTI2NmFmMkN1TENIMU9MbjdWa3Y3V253V29CLW9NY1U1TW5XMi11dXcyeE1vNXVwdkozV29odGV4U1lYd09rbl81MUZKSUFyaTZQSHh3T0JLdHFOT2JBVVdSS1V3N0lDLU4tRVZCTkVQTmZwR25EcUxfS2xvTHI5UExickRPOTIxcGFoZ3JyVzRCTGRpZEpQSVg3WEpYaGZXZWpVMU5XcFpTTGMyVWI5X0R4Z0JWR1hjTENwVko5akY4TF9sa0ZTZi1QbmdvNjJOeXMtdXNTbXlwRVVkaF90RkRXOWFoeUFycW5oanhlaVlTUk1maFlmM29ETV90R3dzUWpZcDZmU3VyQk9sLWxTaWlTQ0UwU1dGUmRZUHg0Z2dPYk5nQU8xdnRUc25mVjhlYXRCSWxmajhVWVcxWUl2SEJQVGszOTctRlBfVHkzYU51bVphR1RqVUNXdXd3RW0xTk8tNFN5YWJWckx3TzJaQTROd3hLajhJQ0hCNnlUMEVsNExuNFBJenQ4YXBmc2RXWExtY285VFpLQWVFOGs?oc=5)
+
+---
+
+### [鍾麗淇傳患漸凍人症已出院 細女生日都冇露面 梁靖琪揭病況：能自理生活、有外出](https://news.google.com/rss/articles/CBMi9ANBVV95cUxNOEZscl82WGVNMnVpUHc3Z0dSeWVPaEVGTFVhMzI2WUowTVZsZWtxWDdKQWxuT1NIQzY0aldqVlBGT3VZOV9XSEFaYnFaS1NKNnVidVRPQkd6TTJ1LVh6TUU3bU1FQ2NRTnU3MUFnN3dMMXBKQnB2Vkc0eTN0SUxLSmRudl80RkgySFdGTEdQNmtaOGJ4SFRGMDlfaXctRDJ1UloxeExpdjZ0c2JHb2N6SzNYOGF2cU5kZHNhV1lUand3RkE4Z2h2M3ZWdDVESGNLOUUtNGg1ZWFZbno3SnVmUVhkSEFyQ1o4RTNuSHR5MVhOTFdsaGNHQUtFNzlSUzhsY1BNMURDNUZrUVRrY2JTempQLUZiWDJyNEYzQUU2ZWJjdndTQ1gzUjdiTDhxU2h5dFBGYlNNSEtYQ25peVhNZm1FdC1oUnh2Q3V0SVBnTEZZQkhHcTBpUUg3NDZhTGFWUkg1S0lkTGo1Q2NhT2NON0x0WU1BMFUwc0NueVdWbHNPOVIyM3JreUlkT0tRXy1MQkpwdkxPMEZwMUFEYlhYd01UVXhUM1FPZzFTVEhsVnBfQmJxQU9Gc25tVlFpejJ6MzZEUnZ5aXJfSUtVTFhhdUhidGhBMTdEcUl3MGp1WlVtWkxtTXVyenZyREhBU1ZQa2R5WQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">漸凍人症</span>
+
+<span class="news-basis">對應：「漸凍人症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMi9ANBVV95cUxNOEZscl82WGVNMnVpUHc3Z0dSeWVPaEVGTFVhMzI2WUowTVZsZWtxWDdKQWxuT1NIQzY0aldqVlBGT3VZOV9XSEFaYnFaS1NKNnVidVRPQkd6TTJ1LVh6TUU3bU1FQ2NRTnU3MUFnN3dMMXBKQnB2Vkc0eTN0SUxLSmRudl80RkgySFdGTEdQNmtaOGJ4SFRGMDlfaXctRDJ1UloxeExpdjZ0c2JHb2N6SzNYOGF2cU5kZHNhV1lUand3RkE4Z2h2M3ZWdDVESGNLOUUtNGg1ZWFZbno3SnVmUVhkSEFyQ1o4RTNuSHR5MVhOTFdsaGNHQUtFNzlSUzhsY1BNMURDNUZrUVRrY2JTempQLUZiWDJyNEYzQUU2ZWJjdndTQ1gzUjdiTDhxU2h5dFBGYlNNSEtYQ25peVhNZm1FdC1oUnh2Q3V0SVBnTEZZQkhHcTBpUUg3NDZhTGFWUkg1S0lkTGo1Q2NhT2NON0x0WU1BMFUwc0NueVdWbHNPOVIyM3JreUlkT0tRXy1MQkpwdkxPMEZwMUFEYlhYd01UVXhUM1FPZzFTVEhsVnBfQmJxQU9Gc25tVlFpejJ6MzZEUnZ5aXJfSUtVTFhhdUhidGhBMTdEcUl3MGp1WlVtWkxtTXVyenZyREhBU1ZQa2R5WQ?oc=5)
+
+---
 
 ### [HER2陽性乳癌術後殘存腫瘤 抗體藥物複合體成升級治療關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeGtLdEJ4WkVFbVJWU21wTDhmd21uclczX0FBUTlCWVktNVJSTWJTVGlIUGxvZXFicVdvaTBvcXhhUVRyX3pkUEJnbUFfbGdNVXB5aFlhRWhObTNDdTZJNzhnTnFOQWcyZG9ZdjBnaEN6bUJhVEtaN3VrNnFKd0xmX05Pc3pTd1ZnTHVmWS1KazlROHd2VHJfSW1NemU3aVgzZFQzczJlZGVMVlphc0Y3bm9jLVhHUmFLM1Z6WkdSYmFXN2dLMkM5dThTSTR2anpvRm91bzBxTTFaeUZnTEJCT1ZGMnE3OUpuZUxmYjV5RWdyZGx0QlM2dTViVkJCQUw1NlQ0QjVrZXp2aC1MT3RPWm9uNkNKUWszZXk3NVdxNkxjNzJnY1NOWG55ellKRmo4TmNNbU1SOWFUNlZhQnFrSFJ2dDZ2c2FnNWllOVZ3aC1rcVIwTVZqbVNQdFhtVFUtckZ0MERSRUo5R3NEZHc?oc=5)
 
@@ -50,6 +70,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「HER2陽性乳癌」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeGtLdEJ4WkVFbVJWU21wTDhmd21uclczX0FBUTlCWVktNVJSTWJTVGlIUGxvZXFicVdvaTBvcXhhUVRyX3pkUEJnbUFfbGdNVXB5aFlhRWhObTNDdTZJNzhnTnFOQWcyZG9ZdjBnaEN6bUJhVEtaN3VrNnFKd0xmX05Pc3pTd1ZnTHVmWS1KazlROHd2VHJfSW1NemU3aVgzZFQzczJlZGVMVlphc0Y3bm9jLVhHUmFLM1Z6WkdSYmFXN2dLMkM5dThTSTR2anpvRm91bzBxTTFaeUZnTEJCT1ZGMnE3OUpuZUxmYjV5RWdyZGx0QlM2dTViVkJCQUw1NlQ0QjVrZXp2aC1MT3RPWm9uNkNKUWszZXk3NVdxNkxjNzJnY1NOWG55ellKRmo4TmNNbU1SOWFUNlZhQnFrSFJ2dDZ2c2FnNWllOVZ3aC1rcVIwTVZqbVNQdFhtVFUtckZ0MERSRUo5R3NEZHc?oc=5)
+
+---
+
+### [討論牆 | 漸凍症病程急猛！醫盼放寬檢測標準 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0VzhhSnFGSF9YZk1zMjFHRXFKWFV6STBmal9Hek9qRkdFTWJzc2NVSFpPbEhKVWdINXhydnFyQ2lvR0VMZ0s1bGRBTElVS19Ta1ZvcWYtak11RmdMcVFWTmxESXQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">漸凍症</span>
+
+<span class="news-basis">對應：「漸凍症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0VzhhSnFGSF9YZk1zMjFHRXFKWFV6STBmal9Hek9qRkdFTWJzc2NVSFpPbEhKVWdINXhydnFyQ2lvR0VMZ0s1bGRBTElVS19Ta1ZvcWYtak11RmdMcVFWTmxESXQ?oc=5)
 
 ---
 

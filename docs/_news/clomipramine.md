@@ -1,16 +1,109 @@
 ---
-layout: id_redirect
-permalink: /news/clomipramine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Clomipramine 相關新聞"
+parent: 健康新聞
 nav_exclude: true
+description: "Clomipramine 的相關健康新聞報導。預測適應症 8 個。"
+permalink: /news/clomipramine/
+last_modified_at: 2026-12-13
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/clomipramine/">
-<meta http-equiv="refresh" content="0; url=/drugs/clomipramine/">
-<script>location="/drugs/clomipramine/"</script>
-<a href="/drugs/clomipramine/">/drugs/clomipramine/</a>
-</html>
+
+# Clomipramine 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Clomipramine 有什麼相關新聞？">
+<strong>Clomipramine</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 8 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Clomipramine 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>證據等級</strong>: L3</li>
+<li><strong>預測適應症（8 個）</strong>:<ul>
+<li>焦慮症 (anxiety disorder)</li>
+<li>嬰兒良性陣發性斜頸 (benign paroxysmal torticollis of infancy)</li>
+<li>妄想型人格障礙 (paranoid personality disorder)</li>
+<li>schizotypal personality disorder</li>
+<li>分裂樣人格障礙 (schizoid personality disorder)</li>
+<li>histrionic personality disorder (disease)</li>
+<li>懼曠症 (agoraphobia)</li>
+<li>注意力不足過動症 (attention deficit-hyperactivity disorder)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/clomipramine/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（2 則）
+
+### [特朗普批美聯儲加息：他們患上了通脹焦慮症](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5paFZYb0V5TGg0M3d0NzJPV2dURXlVdExrVmFHZ0R4WDliZjBnTWxwZVkxTlQ5Mkhnd0k2bzc0bTRKclR5b1d4RGx0NXN4NndWbDlHMTNlYklHMGhhRU1xVXBsem55QVU?oc=5)
+
+2026-12-10 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L3）</span>
+
+來源: [中國評論新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5paFZYb0V5TGg0M3d0NzJPV2dURXlVdExrVmFHZ0R4WDliZjBnTWxwZVkxTlQ5Mkhnd0k2bzc0bTRKclR5b1d4RGx0NXN4NndWbDlHMTNlYklHMGhhRU1xVXBsem55QVU?oc=5)
+
+---
+
+### [「國民黨2028焦慮症提前發作」她揪選後一幕曝藍營死胡同](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44VHVPM3EzNXczS1JOTlp2eVVJR2lNUW95LW9QdzNLWWJkOER6Q3F6TW9LbnZCLWFvRnhiNWh0U2R1ZWVxdXFGWtIBTEFVX3lxTE42Y3l2bC1ucG43V29WVTBlNTNhUlNlZUpuVVhSSUFsT3NOV0xpZnlmampFRTVzMnNWdjVwZnBNUWIzbkMwd2dqQXdxZmc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L3）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44VHVPM3EzNXczS1JOTlp2eVVJR2lNUW95LW9QdzNLWWJkOER6Q3F6TW9LbnZCLWFvRnhiNWh0U2R1ZWVxdXFGWtIBTEFVX3lxTE42Y3l2bC1ucG43V29WVTBlNTNhUlNlZUpuVVhSSUFsT3NOV0xpZnlmampFRTVzMnNWdjVwZnBNUWIzbkMwd2dqQXdxZmc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

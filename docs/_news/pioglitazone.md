@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pioglitazone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Pioglitazone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Pioglitazone 有什麼相關新聞？">
-<strong>Pioglitazone</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Pioglitazone</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [禮來口服GLP-1新藥Foundayo獲美核准！免空腹服用攻第二型糖尿病 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFBZemtORFRUcHU5Zjd3YUQ3VGk0eXZXUkpKc29WUVBoUC13dEV3OUVFSmEyV3A4alVhd2RaYjRBTnZQR3JLZFdEYnFsVlBOZ2p5ME9iLU94WWR3OTAzX0Zhc3gyMDhBbVZBSVFkZFVjank3UTVQZDJZ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">第二型糖尿病</span>
+
+<span class="news-basis">對應：「第二型糖尿病」→ 原適應症</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFBZemtORFRUcHU5Zjd3YUQ3VGk0eXZXUkpKc29WUVBoUC13dEV3OUVFSmEyV3A4alVhd2RaYjRBTnZQR3JLZFdEYnFsVlBOZ2p5ME9iLU94WWR3OTAzX0Zhc3gyMDhBbVZBSVFkZFVjank3UTVQZDJZ?oc=5)
+
+---
 
 ### [糖尿病婦頻尿不適沒就醫！數日後竟併發敗血症](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBydnNGVG95MGxGMC1VZDdFVXpHbUhIeEdCUGFidEo2RkFfTllyYWZyZDF6RXlwUXRmTHp0RGZkSk9SRExpMmpHTi1zVlMzd0NiVEt3?oc=5)
 

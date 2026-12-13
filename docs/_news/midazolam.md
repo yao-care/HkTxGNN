@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Midazolam 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/midazolam/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Midazolam 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Midazolam 有什麼相關新聞？">
-<strong>Midazolam</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Midazolam</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（17 則）
+
+### [小水滴還在崩潰！選後失眠怒喊「絕交」 醫師一句話暖救援 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoRXVJenkzQXRsYjhoU0F5bjlwTmRlNlhLZGMybGt1RVFzQ0VKSmNIWnpMblVBZU03UHdCMDR2NW8ybmgxX2J4bjRhYWt2TEtoS3hwaXRHSmVpdkZua3lWTFNqNXc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L2）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoRXVJenkzQXRsYjhoU0F5bjlwTmRlNlhLZGMybGt1RVFzQ0VKSmNIWnpMblVBZU03UHdCMDR2NW8ybmgxX2J4bjRhYWt2TEtoS3hwaXRHSmVpdkZua3lWTFNqNXc?oc=5)
+
+---
+
+### [特朗普批美聯儲加息：他們患上了通脹焦慮症](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5paFZYb0V5TGg0M3d0NzJPV2dURXlVdExrVmFHZ0R4WDliZjBnTWxwZVkxTlQ5Mkhnd0k2bzc0bTRKclR5b1d4RGx0NXN4NndWbDlHMTNlYklHMGhhRU1xVXBsem55QVU?oc=5)
+
+2026-12-10 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 原適應症</span>
+
+來源: [中國評論新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5paFZYb0V5TGg0M3d0NzJPV2dURXlVdExrVmFHZ0R4WDliZjBnTWxwZVkxTlQ5Mkhnd0k2bzc0bTRKclR5b1d4RGx0NXN4NndWbDlHMTNlYklHMGhhRU1xVXBsem55QVU?oc=5)
+
+---
 
 ### [天冷不寧腿更難受！半夜痠麻難眠，別誤當失眠- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
 
@@ -42,6 +62,26 @@ last_modified_at: 2026-12-11
 <span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L2）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
+
+---
+
+### [「國民黨2028焦慮症提前發作」她揪選後一幕曝藍營死胡同](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44VHVPM3EzNXczS1JOTlp2eVVJR2lNUW95LW9QdzNLWWJkOER6Q3F6TW9LbnZCLWFvRnhiNWh0U2R1ZWVxdXFGWtIBTEFVX3lxTE42Y3l2bC1ucG43V29WVTBlNTNhUlNlZUpuVVhSSUFsT3NOV0xpZnlmampFRTVzMnNWdjVwZnBNUWIzbkMwd2dqQXdxZmc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44VHVPM3EzNXczS1JOTlp2eVVJR2lNUW95LW9QdzNLWWJkOER6Q3F6TW9LbnZCLWFvRnhiNWh0U2R1ZWVxdXFGWtIBTEFVX3lxTE42Y3l2bC1ucG43V29WVTBlNTNhUlNlZUpuVVhSSUFsT3NOV0xpZnlmampFRTVzMnNWdjVwZnBNUWIzbkMwd2dqQXdxZmc?oc=5)
+
+---
+
+### [女性更年期盜汗失眠別忍 逾9成可改善](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zdkdieDdUSWhqNGtmUHkwUnJza3FId0dlTjF1UzRHT1cyeTFrTlhxMTlPQmVJQVdTZ2ZUUDBabjVWcUNGVFBPYmtZMi1vRE1iYTZMMlhwLWt3Z2pxekhWeVB30gFnQVVfeXFMTUZPT2lUU1pPc212eWE1UWpoWWZIMzBLNzcya3c5dldpSW5xNTFZcUNQc2EweXV0N0czUEFjaFN4STQ2Y2phc1VQUm1rNVFyVXJSeXhNUnlkaWlWWmkxNjFFbGE2WVdnZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L2）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zdkdieDdUSWhqNGtmUHkwUnJza3FId0dlTjF1UzRHT1cyeTFrTlhxMTlPQmVJQVdTZ2ZUUDBabjVWcUNGVFBPYmtZMi1vRE1iYTZMMlhwLWt3Z2pxekhWeVB30gFnQVVfeXFMTUZPT2lUU1pPc212eWE1UWpoWWZIMzBLNzcya3c5dldpSW5xNTFZcUNQc2EweXV0N0czUEFjaFN4STQ2Y2phc1VQUm1rNVFyVXJSeXhNUnlkaWlWWmkxNjFFbGE2WVdnZw?oc=5)
 
 ---
 

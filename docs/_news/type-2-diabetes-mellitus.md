@@ -3,9 +3,9 @@ layout: default
 title: "第二型糖尿病 (type 2 diabetes mellitus) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "第二型糖尿病 (type 2 diabetes mellitus) 的相關健康新聞報導。1 則新聞、4 個相關藥物。"
+description: "第二型糖尿病 (type 2 diabetes mellitus) 的相關健康新聞報導。2 則新聞、4 個相關藥物。"
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # 第二型糖尿病 (type 2 diabetes mellitus) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="第二型糖尿病 (type 2 diabetes mellitus) 有什麼相關新聞？">
-<strong>第二型糖尿病 (type 2 diabetes mellitus)</strong> 目前有 <strong>1 則</strong>相關新聞報導，4 個相關藥物。
+<strong>第二型糖尿病 (type 2 diabetes mellitus)</strong> 目前有 <strong>2 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [禮來口服GLP-1新藥Foundayo獲美核准！免空腹服用攻第二型糖尿病 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFBZemtORFRUcHU5Zjd3YUQ3VGk0eXZXUkpKc29WUVBoUC13dEV3OUVFSmEyV3A4alVhd2RaYjRBTnZQR3JLZFdEYnFsVlBOZ2p5ME9iLU94WWR3OTAzX0Zhc3gyMDhBbVZBSVFkZFVjank3UTVQZDJZ?oc=5)
+
+2026-12-12
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFBZemtORFRUcHU5Zjd3YUQ3VGk0eXZXUkpKc29WUVBoUC13dEV3OUVFSmEyV3A4alVhd2RaYjRBTnZQR3JLZFdEYnFsVlBOZ2p5ME9iLU94WWR3OTAzX0Zhc3gyMDhBbVZBSVFkZFVjank3UTVQZDJZ?oc=5)
+
+---
 
 ### [糖友小心「隱形腎損傷」！4成第二型糖尿病患者沒有蛋白尿，腎臟已受傷](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BOERQckk0aXFLNzNWV3VPX2F2MkNlZEhoY1Q3b3ZoUEhmTnlKOEk2VVVHX3BJLThKT00zS21wbE9VOUhDUFYzSm1law?oc=5)
 

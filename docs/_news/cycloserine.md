@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cycloserine 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Cycloserine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Cycloserine 有什麼相關新聞？">
-<strong>Cycloserine</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cycloserine</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（17 則）
 
 ### [胰臟癌術後胃輕癱怎麼辦？北榮雷射加傳統針灸 助83歲婦拔除鼻胃管恢復經口進食](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPcURnX2VjckhJZWJhMEtqM2RJaUllSkowbmQtVWFCSU5yNzNvbE45a21JMU4yMTVxNXhLU256Q0FNTzVNNnJuUWhsVEJpaDdsWTdXa09oU3lPdG55dEQ0TUR6YnJzaGQ5RUtaamRxMXRPUmJETG9pcC1OR2Q5eTU1UXBnb0JTNUZFWGlULTVPNG1MUXVsZzRnLUstTUhhSHVUYUFiR0diRXdtV2R1a1dGYktQbTFQdVlNMHdvNnNQZVRUWG9Lall2UG45MEt0QjhJMnF4X0x5c1gza1N5YVN5ZDNDcnVjRXFZTnZjSnZ0bFR0M3lSbU1tYzhoVmFGSktTVWtJb1lmSXF5VE5PczZqelpMaE5wSWdJUjVxRHFDNjVDOVVzZWlZajh1SC1QQTVlak5ic0QxaHhTaUdlb19wWDNJbVRmb3BVUXVxRDFNMXVqTTR5Rzk4eHMtb2Rfd3U3UlNSOUhBaVJ3LU1LTUp6elQ2WURRdWx6ajhoOGU2ZmJja3d2d3hCbldqQjlOb09ReGQ3TXB0emtWSHpXLVo4T0piREZ3VHZKLV81UDEzMmhmUjVhekJnWklkRWlfcUh6ZTVkc2V3ajhNRHluVG5WNlZiN3pzRTR4S1hqdzB1SmxrcDIzVDhWc0RRQmg1RDVW?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [小水滴還在崩潰！選後失眠怒喊「絕交」 醫師一句話暖救援 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoRXVJenkzQXRsYjhoU0F5bjlwTmRlNlhLZGMybGt1RVFzQ0VKSmNIWnpMblVBZU03UHdCMDR2NW8ybmgxX2J4bjRhYWt2TEtoS3hwaXRHSmVpdkZua3lWTFNqNXc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoRXVJenkzQXRsYjhoU0F5bjlwTmRlNlhLZGMybGt1RVFzQ0VKSmNIWnpMblVBZU03UHdCMDR2NW8ybmgxX2J4bjRhYWt2TEtoS3hwaXRHSmVpdkZua3lWTFNqNXc?oc=5)
+
+---
+
 ### [天冷不寧腿更難受！半夜痠麻難眠，別誤當失眠- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
 
 2026-12-09 <span class="news-indication-tag">失眠</span>
@@ -58,6 +68,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
+
+---
+
+### [女性更年期盜汗失眠別忍 逾9成可改善](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zdkdieDdUSWhqNGtmUHkwUnJza3FId0dlTjF1UzRHT1cyeTFrTlhxMTlPQmVJQVdTZ2ZUUDBabjVWcUNGVFBPYmtZMi1vRE1iYTZMMlhwLWt3Z2pxekhWeVB30gFnQVVfeXFMTUZPT2lUU1pPc212eWE1UWpoWWZIMzBLNzcya3c5dldpSW5xNTFZcUNQc2EweXV0N0czUEFjaFN4STQ2Y2phc1VQUm1rNVFyVXJSeXhNUnlkaWlWWmkxNjFFbGE2WVdnZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zdkdieDdUSWhqNGtmUHkwUnJza3FId0dlTjF1UzRHT1cyeTFrTlhxMTlPQmVJQVdTZ2ZUUDBabjVWcUNGVFBPYmtZMi1vRE1iYTZMMlhwLWt3Z2pxekhWeVB30gFnQVVfeXFMTUZPT2lUU1pPc212eWE1UWpoWWZIMzBLNzcya3c5dldpSW5xNTFZcUNQc2EweXV0N0czUEFjaFN4STQ2Y2phc1VQUm1rNVFyVXJSeXhNUnlkaWlWWmkxNjFFbGE2WVdnZw?oc=5)
 
 ---
 

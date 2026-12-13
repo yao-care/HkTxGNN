@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Lurbinectedin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/lurbinectedin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Lurbinectedin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Lurbinectedin 有什麼相關新聞？">
-<strong>Lurbinectedin</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Lurbinectedin</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-12
 <li>多發性內分泌腫瘤 (multiple endocrine neoplasia)</li>
 <li>HIV 感染 (HIV infectious disease)</li>
 <li>類風濕性關節炎 (rheumatoid arthritis)</li>
-<li>amyotrophic lateral sclerosis</li>
+<li class="indication-matched">amyotrophic lateral sclerosis<span class="indication-tag">📰 漸凍症</span></li>
 <li>巨細胞病毒感染 (cytomegalovirus infection)</li>
 <li>猴免疫缺陷病毒感染 (simian immunodeficiency virus infection)</li>
 <li>貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)</li>
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（9 則）
+
+### [鍾麗淇近況丨9月傳患漸凍人症入ICU 梁靖琪每周探望鍾麗淇揭近況：一直給予陪伴與支持](https://news.google.com/rss/articles/CBMinwRBVV95cUxObzlvNTJNSTA0VFJ4eFo5cFRveEs5SDR5a3VGNlpsMFF3SEdjMXVYUWdfTlZiQ1lmUjBwUmNQWE10UzN2VGxfWGl4WFRkMkJqUUs1QXMtaHNsZ18wNnRvdFpENkhrMGwyMEQ4QUNXclp2dGM4MzZBQnJFeUk0dklianRFczgyTlExSTI2NmFmMkN1TENIMU9MbjdWa3Y3V253V29CLW9NY1U1TW5XMi11dXcyeE1vNXVwdkozV29odGV4U1lYd09rbl81MUZKSUFyaTZQSHh3T0JLdHFOT2JBVVdSS1V3N0lDLU4tRVZCTkVQTmZwR25EcUxfS2xvTHI5UExickRPOTIxcGFoZ3JyVzRCTGRpZEpQSVg3WEpYaGZXZWpVMU5XcFpTTGMyVWI5X0R4Z0JWR1hjTENwVko5akY4TF9sa0ZTZi1QbmdvNjJOeXMtdXNTbXlwRVVkaF90RkRXOWFoeUFycW5oanhlaVlTUk1maFlmM29ETV90R3dzUWpZcDZmU3VyQk9sLWxTaWlTQ0UwU1dGUmRZUHg0Z2dPYk5nQU8xdnRUc25mVjhlYXRCSWxmajhVWVcxWUl2SEJQVGszOTctRlBfVHkzYU51bVphR1RqVUNXdXd3RW0xTk8tNFN5YWJWckx3TzJaQTROd3hLajhJQ0hCNnlUMEVsNExuNFBJenQ4YXBmc2RXWExtY285VFpLQWVFOGs?oc=5)
+
+2026-12-10 <span class="news-indication-tag">漸凍人症</span>
+
+<span class="news-basis">對應：「漸凍人症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMinwRBVV95cUxObzlvNTJNSTA0VFJ4eFo5cFRveEs5SDR5a3VGNlpsMFF3SEdjMXVYUWdfTlZiQ1lmUjBwUmNQWE10UzN2VGxfWGl4WFRkMkJqUUs1QXMtaHNsZ18wNnRvdFpENkhrMGwyMEQ4QUNXclp2dGM4MzZBQnJFeUk0dklianRFczgyTlExSTI2NmFmMkN1TENIMU9MbjdWa3Y3V253V29CLW9NY1U1TW5XMi11dXcyeE1vNXVwdkozV29odGV4U1lYd09rbl81MUZKSUFyaTZQSHh3T0JLdHFOT2JBVVdSS1V3N0lDLU4tRVZCTkVQTmZwR25EcUxfS2xvTHI5UExickRPOTIxcGFoZ3JyVzRCTGRpZEpQSVg3WEpYaGZXZWpVMU5XcFpTTGMyVWI5X0R4Z0JWR1hjTENwVko5akY4TF9sa0ZTZi1QbmdvNjJOeXMtdXNTbXlwRVVkaF90RkRXOWFoeUFycW5oanhlaVlTUk1maFlmM29ETV90R3dzUWpZcDZmU3VyQk9sLWxTaWlTQ0UwU1dGUmRZUHg0Z2dPYk5nQU8xdnRUc25mVjhlYXRCSWxmajhVWVcxWUl2SEJQVGszOTctRlBfVHkzYU51bVphR1RqVUNXdXd3RW0xTk8tNFN5YWJWckx3TzJaQTROd3hLajhJQ0hCNnlUMEVsNExuNFBJenQ4YXBmc2RXWExtY285VFpLQWVFOGs?oc=5)
+
+---
+
+### [鍾麗淇傳患漸凍人症已出院 細女生日都冇露面 梁靖琪揭病況：能自理生活、有外出](https://news.google.com/rss/articles/CBMi9ANBVV95cUxNOEZscl82WGVNMnVpUHc3Z0dSeWVPaEVGTFVhMzI2WUowTVZsZWtxWDdKQWxuT1NIQzY0aldqVlBGT3VZOV9XSEFaYnFaS1NKNnVidVRPQkd6TTJ1LVh6TUU3bU1FQ2NRTnU3MUFnN3dMMXBKQnB2Vkc0eTN0SUxLSmRudl80RkgySFdGTEdQNmtaOGJ4SFRGMDlfaXctRDJ1UloxeExpdjZ0c2JHb2N6SzNYOGF2cU5kZHNhV1lUand3RkE4Z2h2M3ZWdDVESGNLOUUtNGg1ZWFZbno3SnVmUVhkSEFyQ1o4RTNuSHR5MVhOTFdsaGNHQUtFNzlSUzhsY1BNMURDNUZrUVRrY2JTempQLUZiWDJyNEYzQUU2ZWJjdndTQ1gzUjdiTDhxU2h5dFBGYlNNSEtYQ25peVhNZm1FdC1oUnh2Q3V0SVBnTEZZQkhHcTBpUUg3NDZhTGFWUkg1S0lkTGo1Q2NhT2NON0x0WU1BMFUwc0NueVdWbHNPOVIyM3JreUlkT0tRXy1MQkpwdkxPMEZwMUFEYlhYd01UVXhUM1FPZzFTVEhsVnBfQmJxQU9Gc25tVlFpejJ6MzZEUnZ5aXJfSUtVTFhhdUhidGhBMTdEcUl3MGp1WlVtWkxtTXVyenZyREhBU1ZQa2R5WQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">漸凍人症</span>
+
+<span class="news-basis">對應：「漸凍人症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMi9ANBVV95cUxNOEZscl82WGVNMnVpUHc3Z0dSeWVPaEVGTFVhMzI2WUowTVZsZWtxWDdKQWxuT1NIQzY0aldqVlBGT3VZOV9XSEFaYnFaS1NKNnVidVRPQkd6TTJ1LVh6TUU3bU1FQ2NRTnU3MUFnN3dMMXBKQnB2Vkc0eTN0SUxLSmRudl80RkgySFdGTEdQNmtaOGJ4SFRGMDlfaXctRDJ1UloxeExpdjZ0c2JHb2N6SzNYOGF2cU5kZHNhV1lUand3RkE4Z2h2M3ZWdDVESGNLOUUtNGg1ZWFZbno3SnVmUVhkSEFyQ1o4RTNuSHR5MVhOTFdsaGNHQUtFNzlSUzhsY1BNMURDNUZrUVRrY2JTempQLUZiWDJyNEYzQUU2ZWJjdndTQ1gzUjdiTDhxU2h5dFBGYlNNSEtYQ25peVhNZm1FdC1oUnh2Q3V0SVBnTEZZQkhHcTBpUUg3NDZhTGFWUkg1S0lkTGo1Q2NhT2NON0x0WU1BMFUwc0NueVdWbHNPOVIyM3JreUlkT0tRXy1MQkpwdkxPMEZwMUFEYlhYd01UVXhUM1FPZzFTVEhsVnBfQmJxQU9Gc25tVlFpejJ6MzZEUnZ5aXJfSUtVTFhhdUhidGhBMTdEcUl3MGp1WlVtWkxtTXVyenZyREhBU1ZQa2R5WQ?oc=5)
+
+---
 
 ### [血清素代謝異常與反應性關節炎關聯性研究取得新進展](https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5)
 
@@ -51,6 +71,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5)
+
+---
+
+### [討論牆 | 漸凍症病程急猛！醫盼放寬檢測標準 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0VzhhSnFGSF9YZk1zMjFHRXFKWFV6STBmal9Hek9qRkdFTWJzc2NVSFpPbEhKVWdINXhydnFyQ2lvR0VMZ0s1bGRBTElVS19Ta1ZvcWYtak11RmdMcVFWTmxESXQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">漸凍症</span>
+
+<span class="news-basis">對應：「漸凍症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0VzhhSnFGSF9YZk1zMjFHRXFKWFV6STBmal9Hek9qRkdFTWJzc2NVSFpPbEhKVWdINXhydnFyQ2lvR0VMZ0s1bGRBTElVS19Ta1ZvcWYtak11RmdMcVFWTmxESXQ?oc=5)
 
 ---
 

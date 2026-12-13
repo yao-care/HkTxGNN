@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Dexrazoxane 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # Dexrazoxane 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Dexrazoxane 有什麼相關新聞？">
-<strong>Dexrazoxane</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Dexrazoxane</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [女性最容易中！這習慣沒改 泌尿道感染恐一再復發 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTdHdMNlpsTlVKWDlHV2V6aDFXNmlhemc1NGxQVHkwQnVJOWVZRDlqT2N0d2FYVndUS1BOUG01bWNJMUU4b1BwRWs2VXVuY2x3Nno4?oc=5)
+
+2026-12-09 <span class="news-indication-tag">泌尿道感染</span>
+
+<span class="news-basis">對應：「泌尿道感染」→ 預測適應症「泌尿道感染 (urinary tract infection (disease))」（L5）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTdHdMNlpsTlVKWDlHV2V6aDFXNmlhemc1NGxQVHkwQnVJOWVZRDlqT2N0d2FYVndUS1BOUG01bWNJMUU4b1BwRWs2VXVuY2x3Nno4?oc=5)
+
+---
 
 ### [喉嚨痛狂流口水？小心會厭炎奪命](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wZjU3QUlZV29KVFBlNXRDQW9hUWdaeDVkNXhCYjdOMnNEZFduM1NlVzdVWkNRSko3ZkphMjliVDlsSThHWnpob3JiWXlFZzVWU2dHYw?oc=5)
 
