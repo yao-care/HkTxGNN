@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Lanadelumab 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Lanadelumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Lanadelumab 有什麼相關新聞？">
-<strong>Lanadelumab</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Lanadelumab</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
 
 ### [劉明珠突發胰臟炎 水米不進暴瘦10斤](https://news.google.com/rss/articles/CBMilAFBVV95cUxOU3hDVjgta1Vkd0c3Y0JmWUpkTmhuQW1iZGxCMndDcEM3dGNZN18taUZ5V05SMnZhUm80U190cjNkWnBHdnVJakhjSU1BVkVrTVpGU1VsdTNSVW53RDR4QXVVS2JSOHBzUmxJOU5wVWJpbEpfWUVMUkxPaE5fSTFlTXF5T2JSN2c0bjZNTjlmcWg0U01a?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「胰臟炎」→ 預測適應症「pancreatitis」（L5）</span>
 
 來源: [Singtaousa](https://news.google.com/rss/articles/CBMilAFBVV95cUxOU3hDVjgta1Vkd0c3Y0JmWUpkTmhuQW1iZGxCMndDcEM3dGNZN18taUZ5V05SMnZhUm80U190cjNkWnBHdnVJakhjSU1BVkVrTVpGU1VsdTNSVW53RDR4QXVVS2JSOHBzUmxJOU5wVWJpbEpfWUVMUkxPaE5fSTFlTXF5T2JSN2c0bjZNTjlmcWg0U01a?oc=5)
+
+---
+
+### [台南成醫上腹隱痛可能急性胰臟炎莫輕忽 - LIFE 生活網](https://news.google.com/rss/articles/CBMinwJBVV95cUxPazRUcFMzcTZFS2lrbzh5bVdoU3ZVV1pOMXBEekVWWXhoX05aME04VDB1VW1yLU43eDRvRU9zSm94dmVzN192N25XOWRDcHBCenkzVnRPaXhCV0VFdnQxd1VMcHZOT0wxT1d6bzF4VTFNejREUEVJNTdfWnF4eXlUN2tIZlJGRHVESERJTFIzNGZIbk1udllNU0VJTHVXWi1Ka1pIdzNIT3BhZk1OYkpueUdsYVFGRHlqTE9UTVBta2lWdGhKTmZoRGNabVlKQWV3QmdzSVZNM1doa21ZcXFUa2w0eGhJb3BLVnZhekl6NmVrUUJVZWZ5ZHZDQ1pNZnYxQ3JNdThpeldRaEJYeE5VN19kdG1meXhPcEtYVWcyRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">胰臟炎</span>
+
+<span class="news-basis">對應：「胰臟炎」→ 預測適應症「pancreatitis」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMinwJBVV95cUxPazRUcFMzcTZFS2lrbzh5bVdoU3ZVV1pOMXBEekVWWXhoX05aME04VDB1VW1yLU43eDRvRU9zSm94dmVzN192N25XOWRDcHBCenkzVnRPaXhCV0VFdnQxd1VMcHZOT0wxT1d6bzF4VTFNejREUEVJNTdfWnF4eXlUN2tIZlJGRHVESERJTFIzNGZIbk1udllNU0VJTHVXWi1Ka1pIdzNIT3BhZk1OYkpueUdsYVFGRHlqTE9UTVBta2lWdGhKTmZoRGNabVlKQWV3QmdzSVZNM1doa21ZcXFUa2w0eGhJb3BLVnZhekl6NmVrUUJVZWZ5ZHZDQ1pNZnYxQ3JNdThpeldRaEJYeE5VN19kdG1meXhPcEtYVWcyRQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Hydroxyurea 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Hydroxyurea 相關新聞
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-12
 </div>
 
 ## 相關新聞（50 則）
+
+### [「吃辣必拉」容易胃潰瘍、大腸癌？四川、泰國人愛吃辣，胃癌卻沒比較多！醫揭麻辣鍋「2地雷」才傷胃 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObkFWdVZDWlp4MnpGVVI3Z2pUMDhPbEVUamNNR1JkcHhlaVdFNE1VM1haSWFJTkpDWnFwN0EtX0MxR0xWNDBxUnNsT1N4VzdkWnBuei1pa09Bak5VWnVVaWRCMTU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">胃癌</span> <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">胃潰瘍</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObkFWdVZDWlp4MnpGVVI3Z2pUMDhPbEVUamNNR1JkcHhlaVdFNE1VM1haSWFJTkpDWnFwN0EtX0MxR0xWNDBxUnNsT1N4VzdkWnBuei1pa09Bak5VWnVVaWRCMTU?oc=5)
+
+---
 
 ### [大腸癌｜內地夫妻一同患直腸癌！醫生揭1致癌原因 腸癌13成因要小心 - U Food](https://news.google.com/rss/articles/CBMirwNBVV95cUxPdzlRNGU1WVR1eHJSeVZQSDNNLUhXSTJrZVp0S2MzQjEyZFBTaHNLcmFuVTUxTUNObmlQSHdXcHYzLUhwc3VvOHVxblJqeFJJNHpNczdfTnJQbV9BaFNfT09jNGNSWl9Sbm42NzBRRHJUcnFrSHdZU05sR1h4OGNSem1GdFRPLWIwV1ZZdkdIMnZNUDA5WHNnaE9Lc3E2OWN3SDNOWHZWMlBMN0s2NjRELUpfcGlqUU5UVEp0RTNjbTh5dEJLYVNJX1VIaFFucVpwUGs2ZmpLNEhUTUJDQnBLV2RrdGFJek01R18wcmlSNC1BdktaTmY5VzMzV0VMUzY0U1ByZHM5M0hweEVmZnpkMkgwS1MxTXZCaEZDUGNrVlBBd0RUV1dWSWhHQVg3N0pXS3FHeW54TFMzRVhXZlUteWVEbmdWSmdsNGpqTE1UT1VqbWVHdmM0MXJzRlRhVHh2RVZCMVR1MXlNSTdWcGd5UlJyUWRVWDdlN2FfVHMwaDR4R1AzOWFZcGdYTGg5cDdsNzJINFhQdGVlSGt5aTRWOXFMSFA5dXVuWC1Cc19hZw?oc=5)
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMiugNBVV95cUxNQ0xKampSZUNRTHNTU25mX0pjUVd3MkxUSUpoQTN0bDd1YlI4UkI5QUpEdlBfandLdnhVUjNRcjBUaGpjUXl0RnlQOHU5Z3VnYXYySmFMM3dERVlxNGI3LXowd25kdjBQczdBQkdIMWdHVjhsdDk3ZlVaYXZDeTY2RGVTUHZhSVVDdUtpendwOHBUUTQzR2NvazIwUk9EQmhPWGRiZXl5WTUwUXEzc3JiU1BFdzB4MUdzQWE0djBsVVAzYXZFUFBacldpLXBaOHdnRS0tZjZMUk0wYWZiZ2RFbXcwenFVd1ktNEgzelBqdERTZFRZR1ozTWJIazJXR05ydmRDRGpSSTVvM1IyNVQ4WVRaNGRMTXRzbFowWVZ3cFZZS3JYM1RSREU3cW1tc2VzR1ZEc19PSkhqSFBQTGpac29yVHFDYUNiM0w5S0ZfSVJPY3JMSnQ5WjVzbGVJMVY4d3lFc0JOQmtudExIMHJvM1h4WVpTdmxDTF82QmN5dGtDMUVMRGx3dFZibElFVTY0SGhhZUd1Q3BUdzlVcXRDYk12S2EtM0tYT2V0SENoYVdMNjRZN2tHVmhn?oc=5)
-
----
-
-### [乳房腫瘤明明是良性！38歲女「半年後竟確診乳癌」醫揭關鍵原因](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IVVlvUHJkbEd4cnctMFVXbUdFWjFDUlhKYmRQSEVscV9TMkR4aUVka1Fod0ZTeHlkWS1wclZTMDQzZXNXOVFJM2hyaEpza2lIS3RYS25n?oc=5)
-
-2026-11-27 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IVVlvUHJkbEd4cnctMFVXbUdFWjFDUlhKYmRQSEVscV9TMkR4aUVka1Fod0ZTeHlkWS1wclZTMDQzZXNXOVFJM2hyaEpza2lIS3RYS25n?oc=5)
 
 ---
 

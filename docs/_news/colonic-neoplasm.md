@@ -3,9 +3,9 @@ layout: default
 title: "大腸癌 (colonic neoplasm) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "大腸癌 (colonic neoplasm) 的相關健康新聞報導。15 則新聞、5 個相關藥物。"
+description: "大腸癌 (colonic neoplasm) 的相關健康新聞報導。16 則新聞、5 個相關藥物。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 大腸癌 (colonic neoplasm) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="大腸癌 (colonic neoplasm) 有什麼相關新聞？">
-<strong>大腸癌 (colonic neoplasm)</strong> 目前有 <strong>15 則</strong>相關新聞報導，5 個相關藥物。
+<strong>大腸癌 (colonic neoplasm)</strong> 目前有 <strong>16 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
+
+### [「吃辣必拉」容易胃潰瘍、大腸癌？四川、泰國人愛吃辣，胃癌卻沒比較多！醫揭麻辣鍋「2地雷」才傷胃 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObkFWdVZDWlp4MnpGVVI3Z2pUMDhPbEVUamNNR1JkcHhlaVdFNE1VM1haSWFJTkpDWnFwN0EtX0MxR0xWNDBxUnNsT1N4VzdkWnBuei1pa09Bak5VWnVVaWRCMTU?oc=5)
+
+2026-12-12
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObkFWdVZDWlp4MnpGVVI3Z2pUMDhPbEVUamNNR1JkcHhlaVdFNE1VM1haSWFJTkpDWnFwN0EtX0MxR0xWNDBxUnNsT1N4VzdkWnBuei1pa09Bak5VWnVVaWRCMTU?oc=5)
+
+---
 
 ### [大腸癌｜內地夫妻一同患直腸癌！醫生揭1致癌原因 腸癌13成因要小心 - U Food](https://news.google.com/rss/articles/CBMirwNBVV95cUxPdzlRNGU1WVR1eHJSeVZQSDNNLUhXSTJrZVp0S2MzQjEyZFBTaHNLcmFuVTUxTUNObmlQSHdXcHYzLUhwc3VvOHVxblJqeFJJNHpNczdfTnJQbV9BaFNfT09jNGNSWl9Sbm42NzBRRHJUcnFrSHdZU05sR1h4OGNSem1GdFRPLWIwV1ZZdkdIMnZNUDA5WHNnaE9Lc3E2OWN3SDNOWHZWMlBMN0s2NjRELUpfcGlqUU5UVEp0RTNjbTh5dEJLYVNJX1VIaFFucVpwUGs2ZmpLNEhUTUJDQnBLV2RrdGFJek01R18wcmlSNC1BdktaTmY5VzMzV0VMUzY0U1ByZHM5M0hweEVmZnpkMkgwS1MxTXZCaEZDUGNrVlBBd0RUV1dWSWhHQVg3N0pXS3FHeW54TFMzRVhXZlUteWVEbmdWSmdsNGpqTE1UT1VqbWVHdmM0MXJzRlRhVHh2RVZCMVR1MXlNSTdWcGd5UlJyUWRVWDdlN2FfVHMwaDR4R1AzOWFZcGdYTGg5cDdsNzJINFhQdGVlSGt5aTRWOXFMSFA5dXVuWC1Cc19hZw?oc=5)
 

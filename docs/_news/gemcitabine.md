@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Gemcitabine 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Gemcitabine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Gemcitabine 有什麼相關新聞？">
-<strong>Gemcitabine</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Gemcitabine</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/gemcitabine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
+
+### [「吃辣必拉」容易胃潰瘍、大腸癌？四川、泰國人愛吃辣，胃癌卻沒比較多！醫揭麻辣鍋「2地雷」才傷胃 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObkFWdVZDWlp4MnpGVVI3Z2pUMDhPbEVUamNNR1JkcHhlaVdFNE1VM1haSWFJTkpDWnFwN0EtX0MxR0xWNDBxUnNsT1N4VzdkWnBuei1pa09Bak5VWnVVaWRCMTU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">胃癌</span> <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">胃潰瘍</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObkFWdVZDWlp4MnpGVVI3Z2pUMDhPbEVUamNNR1JkcHhlaVdFNE1VM1haSWFJTkpDWnFwN0EtX0MxR0xWNDBxUnNsT1N4VzdkWnBuei1pa09Bak5VWnVVaWRCMTU?oc=5)
+
+---
 
 ### [大腸癌｜內地夫妻一同患直腸癌！醫生揭1致癌原因 腸癌13成因要小心 - U Food](https://news.google.com/rss/articles/CBMirwNBVV95cUxPdzlRNGU1WVR1eHJSeVZQSDNNLUhXSTJrZVp0S2MzQjEyZFBTaHNLcmFuVTUxTUNObmlQSHdXcHYzLUhwc3VvOHVxblJqeFJJNHpNczdfTnJQbV9BaFNfT09jNGNSWl9Sbm42NzBRRHJUcnFrSHdZU05sR1h4OGNSem1GdFRPLWIwV1ZZdkdIMnZNUDA5WHNnaE9Lc3E2OWN3SDNOWHZWMlBMN0s2NjRELUpfcGlqUU5UVEp0RTNjbTh5dEJLYVNJX1VIaFFucVpwUGs2ZmpLNEhUTUJDQnBLV2RrdGFJek01R18wcmlSNC1BdktaTmY5VzMzV0VMUzY0U1ByZHM5M0hweEVmZnpkMkgwS1MxTXZCaEZDUGNrVlBBd0RUV1dWSWhHQVg3N0pXS3FHeW54TFMzRVhXZlUteWVEbmdWSmdsNGpqTE1UT1VqbWVHdmM0MXJzRlRhVHh2RVZCMVR1MXlNSTdWcGd5UlJyUWRVWDdlN2FfVHMwaDR4R1AzOWFZcGdYTGg5cDdsNzJINFhQdGVlSGt5aTRWOXFMSFA5dXVuWC1Cc19hZw?oc=5)
 

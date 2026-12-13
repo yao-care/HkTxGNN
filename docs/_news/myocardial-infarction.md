@@ -3,7 +3,7 @@ layout: default
 title: "心梗 (myocardial infarction) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心梗 (myocardial infarction) 的相關健康新聞報導。26 則新聞、2 個相關藥物。"
+description: "心梗 (myocardial infarction) 的相關健康新聞報導。27 則新聞、2 個相關藥物。"
 permalink: /news/myocardial-infarction/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="心梗 (myocardial infarction) 有什麼相關新聞？">
-<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>26 則</strong>相關新聞報導，2 個相關藥物。
+<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>27 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（27 則）
 
 ### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
 
@@ -85,6 +85,14 @@ last_modified_at: 2026-12-13
 2026-12-10
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ25wdGROLTNIQXB1aThCck51UzczUEIyTERWNTByLUZVYWJzUmtoX2tsNzlKQkJ2Z0Z5RnQtVDFLT3FxZl94RHEzOW53NmV5MlNTMXhuTTEzSnBCQkc4RkRCMEFFN3otc3h2cGwzQ0dQU0FnYm56ZmlFZlFZYTllbUlDOFI2ZzlqWFlvREYtNXF0Zw?oc=5)
+
+---
+
+### [女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTjI5dUlXSndKSWtGS3BWdXFfX0Rub2N4cUozZUhIRVpBRXo5WUp6NnBCc2lidzZTdVlhLXBZeEttWDJpR3JMbTJfTENmMkVSVWN5QVluT0YyN2Z1bFdwRTRuenJTbmpmV3QzUU02S0pOQXMyZWZjOHJZZkhnY2FhUjJtbw?oc=5)
+
+2026-12-08
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTjI5dUlXSndKSWtGS3BWdXFfX0Rub2N4cUozZUhIRVpBRXo5WUp6NnBCc2lidzZTdVlhLXBZeEttWDJpR3JMbTJfTENmMkVSVWN5QVluT0YyN2Z1bFdwRTRuenJTbmpmV3QzUU02S0pOQXMyZWZjOHJZZkhnY2FhUjJtbw?oc=5)
 
 ---
 

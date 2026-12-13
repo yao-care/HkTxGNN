@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Bimatoprost 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Bimatoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Bimatoprost 有什麼相關新聞？">
-<strong>Bimatoprost</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Bimatoprost</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
+
+### [日本LDK實測9款A級生髮劑！MUJI上榜 揭4大脫髮傷頭皮真兇 - UHK 港生活](https://news.google.com/rss/articles/CBMiugRBVV95cUxPWDFCWUNEZFNJcUluWjJnVmZOMXNJSTA0UFltZ0xzUmRZODFmTDVRMmdiY0dPTDk5enBOSlNYakt6aXNHNEpVamJGd2NjNjNjYXRmQ3kwVXNuVjFLT0k4dnFCU0FJQXVYakt2UHJDQURmUUFtakFUMWxpdFd5aUFxZGQ0Z1ZVb3pkNWdEdXN1YU1iX21kWUt0QUUybXc5MEp6bDVqX2Q1eUJVZmVQR1ZRbjdGTGNqNEJudVgzN2xmQUlHTGFCc2k1YVRTYUJEYlR5OTF5SDNQU2c5VjUtbHFvamJiNWF5RVpWa3pzZ0QwWFlJUERfN3lJa2dXdHhWZkNXRzVCN1V0Qks4bjYwdUNNODBYZmVQSlU3WjZudXRIazFlb0ZtOTVtVFVfaUg2Mng1TTFpclB3Y3FWeFE2T1BvamNiWUktajB0bTZjYnlmaGRMNlZhc1hoZm52N05ud2JqdTNYVnVtQlo3c25xYTM0ZVdETWJPc1JQMmtHcS1xV1lRLXRBN3hJMlZ5ZHNQbFQ4SlF4U0Q0aUJpVmxMOXFPZjF2bE1VNGVyMWVWVnZpYU1UNnpBZjZpeUQtYnNpeWNvc1VvbHpPcXlzbXVpYlV6VkRBU29yUmsyZWtCSk44YnJMdHdIdTdXVjJUUUlXM3A1UUs0U3FJdmlVVzNFeFoyZjh1eGhWYm54bnVrZklsMTFHYUl3TGgtQ08xSXJkR3NSUzFsVk1sbV8yREE2MWQ5YzN1OWMydm4xNEE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMiugRBVV95cUxPWDFCWUNEZFNJcUluWjJnVmZOMXNJSTA0UFltZ0xzUmRZODFmTDVRMmdiY0dPTDk5enBOSlNYakt6aXNHNEpVamJGd2NjNjNjYXRmQ3kwVXNuVjFLT0k4dnFCU0FJQXVYakt2UHJDQURmUUFtakFUMWxpdFd5aUFxZGQ0Z1ZVb3pkNWdEdXN1YU1iX21kWUt0QUUybXc5MEp6bDVqX2Q1eUJVZmVQR1ZRbjdGTGNqNEJudVgzN2xmQUlHTGFCc2k1YVRTYUJEYlR5OTF5SDNQU2c5VjUtbHFvamJiNWF5RVpWa3pzZ0QwWFlJUERfN3lJa2dXdHhWZkNXRzVCN1V0Qks4bjYwdUNNODBYZmVQSlU3WjZudXRIazFlb0ZtOTVtVFVfaUg2Mng1TTFpclB3Y3FWeFE2T1BvamNiWUktajB0bTZjYnlmaGRMNlZhc1hoZm52N05ud2JqdTNYVnVtQlo3c25xYTM0ZVdETWJPc1JQMmtHcS1xV1lRLXRBN3hJMlZ5ZHNQbFQ4SlF4U0Q0aUJpVmxMOXFPZjF2bE1VNGVyMWVWVnZpYU1UNnpBZjZpeUQtYnNpeWNvc1VvbHpPcXlzbXVpYlV6VkRBU29yUmsyZWtCSk44YnJMdHdIdTdXVjJUUUlXM3A1UUs0U3FJdmlVVzNFeFoyZjh1eGhWYm54bnVrZklsMTFHYUl3TGgtQ08xSXJkR3NSUzFsVk1sbV8yREE2MWQ5YzN1OWMydm4xNEE?oc=5)
+
+---
 
 ### [韓國Olive Young必買護髮/洗頭水10大推介！$52起護髮油／角蛋白護髮噴霧／防脫髮洗髮水 - U Travel](https://news.google.com/rss/articles/CBMiyANBVV95cUxPdV9ZOW9QTVpkeXdRUl8wNnd4THczNHN6OW1peGt3eTQ1N1dUN2RCMXRFWVJ1REF4M0F1eVhSY3FGNjQtX1JDM0p3ZVpjaHhWS0RRMDRsQzgtY04yRnFqVXVtakM5ellDUzhHSm5LUUdXUkdFZlZ2Z2lMOEsxUmxtZkEwMFRBZ2F4SExlWV9PQlAwTWYwelVrcFFoa1FrRW9OSkJ3emdzUlFCU0JuX01tLVVBQVBYLWtmX09tVTBUaW52WHNSRHVvNEZhYzlLUGk3bzdLU1QxS1BJVm1RRGVBU1h5QU1HbDdhcTVpQk5PbVU5Ym1jOXhTSXJYREZDdkd0WDRDVWZaaUJsTDZ2aVNNUUtrbWwtUEVfZ0ZNSW1Pa1hxVE1SWTRZeGZZV2dJaUVvdGw5QjVmMlRfTDA1TDltNG00SDVENEgxQWpad1lrSEZXaEd4YjB2RUF0NzM1ajZZeGRuQ21pZ0oycUt3YkVCa0M5V0ZtbzZyWTVsTHFGY1FSTk1zYlRvdllXRTQ4bUx0M29iYUdNZF9tSmJZdUg3SVU3Ml9RZ2JGRm5QYVZfOENiMXFfNTViMFJEWWtwQUpBX0xoRGxVd0g?oc=5)
 

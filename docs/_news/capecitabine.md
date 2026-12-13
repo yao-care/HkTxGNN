@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Capecitabine 有什麼相關新聞？">
-<strong>Capecitabine</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Capecitabine</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/capecitabine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（4 則）
+
+### [打邊爐打出病？小心「幽門螺旋菌」從口入！醫生拆解胃癌隱形殺手 附4大護胃關鍵](https://news.google.com/rss/articles/CBMijwRBVV95cUxQSHJ4aVQweERIQUhhU0ZrOXNlZTBjblNlVDlfNGtBdVRyWE0xclZBbkhEYnVQZVlPRG00eWhweFdnWGxWMThqMU5FdUkzTVlDQ2ozNC1XT1lWT3BMWWg0NW9ObjJxckhFazFScmdIVHctUDdxb3hYTWxXaThrNm9KOUJZVFJMNkxBM1ItTng2bW1ueWY2SkNZTTQ4dHpOX2YxMmMxNDhCU2RSNmlXUFhaSG5ZT25zQTVKVmVkc1RhSzFWSHpPMGFXdjdlWmlEbzRlVS1GVXROeVlkWWcyN2JTZ052SU9RM1QyT3FXVEdPaVpUWWpnY2ctSHJ2R1FRMktLcXBJLThSWk9WM3I1RUpCTlpwTGVJeHJRQjY4WVZ1dlladDBkR2dHSzFEOENfdkpfdjNpbXoyLUoyUlhsRWRKVV9mTXNKckpfYUtIOXlwY1pfai1ya1J3LWhzdEx1Y3EyeUhxRmF5ODhYb3NibHpULWZaV1dRVWFKZkw4R29oUmRhbjZERkt0Ukg2RTlPeHlVNTJUdkV0bGxKWmoxYkgzQnM2cktEcU52N1RuU1FYbFM1TGtuYzYtdUhsZTBpWVhsYWVDVEZmU3lMYjdIbWFHeWNiT0hXdkRHYXVLcW9DYmZBekJSY3NhaTR5blJ1U0lRUDQtM28tQXZQN0sya3BoWXdLMzg1R0dRbXFITTE2TdIBjwFBVV95cUxNdG5MQVQ0NGkyZncxWjk0UjhfQ2JjRV9Gc0xleTV4OFJIaXBfRDdnTF9Id1ZieDgxUHJQMG5NdlN3NnR4bVhWOFE3dU9ZVHNKX2NreXB1TXVIZHVEZ0N5RHRKYjA5VXdxRHRodm1lNE10ekgtN0xtVTdwUENoLVBOSjVaLTN2d1lQQjFsRUM5bw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">胃癌</span>
+
+<span class="news-basis">對應：「胃癌」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMijwRBVV95cUxQSHJ4aVQweERIQUhhU0ZrOXNlZTBjblNlVDlfNGtBdVRyWE0xclZBbkhEYnVQZVlPRG00eWhweFdnWGxWMThqMU5FdUkzTVlDQ2ozNC1XT1lWT3BMWWg0NW9ObjJxckhFazFScmdIVHctUDdxb3hYTWxXaThrNm9KOUJZVFJMNkxBM1ItTng2bW1ueWY2SkNZTTQ4dHpOX2YxMmMxNDhCU2RSNmlXUFhaSG5ZT25zQTVKVmVkc1RhSzFWSHpPMGFXdjdlWmlEbzRlVS1GVXROeVlkWWcyN2JTZ052SU9RM1QyT3FXVEdPaVpUWWpnY2ctSHJ2R1FRMktLcXBJLThSWk9WM3I1RUpCTlpwTGVJeHJRQjY4WVZ1dlladDBkR2dHSzFEOENfdkpfdjNpbXoyLUoyUlhsRWRKVV9mTXNKckpfYUtIOXlwY1pfai1ya1J3LWhzdEx1Y3EyeUhxRmF5ODhYb3NibHpULWZaV1dRVWFKZkw4R29oUmRhbjZERkt0Ukg2RTlPeHlVNTJUdkV0bGxKWmoxYkgzQnM2cktEcU52N1RuU1FYbFM1TGtuYzYtdUhsZTBpWVhsYWVDVEZmU3lMYjdIbWFHeWNiT0hXdkRHYXVLcW9DYmZBekJSY3NhaTR5blJ1U0lRUDQtM28tQXZQN0sya3BoWXdLMzg1R0dRbXFITTE2TdIBjwFBVV95cUxNdG5MQVQ0NGkyZncxWjk0UjhfQ2JjRV9Gc0xleTV4OFJIaXBfRDdnTF9Id1ZieDgxUHJQMG5NdlN3NnR4bVhWOFE3dU9ZVHNKX2NreXB1TXVIZHVEZ0N5RHRKYjA5VXdxRHRodm1lNE10ekgtN0xtVTdwUENoLVBOSjVaLTN2d1lQQjFsRUM5bw?oc=5)
+
+---
+
+### [「吃辣必拉」容易胃潰瘍、大腸癌？四川、泰國人愛吃辣，胃癌卻沒比較多！醫揭麻辣鍋「2地雷」才傷胃 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObkFWdVZDWlp4MnpGVVI3Z2pUMDhPbEVUamNNR1JkcHhlaVdFNE1VM1haSWFJTkpDWnFwN0EtX0MxR0xWNDBxUnNsT1N4VzdkWnBuei1pa09Bak5VWnVVaWRCMTU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">胃癌</span> <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">胃潰瘍</span>
+
+<span class="news-basis">對應：「胃癌」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObkFWdVZDWlp4MnpGVVI3Z2pUMDhPbEVUamNNR1JkcHhlaVdFNE1VM1haSWFJTkpDWnFwN0EtX0MxR0xWNDBxUnNsT1N4VzdkWnBuei1pa09Bak5VWnVVaWRCMTU?oc=5)
+
+---
 
 ### [胃癌｜「食極唔飽」竟是胃癌警號 男子以為食滯確診胃癌 醫生：8成早期患者零症狀 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMi0wNBVV95cUxONS1YZGhueUR3OUpmUTV6VHlQd0huLW9YUzlFeXdoVXMxWkJPdlJkUXBxeEx0cDJRTTAyOVprVmROQW1vT2ZRQTZJc3FmZm5DYnRUS1lVVk1QbmhpZ2hhdlo5WnRKUFhRaW5INXFYSEJaWjFndnNUQW5Eb3ZkX1hFSXJVVW5vZ2o2TWJxQ19EVkxSY1NXWkZlcHZONFNVMzdMdnpUajFMdFNIbjRIYnlfbFRPTFpVY0tnaDdYYUhfaVBaUFJONk5LQlVoQXJxSmxQQVE4akpHN1hsUGUzdENJLXVKWlhEQmJiT1pNa1BGUVprT0tydEFhYnd3emdaTl83UnlyY1Zqd2pSc19QR0tGd0VkTUR2RG9DS3dYRHJhcDFOaDlOMFBjcGpRSllmaTVuQUx0ME1EZmJoUTNFcFdBNWxFSXk2SHZ0a2hlSFNpZnBhVXFqZnVjZXdxdUljZ0V4QTdURTBTZ01VVUlKcDM2Y19UeEcwakdkYmpmZEpJR3dWX0txT01aNmp5V3BhYWFqWnV6NjY3a1RaWDhHV0dLdlhYNUlIMV9iNUJFcWx2V2xHWHF6Vm1NUXItbW1XQko0NHhyemRuaURQOW1HSElVZk5tNA?oc=5)
 
