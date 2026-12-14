@@ -5,10 +5,10 @@ parent: 僅模型預測 (L5)
 nav_order: 274
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "Diclofenac"
 predicted_indications: ["hypotrichosis simplex of the scalp", "acromesomelic dysplasia, Hunter-Thompson type", "pseudoachondroplasia", "brachyolmia", "brachyolmia-amelogenesis imperfecta syndrome", "congenital hypotrichosis milia", "myosclerosis", "diffuse alopecia areata", "juvenile idiopathic arthritis", "WHIM syndrome"]
-description: "Diclofenac：預測新適應症為頭皮單純性毛髮稀少症 (Hypotrichosis simplex of the scalp)（證據等級 L5）。香港藥劑製品註冊：204 張（有效 192 張）"
+description: "Diclofenac：預測新適應症為頭皮單純性毛髮稀少症 (Hypotrichosis simplex of the scalp)（證據等級 L5）。香港藥劑製品註冊：204 張（有效 190 張）"
 ---
 
 # Diclofenac
@@ -51,8 +51,8 @@ TxGNN 模型排名第一的預測是**頭皮單純性毛髮稀少症**，但該�
 | 預測新適應症 | 頭皮單純性毛髮稀少症 (Hypotrichosis simplex of the scalp)（排名第 1，無證據）；另列出有文獻支持的幼年特發性關節炎 (hypotrichosis simplex of the scalp) |
 | TxGNN 預測分數 | 0.9969 |
 | 證據等級 | L5（排名第 1 的預測）；JIA 為 L3 |
-| 香港上市 | 上市中（有效許可證 192 張／共 204 張） |
-| 許可證數 | 204 張（有效 192 張） |
+| 香港上市 | 上市中（有效許可證 190 張／共 204 張） |
+| 許可證數 | 204 張（有效 190 張） |
 | 建議決策 | Hold（排名第 1 的預測）；JIA 列為研究問題 (Research Question) |
 
 ---

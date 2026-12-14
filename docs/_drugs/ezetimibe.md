@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "EZETIMIBE"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-11-24
-description: "Ezetimibe：預測新適應症為膽固醇酯轉運蛋白缺乏症 (cholesterol-ester transfer protein deficiency)（證據等級 L5）。香港藥劑製品註冊：24 張（有效 23 張）"
+last_modified_at: 2026-12-15
+description: "Ezetimibe：預測新適應症為膽固醇酯轉運蛋白缺乏症 (cholesterol-ester transfer protein deficiency)（證據等級 L5）。香港藥劑製品註冊：25 張（有效 24 張）"
 ---
 
 # Ezetimibe
@@ -49,8 +49,8 @@ TxGNN 模型預測它可能對**膽固醇酯轉運蛋白缺乏症 (Cholesterol-e
 | 預測新適應症 | 膽固醇酯轉運蛋白缺乏症 (cholesterol-ester transfer protein deficiency) |
 | TxGNN 預測分數 | 0.9909 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 23 張／共 24 張） |
-| 許可證數 | 24 張（有效 23 張） |
+| 香港上市 | 上市中（有效許可證 24 張／共 25 張） |
+| 許可證數 | 25 張（有效 24 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -94,7 +94,7 @@ TxGNN 的高分是網路式預測，並無臨床資料支持。CETP 缺乏通常
 | HK-51223 | EZETROL TAB 10 MG | 單一成分 | ORGANON HONG KONG LIMITED | 有效 |
 | HK-63988 | PMS-EZETIMIBE TABLETS 10MG | 單一成分 | TRENTON-BOMA LTD | 有效 |
 
-上表列出其中 5 張（共 24 張）。
+上表列出其中 5 張（共 25 張）。
 
 <!-- licenses:end -->
 

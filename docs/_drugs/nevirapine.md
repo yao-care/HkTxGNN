@@ -5,10 +5,10 @@ parent: 僅模型預測 (L5)
 nav_order: 615
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "NEVIRAPINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-description: "Nevirapine：預測新適應症為貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)（證據等級 L5）。香港藥劑製品註冊：5 張（有效 5 張）"
+description: "Nevirapine：預測新適應症為貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)（證據等級 L5）。香港藥劑製品註冊：5 張（有效 4 張）"
 ---
 
 # Nevirapine
@@ -51,8 +51,8 @@ TxGNN 模型預測它可能對**貓後天免疫缺乏症候群 (Feline Acquired 
 | 預測新適應症 | 貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome) |
 | TxGNN 預測分數 | 0.9985 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 5 張／共 5 張） |
-| 許可證數 | 5 張（有效 5 張） |
+| 香港上市 | 上市中（有效許可證 4 張／共 5 張） |
+| 許可證數 | 5 張（有效 4 張） |
 | 建議決策 | Hold |
 
 ---
@@ -91,7 +91,7 @@ TxGNN 模型預測它可能對**貓後天免疫缺乏症候群 (Feline Acquired 
 | HK-65069 | NEVIRAPINE TABLETS USP 200MG | 單一成分 | VIATRIS HEALTHCARE HONG KONG LIMITED | 有效 |
 | HK-66786 | APT-NEVIRAPINE TABLETS 200MG | 單一成分 | JACOBSON MARKETING LIMITED | 有效 |
 | HK-62889 | NEVIRAPINE TABLETS 200MG | 單一成分 | I & C (HONG KONG) LIMITED | 有效 |
-| HK-64848 | NEVIRAPINE TABLETS USP 200MG | 單一成分 | CHEMILLENNIUM INTERNATIONAL (HK) LIMITED | 有效 |
+| HK-64848 | NEVIRAPINE TABLETS USP 200MG | 單一成分 | CHEMILLENNIUM INTERNATIONAL (HK) LIMITED | 已註銷 |
 
 <!-- licenses:end -->
 

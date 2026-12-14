@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "IFOSFAMIDE"
 predicted_indications: ["female breast carcinoma", "unclassified myelodysplastic syndrome", "partial deletion of the long arm of chromosome 5", "refractory cytopenia of childhood", "severe congenital hypochromic anemia with ringed sideroblasts", "aregenerative anemia", "rhabdomyosarcoma (disease)", "myelodysplastic syndrome", "monocytic leukemia", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Ifosfamide：預測新適應症為女性乳癌 (Female Breast Carcinoma)（證據等級 L5）。原適應症：香港許可證資料未載明核准適應症文字"
 ---
 
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**女性乳癌 (Female Breast Carcinoma)** 有效�
 | 預測新適應症 | 女性乳癌 (Female Breast Carcinoma) |
 | TxGNN 預測分數 | 0.9991 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 4 張／共 4 張） |
-| 許可證數 | 4 張（有效 4 張） |
+| 香港上市 | 上市中（有效許可證 3 張／共 4 張） |
+| 許可證數 | 4 張（有效 3 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -96,7 +96,7 @@ TxGNN 模型預測它可能對**女性乳癌 (Female Breast Carcinoma)** 有效�
 
 | 許可證號 | 品名 | 類別 | 持證商 | 狀態 |
 |------|------|------|------|------|
-| HK-64831 | IFO-CELL N 1000 SOLUTION FOR INFUSION 1000MG | 單一成分 | HONG KONG MEDICAL SUPPLIES LTD | 有效 |
+| HK-64831 | IFO-CELL N 1000 SOLUTION FOR INFUSION 1000MG | 單一成分 | HONG KONG MEDICAL SUPPLIES LTD | 已註銷 |
 | HK-61271 | IFOSFAMIDE POWDER FOR SOLUTION FOR INFUSION 1G (QILU HAINAN) | 單一成分 | JINDUN PHARMA (H.K.) LIMITED | 有效 |
 | HK-01322 | HOLOXAN INJ IV | 單一成分 | BAXTER HEALTHCARE LIMITED | 有效 |
 | HK-50758 | ISOXAN FOR INJ 1000MG | 單一成分 | HEALTHCARE PHARMASCIENCE LIMITED | 有效 |

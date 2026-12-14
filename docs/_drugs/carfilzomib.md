@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "CARFILZOMIB"
 predicted_indications: ["CMM7", "pediatric leptomeningeal melanoma", "epithelioid cell uveal melanoma", "vulvar melanoma (disease)", "melanoma"]
-last_modified_at: 2026-11-24
-description: "Carfilzomib：預測新適應症為CMM7（證據等級 L5）。香港藥劑製品註冊：2 張（有效 2 張）"
+last_modified_at: 2026-12-15
+description: "Carfilzomib：預測新適應症為CMM7（證據等級 L5）。香港藥劑製品註冊：2 張（有效 1 張）"
 ---
 
 # Carfilzomib
@@ -56,8 +56,8 @@ TxGNN 模型預測它可能對 **CMM7 (CMM7)** 有效，
 | 預測新適應症 | CMM7 (CMM7) |
 | TxGNN 預測分數 | 0.9937 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 2 張／共 2 張） |
-| 許可證數 | 2 張（有效 2 張） |
+| 香港上市 | 上市中（有效許可證 1 張／共 2 張） |
+| 許可證數 | 2 張（有效 1 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -83,7 +83,7 @@ TxGNN 模型預測它可能對 **CMM7 (CMM7)** 有效，
 | 許可證號 | 品名 | 類別 | 持證商 | 狀態 |
 |------|------|------|------|------|
 | HK-65431 | KYPROLIS FOR INJECTION 30MG/VIAL | 單一成分 | AMGEN HONG KONG LIMITED | 有效 |
-| HK-64828 | KYPROLIS FOR INJECTION 60MG/VIAL | 單一成分 | AMGEN HONG KONG LIMITED | 有效 |
+| HK-64828 | KYPROLIS FOR INJECTION 60MG/VIAL | 單一成分 | AMGEN HONG KONG LIMITED | 已註銷 |
 
 <!-- licenses:end -->
 

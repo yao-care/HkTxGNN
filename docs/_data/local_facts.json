@@ -17,8 +17,8 @@
   "drugs_none_current": 6,
   "drugs_without_data": 2,
   "drugs_partial": 0,
-  "items_total": 15646,
-  "items_current": 15366
+  "items_total": 15655,
+  "items_current": 15368
  },
  "reviews": {
   "records": 1423,
@@ -38,8 +38,8 @@
    "t": "Acetaminophen",
    "u": "/drugs/acetaminophen/",
    "l": "N/A",
-   "lt": 709,
-   "lv": 693,
+   "lt": 711,
+   "lv": 695,
    "r": 1,
    "i": ""
   },

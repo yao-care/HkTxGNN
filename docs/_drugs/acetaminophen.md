@@ -5,7 +5,7 @@ parent: 僅已知用途（無新預測）
 nav_order: 17
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Acetaminophen：香港的已知用途與上市狀態；目前無新的候選適應症"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ TxGNN 模型為 Acetaminophen 產生的候選適應症，經溯源後全部屬�
 | 新預測適應症 | 無（所有可溯源的模型候選皆為已知用途） |
 | 模型候選中的已知用途數 | 0 |
 | 證據等級 | 不適用 |
-| 香港上市 | 上市中（有效許可證 693 張／共 709 張） |
-| 許可證數 | 709 張（有效 693 張） |
+| 香港上市 | 上市中（有效許可證 695 張／共 711 張） |
+| 許可證數 | 711 張（有效 695 張） |
 
 ## 模型候選中的已知用途
 
@@ -97,7 +97,7 @@ TxGNN 模型為 Acetaminophen 產生的候選適應症，經溯源後全部屬�
 | HK-65117 | PARAMOLAN ORAL SOLUTION 120MG/5ML | 單一成分 | CNW (HK) LTD | 有效 |
 | HK-47590 | CHRISTAMOL-2 TAB 500MG (W) | 單一成分 | CHRISTO PHARM LTD | 有效 |
 
-上表列出其中 20 張（共 709 張）。
+上表列出其中 20 張（共 711 張）。
 
 <!-- licenses:end -->
 

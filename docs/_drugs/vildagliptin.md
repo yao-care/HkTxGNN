@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "VILDAGLIPTIN"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Vildagliptin：預測新適應症為局部僵硬肢症候群 (Focal Stiff Limb Syndrome)（證據等級 L5）。原適應症：第 2 型糖尿病"
 ---
 
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**局部僵硬肢症候群 (Focal Stiff Limb Syndr
 | 預測新適應症 | 局部僵硬肢症候群 (Focal Stiff Limb Syndrome) |
 | TxGNN 預測分數 | 0.9988 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 20 張／共 20 張） |
-| 許可證數 | 20 張（有效 20 張） |
+| 香港上市 | 上市中（有效許可證 22 張／共 22 張） |
+| 許可證數 | 22 張（有效 22 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -90,7 +90,7 @@ ChEMBL（EMBL-EBI）收錄的 Vildagliptin 作用機轉（非官方翻譯）：�
 | HK-68157 | VILDAGLIPTINA PENTAFARMA CAPSULES 50MG | 單一成分 | TRENTON-BOMA LTD | 有效 |
 | HK-68118 | VILDAGUS TABLETS 50MG | 單一成分 | APT PHARMA LIMITED | 有效 |
 
-上表列出其中 5 張（共 20 張）。
+上表列出其中 5 張（共 22 張）。
 
 <!-- licenses:end -->
 

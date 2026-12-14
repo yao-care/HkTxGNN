@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "ISOFLURANE"
 predicted_indications: ["Prinzmetal angina", "Tourette syndrome", "manic bipolar affective disorder", "trichotillomania", "dysthymic disorder", "nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder"]
-last_modified_at: 2026-11-24
-description: "Isoflurane：預測新適應症為Prinzmetal angina（證據等級 L5）。香港藥劑製品註冊：4 張（有效 4 張）"
+last_modified_at: 2026-12-15
+description: "Isoflurane：預測新適應症為Prinzmetal angina（證據等級 L5）。香港藥劑製品註冊：5 張（有效 5 張）"
 ---
 
 # Isoflurane
@@ -55,8 +55,8 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，目前*
 | 預測新適應症 | Prinzmetal angina |
 | TxGNN 預測分數 | 0.9967 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 4 張／共 4 張） |
-| 許可證數 | 4 張（有效 4 張） |
+| 香港上市 | 上市中（有效許可證 5 張／共 5 張） |
+| 許可證數 | 5 張（有效 5 張） |
 | 建議決策 | Hold（列為研究問題） |
 
 > 說明：另有其他 6 個預測適應症（Prinzmetal 心絞痛、杜瑞氏症、躁期雙極性情感疾患、拔毛症、輕鬱症、腎因性抗利尿激素分泌不當症候群），本報告聚焦於證據最多的偏頭痛。其中除躁期雙極性情感疾患僅有間接文獻外，其餘皆僅有模型預測，無任何臨床試驗或文獻，證據等級為 L5。
@@ -94,6 +94,8 @@ ChEMBL（EMBL-EBI）收錄的 Isoflurane 作用機轉（非官方翻譯）：「
 | HK-50284 | ATTANE (ISOFLURANE) LIQ FOR INHAL'N(VET) | 單一成分 | UNITED ITALIAN CORP (HK) LTD | 有效 |
 | HK-51392 | I.S.O. INHALATION ANAESTHETIC LIQUID 1ML/ML (VET) | 單一成分 | ALFAMEDIC LIMITED | 有效 |
 | HK-40926 | ISOFLURANE | 單一成分 | UNITED ITALIAN CORP (HK) LTD | 有效 |
+
+上表列出其中 4 張（共 5 張）。
 
 <!-- licenses:end -->
 
