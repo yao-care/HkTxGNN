@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Plerixafor 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Plerixafor 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Plerixafor 有什麼相關新聞？">
-<strong>Plerixafor</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Plerixafor</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
 
 ### [洛加大研究：洛杉磯富裕社區血癌激增 或與這設施有關](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rbUJnN0oxY051bEdQWnBpTDNDWWRhZkFPWUYyVmRPd0ZSSW1KQzk0QmlVT1MzeU1QWXI2RDJ6SXZCQk41QjZDNkFIRWRUZ0dRUzNsQXhNZ2tJU1NhSGZ0R0dGUV9ISVHSAWdBVV95cUxOa21CZzdKMWNOdWxHUFpwaUwzQ1lkYWZBT1lGMlZkT3dGUkltSkM5NEJpVU9TM3lNUFlyNkQyekl2QkJONUI2QzZBSEVkVGdHUVMzbEF4TWdrSVNTYUhmdEdHRlFfSElR?oc=5)
 
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rbUJnN0oxY051bEdQWnBpTDNDWWRhZkFPWUYyVmRPd0ZSSW1KQzk0QmlVT1MzeU1QWXI2RDJ6SXZCQk41QjZDNkFIRWRUZ0dRUzNsQXhNZ2tJU1NhSGZ0R0dGUV9ISVHSAWdBVV95cUxOa21CZzdKMWNOdWxHUFpwaUwzQ1lkYWZBT1lGMlZkT3dGUkltSkM5NEJpVU9TM3lNUFlyNkQyekl2QkJONUI2QzZBSEVkVGdHUVMzbEF4TWdrSVNTYUhmdEdHRlFfSElR?oc=5)
+
+---
+
+### [白安杭州開唱陪伴20年愛貓離世！強忍悲傷獻唱 支氣管炎沙啞自嘲「好想當伍佰老師」 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOTkdfenVZajBrbEE4NnV3M2xoLTVpMHhXM2s0Mmt1OFdjRE1sN2VTMVlvZzkta0xrbGxiY0tsTW5Gd085OG9nZWRPVV9UcnJlaFQyRUUzVXJGRUFNbGlONG4xUXZaZzNXcFdPZWUybXhBVE9neVB1ckdDQU9qQlMxakdJS3R6Mm9jZXJWSnFIYUNRdjNmN1lhZFhsd0ZzbTdiMFlOWFNlaTNWSHEyWW14VkNaaGR5WFBKV1ZJbGJYTzVoeTJKOWtBSUpvelYyUUtBQkI4dm5yZ3c5c1c1YnNXeU95UGlYdkJYTUtLR3o3dERtamNONDlRQUJLeUZ4dE9QWnBEbGhVai10eDU0VWxBa0ZuUEVfeEJ3Rk9hbWtEbmZmZFN6dUYwMnpuUnA0VTVuemE1UmpoMTFUX25qbExITFFPN3hFd052c3E4NU5oOG5IaDlER2M5N0pnLVlvZnE3UTZYeFJhcC1Sa05JakxFY3BkTmFzOUVoVWxPWEpzT2o0Smh1?oc=5)
+
+2026-12-11 <span class="news-indication-tag">支氣管炎</span>
+
+<span class="news-basis">對應：「支氣管炎」→ 預測適應症「支氣管炎 (bronchitis)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOTkdfenVZajBrbEE4NnV3M2xoLTVpMHhXM2s0Mmt1OFdjRE1sN2VTMVlvZzkta0xrbGxiY0tsTW5Gd085OG9nZWRPVV9UcnJlaFQyRUUzVXJGRUFNbGlONG4xUXZaZzNXcFdPZWUybXhBVE9neVB1ckdDQU9qQlMxakdJS3R6Mm9jZXJWSnFIYUNRdjNmN1lhZFhsd0ZzbTdiMFlOWFNlaTNWSHEyWW14VkNaaGR5WFBKV1ZJbGJYTzVoeTJKOWtBSUpvelYyUUtBQkI4dm5yZ3c5c1c1YnNXeU95UGlYdkJYTUtLR3o3dERtamNONDlRQUJLeUZ4dE9QWnBEbGhVai10eDU0VWxBa0ZuUEVfeEJ3Rk9hbWtEbmZmZFN6dUYwMnpuUnA0VTVuemE1UmpoMTFUX25qbExITFFPN3hFd052c3E4NU5oOG5IaDlER2M5N0pnLVlvZnE3UTZYeFJhcC1Sa05JakxFY3BkTmFzOUVoVWxPWEpzT2o0Smh1?oc=5)
 
 ---
 

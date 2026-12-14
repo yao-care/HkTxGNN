@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Fludarabine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Fludarabine 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 相關新聞（50 則）
+
+### [近4成癌症與可預防風險因子有關！研究揭吸菸、飲酒是重要危險因素 | EBC 東森新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZUkzbXVsTDBOUmNoRWpLYjVZbzJPRHdqSzg0S2NrY2J5RE9kM3VvdHJRNkcteV9iUzlQSFY1c2g0TXBZZ0Q5NnBxbjNXSWU1Q1Z5Y3BR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZUkzbXVsTDBOUmNoRWpLYjVZbzJPRHdqSzg0S2NrY2J5RE9kM3VvdHJRNkcteV9iUzlQSFY1c2g0TXBZZ0Q5NnBxbjNXSWU1Q1Z5Y3BR?oc=5)
+
+---
 
 ### [6旬翁排尿不順「PSA值略高」誤認攝護腺腫大！就醫檢查竟是癌症](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PZDZkNTNEX1g5SnpDNHdQbEtGT2NxSDRxRDdlZENJM29vU0Z6WXlxMVgyQjJoUTg1UFB6aGZuN29XNEpZT0xDNlB0aTM?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「癌症」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMirAJBVV95cUxNS05scUZJSlI1LVdZN0FCdi14UW1WQlZweW1XOHN5dWw4RWw0RVlBVDVyNlBnc2U0cGN5dEljOWFDc1NFeWhmd1phV3p2SnpWVTRBc2hGQjRQdHlEZVpLa2kyY0o3anc2SUZCZmZkeG4yZDl2UDdCaVVSOFRReWlpZi1Jbkg0YjktU0lSWEE2dG9pNEx6S0ZoeDNZcTc4Y0pENlJwTnd2RVc5UmZGRmdzck4xOEZVeHk1TEZCaWhwWFhtdTF0U2hrbWgwWldsc0k1Q055RFQtN0xyNGd4cTlZaThPSURUQndHb2JjOUplSU82cUNrUHJOR1k1cVUxLVExTlpPR3MwVHhXVzFsa1FqZVl4dzRmWDNMa2VwQjhudXRXWTRTZnprNHYzV2Q?oc=5)
-
----
-
-### [4歲男孩被姐姐踢一腳 意外發現8厘米惡性腫瘤](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfN1RHQUFhMXVZaGVvLUh6d3Z0MGlKZlVtX2toQ2ZiM0hpRmhkQ1BDb1hYNVpNX1JBbG9vcG9iSU1jRFlHN1R4OGNWdXNERDNSNG5WXzZEc1c3aWxyTDhSVEoySXdOZ9IBZkFVX3lxTFBfN1RHQUFhMXVZaGVvLUh6d3Z0MGlKZlVtX2toQ2ZiM0hpRmhkQ1BDb1hYNVpNX1JBbG9vcG9iSU1jRFlHN1R4OGNWdXNERDNSNG5WXzZEc1c3aWxyTDhSVEoySXdOZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">惡性腫瘤</span>
-
-<span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
-
-來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfN1RHQUFhMXVZaGVvLUh6d3Z0MGlKZlVtX2toQ2ZiM0hpRmhkQ1BDb1hYNVpNX1JBbG9vcG9iSU1jRFlHN1R4OGNWdXNERDNSNG5WXzZEc1c3aWxyTDhSVEoySXdOZ9IBZkFVX3lxTFBfN1RHQUFhMXVZaGVvLUh6d3Z0MGlKZlVtX2toQ2ZiM0hpRmhkQ1BDb1hYNVpNX1JBbG9vcG9iSU1jRFlHN1R4OGNWdXNERDNSNG5WXzZEc1c3aWxyTDhSVEoySXdOZw?oc=5)
 
 ---
 

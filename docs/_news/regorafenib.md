@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Regorafenib 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Regorafenib 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 相關新聞（50 則）
+
+### [近4成癌症與可預防風險因子有關！研究揭吸菸、飲酒是重要危險因素 | EBC 東森新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZUkzbXVsTDBOUmNoRWpLYjVZbzJPRHdqSzg0S2NrY2J5RE9kM3VvdHJRNkcteV9iUzlQSFY1c2g0TXBZZ0Q5NnBxbjNXSWU1Q1Z5Y3BR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZUkzbXVsTDBOUmNoRWpLYjVZbzJPRHdqSzg0S2NrY2J5RE9kM3VvdHJRNkcteV9iUzlQSFY1c2g0TXBZZ0Q5NnBxbjNXSWU1Q1Z5Y3BR?oc=5)
+
+---
 
 ### [6旬翁排尿不順「PSA值略高」誤認攝護腺腫大！就醫檢查竟是癌症](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PZDZkNTNEX1g5SnpDNHdQbEtGT2NxSDRxRDdlZENJM29vU0Z6WXlxMVgyQjJoUTg1UFB6aGZuN29XNEpZT0xDNlB0aTM?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiANBVV95cUxPSGdCTGctSkNVUld1TlJEWjVnaXBfaVB2dFlFb2xyM3NQTG1XS3d2aWRpcWxIQXA3T0RPOUdtdTh2c2hJMEcwR0tVWnJCTEg3N2I0dVBhLTNhNERia1A2VGNzaWQ4Mjd3U1JwNExwLVVuLW91TjNSZUYwel8zM3M5Y1ZsNWNYRlpUX1pLY3VyOFlXdlg0cWd6dWpsR01YUEo2MHcwUkgwbTAzd2xYNVVUZE5GdGlMNTloNVBrdWVZTzJkUXRHVzRqYjNsTjhxdWpvT1RxYzYzSm9Ia1VQQWkzT3pERF9XLVFRMU9vb3lHaW9tVVpKX2J4TFFRbjJDZ2RKNy1QaWMzVW9ucGFmNG1FZjExWEhNMGY2d00zQXdPR3lzXzAxSElsUFl6N1NWaDhGLTNKSXN5UFk1ZGhESjBBa1NLbklWX1FJY2trMmVDckQySFpVZTdIcjdDOEZLNU1UNHZCb2czai1EalVUVkphYXNIaW1hUU9yb2xqYTQzY09HcDFkVkxWYQ?oc=5)
-
----
-
-### [醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
-
-來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5)
 
 ---
 

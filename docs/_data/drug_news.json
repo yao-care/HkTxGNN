@@ -519,6 +519,18 @@
       "count": 9
     }
   ],
+  "/drugs/budesonide/": [
+    {
+      "url": "/news/budesonide/",
+      "title": "Budesonide 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/bupropion/": [
     {
       "url": "/news/bupropion/",
@@ -569,12 +581,17 @@
     {
       "url": "/news/cabotegravir/",
       "title": "Cabotegravir 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "關節炎 (rheumatoid arthritis) 相關新聞",
       "count": 6
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/cabozantinib/": [
@@ -659,6 +676,16 @@
       "url": "/news/infectious-otitis-media/",
       "title": "中耳炎 (infectious otitis media) 相關新聞",
       "count": 3
+    },
+    {
+      "url": "/news/cefazolin/",
+      "title": "Cefazolin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/cefditoren/": [
@@ -677,7 +704,7 @@
     {
       "url": "/news/cefoperazone/",
       "title": "Cefoperazone 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -693,6 +720,11 @@
       "url": "/news/infectious-otitis-media/",
       "title": "中耳炎 (infectious otitis media) 相關新聞",
       "count": 3
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/cefpodoxime/": [
@@ -827,7 +859,7 @@
     {
       "url": "/news/ciclesonide/",
       "title": "Ciclesonide 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/asthma/",
@@ -838,6 +870,11 @@
       "url": "/news/rhinitis/",
       "title": "鼻炎 (rhinitis) 相關新聞",
       "count": 5
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/cidofovir/": [
@@ -856,12 +893,17 @@
     {
       "url": "/news/cilastatin/",
       "title": "Cilastatin 相關新聞",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/sinusitis/",
       "title": "鼻竇炎 (sinusitis) 相關新聞",
-      "count": 6
+      "count": 7
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/cimetidine/": [
@@ -880,12 +922,17 @@
     {
       "url": "/news/cinchocaine/",
       "title": "Cinchocaine 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/dermatitis/",
       "title": "皮膚炎 (dermatitis) 相關新聞",
       "count": 5
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/cisatracurium/": [
@@ -904,12 +951,12 @@
     {
       "url": "/news/cladribine/",
       "title": "Cladribine 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/clarithromycin/": [
@@ -1134,12 +1181,12 @@
     {
       "url": "/news/colistin/",
       "title": "Colistin 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/sinusitis/",
       "title": "鼻竇炎 (sinusitis) 相關新聞",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/crizotinib/": [
@@ -1323,7 +1370,7 @@
     {
       "url": "/news/desoximetasone/",
       "title": "Desoximetasone 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
@@ -1332,8 +1379,8 @@
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "鬼剃頭 (alopecia areata) 相關新聞",
-      "count": 1
+      "title": "斑禿 (alopecia areata) 相關新聞",
+      "count": 2
     }
   ],
   "/drugs/dexketoprofen/": [
@@ -1352,7 +1399,12 @@
     {
       "url": "/news/dexrazoxane/",
       "title": "Dexrazoxane 相關新聞",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -1410,12 +1462,12 @@
     {
       "url": "/news/diphenylpyraline/",
       "title": "Diphenylpyraline 相關新聞",
-      "count": 41
+      "count": 50
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/rhinitis/",
@@ -1509,12 +1561,17 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
       "count": 8
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/dronedarone/": [
@@ -1532,6 +1589,18 @@
       "url": "/news/atrial-fibrillation/",
       "title": "心房顫動 (atrial fibrillation) 相關新聞",
       "count": 6
+    }
+  ],
+  "/drugs/dupilumab/": [
+    {
+      "url": "/news/dupilumab/",
+      "title": "Dupilumab 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/efavirenz/": [
@@ -1608,17 +1677,17 @@
     {
       "url": "/news/entecavir/",
       "title": "Entecavir 相關新聞",
-      "count": 4
+      "count": 19
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "戊型肝炎 (hepatitis e virus infection) 相關新聞",
+      "count": 16
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "丙型肝炎 (hepatitis c virus infection) 相關新聞",
       "count": 2
-    },
-    {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "戊肝 (hepatitis e virus infection) 相關新聞",
-      "count": 1
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -1926,12 +1995,12 @@
     {
       "url": "/news/fluorouracil/",
       "title": "Fluorouracil 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/fluoxetine/": [
@@ -2092,12 +2161,12 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Glecaprevir 相關新聞",
-      "count": 2
+      "count": 17
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
-      "title": "戊肝 (hepatitis e virus infection) 相關新聞",
-      "count": 1
+      "title": "戊型肝炎 (hepatitis e virus infection) 相關新聞",
+      "count": 16
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -2138,6 +2207,11 @@
     {
       "url": "/news/granisetron/",
       "title": "Granisetron 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
       "count": 1
     },
     {
@@ -2150,12 +2224,12 @@
     {
       "url": "/news/guaiacol/",
       "title": "Guaiacol 相關新聞",
-      "count": 41
+      "count": 50
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/rhinitis/",
@@ -2227,12 +2301,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone 相關新聞",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "鬼剃頭 (alopecia areata) 相關新聞",
-      "count": 1
+      "title": "斑禿 (alopecia areata) 相關新聞",
+      "count": 2
     }
   ],
   "/drugs/hydroxocobalamin/": [
@@ -2334,12 +2408,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Imipenem 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/sinusitis/",
       "title": "鼻竇炎 (sinusitis) 相關新聞",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/imipramine/": [
@@ -2740,7 +2814,7 @@
     {
       "url": "/news/levofloxacin/",
       "title": "Levofloxacin 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/pneumonia/",
@@ -2750,7 +2824,7 @@
     {
       "url": "/news/sinusitis/",
       "title": "鼻竇炎 (sinusitis) 相關新聞",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/lidocaine/": [
@@ -3019,12 +3093,12 @@
     {
       "url": "/news/methadone/",
       "title": "Methadone 相關新聞",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 36
+      "count": 47
     }
   ],
   "/drugs/methotrexate/": [
@@ -3160,6 +3234,18 @@
       "count": 1
     }
   ],
+  "/drugs/montelukast/": [
+    {
+      "url": "/news/montelukast/",
+      "title": "Montelukast 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/morphine/": [
     {
       "url": "/news/morphine/",
@@ -3212,12 +3298,17 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/psoriasis/",
       "title": "乾癬 (psoriasis) 相關新聞",
       "count": 12
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/niraparib/": [
@@ -3282,12 +3373,17 @@
     {
       "url": "/news/norfloxacin/",
       "title": "Norfloxacin 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
       "count": 8
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -3340,12 +3436,17 @@
     {
       "url": "/news/ofloxacin/",
       "title": "Ofloxacin 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
       "count": 8
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -3381,12 +3482,17 @@
     {
       "url": "/news/omalizumab/",
       "title": "Omalizumab 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/dermatitis/",
       "title": "皮膚炎 (dermatitis) 相關新聞",
       "count": 5
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/orlistat/": [
@@ -3458,12 +3564,17 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Oxytetracycline 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
       "count": 8
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/palbociclib/": [
@@ -3550,12 +3661,12 @@
     {
       "url": "/news/pentoxyverine/",
       "title": "Pentoxyverine 相關新聞",
-      "count": 41
+      "count": 50
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/rhinitis/",
@@ -3578,6 +3689,18 @@
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
       "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
       "count": 3
+    }
+  ],
+  "/drugs/phenazopyridine/": [
+    {
+      "url": "/news/phenazopyridine/",
+      "title": "Phenazopyridine 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/phenobarbital/": [
@@ -3637,12 +3760,12 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Pibrentasvir 相關新聞",
-      "count": 2
+      "count": 17
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
-      "title": "戊肝 (hepatitis e virus infection) 相關新聞",
-      "count": 1
+      "title": "戊型肝炎 (hepatitis e virus infection) 相關新聞",
+      "count": 16
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -3763,12 +3886,17 @@
     {
       "url": "/news/plerixafor/",
       "title": "Plerixafor 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 15
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/ponatinib/": [
@@ -3831,19 +3959,19 @@
     {
       "url": "/news/prednisolone/",
       "title": "Prednisolone 相關新聞",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "鬼剃頭 (alopecia areata) 相關新聞",
-      "count": 1
+      "title": "斑禿 (alopecia areata) 相關新聞",
+      "count": 2
     }
   ],
   "/drugs/prednisone/": [
     {
       "url": "/news/prednisone/",
       "title": "Prednisone 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -3852,8 +3980,8 @@
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "鬼剃頭 (alopecia areata) 相關新聞",
-      "count": 1
+      "title": "斑禿 (alopecia areata) 相關新聞",
+      "count": 2
     },
     {
       "url": "/news/acute-lymphoblasticlymphocytic-leukemia/",
@@ -3889,12 +4017,17 @@
     {
       "url": "/news/prilocaine/",
       "title": "Prilocaine 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/rhinitis/",
       "title": "鼻炎 (rhinitis) 相關新聞",
       "count": 5
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/procaine/": [
@@ -4047,6 +4180,18 @@
       "url": "/news/dermatitis/",
       "title": "皮膚炎 (dermatitis) 相關新聞",
       "count": 5
+    }
+  ],
+  "/drugs/revefenacin/": [
+    {
+      "url": "/news/revefenacin/",
+      "title": "Revefenacin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/ribavirin/": [
@@ -4317,12 +4462,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol 相關新聞",
-      "count": 44
+      "count": 50
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/asthma/",
@@ -4404,17 +4549,17 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir 相關新聞",
-      "count": 4
+      "count": 19
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "戊型肝炎 (hepatitis e virus infection) 相關新聞",
+      "count": 16
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
       "title": "慢性乙型肝炎 (chronic hepatitis b virus infection) 相關新聞",
       "count": 2
-    },
-    {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "戊肝 (hepatitis e virus infection) 相關新聞",
-      "count": 1
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -4648,12 +4793,17 @@
     {
       "url": "/news/tetracaine/",
       "title": "Tetracaine 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/dermatitis/",
       "title": "皮膚炎 (dermatitis) 相關新聞",
       "count": 5
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -4665,24 +4815,29 @@
     {
       "url": "/news/tetryzoline/",
       "title": "Tetryzoline 相關新聞",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 36
+      "count": 47
     }
   ],
   "/drugs/theophylline/": [
     {
       "url": "/news/theophylline/",
       "title": "Theophylline 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/asthma/",
       "title": "氣喘 (asthma) 相關新聞",
       "count": 6
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/threonine/": [
@@ -4979,12 +5134,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Velpatasvir 相關新聞",
-      "count": 2
+      "count": 17
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
-      "title": "戊肝 (hepatitis e virus infection) 相關新聞",
-      "count": 1
+      "title": "戊型肝炎 (hepatitis e virus infection) 相關新聞",
+      "count": 16
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -5035,7 +5190,7 @@
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/vinorelbine/": [
@@ -5071,17 +5226,17 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Voxilaprevir 相關新聞",
-      "count": 4
+      "count": 19
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "戊型肝炎 (hepatitis e virus infection) 相關新聞",
+      "count": 16
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
       "title": "慢性乙型肝炎 (chronic hepatitis b virus infection) 相關新聞",
       "count": 2
-    },
-    {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "戊肝 (hepatitis e virus infection) 相關新聞",
-      "count": 1
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -5105,24 +5260,24 @@
     {
       "url": "/news/xylometazoline/",
       "title": "Xylometazoline 相關新聞",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 36
+      "count": 47
     }
   ],
   "/drugs/yohimbine/": [
     {
       "url": "/news/yohimbine/",
       "title": "Yohimbine 相關新聞",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -5134,12 +5289,12 @@
     {
       "url": "/news/zanamivir/",
       "title": "Zanamivir 相關新聞",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/influenza/",

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Prednisone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/prednisone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Prednisone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Prednisone 有什麼相關新聞？">
-<strong>Prednisone</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Prednisone</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/prednisone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
+
+### [朱珠拆下髮片、露出斑禿畫面太震撼 針對角色回應了](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">斑禿</span>
+
+<span class="news-basis">對應：「斑禿」→ 預測適應症「斑禿 (alopecia areata)」（L5）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
+
+---
 
 ### [洛加大研究：洛杉磯富裕社區血癌激增 或與這設施有關](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rbUJnN0oxY051bEdQWnBpTDNDWWRhZkFPWUYyVmRPd0ZSSW1KQzk0QmlVT1MzeU1QWXI2RDJ6SXZCQk41QjZDNkFIRWRUZ0dRUzNsQXhNZ2tJU1NhSGZ0R0dGUV9ISVHSAWdBVV95cUxOa21CZzdKMWNOdWxHUFpwaUwzQ1lkYWZBT1lGMlZkT3dGUkltSkM5NEJpVU9TM3lNUFlyNkQyekl2QkJONUI2QzZBSEVkVGdHUVMzbEF4TWdrSVNTYUhmdEdHRlFfSElR?oc=5)
 

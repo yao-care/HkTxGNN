@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cefoperazone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/cefoperazone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Cefoperazone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Cefoperazone 有什麼相關新聞？">
-<strong>Cefoperazone</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Cefoperazone</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/cefoperazone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
+
+### [白安杭州開唱陪伴20年愛貓離世！強忍悲傷獻唱 支氣管炎沙啞自嘲「好想當伍佰老師」 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOTkdfenVZajBrbEE4NnV3M2xoLTVpMHhXM2s0Mmt1OFdjRE1sN2VTMVlvZzkta0xrbGxiY0tsTW5Gd085OG9nZWRPVV9UcnJlaFQyRUUzVXJGRUFNbGlONG4xUXZaZzNXcFdPZWUybXhBVE9neVB1ckdDQU9qQlMxakdJS3R6Mm9jZXJWSnFIYUNRdjNmN1lhZFhsd0ZzbTdiMFlOWFNlaTNWSHEyWW14VkNaaGR5WFBKV1ZJbGJYTzVoeTJKOWtBSUpvelYyUUtBQkI4dm5yZ3c5c1c1YnNXeU95UGlYdkJYTUtLR3o3dERtamNONDlRQUJLeUZ4dE9QWnBEbGhVai10eDU0VWxBa0ZuUEVfeEJ3Rk9hbWtEbmZmZFN6dUYwMnpuUnA0VTVuemE1UmpoMTFUX25qbExITFFPN3hFd052c3E4NU5oOG5IaDlER2M5N0pnLVlvZnE3UTZYeFJhcC1Sa05JakxFY3BkTmFzOUVoVWxPWEpzT2o0Smh1?oc=5)
+
+2026-12-11 <span class="news-indication-tag">支氣管炎</span>
+
+<span class="news-basis">對應：「支氣管炎」→ 預測適應症「支氣管炎 (bronchitis)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOTkdfenVZajBrbEE4NnV3M2xoLTVpMHhXM2s0Mmt1OFdjRE1sN2VTMVlvZzkta0xrbGxiY0tsTW5Gd085OG9nZWRPVV9UcnJlaFQyRUUzVXJGRUFNbGlONG4xUXZaZzNXcFdPZWUybXhBVE9neVB1ckdDQU9qQlMxakdJS3R6Mm9jZXJWSnFIYUNRdjNmN1lhZFhsd0ZzbTdiMFlOWFNlaTNWSHEyWW14VkNaaGR5WFBKV1ZJbGJYTzVoeTJKOWtBSUpvelYyUUtBQkI4dm5yZ3c5c1c1YnNXeU95UGlYdkJYTUtLR3o3dERtamNONDlRQUJLeUZ4dE9QWnBEbGhVai10eDU0VWxBa0ZuUEVfeEJ3Rk9hbWtEbmZmZFN6dUYwMnpuUnA0VTVuemE1UmpoMTFUX25qbExITFFPN3hFd052c3E4NU5oOG5IaDlER2M5N0pnLVlvZnE3UTZYeFJhcC1Sa05JakxFY3BkTmFzOUVoVWxPWEpzT2o0Smh1?oc=5)
+
+---
 
 ### [痛風發作靠止痛藥「硬撐」10年 30歲男確診末期腎病 需終身洗腎](https://news.google.com/rss/articles/CBMioANBVV95cUxQZHNYRnZabFVjY3VEc0thQU1rYXI1aXAyVG42aGVjbFU0dnlCSlBTd1FhUEQ0LTMyTS1XT3BMM0xJSTRteTd6RV9kM2ZVeHNKbHN0MTJwQnN5bjZyRkwzNGN2VTZ2anROQ2pXaVAwam5sSzZMRFBmVERRdUVnakl5bHBpMThRRG53V3pQWndCRk85MTh2U2JrTGpZWUZveS02aENfQXlnbm5XdXAtbUY0a254dlYwbnhzS3N6TnhySHltY0JqcVh3MVFsUUJTTUpRYnlvZmg2UGZrWmR1c05QX1YzQUFYdWduM1lKZUNCRlR6MzhhTDkySWFiaVFzckxIWTQzMjFRVHRGcWQ4bFltSldYSjZOcXBNZnRWMWEwOWkxMmxHME9tZGF6WkJ5VG5Tc0JYN2pnQWROYzhrSDM1RFNzWmE4TWtGbmt3TXQxOGViaXExVzIzYnBZLUl5UlZCbE44LXI3dnUzWloxWndKZ3ROQXJZamlRbjNtSU9mZ3dIVElUbTQwNW0zUmVWUGtIN0RqZG9sWC1HZ1NQcTFPRA?oc=5)
 

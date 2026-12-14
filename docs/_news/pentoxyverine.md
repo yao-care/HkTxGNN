@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pentoxyverine 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/pentoxyverine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Pentoxyverine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Pentoxyverine 有什麼相關新聞？">
-<strong>Pentoxyverine</strong> 目前有 <strong>41 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Pentoxyverine</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,107 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/pentoxyverine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（41 則）
+## 相關新聞（50 則）
+
+### [別把 RSV 當感冒！嘉義醫院加強衛教 守護社區長輩呼吸道健康](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LbGw3SlRoVzhLeC1MSV80d3NIU01hZWswVmMzeFVBc21pUl9GWERkdWs2U1UzRDFNQW5Mcnp6WkFmN0JaQllLSV9SblVrSUVVNi1VaDk1bkJMMUdzeGE1bjlB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [三星傳媒](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LbGw3SlRoVzhLeC1MSV80d3NIU01hZWswVmMzeFVBc21pUl9GWERkdWs2U1UzRDFNQW5Mcnp6WkFmN0JaQllLSV9SblVrSUVVNi1VaDk1bkJMMUdzeGE1bjlB?oc=5)
+
+---
+
+### [張敬軒主持聖誕樹亮燈儀式 感冒初癒狀態大勇即場開快閃音樂會](https://news.google.com/rss/articles/CBMixwNBVV95cUxNTkpQaDJOek1LQlVlLUZicm5fd3JaamRvd3h3RVhtT3FoY2pISlB1QjJfaUx3Y1RMQ3otS0E2UEZFaEM4QzRxbXhsZ3EtWWdCbDAwbGVWSDJ0YmIxMlVodUUydkxzTVcwbnR2cVFHQzdnTmF3X1Uyb2dxU2pHMnRocmlNTF9pNUZMbng1bWJGSE5GUWxfdkpyalVfekxMRE5LWXpMQXFsbkJqT29VTUxuUGxyYWItWDVnWU5ZSHRGcE1TTUdsbWR6LVNzUVk1b0xxYkNiTE5RSG9FQ0IzX29QU3hRdHdfRWFxaUVTdnZpMjViOE9ZU2hIWF9jZ2hBVnNLbjJnMmtLYnhYV1VWdlpnYWEzQ1hHczdOdTZ0X2NzVFRPM1NTQjk3djdSNDY1T3haZXFIMkstdlJGLUwzZ2FJWU51ZFRHTkVtYmhJU2M1aXpNcTBVQUNQWWJSNlRwRmFSdHNBcDl2NU9nMjJCT25OTFJmZHZ2bWZuVmktQXZuVUYtTGx5LXpqUW8wZ2hCdlBINW5yczlLcTJzRkRYT1Q5QlVUU0dTb3ZveWRHNFNTQ2E2RTlTT25zXzZTQmQ4blpJS05BVDg5QQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMixwNBVV95cUxNTkpQaDJOek1LQlVlLUZicm5fd3JaamRvd3h3RVhtT3FoY2pISlB1QjJfaUx3Y1RMQ3otS0E2UEZFaEM4QzRxbXhsZ3EtWWdCbDAwbGVWSDJ0YmIxMlVodUUydkxzTVcwbnR2cVFHQzdnTmF3X1Uyb2dxU2pHMnRocmlNTF9pNUZMbng1bWJGSE5GUWxfdkpyalVfekxMRE5LWXpMQXFsbkJqT29VTUxuUGxyYWItWDVnWU5ZSHRGcE1TTUdsbWR6LVNzUVk1b0xxYkNiTE5RSG9FQ0IzX29QU3hRdHdfRWFxaUVTdnZpMjViOE9ZU2hIWF9jZ2hBVnNLbjJnMmtLYnhYV1VWdlpnYWEzQ1hHczdOdTZ0X2NzVFRPM1NTQjk3djdSNDY1T3haZXFIMkstdlJGLUwzZ2FJWU51ZFRHTkVtYmhJU2M1aXpNcTBVQUNQWWJSNlRwRmFSdHNBcDl2NU9nMjJCT25OTFJmZHZ2bWZuVmktQXZuVUYtTGx5LXpqUW8wZ2hCdlBINW5yczlLcTJzRkRYT1Q5QlVUU0dTb3ZveWRHNFNTQ2E2RTlTT25zXzZTQmQ4blpJS05BVDg5QQ?oc=5)
+
+---
+
+### [影／感冒服藥後開車釀禍？高雄男卸貨遭撞身亡 64歲駕駛過失致死送辦](https://news.google.com/rss/articles/CBMiiANBVV95cUxONHZXcU01NWpHX3NZQkllUjJZRlVudEE4RGZYeWdBUjRKZ01Za2dNOUpyYUR6My1aa19Ob1puZFYxOEg5YllOWDZZTDF6TWYyQU1Oc2d4Z3pRd3ItRjY4Rk5oMDVpZHVQMHZ6NXhVOFY5S2YzTGJQd2FIdDdNNlhRbFZXcDc0eDBnWEdFSkpoYWh0SnJia0lPWk4xMVpHdXZieDVFcFJZSV82ZFVoUlRXNEJ4QVVpUF94dFBDRGx2UzdMa0h3YmtfWmthM0VORUQyS2FlYmF2NWJzTjdBd1o5RHY0cXdEdC1rNU5EalBNbHZKbWQ4bl9iMUJrYm91c3loM1loOGE3bzFRbTJpNnZIMFhLNElBT2pwbThZaEZuMVA4MTB5ODZRSFBpRlhWaFRJZk43ODVEbG1ZTEtRbDFwTTJTdDc1dm9xOUhwczQ2UGFZS3laSVhMRTNMYTVrRF8zOHBwSGFrZ0NGaXJNMHNHZUlIU2NOWHRCYzhva21nQ1c1SlRRbVhPOA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [行銷人](https://news.google.com/rss/articles/CBMiiANBVV95cUxONHZXcU01NWpHX3NZQkllUjJZRlVudEE4RGZYeWdBUjRKZ01Za2dNOUpyYUR6My1aa19Ob1puZFYxOEg5YllOWDZZTDF6TWYyQU1Oc2d4Z3pRd3ItRjY4Rk5oMDVpZHVQMHZ6NXhVOFY5S2YzTGJQd2FIdDdNNlhRbFZXcDc0eDBnWEdFSkpoYWh0SnJia0lPWk4xMVpHdXZieDVFcFJZSV82ZFVoUlRXNEJ4QVVpUF94dFBDRGx2UzdMa0h3YmtfWmthM0VORUQyS2FlYmF2NWJzTjdBd1o5RHY0cXdEdC1rNU5EalBNbHZKbWQ4bl9iMUJrYm91c3loM1loOGE3bzFRbTJpNnZIMFhLNElBT2pwbThZaEZuMVA4MTB5ODZRSFBpRlhWaFRJZk43ODVEbG1ZTEtRbDFwTTJTdDc1dm9xOUhwczQ2UGFZS3laSVhMRTNMYTVrRF8zOHBwSGFrZ0NGaXJNMHNHZUlIU2NOWHRCYzhva21nQ1c1SlRRbVhPOA?oc=5)
+
+---
+
+### [咳嗽別只吃感冒藥！醫揭RSV無特效藥恐插管洗腎 出現5警訊快就醫 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xaWstRGQ5Y2FKYUk5SVBsWkJ6NFV2U0w3S0F4S0JSSXlPM2xhdlU1ZV9tc1lqWnoyMXlYQWtQQ0xFNkphNERiNldzYi14TnBBSkVr?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xaWstRGQ5Y2FKYUk5SVBsWkJ6NFV2U0w3S0F4S0JSSXlPM2xhdlU1ZV9tc1lqWnoyMXlYQWtQQ0xFNkphNERiNldzYi14TnBBSkVr?oc=5)
+
+---
+
+### [停白線卸貨剛下車！高雄司機遭兩車夾擊腹部重創亡 肇事駕駛稱吃感冒藥恍神](https://news.google.com/rss/articles/CBMi4gNBVV95cUxPTDJSVGQzQlBMVnRCRXVfeXVGUzBUUE5WZFpMYXJMdXljNVZPTzdoRk5FbkdhZUEwb0NzZDVEM2pzUWZBWXhvUVRhWmFmTkg1cmJaUFRNcDUzYm9HQkp3czRTckFzWGJTM0NGZFA5Zmp0STM2Ri1rd0hXaV9GR3BSU2ZZNGZmRDJkZTBsUkowalRueV9OdE5mSEt3YXYxQnhOT2JKV0NObTVrQ0NNamc5MXlWRktTYWNzOWc5RDRtZW8wTVBhN3lKYVpmTlVTaUhjOGZ3bmN5Qi1oZmJ0SVY5LW9HbUNadVdoLWRKZi1nZTViaHM1LXRoUUI2Y3VPVUZmTms4d2pvY2ZvTFRhcnptSXZJS3l3bGExcEhRcF80RVdFZzZuSGJydmFWbE1JX3NPN3N6QW9GMWNGQnVoQ3FqZWVocDNObVRRVGl1UHdmSUZpcEd6Wmg1RTVsV0NaV1N4cVhta3NZTXh5ZG9UcEhpZ0YwVHlVRVlzT1dDa3hKcmFkM0tua1NqQ2l1NE5NUzRZMDdpR2RGNHQxeGxsRjVDbmFnVlBvOE1OY2x0TGlGODMyZklyU3p2RmxlYjN5dzh4cWY5ZWhTMzRKMUVaMWxZc2FSVGZaM1ZLSGR5MUQ5ZjlqUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi4gNBVV95cUxPTDJSVGQzQlBMVnRCRXVfeXVGUzBUUE5WZFpMYXJMdXljNVZPTzdoRk5FbkdhZUEwb0NzZDVEM2pzUWZBWXhvUVRhWmFmTkg1cmJaUFRNcDUzYm9HQkp3czRTckFzWGJTM0NGZFA5Zmp0STM2Ri1rd0hXaV9GR3BSU2ZZNGZmRDJkZTBsUkowalRueV9OdE5mSEt3YXYxQnhOT2JKV0NObTVrQ0NNamc5MXlWRktTYWNzOWc5RDRtZW8wTVBhN3lKYVpmTlVTaUhjOGZ3bmN5Qi1oZmJ0SVY5LW9HbUNadVdoLWRKZi1nZTViaHM1LXRoUUI2Y3VPVUZmTms4d2pvY2ZvTFRhcnptSXZJS3l3bGExcEhRcF80RVdFZzZuSGJydmFWbE1JX3NPN3N6QW9GMWNGQnVoQ3FqZWVocDNObVRRVGl1UHdmSUZpcEd6Wmg1RTVsV0NaV1N4cVhta3NZTXh5ZG9UcEhpZ0YwVHlVRVlzT1dDa3hKcmFkM0tua1NqQ2l1NE5NUzRZMDdpR2RGNHQxeGxsRjVDbmFnVlBvOE1OY2x0TGlGODMyZklyU3p2RmxlYjN5dzh4cWY5ZWhTMzRKMUVaMWxZc2FSVGZaM1ZLSGR5MUQ5ZjlqUQ?oc=5)
+
+---
+
+### [高雄仁武死亡車禍！男稱吃感冒藥恍神猛撞路邊貨車| 社會](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxdUFheDJ0RlZfSGxCYnpqd1FRaFNSWm9oVVB6UTAxRXlEVld0ZmpfRGdvZE1WdlRvSGxBQk1SN202eWswTllBWg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxdUFheDJ0RlZfSGxCYnpqd1FRaFNSWm9oVVB6UTAxRXlEVld0ZmpfRGdvZE1WdlRvSGxBQk1SN202eWswTllBWg?oc=5)
+
+---
+
+### [仍堅持大砍國防創新預算 馬文君：感冒藥非常多、為何要買有副作用新藥](https://news.google.com/rss/articles/CBMivwNBVV95cUxQNS1yNjh4Vmh2R3E4UmUtVFVJZDJMX0dSWl8telNpUTBJTGtQeDR5ZUZzeTdGQVQ2b01JS2NDMkZtV3JuM0h3bVVkMm9CLUtJcTBmYU9YX1FxWXNwdnpCazZNaXVaM3Bwb3hCbkZIY1lNQ2thNFB3R1o0SU5oaG5ZV0xxU2N6Tno2UGV5Ukgzd0U1ZHlULTVWSXpsSkZ6YWR5dV9UbTEtTHN0MHdhcDJ2VF93LUJjUlhmMGJmV2cxa1pnQmhVcVVpVno4TjhRbHlZbl9pczVERzFxd2ZYSmQ4ZUFFcjNKb0NLeUxaNEs3WkswSFJLcDktcVNaVDMzZjZoNG9pQVROTFdOdmJNM1R1N3lnZlZpY21LT3lWY2Nxek5pdUJLekpsSmdsaEUzXzVIOEtVSUxaX0ZXMUJCV1g1MFZ1RHlVdDJDbHpvRTBIaHBvdEhXQ2U1MXdtWFphb1UtRXBxblpoa1BfN1pFWEtrTGo4aUhBWGVaaWNkbElBQnhmMkplbUVYUjRQVGx6X2tKUjdZTlowaGtrc1BvTENtTmNrZ1VQYXBlemY5bVFjbWJsRzMwT0Z0SmRYMHdIRVE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivwNBVV95cUxQNS1yNjh4Vmh2R3E4UmUtVFVJZDJMX0dSWl8telNpUTBJTGtQeDR5ZUZzeTdGQVQ2b01JS2NDMkZtV3JuM0h3bVVkMm9CLUtJcTBmYU9YX1FxWXNwdnpCazZNaXVaM3Bwb3hCbkZIY1lNQ2thNFB3R1o0SU5oaG5ZV0xxU2N6Tno2UGV5Ukgzd0U1ZHlULTVWSXpsSkZ6YWR5dV9UbTEtTHN0MHdhcDJ2VF93LUJjUlhmMGJmV2cxa1pnQmhVcVVpVno4TjhRbHlZbl9pczVERzFxd2ZYSmQ4ZUFFcjNKb0NLeUxaNEs3WkswSFJLcDktcVNaVDMzZjZoNG9pQVROTFdOdmJNM1R1N3lnZlZpY21LT3lWY2Nxek5pdUJLekpsSmdsaEUzXzVIOEtVSUxaX0ZXMUJCV1g1MFZ1RHlVdDJDbHpvRTBIaHBvdEhXQ2U1MXdtWFphb1UtRXBxblpoa1BfN1pFWEtrTGo4aUhBWGVaaWNkbElBQnhmMkplbUVYUjRQVGx6X2tKUjdZTlowaGtrc1BvTENtTmNrZ1VQYXBlemY5bVFjbWJsRzMwT0Z0SmRYMHdIRVE?oc=5)
+
+---
+
+### [有片／夾殺瞬間曝！卸貨司機遭追撞臟器外露亡 肇事男稱吃感冒藥](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XcVc1dW43bUY3cXJDTjY3bW1CX2RBaTNHampKWDV6R0Z0Q2R6cWdvMFRUeDlMMWNxN0w0YTFJY1V4ZU81a1Mxc3l4T08tY28?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XcVc1dW43bUY3cXJDTjY3bW1CX2RBaTNHampKWDV6R0Z0Q2R6cWdvMFRUeDlMMWNxN0w0YTFJY1V4ZU81a1Mxc3l4T08tY28?oc=5)
+
+---
+
+### [高雄仁武死亡車禍！男稱吃感冒藥恍神猛撞路邊貨車　司機慘夾殺亡 | 社會 | CTWANT](https://news.google.com/rss/articles/CBMiVEFVX3lxTE93Vmp2YjhabEotN1lMdXk3Sy1pZzF0d1lTTHg2bnYwSlF2NXVxUmtDUFRIbGl3a3FzdkJYSmYzcFVCdHZOUzl5cjJIaFdOQ3lDa29TetIBVEFVX3lxTE93Vmp2YjhabEotN1lMdXk3Sy1pZzF0d1lTTHg2bnYwSlF2NXVxUmtDUFRIbGl3a3FzdkJYSmYzcFVCdHZOUzl5cjJIaFdOQ3lDa29Teg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [CTWANT](https://news.google.com/rss/articles/CBMiVEFVX3lxTE93Vmp2YjhabEotN1lMdXk3Sy1pZzF0d1lTTHg2bnYwSlF2NXVxUmtDUFRIbGl3a3FzdkJYSmYzcFVCdHZOUzl5cjJIaFdOQ3lDa29TetIBVEFVX3lxTE93Vmp2YjhabEotN1lMdXk3Sy1pZzF0d1lTTHg2bnYwSlF2NXVxUmtDUFRIbGl3a3FzdkJYSmYzcFVCdHZOUzl5cjJIaFdOQ3lDa29Teg?oc=5)
+
+---
+
+### [RSV感染不只是感冒！哪些孩子風險最高？長效型單株抗體該打嗎？醫師解答7大常見疑問](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUOTVUM05YQ2daQ21MWkdsNlVxTHZnVmRzQUxYV2JFM0Z0aG10OVJja3lxU3Z1M2dHYjVKcThqVXVLWjN0YUtXUTB5Vi1lSGVRRnd0cmVsekwzNkdESW1JemxMUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [照護線上](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUOTVUM05YQ2daQ21MWkdsNlVxTHZnVmRzQUxYV2JFM0Z0aG10OVJja3lxU3Z1M2dHYjVKcThqVXVLWjN0YUtXUTB5Vi1lSGVRRnd0cmVsekwzNkdESW1JemxMUQ?oc=5)
+
+---
 
 ### [感冒好了卻仍咳嗽？醫警告：這些食物是誘咳劑 維生素Ｃ發泡錠也NG - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiTkFVX3lxTE83T2pQX3ZtVzAzMUlFSzR3N0MwaXZVMU9hMktwSVQ1U3FpczZGYmx4dGlLZ0drZl9EaDBfTFVNamRWaG9LODB4V3ZmS3V1UQ?oc=5)
 
@@ -82,6 +182,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rTHdkTkkxNFpFcmo0bG9LMXBmOUVMc1JlTko3LXVyTGZUdUVmdUJzTjFZNjhDZ1lFdzhRV1NwTTBBYi1SdEk1bDlKZXpndEtv0gFWQVVfeXFMTXpCUHRwUjJCTS0zbVBLTEUzMGppN2plU0VJNDc4R1F1Ty1wVFM1dXFwWTBZUWpRTENZMEpnTGNscWx0OXpkeVBUYWVMMGhxYUJfVzREOGc?oc=5)
+
+---
+
+### [鼻竇炎會自己好嗎？感冒後黃綠鼻涕、臉頰痛何時要就醫- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDRqUW9hNHI0QTdjUlZSSUVJdTlMN3lnY1FrQk00LVp0N2tESGlEUF9Wd1duUjZfOWJZbVByU2V4T1I4YXd1X1NYV3J2UnBub0k4Y1Q4LWM2NXc3UkFia2lMUkFoQkdic05pQkFweVVpQ3BtUXVNcVlQeU9wOFBLTDE0cTBNTWdBbVpGSTIzcFZhTEk?oc=5)
+
+2026-12-09 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">鼻竇炎</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDRqUW9hNHI0QTdjUlZSSUVJdTlMN3lnY1FrQk00LVp0N2tESGlEUF9Wd1duUjZfOWJZbVByU2V4T1I4YXd1X1NYV3J2UnBub0k4Y1Q4LWM2NXc3UkFia2lMUkFoQkdic05pQkFweVVpQ3BtUXVNcVlQeU9wOFBLTDE0cTBNTWdBbVpGSTIzcFZhTEk?oc=5)
 
 ---
 
@@ -423,26 +533,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc0RDUXA5bXp1d05TZlV3M1lydlZDTExXQmFwQUd4LXVhOXZXOVpUdlgySkxNSm54M3NvcldJLWpBNGQ3WkNXTTZuS0dBWlBBT1NOX2t2NnJlNjY2UXRYS3E4ekY2aEQ3aEVfU2JfMW9ybFAxSGdQTnBtYzhsd0tFdjlnZXJJcmVKdXJ0eF9scEoyMGJHSllSVHNxUnU1c3c3VHBTOE82VGZIMnhncTVuRS1ZWGxMdFBQaktjZkVIUUc1c0t3aUNnZkNrQ3VjOHhERlVNMVZqSEZPeXRlRkhQOGE3NENpY0VzTnQ3d0dPemUyVnozWXM2SXc5MEkzcldPUUdGWjk3djZxbzdxUUZPaWM0N2RJcUtaWURvMkgxeFl3RzRZOFRrLTd0ajJzR3Z5UlFzcFBKYjFVZHR6di1HUkh4OGx3ek9SSjhjSHhobk1OdHpMVHpiNlBuWU1Ia01XaEkxSVgxTV9GRllUQ0NYbkE5UV9uZ2RJVVF5T21yeTcwMFY3QlpBU1UwX0cyWVo5M25ka0VQb2hNY0JBSGV1ZzNzbGg0d1k3anBuaUtnb3BuNXdkQXhzT3llM3Rxci00MzZTOEJ4M3YzNlJ6dmJRbWMxQ3JpZmtqaEotSGdJVVRNbXlmT2JNWjZnb1BNZ2FVUHJV?oc=5)
-
----
-
-### [服用感冒藥恐誘發急性青光眼- 國際](https://news.google.com/rss/articles/CBMiakFVX3lxTFBiQS1zSS1xYW16T1BzbzRvWkt0NVplU1AzclFRbjQxSXE4TzFWSk5QLUNKOVFwSlA3eGx4aWdqSVBkT1VITk9iUzZoZWo5YWJQS3pEX19oaThBN3F0ZGFTNW5Wd1FBN2Z6U0E?oc=5)
-
-2026-11-30 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">急性青光眼</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [旺得富理財網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBiQS1zSS1xYW16T1BzbzRvWkt0NVplU1AzclFRbjQxSXE4TzFWSk5QLUNKOVFwSlA3eGx4aWdqSVBkT1VITk9iUzZoZWo5YWJQS3pEX19oaThBN3F0ZGFTNW5Wd1FBN2Z6U0E?oc=5)
-
----
-
-### [初期感冒作病點紓緩？「溫鹽水漱喉」中醫認證有效 即睇鹽水比例](https://news.google.com/rss/articles/CBMinwNBVV95cUxOOG5WZGRldGx2enBLOFFKYUV0bTRpY2kwUlQ4VExELVlhd09vTFBacnJPSEpZbFdXNTB5OHlIXzJyZ2kwYk5yLUhjMngzOTJBaXNwWExDdkNpdG1acHNCNEVnMXNIYzZCR2JVbk1lUnhCc1VuVlFnTW81b0hISjAxWXpiLUNvNUNRVUlmNmF2QUxKUlE5TkstMjM2OVozYTd0UUhUcGpueEhyZUVsSWFiWVlBYTNuNEcwSkNZbk41UnRrLXMzNnQzN2gxSlZkZG1zdzZRSFFQLXBId3BEWmR0amJvd1lGYlVuakdQdThERjhJVFB1dmVZMnY3RjNJN0VLeHhseWQyTFJkdk9xMWFSQmh3Qm1SNnBmR21hXzZoS0Jyem9uTktURmc0V0Y3cHFGMGJFeFlxOG5mbGdRUnhEcXFhRTc2TnR3RmozeWJ1ZE5MUmxWWkdoMll5OXdiX3VMcFBuNFN4Um5FXy01MUROWjk5dmpyeTRENXhSUlVDejBCZ19wUnZNdVRVTjhobjc0bmlSeFZNaG5HbWpyWG53?oc=5)
-
-2026-11-27 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMinwNBVV95cUxOOG5WZGRldGx2enBLOFFKYUV0bTRpY2kwUlQ4VExELVlhd09vTFBacnJPSEpZbFdXNTB5OHlIXzJyZ2kwYk5yLUhjMngzOTJBaXNwWExDdkNpdG1acHNCNEVnMXNIYzZCR2JVbk1lUnhCc1VuVlFnTW81b0hISjAxWXpiLUNvNUNRVUlmNmF2QUxKUlE5TkstMjM2OVozYTd0UUhUcGpueEhyZUVsSWFiWVlBYTNuNEcwSkNZbk41UnRrLXMzNnQzN2gxSlZkZG1zdzZRSFFQLXBId3BEWmR0amJvd1lGYlVuakdQdThERjhJVFB1dmVZMnY3RjNJN0VLeHhseWQyTFJkdk9xMWFSQmh3Qm1SNnBmR21hXzZoS0Jyem9uTktURmc0V0Y3cHFGMGJFeFlxOG5mbGdRUnhEcXFhRTc2TnR3RmozeWJ1ZE5MUmxWWkdoMll5OXdiX3VMcFBuNFN4Um5FXy01MUROWjk5dmpyeTRENXhSUlVDejBCZ19wUnZNdVRVTjhobjc0bmlSeFZNaG5HbWpyWG53?oc=5)
 
 ---
 
