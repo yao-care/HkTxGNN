@@ -3,9 +3,9 @@ layout: default
 title: "乳癌 (female breast carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "乳癌 (female breast carcinoma) 的相關健康新聞報導。33 則新聞、12 個相關藥物。"
+description: "乳癌 (female breast carcinoma) 的相關健康新聞報導。35 則新聞、12 個相關藥物。"
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # 乳癌 (female breast carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="乳癌 (female breast carcinoma) 有什麼相關新聞？">
-<strong>乳癌 (female breast carcinoma)</strong> 目前有 <strong>33 則</strong>相關新聞報導，12 個相關藥物。
+<strong>乳癌 (female breast carcinoma)</strong> 目前有 <strong>35 則</strong>相關新聞報導，12 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -48,7 +48,23 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（33 則）
+## 相關新聞（35 則）
+
+### [中年婦摸到硬塊…卻診乳癌！「1作法」維持5個月 2.7公分腫瘤消失了](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FS1czdzZMQVBtM0RfTzZDRWpNVVR5RnpFbWZDOXZ1YzdneGpxNlo2SHhUeXBFeXlyNGlKY1Fhb1dheXpDY3pSMFJJSlE?oc=5)
+
+2026-12-14
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FS1czdzZMQVBtM0RfTzZDRWpNVVR5RnpFbWZDOXZ1YzdneGpxNlo2SHhUeXBFeXlyNGlKY1Fhb1dheXpDY3pSMFJJSlE?oc=5)
+
+---
+
+### [乳癌治療迎重大突破 HER2轉移患者停藥一年近九成未惡化 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxObko0d3Jkb0lvTE1KTU5VdngyeWltUmFoNHdpR25YYXRHS2RPcDQ4NGlaV0Z4b3JrNjJqTjd1VjQzbjhXYnJHeWxfOVl0dmJZdVllY0lFUlhyTFlQaVVycmdTakpobG1GQjljUS04WmdBUkxZcUhhNW1EcXVsNzIwaEhzMHByS2R1SGcxNmV6UGVGcjUtenZaV2JFMFNxTEdmTy1TQ1pLNnA5NlVoOUJycGMzWm5yS1ZtcUxoQ3FnRHEtWWp1WGIwTk84elhQb3E3Q2hmX1M2UVJpa1UwWGtmWW5fdEFLZ0Z6bENyeF85ekVYdzBVZFJsclVCQ3hpc0dWcC1JWXIyRWQ0YTBKSUhiU19oQ18tbXhOY29OUC1DRlFSTC1fRW11TnRUTzBzTkhoR2FfcFZvLXpjcDZUN2tRd1YtMDNJX0lCazdmYlgyRlNLM1ExTVg1alIwbjRTVmlDTnc?oc=5)
+
+2026-12-11
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxObko0d3Jkb0lvTE1KTU5VdngyeWltUmFoNHdpR25YYXRHS2RPcDQ4NGlaV0Z4b3JrNjJqTjd1VjQzbjhXYnJHeWxfOVl0dmJZdVllY0lFUlhyTFlQaVVycmdTakpobG1GQjljUS04WmdBUkxZcUhhNW1EcXVsNzIwaEhzMHByS2R1SGcxNmV6UGVGcjUtenZaV2JFMFNxTEdmTy1TQ1pLNnA5NlVoOUJycGMzWm5yS1ZtcUxoQ3FnRHEtWWp1WGIwTk84elhQb3E3Q2hmX1M2UVJpa1UwWGtmWW5fdEFLZ0Z6bENyeF85ekVYdzBVZFJsclVCQ3hpc0dWcC1JWXIyRWQ0YTBKSUhiU19oQ18tbXhOY29OUC1DRlFSTC1fRW11TnRUTzBzTkhoR2FfcFZvLXpjcDZUN2tRd1YtMDNJX0lCazdmYlgyRlNLM1ExTVg1alIwbjRTVmlDTnc?oc=5)
+
+---
 
 ### [HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
 

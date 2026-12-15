@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Telmisartan 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Telmisartan 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Telmisartan 有什麼相關新聞？">
-<strong>Telmisartan</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Telmisartan</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（28 則）
+
+### [醫管局香港島聯網設全港首個心血管疾病綜合醫療中心](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeXliMHozR2U1SjgzcDh6X00xZ0IxbzVMaUh2OU12bmJrVzhhdlpBMGRDQ3ZYZXh2a09SNkZqNEM0LUNaYWRrakRzTEViVHJDRzMyR2NGOVlzby1NWXptSHhMVWJWajFyTzVSTGlaUzliLW1iQzF1NXAyNEtXR2xiY3dINlFsMHZHUEJDeU1uMTRZZGlxNFdoeTJYVnZNTHNVVE9KM3hHQjRhWUt6LU01NnFfc01MUjNTd2Qyc0pwaXdYS0huOEUxdzh6cFZUNFFsWEJvNVRITURlQ3hESEp5OUtkMmV0aHIxd1RJRDc2T0JINmNWTG9lUFRCU0ZDbzlQVlgwb2FnLU4zcHZPbXhQR0gwaUxvaXE0cHZaYlJsT2RrV1g1MFdYaWRvV20xVkVzLTRsbmFsY0s2LS1xNVBnNGh4UWlRUGp6dzFSX05UOWs5d0YzMndvYzU3SDdWNk9ocTF1NkF2OFdRUk9MeGc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeXliMHozR2U1SjgzcDh6X00xZ0IxbzVMaUh2OU12bmJrVzhhdlpBMGRDQ3ZYZXh2a09SNkZqNEM0LUNaYWRrakRzTEViVHJDRzMyR2NGOVlzby1NWXptSHhMVWJWajFyTzVSTGlaUzliLW1iQzF1NXAyNEtXR2xiY3dINlFsMHZHUEJDeU1uMTRZZGlxNFdoeTJYVnZNTHNVVE9KM3hHQjRhWUt6LU01NnFfc01MUjNTd2Qyc0pwaXdYS0huOEUxdzh6cFZUNFFsWEJvNVRITURlQ3hESEp5OUtkMmV0aHIxd1RJRDc2T0JINmNWTG9lUFRCU0ZDbzlQVlgwb2FnLU4zcHZPbXhQR0gwaUxvaXE0cHZaYlJsT2RrV1g1MFdYaWRvV20xVkVzLTRsbmFsY0s2LS1xNVBnNGh4UWlRUGp6dzFSX05UOWs5d0YzMndvYzU3SDdWNk9ocTF1NkF2OFdRUk9MeGc?oc=5)
+
+---
 
 ### [本周爆款短影音｜光復救災腦出血消防員重生／南鯤鯓金爐死者生前對話曝](https://news.google.com/rss/articles/CBMiygNBVV95cUxOX3ZUV0hRaEhVT0R1YTRISjFlYlA1SU5fYlhIeHJzMUlzY0l3aTlqRWlLYTYtRDk5UlNaelRMd3lhczVoQnF3bTVWU2hsRWRqNlhWbi1LTWtGc20zTkJ4Q3ExbnE4NDJXWEZfZkQtS211MFNiUXpZV1oyUHhOU3ZXTDM4Q3J1Z2dTOXdoalhxanpfM0xLdkZZTEl5ODZ3Z1I2ZTBkZnVYUGJ0YkhJeFd4cFdmdFF0T1d3a1BuRjllVzZ1TkR5TktTbDMyV1JGQ1I0ZThfc0dRWUpmV1RBT1ZTcTFfWXFEZXk5ZW9qaS1ONldwb1E4V0ZJbDFRQWJtSld3VUhTS1N4S0ZXMnl4MzRoOGNadUx0V0xFWEVoeG9HTXdpVGlVT1d1cUpqMUJ2dHBRZUFGZFIxRDJYM1lVa0NrUjBScFZuZU5uVzVrVXIwLUdVb0ZFN2k3aWsxdG5rRE9qUWtFM1ZtQ2pIejZ6bm92VUZCMVZWOFFKS1pYVVZ3YUNvbVBQY1RydWd5blRZQjYwS0NRZDZ6S3BCQ3NpdVhJVV9ySWNtb1dyZDRmMUN4S3ZvUWRUZWRQNS1jSVlJVEQtQUhWWTluSi01QQ?oc=5)
 

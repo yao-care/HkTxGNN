@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Tetryzoline 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/tetryzoline/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Tetryzoline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Tetryzoline 有什麼相關新聞？">
-<strong>Tetryzoline</strong> 目前有 <strong>47 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Tetryzoline</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/tetryzoline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（47 則）
+## 相關新聞（50 則）
 
 ### [別把 RSV 當感冒！嘉義醫院加強衛教 守護社區長輩呼吸道健康](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LbGw3SlRoVzhLeC1MSV80d3NIU01hZWswVmMzeFVBc21pUl9GWERkdWs2U1UzRDFNQW5Mcnp6WkFmN0JaQllLSV9SblVrSUVVNi1VaDk1bkJMMUdzeGE1bjlB?oc=5)
 
@@ -135,6 +135,26 @@ last_modified_at: 2026-12-14
 
 ---
 
+### [感冒後久咳睡不著！醫揭危險徵兆 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PRExWN0lvR3p5Zk1YaHNTQ0NSd1hUV0tiWU5HRm4xT0EzXzFRcy1yLS1iaVJUQ3JjNnc2TTVvQUhhYzV4OVBBelpOMVVyei1mdTc2MWRGR3dLVEFq?oc=5)
+
+2026-12-13 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PRExWN0lvR3p5Zk1YaHNTQ0NSd1hUV0tiWU5HRm4xT0EzXzFRcy1yLS1iaVJUQ3JjNnc2TTVvQUhhYzV4OVBBelpOMVVyei1mdTc2MWRGR3dLVEFq?oc=5)
+
+---
+
+### [感冒鼻塞 鼻炎 吃芥菜就能通❗為什麼山東人冬天必吃芥菜](https://news.google.com/rss/articles/CBMid0FVX3lxTE14ZnBNRVBva0NlM0Q4ejVkZjNXV3Jnb05UN1VVdkJzUDQzcUlGMnpDMUNpWVBaOGswdnFaQ0JJNG45TG9iYXVVNXRuNGdjTm1kRnNmc2xlY25iNUFqTEtIVW0wVDRSOE9hR1JTQmN6MWp0X0FWT3lZ0gF8QVVfeXFMUGVTYlppaVc1bHd1N0EwTEhVZXd2MmxEVFYxd2d6M2REOGQtOXUzVHg0RlFsemplYVVTTlU1ZjFaem1wLUo1Vi1zYURzUlc1T3hkWUpOVE1feGJJSFBiLVpKQ2h5NjZkNzVEdTcybHJWRGE1aWhsQ0F1RVNzcQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [禁闻网](https://news.google.com/rss/articles/CBMid0FVX3lxTE14ZnBNRVBva0NlM0Q4ejVkZjNXV3Jnb05UN1VVdkJzUDQzcUlGMnpDMUNpWVBaOGswdnFaQ0JJNG45TG9iYXVVNXRuNGdjTm1kRnNmc2xlY25iNUFqTEtIVW0wVDRSOE9hR1JTQmN6MWp0X0FWT3lZ0gF8QVVfeXFMUGVTYlppaVc1bHd1N0EwTEhVZXd2MmxEVFYxd2d6M2REOGQtOXUzVHg0RlFsemplYVVTTlU1ZjFaem1wLUo1Vi1zYURzUlc1T3hkWUpOVE1feGJJSFBiLVpKQ2h5NjZkNzVEdTcybHJWRGE1aWhsQ0F1RVNzcQ?oc=5)
+
+---
+
 ### [感冒好了卻仍咳嗽？醫警告：這些食物是誘咳劑 維生素Ｃ發泡錠也NG - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiTkFVX3lxTE83T2pQX3ZtVzAzMUlFSzR3N0MwaXZVMU9hMktwSVQ1U3FpczZGYmx4dGlLZ0drZl9EaDBfTFVNamRWaG9LODB4V3ZmS3V1UQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">感冒</span>
@@ -152,6 +172,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55NF9GZkpqVF9STVhwaEhlV2ZYRHFqeDE2TXZYeWx0ZlJfTkpkbEQ4X2g2N2dTS2pjb1lCY2hkZGhZeVNIZktqeGVpNHNUZUdidzNJcUNldUdhU3l2MHJuVVUxWUo?oc=5)
+
+---
+
+### [小朋友轉季流鼻水咳唔停？拆解感冒/鼻敏感分別 附噴鼻劑使用貼士｜健康專訪](https://news.google.com/rss/articles/CBMi-gNBVV95cUxPUG1ENUY3VkxqVlRSVEtLeGlCc2pMX0llU2I0Q3J0TV80WGI0bU9iLWE1UXpTRzF5LVhCYjhUT3dzaGtXMDl5amtvOXFmcWVZTXJXd0hPbGJPSWJyX2NFZmNZTUN4enJ1aUczQTN5bDhCWmN3bDExWWw4cWF0NlRCMmx3QWNTdmJ3RUQ3dTl3d0tpNFJMQ3hPT2UxYWRxQ0V5MlVIYnEtNTBiNElqV0tGSWJHLXBpUEFuODh6TmxzTEZkanRPT05WLTFUVmFHYnU5bWdfZmxzRlFKNFZ2OHMtekRQQ2ViT252NmtpVmNMZ3J3aWZaMG5vSWFjdHYwTUN5MHpxTXBLb2lOaklkanQzaWNDcnVzNkJwMVpQREZ1N0lOYjM5dXNLSU9nUDR5WGtob1E4ZHQyOWRuUDFwaG8xY0NUT1dXRVZoQkZ5QURrM1lVN1p6QUVCYWVmZ08yU0xCQTFiZzZLR2dmTDdOUVlIdWZ1RW50ZUl5U3d3bHVDZlNyQ2VXSVhVNGc0dEZQVWVUTTFpWHdkZEFrTmcyUUhiWEdPWjZ0MTl3UWhsdWZGOGtNb25HcnlYSWU5MzdHQVhFT2xIMXAza2NNdnRoY1RfaFhHSnM4SGlGTnpERVRFQ2NOTFBLb2pVWklqajJhVEVxVkVNUEVqeGtrUdIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi-gNBVV95cUxPUG1ENUY3VkxqVlRSVEtLeGlCc2pMX0llU2I0Q3J0TV80WGI0bU9iLWE1UXpTRzF5LVhCYjhUT3dzaGtXMDl5amtvOXFmcWVZTXJXd0hPbGJPSWJyX2NFZmNZTUN4enJ1aUczQTN5bDhCWmN3bDExWWw4cWF0NlRCMmx3QWNTdmJ3RUQ3dTl3d0tpNFJMQ3hPT2UxYWRxQ0V5MlVIYnEtNTBiNElqV0tGSWJHLXBpUEFuODh6TmxzTEZkanRPT05WLTFUVmFHYnU5bWdfZmxzRlFKNFZ2OHMtekRQQ2ViT252NmtpVmNMZ3J3aWZaMG5vSWFjdHYwTUN5MHpxTXBLb2lOaklkanQzaWNDcnVzNkJwMVpQREZ1N0lOYjM5dXNLSU9nUDR5WGtob1E4ZHQyOWRuUDFwaG8xY0NUT1dXRVZoQkZ5QURrM1lVN1p6QUVCYWVmZ08yU0xCQTFiZzZLR2dmTDdOUVlIdWZ1RW50ZUl5U3d3bHVDZlNyQ2VXSVhVNGc0dEZQVWVUTTFpWHdkZEFrTmcyUUhiWEdPWjZ0MTl3UWhsdWZGOGtNb25HcnlYSWU5MzdHQVhFT2xIMXAza2NNdnRoY1RfaFhHSnM4SGlGTnpERVRFQ2NOTFBLb2pVWklqajJhVEVxVkVNUEVqeGtrUdIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
 
 ---
 

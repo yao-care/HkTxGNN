@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Evocalcet 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/evocalcet/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Evocalcet 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Evocalcet 有什麼相關新聞？">
-<strong>Evocalcet</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Evocalcet</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/evocalcet/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
 
 ### [劉明珠突發胰臟炎 水米不進暴瘦10斤](https://news.google.com/rss/articles/CBMilAFBVV95cUxOU3hDVjgta1Vkd0c3Y0JmWUpkTmhuQW1iZGxCMndDcEM3dGNZN18taUZ5V05SMnZhUm80U190cjNkWnBHdnVJakhjSU1BVkVrTVpGU1VsdTNSVW53RDR4QXVVS2JSOHBzUmxJOU5wVWJpbEpfWUVMUkxPaE5fSTFlTXF5T2JSN2c0bjZNTjlmcWg0U01a?oc=5)
 
@@ -109,6 +109,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「胰臟炎」→ 預測適應症「pancreatitis」（L5）</span>
 
 來源: [主流傳媒](https://news.google.com/rss/articles/CBMiPEFVX3lxTFBXeEpZYW5SNVp0anN3NnRrdjN1aGFmcnhhaGF3NmxZanE3UVNQOXFXaE9QZzR3WTI0Q3Y5eQ?oc=5)
+
+---
+
+### [禮邦醫藥(09637.HK)AP306治療接受維持性血液透析患者高磷血症臨床完成入組](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkJHNWJLVXZ4Z3BYVXYtMmFzU2h1M1NqZk1YMFJ6ZzVMeTRuZDcwUW1lclo1c1NaNmVEc0lfUTd2MHVWN1FEQ1RPQThvaVM4V2ltZk9lNy0zMExyUU5tNDdKRjItNEVkMmFmUkFua216WGhkRkpiTkhPd0ZlcnJlWnBEUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">高磷血症</span>
+
+<span class="news-basis">對應：「高磷血症」→ 預測適應症「高磷血症 (Hyperphosphatemia) (hyperphosphatemia (disease))」（L5）</span>
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkJHNWJLVXZ4Z3BYVXYtMmFzU2h1M1NqZk1YMFJ6ZzVMeTRuZDcwUW1lclo1c1NaNmVEc0lfUTd2MHVWN1FEQ1RPQThvaVM4V2ltZk9lNy0zMExyUU5tNDdKRjItNEVkMmFmUkFua216WGhkRkpiTkhPd0ZlcnJlWnBEUQ?oc=5)
 
 ---
 
