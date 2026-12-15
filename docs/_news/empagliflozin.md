@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Empagliflozin 的相關健康新聞報導。預測適應症 3 個。"
 permalink: /news/empagliflozin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Empagliflozin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Empagliflozin 有什麼相關新聞？">
-<strong>Empagliflozin</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Empagliflozin</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/empagliflozin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
+
+### [抽菸恐加速失明 研究指第1型糖尿病患視網膜病變風險激增48% - LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxPb09kVFN5MmN4OVEyeFNjOFFDbTRwVnYyQVhRWVRsZTZuY2I5RXdDTk1rQXk5NlJfS0JDNHJsZXJHa0tpdUJ2U3k1VFdTT0R5QVJEcndNSktwaGFZSHlLU2QyUkJ3Wk1GY1NkSVIwMGwtUDlqdzduNFlnbWRXRTNvZFlBVnBOdjVnOUZRTUQxdHp4WTNXZEFPOGNsSGxiQTBSLThMOTBreF9iektwblVXRVluZHE5eDZvUW44NUdEaFJmaEFTS2o4Zi1wSnRMODFRNnh6ZEtmRjh5Ni1rdHQ2eVU5RWliQjg3bThEbzNPSUlxR3JodVhHMEtjM3JSWlQ1QXVuNnpJQkJyWFJFSS1LSThQdlZyeTJkbHROM3dZV3ZLYV9rOTlWN2FUMHJ3SFk5Ympsc0ZQakl3YWJTZDdwU1pKc3dqWm91SDBGSlZFczZKclJRRWFFVENZOEg1clhvY0w2ZXdwTVJFQ2EybjZEaFVfZEtMaDNa?oc=5)
+
+2026-12-14 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxPb09kVFN5MmN4OVEyeFNjOFFDbTRwVnYyQVhRWVRsZTZuY2I5RXdDTk1rQXk5NlJfS0JDNHJsZXJHa0tpdUJ2U3k1VFdTT0R5QVJEcndNSktwaGFZSHlLU2QyUkJ3Wk1GY1NkSVIwMGwtUDlqdzduNFlnbWRXRTNvZFlBVnBOdjVnOUZRTUQxdHp4WTNXZEFPOGNsSGxiQTBSLThMOTBreF9iektwblVXRVluZHE5eDZvUW44NUdEaFJmaEFTS2o4Zi1wSnRMODFRNnh6ZEtmRjh5Ni1rdHQ2eVU5RWliQjg3bThEbzNPSUlxR3JodVhHMEtjM3JSWlQ1QXVuNnpJQkJyWFJFSS1LSThQdlZyeTJkbHROM3dZV3ZLYV9rOTlWN2FUMHJ3SFk5Ympsc0ZQakl3YWJTZDdwU1pKc3dqWm91SDBGSlZFczZKclJRRWFFVENZOEg1clhvY0w2ZXdwTVJFQ2EybjZEaFVfZEtMaDNa?oc=5)
+
+---
 
 ### [瑞典成立健康實驗室 結合AI馬匹研究跨足兒童糖尿病 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEw1X0VyQnJpZVg3c0RvQkpFc2ZOenZybEFkakx3X2l6T2g4VFBvSTNDd04xNm9ncFlfMHI0MWdBdmNJWEFMUy1wTkk2c1lCN1ozVmxVM1NwWkVkT3hlMll0TnRKMERpUmlGWllaOVY1SXU5R21jS2wyeEotNmJMcmZSbXNHZkRpTXMwOHozU3Z2b1hrSlNlQVlzdDZCYXpTYzhYUTNxY0JaQUNZTkpabjB6VTJtOXJuR2Q2SDRDU3hya0wxb19WM0drSVVTU3psQ281QVZrYU80NGZQNEJuQ1lvM3JoNlhNUGY0T2RnWERJS2IyYmh1VEZFRHgyTlNiQ09PVlNxdVZjV1ExcThWWk11WERPNzl6bE9DUXp4eERDcnhpM0xwT2dQYS1XYU5Wb0poSnFmRmcwNjRNamx4MHZfMXFuekdoRER3R20tZ3ZtV3M?oc=5)
 

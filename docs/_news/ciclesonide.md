@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Ciclesonide 有什麼相關新聞？">
-<strong>Ciclesonide</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Ciclesonide</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
 
 ### [過敏性鼻炎早上一直打噴嚏怎麼辦？洗鼻用藥與居家防蟎- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWtzTXhQdVpFUFRxbEtDS1F0TlBYN3dYdDc2clo3alk4RW9SVnpLM1ptMFZRNXNyX3NuMVBhZ3k2ZEI3ME95QkFoNGl1TlBoRllMeU1xUEptLTlmRVAyNUl1OVREYnd3NkNFY28ydDRsUGFRR3pLZklZTjJKdjZnN2VnUTJKbzZON2JEMGxPZUl4TDQ?oc=5)
 
@@ -46,6 +46,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「鼻炎」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWtzTXhQdVpFUFRxbEtDS1F0TlBYN3dYdDc2clo3alk4RW9SVnpLM1ptMFZRNXNyX3NuMVBhZ3k2ZEI3ME95QkFoNGl1TlBoRllMeU1xUEptLTlmRVAyNUl1OVREYnd3NkNFY28ydDRsUGFRR3pLZklZTjJKdjZnN2VnUTJKbzZON2JEMGxPZUl4TDQ?oc=5)
+
+---
+
+### [天氣轉鼻敏感/濕疹/哮喘頻發 11種發物忌進食 中醫推介5款抗敏食療](https://news.google.com/rss/articles/CBMirwNBVV95cUxQVTY3dFhKLTdndThFa18tdDZKZGQwSmE5ZXlaVUdjY0RkdnVReVI0QzJmU29WdnQ5Uks4THJRQS1oTFZ5ZmF4T0d3cFlHbmJzRlNJV1JKdkx4MlhCNVI4WGJJdlQ5djdjNEtGU0RoUHBrQzBlM1dWVG1BYVBqekR6NW9URl9jTGpaemVDZXl6UXU1OF9UUHBiUFY3NlpwZllwUXAwRTFYVmNvQUJLTnNOMGhmbE9QMHI0SDJIUE5mSnpXenZBdDRGXzBHZXc5SlRyR0t6Y3pVWEcxOFh2OWRkeUxPdjFSVVFEZ3FWeUJpNlAwTGUxZEkxZmwyMXQwNkxlTERuVGNXY3lqcDBBSnRHS2xPejJBT21WWktKTFhLX0pGOGY3ZUVIby1ZTjAweWQwU1dZNzVFMEE5SkZkWjZPQUdjMVU4WkR0bTdMU1JyaHpGU1JFaDA0WW1GYmFGTXE1RjVrNG94SVhxNnBwUUNyV3VfbGJOZkFpLVdYbDdISUozcVRvbTI4d1V4U1NIVkYxUWNwU0ZEbmhiazROT3g4dkh2RlZfWkhIN0J6Z2p2SdIBjwFBVV95cUxQQlMtSUpiMFVmOTk1a1dnTGZZdDhJY3prb0dDZ2VjWjVJZWlXTkRZODVTWmVQdjJKU0RsRzMxNHVqQ0p6TzlUZ2V6WEtWbDFFMmt1c1lTZGFfYUlEMG1Dc2RwelZNc25iUnItV19MWkViTmxGZklhbjBXSV9DUDJJVTRvcjZYR3I4SjVpdU9IVQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">哮喘</span>
+
+<span class="news-basis">對應：「哮喘」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMirwNBVV95cUxQVTY3dFhKLTdndThFa18tdDZKZGQwSmE5ZXlaVUdjY0RkdnVReVI0QzJmU29WdnQ5Uks4THJRQS1oTFZ5ZmF4T0d3cFlHbmJzRlNJV1JKdkx4MlhCNVI4WGJJdlQ5djdjNEtGU0RoUHBrQzBlM1dWVG1BYVBqekR6NW9URl9jTGpaemVDZXl6UXU1OF9UUHBiUFY3NlpwZllwUXAwRTFYVmNvQUJLTnNOMGhmbE9QMHI0SDJIUE5mSnpXenZBdDRGXzBHZXc5SlRyR0t6Y3pVWEcxOFh2OWRkeUxPdjFSVVFEZ3FWeUJpNlAwTGUxZEkxZmwyMXQwNkxlTERuVGNXY3lqcDBBSnRHS2xPejJBT21WWktKTFhLX0pGOGY3ZUVIby1ZTjAweWQwU1dZNzVFMEE5SkZkWjZPQUdjMVU4WkR0bTdMU1JyaHpGU1JFaDA0WW1GYmFGTXE1RjVrNG94SVhxNnBwUUNyV3VfbGJOZkFpLVdYbDdISUozcVRvbTI4d1V4U1NIVkYxUWNwU0ZEbmhiazROT3g4dkh2RlZfWkhIN0J6Z2p2SdIBjwFBVV95cUxQQlMtSUpiMFVmOTk1a1dnTGZZdDhJY3prb0dDZ2VjWjVJZWlXTkRZODVTWmVQdjJKU0RsRzMxNHVqQ0p6TzlUZ2V6WEtWbDFFMmt1c1lTZGFfYUlEMG1Dc2RwelZNc25iUnItV19MWkViTmxGZklhbjBXSV9DUDJJVTRvcjZYR3I4SjVpdU9IVQ?oc=5)
 
 ---
 

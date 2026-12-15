@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Phenobarbital 的相關健康新聞報導。預測適應症 3 個。"
 permalink: /news/phenobarbital/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Phenobarbital 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Phenobarbital 有什麼相關新聞？">
-<strong>Phenobarbital</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Phenobarbital</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
 
 ### [經常頭痛恐是腦動脈瘤警訊？吳明珠曝降壓祕訣 喝菊花茶護血管防中風 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
 
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「頭痛」→ 原適應症</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
+
+---
+
+### [劇烈頭痛、噴射狀嘔吐！不一定是中風 恐是顱內壓過高](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vS1pIMjRBUXgtQzcxTXVyRE8tY3FDcVczcGlDZ3psdl9PdHBYak9FRGZORld1c1diQnJvVzBUUXlMcEZndnphY3pJbHhfRnhPVDVJ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「頭痛」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vS1pIMjRBUXgtQzcxTXVyRE8tY3FDcVczcGlDZ3psdl9PdHBYak9FRGZORld1c1diQnJvVzBUUXlMcEZndnphY3pJbHhfRnhPVDVJ?oc=5)
 
 ---
 

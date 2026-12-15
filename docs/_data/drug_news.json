@@ -15,12 +15,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Acarbose 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/acetazolamide/": [
@@ -210,12 +210,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Apomorphine 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/schizophrenia/",
       "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/aprepitant/": [
@@ -511,12 +511,12 @@
     {
       "url": "/news/bromocriptine/",
       "title": "Bromocriptine 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/schizophrenia/",
       "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/budesonide/": [
@@ -859,17 +859,17 @@
     {
       "url": "/news/ciclesonide/",
       "title": "Ciclesonide 相關新聞",
-      "count": 14
+      "count": 15
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "哮喘 (asthma) 相關新聞",
+      "count": 7
     },
     {
       "url": "/news/rhinitis/",
       "title": "鼻炎 (rhinitis) 相關新聞",
       "count": 7
-    },
-    {
-      "url": "/news/asthma/",
-      "title": "氣喘 (asthma) 相關新聞",
-      "count": 6
     },
     {
       "url": "/news/bronchitis/",
@@ -1366,6 +1366,18 @@
       "count": 1
     }
   ],
+  "/drugs/denosumab/": [
+    {
+      "url": "/news/denosumab/",
+      "title": "Denosumab 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "糖尿病視網膜病變 (diabetic retinopathy) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/desoximetasone/": [
     {
       "url": "/news/desoximetasone/",
@@ -1578,12 +1590,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Dronedarone 相關新聞",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/stroke/",
-      "title": "腦中風 (stroke) 相關新聞",
-      "count": 47
+      "title": "中風 (stroke) 相關新聞",
+      "count": 50
     },
     {
       "url": "/news/atrial-fibrillation/",
@@ -1619,12 +1631,12 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Empagliflozin 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -1908,12 +1920,12 @@
     {
       "url": "/news/flecainide/",
       "title": "Flecainide 相關新聞",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/stroke/",
-      "title": "腦中風 (stroke) 相關新聞",
-      "count": 47
+      "title": "中風 (stroke) 相關新聞",
+      "count": 50
     },
     {
       "url": "/news/atrial-fibrillation/",
@@ -2036,12 +2048,12 @@
     {
       "url": "/news/flupentixol/",
       "title": "Flupentixol 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/schizophrenia/",
       "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/flutamide/": [
@@ -2174,6 +2186,18 @@
       "count": 15
     }
   ],
+  "/drugs/ginseng/": [
+    {
+      "url": "/news/ginseng/",
+      "title": "Ginseng 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "糖尿病視網膜病變 (diabetic retinopathy) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/glecaprevir/": [
     {
       "url": "/news/glecaprevir/",
@@ -2195,12 +2219,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Glimepiride 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -2252,6 +2276,18 @@
       "url": "/news/rhinitis/",
       "title": "鼻炎 (rhinitis) 相關新聞",
       "count": 7
+    }
+  ],
+  "/drugs/guselkumab/": [
+    {
+      "url": "/news/guselkumab/",
+      "title": "Guselkumab 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "糖尿病視網膜病變 (diabetic retinopathy) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/halometasone/": [
@@ -2306,12 +2342,17 @@
     {
       "url": "/news/hyaluronidase/",
       "title": "Hyaluronidase 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/dermatitis/",
       "title": "皮膚炎 (dermatitis) 相關新聞",
       "count": 5
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "糖尿病視網膜病變 (diabetic retinopathy) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/hydrocortisone/": [
@@ -2369,7 +2410,7 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Ibuprofen 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2379,7 +2420,7 @@
     {
       "url": "/news/migraine/",
       "title": "頭痛 (migraine) 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2918,12 +2959,12 @@
     {
       "url": "/news/loxapine/",
       "title": "Loxapine 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/schizophrenia/",
       "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/lurbinectedin/": [
@@ -3098,12 +3139,12 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -3296,12 +3337,12 @@
     {
       "url": "/news/naftidrofuryl/",
       "title": "Naftidrofuryl 相關新聞",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/stroke/",
-      "title": "腦中風 (stroke) 相關新聞",
-      "count": 47
+      "title": "中風 (stroke) 相關新聞",
+      "count": 50
     }
   ],
   "/drugs/naphazoline/": [
@@ -3533,12 +3574,12 @@
     {
       "url": "/news/orphenadrine/",
       "title": "Orphenadrine 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/schizophrenia/",
       "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -3615,17 +3656,17 @@
     {
       "url": "/news/paliperidone/",
       "title": "Paliperidone 相關新聞",
-      "count": 19
+      "count": 20
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "精神分裂症 (schizophrenia) 相關新聞",
+      "count": 10
     },
     {
       "url": "/news/psychotic-disorder/",
       "title": "精神病 (psychotic disorder) 相關新聞",
       "count": 10
-    },
-    {
-      "url": "/news/schizophrenia/",
-      "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 9
     }
   ],
   "/drugs/pazopanib/": [
@@ -3638,6 +3679,18 @@
       "url": "/news/generic-cancer/",
       "title": "腫瘤 相關新聞",
       "count": 50
+    }
+  ],
+  "/drugs/pegfilgrastim/": [
+    {
+      "url": "/news/pegfilgrastim/",
+      "title": "Pegfilgrastim 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "糖尿病視網膜病變 (diabetic retinopathy) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/pembrolizumab/": [
@@ -3729,7 +3782,7 @@
     {
       "url": "/news/phenobarbital/",
       "title": "Phenobarbital 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -3739,7 +3792,7 @@
     {
       "url": "/news/migraine/",
       "title": "頭痛 (migraine) 相關新聞",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/phenol/": [
@@ -3828,12 +3881,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -3937,12 +3990,12 @@
     {
       "url": "/news/pramipexole/",
       "title": "Pramipexole 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/schizophrenia/",
       "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -4126,12 +4179,17 @@
     {
       "url": "/news/ranibizumab/",
       "title": "Ranibizumab 相關新聞",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 13
+      "count": 14
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "糖尿病視網膜病變 (diabetic retinopathy) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/ranitidine/": [
@@ -4290,12 +4348,12 @@
     {
       "url": "/news/rimegepant/",
       "title": "Rimegepant 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/migraine/",
       "title": "頭痛 (migraine) 相關新聞",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/risankizumab/": [
@@ -4372,12 +4430,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Ropinirole 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/schizophrenia/",
       "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -4399,12 +4457,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -4493,8 +4551,8 @@
     },
     {
       "url": "/news/asthma/",
-      "title": "氣喘 (asthma) 相關新聞",
-      "count": 6
+      "title": "哮喘 (asthma) 相關新聞",
+      "count": 7
     },
     {
       "url": "/news/anaphylaxis/",
@@ -4506,24 +4564,24 @@
     {
       "url": "/news/salicylamide/",
       "title": "Salicylamide 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/migraine/",
       "title": "頭痛 (migraine) 相關新聞",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/selegiline/": [
     {
       "url": "/news/selegiline/",
       "title": "Selegiline 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/schizophrenia/",
       "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/sennosides/": [
@@ -4627,6 +4685,11 @@
     {
       "url": "/news/sotatercept/",
       "title": "Sotatercept 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "糖尿病視網膜病變 (diabetic retinopathy) 相關新聞",
       "count": 1
     },
     {
@@ -4663,12 +4726,12 @@
     {
       "url": "/news/sulpiride/",
       "title": "Sulpiride 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/schizophrenia/",
       "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/sunitinib/": [
@@ -4849,12 +4912,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/asthma/",
-      "title": "氣喘 (asthma) 相關新聞",
-      "count": 6
+      "title": "哮喘 (asthma) 相關新聞",
+      "count": 7
     },
     {
       "url": "/news/bronchitis/",
@@ -4900,6 +4963,18 @@
     {
       "url": "/news/urinary-tract-infection/",
       "title": "泌尿道感染 (urinary tract infection) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/tildrakizumab/": [
+    {
+      "url": "/news/tildrakizumab/",
+      "title": "Tildrakizumab 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "糖尿病視網膜病變 (diabetic retinopathy) 相關新聞",
       "count": 1
     }
   ],
@@ -5185,12 +5260,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/vinblastine/": [
@@ -5362,12 +5437,12 @@
     {
       "url": "/news/zuclopenthixol/",
       "title": "Zuclopenthixol 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/schizophrenia/",
       "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 9
+      "count": 10
     }
   ]
 }

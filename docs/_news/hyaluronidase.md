@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Hyaluronidase 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/hyaluronidase/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 # Hyaluronidase 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Hyaluronidase 有什麼相關新聞？">
-<strong>Hyaluronidase</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Hyaluronidase</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [糖尿病視網膜病變](https://news.google.com/rss/articles/CBMipwFBVV95cUxObXkxSnhoUEd4ZzRxYlRIeDVIWllkYVd3MU9HX1hvRzI0R0M2cmFPTFBPMzFzZFAyLXhtN1NWSFR5RW0yVmVOOVhpWWktMU1SY1JybXZwM3dJQklHWk9FQWV0WWVuaTk5NXMyT0dmN3A1WFlKSEJoN0pjdFg1RVY4SkotdkdoMmlIM3p1RGl6cWlsdjcwWjk4TUVKZzJGWHdNakZYaVBnNA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">糖尿病視網膜病變</span>
+
+<span class="news-basis">對應：「糖尿病視網膜病變」→ 預測適應症「糖尿病視網膜病變 (diabetic retinopathy)」（L5）</span>
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMipwFBVV95cUxObXkxSnhoUEd4ZzRxYlRIeDVIWllkYVd3MU9HX1hvRzI0R0M2cmFPTFBPMzFzZFAyLXhtN1NWSFR5RW0yVmVOOVhpWWktMU1SY1JybXZwM3dJQklHWk9FQWV0WWVuaTk5NXMyT0dmN3A1WFlKSEJoN0pjdFg1RVY4SkotdkdoMmlIM3p1RGl6cWlsdjcwWjk4TUVKZzJGWHdNakZYaVBnNA?oc=5)
+
+---
 
 ### [嬰兒乳液與乳霜市場展望2035：高階化與異位性皮膚炎照護推動成長 - 新聞與統計](https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGYtUUp0SWFSN0p0LVNyTUFMNHE0WXNHbUhDb3o2T0JoRk1iZGx2MlFyOWxITTB4cEJzNXp3ejVUc0NSR1BZX1prNWZSZ19qdWh5SWcwdTRRRDZ1T0lQOGpSZ1lFLTJ0MDZJUnBPZ3BJTDhWa1J0QjRyZVZXbGMxZ2RqTnRnM2xEenRqLWpLQ1p3eklyVmtjSmhtSEphS3daZzlMaTltTlNLU0RTU3k0NXN1SlFkSVJzT2JLUjVCa2dlNVQ4NUE?oc=5)
 

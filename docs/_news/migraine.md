@@ -3,9 +3,9 @@ layout: default
 title: "頭痛 (migraine) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "頭痛 (migraine) 的相關健康新聞報導。3 則新聞、4 個相關藥物。"
+description: "頭痛 (migraine) 的相關健康新聞報導。4 則新聞、4 個相關藥物。"
 permalink: /news/migraine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # 頭痛 (migraine) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="頭痛 (migraine) 有什麼相關新聞？">
-<strong>頭痛 (migraine)</strong> 目前有 <strong>3 則</strong>相關新聞報導，4 個相關藥物。
+<strong>頭痛 (migraine)</strong> 目前有 <strong>4 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,21 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
 
 ### [經常頭痛恐是腦動脈瘤警訊？吳明珠曝降壓祕訣 喝菊花茶護血管防中風 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
 
 2026-12-10
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
+
+---
+
+### [劇烈頭痛、噴射狀嘔吐！不一定是中風 恐是顱內壓過高](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vS1pIMjRBUXgtQzcxTXVyRE8tY3FDcVczcGlDZ3psdl9PdHBYak9FRGZORld1c1diQnJvVzBUUXlMcEZndnphY3pJbHhfRnhPVDVJ?oc=5)
+
+2026-12-10
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vS1pIMjRBUXgtQzcxTXVyRE8tY3FDcVczcGlDZ3psdl9PdHBYak9FRGZORld1c1diQnJvVzBUUXlMcEZndnphY3pJbHhfRnhPVDVJ?oc=5)
 
 ---
 
