@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心房顫動 (atrial fibrillation) 相關新聞"
+title: "心律不整 (atrial fibrillation) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心房顫動 (atrial fibrillation) 的相關健康新聞報導。6 則新聞、3 個相關藥物。"
+description: "心律不整 (atrial fibrillation) 的相關健康新聞報導。7 則新聞、3 個相關藥物。"
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
-# 心房顫動 (atrial fibrillation) 相關新聞
+# 心律不整 (atrial fibrillation) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心房顫動 (atrial fibrillation) 有什麼相關新聞？">
-<strong>心房顫動 (atrial fibrillation)</strong> 目前有 <strong>6 則</strong>相關新聞報導，3 個相關藥物。
+<p class="key-answer" data-question="心律不整 (atrial fibrillation) 有什麼相關新聞？">
+<strong>心律不整 (atrial fibrillation)</strong> 目前有 <strong>7 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心房顫動」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心律不整」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
+
+### [運動完別急灌冰茶！醫揭「背後真相」 大口猛喝恐引心律不整](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pbDN4aEdEY0diZ3hKZlBsTEctZ194OTdYMGdXQnZXS2FMRFBaOG10SGtNczFSQnZVLTc4LXBUeVpFcHNXTXd1U2lDdDBFX2lx?oc=5)
+
+2026-12-16
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pbDN4aEdEY0diZ3hKZlBsTEctZ194OTdYMGdXQnZXS2FMRFBaOG10SGtNczFSQnZVLTc4LXBUeVpFcHNXTXd1U2lDdDBFX2lx?oc=5)
+
+---
 
 ### [亞東醫院引進雙能量消融技術心房顫動治療添新選擇結合脈衝場與射頻消融提升複雜心律不整治療彈性](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOYk1ZX214aE94anR0NjRXU1lOc3hLLUh4WElJNWhvaVJzcm16bE94Z2lheUdlLUhFblhfMjB5b1RkYzlkZ2dYYy1hYnJIQXRTNkE?oc=5)
 

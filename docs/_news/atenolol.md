@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Atenolol 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/atenolol/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Atenolol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Atenolol 有什麼相關新聞？">
-<strong>Atenolol</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Atenolol</strong> 目前有 <strong>36 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,47 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（36 則）
+
+### [膽固醇高沒症狀可以不吃藥？小心血管傷害累積！研究揭提早用藥心肌梗塞住院率降20% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6LXBWc290R3E0YWQ1YzdQRUhrSU9PZHU4bUgyeE9HNlNCQk5tVk5jc0lEaFJ6ZXZEUFVoV3dMODR3RWJ4NUFfeWtKZEwtanJLSHRHbXN5NEF0RzFPZ1VXYjA3R3E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6LXBWc290R3E0YWQ1YzdQRUhrSU9PZHU4bUgyeE9HNlNCQk5tVk5jc0lEaFJ6ZXZEUFVoV3dMODR3RWJ4NUFfeWtKZEwtanJLSHRHbXN5NEF0RzFPZ1VXYjA3R3E?oc=5)
+
+---
+
+### [不舉恐是「心梗、中風前兆」　醫師籲及早查三高 | 生活 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mX3hFNmlKOXByT0RxR0JHUGluVklWQTJaVXA0NkREOHBtQUtWOEZhQnhNTHRkd2t2Ylc1X1hubTBkalhMclJyZl9fdjdXSUnSAVRBVV95cUxObjNzdW9iajkxUklxOGQ1NVFnTmhUMkQ1QXRQQWktVjFwS24yaV9XNUVzc1pDY1NMOW44ZGdkTEhyZHlKNGU2cHFhdE83RF94UGZFTlY?oc=5)
+
+2026-12-12 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mX3hFNmlKOXByT0RxR0JHUGluVklWQTJaVXA0NkREOHBtQUtWOEZhQnhNTHRkd2t2Ylc1X1hubTBkalhMclJyZl9fdjdXSUnSAVRBVV95cUxObjNzdW9iajkxUklxOGQ1NVFnTmhUMkQ1QXRQQWktVjFwS24yaV9XNUVzc1pDY1NMOW44ZGdkTEhyZHlKNGU2cHFhdE83RF94UGZFTlY?oc=5)
+
+---
+
+### [天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成 - LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxNajVSOGI1Y04wT3hpbnpHQ1A1UzdIY3VsT0N2blFzVjUzYWMxbGVRdDVjUElHTUJQUXNGRUowOGxmRHMtYUZEb1FjOHVBbVUxZ3RUY1ByZ042X0lYZ3hIRy1VT0RBbVIyR2JQb2FPSi1kTUlHMWJ2REM0Rkg4ZENiZTJoX0ZDRTNmTUhDa3pHVTlQMWk5T3FPWXNnMk9iaG1uRjY2ZXk2N3loeWo3OEVqbTFlbXlhNS0yTjlOejVHaXZLNTBzX25nanMwZWZRZGpqZXlxT1VwUXNkNWlGdDZCQklyNW1iYUlqTUFnNjdqQV83UW45d185dTdnUDAwLTVfTXR3Z1g1NFhyUUQyMmtnWEVXSmhmR2s1SkpPM3BaU21kcmJiLTVXNzBfV3lreVhIUDJ6dVVULTkxUmJZSHNwNkpNU3NkcndSb1hpY2NJQmR0WWRhSHI2YmRLOEI4Q1FMQjhNNHU0RUlKOHJCVTZBUFFOM2NiZkplVjdHQmdLV0MtXzBvaUpLZWRyR0oxVTF1alkwMF9reTQtUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxNajVSOGI1Y04wT3hpbnpHQ1A1UzdIY3VsT0N2blFzVjUzYWMxbGVRdDVjUElHTUJQUXNGRUowOGxmRHMtYUZEb1FjOHVBbVUxZ3RUY1ByZ042X0lYZ3hIRy1VT0RBbVIyR2JQb2FPSi1kTUlHMWJ2REM0Rkg4ZENiZTJoX0ZDRTNmTUhDa3pHVTlQMWk5T3FPWXNnMk9iaG1uRjY2ZXk2N3loeWo3OEVqbTFlbXlhNS0yTjlOejVHaXZLNTBzX25nanMwZWZRZGpqZXlxT1VwUXNkNWlGdDZCQklyNW1iYUlqTUFnNjdqQV83UW45d185dTdnUDAwLTVfTXR3Z1g1NFhyUUQyMmtnWEVXSmhmR2s1SkpPM3BaU21kcmJiLTVXNzBfV3lreVhIUDJ6dVVULTkxUmJZSHNwNkpNU3NkcndSb1hpY2NJQmR0WWRhSHI2YmRLOEI4Q1FMQjhNNHU0RUlKOHJCVTZBUFFOM2NiZkplVjdHQmdLV0MtXzBvaUpLZWRyR0oxVTF1alkwMF9reTQtUQ?oc=5)
+
+---
+
+### [天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
+
+---
 
 ### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
 

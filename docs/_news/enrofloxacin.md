@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Enrofloxacin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/enrofloxacin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # Enrofloxacin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Enrofloxacin 有什麼相關新聞？">
-<strong>Enrofloxacin</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Enrofloxacin</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/enrofloxacin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（19 則）
+
+### [音樂高管產後心衰竭險喪命 接掌公益倡議為女性健康發聲 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOVEVHeFpmV3NybEM0TlVxZ0ZRdXRpY0oteU9md05uSFdZVXplRFNPcGFRbVVUdFRhSnZ6NWl2eUZlUXBJaS1lRTZkeWlqWnFuOXBuYUdVVWxVdXI3MjluRUJfelJ2YjA4a09ad3ZuTUEtNUdoTFFicm5MQjU5cGNmdElCakF6MG9ROVRCSGxRcXNLa004MlY5UzdjdHJScnBueWFIWjZialZVaTNPRk5VNzFEZXJDRXZ4YmZWSzRndjNmZjFLWHp3TmFfc1g0clZqck9yZjEtUG5pWGViaGNyTTk1dFdjZlFESElETFRCX3ZvSU9zMl81cTVPazlEeGs1NzEtaWp1dExZY21JUmlnYUU4V2xMNjlGOFNCREtDRDRUelU1cEQ5UUo0T3FDY1g0WVQyTjdvcGN0UDZXaTR1NGV2bG5HVTZGUks2LUxhWU1hZ3hYN1pNY2hVNGVfY0hkVUpQdGd3YkN1T1Babk85b1NneDM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心衰竭</span>
+
+<span class="news-basis">對應：「心衰竭」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOVEVHeFpmV3NybEM0TlVxZ0ZRdXRpY0oteU9md05uSFdZVXplRFNPcGFRbVVUdFRhSnZ6NWl2eUZlUXBJaS1lRTZkeWlqWnFuOXBuYUdVVWxVdXI3MjluRUJfelJ2YjA4a09ad3ZuTUEtNUdoTFFicm5MQjU5cGNmdElCakF6MG9ROVRCSGxRcXNLa004MlY5UzdjdHJScnBueWFIWjZialZVaTNPRk5VNzFEZXJDRXZ4YmZWSzRndjNmZjFLWHp3TmFfc1g0clZqck9yZjEtUG5pWGViaGNyTTk1dFdjZlFESElETFRCX3ZvSU9zMl81cTVPazlEeGs1NzEtaWp1dExZY21JUmlnYUU4V2xMNjlGOFNCREtDRDRUelU1cEQ5UUo0T3FDY1g0WVQyTjdvcGN0UDZXaTR1NGV2bG5HVTZGUks2LUxhWU1hZ3hYN1pNY2hVNGVfY0hkVUpQdGd3YkN1T1Babk85b1NneDM?oc=5)
+
+---
+
+### [心臟病不只是男性專利 美最新指引納入生育史與勃起障礙警訊 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxOU2Z3U2t3X1QyN19aTmU3YWV3cUUzb0pGVHZPdkdrRWFPUUtxSzY4a1ZoX0VTTk1VeHdNS3RoXzQwYjF5QVdORl9saE5xek04SXh6dmt0WFViQ0x3NG42bU5xNDZySVVOTU9tTDZtcG9VX2pwVWluYi1tWk1rQzMtSkNJV2w5aXQ2Rk5JRXBCeWFNcU80LUZJUmcwclBrSFlkNG9UaVJiSEhwazlYYTBsRDdsVXRmZ0ZhQVFCOXFuYm5ReGNveVZDWXk4XzFMTEEwRUR6MVQ3ZXNwWFNmT3RxZDlpZDNnUG1UcV9mYUdQY2tzWDNPQy0talJKOWt0a2pPU0w0ZEgtbTRCZ1BBT1ZMMWdsN0dUNVYtRzlfQmxWQXFqcEdsTlI0eTZYTXU4aFp2LVdWc25ZLVZfR3pwMUppemxLQUlPOU00a0FjY19ZQ0YwX0JvSTd5STRvaURrMTdmZllUNm9hMUtKZXlNcUhQLWlVbkRHRHR2VzFpU1cwT3pNd2o2Q1NkdUNNRjM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxOU2Z3U2t3X1QyN19aTmU3YWV3cUUzb0pGVHZPdkdrRWFPUUtxSzY4a1ZoX0VTTk1VeHdNS3RoXzQwYjF5QVdORl9saE5xek04SXh6dmt0WFViQ0x3NG42bU5xNDZySVVOTU9tTDZtcG9VX2pwVWluYi1tWk1rQzMtSkNJV2w5aXQ2Rk5JRXBCeWFNcU80LUZJUmcwclBrSFlkNG9UaVJiSEhwazlYYTBsRDdsVXRmZ0ZhQVFCOXFuYm5ReGNveVZDWXk4XzFMTEEwRUR6MVQ3ZXNwWFNmT3RxZDlpZDNnUG1UcV9mYUdQY2tzWDNPQy0talJKOWt0a2pPU0w0ZEgtbTRCZ1BBT1ZMMWdsN0dUNVYtRzlfQmxWQXFqcEdsTlI0eTZYTXU4aFp2LVdWc25ZLVZfR3pwMUppemxLQUlPOU00a0FjY19ZQ0YwX0JvSTd5STRvaURrMTdmZllUNm9hMUtKZXlNcUhQLWlVbkRHRHR2VzFpU1cwT3pNd2o2Q1NkdUNNRjM?oc=5)
+
+---
+
+### [心臟病不只是男性專利 美最新指引納入生育史與勃起障礙警訊 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOcFQ5VFd2SUJuMTNvMW1qU1NIVFVxQ2NuN0hoQU9OaGhrbUVXdDU4dHNuWGNlNTNnZ3ZkbEpZM3ZxQkVWQzBHNjRVYXVpVHV0eXFSNDA2aWh0dzVHdzlrZFNRb2dvRGpVbXlBUGIybXRJUWpGVjZPU0VvUUVibWEtZW9CeFM0YktHVW5sREF0SWpyX3pHaXRlWXZueXl6WWVRSUliTzBpbUI4Q0J3QlNQWHU1ZVJLUVJDTmJOdVBFVFNjRTRSRkx0NmVwU1VwM19Tc0VmU2szdGo0VHppa1pFZDcwTGJ3ZzZ6X3V3ckI0b3hTUGlyZ2J5dklVbE9tbmJ5a2szS1lXd0dKYWVxS2dScjBHRVpkejBHMmpoYW5lc21fY0hyUGtNNnpXY0U5TEFBQTV6X1VXbnRDWm02bzVoTkRXYw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOcFQ5VFd2SUJuMTNvMW1qU1NIVFVxQ2NuN0hoQU9OaGhrbUVXdDU4dHNuWGNlNTNnZ3ZkbEpZM3ZxQkVWQzBHNjRVYXVpVHV0eXFSNDA2aWh0dzVHdzlrZFNRb2dvRGpVbXlBUGIybXRJUWpGVjZPU0VvUUVibWEtZW9CeFM0YktHVW5sREF0SWpyX3pHaXRlWXZueXl6WWVRSUliTzBpbUI4Q0J3QlNQWHU1ZVJLUVJDTmJOdVBFVFNjRTRSRkx0NmVwU1VwM19Tc0VmU2szdGo0VHppa1pFZDcwTGJ3ZzZ6X3V3ckI0b3hTUGlyZ2J5dklVbE9tbmJ5a2szS1lXd0dKYWVxS2dScjBHRVpkejBHMmpoYW5lc21fY0hyUGtNNnpXY0U5TEFBQTV6X1VXbnRDWm02bzVoTkRXYw?oc=5)
+
+---
 
 ### [量腰圍抓出心血管警訊 研究指胰島素阻抗增1.5倍心臟病風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUJMTGZpNmtZN1R0MmY3YUZpc21SRFctQWtQY09MeXVJc0FwUFNmS0lkYXg0S3JPTWx3YmRrRGNWeEFiS3c4UnZzMmdJVVVTZkYtVmZOTmotdEN3WTZYMTYtOVFWcmQyY1VWSUZhZE5mcFFWN3JselFkbnE3WmQzWVR5azZoQ3ZJRktRR1JCUkQxTVlyci0tZ25QNlRyeUJKV0c2aUUxZjl6TTNIUWRNeWEwQjVySS1RWk4wcndpUXExZUpRcmhmQTVRLTBiMGtlMWg5dndwZ1V2eGVwNTY4V0lyYW85Y0hCWnpRc0JSSzhMdk42UGFOZXBISkhvUjhQX2N3UzUtYzk2YXNLMkRXdFV6WjhIZjNmQktaekpTQS1GMndMMVFPZmtMendYOEhSY3czNVQ4VzRSUzlFRjRxYThqeVBrZTJ4bUR5V0hIMkhGbHZqcm9XclJKQTVrTUpycXl2LUw5aVB0YlZLaGs4RkIydThQRFk?oc=5)
 

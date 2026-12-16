@@ -274,6 +274,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [肝癌：本港第五大常見癌症 乙肝帶菌者患癌機率高？｜最強生命線‧延伸閱讀](https://news.google.com/rss/articles/CBMirwNBVV95cUxOYXdrYXVDOWdKRjdWUE1VdU1iUWl2bDBBeERla0pWa2Y2c1NmS2JmWHVwOUlVTzRhOWt5ZmpCVS1paXV0enRoc0wwTnBtLUI5d3d0LTcwenVZejV6NDF6M1BlNWRJMUVYVERHdUJhdE9UdjNqaUxZeEo4T1ltMDZUUmQtX3NOSk1NSkcwdFVScGl3T2t5SmFvUUZESmRZaUttcVZxUWE5TDZtbDI1LU8wUl8xX3JiUUZ2NmM5RndWeldZdll3X2N5VU5wWDJpeVZIN1I2QU5yb2NURDNHbFFfdjRiMmdZZ1dZVTRnNGpUaDlhUXd4MWxqMVJrQ0lBTUxJSXRMY2NFTE9penBGOW5oUDB0SHV0R1RCSjV1cEFQUkFfTEVhUjhVcnJtYnZ2c3ctcUhrd3p2X2dTRDdzZ0F2NTVybjkzQ2FZb1h1RE41aGV5V0gydDJWdld2ZUxtN3huQ0tzd3dkbWY5MlpTcnJOY010S0dhWkp5dmxpOEZxTVB2Rm1oTkJ6dzNYMG1IU0MwbEYtNE8xSzI0cVZiSzRESlNQbVBCUkVZLXdITjlPcw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）；「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxOYXdrYXVDOWdKRjdWUE1VdU1iUWl2bDBBeERla0pWa2Y2c1NmS2JmWHVwOUlVTzRhOWt5ZmpCVS1paXV0enRoc0wwTnBtLUI5d3d0LTcwenVZejV6NDF6M1BlNWRJMUVYVERHdUJhdE9UdjNqaUxZeEo4T1ltMDZUUmQtX3NOSk1NSkcwdFVScGl3T2t5SmFvUUZESmRZaUttcVZxUWE5TDZtbDI1LU8wUl8xX3JiUUZ2NmM5RndWeldZdll3X2N5VU5wWDJpeVZIN1I2QU5yb2NURDNHbFFfdjRiMmdZZ1dZVTRnNGpUaDlhUXd4MWxqMVJrQ0lBTUxJSXRMY2NFTE9penBGOW5oUDB0SHV0R1RCSjV1cEFQUkFfTEVhUjhVcnJtYnZ2c3ctcUhrd3p2X2dTRDdzZ0F2NTVybjkzQ2FZb1h1RE41aGV5V0gydDJWdld2ZUxtN3huQ0tzd3dkbWY5MlpTcnJOY010S0dhWkp5dmxpOEZxTVB2Rm1oTkJ6dzNYMG1IU0MwbEYtNE8xSzI0cVZiSzRESlNQbVBCUkVZLXdITjlPcw?oc=5)
+
+---
+
 ### [23歲千萬美妝網紅血癌病逝！生前曾曝「2大壞習慣」 抗癌7個月仍不敵病魔](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pR3pTOXNxNlhDVzlWZjd5RmswMkdpWEExVWhjSXhUOFRTSUJETXpvczl3dERlb2VDWGZHUks5Y3JEbFNWaUlaQWp2TW81TUVYc3JmOXp5TXJEYXMy0gFiQVVfeXFMTUFDVFRtS2tybjR1TVlEbHhQSjNoZ3FOU2t5YkJBeHRUd1JINVZRT0FPaWxES0dnN3czNmw4LWxpR2JoOXRFczVPQUFkdHItTmx4Mzl5dW82WXhLZXRRcFN4cFE?oc=5)
 
 2026-12-11 <span class="news-indication-tag">血癌</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「癌症」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
 
 來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFByZFZ3STlaazdnOTllSGJXbzhIVzZXZzZnZS0zOUo4c2gySnhBbkhDbmRwZUxuSE5GQU00Q0JZUVBuVXlPTjJwMzAxUGJRS1dSdFRzakdDN0lDNnhYSjlJdEhB0gFnQVVfeXFMTWFzdUZhRGpSbE9qanNmTGhWN1JXY18ybFdDc1RySDBjUXY2ek9oUnpVRlh2Y3Y1U1RzSkdJOElEdl9BdWREUXhyRVVNZnZaY3B5cEt3QVU2aVNJZ0trLWhtVFBOdjd4dw?oc=5)
-
----
-
-### [Agenus在2026年ESMO亞洲大會上報告BOT+BAL在五種過去對免疫治療抗藥之癌症中的長期生存獲益與廣泛臨床活性 - Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
-
-來源: [Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
 
 ---
 

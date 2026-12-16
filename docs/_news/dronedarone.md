@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Dronedarone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Dronedarone 相關新聞
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-15
 </div>
 
 ## 相關新聞（50 則）
+
+### [運動完別急灌冰茶！醫揭「背後真相」 大口猛喝恐引心律不整](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pbDN4aEdEY0diZ3hKZlBsTEctZ194OTdYMGdXQnZXS2FMRFBaOG10SGtNczFSQnZVLTc4LXBUeVpFcHNXTXd1U2lDdDBFX2lx?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心律不整</span>
+
+<span class="news-basis">對應：「心律不整」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pbDN4aEdEY0diZ3hKZlBsTEctZ194OTdYMGdXQnZXS2FMRFBaOG10SGtNczFSQnZVLTc4LXBUeVpFcHNXTXd1U2lDdDBFX2lx?oc=5)
+
+---
 
 ### [防中風新藥三期未達標 出血風險未增加](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BWlUyMFRUNVJjV1RLVlMyVnhFX1VaT1hLTUphbDhrTTVaOWo5WUM3WWV6eEJ6NTdxOUFBSnhaNVJMMmtUZzM5LVc4NW9WTUJKNEE?oc=5)
 
@@ -80,6 +90,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
 
 來源: [Singtaousa](https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzZ6MzY0c2xTdnVBaG1CTnU5RlBDdmt3dW5yaERCeTY3MnRoOVBTMXdiTjVnZjd2X2NXS0hQd1h5Y2R3d00xTlkxMDl2T05CRTlYOEE4eGFodDhfRFRmVUNiNEdxeW5tMVNMeDN5YnduMVVvVzV1bDZhWXVYdXlDWldnRkN6Q3lDQmdBOUln?oc=5)
+
+---
+
+### [不舉恐是「心梗、中風前兆」　醫師籲及早查三高 | 生活 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mX3hFNmlKOXByT0RxR0JHUGluVklWQTJaVXA0NkREOHBtQUtWOEZhQnhNTHRkd2t2Ylc1X1hubTBkalhMclJyZl9fdjdXSUnSAVRBVV95cUxObjNzdW9iajkxUklxOGQ1NVFnTmhUMkQ1QXRQQWktVjFwS24yaV9XNUVzc1pDY1NMOW44ZGdkTEhyZHlKNGU2cHFhdE83RF94UGZFTlY?oc=5)
+
+2026-12-12 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
+
+來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mX3hFNmlKOXByT0RxR0JHUGluVklWQTJaVXA0NkREOHBtQUtWOEZhQnhNTHRkd2t2Ylc1X1hubTBkalhMclJyZl9fdjdXSUnSAVRBVV95cUxObjNzdW9iajkxUklxOGQ1NVFnTmhUMkQ1QXRQQWktVjFwS24yaV9XNUVzc1pDY1NMOW44ZGdkTEhyZHlKNGU2cHFhdE83RF94UGZFTlY?oc=5)
 
 ---
 
@@ -130,6 +150,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9RQ2lySzhRdHBpWV9nalZmY1ItSEhpcVlsYVJPaDhxb1dYZVJRUU5iRENVWEZfUlQwdndxRlJvXzhkZzFBajN0NGpaNl85MFhMR0JTZnV4ZlFLUVMxR1Y2OUp6X2dRb0lPZ1djcjh3?oc=5)
+
+---
+
+### [生殖健康成心血管警訊 美國心臟協會示警子宮內膜異位與勃起障礙恐增中風風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONzBKTDJxUHkwNFpacnE0Yi1rRHNuLXBTLTRWbEFmcm5TODd6cmdOT2JreklaUXJKSFlmT0RqVE1YS3VOeHViTndzYXZVSnNxTmd4VktpNGhlYjVpcVFlcWEwYjFkT0N4VEk1Rk1BT2lQeUhObW9Ua3N4Rk1SUUM1UXpralJwb1prNW04NHk4THB1UUl0RG1tc09EbDMtUmtFckxZT0gxeU52NmpaWWpCR2RWOUg4ZnFfblMxbXRic3l1MGlWemllN25OcUNSbmpsWWtMSi1sMWhPT3RrU2FDWXZYSjJ4d3o2NE5odWJJOXRILUNqcjBMOVVXYXM4ZjRZNzEtT0I3QWhIbzExRXlNMnczMzdIZElwTkkwWHFidDFsZ0tJQ0c2YVpaUVYtQlZWbEUyU2dYQ2JzUGpUX3pJVldQdGN0ZXJ3dUkzbHlIbTZoRXJHMmVlbXY3eGQ4enEzb1llc1R1UHRlaEFYdG9neU1Sa2RCdUZwVWJGNGpaa3ZsVnBhYm1ndEZ0Qy1mdXNmTVN5VENuR2FKWTFFbkc0NVhENU4?oc=5)
+
+2026-12-11 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONzBKTDJxUHkwNFpacnE0Yi1rRHNuLXBTLTRWbEFmcm5TODd6cmdOT2JreklaUXJKSFlmT0RqVE1YS3VOeHViTndzYXZVSnNxTmd4VktpNGhlYjVpcVFlcWEwYjFkT0N4VEk1Rk1BT2lQeUhObW9Ua3N4Rk1SUUM1UXpralJwb1prNW04NHk4THB1UUl0RG1tc09EbDMtUmtFckxZT0gxeU52NmpaWWpCR2RWOUg4ZnFfblMxbXRic3l1MGlWemllN25OcUNSbmpsWWtMSi1sMWhPT3RrU2FDWXZYSjJ4d3o2NE5odWJJOXRILUNqcjBMOVVXYXM4ZjRZNzEtT0I3QWhIbzExRXlNMnczMzdIZElwTkkwWHFidDFsZ0tJQ0c2YVpaUVYtQlZWbEUyU2dYQ2JzUGpUX3pJVldQdGN0ZXJ3dUkzbHlIbTZoRXJHMmVlbXY3eGQ4enEzb1llc1R1UHRlaEFYdG9neU1Sa2RCdUZwVWJGNGpaa3ZsVnBhYm1ndEZ0Qy1mdXNmTVN5VENuR2FKWTFFbkc0NVhENU4?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「腦中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQkNKMXc1UHJObnJxTUI5YnhCejBoQXZiRTFIZWF2WFdib2lXaEJoTUFCdVN5VnNOMWhDakhkOHphTEVZUFJrYVdMdTR5Q1RZbkdiNjQ2cTRBUzM4MVNFaXJEcWk?oc=5)
-
----
-
-### [健保明年加碼急重症給付　夜間、假日腦中風評估費翻倍](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aZWd6R3l1U2dic0JaX3Vqc2NPY0NrZVdqRTZrM3Z1cEl4Wk55RUVHQ0oxdzZfakRET1k5OThwUWp5LTY5T19CaUtWaTlQYVBa0gFPQVVfeXFMTWxjRFlZX3Y1NDhhYmRuZGJvaEltbjV3TEc4d1dsS292Sk43Ti1XclBYZHl5bzlUOTRkZERPNE5ZT2xrWjJ4UDh0UW5HaV9STQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「腦中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aZWd6R3l1U2dic0JaX3Vqc2NPY0NrZVdqRTZrM3Z1cEl4Wk55RUVHQ0oxdzZfakRET1k5OThwUWp5LTY5T19CaUtWaTlQYVBa0gFPQVVfeXFMTWxjRFlZX3Y1NDhhYmRuZGJvaEltbjV3TEc4d1dsS292Sk43Ti1XclBYZHl5bzlUOTRkZERPNE5ZT2xrWjJ4UDh0UW5HaV9STQ?oc=5)
-
----
-
-### [帶狀疱疹疫苗或防中風？國際最新醫療進展一次看 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSW5ON1l0SUhPejlyTG95aDFGX0NpZklrUjVFNmZCdlpiejUwV19od3lQa1V5c2Nsc0x1U3lOcENTYkw3RHUzMFlHX0V2bkczNGhJNFhNc01wYkFVbjBFNUNuVWc3T2l6Y2dUWlpCS3lUanp0UVNSaXR2bmpxVUJGaW9LcGtpNjg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSW5ON1l0SUhPejlyTG95aDFGX0NpZklrUjVFNmZCdlpiejUwV19od3lQa1V5c2Nsc0x1U3lOcENTYkw3RHUzMFlHX0V2bkczNGhJNFhNc01wYkFVbjBFNUNuVWc3T2l6Y2dUWlpCS3lUanp0UVNSaXR2bmpxVUJGaW9LcGtpNjg?oc=5)
-
----
-
-### [民眾恐買不到！防中風藥普栓達「藥價砍7成」湧缺貨潮 健保署回應了](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiLWw4WVYwaWl2LXJxRXVFLWEzUGF2Z2psT2VZNGk5QXFsYWVES3ZuRDkzQk5PZERYUWU1LUhBbUtqR1MybWwyWUIzYnM?oc=5)
-
-2026-12-05 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiLWw4WVYwaWl2LXJxRXVFLWEzUGF2Z2psT2VZNGk5QXFsYWVES3ZuRDkzQk5PZERYUWU1LUhBbUtqR1MybWwyWUIzYnM?oc=5)
 
 ---
 

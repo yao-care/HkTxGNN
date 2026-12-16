@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Telmisartan 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Telmisartan 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Telmisartan 有什麼相關新聞？">
-<strong>Telmisartan</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Telmisartan</strong> 目前有 <strong>31 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（31 則）
 
 ### [醫管局香港島聯網設全港首個心血管疾病綜合醫療中心](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeXliMHozR2U1SjgzcDh6X00xZ0IxbzVMaUh2OU12bmJrVzhhdlpBMGRDQ3ZYZXh2a09SNkZqNEM0LUNaYWRrakRzTEViVHJDRzMyR2NGOVlzby1NWXptSHhMVWJWajFyTzVSTGlaUzliLW1iQzF1NXAyNEtXR2xiY3dINlFsMHZHUEJDeU1uMTRZZGlxNFdoeTJYVnZNTHNVVE9KM3hHQjRhWUt6LU01NnFfc01MUjNTd2Qyc0pwaXdYS0huOEUxdzh6cFZUNFFsWEJvNVRITURlQ3hESEp5OUtkMmV0aHIxd1RJRDc2T0JINmNWTG9lUFRCU0ZDbzlQVlgwb2FnLU4zcHZPbXhQR0gwaUxvaXE0cHZaYlJsT2RrV1g1MFdYaWRvV20xVkVzLTRsbmFsY0s2LS1xNVBnNGh4UWlRUGp6dzFSX05UOWs5d0YzMndvYzU3SDdWNk9ocTF1NkF2OFdRUk9MeGc?oc=5)
 
@@ -60,6 +60,26 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiygNBVV95cUxOX3ZUV0hRaEhVT0R1YTRISjFlYlA1SU5fYlhIeHJzMUlzY0l3aTlqRWlLYTYtRDk5UlNaelRMd3lhczVoQnF3bTVWU2hsRWRqNlhWbi1LTWtGc20zTkJ4Q3ExbnE4NDJXWEZfZkQtS211MFNiUXpZV1oyUHhOU3ZXTDM4Q3J1Z2dTOXdoalhxanpfM0xLdkZZTEl5ODZ3Z1I2ZTBkZnVYUGJ0YkhJeFd4cFdmdFF0T1d3a1BuRjllVzZ1TkR5TktTbDMyV1JGQ1I0ZThfc0dRWUpmV1RBT1ZTcTFfWXFEZXk5ZW9qaS1ONldwb1E4V0ZJbDFRQWJtSld3VUhTS1N4S0ZXMnl4MzRoOGNadUx0V0xFWEVoeG9HTXdpVGlVT1d1cUpqMUJ2dHBRZUFGZFIxRDJYM1lVa0NrUjBScFZuZU5uVzVrVXIwLUdVb0ZFN2k3aWsxdG5rRE9qUWtFM1ZtQ2pIejZ6bm92VUZCMVZWOFFKS1pYVVZ3YUNvbVBQY1RydWd5blRZQjYwS0NRZDZ6S3BCQ3NpdVhJVV9ySWNtb1dyZDRmMUN4S3ZvUWRUZWRQNS1jSVlJVEQtQUhWWTluSi01QQ?oc=5)
+
+---
+
+### [天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成 - LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxNajVSOGI1Y04wT3hpbnpHQ1A1UzdIY3VsT0N2blFzVjUzYWMxbGVRdDVjUElHTUJQUXNGRUowOGxmRHMtYUZEb1FjOHVBbVUxZ3RUY1ByZ042X0lYZ3hIRy1VT0RBbVIyR2JQb2FPSi1kTUlHMWJ2REM0Rkg4ZENiZTJoX0ZDRTNmTUhDa3pHVTlQMWk5T3FPWXNnMk9iaG1uRjY2ZXk2N3loeWo3OEVqbTFlbXlhNS0yTjlOejVHaXZLNTBzX25nanMwZWZRZGpqZXlxT1VwUXNkNWlGdDZCQklyNW1iYUlqTUFnNjdqQV83UW45d185dTdnUDAwLTVfTXR3Z1g1NFhyUUQyMmtnWEVXSmhmR2s1SkpPM3BaU21kcmJiLTVXNzBfV3lreVhIUDJ6dVVULTkxUmJZSHNwNkpNU3NkcndSb1hpY2NJQmR0WWRhSHI2YmRLOEI4Q1FMQjhNNHU0RUlKOHJCVTZBUFFOM2NiZkplVjdHQmdLV0MtXzBvaUpLZWRyR0oxVTF1alkwMF9reTQtUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxNajVSOGI1Y04wT3hpbnpHQ1A1UzdIY3VsT0N2blFzVjUzYWMxbGVRdDVjUElHTUJQUXNGRUowOGxmRHMtYUZEb1FjOHVBbVUxZ3RUY1ByZ042X0lYZ3hIRy1VT0RBbVIyR2JQb2FPSi1kTUlHMWJ2REM0Rkg4ZENiZTJoX0ZDRTNmTUhDa3pHVTlQMWk5T3FPWXNnMk9iaG1uRjY2ZXk2N3loeWo3OEVqbTFlbXlhNS0yTjlOejVHaXZLNTBzX25nanMwZWZRZGpqZXlxT1VwUXNkNWlGdDZCQklyNW1iYUlqTUFnNjdqQV83UW45d185dTdnUDAwLTVfTXR3Z1g1NFhyUUQyMmtnWEVXSmhmR2s1SkpPM3BaU21kcmJiLTVXNzBfV3lreVhIUDJ6dVVULTkxUmJZSHNwNkpNU3NkcndSb1hpY2NJQmR0WWRhSHI2YmRLOEI4Q1FMQjhNNHU0RUlKOHJCVTZBUFFOM2NiZkplVjdHQmdLV0MtXzBvaUpLZWRyR0oxVTF1alkwMF9reTQtUQ?oc=5)
+
+---
+
+### [天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
 
 ---
 
@@ -171,6 +191,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [healthyD](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOS2N5TWpfbVhVWGFiWURUdnF5MFVtNnVhVTNGYjI3UnJDdDItb1hzTUs1ZmN2VXpSbUxGb01yUW9DSXdTTnFHZjVySEplbGNGVjF4bGhwa09TR3lKN0JVVV9HZjdmQk90Qm94a1psVEtoMFQ4S3NpbHY1bWUzeGxVNGhnZ0xUZnpqcDdfS2FDSThXX1QtWnQ1SGlDZmFFU2FiRkFxMjVZY0haeEdCaEJnSHc1NHZ3ZXo1b1hGM0tqQTJBRUdOcUJNVm1HZnJES0VvM3B2NGhZT3ZfR3VSSVU0NXV2Qnp6MTIxcFByRjBmWFVMSkhTNXVVV1JZVUlFNTVfQ0ZQWXpfU2pqbWlZcFI1RC1xakxxT0RiOUg2UVVMODcyMXlIdGtUYlBqWTQ1OVltRVphOVVVRXVnUXRVT0Y4WDh5SnNxOGw3blExZ0FkOWZnWk0?oc=5)
+
+---
+
+### [英國失智症死亡人數25年暴增1.65倍 心血管疾病反降半 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxPMFBfYXZLdFJFU19mN2tHU1A3VGtXT0d2R2Y1SFZvUEFrQ1htaDJRX3dzMWxZaWdKdjVKdi03UHJvdUVBUkc2Rnh0R2REeUdiWEtDMVFiY2NZODhiQTUxTkpfTVNwaHh5VFFaYUNvZVpyMzRua19LTkhsdzFwVmNaUjJuUTBOVTFjMWRPUFZRVl93S3BrSU9GcU1qVEtER2Nnb0pocDlkLXdQdUZQRFBmSDdpQW9lNldSdGx6Z1VaT0FmRTAwb29BNFQwREhvQ1VHd1JsWUp0NUFRQmhlSUljMks3MGR0R3F3M1RtTmJoemhZcF8yUWQyZk12a0VuZmRGWnUxdjVDUDNWbDlIaHZfaUFkTkNab2xJZlNTQnhsVkViWGN1N044V1NQeENMZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxPMFBfYXZLdFJFU19mN2tHU1A3VGtXT0d2R2Y1SFZvUEFrQ1htaDJRX3dzMWxZaWdKdjVKdi03UHJvdUVBUkc2Rnh0R2REeUdiWEtDMVFiY2NZODhiQTUxTkpfTVNwaHh5VFFaYUNvZVpyMzRua19LTkhsdzFwVmNaUjJuUTBOVTFjMWRPUFZRVl93S3BrSU9GcU1qVEtER2Nnb0pocDlkLXdQdUZQRFBmSDdpQW9lNldSdGx6Z1VaT0FmRTAwb29BNFQwREhvQ1VHd1JsWUp0NUFRQmhlSUljMks3MGR0R3F3M1RtTmJoemhZcF8yUWQyZk12a0VuZmRGWnUxdjVDUDNWbDlIaHZfaUFkTkNab2xJZlNTQnhsVkViWGN1N044V1NQeENMZw?oc=5)
 
 ---
 

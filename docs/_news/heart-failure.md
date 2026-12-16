@@ -3,9 +3,9 @@ layout: default
 title: "心衰竭 (heart failure) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心衰竭 (heart failure) 的相關健康新聞報導。5 則新聞、2 個相關藥物。"
+description: "心衰竭 (heart failure) 的相關健康新聞報導。6 則新聞、2 個相關藥物。"
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # 心衰竭 (heart failure) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="心衰竭 (heart failure) 有什麼相關新聞？">
-<strong>心衰竭 (heart failure)</strong> 目前有 <strong>5 則</strong>相關新聞報導，2 個相關藥物。
+<strong>心衰竭 (heart failure)</strong> 目前有 <strong>6 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [音樂高管產後心衰竭險喪命 接掌公益倡議為女性健康發聲 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOVEVHeFpmV3NybEM0TlVxZ0ZRdXRpY0oteU9md05uSFdZVXplRFNPcGFRbVVUdFRhSnZ6NWl2eUZlUXBJaS1lRTZkeWlqWnFuOXBuYUdVVWxVdXI3MjluRUJfelJ2YjA4a09ad3ZuTUEtNUdoTFFicm5MQjU5cGNmdElCakF6MG9ROVRCSGxRcXNLa004MlY5UzdjdHJScnBueWFIWjZialZVaTNPRk5VNzFEZXJDRXZ4YmZWSzRndjNmZjFLWHp3TmFfc1g0clZqck9yZjEtUG5pWGViaGNyTTk1dFdjZlFESElETFRCX3ZvSU9zMl81cTVPazlEeGs1NzEtaWp1dExZY21JUmlnYUU4V2xMNjlGOFNCREtDRDRUelU1cEQ5UUo0T3FDY1g0WVQyTjdvcGN0UDZXaTR1NGV2bG5HVTZGUks2LUxhWU1hZ3hYN1pNY2hVNGVfY0hkVUpQdGd3YkN1T1Babk85b1NneDM?oc=5)
+
+2026-12-15
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOVEVHeFpmV3NybEM0TlVxZ0ZRdXRpY0oteU9md05uSFdZVXplRFNPcGFRbVVUdFRhSnZ6NWl2eUZlUXBJaS1lRTZkeWlqWnFuOXBuYUdVVWxVdXI3MjluRUJfelJ2YjA4a09ad3ZuTUEtNUdoTFFicm5MQjU5cGNmdElCakF6MG9ROVRCSGxRcXNLa004MlY5UzdjdHJScnBueWFIWjZialZVaTNPRk5VNzFEZXJDRXZ4YmZWSzRndjNmZjFLWHp3TmFfc1g0clZqck9yZjEtUG5pWGViaGNyTTk1dFdjZlFESElETFRCX3ZvSU9zMl81cTVPazlEeGs1NzEtaWp1dExZY21JUmlnYUU4V2xMNjlGOFNCREtDRDRUelU1cEQ5UUo0T3FDY1g0WVQyTjdvcGN0UDZXaTR1NGV2bG5HVTZGUks2LUxhWU1hZ3hYN1pNY2hVNGVfY0hkVUpQdGd3YkN1T1Babk85b1NneDM?oc=5)
+
+---
 
 ### [美國最新研究：GLP-1 藥物降低心衰竭退伍軍人死亡與住院率達 22% - LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxOcTF5bGFKYmFJSU8xRlBfUzN3NXlBZXB6NGxLYS1VcWlSNTZSVUowbmxYS1RkeFlKWm8taDZ1QXBkR1lLTXNUQWE3c0dvZVBtWHdCc3Z0c0I4TWxuOWNkaHYwX3ZPblFYTkkwQVhyVEx4bjBBVGdTclRKYm1mTk1HQXFwbE1FT1EtYnQ2bW54blRSVGhUYWZLN3FITFNmejloWGxEdi1JazQwdHhGYTk5dUk0bjZJMlZKOHhaSmxrdVNIUWJsVGgxaW9HUDJDV085cnlqNVROSGU0a0g3WFh3dzFnVkdmem1ZM1RRN0UybW9iTkZmcnRGaFhDVmo3eDhFNUVjeElaYjlvRTUxeEYxaG1xMEh1bFJXdUp5ZDRwV1N2Z2cydzMyOU9CanJkektZWUNwNGlKSGxmYVFLZTJvOVJLM2p0R2g4NnBxZmh1ZXdjMExQZEVfVWpLa3lHM2FLZENTVA?oc=5)
 

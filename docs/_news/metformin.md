@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Metformin 有什麼相關新聞？">
-<strong>Metformin</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Metformin</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（22 則）
+
+### [每十人就有一人罹患糖尿病 健保放寬GLP-1藥物給付 帶來新希望](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Q3pCcDRjME9IS2lpZDMzTE9FRTN4Rzl4ZFdxV0VZdlZ0TVg5amhaaWx2MHVGdndrWEVSdTBUdHFVTGJzY1Z6S21EUlNtdk4taGxFT3BGMnRIbmRZRHlCeFp1NFNEa2YyNGc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Q3pCcDRjME9IS2lpZDMzTE9FRTN4Rzl4ZFdxV0VZdlZ0TVg5amhaaWx2MHVGdndrWEVSdTBUdHFVTGJzY1Z6S21EUlNtdk4taGxFT3BGMnRIbmRZRHlCeFp1NFNEa2YyNGc?oc=5)
+
+---
+
+### [近四分之一年輕糖友控糖不佳！健保明年放寬部分糖尿病藥物給付](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VWC10WW40RGI2OUZZZWxCQm9zT19NTWpiNDByWkd5SjlhaUhzQXF3TTlkcUVQS1cxVzJxTGktTnNuTXJqNnI1aE5WejBCcFFnSi1qOExR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VWC10WW40RGI2OUZZZWxCQm9zT19NTWpiNDByWkd5SjlhaUhzQXF3TTlkcUVQS1cxVzJxTGktTnNuTXJqNnI1aE5WejBCcFFnSi1qOExR?oc=5)
+
+---
 
 ### [食量變大「體重反而下降」？醫揭1疾病警訊別只想到糖尿病- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1dzYmRzZDJGRTVCdGtQcm9fb1AwUFpOeXZGaHE1bXQ1NEJNRi0xTkFBVzdDWE5mWWRWMHM5aWgzWE0zQ3owVjB3MTRaQ1FnMW50VDU1QUtrZzhPNUZYYnZUSEdzMXppaE5uMzRQa0JNeTllWFhPVC1uTmE3SEktal9hNV9BaDBmT0pYTGhGUEJCUQ?oc=5)
 
@@ -46,6 +66,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「糖尿病」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1dzYmRzZDJGRTVCdGtQcm9fb1AwUFpOeXZGaHE1bXQ1NEJNRi0xTkFBVzdDWE5mWWRWMHM5aWgzWE0zQ3owVjB3MTRaQ1FnMW50VDU1QUtrZzhPNUZYYnZUSEdzMXppaE5uMzRQa0JNeTllWFhPVC1uTmE3SEktal9hNV9BaDBmT0pYTGhGUEJCUQ?oc=5)
+
+---
+
+### [糖尿病用藥健保給付放寬！瘦瘦針門檻降 明年元旦上路 | 太報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xVHRwcmtJd2NpRDByV2hKdXBFcU12NEpiTWRKWHZxRGtKSGRxbEJBcmhBT1Q3bndHeUpaTENCdXU0bWNwTW1sMVVqb19jZDZHb0p5M3p3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xVHRwcmtJd2NpRDByV2hKdXBFcU12NEpiTWRKWHZxRGtKSGRxbEJBcmhBT1Q3bndHeUpaTENCdXU0bWNwTW1sMVVqb19jZDZHb0p5M3p3?oc=5)
 
 ---
 
