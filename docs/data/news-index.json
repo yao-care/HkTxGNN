@@ -1,7 +1,1589 @@
 {
-  "generated": "2026-12-15T14:17:39.794869+00:00",
-  "count": 592,
+  "generated": "2026-12-16T08:47:22.508276+00:00",
+  "count": 617,
   "news": [
+    {
+      "id": "7ac48b673562",
+      "title": "9歲童腹痛、高燒40度 竟是「會走路肺炎」作祟",
+      "published": "2026-12-16T06:26:01+00:00",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQN3lLSVNDRXlCMGhERi04X28wc3RWVFVwZ2FwLVY5dEhHZER1Z3ZPcmcxTHlhZU5qdHh3alFKTTA3bW5mNmVVY2gyeUZVRGxQZVYzeEU5QjBzMmNkeHdOUHlXVFkxMmJqY1FJRUs5UmstZGpiaEhfR3ltMTFpMnFJVDlGOGpBQUN2cHI2YkI5MFhaU2VPQTZ1azNjRVZHeE54QnMtQVNSRXpMbEtiN3pIV3FoTGhNbGNTRV9FaXZUY3NFWXJOaExWbTdQLWtISjFENEFramhUc3NDX3lDMl9GQUl4azVoNDN6aXRYX28yY1JLUkZjeU53VU5TdjJGcVFkY2otb2g2Sl9wVTRST1A0d2oxN3c5TkcyOTFJYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "肺炎",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2f741a1d844d",
+      "title": "加護病房最催淚告別！漸凍症父眨眼拼出最後心願 名醫曝父子淚別：放手是最大的溫柔 - TVBS 健康2.0",
+      "published": "2026-12-16T03:42:00+00:00",
+      "sources": [
+        {
+          "name": "TVBS 健康2.0",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SaTRuTGRicE0wLWhfdDR4LUk3dUpodmxqR25GWF83VU83ZDM1cW9IV1Vid181cGpTV25GMTVsMUlRQ2M5TGljRTNpWG1ZUjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "amyotrophic lateral sclerosis",
+          "keyword": "漸凍症",
+          "related_drugs": [
+            {
+              "slug": "avapritinib",
+              "name": "Avapritinib",
+              "url": "/drugs/avapritinib/"
+            },
+            {
+              "slug": "avatrombopag",
+              "name": "Avatrombopag",
+              "url": "/drugs/avatrombopag/"
+            },
+            {
+              "slug": "cabozantinib",
+              "name": "Cabozantinib",
+              "url": "/drugs/cabozantinib/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "lurbinectedin",
+              "name": "Lurbinectedin",
+              "url": "/drugs/lurbinectedin/"
+            },
+            {
+              "slug": "pemigatinib",
+              "name": "Pemigatinib",
+              "url": "/drugs/pemigatinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4af886d7fb15",
+      "title": "牙齦萎縮就是牙周病？醫揭2警訊、關鍵在牙肉到骨頭深度",
+      "published": "2026-12-16T02:16:58+00:00",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOOG5pX2lYUjJ6RFR2cl9XdXdlQVpNeUlQQUJRRkRXQ3BOWUZEU1BhdHZTWjJTdU1ETnRlR2d1aUZvdjQ4RHlIeUNramRSVVUwQl9HUzRJd2p3djhvY19rTlBaVS1tbHdQNlE4emRVc2MwR3VzdkFwRVdXY0pnRzJReDFicFlDX0FtOTNudk82a19ZT0RXNjB0MjRnWFV0RGh0NVJtMGx0OVJ3TTFpR0EydzVhcno1OVVzOWNNcGRfWlVrXzJNdElSWDlfZjdpLVpxd1R4VzRub2FJaEVhTDVzLS1XU09mQ3JQSmdrSEpQTGwyampIVGoyMmNLSkdiTnBUVE5CVTVTSUZoQXU3T0NNUlYtUU1MeGt5d2xBRHRqWHlXR2h4d0Z0T3lGWlVQM3R0OHVQS014LWdBRTNxUE9DcVZNRzBPa1poOU4wNnBEWGZOd2dsU01RU19rQUNlWmNCdUppaUowMmtobjA?oc=5"
+        },
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uRmdOaDhsUHhfbE1sSUdtenFhT3JaR2xqM1VlVS1zTFNwalIzQWc3UVVueFQ4a3dPdlM3ejFBU2FZV2RyOHhJZUc4YlRSTDBmX3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingival recession",
+          "keyword": "牙齦萎縮",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "332448ce1b7d",
+      "title": "Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者",
+      "published": "2026-12-15T14:13:00+00:00",
+      "sources": [
+        {
+          "name": "樂聯網",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NTk9aQ0tpek1uemJuSXZpLU5uWGEzT1FlZnlsejdYN1ctc2g0U1QyN19BMDdXZERUeEdhM2ZJX3AzaGo2aUhfdmRDQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hodgkins lymphoma",
+          "keyword": "霍奇金淋巴瘤",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2938845bdcef",
+      "title": "PFAS︱60歲男患雙重癌症、女患甲狀腺亢進揭體內PFAS毒素嚴重超標元兇竟是家中常見物教6招排毒自救 - U Food",
+      "published": "2026-12-15T10:20:28+00:00",
+      "sources": [
+        {
+          "name": "U Food",
+          "link": "https://news.google.com/rss/articles/CBMivARBVV95cUxQeXhiQ2k1SFdNSTRWaDQ1Vnd4S3NZYUNLdmVwRWxoNkY0S2g4N1hRNTRpcTQzYmRmZ0Y5NGMxdTZrYXRZb2NNeC0zclZGVU5xRnJvc2E4RUctZXFkaWJxaG5VQzUtR1NTSDdqcm94TXZ5WTJFWGNWZ0UycFVBZmFMY3Bjd1BpY2dhNnhVX2RkYmM2TXk5M1dCVktrNDVzRWlnSmpNWVZ0S25PYnJmMDIyS2MxNmJjbHEzcEI2Nk5rWXBlT0trcFJxOE1NN1VfVFZXY0IzNHN2azVVSUlpU1hJTWQxaVg4Qjc1VVFLdzg3V0tkYm05aV9xQ1ZaZVgtSHBvVUlKaXg1dGs2Y21QRDZIZW53U1dsWDB6V1ZYa2VDV2tuaFExWmlnUTZWUC1Pa3BXcnJCeFRFQ1pEM3lNeFJTU0oxN1RLV2FjZTBBQzVFUE4xbkpNR0hONWtraUl5VlpjaC1lQ3d3MWdWQU1uQ1BURk5EWVBIZ3ZKWU0yS1RjelowLTZWTzdlUUlVaC1FV2ZXb1ktSkFpN2Rqblo2Wl96SE5LcHgtYVprSEZIN0VuNTg2RXJnRHlHNTljcDVzZ0h0MGgzQS1WdjBTYUxZRE43ZTNSZFVsOHJaQUt1RE1JMV96VmV2bFA4VWxCRjJXc2E5QUh0Ri1OejJMMTlsUVE3bjcyYUVHcHlKNDRBeHZkajdvcjc1NGFnLVhVekNJdXBZZExQTWRwNDhvaXZUdzExclJXQnhSd05fSGs5eg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "crizotinib",
+              "name": "Crizotinib",
+              "url": "/drugs/crizotinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a205aadc587f",
+      "title": "剛出道就全員死會！主唱只有國中畢業 罹焦慮症上台前發作",
+      "published": "2026-12-15T09:28:00+00:00",
+      "sources": [
+        {
+          "name": "TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fckdIVk9BZmZveWFWbWN5czlnaUotMnFkNndZeFAtTEl0UWVhRG1fNDRReEhqb2dScXFtLTdLcUowSFdfRURGUXlaUlhaemgyTlFaR3RGaUdOaTctQTFiaTdR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "焦慮症",
+          "related_drugs": [
+            {
+              "slug": "alverine",
+              "name": "Alverine",
+              "url": "/drugs/alverine/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad5bfe8e1dd9",
+      "title": "帕崎拉主唱學歷僅國中 因焦慮症輟學靠玩團療癒",
+      "published": "2026-12-15T09:14:00+00:00",
+      "sources": [
+        {
+          "name": "壹蘋新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWhwT1J2MmNLVlN0TlZTQnZZX3NldkJLT0pmNTNneFVkTDl5bFdEaDhXMWVvMkFpZmdlTFhwaG5qN2xzMGZuNzVaQzJ4b0o5ZDRydWx2dk8xbk5IU2dHVnlwaTN6VDNuQndDbDhiclhqTUt0UlJXWVA3TUFkRkkzekFjaVotVy04d1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "焦慮症",
+          "related_drugs": [
+            {
+              "slug": "alverine",
+              "name": "Alverine",
+              "url": "/drugs/alverine/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79d28cc813ec",
+      "title": "50歲父罹漸凍症插管！生命最後「眨眼拚出2字」 兒含淚點頭：我懂了",
+      "published": "2026-12-15T08:54:00+00:00",
+      "sources": [
+        {
+          "name": "鏡新聞",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55UmdUZ1ZTSXgtWFdMbTczcXVKWGlyeUhGXzNHVzVOcHJjN3g3eDZnLVVYZ1RCVWR2UUZPZUJxZkE4RmZpaE5HdnN1SHRkQWk4VWhoTWRsRmFPMXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "amyotrophic lateral sclerosis",
+          "keyword": "漸凍症",
+          "related_drugs": [
+            {
+              "slug": "avapritinib",
+              "name": "Avapritinib",
+              "url": "/drugs/avapritinib/"
+            },
+            {
+              "slug": "avatrombopag",
+              "name": "Avatrombopag",
+              "url": "/drugs/avatrombopag/"
+            },
+            {
+              "slug": "cabozantinib",
+              "name": "Cabozantinib",
+              "url": "/drugs/cabozantinib/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "lurbinectedin",
+              "name": "Lurbinectedin",
+              "url": "/drugs/lurbinectedin/"
+            },
+            {
+              "slug": "pemigatinib",
+              "name": "Pemigatinib",
+              "url": "/drugs/pemigatinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc6eb7936646",
+      "title": "ABBV 艾伯維藥品- AbbVie 淋巴癌雙抗搶二線，羅氏去年在美國碰壁- 股市爆料同學會",
+      "published": "2026-12-15T08:23:37+00:00",
+      "sources": [
+        {
+          "name": "CMoney",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary cutaneous B-cell lymphoma",
+          "keyword": "淋巴癌",
+          "related_drugs": [
+            {
+              "slug": "bexarotene",
+              "name": "Bexarotene",
+              "url": "/drugs/bexarotene/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clobetasone",
+              "name": "Clobetasone",
+              "url": "/drugs/clobetasone/"
+            },
+            {
+              "slug": "desoximetasone",
+              "name": "Desoximetasone",
+              "url": "/drugs/desoximetasone/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            },
+            {
+              "slug": "halometasone",
+              "name": "Halometasone",
+              "url": "/drugs/halometasone/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "384e0fdac79b",
+      "title": "帕崎拉成軍6年加盟華納出道 主唱Jimmy揭焦慮症靠唱歌共存",
+      "published": "2026-12-15T07:40:00+00:00",
+      "sources": [
+        {
+          "name": "緯來新聞網",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkdCTHc0V3V4UTV4cEpLR2VYcFQyZTVOLUM4RE9XeHZ5dWg2TlJGOWUzaWxIWUU4dC1vdXMzMVlKZTFfbS1LakVJbnF4d1hKaGcyM3VMR0tqWVI3dXlVWjNwWEJzVG5peFV2ZzE3LW81UkUwN0JRQ1BKYmN2MHZKUXpkQ0FZUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "焦慮症",
+          "related_drugs": [
+            {
+              "slug": "alverine",
+              "name": "Alverine",
+              "url": "/drugs/alverine/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8aea8758ae03",
+      "title": "焦慮症｜曾患抑鬱常無故流淚陳奕迅再爆患上焦慮症公開病況：一直不敢停藥【附4種性格易患焦慮症】",
+      "published": "2026-12-15T04:13:33+00:00",
+      "sources": [
+        {
+          "name": "香港經濟日報HKET",
+          "link": "https://news.google.com/rss/articles/CBMihwVBVV95cUxQaVl0R0t0THV6alVweDByaVV1c1BMNnBubGgxRmNGNHZUX016dE5qRmdXa3YxS1BPWU9GQnpxc2xtLW5PM1VVc1UxejBrVGIwbFRsa1UxM0djOXJidlp5VHhHYlpqeGszRkJmZzhPcG1TWUh1UkpickI0Yk9QUldiaElPak15MVhKdzkxTlp1VDliVlFCSm12NzZYNE5xRDRfckpjUU5SdUhPa3RibjU3Yk9RTDBxRjhxT1h2ejdGUW1YVS1CcTczZ0hHVXRCaFd1aENBUmZyNW4tSHYyVGE3V2ZfZ2xXQ3IzV2h0Vl9uWTRoVXVKa1FpdDdHX21SUkx3U3dOeFpVa3hBbk4wdUlnRTRDeUJyY21QQUV6Tll2MEdYdnlFaHZuZG1HV2Z2WG1mQTN3Mm1laEJ6alU1bjVxOUhzUFpXYm1MWC01Q0d5ekRjUUc5R2NqWXlDQzNJazJlQjhWWEtSRzM1T0hJRUZ0WGFBQ2gyWDhHX2ItbTY3NnFnei1NUlZUeno1MzJkYk9mU05GZk5PUFQ3V1F6T1BrOVhCYXlweS1SM1JKbzRLWE9wbktpakpDVzBuUmRqcVhRSTJ0WXcxNGxHbjdnekN2NWpyUTBhTGR1bmxqRzRJZlA0dlpIbWNFRmZLdkpnLVZiTkg1VXNpNmZYMGhPRVpabW8ybldpMjljeVhEYzlnNzAxZGJQTTRiLUFhRVc0YjRTaVBMU1l5OVM0cTJxU0YwX3RZNzFqSUZsU09KcmQ0M0I4bWpKVTFzTTcwT1otNEEwMlJKeXkxVDk5eFQwQnIyMVJXcGE4UVppNEFreVdaS1dPQ3dFRVV0SDNSQndSeG5fOXc0OGozVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "焦慮症",
+          "related_drugs": [
+            {
+              "slug": "alverine",
+              "name": "Alverine",
+              "url": "/drugs/alverine/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78c5c5febe3a",
+      "title": "白血病治療策略轉向 專家提個人化用藥與停藥評估 - LIFE 生活網",
+      "published": "2026-12-15T03:45:33+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNelNlRWtVUEU2OHh4VjdOdTB2X0FXcEU1bGExMHVYaDRoN0t5NkVWLWQ4Z0djRmFFYWJ0X3hYMExfUDd1aEpxSWR1dmYyRWt4M0lqckp4NzZvei1NY0NIV2xuY0IybHhvTk04ZGhTcDA1OXZUNGRmczJ1dnA2M0FZSExQS2NQTXdMcldqQnR2SW40dzJMQWJqLVRNdFJVVmE1RTJGNTVfLVNjMU1nNFYxR0ZSOUtfckpKSnRNWU8ybHlRUWcyNDF4amRvM3N3WkJTQWxKV2NBWnpILW1Wc1ZfdjR4ZnhwSGZNUDJCekVILWlidlNlNDJUY3Zlay1zSGFJM0pnQnpaaHZUcU1nUzloaEEwZ3JGeFF3NDdfODdGNnhKR2pPd29GQXFkeGpxVHZSMlNhWW5NOGpFTkxTYVlHUktRRXJ4dmRZLXhDRWNiSnk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "白血病",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c90e7b8ee986",
+      "title": "美調降乳癌篩檢年齡至40歲 年輕女性受檢率微升但拉大種族差距 - LIFE 生活網",
+      "published": "2026-12-15T02:23:00+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOaGxHdFBwN1dJNlJwcXNGUXBEb2dEMHBXS3JPVkpVZ3o4eXdGb0NSa3JDU0ozU2toMDBPbDJEVlZpT3NHM29RTHFfRmJXTHBfRzRJQWhhM190TUxjeENCRkp3Q2RhVlpSVE9mWHVMOUhrSVZacnV6UEtmTkxkMzdMaXAxWE51MU1mUlhfaUJFSkxOeFF2SXBhXzBILUctbDVPVUF6cjhjRDdWSUc1Y2drUjZXQXdBdW1hV0Ita2FvMWFaWW5BNzV2ZGEwOVV5NWgtbFJjMkJRN21aNFVXb2EzWGc0RXJSeVotUXk2SW5TRVJDbGVma2F2SVVaU0xkYklxX2RreHdxNU0xQ0RNVWpTTTB2Rkt3X25HNGg0SHViSEY4UlpYX3VaRUt1Z3lSWk5fdVMzUXhBcnZYU0RKUUNNbmZpTGtMVmVvOGZqM3E4VV8yUGVDOWI3el95d1B6MlNoTnJucHlEQzhzN2JBS00yN05lcG1Dd0tkYlR5THh4bWtKX1VsTnEtVm5kZjZ5bXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "irinotecan",
+              "name": "Irinotecan",
+              "url": "/drugs/irinotecan/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            },
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "topotecan",
+              "name": "Topotecan",
+              "url": "/drugs/topotecan/"
+            },
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3582ea0c2c10",
+      "title": "食量變大「體重反而下降」？醫揭1疾病警訊別只想到糖尿病- 健康新聞 - PChome Online 新聞",
+      "published": "2026-12-15T01:30:00+00:00",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1dzYmRzZDJGRTVCdGtQcm9fb1AwUFpOeXZGaHE1bXQ1NEJNRi0xTkFBVzdDWE5mWWRWMHM5aWgzWE0zQ3owVjB3MTRaQ1FnMW50VDU1QUtrZzhPNUZYYnZUSEdzMXppaE5uMzRQa0JNeTllWFhPVC1uTmE3SEktal9hNV9BaDBmT0pYTGhGUEJCUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "427e4af08e5a",
+      "title": "8旬翁痛風自行吃止痛藥 引發急性腎損傷",
+      "published": "2026-12-14T21:30:00+00:00",
+      "sources": [
+        {
+          "name": "自由健康網",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrQ29sd0dvTTVDTkRrWTVMVFlwZUdSWW1UZTkydkNRVHJVMFlhTGRKVmhyaTZHcGVzSWpLLS12Y3I1X2Z1X1pqTHdmalBCT2s1T01uRDA5UFdZeE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "痛風",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "80b9fe0b4654",
+      "title": "Mina確診罹患焦慮症！回歸TWICE時間JYP說話了",
+      "published": "2026-12-14T20:47:44+00:00",
+      "sources": [
+        {
+          "name": "三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nMnFDRUdNTk5yUUZ1NXc4VEdQZTBoV1BKUHZ2SGgxalFWUXYtRTUwNmlld1hrVEVEalFadDREMTJNRTh6R3Z30gFLQVVfeXFMUDN2ZXQtTWd1RXI2S3kwUzZlMDlMRkNWTTdNcU8xWFBMTG4yQ1RadVFPb2dyR2VBQzY4S21QdHZaUHpzMkNjOVdfWlJR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "焦慮症",
+          "related_drugs": [
+            {
+              "slug": "alverine",
+              "name": "Alverine",
+              "url": "/drugs/alverine/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "55f1e457fae4",
+      "title": "Arvinas公佈zaloblideg治療非霍奇金淋巴瘤的第一期臨床數據 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "published": "2026-12-14T14:12:38+00:00",
+      "sources": [
+        {
+          "name": "Investing.com 香港 - 股市報價& 財經新聞",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zRHlWSGNyVGZHZ2pPV0t2bDVaQ3N5QmJ1TTMtLVRGSG84RVBLeDc5cThMQTJaTksybFVYZmhLVzdZZGZ3aFB1aU05N2xMWHZMOUxHLTFwNzVpVmVhRENldFdMUEV5LUF5RmM3aTFpcEY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hodgkins lymphoma",
+          "keyword": "霍奇金淋巴瘤",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "621fff4ef8aa",
+      "title": "Oruka Therapeutics的ORKA-001在2a期試驗中展現持久牛皮癬清除效果 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "published": "2026-12-14T12:11:58+00:00",
+      "sources": [
+        {
+          "name": "Investing.com 香港 - 股市報價& 財經新聞",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "牛皮癬",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb01c1593977",
+      "title": "8旬翁腹瀉又痛風發作 照常服慢性病藥竟緊急洗腎",
+      "published": "2026-12-14T06:36:25+00:00",
+      "sources": [
+        {
+          "name": "UDN",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NUUh5QXRveWNMMUhhc3QyRHpzS2ZtendBTWxHdWh6QlZia3c2V25nbHZud3owTy1MaVUwWnF5bjREMW1CZEZleXNocmdkQmM50gFWQVVfeXFMTnNmWWhXbUVoblhLX1VVOERoa0U2a2Z6SllNLVZ5eWRzTElxODF3cmJ4aVBIYWJyY3l6UmhrN1RGMGFOZjBiTmZjNWQtOFQ5RldNaF9VTWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "痛風",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f096df8b95ca",
+      "title": "慢性病80歲翁痛風任意吃止痛藥 引發急性腎損傷洗腎",
+      "published": "2026-12-14T03:52:00+00:00",
+      "sources": [
+        {
+          "name": "自由健康網",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GLXU5R2ZKRFUtd3YyTFl0SEhxelF5OEcxVGc5aWZVV1hXNm13Vi1ITFk1NDE4cXVLeDE5VUt2R0xBbm13M0VvaXZDN1o0bUpFUzlXcXNGRVV3RWwtY1FtMjZuMlQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "痛風",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d03f25fd3d47",
+      "title": "漸凍人症音樂人 AI還原嗓音唱作",
+      "published": "2026-12-13T19:54:10+00:00",
+      "sources": [
+        {
+          "name": "東方日報",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQWDExdTVEQ0kteU9RXzc4Zk00aV9pWXpxZjB4ekQzX0YxdExoaC1NMm42ekFROGc1ZElLelVfYzNYaXR4cnZJdHM4QUNBYmNjM21TaDRxeEd3dEFPOGNNVExFWTZFc2g4THNqS0FoNEpXVVllUndMbUx4ZmN2VVBfWklLX3AyeFZRUnNEY2JYb1FwcW9lbGRvdDRFNnlkeHhISDVPcXByR2k2ZFBMZUNEVjJrR0luY1dpcGpsbG1PdEJwX2lPZGNWWnJ4MHM2dFpQLTRyVkI3Zzg5OWZVdGFxWGdJalplMzh6WFJJOHVjandYN291UGoxbjhHZ0w1Y1pZNEJMSmdfTlQ1ejFTNWlTVVc5QnNBOUhjTWpDX2ZlbXhDVm4xOXFBV2tlcnFZZ2dzanZ1VDBXRHQ4czBVbGpNRktobTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "amyotrophic lateral sclerosis",
+          "keyword": "漸凍人症",
+          "related_drugs": [
+            {
+              "slug": "avapritinib",
+              "name": "Avapritinib",
+              "url": "/drugs/avapritinib/"
+            },
+            {
+              "slug": "avatrombopag",
+              "name": "Avatrombopag",
+              "url": "/drugs/avatrombopag/"
+            },
+            {
+              "slug": "cabozantinib",
+              "name": "Cabozantinib",
+              "url": "/drugs/cabozantinib/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "lurbinectedin",
+              "name": "Lurbinectedin",
+              "url": "/drugs/lurbinectedin/"
+            },
+            {
+              "slug": "pemigatinib",
+              "name": "Pemigatinib",
+              "url": "/drugs/pemigatinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7bde7f60d0b",
+      "title": "不吃海鮮也痛風 含糖飲才是地雷",
+      "published": "2026-12-12T22:05:29+00:00",
+      "sources": [
+        {
+          "name": "中華新聞雲／中華日報",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZWVVuX1FwdGwxLTJfZUpOLTIyZ25lcGhfblowY0xYNEZ3d0hycWRsRExjT1hOUFZYY0VYaDhlZ0FrTk1MNzFvdWdWcUhrWERzckE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "痛風",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b415d155ec9c",
+      "title": "痛風發作靠止痛藥「硬撐」10年 30歲男確診末期腎病 需終身洗腎",
+      "published": "2026-12-11T06:02:23+00:00",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxQZHNYRnZabFVjY3VEc0thQU1rYXI1aXAyVG42aGVjbFU0dnlCSlBTd1FhUEQ0LTMyTS1XT3BMM0xJSTRteTd6RV9kM2ZVeHNKbHN0MTJwQnN5bjZyRkwzNGN2VTZ2anROQ2pXaVAwam5sSzZMRFBmVERRdUVnakl5bHBpMThRRG53V3pQWndCRk85MTh2U2JrTGpZWUZveS02aENfQXlnbm5XdXAtbUY0a254dlYwbnhzS3N6TnhySHltY0JqcVh3MVFsUUJTTUpRYnlvZmg2UGZrWmR1c05QX1YzQUFYdWduM1lKZUNCRlR6MzhhTDkySWFiaVFzckxIWTQzMjFRVHRGcWQ4bFltSldYSjZOcXBNZnRWMWEwOWkxMmxHME9tZGF6WkJ5VG5Tc0JYN2pnQWROYzhrSDM1RFNzWmE4TWtGbmt3TXQxOGViaXExVzIzYnBZLUl5UlZCbE44LXI3dnUzWloxWndKZ3ROQXJZamlRbjNtSU9mZ3dIVElUbTQwNW0zUmVWUGtIN0RqZG9sWC1HZ1NQcTFPRA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "痛風",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "49b9feb660f3",
+      "title": "台灣每年仍有漢生病病例！藥廠捐贈藥物支持長期防治",
+      "published": "2026-12-11T02:30:00+00:00",
+      "sources": [
+        {
+          "name": "健康醫療網",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wcXU2WkdEVDNJMTF1elFjQ3YxSEJIQ1dDZHV2VTdacTByWTZ2TTBvSklBeXluTkUtRV9LX3lNMUUwbFp0aktBdk1hZzVJZ2NkLVZhZFNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "漢生病",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ergometrine",
+              "name": "Ergometrine",
+              "url": "/drugs/ergometrine/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93244d66f9f2",
+      "title": "鍾麗淇近況丨9月傳患漸凍人症入ICU 梁靖琪每周探望鍾麗淇揭近況：一直給予陪伴與支持",
+      "published": "2026-12-10T10:55:28+00:00",
+      "sources": [
+        {
+          "name": "香港經濟日報HKET",
+          "link": "https://news.google.com/rss/articles/CBMinwRBVV95cUxObzlvNTJNSTA0VFJ4eFo5cFRveEs5SDR5a3VGNlpsMFF3SEdjMXVYUWdfTlZiQ1lmUjBwUmNQWE10UzN2VGxfWGl4WFRkMkJqUUs1QXMtaHNsZ18wNnRvdFpENkhrMGwyMEQ4QUNXclp2dGM4MzZBQnJFeUk0dklianRFczgyTlExSTI2NmFmMkN1TENIMU9MbjdWa3Y3V253V29CLW9NY1U1TW5XMi11dXcyeE1vNXVwdkozV29odGV4U1lYd09rbl81MUZKSUFyaTZQSHh3T0JLdHFOT2JBVVdSS1V3N0lDLU4tRVZCTkVQTmZwR25EcUxfS2xvTHI5UExickRPOTIxcGFoZ3JyVzRCTGRpZEpQSVg3WEpYaGZXZWpVMU5XcFpTTGMyVWI5X0R4Z0JWR1hjTENwVko5akY4TF9sa0ZTZi1QbmdvNjJOeXMtdXNTbXlwRVVkaF90RkRXOWFoeUFycW5oanhlaVlTUk1maFlmM29ETV90R3dzUWpZcDZmU3VyQk9sLWxTaWlTQ0UwU1dGUmRZUHg0Z2dPYk5nQU8xdnRUc25mVjhlYXRCSWxmajhVWVcxWUl2SEJQVGszOTctRlBfVHkzYU51bVphR1RqVUNXdXd3RW0xTk8tNFN5YWJWckx3TzJaQTROd3hLajhJQ0hCNnlUMEVsNExuNFBJenQ4YXBmc2RXWExtY285VFpLQWVFOGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "amyotrophic lateral sclerosis",
+          "keyword": "漸凍人症",
+          "related_drugs": [
+            {
+              "slug": "avapritinib",
+              "name": "Avapritinib",
+              "url": "/drugs/avapritinib/"
+            },
+            {
+              "slug": "avatrombopag",
+              "name": "Avatrombopag",
+              "url": "/drugs/avatrombopag/"
+            },
+            {
+              "slug": "cabozantinib",
+              "name": "Cabozantinib",
+              "url": "/drugs/cabozantinib/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "lurbinectedin",
+              "name": "Lurbinectedin",
+              "url": "/drugs/lurbinectedin/"
+            },
+            {
+              "slug": "pemigatinib",
+              "name": "Pemigatinib",
+              "url": "/drugs/pemigatinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e111653432f",
+      "title": "鍾麗淇傳患漸凍人症已出院 細女生日都冇露面 梁靖琪揭病況：能自理生活、有外出",
+      "published": "2026-12-10T09:30:00+00:00",
+      "sources": [
+        {
+          "name": "星島頭條",
+          "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNOEZscl82WGVNMnVpUHc3Z0dSeWVPaEVGTFVhMzI2WUowTVZsZWtxWDdKQWxuT1NIQzY0aldqVlBGT3VZOV9XSEFaYnFaS1NKNnVidVRPQkd6TTJ1LVh6TUU3bU1FQ2NRTnU3MUFnN3dMMXBKQnB2Vkc0eTN0SUxLSmRudl80RkgySFdGTEdQNmtaOGJ4SFRGMDlfaXctRDJ1UloxeExpdjZ0c2JHb2N6SzNYOGF2cU5kZHNhV1lUand3RkE4Z2h2M3ZWdDVESGNLOUUtNGg1ZWFZbno3SnVmUVhkSEFyQ1o4RTNuSHR5MVhOTFdsaGNHQUtFNzlSUzhsY1BNMURDNUZrUVRrY2JTempQLUZiWDJyNEYzQUU2ZWJjdndTQ1gzUjdiTDhxU2h5dFBGYlNNSEtYQ25peVhNZm1FdC1oUnh2Q3V0SVBnTEZZQkhHcTBpUUg3NDZhTGFWUkg1S0lkTGo1Q2NhT2NON0x0WU1BMFUwc0NueVdWbHNPOVIyM3JreUlkT0tRXy1MQkpwdkxPMEZwMUFEYlhYd01UVXhUM1FPZzFTVEhsVnBfQmJxQU9Gc25tVlFpejJ6MzZEUnZ5aXJfSUtVTFhhdUhidGhBMTdEcUl3MGp1WlVtWkxtTXVyenZyREhBU1ZQa2R5WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "amyotrophic lateral sclerosis",
+          "keyword": "漸凍人症",
+          "related_drugs": [
+            {
+              "slug": "avapritinib",
+              "name": "Avapritinib",
+              "url": "/drugs/avapritinib/"
+            },
+            {
+              "slug": "avatrombopag",
+              "name": "Avatrombopag",
+              "url": "/drugs/avatrombopag/"
+            },
+            {
+              "slug": "cabozantinib",
+              "name": "Cabozantinib",
+              "url": "/drugs/cabozantinib/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "lurbinectedin",
+              "name": "Lurbinectedin",
+              "url": "/drugs/lurbinectedin/"
+            },
+            {
+              "slug": "pemigatinib",
+              "name": "Pemigatinib",
+              "url": "/drugs/pemigatinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17e7deb4cf27",
+      "title": "諾華九度藥物捐贈樂生醫院 守護漢生病病友用藥權益",
+      "published": "2026-12-10T06:42:00+00:00",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTE1MazVaYUZnZktXbnJodmZIVmNrNV9tSzRkWXNyMDBod3FlZ3JOUTkyblBqTDBRcHVFdnRwWThBdnIxSlViTVBoVHF5UE1veGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "漢生病",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ergometrine",
+              "name": "Ergometrine",
+              "url": "/drugs/ergometrine/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d8b4901e472",
+      "title": "不吃海鮮仍痛風！醫揭「4大飲食地雷」恐害尿酸飆 含糖飲料入列",
+      "published": "2026-12-09T11:17:39+00:00",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNQVpLWEoxSTBJUFlYQ3Y3cUVhRElvdlotWWd1MTRJUmp4d0VfbElmRW5SMEhOanpxSXlOT0VKaW9DS1RpM3hUYVNVcThiVmc1aW9vWGd3LXE1ck85UE1DSWpRRE5EWFZjRzBtNE9weTFPeWRMSHNKUzNnRXhxNmkyWUVRdnZwdlBWZE5xbUFfcTBndHNsWWRMSzc2TmZ5LUM5NFJQakdaSEJmaGFsWlRLRWpEbnQwWERfU3hxaE4zMnlFUlBpVU5OTHdnekFCQkNtaEtMekNPQlY1S1V2SEZZSm91TF9iM25jdHVfbm5GemU3SVMwUDZjRmNmUFZLa2x5S19RNF9KTTJYZlQ2eHBaTGFkODJFVHlQTW1QYnpiQlNfMnpqX2Y1eUdRb1FhU2ZYSjhlSURCZmtuRXpuSVJlMF9nS3lCOFhsdGh2TGpKdEFndENYSHhxaXB5R0ZScGJZV0lLTU1uTUFhODFuLVA1SV9FalJWcXF4OG05SWc1MmFROENNS3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "痛風",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "575fdf296b2f",
+      "title": "諾華九度藥物捐贈樂生醫院 以永續行動共創沒有漢生病的世界",
+      "published": "2026-12-09T10:08:24+00:00",
+      "sources": [
+        {
+          "name": "ENN台灣電報",
+          "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE11NGxnaHZTTzlmMXdEd1o4RXZ5dG1iYTVMWk5CVFgteTVHNlVGTGxmVHZ4MzhTMVRKb0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "漢生病",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ergometrine",
+              "name": "Ergometrine",
+              "url": "/drugs/ergometrine/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8570aef8ed84",
       "title": "防中風新藥三期未達標 出血風險未增加",
@@ -8021,71 +9603,6 @@
       ]
     },
     {
-      "id": "49b9feb660f3",
-      "title": "台灣每年仍有漢生病病例！藥廠捐贈藥物支持長期防治",
-      "published": "2026-12-11T02:30:00+00:00",
-      "sources": [
-        {
-          "name": "健康醫療網",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wcXU2WkdEVDNJMTF1elFjQ3YxSEJIQ1dDZHV2VTdacTByWTZ2TTBvSklBeXluTkUtRV9LX3lNMUUwbFp0aktBdk1hZzVJZ2NkLVZhZFNn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "漢生病",
-          "related_drugs": [
-            {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "ergometrine",
-              "name": "Ergometrine",
-              "url": "/drugs/ergometrine/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "fosaprepitant",
-              "name": "Fosaprepitant",
-              "url": "/drugs/fosaprepitant/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pretomanid",
-              "name": "Pretomanid",
-              "url": "/drugs/pretomanid/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b546731e8847",
       "title": "罹患套細胞淋巴瘤能飲酒嗎？醫學專家示警恐加重肝臟負擔 - LIFE 生活網",
       "published": "2026-12-11T01:17:56+00:00",
@@ -8105,106 +9622,6 @@
               "slug": "bendamustine",
               "name": "Bendamustine",
               "url": "/drugs/bendamustine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "93244d66f9f2",
-      "title": "鍾麗淇近況丨9月傳患漸凍人症入ICU 梁靖琪每周探望鍾麗淇揭近況：一直給予陪伴與支持",
-      "published": "2026-12-10T10:55:28+00:00",
-      "sources": [
-        {
-          "name": "香港經濟日報HKET",
-          "link": "https://news.google.com/rss/articles/CBMinwRBVV95cUxObzlvNTJNSTA0VFJ4eFo5cFRveEs5SDR5a3VGNlpsMFF3SEdjMXVYUWdfTlZiQ1lmUjBwUmNQWE10UzN2VGxfWGl4WFRkMkJqUUs1QXMtaHNsZ18wNnRvdFpENkhrMGwyMEQ4QUNXclp2dGM4MzZBQnJFeUk0dklianRFczgyTlExSTI2NmFmMkN1TENIMU9MbjdWa3Y3V253V29CLW9NY1U1TW5XMi11dXcyeE1vNXVwdkozV29odGV4U1lYd09rbl81MUZKSUFyaTZQSHh3T0JLdHFOT2JBVVdSS1V3N0lDLU4tRVZCTkVQTmZwR25EcUxfS2xvTHI5UExickRPOTIxcGFoZ3JyVzRCTGRpZEpQSVg3WEpYaGZXZWpVMU5XcFpTTGMyVWI5X0R4Z0JWR1hjTENwVko5akY4TF9sa0ZTZi1QbmdvNjJOeXMtdXNTbXlwRVVkaF90RkRXOWFoeUFycW5oanhlaVlTUk1maFlmM29ETV90R3dzUWpZcDZmU3VyQk9sLWxTaWlTQ0UwU1dGUmRZUHg0Z2dPYk5nQU8xdnRUc25mVjhlYXRCSWxmajhVWVcxWUl2SEJQVGszOTctRlBfVHkzYU51bVphR1RqVUNXdXd3RW0xTk8tNFN5YWJWckx3TzJaQTROd3hLajhJQ0hCNnlUMEVsNExuNFBJenQ4YXBmc2RXWExtY285VFpLQWVFOGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "amyotrophic lateral sclerosis",
-          "keyword": "漸凍人症",
-          "related_drugs": [
-            {
-              "slug": "avapritinib",
-              "name": "Avapritinib",
-              "url": "/drugs/avapritinib/"
-            },
-            {
-              "slug": "avatrombopag",
-              "name": "Avatrombopag",
-              "url": "/drugs/avatrombopag/"
-            },
-            {
-              "slug": "cabozantinib",
-              "name": "Cabozantinib",
-              "url": "/drugs/cabozantinib/"
-            },
-            {
-              "slug": "erdafitinib",
-              "name": "Erdafitinib",
-              "url": "/drugs/erdafitinib/"
-            },
-            {
-              "slug": "lurbinectedin",
-              "name": "Lurbinectedin",
-              "url": "/drugs/lurbinectedin/"
-            },
-            {
-              "slug": "pemigatinib",
-              "name": "Pemigatinib",
-              "url": "/drugs/pemigatinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1e111653432f",
-      "title": "鍾麗淇傳患漸凍人症已出院 細女生日都冇露面 梁靖琪揭病況：能自理生活、有外出",
-      "published": "2026-12-10T09:30:00+00:00",
-      "sources": [
-        {
-          "name": "星島頭條",
-          "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNOEZscl82WGVNMnVpUHc3Z0dSeWVPaEVGTFVhMzI2WUowTVZsZWtxWDdKQWxuT1NIQzY0aldqVlBGT3VZOV9XSEFaYnFaS1NKNnVidVRPQkd6TTJ1LVh6TUU3bU1FQ2NRTnU3MUFnN3dMMXBKQnB2Vkc0eTN0SUxLSmRudl80RkgySFdGTEdQNmtaOGJ4SFRGMDlfaXctRDJ1UloxeExpdjZ0c2JHb2N6SzNYOGF2cU5kZHNhV1lUand3RkE4Z2h2M3ZWdDVESGNLOUUtNGg1ZWFZbno3SnVmUVhkSEFyQ1o4RTNuSHR5MVhOTFdsaGNHQUtFNzlSUzhsY1BNMURDNUZrUVRrY2JTempQLUZiWDJyNEYzQUU2ZWJjdndTQ1gzUjdiTDhxU2h5dFBGYlNNSEtYQ25peVhNZm1FdC1oUnh2Q3V0SVBnTEZZQkhHcTBpUUg3NDZhTGFWUkg1S0lkTGo1Q2NhT2NON0x0WU1BMFUwc0NueVdWbHNPOVIyM3JreUlkT0tRXy1MQkpwdkxPMEZwMUFEYlhYd01UVXhUM1FPZzFTVEhsVnBfQmJxQU9Gc25tVlFpejJ6MzZEUnZ5aXJfSUtVTFhhdUhidGhBMTdEcUl3MGp1WlVtWkxtTXVyenZyREhBU1ZQa2R5WQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "amyotrophic lateral sclerosis",
-          "keyword": "漸凍人症",
-          "related_drugs": [
-            {
-              "slug": "avapritinib",
-              "name": "Avapritinib",
-              "url": "/drugs/avapritinib/"
-            },
-            {
-              "slug": "avatrombopag",
-              "name": "Avatrombopag",
-              "url": "/drugs/avatrombopag/"
-            },
-            {
-              "slug": "cabozantinib",
-              "name": "Cabozantinib",
-              "url": "/drugs/cabozantinib/"
-            },
-            {
-              "slug": "erdafitinib",
-              "name": "Erdafitinib",
-              "url": "/drugs/erdafitinib/"
-            },
-            {
-              "slug": "lurbinectedin",
-              "name": "Lurbinectedin",
-              "url": "/drugs/lurbinectedin/"
-            },
-            {
-              "slug": "pemigatinib",
-              "name": "Pemigatinib",
-              "url": "/drugs/pemigatinib/"
             }
           ]
         }
@@ -10575,71 +11992,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b415d155ec9c",
-      "title": "痛風發作靠止痛藥「硬撐」10年 30歲男確診末期腎病 需終身洗腎",
-      "published": "2026-12-11T06:02:23+00:00",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxQZHNYRnZabFVjY3VEc0thQU1rYXI1aXAyVG42aGVjbFU0dnlCSlBTd1FhUEQ0LTMyTS1XT3BMM0xJSTRteTd6RV9kM2ZVeHNKbHN0MTJwQnN5bjZyRkwzNGN2VTZ2anROQ2pXaVAwam5sSzZMRFBmVERRdUVnakl5bHBpMThRRG53V3pQWndCRk85MTh2U2JrTGpZWUZveS02aENfQXlnbm5XdXAtbUY0a254dlYwbnhzS3N6TnhySHltY0JqcVh3MVFsUUJTTUpRYnlvZmg2UGZrWmR1c05QX1YzQUFYdWduM1lKZUNCRlR6MzhhTDkySWFiaVFzckxIWTQzMjFRVHRGcWQ4bFltSldYSjZOcXBNZnRWMWEwOWkxMmxHME9tZGF6WkJ5VG5Tc0JYN2pnQWROYzhrSDM1RFNzWmE4TWtGbmt3TXQxOGViaXExVzIzYnBZLUl5UlZCbE44LXI3dnUzWloxWndKZ3ROQXJZamlRbjNtSU9mZ3dIVElUbTQwNW0zUmVWUGtIN0RqZG9sWC1HZ1NQcTFPRA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "痛風",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "articaine",
-              "name": "Articaine",
-              "url": "/drugs/articaine/"
-            },
-            {
-              "slug": "bosentan",
-              "name": "Bosentan",
-              "url": "/drugs/bosentan/"
-            },
-            {
-              "slug": "carbocisteine",
-              "name": "Carbocisteine",
-              "url": "/drugs/carbocisteine/"
-            },
-            {
-              "slug": "cefoperazone",
-              "name": "Cefoperazone",
-              "url": "/drugs/cefoperazone/"
-            },
-            {
-              "slug": "daptomycin",
-              "name": "Daptomycin",
-              "url": "/drugs/daptomycin/"
-            },
-            {
-              "slug": "levocarnitine",
-              "name": "Levocarnitine",
-              "url": "/drugs/levocarnitine/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
             }
           ]
         }

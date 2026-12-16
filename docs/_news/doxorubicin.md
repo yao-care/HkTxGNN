@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Doxorubicin 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Doxorubicin 相關新聞
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-15
 </div>
 
 ## 相關新聞（50 則）
+
+### [PFAS︱60歲男患雙重癌症、女患甲狀腺亢進揭體內PFAS毒素嚴重超標元兇竟是家中常見物教6招排毒自救 - U Food](https://news.google.com/rss/articles/CBMivARBVV95cUxQeXhiQ2k1SFdNSTRWaDQ1Vnd4S3NZYUNLdmVwRWxoNkY0S2g4N1hRNTRpcTQzYmRmZ0Y5NGMxdTZrYXRZb2NNeC0zclZGVU5xRnJvc2E4RUctZXFkaWJxaG5VQzUtR1NTSDdqcm94TXZ5WTJFWGNWZ0UycFVBZmFMY3Bjd1BpY2dhNnhVX2RkYmM2TXk5M1dCVktrNDVzRWlnSmpNWVZ0S25PYnJmMDIyS2MxNmJjbHEzcEI2Nk5rWXBlT0trcFJxOE1NN1VfVFZXY0IzNHN2azVVSUlpU1hJTWQxaVg4Qjc1VVFLdzg3V0tkYm05aV9xQ1ZaZVgtSHBvVUlKaXg1dGs2Y21QRDZIZW53U1dsWDB6V1ZYa2VDV2tuaFExWmlnUTZWUC1Pa3BXcnJCeFRFQ1pEM3lNeFJTU0oxN1RLV2FjZTBBQzVFUE4xbkpNR0hONWtraUl5VlpjaC1lQ3d3MWdWQU1uQ1BURk5EWVBIZ3ZKWU0yS1RjelowLTZWTzdlUUlVaC1FV2ZXb1ktSkFpN2Rqblo2Wl96SE5LcHgtYVprSEZIN0VuNTg2RXJnRHlHNTljcDVzZ0h0MGgzQS1WdjBTYUxZRE43ZTNSZFVsOHJaQUt1RE1JMV96VmV2bFA4VWxCRjJXc2E5QUh0Ri1OejJMMTlsUVE3bjcyYUVHcHlKNDRBeHZkajdvcjc1NGFnLVhVekNJdXBZZExQTWRwNDhvaXZUdzExclJXQnhSd05fSGs5eg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤因氏肉瘤 (Ewing sarcoma)」（L1）</span>
+
+來源: [U Food](https://news.google.com/rss/articles/CBMivARBVV95cUxQeXhiQ2k1SFdNSTRWaDQ1Vnd4S3NZYUNLdmVwRWxoNkY0S2g4N1hRNTRpcTQzYmRmZ0Y5NGMxdTZrYXRZb2NNeC0zclZGVU5xRnJvc2E4RUctZXFkaWJxaG5VQzUtR1NTSDdqcm94TXZ5WTJFWGNWZ0UycFVBZmFMY3Bjd1BpY2dhNnhVX2RkYmM2TXk5M1dCVktrNDVzRWlnSmpNWVZ0S25PYnJmMDIyS2MxNmJjbHEzcEI2Nk5rWXBlT0trcFJxOE1NN1VfVFZXY0IzNHN2azVVSUlpU1hJTWQxaVg4Qjc1VVFLdzg3V0tkYm05aV9xQ1ZaZVgtSHBvVUlKaXg1dGs2Y21QRDZIZW53U1dsWDB6V1ZYa2VDV2tuaFExWmlnUTZWUC1Pa3BXcnJCeFRFQ1pEM3lNeFJTU0oxN1RLV2FjZTBBQzVFUE4xbkpNR0hONWtraUl5VlpjaC1lQ3d3MWdWQU1uQ1BURk5EWVBIZ3ZKWU0yS1RjelowLTZWTzdlUUlVaC1FV2ZXb1ktSkFpN2Rqblo2Wl96SE5LcHgtYVprSEZIN0VuNTg2RXJnRHlHNTljcDVzZ0h0MGgzQS1WdjBTYUxZRE43ZTNSZFVsOHJaQUt1RE1JMV96VmV2bFA4VWxCRjJXc2E5QUh0Ri1OejJMMTlsUVE3bjcyYUVHcHlKNDRBeHZkajdvcjc1NGFnLVhVekNJdXBZZExQTWRwNDhvaXZUdzExclJXQnhSd05fSGs5eg?oc=5)
+
+---
+
+### [白血病治療策略轉向 專家提個人化用藥與停藥評估 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNelNlRWtVUEU2OHh4VjdOdTB2X0FXcEU1bGExMHVYaDRoN0t5NkVWLWQ4Z0djRmFFYWJ0X3hYMExfUDd1aEpxSWR1dmYyRWt4M0lqckp4NzZvei1NY0NIV2xuY0IybHhvTk04ZGhTcDA1OXZUNGRmczJ1dnA2M0FZSExQS2NQTXdMcldqQnR2SW40dzJMQWJqLVRNdFJVVmE1RTJGNTVfLVNjMU1nNFYxR0ZSOUtfckpKSnRNWU8ybHlRUWcyNDF4amRvM3N3WkJTQWxKV2NBWnpILW1Wc1ZfdjR4ZnhwSGZNUDJCekVILWlidlNlNDJUY3Zlay1zSGFJM0pnQnpaaHZUcU1nUzloaEEwZ3JGeFF3NDdfODdGNnhKR2pPd29GQXFkeGpxVHZSMlNhWW5NOGpFTkxTYVlHUktRRXJ4dmRZLXhDRWNiSnk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNelNlRWtVUEU2OHh4VjdOdTB2X0FXcEU1bGExMHVYaDRoN0t5NkVWLWQ4Z0djRmFFYWJ0X3hYMExfUDd1aEpxSWR1dmYyRWt4M0lqckp4NzZvei1NY0NIV2xuY0IybHhvTk04ZGhTcDA1OXZUNGRmczJ1dnA2M0FZSExQS2NQTXdMcldqQnR2SW40dzJMQWJqLVRNdFJVVmE1RTJGNTVfLVNjMU1nNFYxR0ZSOUtfckpKSnRNWU8ybHlRUWcyNDF4amRvM3N3WkJTQWxKV2NBWnpILW1Wc1ZfdjR4ZnhwSGZNUDJCekVILWlidlNlNDJUY3Zlay1zSGFJM0pnQnpaaHZUcU1nUzloaEEwZ3JGeFF3NDdfODdGNnhKR2pPd29GQXFkeGpxVHZSMlNhWW5NOGpFTkxTYVlHUktRRXJ4dmRZLXhDRWNiSnk?oc=5)
+
+---
 
 ### [肺癌標靶治療出現抗藥性怎麼辦？重新掌握腫瘤特性，接力治療延續希望- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdKZVRValhXMzI3OUhqdFJhaWNoZGFjZlU2WXppWVVBVk1CZXZwbGZ5RHZVN0tqZFNwVkp0RnNfUHJtUlpJbDZzOFpzc0psQV85T21wNDVxcGdBMnZmdXNrZ09TZXZNQ21tV0R1NjZkNEtwNUZvNFVUMTRONERGWkdObi14czhEcnJ6VEtOVWljQQ?oc=5)
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「尤因氏肉瘤 (Ewing sarcoma)」（L1）</span>
 
 來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE1zanRsaFlYdVZoMERnbWdhcXROYzhRLVl2X2ZWd1NmY3psUmdIMFktTkg0QW84WXRWNGF3ZVg1aUhXckFHZWJveFBNX3Bqa3FyVlFINlJsZ250N2NjTE1uUXhyN1FiTHM0TVNESQ?oc=5)
-
----
-
-### [【北海道日本火腿鬥士】山崎福也與因小兒癌症等住院的孩子們約定「200局數。只能努力了」…19年前從奇蹟中生還，訪問北大醫院｜洋聯.com｜職業棒球](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EeEx0bl9pSXdUZDBHZC16V3R2VXpjbmYzbW14U0V0c2k1bHk0bURiRU9McVRNVm9yT1RKX1BFTVJKWHMtbTQtd0otUUtRdmx3ejhORjZlYmNiaUxxeGU0RzhLRWo?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「尤因氏肉瘤 (Ewing sarcoma)」（L1）</span>
-
-來源: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EeEx0bl9pSXdUZDBHZC16V3R2VXpjbmYzbW14U0V0c2k1bHk0bURiRU9McVRNVm9yT1RKX1BFTVJKWHMtbTQtd0otUUtRdmx3ejhORjZlYmNiaUxxeGU0RzhLRWo?oc=5)
-
----
-
-### [個人化癌症疫苗迎突破！復發或死亡風險降42%，上市前還有兩道關卡](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NQlJHSjJ5a1ZKcUVUcFlXRjMtVl9DZ1YtcUV3RC0tSzlVc2pocm1vci0zSkxrNVZwbndSVXlyTHUybzY2WjlnZ2tvckRiQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「尤因氏肉瘤 (Ewing sarcoma)」（L1）</span>
-
-來源: [天下雜誌](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NQlJHSjJ5a1ZKcUVUcFlXRjMtVl9DZ1YtcUV3RC0tSzlVc2pocm1vci0zSkxrNVZwbndSVXlyTHUybzY2WjlnZ2tvckRiQQ?oc=5)
 
 ---
 

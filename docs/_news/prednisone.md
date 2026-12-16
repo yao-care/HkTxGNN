@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Prednisone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/prednisone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Prednisone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Prednisone 有什麼相關新聞？">
-<strong>Prednisone</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Prednisone</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/prednisone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
+
+### [白血病治療策略轉向 專家提個人化用藥與停藥評估 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNelNlRWtVUEU2OHh4VjdOdTB2X0FXcEU1bGExMHVYaDRoN0t5NkVWLWQ4Z0djRmFFYWJ0X3hYMExfUDd1aEpxSWR1dmYyRWt4M0lqckp4NzZvei1NY0NIV2xuY0IybHhvTk04ZGhTcDA1OXZUNGRmczJ1dnA2M0FZSExQS2NQTXdMcldqQnR2SW40dzJMQWJqLVRNdFJVVmE1RTJGNTVfLVNjMU1nNFYxR0ZSOUtfckpKSnRNWU8ybHlRUWcyNDF4amRvM3N3WkJTQWxKV2NBWnpILW1Wc1ZfdjR4ZnhwSGZNUDJCekVILWlidlNlNDJUY3Zlay1zSGFJM0pnQnpaaHZUcU1nUzloaEEwZ3JGeFF3NDdfODdGNnhKR2pPd29GQXFkeGpxVHZSMlNhWW5NOGpFTkxTYVlHUktRRXJ4dmRZLXhDRWNiSnk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNelNlRWtVUEU2OHh4VjdOdTB2X0FXcEU1bGExMHVYaDRoN0t5NkVWLWQ4Z0djRmFFYWJ0X3hYMExfUDd1aEpxSWR1dmYyRWt4M0lqckp4NzZvei1NY0NIV2xuY0IybHhvTk04ZGhTcDA1OXZUNGRmczJ1dnA2M0FZSExQS2NQTXdMcldqQnR2SW40dzJMQWJqLVRNdFJVVmE1RTJGNTVfLVNjMU1nNFYxR0ZSOUtfckpKSnRNWU8ybHlRUWcyNDF4amRvM3N3WkJTQWxKV2NBWnpILW1Wc1ZfdjR4ZnhwSGZNUDJCekVILWlidlNlNDJUY3Zlay1zSGFJM0pnQnpaaHZUcU1nUzloaEEwZ3JGeFF3NDdfODdGNnhKR2pPd29GQXFkeGpxVHZSMlNhWW5NOGpFTkxTYVlHUktRRXJ4dmRZLXhDRWNiSnk?oc=5)
+
+---
 
 ### [朱珠拆下髮片、露出斑禿畫面太震撼 針對角色回應了](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
 

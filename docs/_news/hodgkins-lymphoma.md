@@ -1,0 +1,67 @@
+---
+layout: default
+title: "霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞"
+parent: 健康新聞
+nav_exclude: true
+description: "霍奇金淋巴瘤 (hodgkins lymphoma) 的相關健康新聞報導。2 則新聞、8 個相關藥物。"
+permalink: /news/hodgkins-lymphoma/
+last_modified_at: 2026-12-16
+---
+
+# 霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="霍奇金淋巴瘤 (hodgkins lymphoma) 有什麼相關新聞？">
+<strong>霍奇金淋巴瘤 (hodgkins lymphoma)</strong> 目前有 <strong>2 則</strong>相關新聞報導，8 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「霍奇金淋巴瘤」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
+<ul>
+<li><a href="{{ '/drugs/bendamustine/' | relative_url }}">Bendamustine</a></li>
+<li><a href="{{ '/drugs/daunorubicin/' | relative_url }}">Daunorubicin</a></li>
+<li><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">Mercaptopurine</a></li>
+<li><a href="{{ '/drugs/methotrexate/' | relative_url }}">Methotrexate</a></li>
+<li><a href="{{ '/drugs/pegaspargase/' | relative_url }}">Pegaspargase</a></li>
+<li><a href="{{ '/drugs/venetoclax/' | relative_url }}">Venetoclax</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>原適應症提及此疾病的藥物</strong>
+<p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
+<ul>
+<li><a href="{{ '/drugs/methoxsalen/' | relative_url }}">Methoxsalen</a></li>
+</ul>
+</div>
+
+## 相關新聞（2 則）
+
+### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NTk9aQ0tpek1uemJuSXZpLU5uWGEzT1FlZnlsejdYN1ctc2g0U1QyN19BMDdXZERUeEdhM2ZJX3AzaGo2aUhfdmRDQQ?oc=5)
+
+2026-12-15
+
+來源: [樂聯網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NTk9aQ0tpek1uemJuSXZpLU5uWGEzT1FlZnlsejdYN1ctc2g0U1QyN19BMDdXZERUeEdhM2ZJX3AzaGo2aUhfdmRDQQ?oc=5)
+
+---
+
+### [Arvinas公佈zaloblideg治療非霍奇金淋巴瘤的第一期臨床數據 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE4zRHlWSGNyVGZHZ2pPV0t2bDVaQ3N5QmJ1TTMtLVRGSG84RVBLeDc5cThMQTJaTksybFVYZmhLVzdZZGZ3aFB1aU05N2xMWHZMOUxHLTFwNzVpVmVhRENldFdMUEV5LUF5RmM3aTFpcEY?oc=5)
+
+2026-12-14
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE4zRHlWSGNyVGZHZ2pPV0t2bDVaQ3N5QmJ1TTMtLVRGSG84RVBLeDc5cThMQTJaTksybFVYZmhLVzdZZGZ3aFB1aU05N2xMWHZMOUxHLTFwNzVpVmVhRENldFdMUEV5LUF5RmM3aTFpcEY?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>

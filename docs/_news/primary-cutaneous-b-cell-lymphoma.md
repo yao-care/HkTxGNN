@@ -3,9 +3,9 @@ layout: default
 title: "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。9 則新聞、10 個相關藥物。"
+description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。10 則新聞、10 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # 淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="淋巴癌 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>9 則</strong>相關新聞報導，10 個相關藥物。
+<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>10 則</strong>相關新聞報導，10 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [ABBV 艾伯維藥品- AbbVie 淋巴癌雙抗搶二線，羅氏去年在美國碰壁- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
+
+2026-12-15
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
+
+---
 
 ### [淋巴癌婦兩度呼吸衰竭 「健保免疫新藥」助消滅腫瘤活性](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
 

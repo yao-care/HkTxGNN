@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Norfloxacin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/norfloxacin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Norfloxacin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Norfloxacin 有什麼相關新聞？">
-<strong>Norfloxacin</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Norfloxacin</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/norfloxacin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [9歲童腹痛、高燒40度 竟是「會走路肺炎」作祟](https://news.google.com/rss/articles/CBMinAJBVV95cUxQN3lLSVNDRXlCMGhERi04X28wc3RWVFVwZ2FwLVY5dEhHZER1Z3ZPcmcxTHlhZU5qdHh3alFKTTA3bW5mNmVVY2gyeUZVRGxQZVYzeEU5QjBzMmNkeHdOUHlXVFkxMmJqY1FJRUs5UmstZGpiaEhfR3ltMTFpMnFJVDlGOGpBQUN2cHI2YkI5MFhaU2VPQTZ1azNjRVZHeE54QnMtQVNSRXpMbEtiN3pIV3FoTGhNbGNTRV9FaXZUY3NFWXJOaExWbTdQLWtISjFENEFramhUc3NDX3lDMl9GQUl4azVoNDN6aXRYX28yY1JLUkZjeU53VU5TdjJGcVFkY2otb2g2Sl9wVTRST1A0d2oxN3c5TkcyOTFJYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMinAJBVV95cUxQN3lLSVNDRXlCMGhERi04X28wc3RWVFVwZ2FwLVY5dEhHZER1Z3ZPcmcxTHlhZU5qdHh3alFKTTA3bW5mNmVVY2gyeUZVRGxQZVYzeEU5QjBzMmNkeHdOUHlXVFkxMmJqY1FJRUs5UmstZGpiaEhfR3ltMTFpMnFJVDlGOGpBQUN2cHI2YkI5MFhaU2VPQTZ1azNjRVZHeE54QnMtQVNSRXpMbEtiN3pIV3FoTGhNbGNTRV9FaXZUY3NFWXJOaExWbTdQLWtISjFENEFramhUc3NDX3lDMl9GQUl4azVoNDN6aXRYX28yY1JLUkZjeU53VU5TdjJGcVFkY2otb2g2Sl9wVTRST1A0d2oxN3c5TkcyOTFJYw?oc=5)
+
+---
 
 ### [白安杭州開唱陪伴20年愛貓離世！強忍悲傷獻唱 支氣管炎沙啞自嘲「好想當伍佰老師」 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOTkdfenVZajBrbEE4NnV3M2xoLTVpMHhXM2s0Mmt1OFdjRE1sN2VTMVlvZzkta0xrbGxiY0tsTW5Gd085OG9nZWRPVV9UcnJlaFQyRUUzVXJGRUFNbGlONG4xUXZaZzNXcFdPZWUybXhBVE9neVB1ckdDQU9qQlMxakdJS3R6Mm9jZXJWSnFIYUNRdjNmN1lhZFhsd0ZzbTdiMFlOWFNlaTNWSHEyWW14VkNaaGR5WFBKV1ZJbGJYTzVoeTJKOWtBSUpvelYyUUtBQkI4dm5yZ3c5c1c1YnNXeU95UGlYdkJYTUtLR3o3dERtamNONDlRQUJLeUZ4dE9QWnBEbGhVai10eDU0VWxBa0ZuUEVfeEJ3Rk9hbWtEbmZmZFN6dUYwMnpuUnA0VTVuemE1UmpoMTFUX25qbExITFFPN3hFd052c3E4NU5oOG5IaDlER2M5N0pnLVlvZnE3UTZYeFJhcC1Sa05JakxFY3BkTmFzOUVoVWxPWEpzT2o0Smh1?oc=5)
 

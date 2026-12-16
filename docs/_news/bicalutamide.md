@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Bicalutamide 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Bicalutamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Bicalutamide 有什麼相關新聞？">
-<strong>Bicalutamide</strong> 目前有 <strong>41 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Bicalutamide</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（41 則）
+## 相關新聞（44 則）
+
+### [美調降乳癌篩檢年齡至40歲 年輕女性受檢率微升但拉大種族差距 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxOaGxHdFBwN1dJNlJwcXNGUXBEb2dEMHBXS3JPVkpVZ3o4eXdGb0NSa3JDU0ozU2toMDBPbDJEVlZpT3NHM29RTHFfRmJXTHBfRzRJQWhhM190TUxjeENCRkp3Q2RhVlpSVE9mWHVMOUhrSVZacnV6UEtmTkxkMzdMaXAxWE51MU1mUlhfaUJFSkxOeFF2SXBhXzBILUctbDVPVUF6cjhjRDdWSUc1Y2drUjZXQXdBdW1hV0Ita2FvMWFaWW5BNzV2ZGEwOVV5NWgtbFJjMkJRN21aNFVXb2EzWGc0RXJSeVotUXk2SW5TRVJDbGVma2F2SVVaU0xkYklxX2RreHdxNU0xQ0RNVWpTTTB2Rkt3X25HNGg0SHViSEY4UlpYX3VaRUt1Z3lSWk5fdVMzUXhBcnZYU0RKUUNNbmZpTGtMVmVvOGZqM3E4VV8yUGVDOWI3el95d1B6MlNoTnJucHlEQzhzN2JBS00yN05lcG1Dd0tkYlR5THh4bWtKX1VsTnEtVm5kZjZ5bXM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxOaGxHdFBwN1dJNlJwcXNGUXBEb2dEMHBXS3JPVkpVZ3o4eXdGb0NSa3JDU0ozU2toMDBPbDJEVlZpT3NHM29RTHFfRmJXTHBfRzRJQWhhM190TUxjeENCRkp3Q2RhVlpSVE9mWHVMOUhrSVZacnV6UEtmTkxkMzdMaXAxWE51MU1mUlhfaUJFSkxOeFF2SXBhXzBILUctbDVPVUF6cjhjRDdWSUc1Y2drUjZXQXdBdW1hV0Ita2FvMWFaWW5BNzV2ZGEwOVV5NWgtbFJjMkJRN21aNFVXb2EzWGc0RXJSeVotUXk2SW5TRVJDbGVma2F2SVVaU0xkYklxX2RreHdxNU0xQ0RNVWpTTTB2Rkt3X25HNGg0SHViSEY4UlpYX3VaRUt1Z3lSWk5fdVMzUXhBcnZYU0RKUUNNbmZpTGtMVmVvOGZqM3E4VV8yUGVDOWI3el95d1B6MlNoTnJucHlEQzhzN2JBS00yN05lcG1Dd0tkYlR5THh4bWtKX1VsTnEtVm5kZjZ5bXM?oc=5)
+
+---
 
 ### [中年婦摸到硬塊…卻診乳癌！「1作法」維持5個月 2.7公分腫瘤消失了](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FS1czdzZMQVBtM0RfTzZDRWpNVVR5RnpFbWZDOXZ1YzdneGpxNlo2SHhUeXBFeXlyNGlKY1Fhb1dheXpDY3pSMFJJSlE?oc=5)
 
@@ -91,6 +101,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「漢生病」→ 預測適應症「痲瘋病 (leprosy)」（L5）</span>
 
 來源: [台灣好新聞](https://news.google.com/rss/articles/CBMijANBVV95cUxQbEotN0UtYUV6a2dONTFqWUlMa1FUZ2cyYThTY1RSLUNTUHdDa19PWTZpejhidU5sYlE3bFV5Ym54clRubjhxd2h6TTNVMmk1ZmpLSHBnMzQ2dTR1YjhuQzcyWlJ6bWZJSk9fV1BrUVREZGp3b093SHVvcGJNNzNjLVZ4YzR6R1JmVHRqNC1haFVtbElNaHRKcUxNUUZiNXRuZVRfWTFsN0RCX1RlYWw2YVZXeEpyRW51VXZ6UE8yZ2toZWxzQWR3eXV4eVctOUdndWdWMExZc1BGVDdTTmczMlRHV0NMYUJIdVBSSFNSWXVOaG5SMk9QN05RWEZIQXJNRUZicVE1cXVnblhUVk9GajNZRENkOXI2SlQwUDJzVlh1RmlFT1UzOXpnYU90cHlGaVdmRk9taU1aNEVrc0xDdVNJM3RuRUlndm5kOUJWMWkyaHIwVDJON3J5VVUtUlFGQS1oMnVJMFl6UW53eUNLVEs2eDFyZ1M1QnU2aFMwM0dOLTg5SnY1WU9RUU8?oc=5)
+
+---
+
+### [諾華九度藥物捐贈樂生醫院 守護漢生病病友用藥權益](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTE1MazVaYUZnZktXbnJodmZIVmNrNV9tSzRkWXNyMDBod3FlZ3JOUTkyblBqTDBRcHVFdnRwWThBdnIxSlViTVBoVHF5UE1veGc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">漢生病</span>
+
+<span class="news-basis">對應：「漢生病」→ 預測適應症「痲瘋病 (leprosy)」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTE1MazVaYUZnZktXbnJodmZIVmNrNV9tSzRkWXNyMDBod3FlZ3JOUTkyblBqTDBRcHVFdnRwWThBdnIxSlViTVBoVHF5UE1veGc?oc=5)
 
 ---
 
@@ -151,6 +171,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「三陰性乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiswJBVV95cUxNOVB4TFdCelBkWHpfUy1ZYWxEaTVyLVhDWkhYZWpGbklHbFpjcEZQWkt4RW5nVHJ4MUtMMkVWamtHaWN6WEpVU1NWRHB4VEk0VXA2c1pOSmF3Z1JJb2hkUE1hTl9sZFg4bDFfMTlzc2VSMlkyX3F1X0ZvTUYycXhVSnJrR0lEWEZqb2ZIQ3liQU9wbVE4eWpsOGVPY3E3V0ZsNi1acDc3Z2tTUFVqVTNYR05JZndOb0UtVW9iS2pjcndvandGT2lOd0ZvWkRLc0I0T04zWGNydVFJUDRNdHFTb3d4SFFUUVoxclY2WERWV1I2WUk0aF8yWkgzeU95QmxCUXhqdmo0bTVNRFhHTnFpWEdNY0N5cXRFT0RHdzBQRUdHR3YzNXlNVm9tWDE4MVNBSW8w?oc=5)
+
+---
+
+### [諾華九度藥物捐贈樂生醫院 以永續行動共創沒有漢生病的世界](https://news.google.com/rss/articles/CBMiOkFVX3lxTE11NGxnaHZTTzlmMXdEd1o4RXZ5dG1iYTVMWk5CVFgteTVHNlVGTGxmVHZ4MzhTMVRKb0E?oc=5)
+
+2026-12-09 <span class="news-indication-tag">漢生病</span>
+
+<span class="news-basis">對應：「漢生病」→ 預測適應症「痲瘋病 (leprosy)」（L5）</span>
+
+來源: [ENN台灣電報](https://news.google.com/rss/articles/CBMiOkFVX3lxTE11NGxnaHZTTzlmMXdEd1o4RXZ5dG1iYTVMWk5CVFgteTVHNlVGTGxmVHZ4MzhTMVRKb0E?oc=5)
 
 ---
 

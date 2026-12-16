@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ticarcillin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/ticarcillin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Ticarcillin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Ticarcillin 有什麼相關新聞？">
-<strong>Ticarcillin</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ticarcillin</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/ticarcillin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [9歲童腹痛、高燒40度 竟是「會走路肺炎」作祟](https://news.google.com/rss/articles/CBMinAJBVV95cUxQN3lLSVNDRXlCMGhERi04X28wc3RWVFVwZ2FwLVY5dEhHZER1Z3ZPcmcxTHlhZU5qdHh3alFKTTA3bW5mNmVVY2gyeUZVRGxQZVYzeEU5QjBzMmNkeHdOUHlXVFkxMmJqY1FJRUs5UmstZGpiaEhfR3ltMTFpMnFJVDlGOGpBQUN2cHI2YkI5MFhaU2VPQTZ1azNjRVZHeE54QnMtQVNSRXpMbEtiN3pIV3FoTGhNbGNTRV9FaXZUY3NFWXJOaExWbTdQLWtISjFENEFramhUc3NDX3lDMl9GQUl4azVoNDN6aXRYX28yY1JLUkZjeU53VU5TdjJGcVFkY2otb2g2Sl9wVTRST1A0d2oxN3c5TkcyOTFJYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMinAJBVV95cUxQN3lLSVNDRXlCMGhERi04X28wc3RWVFVwZ2FwLVY5dEhHZER1Z3ZPcmcxTHlhZU5qdHh3alFKTTA3bW5mNmVVY2gyeUZVRGxQZVYzeEU5QjBzMmNkeHdOUHlXVFkxMmJqY1FJRUs5UmstZGpiaEhfR3ltMTFpMnFJVDlGOGpBQUN2cHI2YkI5MFhaU2VPQTZ1azNjRVZHeE54QnMtQVNSRXpMbEtiN3pIV3FoTGhNbGNTRV9FaXZUY3NFWXJOaExWbTdQLWtISjFENEFramhUc3NDX3lDMl9GQUl4azVoNDN6aXRYX28yY1JLUkZjeU53VU5TdjJGcVFkY2otb2g2Sl9wVTRST1A0d2oxN3c5TkcyOTFJYw?oc=5)
+
+---
 
 ### [女性最容易中！這習慣沒改 泌尿道感染恐一再復發 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTdHdMNlpsTlVKWDlHV2V6aDFXNmlhemc1NGxQVHkwQnVJOWVZRDlqT2N0d2FYVndUS1BOUG01bWNJMUU4b1BwRWs2VXVuY2x3Nno4?oc=5)
 

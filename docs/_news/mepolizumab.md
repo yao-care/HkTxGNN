@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Mepolizumab 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/mepolizumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # Mepolizumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Mepolizumab 有什麼相關新聞？">
-<strong>Mepolizumab</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Mepolizumab</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/mepolizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [9歲童腹痛、高燒40度 竟是「會走路肺炎」作祟](https://news.google.com/rss/articles/CBMinAJBVV95cUxQN3lLSVNDRXlCMGhERi04X28wc3RWVFVwZ2FwLVY5dEhHZER1Z3ZPcmcxTHlhZU5qdHh3alFKTTA3bW5mNmVVY2gyeUZVRGxQZVYzeEU5QjBzMmNkeHdOUHlXVFkxMmJqY1FJRUs5UmstZGpiaEhfR3ltMTFpMnFJVDlGOGpBQUN2cHI2YkI5MFhaU2VPQTZ1azNjRVZHeE54QnMtQVNSRXpMbEtiN3pIV3FoTGhNbGNTRV9FaXZUY3NFWXJOaExWbTdQLWtISjFENEFramhUc3NDX3lDMl9GQUl4azVoNDN6aXRYX28yY1JLUkZjeU53VU5TdjJGcVFkY2otb2g2Sl9wVTRST1A0d2oxN3c5TkcyOTFJYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMinAJBVV95cUxQN3lLSVNDRXlCMGhERi04X28wc3RWVFVwZ2FwLVY5dEhHZER1Z3ZPcmcxTHlhZU5qdHh3alFKTTA3bW5mNmVVY2gyeUZVRGxQZVYzeEU5QjBzMmNkeHdOUHlXVFkxMmJqY1FJRUs5UmstZGpiaEhfR3ltMTFpMnFJVDlGOGpBQUN2cHI2YkI5MFhaU2VPQTZ1azNjRVZHeE54QnMtQVNSRXpMbEtiN3pIV3FoTGhNbGNTRV9FaXZUY3NFWXJOaExWbTdQLWtISjFENEFramhUc3NDX3lDMl9GQUl4azVoNDN6aXRYX28yY1JLUkZjeU53VU5TdjJGcVFkY2otb2g2Sl9wVTRST1A0d2oxN3c5TkcyOTFJYw?oc=5)
+
+---
 
 ### [鼻竇炎、中耳炎多是「肺炎鏈球菌」惹禍 醫示警染「侵襲性血清型」恐奪命](https://news.google.com/rss/articles/CBMi4ANBVV95cUxQN3lMOXJaVGRza2lfWTdsZWxndkt5dUZGaFNiemt0eWJFQ1lTTmZwbmNyVzBGR3ZiYXV3cW9zNHZHM3pmTFhQNGVXYlZ1QkptUWlraE5vMzhxeUEtNzdMX3hzcElhUVZwYVEza1NtRWM1dzZsbWU5cjRRTDd5TGFtVXJNV09DbVc4d3J5NnlJemFWT2lYajdTalVOZHh4SFJJbXh6bTRwRTJKRU1lbmFobkE5S2wzWF9ZRXR5RnVpS3F5VVl3SURmczR5SEVNZlJqckpZUV9aUDhWcVQ4V3ZMeDRDR1V6UGh0Y1RqQ0FkdnMyT0JDaXFSekFoQ2M2UmtpSXZlS1pmVERBZjF3eG5KVTdqUG9qZ2JVT1JWRi1YRXdlZk4yOHNNRGFjQ2x4WVJVcVc4Ty1PcDB0UUFHbjZwMmh0bWV0OC01LWVMaDhnbl9jMFhLLXQzcXI3dkpwMXJ2Qy12YktPOVBOellvNXdGd1pXR2hkdUNvdHpwMFhWbjRycmJuWFIwRmhaSWxqNEgxMHoyLUVmVHVYQjNLZExpVnRUYm9DOFhDNjk3a1JqOFJ4RDBsakkzUC1HZzdyOC1IX0ZMZ1RlcXZ0RTdzVi1KNmtlQjluRnhGaGQ1bVJYY0w?oc=5)
 

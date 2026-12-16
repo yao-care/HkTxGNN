@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ranibizumab 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Ranibizumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Ranibizumab 有什麼相關新聞？">
-<strong>Ranibizumab</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ranibizumab</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/ranibizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
+
+### [食量變大「體重反而下降」？醫揭1疾病警訊別只想到糖尿病- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1dzYmRzZDJGRTVCdGtQcm9fb1AwUFpOeXZGaHE1bXQ1NEJNRi0xTkFBVzdDWE5mWWRWMHM5aWgzWE0zQ3owVjB3MTRaQ1FnMW50VDU1QUtrZzhPNUZYYnZUSEdzMXppaE5uMzRQa0JNeTllWFhPVC1uTmE3SEktal9hNV9BaDBmT0pYTGhGUEJCUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1dzYmRzZDJGRTVCdGtQcm9fb1AwUFpOeXZGaHE1bXQ1NEJNRi0xTkFBVzdDWE5mWWRWMHM5aWgzWE0zQ3owVjB3MTRaQ1FnMW50VDU1QUtrZzhPNUZYYnZUSEdzMXppaE5uMzRQa0JNeTllWFhPVC1uTmE3SEktal9hNV9BaDBmT0pYTGhGUEJCUQ?oc=5)
+
+---
 
 ### [糖尿病視網膜病變](https://news.google.com/rss/articles/CBMipwFBVV95cUxObXkxSnhoUEd4ZzRxYlRIeDVIWllkYVd3MU9HX1hvRzI0R0M2cmFPTFBPMzFzZFAyLXhtN1NWSFR5RW0yVmVOOVhpWWktMU1SY1JybXZwM3dJQklHWk9FQWV0WWVuaTk5NXMyT0dmN3A1WFlKSEJoN0pjdFg1RVY4SkotdkdoMmlIM3p1RGl6cWlsdjcwWjk4TUVKZzJGWHdNakZYaVBnNA?oc=5)
 

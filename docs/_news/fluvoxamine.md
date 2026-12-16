@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Fluvoxamine 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Fluvoxamine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Fluvoxamine 有什麼相關新聞？">
-<strong>Fluvoxamine</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Fluvoxamine</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（7 則）
+
+### [剛出道就全員死會！主唱只有國中畢業 罹焦慮症上台前發作](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fckdIVk9BZmZveWFWbWN5czlnaUotMnFkNndZeFAtTEl0UWVhRG1fNDRReEhqb2dScXFtLTdLcUowSFdfRURGUXlaUlhaemgyTlFaR3RGaUdOaTctQTFiaTdR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fckdIVk9BZmZveWFWbWN5czlnaUotMnFkNndZeFAtTEl0UWVhRG1fNDRReEhqb2dScXFtLTdLcUowSFdfRURGUXlaUlhaemgyTlFaR3RGaUdOaTctQTFiaTdR?oc=5)
+
+---
+
+### [帕崎拉主唱學歷僅國中 因焦慮症輟學靠玩團療癒](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWhwT1J2MmNLVlN0TlZTQnZZX3NldkJLT0pmNTNneFVkTDl5bFdEaDhXMWVvMkFpZmdlTFhwaG5qN2xzMGZuNzVaQzJ4b0o5ZDRydWx2dk8xbk5IU2dHVnlwaTN6VDNuQndDbDhiclhqTUt0UlJXWVA3TUFkRkkzekFjaVotVy04d1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWhwT1J2MmNLVlN0TlZTQnZZX3NldkJLT0pmNTNneFVkTDl5bFdEaDhXMWVvMkFpZmdlTFhwaG5qN2xzMGZuNzVaQzJ4b0o5ZDRydWx2dk8xbk5IU2dHVnlwaTN6VDNuQndDbDhiclhqTUt0UlJXWVA3TUFkRkkzekFjaVotVy04d1E?oc=5)
+
+---
+
+### [帕崎拉成軍6年加盟華納出道 主唱Jimmy揭焦慮症靠唱歌共存](https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkdCTHc0V3V4UTV4cEpLR2VYcFQyZTVOLUM4RE9XeHZ5dWg2TlJGOWUzaWxIWUU4dC1vdXMzMVlKZTFfbS1LakVJbnF4d1hKaGcyM3VMR0tqWVI3dXlVWjNwWEJzVG5peFV2ZzE3LW81UkUwN0JRQ1BKYmN2MHZKUXpkQ0FZUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
+
+來源: [緯來新聞網](https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkdCTHc0V3V4UTV4cEpLR2VYcFQyZTVOLUM4RE9XeHZ5dWg2TlJGOWUzaWxIWUU4dC1vdXMzMVlKZTFfbS1LakVJbnF4d1hKaGcyM3VMR0tqWVI3dXlVWjNwWEJzVG5peFV2ZzE3LW81UkUwN0JRQ1BKYmN2MHZKUXpkQ0FZUQ?oc=5)
+
+---
+
+### [焦慮症｜曾患抑鬱常無故流淚陳奕迅再爆患上焦慮症公開病況：一直不敢停藥【附4種性格易患焦慮症】](https://news.google.com/rss/articles/CBMihwVBVV95cUxQaVl0R0t0THV6alVweDByaVV1c1BMNnBubGgxRmNGNHZUX016dE5qRmdXa3YxS1BPWU9GQnpxc2xtLW5PM1VVc1UxejBrVGIwbFRsa1UxM0djOXJidlp5VHhHYlpqeGszRkJmZzhPcG1TWUh1UkpickI0Yk9QUldiaElPak15MVhKdzkxTlp1VDliVlFCSm12NzZYNE5xRDRfckpjUU5SdUhPa3RibjU3Yk9RTDBxRjhxT1h2ejdGUW1YVS1CcTczZ0hHVXRCaFd1aENBUmZyNW4tSHYyVGE3V2ZfZ2xXQ3IzV2h0Vl9uWTRoVXVKa1FpdDdHX21SUkx3U3dOeFpVa3hBbk4wdUlnRTRDeUJyY21QQUV6Tll2MEdYdnlFaHZuZG1HV2Z2WG1mQTN3Mm1laEJ6alU1bjVxOUhzUFpXYm1MWC01Q0d5ekRjUUc5R2NqWXlDQzNJazJlQjhWWEtSRzM1T0hJRUZ0WGFBQ2gyWDhHX2ItbTY3NnFnei1NUlZUeno1MzJkYk9mU05GZk5PUFQ3V1F6T1BrOVhCYXlweS1SM1JKbzRLWE9wbktpakpDVzBuUmRqcVhRSTJ0WXcxNGxHbjdnekN2NWpyUTBhTGR1bmxqRzRJZlA0dlpIbWNFRmZLdkpnLVZiTkg1VXNpNmZYMGhPRVpabW8ybldpMjljeVhEYzlnNzAxZGJQTTRiLUFhRVc0YjRTaVBMU1l5OVM0cTJxU0YwX3RZNzFqSUZsU09KcmQ0M0I4bWpKVTFzTTcwT1otNEEwMlJKeXkxVDk5eFQwQnIyMVJXcGE4UVppNEFreVdaS1dPQ3dFRVV0SDNSQndSeG5fOXc0OGozVQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMihwVBVV95cUxQaVl0R0t0THV6alVweDByaVV1c1BMNnBubGgxRmNGNHZUX016dE5qRmdXa3YxS1BPWU9GQnpxc2xtLW5PM1VVc1UxejBrVGIwbFRsa1UxM0djOXJidlp5VHhHYlpqeGszRkJmZzhPcG1TWUh1UkpickI0Yk9QUldiaElPak15MVhKdzkxTlp1VDliVlFCSm12NzZYNE5xRDRfckpjUU5SdUhPa3RibjU3Yk9RTDBxRjhxT1h2ejdGUW1YVS1CcTczZ0hHVXRCaFd1aENBUmZyNW4tSHYyVGE3V2ZfZ2xXQ3IzV2h0Vl9uWTRoVXVKa1FpdDdHX21SUkx3U3dOeFpVa3hBbk4wdUlnRTRDeUJyY21QQUV6Tll2MEdYdnlFaHZuZG1HV2Z2WG1mQTN3Mm1laEJ6alU1bjVxOUhzUFpXYm1MWC01Q0d5ekRjUUc5R2NqWXlDQzNJazJlQjhWWEtSRzM1T0hJRUZ0WGFBQ2gyWDhHX2ItbTY3NnFnei1NUlZUeno1MzJkYk9mU05GZk5PUFQ3V1F6T1BrOVhCYXlweS1SM1JKbzRLWE9wbktpakpDVzBuUmRqcVhRSTJ0WXcxNGxHbjdnekN2NWpyUTBhTGR1bmxqRzRJZlA0dlpIbWNFRmZLdkpnLVZiTkg1VXNpNmZYMGhPRVpabW8ybldpMjljeVhEYzlnNzAxZGJQTTRiLUFhRVc0YjRTaVBMU1l5OVM0cTJxU0YwX3RZNzFqSUZsU09KcmQ0M0I4bWpKVTFzTTcwT1otNEEwMlJKeXkxVDk5eFQwQnIyMVJXcGE4UVppNEFreVdaS1dPQ3dFRVV0SDNSQndSeG5fOXc0OGozVQ?oc=5)
+
+---
+
+### [Mina確診罹患焦慮症！回歸TWICE時間JYP說話了](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nMnFDRUdNTk5yUUZ1NXc4VEdQZTBoV1BKUHZ2SGgxalFWUXYtRTUwNmlld1hrVEVEalFadDREMTJNRTh6R3Z30gFLQVVfeXFMUDN2ZXQtTWd1RXI2S3kwUzZlMDlMRkNWTTdNcU8xWFBMTG4yQ1RadVFPb2dyR2VBQzY4S21QdHZaUHpzMkNjOVdfWlJR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nMnFDRUdNTk5yUUZ1NXc4VEdQZTBoV1BKUHZ2SGgxalFWUXYtRTUwNmlld1hrVEVEalFadDREMTJNRTh6R3Z30gFLQVVfeXFMUDN2ZXQtTWd1RXI2S3kwUzZlMDlMRkNWTTdNcU8xWFBMTG4yQ1RadVFPb2dyR2VBQzY4S21QdHZaUHpzMkNjOVdfWlJR?oc=5)
+
+---
 
 ### [特朗普批美聯儲加息：他們患上了通脹焦慮症](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5paFZYb0V5TGg0M3d0NzJPV2dURXlVdExrVmFHZ0R4WDliZjBnTWxwZVkxTlQ5Mkhnd0k2bzc0bTRKclR5b1d4RGx0NXN4NndWbDlHMTNlYklHMGhhRU1xVXBsem55QVU?oc=5)
 

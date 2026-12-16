@@ -3,9 +3,9 @@ layout: default
 title: "糖尿病 (diabetes mellitus) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。14 則新聞、14 個相關藥物。"
+description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。15 則新聞、14 個相關藥物。"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # 糖尿病 (diabetes mellitus) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="糖尿病 (diabetes mellitus) 有什麼相關新聞？">
-<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>14 則</strong>相關新聞報導，14 個相關藥物。
+<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>15 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
+
+### [食量變大「體重反而下降」？醫揭1疾病警訊別只想到糖尿病- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1dzYmRzZDJGRTVCdGtQcm9fb1AwUFpOeXZGaHE1bXQ1NEJNRi0xTkFBVzdDWE5mWWRWMHM5aWgzWE0zQ3owVjB3MTRaQ1FnMW50VDU1QUtrZzhPNUZYYnZUSEdzMXppaE5uMzRQa0JNeTllWFhPVC1uTmE3SEktal9hNV9BaDBmT0pYTGhGUEJCUQ?oc=5)
+
+2026-12-15
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1dzYmRzZDJGRTVCdGtQcm9fb1AwUFpOeXZGaHE1bXQ1NEJNRi0xTkFBVzdDWE5mWWRWMHM5aWgzWE0zQ3owVjB3MTRaQ1FnMW50VDU1QUtrZzhPNUZYYnZUSEdzMXppaE5uMzRQa0JNeTllWFhPVC1uTmE3SEktal9hNV9BaDBmT0pYTGhGUEJCUQ?oc=5)
+
+---
 
 ### [抽菸恐加速失明 研究指第1型糖尿病患視網膜病變風險激增48% - LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxPb09kVFN5MmN4OVEyeFNjOFFDbTRwVnYyQVhRWVRsZTZuY2I5RXdDTk1rQXk5NlJfS0JDNHJsZXJHa0tpdUJ2U3k1VFdTT0R5QVJEcndNSktwaGFZSHlLU2QyUkJ3Wk1GY1NkSVIwMGwtUDlqdzduNFlnbWRXRTNvZFlBVnBOdjVnOUZRTUQxdHp4WTNXZEFPOGNsSGxiQTBSLThMOTBreF9iektwblVXRVluZHE5eDZvUW44NUdEaFJmaEFTS2o4Zi1wSnRMODFRNnh6ZEtmRjh5Ni1rdHQ2eVU5RWliQjg3bThEbzNPSUlxR3JodVhHMEtjM3JSWlQ1QXVuNnpJQkJyWFJFSS1LSThQdlZyeTJkbHROM3dZV3ZLYV9rOTlWN2FUMHJ3SFk5Ympsc0ZQakl3YWJTZDdwU1pKc3dqWm91SDBGSlZFczZKclJRRWFFVENZOEg1clhvY0w2ZXdwTVJFQ2EybjZEaFVfZEtMaDNa?oc=5)
 
