@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "中風 (stroke) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 中風 (stroke) 相關新聞
@@ -34,11 +34,27 @@ last_modified_at: 2026-12-16
 
 ## 相關新聞（50 則）
 
+### [防中風新藥三期未達標 出血風險未增加](https://news.google.com/rss/articles/CBMiVEFVX3lxTE50TGx2RWVhZjBHbXFaNC1QNjliemRkc3ZQSG03M21HRDBZelFoTGhsSmNPWVJudlZOSkgyR0RZTk1UVEF5RG1EZWtEcHVIWWJIOE1ITw?oc=5)
+
+2026-12-15
+
+來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE50TGx2RWVhZjBHbXFaNC1QNjliemRkc3ZQSG03M21HRDBZelFoTGhsSmNPWVJudlZOSkgyR0RZTk1UVEF5RG1EZWtEcHVIWWJIOE1ITw?oc=5)
+
+---
+
 ### [防中風新藥三期未達標 出血風險未增加](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BWlUyMFRUNVJjV1RLVlMyVnhFX1VaT1hLTUphbDhrTTVaOWo5WUM3WWV6eEJ6NTdxOUFBSnhaNVJMMmtUZzM5LVc4NW9WTUJKNEE?oc=5)
 
 2026-12-15
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BWlUyMFRUNVJjV1RLVlMyVnhFX1VaT1hLTUphbDhrTTVaOWo5WUM3WWV6eEJ6NTdxOUFBSnhaNVJMMmtUZzM5LVc4NW9WTUJKNEE?oc=5)
+
+---
+
+### [中風危機｜溫差大增風險！醫學會揭10大誘因：天氣急變、熬夜、少喝水也中招| 健康解「迷」 - 醫學通識- 健康好人生 - etnet 經濟通](https://news.google.com/rss/articles/CBMi9ANBVV95cUxNbENCS0ZpNmJ3YlJvbkFBTUVvakhsWmxMbjhZaF9ueFRJdXRDUHVQcWlpZlZxOXFaSURZbzdzcHFrdEpCVXFHemQ2VWo1OFRoalNNX21DdXdIWVRIRG5Mb2FiVVZtTzZGS3V5WmgyYW83MzR6REF5OXZOS1d3VVdVSjNCT0dJTGw0X1pYM3JIV25JLWtJQ2dOd1dEUllVU3M3dkNLbWwyU2JLVjhqVlRraWNVLWFZbmtmUHZnRnhSWGN1ZFctb08zdmJ5eUk1aTYwTmtlcXF3Q3h2NVFRSDJGMEtDUUZGb0IzX2JtV3YzQkhlejh6Tmk5TklTb3RDcGZ6MmxVS2VwcHNySm9TM2ZqeTlfNzdGM0xUQndIUGYtMjY2Q3FycEFndnZZNHBpSkFsNjQwQ3Q5ZGFwQ2lZZHlSV2YxZnBPSmpzMTd0RjV5ek8wRGhXMjJ1RDh6T3IxMUcxM0xNeDFNcFM2SDRKTUljQW42al9YOXRFNnl5VjBWaDZNaVJlR0g5OVVpUHlSMWRlRnNYbnlXdmNiWkN3WFpha1VqWmhSVnc4YVZPVndadmN1SGcwTG9DekFzRzNGZWZjTld6UExmUGctSGhkbzBSd3BORXFBeHRJWXBvb2FDU1BaWllBd0NNMDB1Y0pBMk45cHNvbw?oc=5)
+
+2026-12-14
+
+來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMi9ANBVV95cUxNbENCS0ZpNmJ3YlJvbkFBTUVvakhsWmxMbjhZaF9ueFRJdXRDUHVQcWlpZlZxOXFaSURZbzdzcHFrdEpCVXFHemQ2VWo1OFRoalNNX21DdXdIWVRIRG5Mb2FiVVZtTzZGS3V5WmgyYW83MzR6REF5OXZOS1d3VVdVSjNCT0dJTGw0X1pYM3JIV25JLWtJQ2dOd1dEUllVU3M3dkNLbWwyU2JLVjhqVlRraWNVLWFZbmtmUHZnRnhSWGN1ZFctb08zdmJ5eUk1aTYwTmtlcXF3Q3h2NVFRSDJGMEtDUUZGb0IzX2JtV3YzQkhlejh6Tmk5TklTb3RDcGZ6MmxVS2VwcHNySm9TM2ZqeTlfNzdGM0xUQndIUGYtMjY2Q3FycEFndnZZNHBpSkFsNjQwQ3Q5ZGFwQ2lZZHlSV2YxZnBPSmpzMTd0RjV5ek8wRGhXMjJ1RDh6T3IxMUcxM0xNeDFNcFM2SDRKTUljQW42al9YOXRFNnl5VjBWaDZNaVJlR0g5OVVpUHlSMWRlRnNYbnlXdmNiWkN3WFpha1VqWmhSVnc4YVZPVndadmN1SGcwTG9DekFzRzNGZWZjTld6UExmUGctSGhkbzBSd3BORXFBeHRJWXBvb2FDU1BaWllBd0NNMDB1Y0pBMk45cHNvbw?oc=5)
 
 ---
 
@@ -159,6 +175,14 @@ last_modified_at: 2026-12-16
 2026-12-11
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGpNQmxRZ2xJWXJsNlRZVEhHcWtfbHp3VExyQW5uVlJXX0VnSlQzaXU5ZzVELUlLM0hUazZlUGN5LWJoQWJSQWM4cjhCbmVkWjdmT05nOXB5dVJVUHctUFplVXV1TzlkN25mUXR0OFFxdmxscUJOWkJsMlVrVjZyQ0pOdnpLTzJqVjdEOUw3c3lDZw?oc=5)
+
+---
+
+### [方力申中風父親即將出院 透露其健康情況難離港出行](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHNRMmMtQzhSS256cFFKck1GeGZXSTZJUXh6cDBQS2JtNEhjWEtPNmlncGtRQ3N6YzU5SWRCeWlNU1hDYy1DZ1F5UDZReGhyY0tNOG51SkhBSU5ydk9Yd0lNX2ZmNzlDSzdFWl94cWZNY0xWTDB2ZUdEWTdmUWdtWkVodndOVEI4cEZVYTl2OUEzV00tYUVF?oc=5)
+
+2026-12-10
+
+來源: [on.cc東網](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHNRMmMtQzhSS256cFFKck1GeGZXSTZJUXh6cDBQS2JtNEhjWEtPNmlncGtRQ3N6YzU5SWRCeWlNU1hDYy1DZ1F5UDZReGhyY0tNOG51SkhBSU5ydk9Yd0lNX2ZmNzlDSzdFWl94cWZNY0xWTDB2ZUdEWTdmUWdtWkVodndOVEI4cEZVYTl2OUEzV00tYUVF?oc=5)
 
 ---
 
@@ -407,30 +431,6 @@ last_modified_at: 2026-12-16
 2026-12-05
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQkNKMXc1UHJObnJxTUI5YnhCejBoQXZiRTFIZWF2WFdib2lXaEJoTUFCdVN5VnNOMWhDakhkOHphTEVZUFJrYVdMdTR5Q1RZbkdiNjQ2cTRBUzM4MVNFaXJEcWk?oc=5)
-
----
-
-### [健保明年加碼急重症給付　夜間、假日腦中風評估費翻倍](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aZWd6R3l1U2dic0JaX3Vqc2NPY0NrZVdqRTZrM3Z1cEl4Wk55RUVHQ0oxdzZfakRET1k5OThwUWp5LTY5T19CaUtWaTlQYVBa0gFPQVVfeXFMTWxjRFlZX3Y1NDhhYmRuZGJvaEltbjV3TEc4d1dsS292Sk43Ti1XclBYZHl5bzlUOTRkZERPNE5ZT2xrWjJ4UDh0UW5HaV9STQ?oc=5)
-
-2026-12-05
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aZWd6R3l1U2dic0JaX3Vqc2NPY0NrZVdqRTZrM3Z1cEl4Wk55RUVHQ0oxdzZfakRET1k5OThwUWp5LTY5T19CaUtWaTlQYVBa0gFPQVVfeXFMTWxjRFlZX3Y1NDhhYmRuZGJvaEltbjV3TEc4d1dsS292Sk43Ti1XclBYZHl5bzlUOTRkZERPNE5ZT2xrWjJ4UDh0UW5HaV9STQ?oc=5)
-
----
-
-### [帶狀疱疹疫苗或防中風？國際最新醫療進展一次看 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSW5ON1l0SUhPejlyTG95aDFGX0NpZklrUjVFNmZCdlpiejUwV19od3lQa1V5c2Nsc0x1U3lOcENTYkw3RHUzMFlHX0V2bkczNGhJNFhNc01wYkFVbjBFNUNuVWc3T2l6Y2dUWlpCS3lUanp0UVNSaXR2bmpxVUJGaW9LcGtpNjg?oc=5)
-
-2026-12-05
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSW5ON1l0SUhPejlyTG95aDFGX0NpZklrUjVFNmZCdlpiejUwV19od3lQa1V5c2Nsc0x1U3lOcENTYkw3RHUzMFlHX0V2bkczNGhJNFhNc01wYkFVbjBFNUNuVWc3T2l6Y2dUWlpCS3lUanp0UVNSaXR2bmpxVUJGaW9LcGtpNjg?oc=5)
-
----
-
-### [民眾恐買不到！防中風藥普栓達「藥價砍7成」湧缺貨潮 健保署回應了](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiLWw4WVYwaWl2LXJxRXVFLWEzUGF2Z2psT2VZNGk5QXFsYWVES3ZuRDkzQk5PZERYUWU1LUhBbUtqR1MybWwyWUIzYnM?oc=5)
-
-2026-12-05
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiLWw4WVYwaWl2LXJxRXVFLWEzUGF2Z2psT2VZNGk5QXFsYWVES3ZuRDkzQk5PZERYUWU1LUhBbUtqR1MybWwyWUIzYnM?oc=5)
 
 ---
 

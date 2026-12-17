@@ -3,9 +3,9 @@ layout: default
 title: "肌炎 (myositis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肌炎 (myositis) 的相關健康新聞報導。1 則新聞、1 個相關藥物。"
+description: "肌炎 (myositis) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
 permalink: /news/myositis/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-17
 ---
 
 # 肌炎 (myositis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="肌炎 (myositis) 有什麼相關新聞？">
-<strong>肌炎 (myositis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，1 個相關藥物。
+<strong>肌炎 (myositis)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（4 則）
+
+### [Cabaletta Bio 肌炎試驗患者接受 CAR-T 輸注後死亡，全面暫停 RESET 所有試驗給藥 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBYSU5ZMFZ0bjZQZHVfNEkxSU1FcEIyY3pLNzI5cmczbEVEalk4cXVzU3NqTW9KcmgtcWVUVS1XSklmTlNySElsQzl0LTBRSDk0ejZ2SkY1X3ZBUVhMZ0pra2d0NlJVTWlOQnBIbUZheC1DY280VEc0Mm5n?oc=5)
+
+2026-12-14
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBYSU5ZMFZ0bjZQZHVfNEkxSU1FcEIyY3pLNzI5cmczbEVEalk4cXVzU3NqTW9KcmgtcWVUVS1XSklmTlNySElsQzl0LTBRSDk0ejZ2SkY1X3ZBUVhMZ0pra2d0NlJVTWlOQnBIbUZheC1DY280VEc0Mm5n?oc=5)
+
+---
+
+### [姊罹肌炎弟辭職照料生活陷困境 新北隱慈善會捐13萬助就醫](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QbGplSmtZRlZLcjB4TUl5cVJGdVhfeTYyQkJPam01VExVVGdBdHFrT3ZmX1B5bktVU3gzMnNBSFhkRV9SSkpPUXhYTTVnbGtuMUZnZERibWNCUUNSMDZjWDlPakbSAWpBVV95cUxNVXZBZ0ZNaUVJRHR4ZUpMR09lSjZKMk5wYzJYcjdDYk9yNWJyd0Qwb1pIakFqMGlsTWVCZVJaUmplYnFkMWJ1ckdCNnFQZ0psQkhwb0RuWkdXT2ZiQ2Q2WVBxTG5mdjFsdVRR?oc=5)
+
+2026-12-12
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QbGplSmtZRlZLcjB4TUl5cVJGdVhfeTYyQkJPam01VExVVGdBdHFrT3ZmX1B5bktVU3gzMnNBSFhkRV9SSkpPUXhYTTVnbGtuMUZnZERibWNCUUNSMDZjWDlPakbSAWpBVV95cUxNVXZBZ0ZNaUVJRHR4ZUpMR09lSjZKMk5wYzJYcjdDYk9yNWJyd0Qwb1pIakFqMGlsTWVCZVJaUmplYnFkMWJ1ckdCNnFQZ0psQkhwb0RuWkdXT2ZiQ2Q2WVBxTG5mdjFsdVRR?oc=5)
+
+---
+
+### [爬兩層樓就腳軟、眼皮冒紫紅疹！醫揭「皮肌炎」警訊：拖延恐傷心肺](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMeWNMQm54ZDlKQ0pITUtrN3pRZ2U4WmRNNm1UbVd5OFhUaEcwRTZ2c01aMWM0WVlYa0k5RnFaX01yRVhHLW1XQmt3Mi1NMDRwRVJ5eGdodHBjM0RyNllrOQ?oc=5)
+
+2026-12-10
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMeWNMQm54ZDlKQ0pITUtrN3pRZ2U4WmRNNm1UbVd5OFhUaEcwRTZ2c01aMWM0WVlYa0k5RnFaX01yRVhHLW1XQmt3Mi1NMDRwRVJ5eGdodHBjM0RyNllrOQ?oc=5)
+
+---
 
 ### [以為太累竟是皮肌炎！46歲女手冒紫紅疹 醫示警恐傷心肺](https://news.google.com/rss/articles/CBMiUEFVX3lxTE42N0t2a0hjMFU2N3VQMGFVam53YzVBVURLV3hnYWxkZ2thdGpIVlVwWlAyLUVTWjdqQVBkMldJQ3dXbjg3V0VSU01RRkZrQ3Et?oc=5)
 

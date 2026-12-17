@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Flecainide 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/flecainide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Flecainide 相關新聞
@@ -53,6 +53,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [防中風新藥三期未達標 出血風險未增加](https://news.google.com/rss/articles/CBMiVEFVX3lxTE50TGx2RWVhZjBHbXFaNC1QNjliemRkc3ZQSG03M21HRDBZelFoTGhsSmNPWVJudlZOSkgyR0RZTk1UVEF5RG1EZWtEcHVIWWJIOE1ITw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
+
+來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE50TGx2RWVhZjBHbXFaNC1QNjliemRkc3ZQSG03M21HRDBZelFoTGhsSmNPWVJudlZOSkgyR0RZTk1UVEF5RG1EZWtEcHVIWWJIOE1ITw?oc=5)
+
+---
+
 ### [防中風新藥三期未達標 出血風險未增加](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BWlUyMFRUNVJjV1RLVlMyVnhFX1VaT1hLTUphbDhrTTVaOWo5WUM3WWV6eEJ6NTdxOUFBSnhaNVJMMmtUZzM5LVc4NW9WTUJKNEE?oc=5)
 
 2026-12-15 <span class="news-indication-tag">中風</span>
@@ -60,6 +70,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BWlUyMFRUNVJjV1RLVlMyVnhFX1VaT1hLTUphbDhrTTVaOWo5WUM3WWV6eEJ6NTdxOUFBSnhaNVJMMmtUZzM5LVc4NW9WTUJKNEE?oc=5)
+
+---
+
+### [中風危機｜溫差大增風險！醫學會揭10大誘因：天氣急變、熬夜、少喝水也中招| 健康解「迷」 - 醫學通識- 健康好人生 - etnet 經濟通](https://news.google.com/rss/articles/CBMi9ANBVV95cUxNbENCS0ZpNmJ3YlJvbkFBTUVvakhsWmxMbjhZaF9ueFRJdXRDUHVQcWlpZlZxOXFaSURZbzdzcHFrdEpCVXFHemQ2VWo1OFRoalNNX21DdXdIWVRIRG5Mb2FiVVZtTzZGS3V5WmgyYW83MzR6REF5OXZOS1d3VVdVSjNCT0dJTGw0X1pYM3JIV25JLWtJQ2dOd1dEUllVU3M3dkNLbWwyU2JLVjhqVlRraWNVLWFZbmtmUHZnRnhSWGN1ZFctb08zdmJ5eUk1aTYwTmtlcXF3Q3h2NVFRSDJGMEtDUUZGb0IzX2JtV3YzQkhlejh6Tmk5TklTb3RDcGZ6MmxVS2VwcHNySm9TM2ZqeTlfNzdGM0xUQndIUGYtMjY2Q3FycEFndnZZNHBpSkFsNjQwQ3Q5ZGFwQ2lZZHlSV2YxZnBPSmpzMTd0RjV5ek8wRGhXMjJ1RDh6T3IxMUcxM0xNeDFNcFM2SDRKTUljQW42al9YOXRFNnl5VjBWaDZNaVJlR0g5OVVpUHlSMWRlRnNYbnlXdmNiWkN3WFpha1VqWmhSVnc4YVZPVndadmN1SGcwTG9DekFzRzNGZWZjTld6UExmUGctSGhkbzBSd3BORXFBeHRJWXBvb2FDU1BaWllBd0NNMDB1Y0pBMk45cHNvbw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
+
+來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMi9ANBVV95cUxNbENCS0ZpNmJ3YlJvbkFBTUVvakhsWmxMbjhZaF9ueFRJdXRDUHVQcWlpZlZxOXFaSURZbzdzcHFrdEpCVXFHemQ2VWo1OFRoalNNX21DdXdIWVRIRG5Mb2FiVVZtTzZGS3V5WmgyYW83MzR6REF5OXZOS1d3VVdVSjNCT0dJTGw0X1pYM3JIV25JLWtJQ2dOd1dEUllVU3M3dkNLbWwyU2JLVjhqVlRraWNVLWFZbmtmUHZnRnhSWGN1ZFctb08zdmJ5eUk1aTYwTmtlcXF3Q3h2NVFRSDJGMEtDUUZGb0IzX2JtV3YzQkhlejh6Tmk5TklTb3RDcGZ6MmxVS2VwcHNySm9TM2ZqeTlfNzdGM0xUQndIUGYtMjY2Q3FycEFndnZZNHBpSkFsNjQwQ3Q5ZGFwQ2lZZHlSV2YxZnBPSmpzMTd0RjV5ek8wRGhXMjJ1RDh6T3IxMUcxM0xNeDFNcFM2SDRKTUljQW42al9YOXRFNnl5VjBWaDZNaVJlR0g5OVVpUHlSMWRlRnNYbnlXdmNiWkN3WFpha1VqWmhSVnc4YVZPVndadmN1SGcwTG9DekFzRzNGZWZjTld6UExmUGctSGhkbzBSd3BORXFBeHRJWXBvb2FDU1BaWllBd0NNMDB1Y0pBMk45cHNvbw?oc=5)
 
 ---
 
@@ -210,6 +230,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGpNQmxRZ2xJWXJsNlRZVEhHcWtfbHp3VExyQW5uVlJXX0VnSlQzaXU5ZzVELUlLM0hUazZlUGN5LWJoQWJSQWM4cjhCbmVkWjdmT05nOXB5dVJVUHctUFplVXV1TzlkN25mUXR0OFFxdmxscUJOWkJsMlVrVjZyQ0pOdnpLTzJqVjdEOUw3c3lDZw?oc=5)
+
+---
+
+### [方力申中風父親即將出院 透露其健康情況難離港出行](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHNRMmMtQzhSS256cFFKck1GeGZXSTZJUXh6cDBQS2JtNEhjWEtPNmlncGtRQ3N6YzU5SWRCeWlNU1hDYy1DZ1F5UDZReGhyY0tNOG51SkhBSU5ydk9Yd0lNX2ZmNzlDSzdFWl94cWZNY0xWTDB2ZUdEWTdmUWdtWkVodndOVEI4cEZVYTl2OUEzV00tYUVF?oc=5)
+
+2026-12-10 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
+
+來源: [on.cc東網](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHNRMmMtQzhSS256cFFKck1GeGZXSTZJUXh6cDBQS2JtNEhjWEtPNmlncGtRQ3N6YzU5SWRCeWlNU1hDYy1DZ1F5UDZReGhyY0tNOG51SkhBSU5ydk9Yd0lNX2ZmNzlDSzdFWl94cWZNY0xWTDB2ZUdEWTdmUWdtWkVodndOVEI4cEZVYTl2OUEzV00tYUVF?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「腦中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IYTlsZEtzYlRDNGxla3YxLU1TclQwemx2U04ybUZlVm90ZjcxSFZrLV8yTGgxZXBqemNJdnlnNktkZ3BYMk9GTjMzeHZoeWhjWTJvNHNn?oc=5)
-
----
-
-### [從半癱到重新站起來走路 臺中醫院腦中風團隊跨科搶救白衣天使](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZcG83eWtpRVlSbFNUazZHT2hZZ0FyOTJGQlUzZFBKTUs3OEc1cGhJOGdOT1BZZFNlSGg2V0xUTUkzVHBsTVhxVVlkTHY1a2VlbVN1S2hmcw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「腦中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
-
-來源: [觀傳媒](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZcG83eWtpRVlSbFNUazZHT2hZZ0FyOTJGQlUzZFBKTUs3OEc1cGhJOGdOT1BZZFNlSGg2V0xUTUkzVHBsTVhxVVlkTHY1a2VlbVN1S2hmcw?oc=5)
-
----
-
-### [搶救腦中風、主動脈剝離 6小時內手術健保獎勵5000點 明年元旦上路](https://news.google.com/rss/articles/CBMifkFVX3lxTE1MaWxCRDhlcllOVHNZeXhqZ0tDQmhLV2lTMTk3U2FGblAzN0s1WFBVdGswV1hCZW5EaVFEZldkS0stLV9LcEZTQXhwWmdySlNmd2RyVXZOOG91a3UwdHdFLUxMM2t4ZFVfbGdjbWIxQ1JrNWM1V0tEVTFBM1ktQdIBYkFVX3lxTE9uNFdpUmZITjdkMWNHb0FmMnhLS2xYU2l5eWRGZ3ZtY21HOVg0Z1EyaDRXNjBiUmZsRlp6VFRpRVJ3aUtyMmJPVkZhd0xUdjBrRWxoSDdVYWQtcWtDMVhOejZR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「腦中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMifkFVX3lxTE1MaWxCRDhlcllOVHNZeXhqZ0tDQmhLV2lTMTk3U2FGblAzN0s1WFBVdGswV1hCZW5EaVFEZldkS0stLV9LcEZTQXhwWmdySlNmd2RyVXZOOG91a3UwdHdFLUxMM2t4ZFVfbGdjbWIxQ1JrNWM1V0tEVTFBM1ktQdIBYkFVX3lxTE9uNFdpUmZITjdkMWNHb0FmMnhLS2xYU2l5eWRGZ3ZtY21HOVg0Z1EyaDRXNjBiUmZsRlp6VFRpRVJ3aUtyMmJPVkZhd0xUdjBrRWxoSDdVYWQtcWtDMVhOejZR?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tZi1aZFNEelBjQTc5TG5JMDBudFZwWFY5T2ZUNG9LQ21qME5GdW1ReHpycHRQTzZ2YXd2Ty0yV2VvdGdTMFkyZTdWaW0xTDJV0gFWQVVfeXFMT3ZEb01nZ2lUUjU3RFA0WUg0YWM4eHJfZ3ZQVkx2QmFzMW5aWU4xNUNZU01sMWE5MW1SWkE4XzdEMExLXzkzNVFtUUFaVFYyOGxOZzdjdWc?oc=5)
-
----
-
-### [元旦起夜間假日缺血性腦中風評估費翻倍 健保最高給6千點](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQkNKMXc1UHJObnJxTUI5YnhCejBoQXZiRTFIZWF2WFdib2lXaEJoTUFCdVN5VnNOMWhDakhkOHphTEVZUFJrYVdMdTR5Q1RZbkdiNjQ2cTRBUzM4MVNFaXJEcWk?oc=5)
-
-2026-12-05 <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「腦中風」→ 預測適應症「中風 (stroke disorder)」（L3）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQkNKMXc1UHJObnJxTUI5YnhCejBoQXZiRTFIZWF2WFdib2lXaEJoTUFCdVN5VnNOMWhDakhkOHphTEVZUFJrYVdMdTR5Q1RZbkdiNjQ2cTRBUzM4MVNFaXJEcWk?oc=5)
 
 ---
 

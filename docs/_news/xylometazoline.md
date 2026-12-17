@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Xylometazoline 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Xylometazoline 相關新聞
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-15
 </div>
 
 ## 相關新聞（50 則）
+
+### [麻疹「3C症狀」易當感冒　醫：出疹前4天就能傳染](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RY25QUHlRV0pJZ1ZWZWxDOFZtSkFJOEFJbi1TaHVFSUJFMk1jeEliVHhTTlpiTDdMaTBZNk9WbGR1NWVyZFh0RFlIVnV5VDdC0gFPQVVfeXFMTlEyNUM4NDRYY0pjNWhtdzZiLXdpaEU5Q0tER3Jla0ptb3M4T1R4QzR1dEVPaEh0bnRhZ3dtOS0zeVJqNlRMc0stMUh4YzdDRQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RY25QUHlRV0pJZ1ZWZWxDOFZtSkFJOEFJbi1TaHVFSUJFMk1jeEliVHhTTlpiTDdMaTBZNk9WbGR1NWVyZFh0RFlIVnV5VDdC0gFPQVVfeXFMTlEyNUM4NDRYY0pjNWhtdzZiLXdpaEU5Q0tER3Jla0ptb3M4T1R4QzR1dEVPaEh0bnRhZ3dtOS0zeVJqNlRMc0stMUh4YzdDRQ?oc=5)
+
+---
 
 ### [別把 RSV 當感冒！嘉義醫院加強衛教 守護社區長輩呼吸道健康](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LbGw3SlRoVzhLeC1MSV80d3NIU01hZWswVmMzeFVBc21pUl9GWERkdWs2U1UzRDFNQW5Mcnp6WkFmN0JaQllLSV9SblVrSUVVNi1VaDk1bkJMMUdzeGE1bjlB?oc=5)
 
@@ -162,6 +172,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiTkFVX3lxTE83T2pQX3ZtVzAzMUlFSzR3N0MwaXZVMU9hMktwSVQ1U3FpczZGYmx4dGlLZ0drZl9EaDBfTFVNamRWaG9LODB4V3ZmS3V1UQ?oc=5)
+
+---
+
+### [照護線上》RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc0RDUXA5bXp1d05TZlV3M1lydlZDTExXQmFwQUd4LXVhOXZXOVpUdlgySkxNSm54M3NvcldJLWpBNGQ3WkNXTTZuS0dBWlBBT1NOX2t2NnJlNjY2UXRYS3E4ekY2aEQ3aEVfU2JfMW9ybFAxSGdQTnBtYzhsd0tFdjlnZXJJcmVKdXJ0eF9scEoyMGJHSllSVHNxUnU1c3c3VHBTOE82VGZIMnhncTVuRS1ZWGxMdFBQaktjZkVIUUc1c0t3aUNnZkNrQ3VjOHhERlVNMVZqSEZPeXRlRkhQOGE3NENpY0VzTnQ3d0dPemUyVnozWXM2SXc5MEkzcldPUUdGWjk3djZxbzdxUUZPaWM0N2RJcUtaWURvMkgxeFl3RzRZOFRrLTd0ajJzR3Z5UlFzcFBKYjFVZHR6di1HUkh4OGx3ek9SSjhjSHhobk1OdHpMVHpiNlBuWU1Ia01XaEkxSVgxTV9GRllUQ0NYbkE5UV9uZ2RJVVF5T21yeTcwMFY3QlpBU1UwX0cyWVo5M25ka0VQb2hNY0JBSGV1ZzNzbGg0d1k3anBuaUtnb3BuNXdkQXhzT3llM3Rxci00MzZTOEJ4M3YzNlJ6dmJRbWMxQ3JpZmtqaEotSGdJVVRNbXlmT2JNWjZnb1BNZ2FVUHJV?oc=5)
-
----
-
-### [服用感冒藥恐誘發急性青光眼- 國際](https://news.google.com/rss/articles/CBMiakFVX3lxTFBiQS1zSS1xYW16T1BzbzRvWkt0NVplU1AzclFRbjQxSXE4TzFWSk5QLUNKOVFwSlA3eGx4aWdqSVBkT1VITk9iUzZoZWo5YWJQS3pEX19oaThBN3F0ZGFTNW5Wd1FBN2Z6U0E?oc=5)
-
-2026-11-30 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">急性青光眼</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [旺得富理財網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBiQS1zSS1xYW16T1BzbzRvWkt0NVplU1AzclFRbjQxSXE4TzFWSk5QLUNKOVFwSlA3eGx4aWdqSVBkT1VITk9iUzZoZWo5YWJQS3pEX19oaThBN3F0ZGFTNW5Wd1FBN2Z6U0E?oc=5)
-
----
-
-### [初期感冒作病點紓緩？「溫鹽水漱喉」中醫認證有效 即睇鹽水比例](https://news.google.com/rss/articles/CBMinwNBVV95cUxOOG5WZGRldGx2enBLOFFKYUV0bTRpY2kwUlQ4VExELVlhd09vTFBacnJPSEpZbFdXNTB5OHlIXzJyZ2kwYk5yLUhjMngzOTJBaXNwWExDdkNpdG1acHNCNEVnMXNIYzZCR2JVbk1lUnhCc1VuVlFnTW81b0hISjAxWXpiLUNvNUNRVUlmNmF2QUxKUlE5TkstMjM2OVozYTd0UUhUcGpueEhyZUVsSWFiWVlBYTNuNEcwSkNZbk41UnRrLXMzNnQzN2gxSlZkZG1zdzZRSFFQLXBId3BEWmR0amJvd1lGYlVuakdQdThERjhJVFB1dmVZMnY3RjNJN0VLeHhseWQyTFJkdk9xMWFSQmh3Qm1SNnBmR21hXzZoS0Jyem9uTktURmc0V0Y3cHFGMGJFeFlxOG5mbGdRUnhEcXFhRTc2TnR3RmozeWJ1ZE5MUmxWWkdoMll5OXdiX3VMcFBuNFN4Um5FXy01MUROWjk5dmpyeTRENXhSUlVDejBCZ19wUnZNdVRVTjhobjc0bmlSeFZNaG5HbWpyWG53?oc=5)
-
-2026-11-27 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMinwNBVV95cUxOOG5WZGRldGx2enBLOFFKYUV0bTRpY2kwUlQ4VExELVlhd09vTFBacnJPSEpZbFdXNTB5OHlIXzJyZ2kwYk5yLUhjMngzOTJBaXNwWExDdkNpdG1acHNCNEVnMXNIYzZCR2JVbk1lUnhCc1VuVlFnTW81b0hISjAxWXpiLUNvNUNRVUlmNmF2QUxKUlE5TkstMjM2OVozYTd0UUhUcGpueEhyZUVsSWFiWVlBYTNuNEcwSkNZbk41UnRrLXMzNnQzN2gxSlZkZG1zdzZRSFFQLXBId3BEWmR0amJvd1lGYlVuakdQdThERjhJVFB1dmVZMnY3RjNJN0VLeHhseWQyTFJkdk9xMWFSQmh3Qm1SNnBmR21hXzZoS0Jyem9uTktURmc0V0Y3cHFGMGJFeFlxOG5mbGdRUnhEcXFhRTc2TnR3RmozeWJ1ZE5MUmxWWkdoMll5OXdiX3VMcFBuNFN4Um5FXy01MUROWjk5dmpyeTRENXhSUlVDejBCZ19wUnZNdVRVTjhobjc0bmlSeFZNaG5HbWpyWG53?oc=5)
 
 ---
 

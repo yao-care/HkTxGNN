@@ -1,8 +1,85 @@
 {
-  "last_updated": "2026-12-16T21:19:18.577206+00:00",
-  "total_count": 712,
-  "matched_count": 637,
+  "last_updated": "2026-12-17T06:18:43.864417+00:00",
+  "total_count": 726,
+  "matched_count": 648,
   "news": [
+    {
+      "id": "44e80818f09e",
+      "title": "麻疹「3C症狀」易當感冒　醫：出疹前4天就能傳染",
+      "published": "2026-12-17T03:33:00+00:00",
+      "summary": "麻疹「3C症狀」易當感冒 醫：出疹前4天就能傳染&nbsp;&nbsp;ETtoday健康雲",
+      "sources": [
+        {
+          "name": "ETtoday健康雲",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RY25QUHlRV0pJZ1ZWZWxDOFZtSkFJOEFJbi1TaHVFSUJFMk1jeEliVHhTTlpiTDdMaTBZNk9WbGR1NWVyZFh0RFlIVnV5VDdC0gFPQVVfeXFMTlEyNUM4NDRYY0pjNWhtdzZiLXdpaEU5Q0tER3Jla0ptb3M4T1R4QzR1dEVPaEh0bnRhZ3dtOS0zeVJqNlRMc0stMUh4YzdDRQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒"
+        }
+      ]
+    },
+    {
+      "id": "079e3b8ccfc8",
+      "title": "日、韓追楓賞雪小心！ 返國三周內燒出「3C症狀」恐中最強病毒之一 - PChome Online 新聞",
+      "published": "2026-12-17T02:59:36+00:00",
+      "summary": "日、韓追楓賞雪小心！ 返國三周內燒出「3C症狀」恐中最強病毒之一&nbsp;&nbsp;PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUnRfUVVHWlVzR3E2bE1NSE03TzFFVElKRHVhaDFfZl9nSWpkVkFzZHpSblV4NDVTdjBsNE16eUJPWlFMWkgxNnJ4V1NLMXNldUU0em1GaG9pVnJuUEpFbncwNUQyajBabEliZ1dZV3hILU1UWFVWQlFWS3lXLWptemhIS2dSRUNYdThMMg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9eb15273f0ab",
+      "title": "醫務衞生局局長視察瑪麗醫院新臨床大樓",
+      "published": "2026-12-17T00:55:37+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "風火輪傳媒有限公司",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jY0E2aVByQVlNdGRxSDJ1WHVob0VSN000YjVxcWFfRUFVa2NSQmI1Z255WFZUUGI5eDhTTmpPTTF6X2pFa0xKdUxsa1AzbHcxT0dYTWRmWk96akp5LWNpNnRIYVAtRDBYMmpCUzJsWUlmcXJt?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "51ac0ecb40f2",
+      "title": "日本營養師推薦5種長壽水果！蘋果1吃法降大腸癌風險50％",
+      "published": "2026-12-16T23:59:52+00:00",
+      "summary": "日本營養師推薦5種長壽水果！蘋果1吃法降大腸癌風險50％&nbsp;&nbsp;Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTU5mZ1FNVDJGX3ZISlFISzFUS3JBQUUzWVR2Z3hJeE1DZHh6YUtKNFI1WHJRZEZURUVGal9UUlVPR0MxbWpTWGJfUUgtMVl2NlQxNzhSQWJYS2ItZmo0TFQ4NmJ1amRuZWV4WVVrQXh6NkY0Zm5VZEcwWnRtdkp4MWpyX3dYNzY4aVZuWi1HTzZmQWlORmpndHhzbElmVmZnQURLLWtPb1E5NWZjMkd4UXNFNFBGYm1WMlNkbnNsc2hSTkxnRXVWaWprcUJJaVdRSXljT2ZmVDMzNGxXUDJVWVhfakxoYWZKSDYzSkd1SUJQaVQ3Vl9DdzUxQ2lVZVA5N0lWLTh6RU8tLXJDLVZKdGdtNjhibk5reTM4VFBXZFZyQV9FVk93bWZWazM0R0g3eG1XOER0Q1VGQ215dV9wOFJKTFJERnlocjhSaWtwZktvdWVlWGV1UDZpamZlYnlMU1E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸癌"
+        }
+      ]
+    },
+    {
+      "id": "78198caee321",
+      "title": "周伯展｜陳健波可怎樣為醫管局動手術刀？",
+      "published": "2026-12-16T23:00:52+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPejB4MnREMW1INklhd3NDdGVWQ0RRM1Z2MDY0Q0NTQ0tTMnpEX2NqQmoxSUlwdTVWdTlFWVZwVlRwcC03VXVYUUdpbzF4U3JuUENqbmZkelNuLVRQbU4xd0R3MUlQRTBFby1fenIxYm1ZZGhSVFBDSEsweUo2ejA5bEgxT0RGMVMtWkVyOEJfeGRQTmNmOVRZdVRYelRzSjluT2NZZ0FrUmhUd1h3Z0xHWjA2VkQxRjU5SHJMYktrdjZ3RkpmMWYzbUpjSk5zQVJlQXlxd1B6dlNBZGpuVzdXbzY5c3d2aTBjUFo2SUltMnZPYkx0eDB5c0tWWk5pWm1hb2xYbHkxX3NKaThOX1BYZ3YtaVZ0SUVKS1RBb3ctV3VVME96QzFCTnNYMEY1Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "b39b74cfff44",
       "title": "北區醫院擴建增1500張病床- 香港",
@@ -12,6 +89,1357 @@
         {
           "name": "香港文匯報",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14dTRsOUVLWnlUNTR3LWI2ZWVTbXVRS1VSbEY2d2JrUlhsSnA0VklabWlaWEtDSGZQUzJMREF0T1J3bXdKU293ZERnNHpISGd5UUNDVUR2VGNEcFV6RzAxS3RCYkNVcW9qUUYtUTlEQ0ROMVR5NFJJ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d0b519f1f4ce",
+      "title": "盧寵茂視察瑪麗醫院新大樓設施稱臨床服務下月逐步遷入- 港聞",
+      "published": "2026-12-16T14:49:43+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "dotdotnews",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mOGRqRGRUcU9DV2YweThxWm9iQ0NraEhFSUluSXRwSmJxQk1rYmpPcjFRRzFiMVV5RHR0NnlwX1Zpd2RyaVRhTlB0VWUtaXlhWTBQSVhNVFRpRU04SERIWHpRUDY1R2ljRTNLc1IwWVFPN2RuUGlfSVdB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2fd4fc5e9d6d",
+      "title": "基督教培恩小學「影」出繪本世界，師生家長共譜奇幻閱讀之旅 - etnet 經濟通",
+      "published": "2026-12-16T11:07:48+00:00",
+      "summary": "基督教培恩小學「影」出繪本世界，師生家長共譜奇幻閱讀之旅&nbsp;&nbsp;etnet 經濟通",
+      "sources": [
+        {
+          "name": "etnet 經濟通",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ubE9pNjNTbk93R0ZjWGZkeEtsSjFJRGlEX0hqRDNKUUFENjVwZFVHejFxWDVoUEozbFoySU13Skc0NnpjaFlYQ3FHcmhvd2ZfUl9Ka0E1UmY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fe1445e02fdf",
+      "title": "心瑋醫療-B(06609.HK)12月16日耗資33.1萬港元回購6300股",
+      "published": "2026-12-16T11:06:32+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DZTI3amJVVGtETUhINmlGYzNXYXNGblN6b3lZV0RMLURzMVFYRmhlSW5Od2xlSUIwWXA0LUM5WDJqbFNfTjliN0VNN2lUQV9XNVhxU0FIRXpZMFlpVEF1Mzl3R19oY1RlNEE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bb587260708f",
+      "title": "港大醫學院免費眼科檢查｜哪類人符合資格？報名時間＋登記攻略",
+      "published": "2026-12-16T10:30:05+00:00",
+      "summary": "港大醫學院免費眼科檢查｜哪類人符合資格？報名時間＋登記攻略&nbsp;&nbsp;香港01",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQcUxTTzBMSE9keGhIa0prbFE0cmdWTGVJNGZXaS1qOThuQnRIQnNuRmExcFRHNWpOcXBqSFRxaUpMWnA5aThHaFJyaWVnU0dkbUNfNlR5VGk0U3JLQVBZWUFfVGlmaXVlbGJCZHVhN3JJcEx1N2NJeHJpVjJiNkpVX3Y3Tnk3dnRhMzFYajJVUmlsQl9XWkRtNVhwT2VpYzFVRWs3LXlFYjJ6YnUwTFlrY3F2NFJSeUhVT2NCTEgwcHRrYjdrVGZlT3lza2RvR0FTU3llSllYbjZNNlc4d0Jjb1k2X2RKZWhaRmhLdktIVzhKLVZET3ZRZ1RVOWloUFluWDJUMTRVak5xY3NZOWJuUEMwZjhHenBYT2xIeFNoX3pvbl82dlNURU1IWk9oalU3eUM1QXpZcHRuUW9ST3g5OXBiSG1DSnNZZG9OSDFMbUR5eTJnXzY4S3lTb0c0eE9iUXplWnY5bHZGZ0ZwOHBTNWpscUZZVXVhYnhxcFZ3bU5SU01fZ29FS1RqVnJlU0FZOGFaeHFvU2Y1VjRobl9aTktfbmtuZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6d4cecc6ade3",
+      "title": "益禧生物藥獲食藥署專案輔導- 商情",
+      "published": "2026-12-16T10:16:00+00:00",
+      "summary": "益禧生物藥獲食藥署專案輔導- 商情&nbsp;&nbsp;工商時報",
+      "sources": [
+        {
+          "name": "工商時報",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LcWVGY2pERjRHalVLM1Y0UFctaV9UcThMeEJteGYzai1CVmhnYktDNTdUUGl6Y21HOWxXTnY4RFZzTGNuYmh4Wk9RM24wd3JTaFpWaE4xYnN6UFZJaHpv?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "33ea4de07550",
+      "title": "快訊/女星驚傳病逝！新劇剛殺青竟成遺作",
+      "published": "2026-12-16T09:14:39+00:00",
+      "summary": "快訊/女星驚傳病逝！新劇剛殺青竟成遺作&nbsp;&nbsp;中天新聞網",
+      "sources": [
+        {
+          "name": "中天新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tTGRuUGNLRldOOFlVYzRPek1TR0FsbnlqVk1odXpvOGY4a01GRXBJQ0poWlVZUVFrMnV3YUZFUmRMOExVNThhUEh2S1ppTm1ESGc5TG1ob0I2UF9IVjI2Tm9FTmo?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "59e9a97c4b23",
+      "title": "Chinese medicine maker JPJ TCM falls in Hong Kong debut after $24 million IPO",
+      "published": "2026-12-16T08:52:35+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVJidEVNRmVBTFdoQWFvTVJPWTA0dDY2NW1OUDBBcDhXVzktMWhxVDBCTWJ4czlRQlY3NW9jM2pLSVZqMlZkVTZSdGE0ak1ieGRNb3JCY2lSMXhLTEgwbm1meHRjejRNS2xXYW9WV3hTcFA4VTB5QUN5QXgtU2xqajVVTkJxSkFIandRVzZkbGxFMFhsT3A3M3FuNGpTVFNFbUhPU0FWbEJLYWpPRkdPWl81VVM4NDJJU3lhME9WS21uMVRjOEViN1ZEblRpOTZhVkFpcVRyN0lfWTk0b3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c02d06a3fedc",
+      "title": "哥倫比亞少年幼時遭蚊叮咬染寄生蟲病左腿腫大變形家人籌款赴墨西哥治療- 國際",
+      "published": "2026-12-16T08:47:42+00:00",
+      "summary": "哥倫比亞少年幼時遭蚊叮咬染寄生蟲病左腿腫大變形家人籌款赴墨西哥治療- 國際&nbsp;&nbsp;dotdotnews",
+      "sources": [
+        {
+          "name": "dotdotnews",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VekFyZnZ4UGdieTRDRlFtd3k4Z0ZTell1OTcwUUpsdDFYQy1ja3k3emhucDlqUWYxUVdPWkhJYmVHZ2VVemdMNF9xVjRmbUtWZEhtNTFrQTlqaGpEaXJZdy1PUW9weW1LdnBONHBzcGtrSmFuOVl2R3R3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "767a08831a84",
+      "title": "全髖關節置換新突破｜中大3D打印結合機械人手術，逾10患者受惠 七旬婆婆8周擺脫步行架 - etnet 經濟通",
+      "published": "2026-12-16T08:32:13+00:00",
+      "summary": "全髖關節置換新突破｜中大3D打印結合機械人手術，逾10患者受惠 七旬婆婆8周擺脫步行架&nbsp;&nbsp;etnet 經濟通",
+      "sources": [
+        {
+          "name": "etnet 經濟通",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xanZpek5FQzVIZC1nTEJMSUY2V3dxQ0tUMkUzaGNWVENOdmhBbFF3NGhMX3lEYmc2RXo0WkRRR3plNmNieURjQnMtQU1yQ1BCdWx1aTJoYUI?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cd1d5ded9990",
+      "title": "有得玩又有市集行！塱原《心惠北都》精神健康嘉年華慢活放空體驗、逛農戶手作市集- 健康快活誌",
+      "published": "2026-12-16T08:14:07+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港文匯報",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tdVFGRzltTU9lMzZTZzZPcThCdXcwTjJ6Y2tmYWsyNUJmSE9LYzNMdjNGWUNrSld4XzlOSklnZlJDTTJZa0ZDakw3aUMtZkJNSkxKSklvSmhoRTBpdVRTQmxsVG5CN3N6NVpuUUtRQVljanljMjVR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1f5d6eafdbae",
+      "title": "北上就醫牆．上｜一張深圳醫生紙，為何跨不過香港勞工法？",
+      "published": "2026-12-16T07:31:18+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPOGRsZUMzT0s2V1Fmb2Fjc0JyOWtlZkZ5YzdSaTYwRDNKR2ZZdFRySjJLcDROSlBDaWhqc0NMbUZ5UVNJbXpmQXE0LWx6RXFwdVY3T1FTSjJCUWJnZVQtcFVkOGdITFV5QXlhVG9tQmZ5a08wWTlmTVlzTEx6ZHE3bE55dldmakVGUHUyckw5Y3RiZkVfcG9rWE8xanRHMVk2OFdDR3huTEM3MkxqYUlmNjZQcXRSZG5KbjFEMUhOSm5sdWIyYnBwT2VURkFVRVBLVngzUzc0VDFfR3hkaFhwM2lhNVFzcjQwdVU3RlpLMjV1R00zRmE1ZG1kemxRZXF4U25yWHpLcmxwaVpoTjBYOElGVHVtbnZ1SzI2dXVQalNqQzM3T09BZzJIQ0FVQW8wZTZSQzQxSk1PY3ZUZ29MUk5lRHlWM01rTHRPYlF1OHl0SjRiajYzMmhrTXlzaDliTV9mb2E0aEx3bF8wZk4wdW1tVDF6MEdSMGlvam1FZ2pweEJMYmU3aFMwYXpmUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "60808c925bd9",
+      "title": "前科大教授提早退休加入「無國界醫生」 曾經歷同事被炸死 雖內疚要家人擔心 仍決定留下幫人 - etnet 經濟通",
+      "published": "2026-12-16T07:07:24+00:00",
+      "summary": "前科大教授提早退休加入「無國界醫生」 曾經歷同事被炸死 雖內疚要家人擔心 仍決定留下幫人&nbsp;&nbsp;etnet 經濟通",
+      "sources": [
+        {
+          "name": "etnet 經濟通",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GU0YwakluMDRSajFwaXQzUU5TT0N3OUVKQllDajZES3pBemxMbXFRVm1kSjFoSVZ2cGdwX3F6dmRFYWRSQ1J5dWdjYTdRbFBfc1BaV3k5UTI?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "78eb7f47f0e7",
+      "title": "讓家人帶貓貓探望 明愛醫院助臨終婆婆與愛貓好好道別",
+      "published": "2026-12-16T05:47:29+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOYW1kWENDSHM2bWwyN0VIQ3htaFk3RTlvZjlrX1pZUFpKMHpfdEh1aDRlaHEwazdEeW1SWUdMSENTeHl2N19ZTW9SbjZKVkFoSEVMaHFBbVZwa3FYWHVPZkNLanU3NXRaSGJKSF9xWWFQd1hQaS1NOURnMVpXYm55ejJrZGI0ZFU0eks5eEFRZkd0YllFSjQ4M2p6NTRhSnM5d09VX1RXczN6bDByS2hVYXhXbFh2RUNNTmRlSm9DbjVBX0xUekNSMnBVTnlWN2o1emdqNWJQU3Vwdy03aFZDWWxVbFltdFV0TzRNX1k2dUpJTjlPZllqRGlPbldsZTZGajhjVzNkOU9pem02Y3BvdExReTI5eXdDVGxjYTMwUVhMS0VqWGstWDdZWGNiTWtyVXoxZ0VDbGxpVnpLY2h1aHR3Vl81M01HOW51Wko0QVlzc0N0LUFLZ1dqTThBVS1lOVN4RDFjSnlFanB0MHVYVVdrMHg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6174673321da",
+      "title": "宏利「樂活智庫」 - 香港經濟日報hket.com",
+      "published": "2026-12-16T03:25:58+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港經濟日報HKET",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VcEFmODVSUWxxd2xYY0FPTHI0MVM0ZkYtZTEwWndKYXpsRUpTR2MwNnI0eU0wWVN3VmVQWlBlZlk1Mm03Vkt3X2xDdG5GLTNxQ0dxRnFDUXI?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "31fbed9f9e7e",
+      "title": "【AI應用案例三：商品AI助理】國泰人壽打造商品AI助理，條款查詢時間從15分鐘縮至15秒",
+      "published": "2026-12-16T02:38:14+00:00",
+      "summary": "【AI應用案例三：商品AI助理】國泰人壽打造商品AI助理，條款查詢時間從15分鐘縮至15秒&nbsp;&nbsp;iThome",
+      "sources": [
+        {
+          "name": "iThome",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4UU9QZVZncVN2a0F2cjktdmZtVHlOX1IybEtnZGZZOEVYUkxsNVpMdDY0U1pTSEJ3XzN1Wk1qUndXYXpqa0RDNDNSd1RDdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8754400eb753",
+      "title": "投資CSPC Pharmaceutical Group Limited股票的ETF",
+      "published": "2026-12-16T01:16:24+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rYXRubmtwNjYtXzZhYlJiUWNqQlNsY0NjcHY5R3NqSkk3Y210bGc0RUl3MllKT0lUakJvQ19sYXNSYmlXY3ppdWQ5TzVUZ3pJS2h3Ylp4VHBvNnlrSXpoTXlR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "74ab11c7ff17",
+      "title": "王薀精舍另案開庭堅持無罪 律師質疑傷勢因果關係：刑事審判不應淪為信仰審判 - 墨新聞-MORE News",
+      "published": "2026-12-15T16:00:45+00:00",
+      "summary": "王薀精舍另案開庭堅持無罪 律師質疑傷勢因果關係：刑事審判不應淪為信仰審判&nbsp;&nbsp;墨新聞-MORE News",
+      "sources": [
+        {
+          "name": "墨新聞-MORE News",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhNjR4dUVwX2hFS1U5QS0xVVczMm94d0tTdTVhS1R1Wkp4ejhoQlJxeVVHUHZDOEFPMVYwdVdCMmRuUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "952fb7bd2e68",
+      "title": "討論牆 | 眼睛紅癢有分泌物是結膜炎嗎？細菌病毒過敏差別與照護 - LINE TODAY",
+      "published": "2026-12-15T16:00:30+00:00",
+      "summary": "討論牆 | 眼睛紅癢有分泌物是結膜炎嗎？細菌病毒過敏差別與照護&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNUkI3N01wZkh4S1g5VWFaaDJhZDNIV21vZEVveW05V2VCQWYyd0pUdTM2ZUNGTC1MR0ZGS1M0MDZFRGhWRXRITkZKVUJmM3FlT0IxdGlDUW1faUVUWlFKcFRCOXI?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "結膜炎"
+        }
+      ]
+    },
+    {
+      "id": "35626d60e802",
+      "title": "支持安樂死！蔡淑臻這病太痛苦　醫曝患病關鍵　9成人都犯",
+      "published": "2026-12-15T10:25:47+00:00",
+      "summary": "支持安樂死！蔡淑臻這病太痛苦 醫曝患病關鍵 9成人都犯&nbsp;&nbsp;三立新聞",
+      "sources": [
+        {
+          "name": "三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVVm9qSUhxalhBcG9Bc3FjQUJHQS1HRVBQYTJNa2o5cXZlelQwU3N2UzRZTU13VnRlQ3NydGRvdXU2R013TERQR9IBTEFVX3lxTE1XNVlwS1V2S0t5akNLT0lQTHIxMmU3MW4yTmxobWZhcl9SWkNpQ0dCX0dCVF9sTEI3dTlFLXZGTWdzeG42dUJLYnNyWEE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9b193f2fe479",
+      "title": "不只多喝水！譚敦慈曝「1平價食材」護腎又穩血糖 最強吃法曝光",
+      "published": "2026-12-15T09:36:58+00:00",
+      "summary": "不只多喝水！譚敦慈曝「1平價食材」護腎又穩血糖 最強吃法曝光&nbsp;&nbsp;三立新聞",
+      "sources": [
+        {
+          "name": "三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XbHExZjVvSTZfb1F3TjRXMGg3LXJvZk9rVkFXQXZHRGNmZFJveVYyQ3ZqZGxhVnNjZGZqaVA0RGhieGZEa2hCeHlSdkQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "91d768f67362",
+      "title": "衞生署更新有關兒童及青少年使用電子屏幕及社交媒體的健康建議（附圖／短片）",
+      "published": "2026-12-15T08:20:50+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港政府資訊中心",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Hc0plZ2ZaU0Q4cUgzN0pXUFJSR0ZqTzZIYzNNd0VUaXdWVzk4X0MxUGY2SGpHejl1bEpSYy1HQ0l1UjI2QlUyenFnWV8yMURNU05lNUhpN2VuYWcwTXFRcVdxa092Umduelk1QzVKV0FSdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "18be0a34b45e",
+      "title": "防中風新藥三期未達標 出血風險未增加",
+      "published": "2026-12-15T07:30:00+00:00",
+      "summary": "防中風新藥三期未達標 出血風險未增加&nbsp;&nbsp;短新聞SHOTNEWS",
+      "sources": [
+        {
+          "name": "短新聞SHOTNEWS",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50TGx2RWVhZjBHbXFaNC1QNjliemRkc3ZQSG03M21HRDBZelFoTGhsSmNPWVJudlZOSkgyR0RZTk1UVEF5RG1EZWtEcHVIWWJIOE1ITw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風"
+        }
+      ]
+    },
+    {
+      "id": "97366d99ea5d",
+      "title": "涉虐女信眾失明、毀關節辯無罪 律師：刑事案件不是審判信仰方式",
+      "published": "2026-12-15T04:43:31+00:00",
+      "summary": "涉虐女信眾失明、毀關節辯無罪 律師：刑事案件不是審判信仰方式&nbsp;&nbsp;UDN",
+      "sources": [
+        {
+          "name": "UDN",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hSVFhZHVocjBVUENZVURsZHBRSXlUS3hOcF9CVkd2NUtFWDQzR0VYNUFWLXNGaHFKcWx1eWhGeW5wQmp2c05ndV81VU5iWXow0gFWQVVfeXFMTmRhd0Vnc2Z2Rm1mYmlHT2hvMkNLb09FczFRZUNuQjl4SlYtWnNyU3dseWJVY3lFQnV0RWFaQUNDeU5WTlJiWnpScEtfWUxCMW01aWJqR2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9ed2f0644396",
+      "title": "照護線上》喝咖啡的黃金時間，你選對了嗎？4萬人研究這樣說",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary": "照護線上》喝咖啡的黃金時間，你選對了嗎？4萬人研究這樣說&nbsp;&nbsp;自由評論網",
+      "sources": [
+        {
+          "name": "自由評論網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxcHJjbFpsRG5hczRwWWhMWEdlOWZjbWtrdDczTHRYZVhDSU1IeWFYc2dWMnNLcFZaYXh2c3hJV3JmaUhHcjRKSmRienR6WVB6R1pwSUhLVEZjWkFOV3NOVkx30gFnQVVfeXFMTy1FRENfUVhaemthbnMxZmJzMEhwUFdYa3otQ053Y2Jsc3FyelZXbm1KYkhmS3VPQnV5WW1ZeXV3cHowelZZNGUzTjA4ZTAzdUhYMWtFQlI3WHdydzYtbkhUZ1dHYlliRQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "868669414c87",
+      "title": "重新設計「健康」app 登場",
+      "published": "2026-12-14T23:42:57+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Apple",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT2M5Mmd4RlNFNUR4eDB5TlFOTk9vZjVtdDRzYVZJbDMzZ2VKOWlwc2hlc0JFMHdkRWYtQlExc1NTWjd6RDcyVHRMd0d3X2F6c1J1V3pZbE9BY0N1dnBHeXZSZGR3QmJnMjI1RVZCU05ScHBnc3dXcGdEdTY5eHdFZTNHekxRMFh5MkRtVW1mVlQxZDNTc2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4f7cae0f6b17",
+      "title": "公民與社會發展科/國家與香港特區對全球公共衞生的貢獻- 教育",
+      "published": "2026-12-14T20:21:16+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "大公文匯網",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95LXFvT1B5eS1CYXoyY2ZqV2F1Z01pMXBIalVHUmEtcG10ejBqSUQ3dThMRUY0MklhamctNHAxLUtBZTMwZXhvQ1RxclVONnVQYzN2ZlIyQ2VIYnJHNUZxd3ByXzFkY1NYbGE2YzJINGQwT3pj?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ce6130afc205",
+      "title": "Cabaletta Bio 肌炎試驗患者接受 CAR-T 輸注後死亡，全面暫停 RESET 所有試驗給藥 - BigGo 財經",
+      "published": "2026-12-14T14:25:00+00:00",
+      "summary": "Cabaletta Bio 肌炎試驗患者接受 CAR-T 輸注後死亡，全面暫停 RESET 所有試驗給藥&nbsp;&nbsp;BigGo 財經",
+      "sources": [
+        {
+          "name": "BigGo 財經",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYSU5ZMFZ0bjZQZHVfNEkxSU1FcEIyY3pLNzI5cmczbEVEalk4cXVzU3NqTW9KcmgtcWVUVS1XSklmTlNySElsQzl0LTBRSDk0ejZ2SkY1X3ZBUVhMZ0pra2d0NlJVTWlOQnBIbUZheC1DY280VEc0Mm5n?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "肌炎"
+        }
+      ]
+    },
+    {
+      "id": "a15bde303b31",
+      "title": "壹個被低估的“護腦運動”！研究：每天5分鐘，癡呆風險降50%",
+      "published": "2026-12-14T12:54:08+00:00",
+      "summary": "壹個被低估的“護腦運動”！研究：每天5分鐘，癡呆風險降50%&nbsp;&nbsp;風火輪傳媒有限公司",
+      "sources": [
+        {
+          "name": "風火輪傳媒有限公司",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VYkZjNkNSYWtudjdMczdvUzk2ZHIxRkg1R2pNODF2WkZOQ0trM3F0WUJ0LVF4QllnbGs4YmRUdjBQQjZSSXhDT0YxMURMdmlMaFhlTVFsWkZqenhpMWJleGJabzk5Q0N4ZXVLbFFCR3QyUTVI?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "435bceca521f",
+      "title": "陳勇：動出健康香港 跑向活力灣區",
+      "published": "2026-12-14T10:04:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "www.hkcna.hk",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80UmxINjlXVmQ3eDktdlNMQmU1ZlMwWTNlZEp2UDlEbXNsQTRVcnZQZEFOcVNmamJhWXhad2N6UWMtWHo5aFhBYWt1X0dzem13SGtJVUhrVlFVZTlGamJmVXdTV052WVBwcFRUYXQ5NA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7b951ba4e0ae",
+      "title": "來論｜三年躍升國際藥監舞台市民見證香港醫療的蛻變與曙光- 來論",
+      "published": "2026-12-14T08:13:50+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "dotdotnews",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95RXVFeXBYcnJxRmwxckFRNjR4RXZmNHBEV0pncERXOEg1a3FZaUJqTGdLeXRneHRWZGFXTnlzOVNXbmpBcGZ2dEJHU1VqbF9Vek05ajhEaXg2R2J6SlB0SE53ZmRZOTVXZnhjaWtkYi1idFNsTHNnX25n?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b448f79f2957",
+      "title": "人類不需食菜？ TVB飲食風波的啟示 - etnet 經濟通",
+      "published": "2026-12-14T07:41:35+00:00",
+      "summary": "人類不需食菜？ TVB飲食風波的啟示&nbsp;&nbsp;etnet 經濟通",
+      "sources": [
+        {
+          "name": "etnet 經濟通",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5aW5qNHdib3RaQXA2dDRPRmtDVTVITzZlWWU4VFk5cExqdl9wc2V5SHI3d0xWOXJ4bktrNWV0NTBRNUxqOXdDNGFveDZ6ZHEyTDdNb1p0Y1E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "92e60b2b5af9",
+      "title": "睡覺「腳抽動」是鬼壓床？恐是身體發出的求救訊號",
+      "published": "2026-12-14T07:22:00+00:00",
+      "summary": "睡覺「腳抽動」是鬼壓床？恐是身體發出的求救訊號&nbsp;&nbsp;東森新聞",
+      "sources": [
+        {
+          "name": "東森新聞",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zVGM0b1NuTmozcWllX3kydDFRUWVERUwyRWN4VUxvMHRkV1hhMmUwQ1V1Z3pGWE1ySFBoRXlzUHN1ME9GemNKUUF3Z3BKeXhRVnJpTg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "304370abc45d",
+      "title": "中風危機｜溫差大增風險！醫學會揭10大誘因：天氣急變、熬夜、少喝水也中招| 健康解「迷」 - 醫學通識- 健康好人生 - etnet 經濟通",
+      "published": "2026-12-14T06:38:06+00:00",
+      "summary": "中風危機｜溫差大增風險！醫學會揭10大誘因：天氣急變、熬夜、少喝水也中招| 健康解「迷」 - 醫學通識- 健康好人生&nbsp;&nbsp;etnet 經濟通",
+      "sources": [
+        {
+          "name": "etnet 經濟通",
+          "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNbENCS0ZpNmJ3YlJvbkFBTUVvakhsWmxMbjhZaF9ueFRJdXRDUHVQcWlpZlZxOXFaSURZbzdzcHFrdEpCVXFHemQ2VWo1OFRoalNNX21DdXdIWVRIRG5Mb2FiVVZtTzZGS3V5WmgyYW83MzR6REF5OXZOS1d3VVdVSjNCT0dJTGw0X1pYM3JIV25JLWtJQ2dOd1dEUllVU3M3dkNLbWwyU2JLVjhqVlRraWNVLWFZbmtmUHZnRnhSWGN1ZFctb08zdmJ5eUk1aTYwTmtlcXF3Q3h2NVFRSDJGMEtDUUZGb0IzX2JtV3YzQkhlejh6Tmk5TklTb3RDcGZ6MmxVS2VwcHNySm9TM2ZqeTlfNzdGM0xUQndIUGYtMjY2Q3FycEFndnZZNHBpSkFsNjQwQ3Q5ZGFwQ2lZZHlSV2YxZnBPSmpzMTd0RjV5ek8wRGhXMjJ1RDh6T3IxMUcxM0xNeDFNcFM2SDRKTUljQW42al9YOXRFNnl5VjBWaDZNaVJlR0g5OVVpUHlSMWRlRnNYbnlXdmNiWkN3WFpha1VqWmhSVnc4YVZPVndadmN1SGcwTG9DekFzRzNGZWZjTld6UExmUGctSGhkbzBSd3BORXFBeHRJWXBvb2FDU1BaWllBd0NNMDB1Y0pBMk45cHNvbw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風"
+        }
+      ]
+    },
+    {
+      "id": "fd8e848f3562",
+      "title": "護腎吃洋蔥！譚敦慈激推穩血糖抗發炎4招防眼淚飆- 健康",
+      "published": "2026-12-14T06:26:00+00:00",
+      "summary": "護腎吃洋蔥！譚敦慈激推穩血糖抗發炎4招防眼淚飆- 健康&nbsp;&nbsp;中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96XzdtWmN4UlpJRE14VEE3WmRRVjlkTmNHOE5qU1V0R2h3dVZYMmNQanFMSnp2b1Uyd3RHcV9zV0tLNkZoZVNsc1V4Nl9KdFg4Zm02UVZTb2VVWncwSWNHQTFvWVY0R25ZUkpFemp3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "08d7fc904ba4",
+      "title": "糖尿病視網膜病變",
+      "published": "2026-12-14T06:23:00+00:00",
+      "summary": "糖尿病視網膜病變&nbsp;&nbsp;maygoddejia.com.tw",
+      "sources": [
+        {
+          "name": "maygoddejia.com.tw",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObXkxSnhoUEd4ZzRxYlRIeDVIWllkYVd3MU9HX1hvRzI0R0M2cmFPTFBPMzFzZFAyLXhtN1NWSFR5RW0yVmVOOVhpWWktMU1SY1JybXZwM3dJQklHWk9FQWV0WWVuaTk5NXMyT0dmN3A1WFlKSEJoN0pjdFg1RVY4SkotdkdoMmlIM3p1RGl6cWlsdjcwWjk4TUVKZzJGWHdNakZYaVBnNA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "糖尿病視網膜病變"
+        }
+      ]
+    },
+    {
+      "id": "f55efb43447d",
+      "title": "抽菸恐加速失明 研究指第1型糖尿病患視網膜病變風險激增48% - LIFE 生活網",
+      "published": "2026-12-14T04:06:37+00:00",
+      "summary": "抽菸恐加速失明 研究指第1型糖尿病患視網膜病變風險激增48%&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPb09kVFN5MmN4OVEyeFNjOFFDbTRwVnYyQVhRWVRsZTZuY2I5RXdDTk1rQXk5NlJfS0JDNHJsZXJHa0tpdUJ2U3k1VFdTT0R5QVJEcndNSktwaGFZSHlLU2QyUkJ3Wk1GY1NkSVIwMGwtUDlqdzduNFlnbWRXRTNvZFlBVnBOdjVnOUZRTUQxdHp4WTNXZEFPOGNsSGxiQTBSLThMOTBreF9iektwblVXRVluZHE5eDZvUW44NUdEaFJmaEFTS2o4Zi1wSnRMODFRNnh6ZEtmRjh5Ni1rdHQ2eVU5RWliQjg3bThEbzNPSUlxR3JodVhHMEtjM3JSWlQ1QXVuNnpJQkJyWFJFSS1LSThQdlZyeTJkbHROM3dZV3ZLYV9rOTlWN2FUMHJ3SFk5Ympsc0ZQakl3YWJTZDdwU1pKc3dqWm91SDBGSlZFczZKclJRRWFFVENZOEg1clhvY0w2ZXdwTVJFQ2EybjZEaFVfZEtMaDNa?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病"
+        }
+      ]
+    },
+    {
+      "id": "0d444cd72d44",
+      "title": "天氣轉鼻敏感/濕疹/哮喘頻發 11種發物忌進食 中醫推介5款抗敏食療",
+      "published": "2026-12-14T03:18:17+00:00",
+      "summary": "天氣轉鼻敏感/濕疹/哮喘頻發 11種發物忌進食 中醫推介5款抗敏食療&nbsp;&nbsp;singtao.ca",
+      "sources": [
+        {
+          "name": "singtao.ca",
+          "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQVTY3dFhKLTdndThFa18tdDZKZGQwSmE5ZXlaVUdjY0RkdnVReVI0QzJmU29WdnQ5Uks4THJRQS1oTFZ5ZmF4T0d3cFlHbmJzRlNJV1JKdkx4MlhCNVI4WGJJdlQ5djdjNEtGU0RoUHBrQzBlM1dWVG1BYVBqekR6NW9URl9jTGpaemVDZXl6UXU1OF9UUHBiUFY3NlpwZllwUXAwRTFYVmNvQUJLTnNOMGhmbE9QMHI0SDJIUE5mSnpXenZBdDRGXzBHZXc5SlRyR0t6Y3pVWEcxOFh2OWRkeUxPdjFSVVFEZ3FWeUJpNlAwTGUxZEkxZmwyMXQwNkxlTERuVGNXY3lqcDBBSnRHS2xPejJBT21WWktKTFhLX0pGOGY3ZUVIby1ZTjAweWQwU1dZNzVFMEE5SkZkWjZPQUdjMVU4WkR0bTdMU1JyaHpGU1JFaDA0WW1GYmFGTXE1RjVrNG94SVhxNnBwUUNyV3VfbGJOZkFpLVdYbDdISUozcVRvbTI4d1V4U1NIVkYxUWNwU0ZEbmhiazROT3g4dkh2RlZfWkhIN0J6Z2p2SdIBjwFBVV95cUxQQlMtSUpiMFVmOTk1a1dnTGZZdDhJY3prb0dDZ2VjWjVJZWlXTkRZODVTWmVQdjJKU0RsRzMxNHVqQ0p6TzlUZ2V6WEtWbDFFMmt1c1lTZGFfYUlEMG1Dc2RwelZNc25iUnItV19MWkViTmxGZklhbjBXSV9DUDJJVTRvcjZYR3I4SjVpdU9IVQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "哮喘"
+        }
+      ]
+    },
+    {
+      "id": "e7b22d4a7187",
+      "title": "姿治通鑑：跑手訓練突增招阿基里斯腱病變- 20261214 - 明報 Our Lifestyle",
+      "published": "2026-12-13T20:30:00+00:00",
+      "summary": "姿治通鑑：跑手訓練突增招阿基里斯腱病變- 20261214&nbsp;&nbsp;明報 Our Lifestyle",
+      "sources": [
+        {
+          "name": "明報 Our Lifestyle",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQY24wd2FHUlM4UGxyN21oMUFxR2s3cGtyQlJPVnBKekpkSGVNRDZKekgyWEJhRHRFWmZhMklORkpuQXVoSXU3dkc4U3JRUW9MU0owclZLbDlYZmRaRkdhbjZWcWIwLU9fVG13R280LVNSVVNyWVoxNGt4UklLcTM0OE5XR1FTNHRybXAwcko0Wm9ZSUJXSnJGTUZVN09hR1lHSXNRQnFVZTRxTWFOMXppOTZSMi1qVURCSE5hUjFTZEVRSmlGNzYwOUZxSEhqU0w4UjhtNGxjckpSYTd6LXM3M01JM1hJR1ZqcThGWFE4bXlGbmMwc1I4d2RBdXBtQ1ZDRHlXSjUwT1RSNHA4SDgya2Jra3pVYVBha2thdjFvd0NFbjFlRDdxQWk5dWNZNkVDeWNXMzlBSlFaYm9QcXlHd1hhblpicXZ2OEhCc2Rxb2RVNHJl?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3404c3c0e3b7",
+      "title": "麻疹今年12例 出國前2至4週評估疫苗",
+      "published": "2026-12-13T15:00:00+00:00",
+      "summary": "麻疹今年12例 出國前2至4週評估疫苗&nbsp;&nbsp;短新聞SHOTNEWS",
+      "sources": [
+        {
+          "name": "短新聞SHOTNEWS",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tMjhWVFB1Zzh3NExQdkplMGZOTkNzNnRCc2Fwb0Y0Q3hZSGZVcGdMbV9QcDk1YnU4T2h5aEtDTG5KUVppdDdjWDNWX2wzdy16dkZMeQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bec6255c5622",
+      "title": "香港大學人文醫學中心重新啟動 開創跨學科醫療研究新篇章",
+      "published": "2026-12-13T14:32:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "www.hkcna.hk",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JSlQwVDVET0Y2clVYMDc1OUVyd2pzdFFySlBTaklRYlNjLVUyNkdTV3NZVjl4czNIcXNRT1o0WFA2VmF6ZllGRFZ3dnZJMTNmQXd5YVJUVFZ0NXViOEtCc2d2Q3I5dW1YOTZ5YXNpOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b94642709592",
+      "title": "方力申中風父出院回家休養 抱愛女Isla教做握拳手勢為爺爺打氣",
+      "published": "2026-12-13T14:15:33+00:00",
+      "summary": "方力申中風父出院回家休養 抱愛女Isla教做握拳手勢為爺爺打氣&nbsp;&nbsp;香港01",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQd0RfQ2FOZXZMTUw1SHVsQzQtR3hRMW02dTE0Sm9vTTVqV1FsdUFtMFRaZFRKSEpKWWRlV1NjSzNDMkZtRjByOVFXeG1qa2Rad2xIRklSLURicHVmUzlUNE5ySzN2eDNpbVZXX3Vjd19QS3J5NVBDblQxT2VvVVdWTnJ0bURsM09tcFJ1bkRjRTZiSDVsRnFRU1ZTVnJreTZYUDVzdl9aVDg1ZHp1Ymg1SEJnUl8xQTY5NmtmODMtdjM4TlhwYkNZU0ZRS255RjBrLUxoaTBXWkZtZ2ZsWXl2VGVKLUZXQTNlNXl2UG5aZEVfT2xZamgwdzI3T3JQV09URl9xZkVGLXpHV0xhc09tMFVublF3NXBJZFo1R04waHhtYkZrcWk3d29ZQm9oTWV4YkRUTkRSM1V0ai1oOVVvYVNpTDRXdmR5OVNEUXI3aDg3VUpZSDVxTXlENkprSHpFV1M4OURIaFFId0lFMW9uZlpaeXVWVFJkVEVYdGhKSHQzNjFNZzl3VXlLS1FlUXlhSFRscFFPd3lFMVN4dkFxMUJtOE9hVnpvMWNsWmFyZlJXU1Ey?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風"
+        }
+      ]
+    },
+    {
+      "id": "4459b5316ed4",
+      "title": "她與病痛共處 亦用畫筆療癒他人傷",
+      "published": "2026-12-13T11:38:53+00:00",
+      "summary": "她與病痛共處 亦用畫筆療癒他人傷&nbsp;&nbsp;Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaTRpanNXM3R2eEVjemZPSVczaWRyaWxlWUhlY1UtU0Y2a2xVbHhmWWJ6Z1ZWVHhSYkNGQkdMOUJ4N0NBZ3U2QlBGVUNpNmFJdXV1elNERDlWU3pab0VaeFpxRnZBN3hiM28yYXR2b0hkV0RlSWtBcW9OX08xYzdxeFJVaS1nS0VEOFg5akVXYXZyNHEyaDRZMTZHeF82WWNWV01ERTNWUDRlQm4zLUd1X2diWjFsaVd5ZlBJcXJfclFNUzBHOTFjUUJGbGtELUlVWnRTcHJsbkNQdXl4bmVreHBCNFJqdTdNNWEtUDFWMk1jRFR3Wm9MRndoZE5STnUxR3B5SXJVRU4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a025ff144d42",
+      "title": "長者優惠｜香港中醫醫院一周年 長者用市場導向服務門診新症、日間住院及24小時住院半價 (17:39) - 20261213 - 即時熱點",
+      "published": "2026-12-13T09:39:18+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "明報新聞網",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdFJkTUxESHpzUGs0c0tjWDRrQ0xhUlZvWmo3UnZjcUppTHc3MTRKR2RyMEFUbVdKV05ZSkQ3SFJCeGFsQmMyWm9vY3h3X2JvZDRtd0p1Q2lRVEp2cy13dUI3ZTlsSkpWRGZveHhNLUtxdXVtY3hPWDdXaGUxaDlXbkt2UHNiRGQxMzgtei1ZSngxdzBjTjlVbmR1ZmZxSVdNSDVhcnRRYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "720b2d9df3f3",
+      "title": "方力申帶女兒為中風父出院打氣 Isla握拳表情肉緊萌爆 方爸爸曾一度右半身體完全癱瘓",
+      "published": "2026-12-13T09:03:24+00:00",
+      "summary": "方力申帶女兒為中風父出院打氣 Isla握拳表情肉緊萌爆 方爸爸曾一度右半身體完全癱瘓&nbsp;&nbsp;singtao.ca",
+      "sources": [
+        {
+          "name": "singtao.ca",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQzJ3NVlFdm1OYkZ3T19JMDZGTmEtTl9RYjc1VTJGeXcta2NoMHI3emlBZmNWNFJGMWZXUHNQR0hkdUVpbURGZEp4aEh3RXdtdG9CR1RZLURqNHJ1d045eEJ3anBzTlBkQnZkQ2FldzJjQnFCRG1ISDZQVWd1cVlwVVMyZUVObXBpN2NyOVdxVGV1N2tYQ2FQLXRxVFBPb3Q5RlVOYmxPSnpVU2dMVGVlcFNEQXJ2STNoNjhBTGdBb3A3bkV5SUVwWFMxQWMwZ2VCYmg3QVZTMjdCdm1lZTJ0Yi0tRjhlcUtsdXVMcFoyYjNDaDRIUEZXYXc1YnItbjlmZkU4?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風"
+        }
+      ]
+    },
+    {
+      "id": "07f879aca52d",
+      "title": "方力申父親出院康復中 全家打氣 中風一度致右半身癱瘓",
+      "published": "2026-12-13T08:30:26+00:00",
+      "summary": "方力申父親出院康復中 全家打氣 中風一度致右半身癱瘓&nbsp;&nbsp;Singtaousa",
+      "sources": [
+        {
+          "name": "Singtaousa",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzZ6MzY0c2xTdnVBaG1CTnU5RlBDdmt3dW5yaERCeTY3MnRoOVBTMXdiTjVnZjd2X2NXS0hQd1h5Y2R3d00xTlkxMDl2T05CRTlYOEE4eGFodDhfRFRmVUNiNEdxeW5tMVNMeDN5YnduMVVvVzV1bDZhWXVYdXlDWldnRkN6Q3lDQmdBOUln?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風"
+        }
+      ]
+    },
+    {
+      "id": "1113ba9101c4",
+      "title": "香港中醫醫院至今有16人使用24小時住院服務 即日起開展周日門診",
+      "published": "2026-12-13T03:20:09+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "紫荊網",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUTRfX1dCcG1YTHNvYjY3TVA1djVsVFN3Qk1objhtT1ZfVzU4Sm1Sd0V6Vm9FcUNDZUxQWWxIeTV2dW8wYl9lQk53czZ6T2txNmVsWTNiVUtyZEtDVVIyek90Rkt5X3pGY3huc21PZ21GQl92WHJaX2FHMUkzdDNOMnZjaU9WUmJLaVZOSDl4UGw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "04c36ad6fe63",
+      "title": "香港中醫醫院開展24小時住院服務 兩日接收16名病人",
+      "published": "2026-12-13T02:45:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "www.hkcna.hk",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2eWFkMGgyTHp2RmJqeWlJaDBGbnFnV1NtMXdlYUZZS1VNTGRlWWxUaC14OHpveEFJSnFlNnd0a1JGVy1OZzhlOGV5eEdsbkRBbmNvNWVHVDQ0TUYzdTVHWEpxUk9zUm53eGxlTTdUZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c73ac0b773ea",
+      "title": "港大菲臘牙科醫院系統爆資料外洩 涉2萬名預約病人身份證號碼等",
+      "published": "2026-12-12T16:34:11+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPVTN0a1cwQUdNVXMyZGR5Q3ZIRVlKV3VsQ3o0aDNUelNJYS03M2R2QUJiUThwcU0yTEtqaDIwR05QTmE1bjNwNDFTR3IxSHI0SnB3czhXbHM2aW5yME1kb1BQX05UWkFNQ3hPX1JjcTZhZVp5WkZLcUo4MFFhcmoyNnR5M2pycGI3ZjZ5TlR5Q2JiWGVDYnJ1dDA3bEZCNGo4U0NKTG5jNXZYVHJ1MmdGSGllUHJLT09OUUlMaTRzck5ySGJDSXgwck5FX3VFUzl5R05wLVFXTkxVaFlLZzVOUDBhalN2OWJTalNrcjhwelotcnRhdGhneHlpX3J2VlZBTVlWNTI3YkJrLUJuck55UkIyZHhrXzhqODN0Zy1MMFAwZzY0WVJsYVhmOHRMSXcxaWt6Q3FaODBHcmRPVmIyLWpBNFRuWmFOS3BsUkhrU1FPaXlUblZBVkFLWnhwamVLQWJ4YXpudFdNWjMwNGxVMnFmMlZQRmlwVXRDOTZ6c0s5NVZtaUY1a01JTGVEOXJQbTFvUzRoYXRDU0pUaVhRRHNUZW9jODVWVGNCV2hrdDF1bnpmNjExNFR6NXZtSEY1akEtbzFZcWg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4b24c90f8a8d",
+      "title": "39歲婦女反覆流產苦熬7年 茂盛醫院第4代AI試管結合免疫治療助圓夢",
+      "published": "2026-12-12T11:36:08+00:00",
+      "summary": "39歲婦女反覆流產苦熬7年 茂盛醫院第4代AI試管結合免疫治療助圓夢&nbsp;&nbsp;https://www.atanews.net/",
+      "sources": [
+        {
+          "name": "https://www.atanews.net/",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oZVp0UFJRMkV2amJzUkdEWTFzUms4cE9hb0c0NVN2eUNnaUdFTHlQbHJhQklxLXFHQ2RKaFFzaFJrTWVkS3hYcnRuTFA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "658848124184",
+      "title": "常吃7類食物降低大腸癌風險！鮮奶、優格、青菜都入列",
+      "published": "2026-12-12T06:54:54+00:00",
+      "summary": "常吃7類食物降低大腸癌風險！鮮奶、優格、青菜都入列&nbsp;&nbsp;Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUFJCWlNTMVBRbTJObjNoRnJ0b1p2Nm5nbWdvakxLU1FDN1hNaVFSdEhkeE9VSzJ3SHNOeWEwOU9Dc1d6UU9zOGZaVGxEbnEtWXdMT2xqTWRrYjJ0MXRnb1NxUzNPWEMwSHAxSDhYQVNhT3FTUmNWVmRnb09ISXQ2cXI3R3pKMm1hdjNTWnVIcWliMUFTZzlUbHNDTFEwbndNbmh3aFF0emtKaTI5ekJPVEdnQlJndFJFRWc4V2owUExjVExvV2ozWnMtNEx0bjNfNGxEdzB6TEtyOU04UUsxY3FxcWxZRmxCLXFRbG5JRHZ6WS10LWdNMUg5SS1meUVMOFY0ejVmcnlEOVZPYWZkQkhzcVhYQ0ZvUVppcnJfNVZGbWV6QkE1NndjdWRURUVUeXUzQWZGSzJGaS15MXVPVnBQZXlzdks1UXlybUQwQ0FvVk1h?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸癌"
+        }
+      ]
+    },
+    {
+      "id": "92cce5cac9b0",
+      "title": "姊罹肌炎弟辭職照料生活陷困境 新北隱慈善會捐13萬助就醫",
+      "published": "2026-12-12T03:42:19+00:00",
+      "summary": "姊罹肌炎弟辭職照料生活陷困境 新北隱慈善會捐13萬助就醫&nbsp;&nbsp;自由時報",
+      "sources": [
+        {
+          "name": "自由時報",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QbGplSmtZRlZLcjB4TUl5cVJGdVhfeTYyQkJPam01VExVVGdBdHFrT3ZmX1B5bktVU3gzMnNBSFhkRV9SSkpPUXhYTTVnbGtuMUZnZERibWNCUUNSMDZjWDlPakbSAWpBVV95cUxNVXZBZ0ZNaUVJRHR4ZUpMR09lSjZKMk5wYzJYcjdDYk9yNWJyd0Qwb1pIakFqMGlsTWVCZVJaUmplYnFkMWJ1ckdCNnFQZ0psQkhwb0RuWkdXT2ZiQ2Q2WVBxTG5mdjFsdVRR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "肌炎"
+        }
+      ]
+    },
+    {
+      "id": "05dcf1ba183b",
+      "title": "瑞典成立健康實驗室 結合AI馬匹研究跨足兒童糖尿病 - LIFE 生活網",
+      "published": "2026-12-12T02:14:51+00:00",
+      "summary": "瑞典成立健康實驗室 結合AI馬匹研究跨足兒童糖尿病&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEw1X0VyQnJpZVg3c0RvQkpFc2ZOenZybEFkakx3X2l6T2g4VFBvSTNDd04xNm9ncFlfMHI0MWdBdmNJWEFMUy1wTkk2c1lCN1ozVmxVM1NwWkVkT3hlMll0TnRKMERpUmlGWllaOVY1SXU5R21jS2wyeEotNmJMcmZSbXNHZkRpTXMwOHozU3Z2b1hrSlNlQVlzdDZCYXpTYzhYUTNxY0JaQUNZTkpabjB6VTJtOXJuR2Q2SDRDU3hya0wxb19WM0drSVVTU3psQ281QVZrYU80NGZQNEJuQ1lvM3JoNlhNUGY0T2RnWERJS2IyYmh1VEZFRHgyTlNiQ09PVlNxdVZjV1ExcThWWk11WERPNzl6bE9DUXp4eERDcnhpM0xwT2dQYS1XYU5Wb0poSnFmRmcwNjRNamx4MHZfMXFuekdoRER3R20tZ3ZtV3M?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病"
+        }
+      ]
+    },
+    {
+      "id": "f9961c3f7c5a",
+      "title": "谷歌AI眼底篩檢破百萬人次十年研究走入診間- 寵物新聞 - PChome Online 新聞",
+      "published": "2026-12-12T01:49:55+00:00",
+      "summary": "谷歌AI眼底篩檢破百萬人次十年研究走入診間- 寵物新聞&nbsp;&nbsp;PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNUlvSHA2OWxfQTdQeWxGdmZXVm9CYVk4SkFtSzQyQVlRbm1MT05BNVdJa3BvajQ2aGh1LXY1WUE0YnpOelJ0eWVFb1lOVTdmYXNXRGtfQXdzZmJQSjkyTmZqYTdxQ040YzlVa2pYWjJUVFVCeml4VmFLVmFiRVd3V3NCSU91dmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "baa1f944c64a",
+      "title": "香港政府新聞網- 瑪麗臨床服務下月陸續遷入新大樓",
+      "published": "2026-12-11T19:38:31+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港政府新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNlBPUFFMUXU3N192WllTRFQtdkVrNDJSb3E0R1l3SlBkQ0hsTlRON3V3bEdvU0JIdERSX1c5WmZLNUdLWU1VQ3h6Zmp4ZTZKa3NKZjBqN01rZ0FEalozTU10c0xYRGVrc3dUZUJ3bzBrRUZaWk1VdmEtRjhERVJJXzhDdWNEekRF?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "00782b73b79a",
+      "title": "恐怖蚊叮｜哥倫比亞17歲少年慘變「大象腿」 脊椎側彎眾籌赴墨求醫",
+      "published": "2026-12-11T16:50:12+00:00",
+      "summary": "恐怖蚊叮｜哥倫比亞17歲少年慘變「大象腿」 脊椎側彎眾籌赴墨求醫&nbsp;&nbsp;singtao.ca",
+      "sources": [
+        {
+          "name": "singtao.ca",
+          "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPNlMxS2xpYUFiSzRPdlVBUC1mVkRURDZ2ZmNXR0V2R2w5YmwxaVBZVU0xWXBOcHlyQkJ6RS1aa0FnV2tfVHBFQVFKQWFuVlllMVhhV19FU0FVSy1TaDRINlFtdlFtdlN0MWw4QUNwVV94TUVpZ0ZWUUtBVE94OVJnRWJtVWRZZkF4T2NIcVdCb1ZNYm0zNWZ3djhKZFFrUXlWa2RZQU9ROFJLZWs0RDZYV0swamI5ekl6Mk9La3J2TDRjTnBfYkVGWmdBMkRiUS1DNS1pSEFwTHQ3WEY0N3JhaFVYY05fczgtcC02MDlPQXE5bU01WDdJR3BpbnVBTzN5UzEzR1N3MVZIeW05U0Z1cndZWHJ4WXdSLTF1WTdFN0tURXBPckRqV1hiNHBpaWhYZXZZaTVLSlMtelFqNC1LMktKeWU3ODAtYlFDal92dUh4U1Z6dmlORmhLa0RRMm1oeHYwUmNDNWR1dFkxLVo2blJ0WnJzOENBSklfMWRWRzF6TWg3b1JVUUVjZDhDT3RRVWYyX1EybE1objg0VmxUQlRBLW0xdTVNSkhOLWdUR2tLWWFWaGtHLWxrV1ZOd9IBjAFBVV95cUxNQ3Y4S3gxSlpxdVZWRmxsMlBoN2dLQXhsY2dlR3BBNlczX1ZIVm9vYW1ETzdjNzJmTGZpb2VjY1o5UjBtdXEyd1NkSjFxWWFIWTRwOE9ZNHVodWJOc090X1M1WkVMa0p2UFdiMWVfTmE4Y0R3OUNSb2x2Nm1QU2YwZlZ3Vkg4enBrclNVMg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8fae55147d4c",
+      "title": "河床公佈決賽大名單，貝拉傷愈復出；買斷無望，年底回米內羅競技",
+      "published": "2026-12-11T16:35:00+00:00",
+      "summary": "河床公佈決賽大名單，貝拉傷愈復出；買斷無望，年底回米內羅競技&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBieXZvUlBwazBiN0Uwc3NfTHNNdy1uMTljb1BCbVY0ZzhmNkhIckkxRFN2cVNwS1AzdkEyQndCQnA4RE9DWWsxaFRISG5aSi1CYmN5cktxNWFkR3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ddf9eefe10cf",
+      "title": "【有影】眼底手術越精細！OCT、3D影像結合微創技術病灶輕鬆揪還更安全- 健康新聞 - PChome Online 新聞",
+      "published": "2026-12-11T10:00:05+00:00",
+      "summary": "【有影】眼底手術越精細！OCT、3D影像結合微創技術病灶輕鬆揪還更安全- 健康新聞&nbsp;&nbsp;PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPakMxSzBrRXJrVEZPTk43ZzQ0ck41Z2ZDd3RtUkprNXRubURhYXNHcDJ4cUJ6a3ZMZVNSdkRmdS1xc2Q1azQtaUxyZE05WTcwQmJ5TVVvZ1BlVEpkSHhmYk92cTNLaGpPWV90QUlfOHJPdkFwMG5TdDJzajVYdUdkbXoxbWJPSlhqN2lmYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3e7d500b5de6",
+      "title": "遭蚊叮咬「1罕病纏7年…」 左腿竟現「巨大異形」超慘畫面曝 | 民視新聞網 - LINE TODAY",
+      "published": "2026-12-11T09:11:44+00:00",
+      "summary": "遭蚊叮咬「1罕病纏7年…」 左腿竟現「巨大異形」超慘畫面曝 | 民視新聞網&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yNk5leVNqaDlhal9tbm5CSlVCSUJFNzdKNFlUYTI0ZnlXSGxFenp5QjFUT082Mlh3Mi1CWXBENUVCODJHSFg4ejc1M3lNZXNyU0Y0RVh3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8d86fce7af10",
+      "title": "遭蚊叮咬「1罕病纏7年…」 左腿竟現「巨大異形」超慘畫面曝",
+      "published": "2026-12-11T08:26:32+00:00",
+      "summary": "遭蚊叮咬「1罕病纏7年…」 左腿竟現「巨大異形」超慘畫面曝&nbsp;&nbsp;民視新聞網",
+      "sources": [
+        {
+          "name": "民視新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDQWw2NEpmZERRWUQ0RVg4TnJyeE1ZR3NyNllkNklBUGN6d0c4UEo4UXQ0Nk1KS1V2SUNTNFd6NnRseHBHMnhNX2ZaM0xCRk84ZkNva2dDbW5RX2RuMGw5aQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "827d4c3a31f9",
+      "title": "10歲被蚊子叮竟成「大象腿」！17歲少年苦熬7年　拍片求助總統 | 國際 | CTWANT",
+      "published": "2026-12-11T08:23:06+00:00",
+      "summary": "10歲被蚊子叮竟成「大象腿」！17歲少年苦熬7年 拍片求助總統 | 國際 | CTWANT&nbsp;&nbsp;CTWANT",
+      "sources": [
+        {
+          "name": "CTWANT",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50YkZ0R3ZjYWJkNFFaYXZlbThLYVF4aFAwNVBKeGotOWxoQjJjWHhoZE1vb0tlZHhyRy0zaVhEazBVdy1NaUtZTU85Z0kzV3PSAVRBVV95cUxPVG4zY3RrOWFGQTJhRVRjaXkxMDE0d0pUNEZ0cHFNSEJRcFE2Y2lqTHlFSWpNNVRGZk5ydk4wSG8tZV9aNXdISV9MelljblprN0RSMlU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c8de1b6d5855",
+      "title": "方力申北上賺奶粉錢撐起頭家 台上劈酒來者不拒",
+      "published": "2026-12-11T08:14:38+00:00",
+      "summary": "方力申北上賺奶粉錢撐起頭家 台上劈酒來者不拒&nbsp;&nbsp;on.cc東網",
+      "sources": [
+        {
+          "name": "on.cc東網",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzdBdHpDMzNzU2ctNGF5WlVTMUtwU1loSGpXMU5lV1dFcFNqVjdnUXJuT0pwcG5obVBwdTA5SWQzZERqSHNyS2JnbVowendWWEl1X2VKSlc0ZTZrVkdibjMxLTAzRVdYRzV3SmhiTlJyYS1YZWJsdEt2ZjFObXRzckdCdzB4OTcyb2JtdlVGZDUxVVotX01n?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7a277d95b845",
+      "title": "跨國臨床試驗證實 App個人化指導助高風險孕婦防範妊娠糖尿病 - LIFE 生活網",
+      "published": "2026-12-11T06:58:47+00:00",
+      "summary": "跨國臨床試驗證實 App個人化指導助高風險孕婦防範妊娠糖尿病&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNLXZYTW03eWtxVzdwTWxKdUdaRV9hYWd3TEh4aTV6anMyeGw5M3FxcWZHUUxfUDFZcHRQOElpZXRHX3g4UHNPUWJsV1VHcTRJdVlUaGJNSjlzeEo3dnVDWjFRQTdkVEdOdDJKYmV2dm9sUFZkNE5fendSaEhEV1lNS21iZ3UxUmtweGFtbC1yRW9XQW1ZQTg1b3BqZkN6VHBVaFBWbGhYLUx6OERCWFFaUldPa0FpMm5fZFdFbWs4MG8yN0JBRWVnRDQ5aGN0Qi1HQXgzazQ5eU5wQXRBUDVSM1ZSQjE4aWRGWE5BX29PNERhUDBpdEl0OHpGN3NoNlM1MlZDcndJeHNReEVfZTFVaUJuZkx1UTZhemVxY2lKQ1JZSFkzeGNUblNrUjlIeEh0QjJ4WHZkUnlUbmFDdXhJM3lKTVhlbzJBa1FsWHBEYlVFYzc3b1JvU25XZ2hpLWd6VUR6cXlGTGdKMTNBQ29xQUhBUzhCUzBMLTBzdHZvOXFNV0tq?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病"
+        }
+      ]
+    },
+    {
+      "id": "341778d2add7",
+      "title": "17歲少年「被蚊子叮」小腿腫成異形！手術竟需9千萬 他拍片求助總統：我也有夢想 - 鏡週刊Mirror Media",
+      "published": "2026-12-11T05:17:00+00:00",
+      "summary": "17歲少年「被蚊子叮」小腿腫成異形！手術竟需9千萬 他拍片求助總統：我也有夢想&nbsp;&nbsp;鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGOGtCX04wbnplTmJGejRxNlFrZVJVQWdSTWhRWUhjWG5HUmJ1MmlfQ185aXJKS1FrZmY5WDdIUkV0RnlvY0VrWFdONHRYMkR0Z0hXNElrU2tGUUN6c3JzLXAzNEM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "25537e39d5b6",
+      "title": "肌肉量成抗病盾牌 研究：多11公斤中風與糖尿病風險降兩成 - LIFE 生活網",
+      "published": "2026-12-11T05:04:30+00:00",
+      "summary": "肌肉量成抗病盾牌 研究：多11公斤中風與糖尿病風險降兩成&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQTF8wa3ZHNVo2dzBFMnptVlVURmgtbGtCX2RkbGh3RE00SGpuZU0ySnQwR292N2liRW1oWW84elRVeUtwLTVDREhPcW9lZ3RLU283a1gzYkFieVJZOFdZQl8wMUhyM3E5UklFbGlxc1R2bEIxTFVVVmM4WmhVSmxxZWZiVGR6MHFhSWRJSm9xaEI1S0F2MTF6T1dObk9CemlNeVVSS2tWOHl2eHhicm9kNlNlZGZBUUwxdGI3bmNmbnRxcnoxZmJ3bXJwOTMtd0hVOEo1Mzd5S0ozY21QaXdvTnpqUnBJWlVORXJZd3JBa0U2QUFZN2FxRlgyZC1jMzNlWnBQZ2pOREFzXy1GTmdtcjM5ZExwSE5ndTR1VzA1MjRjUm41c3RWYVhNTHJzcW5kWF9CNDdlajlLaUdOOGlfZkp3WGdzRmF4WTZtOVhndFVybEJfX1ByRTdBQ1FCVDVYQ3VSd1NuWlpHYk5B?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病"
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風"
+        }
+      ]
+    },
+    {
+      "id": "831656aed693",
+      "title": "NBA／上半場鎖死三巨頭 活塞少康寧漢仍賞76人本季首度2連敗",
+      "published": "2026-12-11T02:39:42+00:00",
+      "summary": "NBA／上半場鎖死三巨頭 活塞少康寧漢仍賞76人本季首度2連敗&nbsp;&nbsp;UDN",
+      "sources": [
+        {
+          "name": "UDN",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMR2J4ZHhKcFpNSWFEMDhIcjVqdTB0Nkxsd3h0blhLNDNWV1FBQkdsQ1d0M2diNlpxMlAzRHRxX2FscVZndXl6Tk84VkRGenZj0gFWQVVfeXFMT3drSGJySFRPb2VPLTdlOHdlR2RqQTBucG1PV1ZNcHpXT2tIR3h2akxqRFJaeGxBQ3hLMWU0dGlGWTdudmpXYW9YOUNPR3J3MndpQk9NTHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7f8302f21542",
+      "title": "被蚊子叮腫脹變「巨大異形」 他拖行苦活怕被當怪物 - 鏡週刊Mirror Media",
+      "published": "2026-12-11T02:00:00+00:00",
+      "summary": "被蚊子叮腫脹變「巨大異形」 他拖行苦活怕被當怪物&nbsp;&nbsp;鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1STFRoVGdQNUd0cEpJMmZ2ZUpDeTNzLTF3dVpubW9ud2JMdnlUcENuN2NLS21PSWh0OTBiWnAyX2RZanNvU1VQZWY0dVk1UFd3R2NwWk9ETHJUQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a51febf8190c",
+      "title": "第二型糖尿病運動指引時隔14年大翻修 專家示警光走路不夠 - LIFE 生活網",
+      "published": "2026-12-11T01:16:20+00:00",
+      "summary": "第二型糖尿病運動指引時隔14年大翻修 專家示警光走路不夠&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQSzctQzVSdHNIY0w5b09sZEZIQTlhUFU2aXo0OHNFOTZrdElldFZaRktOaUswclpaWWpaU1VoanNXTUdCZmhhMi1SazY4dzBqd3ZqVTJ1dE41WW5Yd1ZNdHgwTm14WFdzcVNXcFZpMllnTHlQSGtES3JRT09QVE9VNTZuUTVuRndwVndIaWRFeG9xRVNyS1ZOOFNwR0RoVDc2NFRtX183QWRSVURmYVgyakkxRjB1cG92eDdTX29SSWN4STVDZ1FpY2tieHRrTzlmY1pJY25kTlgybFlId0F1LUlETHFHMHREZ29MbTVNMU1wMHVYeUVSeFlQUEt5NFVFLXBTTlMxbTFDTXhzTVpUZ3VQZkxqaU4zejVua1FEcWZodGRCNU1YZmY5YnhBaXk3dVlaRTg5elJvUlVrZklzZFU4cEhrY2NYVm41YnFsQmFnbFFnQmJ5RDNzUFRrakV0SGczZ2FiSWFkaHBDaTg1ZHJKMDVwcHM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "type 2 diabetes mellitus",
+          "keyword": "第二型糖尿病"
+        }
+      ]
+    },
+    {
+      "id": "8039761e4e31",
+      "title": "照護線上》RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問",
+      "published": "2026-12-11T00:00:00+00:00",
+      "summary": "照護線上》RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問&nbsp;&nbsp;自由評論網",
+      "sources": [
+        {
+          "name": "自由評論網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒"
+        }
+      ]
+    },
+    {
+      "id": "b9ad86506d31",
+      "title": "JD Health International Stock Advances 4.3% in Hong Kong",
+      "published": "2026-12-10T18:10:56+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1dSNmVmV2RhNGJlOWxDMFpaU0dERkFEVkcxN2ZzNHJmeUNfc0NNZnN3M2FDWkV1R2ttSTFzeDVtOHd2Y1h2YW45NGZJUDBKY0dzc0VtTHBEUGlyWFk2TE41YU54am92WmNFNFhRS2YwX1N0ZURfbmg2WmhsZ3d4eTJsekd5ZjljSjg4aEFmY2xZS3RiUHN5VkVKVXRtQWdkRld4WHg5TQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "aeaec15d93c6",
+      "title": "方力申中風父親即將出院 透露其健康情況難離港出行",
+      "published": "2026-12-10T15:44:59+00:00",
+      "summary": "方力申中風父親即將出院 透露其健康情況難離港出行&nbsp;&nbsp;on.cc東網",
+      "sources": [
+        {
+          "name": "on.cc東網",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHNRMmMtQzhSS256cFFKck1GeGZXSTZJUXh6cDBQS2JtNEhjWEtPNmlncGtRQ3N6YzU5SWRCeWlNU1hDYy1DZ1F5UDZReGhyY0tNOG51SkhBSU5ydk9Yd0lNX2ZmNzlDSzdFWl94cWZNY0xWTDB2ZUdEWTdmUWdtWkVodndOVEI4cEZVYTl2OUEzV00tYUVF?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風"
+        }
+      ]
+    },
+    {
+      "id": "93e02c03bbc9",
+      "title": "爬兩層樓就腳軟、眼皮冒紫紅疹！醫揭「皮肌炎」警訊：拖延恐傷心肺",
+      "published": "2026-12-10T11:50:00+00:00",
+      "summary": "爬兩層樓就腳軟、眼皮冒紫紅疹！醫揭「皮肌炎」警訊：拖延恐傷心肺&nbsp;&nbsp;民視新聞網",
+      "sources": [
+        {
+          "name": "民視新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMeWNMQm54ZDlKQ0pITUtrN3pRZ2U4WmRNNm1UbVd5OFhUaEcwRTZ2c01aMWM0WVlYa0k5RnFaX01yRVhHLW1XQmt3Mi1NMDRwRVJ5eGdodHBjM0RyNllrOQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "肌炎"
+        }
+      ]
+    },
+    {
+      "id": "2012237b464c",
+      "title": "名醫推5類食物防視網膜、黃斑部病變又顧腎！藍莓、雞蛋都入列- 營養好食 - TVBS 健康2.0",
+      "published": "2026-12-10T09:04:01+00:00",
+      "summary": "名醫推5類食物防視網膜、黃斑部病變又顧腎！藍莓、雞蛋都入列- 營養好食&nbsp;&nbsp;TVBS 健康2.0",
+      "sources": [
+        {
+          "name": "TVBS 健康2.0",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lUjZaa1NoUGdBcHl2N2U4ZE1Xc3Y3S19SOUNZckdfNzNfVHIxUlVGNFBfcEJzZXl3YVVEZWt5MzBDd3RiUFNJUWpWSnczd0l3ajNXSzVn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "64e1a6f62a08",
+      "title": "無症狀不代表沒罹病 專家解析第一型與第二型糖尿病關鍵差異 - LIFE 生活網",
+      "published": "2026-12-10T07:35:21+00:00",
+      "summary": "無症狀不代表沒罹病 專家解析第一型與第二型糖尿病關鍵差異&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxPTFhsSzdSY09ueUpXTUhuazFSU3p1WkppdmRrS3U3S3kyYzBDVmN4OElHUk01RWZRU0VUU2FLMklXazNYRDM3aUpSdE41NVlDR29DOExrcjI4Qm5aOHhRQVJzSFlUVk1wcGVfSW1rWjZLRVNUSmc5TkhlZjFMeVBTa2E1Zzl5NE0yMFZwUHJ2cG5GU3ZOVThXOTlDLUZXTHQtc0pRUjQ4eXVSQUVROGotVU9nazJLVTNYbmU4ZFUzbXdUekI2N3VDaGRNR3A3MVl2U1R5OV9Jd2F6WEEyMDYzV2VNU0hOeDRxNktCWVZQV09udGVJa3lXbWdjeFd3VjNFTmc1QXM1OE1mY0xjbUR6UDdwTU1ocENlcVo5RjUwdnQ4di1yeE9MLVc2NmNwUmNjRS1LY1BQTHlISklQM2tuQlA4RUt5SFhXVVhPWTJHZXZ6a1VJMmR2c2NLY3JWWlJiaDFEWlpqVlVzamJIOVB3OFBRQVdXeGx5N0NGWlk3bEVvTEc0NktNRXlVUEg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "type 2 diabetes mellitus",
+          "keyword": "第二型糖尿病"
+        }
+      ]
+    },
+    {
+      "id": "dae8dfa47b7a",
+      "title": "看手機文字變模糊？小心視網膜病變！醫推「5類護眼食物」",
+      "published": "2026-12-10T07:00:04+00:00",
+      "summary": "看手機文字變模糊？小心視網膜病變！醫推「5類護眼食物」&nbsp;&nbsp;台視新聞網",
+      "sources": [
+        {
+          "name": "台視新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TZHFId2Eyd3ZWVVNBTWlGaDNyZjAzaWpfaXo3Z3ZndHl3eEw5N1lRdUpTVElNYkJJTzRZZU8wN2xaQVl3YzhEMzk0cnpBTUJMOGpRbkg1OA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "80b374d4e057",
+      "title": "看磁磚線條竟扭曲！腎友以為老花眼險失明 醫推5類護眼食物 | TVBS - LINE TODAY",
+      "published": "2026-12-10T06:35:25+00:00",
+      "summary": "看磁磚線條竟扭曲！腎友以為老花眼險失明 醫推5類護眼食物 | TVBS&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lR3V2cXRjS2YtdEJPVU5pQURiMVJacWR6ZFJXejhwLVNiUUo1QllYVW1VQkV6V0tXbzdIY3BXX2U1dUh2V1ZIYWxZLXVnSldRVDBiRzNR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ee88bf5a4628",
+      "title": "香港政府新聞網- 中醫醫院周五開展24小時住院服務",
+      "published": "2026-12-09T11:21:23+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港政府新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQy1zb1Nfa1ZXNkx3STBQUEF0Y2NTdDBMcmswNmw5SGVyQ3MzS1hBR1FkNVhCRG5SdWExTG54MDZ1ZUVPYlJPaEZzdnA4UjB5ZHRGSnh6S0RueG82QzhfcUZmVFhpekxoZFplbzhNRWtlblBNdmtaUlF3UmIzR2ttbHZOR3BEalBB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5adb639a5041",
+      "title": "藥物及醫療器械監督管理中心成立",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港電台新聞網",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSUEZTa3NvVWltSXRidVdDS09lWEhGdW5mdHBiY2ZBNHZnLW92a0s5N3dZbmVLOEt4R3Nxc2NNZEdsVXMzX05mWkJqTVR6Uk9DUFc2VGZTZnVjM3UxV2hSUXdzM09QNFNIOTFmZThSMA?oc=5"
+        },
+        {
+          "name": "www.hkcna.hk",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84c2k0MUJHd3hSNHhCckhsSWotNnlXenJ1eFNmbTBmUEwwaDNzV3R5N3BwS3IwYldFR1Nhd2JLdFgwSGxyc0JXclBmWGtPSVM3TTRYZUlpaVBVZmJzcGJYVGtyb2MyeGlZeWtydlJYcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9110698d7556",
+      "title": "香港政府新聞網- 香港藥械監管中心揭牌",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港政府新聞網",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XT2JOcGxITE01eDdxRU5PSm1MakJEYzZ5Ml9XSzRDTkVxWlNKLUpFdHZkVHREUTdMR3JLTzh0U2JHcnhqYWFSLURtTUZPS2kzOWtDQ1F3OFZMdUhrek1VTUI4U1U2NzNoSVowdVJuXzJzbV9MSW5mWA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7326acabc776",
+      "title": "行政長官主持藥物及醫療器械監督管理中心成立暨首屆會議（附圖／短片）",
+      "published": "2026-12-07T04:32:19+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港政府資訊中心",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0bUd5enkteHR5c3VpcEN6MGVHWG9Uc21tRDZONVpPZ19tSndnN2JzSnFiSHBOb3lSWXVRcWJfdmo5UGFnZk9SU1JaQzRGeDdEZnVfekZPekRHTUl3UEw4SHVkTXpSNnRZMFJIVjB5NTM0Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8865520d84c9",
+      "title": "HK unveils Centre for Medical Products Regulation",
+      "published": "2026-12-07T04:24:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "TVB",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc012M01HaGNROXVzcGFnWmNOLV9GSVI1eTliX1Y2UDdpUU96Qjl4VS00RkNYVVlLeFJQelRtVUZNXzhGMXc4X0xyM0VpbHdRcmFsSUtpeWY2UWNXYzR2MzVlSk5NMXZEZDNaSFFUUHdjNzZ3U0d5NEt4UU9DYUZKVQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "99ba39be44f4",
+      "title": "衞生署接獲通報 浸會醫院網站部分個人資料曾遭未經授權存取",
+      "published": "2026-12-06T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港電台新聞網",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JSFNsYk9sMjdBZnpLYWdvdk9MUll4ZHJzZ0RyWExXRnp5MUdYS29ydmoxSUlMVl9GOC1UU0NKdFpXNVRYQm13NHNsblZ0N2pfdEYyRHBDaEp0cER4Z0xuVEgtUnZzT2puZ3d5dTQ3TQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "674516b87ebb",
+      "title": "Alibaba Health Information Technology Stock Slides 2.6% in Hong Kong",
+      "published": "2026-12-06T05:27:51+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcm0teXk4TFhNeEN4VUN2V3M3c0E1WjVQd3pMa1pRUkVJajhpUTJfaE1adm02ZmI3TTM2MUZ0WTNHRmlmTHBqRjFGZDY1b3A1U01HYUFzNmw5TmRyVGhRNXIxaVg0LW1kd3VfVzdaNUVNMXJ0cEZFZWVfWTlyTWpERjNCQW5LQVRmZWlaZmoyRXByY0QycjBxdjZLWjhzSjR5TFNWMndOdmU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fd1290acb51c",
+      "title": "The Woman In You & Me",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "jessicahk.com",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ia0pmRGxEVFNXazJhUDFZaWlFOVBfZi1qX3E2eEo4UFZ3TGNzOUhQWmRweUtoNlFMRldzdWdWLTBTZE9iczBsSDFJdTZ5V0Y5N0dR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "056bb1b06851",
+      "title": "司徒拔道港安醫院網站疑遭未經授權存取 涉逾千病人資料",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港電台新聞網",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oTzBjLWFydFdjUjV6M2JOY1g0VE5ualpwencyb2J4Sk56VjNyUVdIUURfN0VvY0tDUlVoV3BWVGU3bWJURkRFV3YxUG5WbWstdFFfRmhNY0ZlVmxwQmtKSDQ2eXI1LWZBTWhSeHhjTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a2dd29bd663b",
+      "title": "中大發表第四份香港兒童及青少年體力活動報告卡過去十年「整體體力活動水平」及「健康體適能」持續欠佳學校支持見改善| 香港中文大學傳訊及公共關係處 - CUHK Communications and Public Relations Office",
+      "published": "2026-11-30T10:45:13+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "CUHK Communications and Public Relations Office",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQQTNJTWNhNFNDNDQ3RWVhNFpuUzFsZkVvVXdFRzhQYUdvbkFoOVlTSEFGOE1xeVZqUnB1SDZUdmdOcDd1eUtQNkd3RnV6aVE4MVRzRTNqMWdRU0x2VFJXeWVfT1lnVTZEakRzUmVjMFJVUm1KTTVrSzloQ3FXLXJLV0o1NTdxcWdkVEtFVzlSN2hTc2hfYTAxR09HLWJ1WXRJcWRhQ2wyZ01STUdudVQ1ZUJ1RE1GVkNXOW82aXJHa21xdEJNZS0yRHh5eXR1dWphQXRfb21UV2NjZFJucXpjTzB0bHFkV05CaHE1Qk13bUM5c0xCaWR1TVBLTnluTGRiWVE1SWJTc2NyRXhyQ0d1ZFdIU1BuY0hPSmlQTHhUTnJHNjF6b2JtVzhRbjROLVdGY2xHQW85OGxnV0NfSG9SZHFFOHBKNkJS?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5ec690b43d95",
+      "title": "調查：2027年香港醫療保險成本上升10.4% 兩大疾病成本最高 亞太區增幅冠全球",
+      "published": "2026-11-30T04:45:32+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港經濟日報HKET",
+          "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQNzdlTkFiM2MxLUJHZFdQMGIyaEpxUTEtaGxqLUFKeDUwY0g1OGk2NUZQYnpyOVJQUmxQRUxRZm9MX2dXdUdhYnlkdnZoZC1Jd0duSXpBS1luWmR2WXlEN3ZGM0U0U0thbzBJbnRBbWtXWno0SDFZZ210bU1WZXFqaEZlODh2dTlfVHAtVHFYU1Y2ZlJiYXZvdFJhenI3bmtJTTNqU3EyMTRlZzVjeDlxLU1JZDcyall1eUlXak45WGVGM250bGFsSXJyaWd5ZTB2XzEzb0JkZ2JQQS1mRE5NUUhHZl9BVGJMb3pVN0MzUk1vRFIxNkU2d3JOUzROSEE3WjdaT0RvWThtV1RwYWhTeFZSb2RSQXRHS0x5MHVzNTlzQXdVNjZVYlU0cldhdXNTclcwZkZMbXdXTWh6bzFNTWoxdGp1ZVJTU0l5R3hYQlV1S3YxQ0xPVlJLQ203ejJVOWJLZkpPX0lqdjFXbWVIaTM4dUExcG85SFlod1VQbUZKdkJxbzRzbnl5TktxUnVMOHVTUFd4NS1wYmxtcWZNY1pPRXVmWmMtdmZFZHRzZnpOekFVYlF1SXJFdEZDZEhXUmRNSDhpUTZ3RlBJaFlUUUdzX3ZhbUpYM0NwRl9B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c70757546b95",
+      "title": "港台電視 31 醫研華章:香港內科醫學院四十周年 A Splendid Chapter in Medicine-40th Anniversary of Hong Kong College of Physicians - #1 於精於仁",
+      "published": "2026-11-28T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港電台",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUURWRmgzVzJkajNhZU9mcDBiU2dSODBNUHIwSzhYdThRc2JMRHVuUVVmMGd4TURnOEpCcXBmWUxGd1R5RW9uYURRdFNOUlhaamtpUEVydmdESUtIb2g1VDdLcDZKaDZyX3d5MGd2alJXUXEtanZJZVJ3ZFJwTWY2QTdB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "320a59c3b578",
+      "title": "香港政府新聞網- 社區藥物名冊下月底推出",
+      "published": "2026-11-25T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港政府新聞網",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRdWdkRzRCd2doR1k3ZWNQRnlNcnFNbW1HODF6LVdBUXpsN1NwVWRpU3JQOWdBX0wxTldJZzlSdHNLSnY1MTgyOFpiNnRpY3JqRU9nU0lnM2tfZGlzSC02aHloU2k1Rk5VQTBiNDdiTGhpR1c3OXdadw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bdc9f7ac8404",
+      "title": "盧寵茂：香港三年登藥物監管國際舞台 新藥研發毋須苦等歐美審批",
+      "published": "2026-11-25T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOWTZyUnBxWTNpT0N3VGZVbjZmRkNpcGFKYXYzQmIweXlHU3QwNWE2V3FqeXFxeENfZ29jWGdfN19lcGs2TC1MTDBwbHVja2NTRUdpazk5VVhlVjlnYWJtY19mTlJ1bnhZcnNmUDUxY2Rjd09Fcm03WlhSdlJJZWEwcEJOQkhqWk5hQVhFS3h4UkVkaWRDblNXS3lGZmV5S2J6TkZpaXNTbGpfYjJJNWliWnpjc1AtTVh2SHVqVmRYc1Y4bDJTakotOU1iZFRybTVXU2R2eEg1TXUwZWlpRVY0Yy03ZzlPbzVYcGQyUGVNeGRtWUlCS1Y0M1I3dTVDc0FZNFNtYXUyOWt5cy1PekZMb0FhRFhzZmJ4cXhDLUdTM01uWldOWnhwd0trc2xfcWVXckF2M2sta0N6bTdSQXRCZG45ZlM5OXQ0cGlKMzVhalpXVjhkaEZlOUxYVWNXb0NKWGY0YlVNRjZITzBNcEpIYmh5SFdCbnF5Nk9qbGFnb1BiWXg3RHdMSm1DMzBmVUQ1bEpqWkJ2TUpjc1FmS0U3ZFJTbk1JRWhWaE02U0w0MjhlOVdBVTRxU3hDdllBZDNjRW9JZnZfUEg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5f281aa64c8a",
+      "title": "社區藥物名冊即將推出（附圖）",
+      "published": "2026-11-25T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港政府資訊中心",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95YmQwVTZoX2ZmSDU5X2oyeUtVNzJUc08xbzY4OWlPQ2duRmh3Vjc2eWl2S0E4RVZJS3Y5T2FmMUYwOVhYT29zb3dCcXVQMXlMZWRDMkpudDFuNGVmU2YxTnR0eEt1WmM1OV9fRGVIMnN3Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "31be92e3111a",
+      "title": "由觀察成員到監管機構成員——香港藥物監管邁向國際舞台（文：盧寵茂） (11:23) - 20261125 - 文摘",
+      "published": "2026-11-25T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "明報新聞網",
+          "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxPTld0S3NZQlFHY1RuVllGQTVkS1VLcEZ6TEFOZFc0R2FvZGNCT0M2bHk5cnctU1R4ZThJRmlvNmkyUnpoM2JWa1p2VGVzRmJVMXZkREVKeDNJYWxIQ2l3aS1HbXZ3M2RmLVhlcDQzdWc5ck9yVnJ4aUVMZUVCSWJQT3c2bVRJWW9DdGd2eDdQcEVwcnJ3SXF1eHlKc3licHFuVjNMell5R25IY2tkVS1zdFpKSkVtdUxhYTVEMG03MlJmUFMzQWY1U0hDYjZLRlloM25KaWlBSExUWXhsMGQ1bHh3aTNsTUpnZFZpb1FGWjRBM2hJQVlqUE1JQU1CWTkydURjUVdmanNFRFBLVHRKU2lqVHdkbDN4MG1tYUtTSVYtdWVzdDhwV19GOGZGd3hQUUNqcy1MdWZpNklfS3ZnS1NVM3dTaFJXRHg5MzlQYV8zVWd0cjhLZ0FqbTZoamdoWDNiWDFrZnkzYkhPUXBuckhVQVFEc0VpWWhMT2ZDQm9DTGJTZDBsZUNPdG1zTkx6eTFmSlRjSWhIbXhMMkNRU1FHekdxbFdGQ1Z4N2QyTm94VzNjeTUxaTZUVTFlelNvQm9KRm53ZmdQNzJOYVdRd3ptRU9ZVU9hZTlMVzVHYlpYM0xNaGJFeUNmTm9BbXZ5RDN3a2ZuSThjdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ecd6ce613de8",
+      "title": "港怡醫院手機程式病人姓名等資料遭未經授權存取 消息指涉49萬人",
+      "published": "2026-11-24T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPeFVpcDdGNU1iQ2dRUE0yakZqWXVsc0wwSUlvZjllc25ka0Rxb2hYQjdCZTVzTldHWDVvNl9RVjkySjZySWlxRVJOenU3c0VjZGJ1UlNweFBGM29oN1VTNGhoa1lkbnpBUmhhVTFSOGQ1Q3VoTTVuVG55NWpISFdwS0pxMURpalp6a01lX3ltRlFqOUZ1X1l0a0syb1g2SzJQc2UyekpnUENiMmpvNzdLbnBTbGRSSG1yaFB4U1FJOUtKSzJuMjYxeHlpSnVrWEpiZ1J6OXRQUU9XUWx0SlRZWE5pWnhMMzV6WEFodnJrOC1MN19HelRpM3VQemM0SjZoZ255aW83N2ZLMkNaTnRSSnpOUnlWU1dUZmUzWmFOWVBwNE9iTlVQZGFUSkdVTTE2LXByVEFtMVZpb3AybWExeDV0S1E4VmxXb1R1MzdhNHl4eVFTdTBVal9wMEJ6UGJySTVYTW9CbC0xbDV2WkhkbEM1YmM2Yl8wS0k5eXJVRmFrMEE2S0VUb0RtdEFXNzR5bXBsMHFKQmhuaUxfdHBxQ2xKV095Yk5PcVVPN0QyTFFtWWhfMkVZV2tlQmhyNzZoU1JVc0pROUkzZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3944986799d6",
+      "title": "香港大學精準預防研究所啟動「香港守護健康」計劃 - The University of Hong Kong (HKU)",
+      "published": "2026-11-24T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "The University of Hong Kong (HKU)",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR2RWSVhSdkpaVEh2dXNUWjRZU0k2QW9ST0htemhrUWJZb1g4TmRrczF5bjZzV0tBamdsd2ZSczRFQ1FqZTI5TWxoOHRVWDlUekQ5NnBGcF95VkZtTDRzeVpmek1rZjNoYl9kRjRvSWFiSmNHd2N2cHR3Y2MyakdJQmttRjUzS3ZxMDNwdkJPUjR6c0xFN1U3QVhPU3ZnVEtnZnhOdGlMTnNURU9ORjhNVFBzdmd6dG5iVUpndg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "90aae5341245",
+      "title": "香港藥物及醫療器械監督管理中心下月成立 首層審批接5份意向書",
+      "published": "2026-11-20T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "香港電台新聞網",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oNHpFai1XV1p5MW5oY0VHSXg1cmFRQmtValpZdVozRl9NTnVFeFctVjc3NnZ1YW05Vk80V3FGeW5MYTR6UUpjd1hscjk5MVkya2x5T3Z4NzRoVlVrTEt1Q2NtM2JsWDgtNjJJNGxmNA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -36,162 +1464,6 @@
       ]
     },
     {
-      "id": "23f0871d0de9",
-      "title": "醫務衞生局局長視察瑪麗醫院新臨床大樓（附圖）",
-      "published": "2026-12-16T14:02:01+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港政府資訊中心",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80RkZiNWJveVozRzAxSDR2VktiUG1QVWpsTHp3Q1dvU3VpRS1IaWdvMDB2eHl3Q1JPODNaUzRIX0s4VVJzdkhnamZRdnIxOXhyN0VTNk0zQnNuOW4zOXo2RFl3d3ktZUVZMzg4d1N2Y1BCUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fe1445e02fdf",
-      "title": "心瑋醫療-B(06609.HK)12月16日耗資33.1萬港元回購6300股",
-      "published": "2026-12-16T11:06:32+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DZTI3amJVVGtETUhINmlGYzNXYXNGblN6b3lZV0RMLURzMVFYRmhlSW5Od2xlSUIwWXA0LUM5WDJqbFNfTjliN0VNN2lUQV9XNVhxU0FIRXpZMFlpVEF1Mzl3R19oY1RlNEE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "eac3b912550a",
-      "title": "啟德醫院啟用逾兩個月 運作暢順將增家庭醫學服務量",
-      "published": "2026-12-16T10:59:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港電台新聞網",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11b3dvQ0R6R0dxeW1jeHU2TmlRZWR2T3JSaExyX0NrU0hsUDNWLUdVb3VWWlRva05GZUJFV2FuSkZ3QkF6cUZyQ3lwQnVVWVpuUlROZEhtNHpxdXo5dDd2LXp4OUozdnBISUpPZmJrOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d7d3290005d7",
-      "title": "GLP-1健保給付2027年元旦放寬，部分糖友糖化血色素門檻降至8.0%",
-      "published": "2026-12-16T10:11:25+00:00",
-      "summary": "GLP-1健保給付2027年元旦放寬，部分糖友糖化血色素門檻降至8.0%&nbsp;&nbsp;蕃新聞",
-      "sources": [
-        {
-          "name": "蕃新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1teklkUmxobmVVck4zYjdSUmVqT1N3SEFOdEpHeFNVT1BPX2l6T1h6aW9vLUd6a0EySGQ5T0l0dmF3ZmVpS2hQM09XV20xa2R3YWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cd1d5ded9990",
-      "title": "有得玩又有市集行！塱原《心惠北都》精神健康嘉年華慢活放空體驗、逛農戶手作市集- 健康快活誌",
-      "published": "2026-12-16T08:14:07+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港文匯報",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tdVFGRzltTU9lMzZTZzZPcThCdXcwTjJ6Y2tmYWsyNUJmSE9LYzNMdjNGWUNrSld4XzlOSklnZlJDTTJZa0ZDakw3aUMtZkJNSkxKSklvSmhoRTBpdVRTQmxsVG5CN3N6NVpuUUtRQVljanljMjVR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7235a6b008ce",
-      "title": "從 AI 平台到單一 AML 押注｜The Bio Report - BigGo 財經",
-      "published": "2026-12-16T08:13:34+00:00",
-      "summary": "從 AI 平台到單一 AML 押注｜The Bio Report&nbsp;&nbsp;BigGo 財經",
-      "sources": [
-        {
-          "name": "BigGo 財經",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FWXdYWVhYeGhCT0QtVVhNaGtBTVhMTXhQTHZJZWRMRzR5SGQtbm9nbDY1SmZOQlVfVDNJX240NDMwbjVwbDdYSXNYMFdTWWdOVldkUEwtMlZHc3ZpWFFJNHRnVQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f3a3c92236e5",
-      "title": "Ainex 於 HK Live Endoscopy 2026 示範 ENAD 如何以 AI 輔助胃鏡及結腸鏡檢查",
-      "published": "2026-12-16T08:13:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港財經時報HKBT",
-          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOYXlBbnUwajZmZVJDRjRLMkJlVFFaYXJfOE1NWnZNOHFJakdMT1U4cWZXVmdpMWw0UDVmeE9jVEJSODlwUEliTG9ic3ZXc3ZEdmM4cm1Lc202bmNUalpPckZhTHBoZmswaTl3VWx1bGlPYTNRaG4yRkhOT1V5azg1eUNvYjNIVm5BUU5iQXpVUUlXTEo0VE1yc1E5Nlo4WEtXa3dGVjBJTVdPZUZjaU00VEM0c3o0OW13eG11VnQ5Q2t3SW5DQUlHR0dTTDhoOHF0Tmw2YkdzMENEZEJtaHdMZWdaVmxBQXVNbXhfbUR2SzVIS1dHbEdEemRIckR0SUNWeTVtb25fRDhnUmFBM0hSM1lHTWRpNThLVkdVcmNzcFEzM2s3QnVGZHdyaE5JZHZlYW11NkxzZlBzbU1BaXhUVlhBY1ZnMUh3Um8zZl9VZEx3eWtY?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1f5d6eafdbae",
-      "title": "北上就醫牆．上｜一張深圳醫生紙，為何跨不過香港勞工法？",
-      "published": "2026-12-16T07:31:18+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPOGRsZUMzT0s2V1Fmb2Fjc0JyOWtlZkZ5YzdSaTYwRDNKR2ZZdFRySjJLcDROSlBDaWhqc0NMbUZ5UVNJbXpmQXE0LWx6RXFwdVY3T1FTSjJCUWJnZVQtcFVkOGdITFV5QXlhVG9tQmZ5a08wWTlmTVlzTEx6ZHE3bE55dldmakVGUHUyckw5Y3RiZkVfcG9rWE8xanRHMVk2OFdDR3huTEM3MkxqYUlmNjZQcXRSZG5KbjFEMUhOSm5sdWIyYnBwT2VURkFVRVBLVngzUzc0VDFfR3hkaFhwM2lhNVFzcjQwdVU3RlpLMjV1R00zRmE1ZG1kemxRZXF4U25yWHpLcmxwaVpoTjBYOElGVHVtbnZ1SzI2dXVQalNqQzM3T09BZzJIQ0FVQW8wZTZSQzQxSk1PY3ZUZ29MUk5lRHlWM01rTHRPYlF1OHl0SjRiajYzMmhrTXlzaDliTV9mb2E0aEx3bF8wZk4wdW1tVDF6MEdSMGlvam1FZ2pweEJMYmU3aFMwYXpmUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "27603f260e92",
-      "title": "健康網》降血脂藥早5年吃有差！ 30年研究揭護心5大好處",
-      "published": "2026-12-16T07:12:00+00:00",
-      "summary": "健康網》降血脂藥早5年吃有差！ 30年研究揭護心5大好處&nbsp;&nbsp;自由健康網",
-      "sources": [
-        {
-          "name": "自由健康網",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Td21DYmE5aWM1c2d4WnhuLWxRdXBoQnJwYXRCc0NHeDFpQ0tWNURUOFdZbm1zTUhhN1pnclBsMmdoY0tnZklZRFZBc1gxTld3Vk1OTFVoSWZQNU9zMHBvRVJ3VDI?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "78eb7f47f0e7",
-      "title": "讓家人帶貓貓探望 明愛醫院助臨終婆婆與愛貓好好道別",
-      "published": "2026-12-16T05:47:29+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOYW1kWENDSHM2bWwyN0VIQ3htaFk3RTlvZjlrX1pZUFpKMHpfdEh1aDRlaHEwazdEeW1SWUdMSENTeHl2N19ZTW9SbjZKVkFoSEVMaHFBbVZwa3FYWHVPZkNLanU3NXRaSGJKSF9xWWFQd1hQaS1NOURnMVpXYm55ejJrZGI0ZFU0eks5eEFRZkd0YllFSjQ4M2p6NTRhSnM5d09VX1RXczN6bDByS2hVYXhXbFh2RUNNTmRlSm9DbjVBX0xUekNSMnBVTnlWN2o1emdqNWJQU3Vwdy03aFZDWWxVbFltdFV0TzRNX1k2dUpJTjlPZllqRGlPbldsZTZGajhjVzNkOU9pem02Y3BvdExReTI5eXdDVGxjYTMwUVhMS0VqWGstWDdZWGNiTWtyVXoxZ0VDbGxpVnpLY2h1aHR3Vl81M01HOW51Wko0QVlzc0N0LUFLZ1dqTThBVS1lOVN4RDFjSnlFanB0MHVYVVdrMHg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4b6738585785",
-      "title": "1類咖啡喝多恐失明？ 專家公布研究：黃斑部病變高7倍",
-      "published": "2026-12-16T03:55:00+00:00",
-      "summary": "1類咖啡喝多恐失明？ 專家公布研究：黃斑部病變高7倍&nbsp;&nbsp;緯來新聞網",
-      "sources": [
-        {
-          "name": "緯來新聞網",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM0ZzbnllSXpBeHZ3bEZFWHVaaVBwaEx4ek13Rm9MMHpzdWJGZ0pvblN4TTV3SWhsS2w1cE9zVlFMbERCNllBWDZHYjRyUElqaWVzV0dBV3RFNzRkVkhPODZSeFhVaWRsb2ttX1BVaVJGblVzaHFNbXJncmVNQ3lhUXVyOUNhdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6174673321da",
-      "title": "宏利「樂活智庫」 - 香港經濟日報hket.com",
-      "published": "2026-12-16T03:25:58+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港經濟日報HKET",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VcEFmODVSUWxxd2xYY0FPTHI0MVM0ZkYtZTEwWndKYXpsRUpTR2MwNnI0eU0wWVN3VmVQWlBlZlk1Mm03Vkt3X2xDdG5GLTNxQ0dxRnFDUXI?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "60759ed7784a",
       "title": "每十人就有一人罹患糖尿病 健保放寬GLP-1藥物給付 帶來新希望",
       "published": "2026-12-16T02:19:57+00:00",
@@ -211,19 +1483,6 @@
       ]
     },
     {
-      "id": "c06d07b0afcb",
-      "title": "澳交所上市公司聖迪醫藥攜手京東健康，目標三年實現1 億澳元藥品銷售｜長橋證券",
-      "published": "2026-12-16T02:01:47+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Longbridge",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DdWt2cUxPRF9NbEdFOVd4ZDUydXhjb18zUDNQMVZnYVJ4Z2haZlVVMzd4NGlqUGM0WFV1cHJzYkxnZHZpeXRJQ3hqTzFPOEtfVkpxeWpiTQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "93ccf2e49efb",
       "title": "近四分之一年輕糖友控糖不佳！健保明年放寬部分糖尿病藥物給付",
       "published": "2026-12-16T02:00:00+00:00",
@@ -241,84 +1500,6 @@
           "keyword": "糖尿病"
         }
       ]
-    },
-    {
-      "id": "8754400eb753",
-      "title": "投資CSPC Pharmaceutical Group Limited股票的ETF",
-      "published": "2026-12-16T01:16:24+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rYXRubmtwNjYtXzZhYlJiUWNqQlNsY0NjcHY5R3NqSkk3Y210bGc0RUl3MllKT0lUakJvQ19sYXNSYmlXY3ppdWQ5TzVUZ3pJS2h3Ylp4VHBvNnlrSXpoTXlR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0dc27f1aa7d9",
-      "title": "北上就醫牆．下｜衝破心防跨境自救，是自由選擇還是無奈？",
-      "published": "2026-12-16T01:00:19+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQdGd5SHB4RDZsbThKU3UtLVJxM2E5ZnA0LVhybjZFVWIyaGlXaHFjcVJ3cUh1elpHMjhZTVZuMXRCRlNYNkhKbEZEdl9mMGNMTkZDeV9KMnpLdHJ2TjV0MklBT3hESTl4RkRqLWdEb0s2N1I5eGE5X2RueDQ4bGljWGtaaktBdnJSSFE0Rmxvd0Q4MzBUT3lIOVBFNWZlS1pPLUVMbGk1UW5MSUVmb0xONTZLeS1XQ1V4U1dqNUhQUk1LTUNXcGxndmtTZjBpQlRDMzcyRGJuM2FzRzc0SkNhaEVvMlowUGdfdFI0cTdMTi1xVFByWGJXRjNoU1pVUEpuOUxOQ2wxM2kzbVVZTEZ2dWRsRlE2eXhRSkRLeFZpSU9jdVBGWkFTMzYydnlXVHZXS2w2TXB4MkNwWElhczJ6VE5sbHMwcXIxdkZUUXNIeWcyMkcwSjdpaGUyZk1QNEh2eUlOdmxkZVBQZnhiZnMwTnpHRm5TR0pEclAzOWMzX0xTamVYbGFmblZtZnoxdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b2bbd446ca6a",
-      "title": "飲食習慣改變致克隆氏症病例增 如何用藥控制炎症？｜最強生命線‧延伸閱讀",
-      "published": "2026-12-16T00:30:00+00:00",
-      "summary": "飲食習慣改變致克隆氏症病例增 如何用藥控制炎症？｜最強生命線‧延伸閱讀&nbsp;&nbsp;TVB",
-      "sources": [
-        {
-          "name": "TVB",
-          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNcWZPWjlaaTh0N3N4cFVjZVJZejQtRHRJeUxfbGJvejZsQWI4N0lGLXdMR19lSzViZGVqMWk2RTJRR3o2QmViSkJiV3Vlc21tZ0xUTjhVV3MwU0hGYmN5WnkwcUN6c0Jyd2p4eXFjWXo2Y1FHdVFSeWxlUTdGUTl3bGVNQkxTT1I1ZW1LUHR4dVhBbmFwb1Z0QmRIc0ZleEJjTXpTaDNFS1haYW11Vkg1M2N4ajk2RDI3cVRFZFRiWDNZemMwWFNYTER1WjlGOXRXTTE5azVzS0NKOEM1SGFtSGszdjdRYkJXc3VuTTd5RWxiZVE4LVhwekFPNU9xMzZMUXRXenRsTjlJN05sTjhCUTFrR1NEM2pVSmNUMFFmd3NwTjJ0cnRnb2lqdjIyZEtqTU1pZjZCNFlLWU4yX0ZDY0p5LXJoUVQ4RmdVa3d5V1U5UW96Sk4wREZZYTM4X3pyZm03eFFJN0VTYWM1TUplQ1pTeE9GQy1GSHJmQ1VNajVwUnR5cTRSODhtV1loa1RlU0dWYm55bndsb3M1SXMtUDEydHRFZUdVaTVqR3FQVk0zWHppb25UVlZiRQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4335e7b8e63f",
-      "title": "提早５年控膽固醇 護心更有感",
-      "published": "2026-12-15T22:14:59+00:00",
-      "summary": "提早５年控膽固醇 護心更有感&nbsp;&nbsp;中華新聞雲／中華日報",
-      "sources": [
-        {
-          "name": "中華新聞雲／中華日報",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81WXZyTlM2ak83aXpIRmRpbnhMcF9XUFNyUGZiUHBaTFp4amdRTUZPYWZEVHlSTTQ0Q1kyY2FFTU1YWndVOVZiOWtnWFdza2tHbFE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bf5f54c36453",
-      "title": "薑黃素、花青素也上榜！11萬人研究：「天然色素」恐威脅心血管- 營養好食 - TVBS 健康2.0",
-      "published": "2026-12-15T10:40:09+00:00",
-      "summary": "薑黃素、花青素也上榜！11萬人研究：「天然色素」恐威脅心血管- 營養好食&nbsp;&nbsp;TVBS 健康2.0",
-      "sources": [
-        {
-          "name": "TVBS 健康2.0",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETGtETV80VzVpMGJSbk1pTHFlRjdGcnUyQnI2SDREbU5mdzBLbGlrNDdFZ1F1TkVMVktXOVJhM3lUeWtYWTVHSnFya3RLb2t2QXRfekFB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "91d768f67362",
-      "title": "衞生署更新有關兒童及青少年使用電子屏幕及社交媒體的健康建議（附圖／短片）",
-      "published": "2026-12-15T08:20:50+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港政府資訊中心",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Hc0plZ2ZaU0Q4cUgzN0pXUFJSR0ZqTzZIYzNNd0VUaXdWVzk4X0MxUGY2SGpHejl1bEpSYy1HQ0l1UjI2QlUyenFnWV8yMURNU05lNUhpN2VuYWcwTXFRcVdxa092Umduelk1QzVKV0FSdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "b34e6def9ec3",
@@ -359,123 +1540,6 @@
       ]
     },
     {
-      "id": "06b768c0667b",
-      "title": "血管健康不只看三高！研究揭7類食物可防血管老化 這種飲品效果最明顯",
-      "published": "2026-12-15T01:15:00+00:00",
-      "summary": "血管健康不只看三高！研究揭7類食物可防血管老化 這種飲品效果最明顯&nbsp;&nbsp;singtao.ca",
-      "sources": [
-        {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQME1KdE1VRUc0WU1zbEZTbkdKV0M4cWsxd2lLT192MGxocUstM2RSQVUyMVBGOVNmRTdoYlJzaVhaSTJNNHlmSDJ5ZWxlLWRzZk5HVnFmYmt1d3lXanpINEVscDNnSFN3YVJYVUpOQUZKdDM5REpQWHpjS2J1NmpLWnhmWlZXWEZFeERsbjdXdWZIbFVrbmRxejlycFNjMUNfWTRFdVlTVzZ3M3V6anYyb2dtLVFScGdUanlBcElvN2xWcHN5M0o3WDVtVUMtc3F3Tld0WFdXQ3A4aHd5d2NfenZIVXI3cEo1eGN2NjRqdkh2VjFIZkwxejVCT1l4emhObnk4ZENsUF9Td2ZHdjZZMTcwQkVJYnk2UnZTVmxhMHZTdEhJS0xzYVVmQlN6NlRROHZrMExsb1RtNUsyUGpydmZob2VtbW1OTGt6NmxmbzlISXF6U3hPdk1IMUo4WS1zTnk5RzlIaGpFdkgxMUZfaTF4X1VtOHh1UGxxWGp6VEFDRnBFaDlOV3YtWk4weTFOVTNERHJCN2VyS3V6ZTJCT3lwQU9iNW1oTi1WeDUxQlh3c1JWTkFLS1I0S2JqOThmTV8zT0k1dUJGc2pFU2QzMWhrNNIBjwFBVV95cUxNWC01bVpTcmVQRFB3REprcmRhWkhra2VQdjNTMy0taWZXbTVxTG1yemZFck5mRE1xR016by1TajBEYVRJcjNWOUtHM0dMa250cGZ0cUpheHNPbnFqMmdkYmFScTBGemNJaXc2TGsyREJ4ZWYyUWVCbHN2THBZaU1La3FPdzRfdTkwTzVYZ2RMOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0115874ab0a7",
-      "title": "喘、累、胸悶只是老了嗎？留意身體警訊，健康到老有訣竅！ - LIFE 生活網",
-      "published": "2026-12-15T01:00:00+00:00",
-      "summary": "喘、累、胸悶只是老了嗎？留意身體警訊，健康到老有訣竅！&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOM0l5SDFqYzI0ejRpOWNEWF9sWnZvb21DUXdIUGdoa0VnUFQ3ZVVUQUZtWHJuWGh4d19HX3lyeW5memJpcG5SWXdQaWcySVhzaHQzUExNamtsM0FPWFNpNXJ0eFJvTXJmRjZCclFvMEdJaElPMkN4MW5lZXZvbHlxSXhDcUJoSk51UzJ4OU5OaHQ0M216NWhCYUlEcjZxOF9jeW5HVHNHbWNfMnE3VmVBakh3MGZQb2pwNlR3MTV3eG5xZWdaMHJaaEh1dmZWajFmcDRlVG8zSlFUREp0MzJkMWxCWW15OXhiZEdPSDhpS0NjUXNpb0t4N3FxeXhsV2s1SXRnb3RRLTlndFpHM1Y3enpOSXhkaU4ycWFEeG5Tc0VUUTJ3bEVqN2hUaTVVcW1XVkttMnl1dFFsQ2d0Ykt0d3p5ZDVXWTllRFl3Ym1OM1luOXI3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "868669414c87",
-      "title": "重新設計「健康」app 登場",
-      "published": "2026-12-14T23:42:57+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Apple",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT2M5Mmd4RlNFNUR4eDB5TlFOTk9vZjVtdDRzYVZJbDMzZ2VKOWlwc2hlc0JFMHdkRWYtQlExc1NTWjd6RDcyVHRMd0d3X2F6c1J1V3pZbE9BY0N1dnBHeXZSZGR3QmJnMjI1RVZCU05ScHBnc3dXcGdEdTY5eHdFZTNHekxRMFh5MkRtVW1mVlQxZDNTc2c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4f7cae0f6b17",
-      "title": "公民與社會發展科/國家與香港特區對全球公共衞生的貢獻- 教育",
-      "published": "2026-12-14T20:21:16+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "大公文匯網",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95LXFvT1B5eS1CYXoyY2ZqV2F1Z01pMXBIalVHUmEtcG10ejBqSUQ3dThMRUY0MklhamctNHAxLUtBZTMwZXhvQ1RxclVONnVQYzN2ZlIyQ2VIYnJHNUZxd3ByXzFkY1NYbGE2YzJINGQwT3pj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "435bceca521f",
-      "title": "陳勇：動出健康香港 跑向活力灣區",
-      "published": "2026-12-14T10:04:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "www.hkcna.hk",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80UmxINjlXVmQ3eDktdlNMQmU1ZlMwWTNlZEp2UDlEbXNsQTRVcnZQZEFOcVNmamJhWXhad2N6UWMtWHo5aFhBYWt1X0dzem13SGtJVUhrVlFVZTlGamJmVXdTV052WVBwcFRUYXQ5NA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "16eb09b0ec78",
-      "title": "糖友用藥門檻降低 健保明年元旦放寬GLP-1給付條件",
-      "published": "2026-12-14T08:40:46+00:00",
-      "summary": "糖友用藥門檻降低 健保明年元旦放寬GLP-1給付條件&nbsp;&nbsp;民報",
-      "sources": [
-        {
-          "name": "民報",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9faHF5OFlKQVBqaGlvaTZUbV9rQWIzenhmQzZlazh2MUJRR1d0TjYzeFFoYzJxTXdCR1FyZGllS0tRYlUtQ09YNmxrV0l0S3J1UkJEWld4Qk13X3VkcHk5Rg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7b951ba4e0ae",
-      "title": "來論｜三年躍升國際藥監舞台市民見證香港醫療的蛻變與曙光- 來論",
-      "published": "2026-12-14T08:13:50+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "dotdotnews",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95RXVFeXBYcnJxRmwxckFRNjR4RXZmNHBEV0pncERXOEg1a3FZaUJqTGdLeXRneHRWZGFXTnlzOVNXbmpBcGZ2dEJHU1VqbF9Vek05ajhEaXg2R2J6SlB0SE53ZmRZOTVXZnhjaWtkYi1idFNsTHNnX25n?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "acb2395191ef",
-      "title": "胸悶、水腫別只當老化！權威醫揭三大心血管奪命急症：平躺喘不過氣、腹脹變胖都要當心",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "胸悶、水腫別只當老化！權威醫揭三大心血管奪命急症：平躺喘不過氣、腹脹變胖都要當心&nbsp;&nbsp;幸福熟齡",
-      "sources": [
-        {
-          "name": "幸福熟齡",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHMFZuX19VS2FaM3VWSnA0aEo5MkZJRlNoWFBNSVJ2X2N6M3haZnR6T1dfUHV0WnRrQXptWC1zSDcyTGdESkZKWk5laWhzd3hNWHlCcnQtYlMtVTBDRG01MDFYV0ZOU1VDZDNKSmE1bGFYb2NRQ19xeVJaRQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cf3d07eb60dc",
-      "title": "更年期情緒低落救星 研究表明連吃8周黑朱古力有效 揭關鍵份量",
-      "published": "2026-12-14T07:02:28+00:00",
-      "summary": "更年期情緒低落救星 研究表明連吃8周黑朱古力有效 揭關鍵份量&nbsp;&nbsp;香港01",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5eU5sZlFiV21XemFEWU1qTWo0dHYwZ0FIanljZTh2ZEdzelZ4RWV0RTVGVGdqRG9uMUVkTnk2YnV0MGJwSEd5d2xMdnJTUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f532ea09507b",
       "title": "糖尿病用藥健保給付放寬！瘦瘦針門檻降 明年元旦上路 | 太報 - LINE TODAY",
       "published": "2026-12-14T05:19:25+00:00",
@@ -495,53 +1559,6 @@
       ]
     },
     {
-      "id": "ae9a3955d9ea",
-      "title": "深水埗運動場男子猝死｜術後擅自停藥藏心臟隱患 醫生揭猝死前10大先兆",
-      "published": "2026-12-14T04:30:56+00:00",
-      "summary": "深水埗運動場男子猝死｜術後擅自停藥藏心臟隱患 醫生揭猝死前10大先兆&nbsp;&nbsp;singtao.ca",
-      "sources": [
-        {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnNZUEtMbWJxeEh2SHNwRG04a01ja200aEJVTzR6SE1US1BEc2k5cENDaFpZVm9ES0Fsb2R2NkEwVm42Q1JJRnZnUWd5Y3NTcTJmc1lOeGhQelNMMk4tUDBfTnllZGN1TDBZVElRZGV6NzNUWFN3amdMZjJkNjRTVnk1M1FQLU5veEVqMGQxVmVGQdIBkgFBVV95cUxNWnNZUEtMbWJxeEh2SHNwRG04a01ja200aEJVTzR6SE1US1BEc2k5cENDaFpZVm9ES0Fsb2R2NkEwVm42Q1JJRnZnUWd5Y3NTcTJmc1lOeGhQelNMMk4tUDBfTnllZGN1TDBZVElRZGV6NzNUWFN3amdMZjJkNjRTVnk1M1FQLU5veEVqMGQxVmVGQQ?oc=5"
-        },
-        {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQMVB0Z3lHbkxzNkcwV1FnZTMwTTkwNE5YdHQ2VXRvVXBwbjlHeUZfcTVPMl9NRHh6a05taHVlUXdBMzZWckJvaDRpZ1IybHc1T3l2R3FUbzd4VThfd0pYeTFsZWk4ajFnOUhYcnE2aC1QUnNaOHIyT1RuTndDZjBlU181OTYwdUNqbU1tR3V0TUNOSlZsM2ZXbzFHdVRmTTJpZy1FdW1CUFJQM1k3QVljbGNxNDFLMTFfNlhzVGh6dENhbU5XU2pDd3hjWmtNal8zTGoyYVZoNWJjRVFiZUtQM3E5LUZfQTlpWXA3engyT0NuWVh2WmpBeGxBZDI3VjVjQmd0MDZVYm9ucW5mcWg4NHBrOVRGTVJ2TkM1eThGcVdlcjJxNXlrZUtvOGQ5cm8xOTExQkJXRmViOGpvZ2YwVndta0lCdEMtcmk2SXhZSTc4aDZCTWZ2bUtxUXRzcTZfTkdZ0gGPAUFVX3lxTE9CNy1ZOFEwbDZVX0lPQWw1Zk8zNXExN3Z3NGRYeUVoSkZlcUVkN25CVDVQQVZKZVJWbTVpcS1XdE5TMDRJTFV4SklHU1JNZDNtVjR6N3JBem9GYmVVZk1SQzVCZnl6MGJxREM2T05VT2IwY1hHaTg5RThwZHpTRi1rRXFyZVRLc0dEWHBmRWtz?oc=5"
-        },
-        {
-          "name": "星島頭條",
-          "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxOcE44OTJUWVh1UVlGTWtjX3ZJU3ZGYmUzSk40a2FGcE9kSUVTSnhSQktvekZsNHJCaURUbWZSUmNuS2VjdlNEVkRyay1zZlpSU0pHY2dadndBd0lIOVJfMFktbG5NcnVfRERRemx1WUhad05QdTdPaWJ0Zk15WGFzMzl4bjBMNURXQ0VmRUNveHZDcU5hOE1fS1A4THUtYm9TQUw0bXdfR24xdFZSVDJ2SHRqSHByS3JCbmtGMkZhaXBEMlJBQWtlQWZhXy1TTThWaFJSRjdZZ3N2aTU3TlBPWGF2MGRHbzFQS2dqMmhTa0JyVThfdHMwb09YZXl0Q0JYTmh4VGdPSFIzVGdZTExQNWRBM2lranJtbTRvMjE2dXFMQUNNZF9kRGozZXh3bzYtZWdrejdLR2ZxekRTd19sVFlBdEZ2bDZDbGxuSk5SOG4zS2NTTkNFd1M3TDhya2pvMFEtTk9vS1BpNm1pSUZqNmY4RzdoYnNvbnpmcHZnTEVJeTh1Y0hIYlNJSDBQWDFkaXE0bGJaMmZQN1BKXzFsVzlGckZ2c0Z1WjVVOThnT1F2cG1haVUtMmhoZ2ozYkZuejloc2RR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5230754fdaef",
-      "title": "屏東聖誕節「泡泡秀」噴到眼睛紅腫 民眾：瘋狂流淚 - LIFE 生活網",
-      "published": "2026-12-14T04:44:04+00:00",
-      "summary": "屏東聖誕節「泡泡秀」噴到眼睛紅腫 民眾：瘋狂流淚&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQLTZ0QkZCZkNzaHZCVzV1ekk3eEQ2VWR1Z1h2eS0wS1o4eVpqZHBnWWdPQkhkdXhCQzQwQkE3Y2pOUVFvanpIZG9FWXg0dG1yZU1hRzEyQTFTb19KMXd2ZU5CbjMwTUwxcVJMZWZOay1qenVQeWZ4Z1ZNMDIyTVd3cjBmZUFWaWk1VHhLZmVJTjk2eVROZ0dWMi1zWFpuN0F1eXMtbjZSZTJBaWpWS0xETjVIMjJ2WTlHR0pEaERrdFU5ajNzcXlKYUVuLVFJaWdkdjk3cmVsc2ltU2U4dW5VcGtJeHMwTHVWT3Nab0J4cl9TQkEtdzZNY0RIME1TSHlTcmlmbTY2aWRyVVZMa2c3RWtIeGpXblQxblF4Z0J5MTFaSHNmaTNtblRrR2pTR3ducWM0WFFIdDlNZkJN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cd9a917be982",
-      "title": "低溫血管收縮恐增心臟負擔 專家列冬季心血管防護要點 - LIFE 生活網",
-      "published": "2026-12-13T23:44:25+00:00",
-      "summary": "低溫血管收縮恐增心臟負擔 專家列冬季心血管防護要點&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNaEJ4QVRWQjVUSU1ITWVtaU5td2xmSXRJSnpGU01hQVNXbmY3VnlyNUZ6MmdOeWZualY0cHdwQnNSNjIyUXRfTWYyM0NTa1NkSmJBQ1lRRWQ3TW40SzRPcWxMWHBvOVg5R0FKcEtCZlVWa3lKMURjLWN5UkwzVzhmM0hScmEwUkgwbWpCd2h5bVEyRVFnWXZSMUJMUl9EQ3hxWlZ4MlNGMTBiQVRORTFEbTljZGN2Zl9CRzVjZmhCQkE2VjYwaHdXeWNUaW5vbE9zOUdTVVpSTkk1T3FnY2V5bzBJVXZFTG5kZEVsaUdYUFF4cXhNYTBGUWtma0RhaGI0MDEySXNSLTM4WXR0U0lCTTlQS0VVTVlMZzI3bXI5R1ZoMkJuaGxxTGJXaGY4eTVwdmtGMVprbE84NG9SNUJuanQxbXl1a3NZTG5Mdm1GQmZPdnRkUEp0UElfc1h1aVVTNHkyNHZqU0s?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "9afc71c10c6b",
       "title": "日本癲癇診療指引時隔8年大修訂 局部發作首選藥物迎重大變更 - LIFE 生活網",
       "published": "2026-12-13T22:51:31+00:00",
@@ -559,123 +1576,6 @@
           "keyword": "癲癇"
         }
       ]
-    },
-    {
-      "id": "e8ea12f1c4ed",
-      "title": "那些最危險的超級細菌",
-      "published": "2026-12-13T16:19:31+00:00",
-      "summary": "那些最危險的超級細菌&nbsp;&nbsp;DW.com",
-      "sources": [
-        {
-          "name": "DW.com",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa2lEMm4tX0lLNWtfdGhqY1l3SGlISVo5QmF3eVQ3RzVoMkFsQmdtRDI5OE42ay1ZWlJvWGgyZ2E1U3RpaFJTZTEya2htbFhPVUUyVkg2bDg0NDd1Tk5GZ1Jfc0E3a2FiY0NCWkV2NjNaaW5xZzgydnlGMjl5bTV6UkFRd01RYUFaNVJMc01sOXNDUXF6c2RpbVN5WEJqX2RJYmc0MWx5WWkteVRVZ1k3MGxHVU03Z2l1SldvUjlGTkVRY2s3MTdZ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bec6255c5622",
-      "title": "香港大學人文醫學中心重新啟動 開創跨學科醫療研究新篇章",
-      "published": "2026-12-13T14:32:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "www.hkcna.hk",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JSlQwVDVET0Y2clVYMDc1OUVyd2pzdFFySlBTaklRYlNjLVUyNkdTV3NZVjl4czNIcXNRT1o0WFA2VmF6ZllGRFZ3dnZJMTNmQXd5YVJUVFZ0NXViOEtCc2d2Q3I5dW1YOTZ5YXNpOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a025ff144d42",
-      "title": "長者優惠｜香港中醫醫院一周年 長者用市場導向服務門診新症、日間住院及24小時住院半價 (17:39) - 20261213 - 即時熱點",
-      "published": "2026-12-13T09:39:18+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "明報新聞網",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdFJkTUxESHpzUGs0c0tjWDRrQ0xhUlZvWmo3UnZjcUppTHc3MTRKR2RyMEFUbVdKV05ZSkQ3SFJCeGFsQmMyWm9vY3h3X2JvZDRtd0p1Q2lRVEp2cy13dUI3ZTlsSkpWRGZveHhNLUtxdXVtY3hPWDdXaGUxaDlXbkt2UHNiRGQxMzgtei1ZSngxdzBjTjlVbmR1ZmZxSVdNSDVhcnRRYw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "39efa2968e21",
-      "title": "國泰航空台北飛香港CX421遭控有床蝨 業者稱檢查無蟲害已除蟲",
-      "published": "2026-12-13T09:22:34+00:00",
-      "summary": "國泰航空台北飛香港CX421遭控有床蝨 業者稱檢查無蟲害已除蟲&nbsp;&nbsp;蕃新聞",
-      "sources": [
-        {
-          "name": "蕃新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzZGdlYlhTLS1Od1RET1FvYXViVklIVWJKbVMxRzRmZkYzYjZINm85QmI5Ym5yY3F2N1hidnNqLTgtR09ZS3VHdVZTeUNGZHJhVHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d8d21c6b49c5",
-      "title": "去按摩竟奪命！泰29歲男「起身突昏厥」猝死 醫一查才知有隱疾",
-      "published": "2026-12-13T07:19:00+00:00",
-      "summary": "去按摩竟奪命！泰29歲男「起身突昏厥」猝死 醫一查才知有隱疾&nbsp;&nbsp;TVBS新聞",
-      "sources": [
-        {
-          "name": "TVBS新聞",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iQmFSdzVtakszXzVOLTNDUU1aVTdHMlR1RklIMUxZcHBIVVpFbmx0eVBVMTAwVlhGalI1c3g1UTF6d1RLbmlPdm9wYVRWSnc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7cd6f44f5c2c",
-      "title": "按摩出人命！泰29歲男「呼吸困難」倒地亡　醫檢查才知有隱疾",
-      "published": "2026-12-13T05:56:00+00:00",
-      "summary": "按摩出人命！泰29歲男「呼吸困難」倒地亡 醫檢查才知有隱疾&nbsp;&nbsp;ETtoday新聞雲",
-      "sources": [
-        {
-          "name": "ETtoday新聞雲",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vTTE5Z19EMVR2SVVtRURZd1U0b0RrVDVSck8xRmtUMmZ2YWJ2MnF3emdKZkVObERjRlYxTUhEdXpoOXNzQWhYZjNsOS01bG9KWmNuWTY1YXNaMzI5MGfSAUtBVV95cUxQTjAwT2RVajFHaXMtdFB6ODUtOUtfM3VmeGR6X2RBWFkzejJvZ2IxZ2NVOU9laDBoZXlMcTJlUUpyLWxmSWFqS0NBTUE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1113ba9101c4",
-      "title": "香港中醫醫院至今有16人使用24小時住院服務 即日起開展周日門診",
-      "published": "2026-12-13T03:20:09+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "紫荊網",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUTRfX1dCcG1YTHNvYjY3TVA1djVsVFN3Qk1objhtT1ZfVzU4Sm1Sd0V6Vm9FcUNDZUxQWWxIeTV2dW8wYl9lQk53czZ6T2txNmVsWTNiVUtyZEtDVVIyek90Rkt5X3pGY3huc21PZ21GQl92WHJaX2FHMUkzdDNOMnZjaU9WUmJLaVZOSDl4UGw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "04c36ad6fe63",
-      "title": "香港中醫醫院開展24小時住院服務 兩日接收16名病人",
-      "published": "2026-12-13T02:45:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "www.hkcna.hk",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2eWFkMGgyTHp2RmJqeWlJaDBGbnFnV1NtMXdlYUZZS1VNTGRlWWxUaC14OHpveEFJSnFlNnd0a1JGVy1OZzhlOGV5eEdsbkRBbmNvNWVHVDQ0TUYzdTVHWEpxUk9zUm53eGxlTTdUZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fae79f2a40b2",
-      "title": "冷凍減脂掌握六大重點！療程原理、脂肪增生風險、醫材許可、術前評估及回診- 生活新聞 - PChome Online 新聞",
-      "published": "2026-12-12T09:35:19+00:00",
-      "summary": "冷凍減脂掌握六大重點！療程原理、脂肪增生風險、醫材許可、術前評估及回診- 生活新聞&nbsp;&nbsp;PChome Online 新聞",
-      "sources": [
-        {
-          "name": "PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS1VSZlgxVldfU1BiSVpudFMya3BaM2VlQTNfVFVsZ3NpeUh3ZjdUMVFYRjF4ZFNEbGdZaExXZHhuSi1VWk1SNUJBcVkzWnR1dWo1c21peGJoWWowOEcxTTFUcWlXdGY1M25wTW9Kbm5lekJkR1RZNF9kOWZSWmRxNDk0Q2J0ZkJ0?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "9bc200ef597c",
@@ -743,19 +1643,6 @@
           "keyword": "出水痘"
         }
       ]
-    },
-    {
-      "id": "4f864c938535",
-      "title": "盧寵茂：瑪麗醫院新臨床大樓下月分階段啟用",
-      "published": "2026-12-12T02:39:50+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港文匯報",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RMVFzNmJ6ZS1EVDZScXNsaGFQM3dYWFBsZndNZWhiWVpGdVBocG1STHd0SFBjNlhhdmRVQkdJZWFIQ0x4ZTBsalVJc0tDX080OVBYZlM2bTJoVlJ6ZXV5X2s0YUREYm5SWWpYV2ZpVU9LUnNWTFJv?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "6c42b03b191c",
@@ -839,32 +1726,6 @@
       ]
     },
     {
-      "id": "baa1f944c64a",
-      "title": "香港政府新聞網- 瑪麗臨床服務下月陸續遷入新大樓",
-      "published": "2026-12-11T19:38:31+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港政府新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNlBPUFFMUXU3N192WllTRFQtdkVrNDJSb3E0R1l3SlBkQ0hsTlRON3V3bEdvU0JIdERSX1c5WmZLNUdLWU1VQ3h6Zmp4ZTZKa3NKZjBqN01rZ0FEalozTU10c0xYRGVrc3dUZUJ3bzBrRUZaWk1VdmEtRjhERVJJXzhDdWNEekRF?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d1cfdcc10c0e",
-      "title": "1.5億全額資助女性讀醫｜ 李嘉誠與周凱旋打造香港醫療慈善閉環 - Esquire Hong Kong",
-      "published": "2026-12-11T09:20:24+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Esquire Hong Kong",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbVNILVFhYl83eEp4VkRrTlFlLUFBQmoyb1BoVzB6ZV9OYUhablFZRmJsU01Xc2pXREhKSTdDLWI2WDI5ZFlwVkdIZ3NEVTRfWUx2R3R5OVo5NnNPVlN2SGREemtxODRQbnJsU2JRbzRYQkRPV0NTVlVGMS1jWGJ2aEhPRDVtbTJpWTc3QkJEVHJ2WDc5VXJSUVdqT19SUTAtTHZHUlVDS3hfQWkwTzIwWWx0STNJS20wTWVLT2t0aDd3bkRvNUJQYQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "39ad0b74772f",
       "title": "量腰圍抓出心血管警訊 研究指胰島素阻抗增1.5倍心臟病風險 - LIFE 生活網",
       "published": "2026-12-11T07:34:58+00:00",
@@ -903,19 +1764,6 @@
       ]
     },
     {
-      "id": "cd130bc9e8c5",
-      "title": "跑步養生｜74歲醫生百病纏身愛上跑步 一對跑鞋改變餘生 公開貼地養生心法「百病全消」",
-      "published": "2026-12-11T06:33:12+00:00",
-      "summary": "跑步養生｜74歲醫生百病纏身愛上跑步 一對跑鞋改變餘生 公開貼地養生心法「百病全消」&nbsp;&nbsp;香港經濟日報HKET",
-      "sources": [
-        {
-          "name": "香港經濟日報HKET",
-          "link": "https://news.google.com/rss/articles/CBMitARBVV95cUxQbDNFd09VR1AyOGdCR2xzQ2ZEaTl4X2swV05NX1JGZkNfT0JCSW9TcjFveno2RkJ6T2FHdzhSREwyLVVidHBzVmRLYmVJUUVoQTVDYlk2ZnV0aDRzdjZEWk5XbDFBT1h5bVV2REtCMUkwbUo2QUlRZ0FsT2Ezak5qVjVWcGdmWEJkOWRJUlJ3eE9hOEljQjRydXlKMEZyb3BNMFB0QWUzZ2FnelczZUVGMDNFeU56U0plSXFLQjFwb0Zzc1N5cGhtM2lJQmZvcll0NWJkdW1PQnc3WXM0SnhpUHd5SkRDVFhVUW5xRHRrdVJyNVA4WGhYR0RIV1EzVHRndTBOMFF3QW02bFlCdjkzUXBMdHJaXzl2dklEemVFTnZXdXFBV0J1bnZMX1RzOTlWdjVoRkhQUTFGeEgxYlRvN21NUFJzN0VKeXVyaWVWM2VaemdtT3U1eUlZdkdBVzFFdUhEREhFRTh1V3VoMWRwcU1UbVFxZnk2WXdSb3M0ai1uYm9VcEluM3B4MUNSd19tUkY3SlFSTE8zX21GNmNYeThURVFYZmswaTlnVGNuc1hkc284OTlXZmc4R013dHB0RVRTX0dBVkJ5cEFBc1ZlSUdrVVQzOHZ0U2FVb0ItYUg1SHNCMXdtTGJzazMtZUQ1anFnbVA0LU5rV1lQdXJjcTluZDVZOVZyWTdXd2c0MHBJenRVdWdZUlRpdzlLRlh4dTFURnNMUlhOd1FaWllhSHFuU2I?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "94ac0a48b84e",
       "title": "生殖健康成心血管警訊 美國心臟協會示警子宮內膜異位與勃起障礙恐增中風風險 - LIFE 生活網",
       "published": "2026-12-11T06:32:40+00:00",
@@ -938,19 +1786,6 @@
           "keyword": "勃起障礙"
         }
       ]
-    },
-    {
-      "id": "a1e065f6143d",
-      "title": "美研究團隊研發高擬真模擬血液 加速心肺機與透析醫材測試 - LIFE 生活網",
-      "published": "2026-12-11T02:26:49+00:00",
-      "summary": "美研究團隊研發高擬真模擬血液 加速心肺機與透析醫材測試&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxQNWpFMnh0VGdCY2tRdmhjd2dpTFVCTWtXMnpEcHBQc21CWmxnVVNnXzBvWTZMWWpfdHcxTThRekZEaUtYUTRWckxuTUpBSEpiZDdDYXduUXdLOXpydjQxUU16d1dkX1hwMER0OGN2R3NwYmVnSjlBSjQ4N3ZIYkdsWGVtWDdWdXQ0ZDVLR1FLaXpRSjlldEhEc3NVNWFIVUNwOFRIMVRNaE9qdzlockU2aWF2WUU4bFlxX2wxVXFvNndqakhibFZObUpHV19JMzRPeURZdERJeGdSYzFkUXROQm9TejJMdzZqUzE2Mm9RTGFUVlhNU3RwdFEyWWpoWFFIakdKYlZ1RTFsci1PbGU1ekk3eG1IRHhfeWU5TmI1RHNsOVoxU2NGek9WeVJTT0l3VkVaUUpONlJRMDF2aDVpQXlMb2RPN1EzNjlTRkI2NFY0UThqNkZtM2N6OW5fd1IwRWtRTE55ZEpsc0VmSm1VVVVOMGZpRWtaRnoxUXMzTE8?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "277d908f7b32",
@@ -996,58 +1831,6 @@
       ]
     },
     {
-      "id": "1dd2d425cb32",
-      "title": "咖啡飲凍定飲熱好？醫生揭咖啡/茶冷熱沖法大不同 超過這溫度飲用恐致食道癌",
-      "published": "2026-12-10T23:30:00+00:00",
-      "summary": "咖啡飲凍定飲熱好？醫生揭咖啡/茶冷熱沖法大不同 超過這溫度飲用恐致食道癌&nbsp;&nbsp;singtao.ca",
-      "sources": [
-        {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPUF91TFY4WThpTEhFejFFNFV4TS1jaHdkYUFkdFA0Sm5ldFhZVTBicnBraEVOM1gzSVVOWU9qWUlWRGhMcVdSVkhERlg5ME5RZ2dTVnJpV2VkS2VubU5vTWVFTm5VNGdUSnY1N2VqVHZ5emZrMWdmNVNvYlRUcHg1SFRHeXgwUTJtQkQwZXE3d2tfdGM0djJXQ2x2MGU5WlI3T1owUGRUaVdCbVNyY0d6bWxqUThFLTZiWk1NOUNFOElBdHlfSUJKeTlmZ3VlMHVHeXNQY2VySk0zMWVxNjhFTDBWa3puMDZnOVRPQU1yVW9NX3YzVXVfVkJNVEFBSzN0TGhZZE1iTi0zMnFxc290eS1fTGVjY2dYVjZSeHVEY1ZtQXpLOHVzU1lqSk92ODluWXRtMGVubGVBSktMLWxMS3AxeEUtMExzUXNGR0NuQmF6NTdwVGJQaUM4YzZ4VFE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e95c998ccbdd",
-      "title": "全面改革醫委會守護市民健康- 評論",
-      "published": "2026-12-10T20:39:01+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港文匯報",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pcEh0Q04wbV8xXzd3czFMY3BqTFp3NFJjTF9ZclUwejlmQkJXWFI1WVdjdi0xa21lVUI3YWMtQ1l4RmIyTzZqeWJSQjNVLTRwejVpTllVOG1qWnItSnREbkxvcmFObFNWclNCb1pJXzBwOFBpZnVv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b9ad86506d31",
-      "title": "JD Health International Stock Advances 4.3% in Hong Kong",
-      "published": "2026-12-10T18:10:56+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1dSNmVmV2RhNGJlOWxDMFpaU0dERkFEVkcxN2ZzNHJmeUNfc0NNZnN3M2FDWkV1R2ttSTFzeDVtOHd2Y1h2YW45NGZJUDBKY0dzc0VtTHBEUGlyWFk2TE41YU54am92WmNFNFhRS2YwX1N0ZURfbmg2WmhsZ3d4eTJsekd5ZjljSjg4aEFmY2xZS3RiUHN5VkVKVXRtQWdkRld4WHg5TQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d6faf5c44d46",
-      "title": "性功能治療權威簡邦平驚傳辭世 醫界發文哀悼",
-      "published": "2026-12-10T14:01:00+00:00",
-      "summary": "性功能治療權威簡邦平驚傳辭世 醫界發文哀悼&nbsp;&nbsp;東森新聞",
-      "sources": [
-        {
-          "name": "東森新聞",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNeFJVQS1pRTlCekZWR3VYNktfTFI2VllkMjdiUFpGdGlCemwzeUY5RmhGUWtNd3hoUVRRZUF5RlRFc01DdzZCRUJxb0FrUjNmUjhnRA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "6cf73a9f51bb",
       "title": "台灣勃起功能障礙治療權威簡邦平猝逝 醫學界不捨",
       "published": "2026-12-10T13:55:34+00:00",
@@ -1065,84 +1848,6 @@
           "keyword": "勃起功能障礙"
         }
       ]
-    },
-    {
-      "id": "2bdbc156c8be",
-      "title": "男性性功能治療權威簡邦平辭世！在家突發心跳停止 醫界發文哀悼",
-      "published": "2026-12-10T13:35:57+00:00",
-      "summary": "男性性功能治療權威簡邦平辭世！在家突發心跳停止 醫界發文哀悼&nbsp;&nbsp;三立新聞",
-      "sources": [
-        {
-          "name": "三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BOUNmcWNjakptUGk4NlZ2TVJmRGpRRWE4N28wdzdrQlZVWFgwRDZaZ1h4WklIQkpkTXdRNms5WTBPYmZXc0toa0s2a0o?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "377a67d0bd35",
-      "title": "涉提供未經註冊藥物針劑療程衞生署搜尖沙咀美容院檢大批藥劑製品- 香港",
-      "published": "2026-12-10T13:00:06+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港文匯報",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TZW5Sd0FhRUlkMzJHMkNNWFdmV3BxdFE0aWpKSHBZMk9ERkVTUmVvZkllYXNkWURJZGdfbGszRkl5VVJxVjl5Mk51R2k5M01UN29QR2kwMDFfOVhPQTVwXzMzUEh0OFgyLTFZcDhEUTM5WWNKTVIw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "90d01dd47d90",
-      "title": "威爾斯親王醫院病房服務員感染麻疹 90人被列密切接觸者",
-      "published": "2026-12-10T11:30:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港電台新聞網",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnS0J5SDRKWWVqRzlldlJXQW9qU1Y4aFRXTE5jcVFjWTdJNjFBcFNnNEtLODJxa1MzYkJrb3hOU3dJa2h3QktPOUxlaktTVF82dVVWbkdBZE9nNFZoY1pEM0xlUDhZaG5ZNlZtaHhiWQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "16c9c203d1b6",
-      "title": "黑朱古力可護心降膽固醇！研究揭忌配1款水果 護心營養暴跌84%",
-      "published": "2026-12-10T09:00:00+00:00",
-      "summary": "黑朱古力可護心降膽固醇！研究揭忌配1款水果 護心營養暴跌84%&nbsp;&nbsp;singtao.ca",
-      "sources": [
-        {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQZm0xeWVpRklNZ214NHZDcXdyNWcxelEyRVFhaFdtWGY4bWZqR0tIbktxYWgwZDVmOUN6amcxY0tBQV93bnJMSzVhRGp3MWx6a1JvTGhFdUFXZmFnUWhWdm9PNU1BdVVkOXROcVdPZWhlR0Z2RWtfakxfX3h1V0pDMjJINUVHUXBDTFdGZHozcjFXR3dFUk9DZWZlSlI2UkszN285T0tfeXl4YUlQYndCS1ZfS0ZoQUpidWV1T0NmazZNWjEtVVNlbGx6dTl6d29LTy1ZRlVXX2V0aXh1WkFreDREZ2NmQ3ZBUV83MUFzbkVwNnA5WHUtTV9yMy1VOXVwZmFZT2pSSVIzcjRQUXZCU2hrZ1dRVWJSVkRlaC04UmxoVnEzem9Ddk1BLUNlb0QwVTYwMDJOcWZ0aF9yTWlCbDU4N1MtU0xuUnpITHh1WDJMU0IzV0RGbmJvWE15V043?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fb2b3424ae84",
-      "title": "晨勃變少、軟趴趴？「夜郎波」找回鋼鐵硬度",
-      "published": "2026-12-10T08:34:54+00:00",
-      "summary": "晨勃變少、軟趴趴？「夜郎波」找回鋼鐵硬度&nbsp;&nbsp;中天新聞網",
-      "sources": [
-        {
-          "name": "中天新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NNWo4bDR0U3JPZ3hVQThzV0dFWG5KLUZ3YWJGS2sxeFZtd2gwRUxTcE83T29PUU1ZTWpoTWVNLTQxZU5kXzdUaExxaTRVRk44VExv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6785deb1c0a0",
-      "title": "64歲才開始跑步！名醫10年跑完破百場馬拉松逆轉一身病痛- 健康",
-      "published": "2026-12-10T08:09:31+00:00",
-      "summary": "64歲才開始跑步！名醫10年跑完破百場馬拉松逆轉一身病痛- 健康&nbsp;&nbsp;中時新聞網",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56NkViU010VktVd0Nnd2NESjlKRmx2dEZPTERBd3Y2cE93TTdYNl9tWDhQblc5bHNEelUzQUJGTW83X1RubmVyc3ctMHN6d2JTUldmWndQWUplaGhTWVNRSXJDZDZESjh5LWU1azBR?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "fb614c52b878",
@@ -1164,45 +1869,6 @@
       ]
     },
     {
-      "id": "4ef967aeb1c6",
-      "title": "7旬翁攝護腺術後「晨勃重現」超驚喜　醫揭關鍵原因",
-      "published": "2026-12-10T04:34:00+00:00",
-      "summary": "7旬翁攝護腺術後「晨勃重現」超驚喜 醫揭關鍵原因&nbsp;&nbsp;ETtoday健康雲",
-      "sources": [
-        {
-          "name": "ETtoday健康雲",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PNmJvc29jSVlhTG9La09DNGJTb1FHb0hTaHdhd3VJZWd2Q0Fib2tZdU9PLXBSZlp6STY0VU43ZTltUzRmeUtiT1ZSRHhDVlZo0gFPQVVfeXFMTmRmOXg0ZVQtOHNxT1VQVWlqTkhVXy1ueG1XRzZ0U0Y1ZGd1V1pHNUctdEljLXRtbFlEWFZ3cmhUeURyaFRYNkQyYkZlbWpLcw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "657120040ce3",
-      "title": "HUAWEI WATCH 6 系列 11 日長續航配一鍵微體檢及三大慢性病風險評估!",
-      "published": "2026-12-10T04:08:04+00:00",
-      "summary": "HUAWEI WATCH 6 系列 11 日長續航配一鍵微體檢及三大慢性病風險評估!&nbsp;&nbsp;MobileMagazine",
-      "sources": [
-        {
-          "name": "MobileMagazine",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qLWdQSDZic3hIQmlCN2d4MXM1aGpjQU13VkN6OEVLT3l2MXJlRE9FcXpQYkN1S1RXa3ZRdHMzcHRhaVpwbVozSUxCNXA1TkxYUVpoRC1XbTc5c1dFX2ZqWWRuWGFMazdNRHdMcWxUeWRaaEU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5c89b1c00546",
-      "title": "重慶29歲男子赴泰旅遊失聯2個月 父親稱通話發現異常後兒子哭泣斷線",
-      "published": "2026-12-10T02:59:27+00:00",
-      "summary": "重慶29歲男子赴泰旅遊失聯2個月 父親稱通話發現異常後兒子哭泣斷線&nbsp;&nbsp;橙新聞",
-      "sources": [
-        {
-          "name": "橙新聞",
-          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOQW9BZGVoT3ZXMFBPVm9DdV9rZ1Q0S2lZUG5Sc2x3Y2pqYkk4Y3ItOFJ1cFBGOC0ybEJ4S3VkaTJGcENzRXpHYjFWdl9mYXJVTGhlczc4QTlEVER5UVVRdmNsWHFDS2NhdThzRHFvMllMNjYxamNlYzZQTVBhR1hoWG9wcXYybFFHR1VzcmItVVU0cHIwV1o3QTdpLVM5S0V6bGM0WFpMa2RNUGdRVlYyaVhtVWVCNkJwNmNyMFVUT3FvRkxlQm1aanhNUW41V3NXTEt0aXI2U1lrQ0FXSDl4cHpQN0pYOG5FTFFoWkxfemtVVUhIcmFFZk16UE8wbzhNLU9OTkVoY0RMN1JGWE0xRmZpc1lwSWtEV3lVVy0xd21kNHBfT0t3RGY1Y281Mkt6bk1hcmYzdW1mdk53MzJNc0VCSXdkRmJjR3NnSFN2YXNUekhldTUtb25tNm5uUDhXSmFkTGRMaktUUW1oMXdVXzAyRXRGQV9qZE03YWFGbUlXalNVVkdmb0ZlUEc3TE5OeUN0V3NVaDF3dlBUbFNBMmZxb1FLMldQRnk4MXBVT2dCQy13V3VEb0F5Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "2e8231999dc5",
       "title": "聖誕節、尾牙聚餐小心心肌梗塞！胸悶、冒冷汗別當成吃太飽，醫教急救與自保關鍵- 健康新聞 - PChome Online 新聞",
       "published": "2026-12-10T00:16:29+00:00",
@@ -1220,218 +1886,6 @@
           "keyword": "心肌梗塞"
         }
       ]
-    },
-    {
-      "id": "ebc89af66b37",
-      "title": "香港中醫醫院一年來門診服務量較原計劃多逾一倍",
-      "published": "2026-12-09T12:09:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "www.hkcna.hk",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5reG13c1NUbTRyM1FuRTNaQXVxRjhPMHlVYnBlM1pmTzNwX3g4TnRvYVM4aUdvSlphcDZnVWhVREh0emtCcmhLLWNWX05yZHlMZndoZWZGTlVybEF5TXZBaVJfQk9fcks2WFJVQl9ZRQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ee88bf5a4628",
-      "title": "香港政府新聞網- 中醫醫院周五開展24小時住院服務",
-      "published": "2026-12-09T11:21:23+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港政府新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQy1zb1Nfa1ZXNkx3STBQUEF0Y2NTdDBMcmswNmw5SGVyQ3MzS1hBR1FkNVhCRG5SdWExTG54MDZ1ZUVPYlJPaEZzdnA4UjB5ZHRGSnh6S0RueG82QzhfcUZmVFhpekxoZFplbzhNRWtlblBNdmtaUlF3UmIzR2ttbHZOR3BEalBB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5c391a3f762e",
-      "title": "HK unveils Centre for Medical Products Regulation",
-      "published": "2026-12-07T04:24:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "TVB",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNME9RblA2ODZvVTVZRF9EeHZGdUJJREhUZG1MdVdSWU9RQ2pNSUlubzdXX0NUbk1uYmRMcmNIa1YwN2ZKQ1RuNE5Yc3hLZnBsaUV6SzUzYlo5TGdleFFKdkJaMFNfZTFfdC1FTzRzZTc0THBqckJENzMwdkRMODYxMw?oc=5"
-        },
-        {
-          "name": "TVB",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc012M01HaGNROXVzcGFnWmNOLV9GSVI1eTliX1Y2UDdpUU96Qjl4VS00RkNYVVlLeFJQelRtVUZNXzhGMXc4X0xyM0VpbHdRcmFsSUtpeWY2UWNXYzR2MzVlSk5NMXZEZDNaSFFUUHdjNzZ3U0d5NEt4UU9DYUZKVQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "26396d7bdc3e",
-      "title": "香港藥物及醫療器械監督管理中心成立",
-      "published": "2026-12-07T08:08:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "www.hkcna.hk",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84c2k0MUJHd3hSNHhCckhsSWotNnlXenJ1eFNmbTBmUEwwaDNzV3R5N3BwS3IwYldFR1Nhd2JLdFgwSGxyc0JXclBmWGtPSVM3TTRYZUlpaVBVZmJzcGJYVGtyb2MyeGlZeWtydlJYcw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7326acabc776",
-      "title": "行政長官主持藥物及醫療器械監督管理中心成立暨首屆會議（附圖／短片）",
-      "published": "2026-12-07T04:32:19+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港政府資訊中心",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0bUd5enkteHR5c3VpcEN6MGVHWG9Uc21tRDZONVpPZ19tSndnN2JzSnFiSHBOb3lSWXVRcWJfdmo5UGFnZk9SU1JaQzRGeDdEZnVfekZPekRHTUl3UEw4SHVkTXpSNnRZMFJIVjB5NTM0Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "674516b87ebb",
-      "title": "Alibaba Health Information Technology Stock Slides 2.6% in Hong Kong",
-      "published": "2026-12-06T05:27:51+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcm0teXk4TFhNeEN4VUN2V3M3c0E1WjVQd3pMa1pRUkVJajhpUTJfaE1adm02ZmI3TTM2MUZ0WTNHRmlmTHBqRjFGZDY1b3A1U01HYUFzNmw5TmRyVGhRNXIxaVg0LW1kd3VfVzdaNUVNMXJ0cEZFZWVfWTlyTWpERjNCQW5LQVRmZWlaZmoyRXByY0QycjBxdjZLWjhzSjR5TFNWMndOdmU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fd1290acb51c",
-      "title": "The Woman In You & Me",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "jessicahk.com",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ia0pmRGxEVFNXazJhUDFZaWlFOVBfZi1qX3E2eEo4UFZ3TGNzOUhQWmRweUtoNlFMRldzdWdWLTBTZE9iczBsSDFJdTZ5V0Y5N0dR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "056bb1b06851",
-      "title": "司徒拔道港安醫院網站疑遭未經授權存取 涉逾千病人資料",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港電台新聞網",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oTzBjLWFydFdjUjV6M2JOY1g0VE5ualpwencyb2J4Sk56VjNyUVdIUURfN0VvY0tDUlVoV3BWVGU3bWJURkRFV3YxUG5WbWstdFFfRmhNY0ZlVmxwQmtKSDQ2eXI1LWZBTWhSeHhjTQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a2dd29bd663b",
-      "title": "中大發表第四份香港兒童及青少年體力活動報告卡過去十年「整體體力活動水平」及「健康體適能」持續欠佳學校支持見改善| 香港中文大學傳訊及公共關係處 - CUHK Communications and Public Relations Office",
-      "published": "2026-11-30T10:45:13+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "CUHK Communications and Public Relations Office",
-          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQQTNJTWNhNFNDNDQ3RWVhNFpuUzFsZkVvVXdFRzhQYUdvbkFoOVlTSEFGOE1xeVZqUnB1SDZUdmdOcDd1eUtQNkd3RnV6aVE4MVRzRTNqMWdRU0x2VFJXeWVfT1lnVTZEakRzUmVjMFJVUm1KTTVrSzloQ3FXLXJLV0o1NTdxcWdkVEtFVzlSN2hTc2hfYTAxR09HLWJ1WXRJcWRhQ2wyZ01STUdudVQ1ZUJ1RE1GVkNXOW82aXJHa21xdEJNZS0yRHh5eXR1dWphQXRfb21UV2NjZFJucXpjTzB0bHFkV05CaHE1Qk13bUM5c0xCaWR1TVBLTnluTGRiWVE1SWJTc2NyRXhyQ0d1ZFdIU1BuY0hPSmlQTHhUTnJHNjF6b2JtVzhRbjROLVdGY2xHQW85OGxnV0NfSG9SZHFFOHBKNkJS?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c70757546b95",
-      "title": "港台電視 31 醫研華章:香港內科醫學院四十周年 A Splendid Chapter in Medicine-40th Anniversary of Hong Kong College of Physicians - #1 於精於仁",
-      "published": "2026-11-28T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港電台",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUURWRmgzVzJkajNhZU9mcDBiU2dSODBNUHIwSzhYdThRc2JMRHVuUVVmMGd4TURnOEpCcXBmWUxGd1R5RW9uYURRdFNOUlhaamtpUEVydmdESUtIb2g1VDdLcDZKaDZyX3d5MGd2alJXUXEtanZJZVJ3ZFJwTWY2QTdB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "320a59c3b578",
-      "title": "香港政府新聞網- 社區藥物名冊下月底推出",
-      "published": "2026-11-25T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港政府新聞網",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRdWdkRzRCd2doR1k3ZWNQRnlNcnFNbW1HODF6LVdBUXpsN1NwVWRpU3JQOWdBX0wxTldJZzlSdHNLSnY1MTgyOFpiNnRpY3JqRU9nU0lnM2tfZGlzSC02aHloU2k1Rk5VQTBiNDdiTGhpR1c3OXdadw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bdc9f7ac8404",
-      "title": "盧寵茂：香港三年登藥物監管國際舞台 新藥研發毋須苦等歐美審批",
-      "published": "2026-11-25T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOWTZyUnBxWTNpT0N3VGZVbjZmRkNpcGFKYXYzQmIweXlHU3QwNWE2V3FqeXFxeENfZ29jWGdfN19lcGs2TC1MTDBwbHVja2NTRUdpazk5VVhlVjlnYWJtY19mTlJ1bnhZcnNmUDUxY2Rjd09Fcm03WlhSdlJJZWEwcEJOQkhqWk5hQVhFS3h4UkVkaWRDblNXS3lGZmV5S2J6TkZpaXNTbGpfYjJJNWliWnpjc1AtTVh2SHVqVmRYc1Y4bDJTakotOU1iZFRybTVXU2R2eEg1TXUwZWlpRVY0Yy03ZzlPbzVYcGQyUGVNeGRtWUlCS1Y0M1I3dTVDc0FZNFNtYXUyOWt5cy1PekZMb0FhRFhzZmJ4cXhDLUdTM01uWldOWnhwd0trc2xfcWVXckF2M2sta0N6bTdSQXRCZG45ZlM5OXQ0cGlKMzVhalpXVjhkaEZlOUxYVWNXb0NKWGY0YlVNRjZITzBNcEpIYmh5SFdCbnF5Nk9qbGFnb1BiWXg3RHdMSm1DMzBmVUQ1bEpqWkJ2TUpjc1FmS0U3ZFJTbk1JRWhWaE02U0w0MjhlOVdBVTRxU3hDdllBZDNjRW9JZnZfUEg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "31be92e3111a",
-      "title": "由觀察成員到監管機構成員——香港藥物監管邁向國際舞台（文：盧寵茂） (11:23) - 20261125 - 文摘",
-      "published": "2026-11-25T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "明報新聞網",
-          "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxPTld0S3NZQlFHY1RuVllGQTVkS1VLcEZ6TEFOZFc0R2FvZGNCT0M2bHk5cnctU1R4ZThJRmlvNmkyUnpoM2JWa1p2VGVzRmJVMXZkREVKeDNJYWxIQ2l3aS1HbXZ3M2RmLVhlcDQzdWc5ck9yVnJ4aUVMZUVCSWJQT3c2bVRJWW9DdGd2eDdQcEVwcnJ3SXF1eHlKc3licHFuVjNMell5R25IY2tkVS1zdFpKSkVtdUxhYTVEMG03MlJmUFMzQWY1U0hDYjZLRlloM25KaWlBSExUWXhsMGQ1bHh3aTNsTUpnZFZpb1FGWjRBM2hJQVlqUE1JQU1CWTkydURjUVdmanNFRFBLVHRKU2lqVHdkbDN4MG1tYUtTSVYtdWVzdDhwV19GOGZGd3hQUUNqcy1MdWZpNklfS3ZnS1NVM3dTaFJXRHg5MzlQYV8zVWd0cjhLZ0FqbTZoamdoWDNiWDFrZnkzYkhPUXBuckhVQVFEc0VpWWhMT2ZDQm9DTGJTZDBsZUNPdG1zTkx6eTFmSlRjSWhIbXhMMkNRU1FHekdxbFdGQ1Z4N2QyTm94VzNjeTUxaTZUVTFlelNvQm9KRm53ZmdQNzJOYVdRd3ptRU9ZVU9hZTlMVzVHYlpYM0xNaGJFeUNmTm9BbXZ5RDN3a2ZuSThjdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5f281aa64c8a",
-      "title": "社區藥物名冊即將推出（附圖）",
-      "published": "2026-11-25T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港政府資訊中心",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95YmQwVTZoX2ZmSDU5X2oyeUtVNzJUc08xbzY4OWlPQ2duRmh3Vjc2eWl2S0E4RVZJS3Y5T2FmMUYwOVhYT29zb3dCcXVQMXlMZWRDMkpudDFuNGVmU2YxTnR0eEt1WmM1OV9fRGVIMnN3Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3944986799d6",
-      "title": "香港大學精準預防研究所啟動「香港守護健康」計劃 - The University of Hong Kong (HKU)",
-      "published": "2026-11-24T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "The University of Hong Kong (HKU)",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR2RWSVhSdkpaVEh2dXNUWjRZU0k2QW9ST0htemhrUWJZb1g4TmRrczF5bjZzV0tBamdsd2ZSczRFQ1FqZTI5TWxoOHRVWDlUekQ5NnBGcF95VkZtTDRzeVpmek1rZjNoYl9kRjRvSWFiSmNHd2N2cHR3Y2MyakdJQmttRjUzS3ZxMDNwdkJPUjR6c0xFN1U3QVhPU3ZnVEtnZnhOdGlMTnNURU9ORjhNVFBzdmd6dG5iVUpndg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "90aae5341245",
-      "title": "香港藥物及醫療器械監督管理中心下月成立 首層審批接5份意向書",
-      "published": "2026-11-20T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "香港電台新聞網",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oNHpFai1XV1p5MW5oY0VHSXg1cmFRQmtValpZdVozRl9NTnVFeFctVjc3NnZ1YW05Vk80V3FGeW5MYTR6UUpjd1hscjk5MVkya2x5T3Z4NzRoVlVrTEt1Q2NtM2JsWDgtNjJJNGxmNA?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "7ac48b673562",
@@ -2027,63 +2481,6 @@
       ]
     },
     {
-      "id": "08d7fc904ba4",
-      "title": "糖尿病視網膜病變",
-      "published": "2026-12-14T06:23:00+00:00",
-      "summary": "糖尿病視網膜病變&nbsp;&nbsp;maygoddejia.com.tw",
-      "sources": [
-        {
-          "name": "maygoddejia.com.tw",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObXkxSnhoUEd4ZzRxYlRIeDVIWllkYVd3MU9HX1hvRzI0R0M2cmFPTFBPMzFzZFAyLXhtN1NWSFR5RW0yVmVOOVhpWWktMU1SY1JybXZwM3dJQklHWk9FQWV0WWVuaTk5NXMyT0dmN3A1WFlKSEJoN0pjdFg1RVY4SkotdkdoMmlIM3p1RGl6cWlsdjcwWjk4TUVKZzJGWHdNakZYaVBnNA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "糖尿病視網膜病變"
-        }
-      ]
-    },
-    {
-      "id": "f55efb43447d",
-      "title": "抽菸恐加速失明 研究指第1型糖尿病患視網膜病變風險激增48% - LIFE 生活網",
-      "published": "2026-12-14T04:06:37+00:00",
-      "summary": "抽菸恐加速失明 研究指第1型糖尿病患視網膜病變風險激增48%&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPb09kVFN5MmN4OVEyeFNjOFFDbTRwVnYyQVhRWVRsZTZuY2I5RXdDTk1rQXk5NlJfS0JDNHJsZXJHa0tpdUJ2U3k1VFdTT0R5QVJEcndNSktwaGFZSHlLU2QyUkJ3Wk1GY1NkSVIwMGwtUDlqdzduNFlnbWRXRTNvZFlBVnBOdjVnOUZRTUQxdHp4WTNXZEFPOGNsSGxiQTBSLThMOTBreF9iektwblVXRVluZHE5eDZvUW44NUdEaFJmaEFTS2o4Zi1wSnRMODFRNnh6ZEtmRjh5Ni1rdHQ2eVU5RWliQjg3bThEbzNPSUlxR3JodVhHMEtjM3JSWlQ1QXVuNnpJQkJyWFJFSS1LSThQdlZyeTJkbHROM3dZV3ZLYV9rOTlWN2FUMHJ3SFk5Ympsc0ZQakl3YWJTZDdwU1pKc3dqWm91SDBGSlZFczZKclJRRWFFVENZOEg1clhvY0w2ZXdwTVJFQ2EybjZEaFVfZEtMaDNa?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "糖尿病"
-        }
-      ]
-    },
-    {
-      "id": "0d444cd72d44",
-      "title": "天氣轉鼻敏感/濕疹/哮喘頻發 11種發物忌進食 中醫推介5款抗敏食療",
-      "published": "2026-12-14T03:18:17+00:00",
-      "summary": "天氣轉鼻敏感/濕疹/哮喘頻發 11種發物忌進食 中醫推介5款抗敏食療&nbsp;&nbsp;singtao.ca",
-      "sources": [
-        {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQVTY3dFhKLTdndThFa18tdDZKZGQwSmE5ZXlaVUdjY0RkdnVReVI0QzJmU29WdnQ5Uks4THJRQS1oTFZ5ZmF4T0d3cFlHbmJzRlNJV1JKdkx4MlhCNVI4WGJJdlQ5djdjNEtGU0RoUHBrQzBlM1dWVG1BYVBqekR6NW9URl9jTGpaemVDZXl6UXU1OF9UUHBiUFY3NlpwZllwUXAwRTFYVmNvQUJLTnNOMGhmbE9QMHI0SDJIUE5mSnpXenZBdDRGXzBHZXc5SlRyR0t6Y3pVWEcxOFh2OWRkeUxPdjFSVVFEZ3FWeUJpNlAwTGUxZEkxZmwyMXQwNkxlTERuVGNXY3lqcDBBSnRHS2xPejJBT21WWktKTFhLX0pGOGY3ZUVIby1ZTjAweWQwU1dZNzVFMEE5SkZkWjZPQUdjMVU4WkR0bTdMU1JyaHpGU1JFaDA0WW1GYmFGTXE1RjVrNG94SVhxNnBwUUNyV3VfbGJOZkFpLVdYbDdISUozcVRvbTI4d1V4U1NIVkYxUWNwU0ZEbmhiazROT3g4dkh2RlZfWkhIN0J6Z2p2SdIBjwFBVV95cUxQQlMtSUpiMFVmOTk1a1dnTGZZdDhJY3prb0dDZ2VjWjVJZWlXTkRZODVTWmVQdjJKU0RsRzMxNHVqQ0p6TzlUZ2V6WEtWbDFFMmt1c1lTZGFfYUlEMG1Dc2RwelZNc25iUnItV19MWkViTmxGZklhbjBXSV9DUDJJVTRvcjZYR3I4SjVpdU9IVQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "哮喘"
-        }
-      ]
-    },
-    {
       "id": "45cdfeafe612",
       "title": "视频 | 哥哥精神分裂症失踪逾1年 女子转错路口竟幸运重逢 - 国际 - 带你看世界 - Sin Chew Daily",
       "published": "2026-12-13T23:23:37+00:00",
@@ -2099,25 +2496,6 @@
           "type": "indication",
           "name": "schizophrenia",
           "keyword": "精神分裂症"
-        }
-      ]
-    },
-    {
-      "id": "b94642709592",
-      "title": "方力申中風父出院回家休養 抱愛女Isla教做握拳手勢為爺爺打氣",
-      "published": "2026-12-13T14:15:33+00:00",
-      "summary": "方力申中風父出院回家休養 抱愛女Isla教做握拳手勢為爺爺打氣&nbsp;&nbsp;香港01",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQd0RfQ2FOZXZMTUw1SHVsQzQtR3hRMW02dTE0Sm9vTTVqV1FsdUFtMFRaZFRKSEpKWWRlV1NjSzNDMkZtRjByOVFXeG1qa2Rad2xIRklSLURicHVmUzlUNE5ySzN2eDNpbVZXX3Vjd19QS3J5NVBDblQxT2VvVVdWTnJ0bURsM09tcFJ1bkRjRTZiSDVsRnFRU1ZTVnJreTZYUDVzdl9aVDg1ZHp1Ymg1SEJnUl8xQTY5NmtmODMtdjM4TlhwYkNZU0ZRS255RjBrLUxoaTBXWkZtZ2ZsWXl2VGVKLUZXQTNlNXl2UG5aZEVfT2xZamgwdzI3T3JQV09URl9xZkVGLXpHV0xhc09tMFVublF3NXBJZFo1R04waHhtYkZrcWk3d29ZQm9oTWV4YkRUTkRSM1V0ai1oOVVvYVNpTDRXdmR5OVNEUXI3aDg3VUpZSDVxTXlENkprSHpFV1M4OURIaFFId0lFMW9uZlpaeXVWVFJkVEVYdGhKSHQzNjFNZzl3VXlLS1FlUXlhSFRscFFPd3lFMVN4dkFxMUJtOE9hVnpvMWNsWmFyZlJXU1Ey?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風"
         }
       ]
     },
@@ -2141,63 +2519,6 @@
       ]
     },
     {
-      "id": "720b2d9df3f3",
-      "title": "方力申帶女兒為中風父出院打氣 Isla握拳表情肉緊萌爆 方爸爸曾一度右半身體完全癱瘓",
-      "published": "2026-12-13T09:03:24+00:00",
-      "summary": "方力申帶女兒為中風父出院打氣 Isla握拳表情肉緊萌爆 方爸爸曾一度右半身體完全癱瘓&nbsp;&nbsp;singtao.ca",
-      "sources": [
-        {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQzJ3NVlFdm1OYkZ3T19JMDZGTmEtTl9RYjc1VTJGeXcta2NoMHI3emlBZmNWNFJGMWZXUHNQR0hkdUVpbURGZEp4aEh3RXdtdG9CR1RZLURqNHJ1d045eEJ3anBzTlBkQnZkQ2FldzJjQnFCRG1ISDZQVWd1cVlwVVMyZUVObXBpN2NyOVdxVGV1N2tYQ2FQLXRxVFBPb3Q5RlVOYmxPSnpVU2dMVGVlcFNEQXJ2STNoNjhBTGdBb3A3bkV5SUVwWFMxQWMwZ2VCYmg3QVZTMjdCdm1lZTJ0Yi0tRjhlcUtsdXVMcFoyYjNDaDRIUEZXYXc1YnItbjlmZkU4?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風"
-        }
-      ]
-    },
-    {
-      "id": "07f879aca52d",
-      "title": "方力申父親出院康復中 全家打氣 中風一度致右半身癱瘓",
-      "published": "2026-12-13T08:30:26+00:00",
-      "summary": "方力申父親出院康復中 全家打氣 中風一度致右半身癱瘓&nbsp;&nbsp;Singtaousa",
-      "sources": [
-        {
-          "name": "Singtaousa",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzZ6MzY0c2xTdnVBaG1CTnU5RlBDdmt3dW5yaERCeTY3MnRoOVBTMXdiTjVnZjd2X2NXS0hQd1h5Y2R3d00xTlkxMDl2T05CRTlYOEE4eGFodDhfRFRmVUNiNEdxeW5tMVNMeDN5YnduMVVvVzV1bDZhWXVYdXlDWldnRkN6Q3lDQmdBOUln?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風"
-        }
-      ]
-    },
-    {
-      "id": "05dcf1ba183b",
-      "title": "瑞典成立健康實驗室 結合AI馬匹研究跨足兒童糖尿病 - LIFE 生活網",
-      "published": "2026-12-12T02:14:51+00:00",
-      "summary": "瑞典成立健康實驗室 結合AI馬匹研究跨足兒童糖尿病&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEw1X0VyQnJpZVg3c0RvQkpFc2ZOenZybEFkakx3X2l6T2g4VFBvSTNDd04xNm9ncFlfMHI0MWdBdmNJWEFMUy1wTkk2c1lCN1ozVmxVM1NwWkVkT3hlMll0TnRKMERpUmlGWllaOVY1SXU5R21jS2wyeEotNmJMcmZSbXNHZkRpTXMwOHozU3Z2b1hrSlNlQVlzdDZCYXpTYzhYUTNxY0JaQUNZTkpabjB6VTJtOXJuR2Q2SDRDU3hya0wxb19WM0drSVVTU3psQ281QVZrYU80NGZQNEJuQ1lvM3JoNlhNUGY0T2RnWERJS2IyYmh1VEZFRHgyTlNiQ09PVlNxdVZjV1ExcThWWk11WERPNzl6bE9DUXp4eERDcnhpM0xwT2dQYS1XYU5Wb0poSnFmRmcwNjRNamx4MHZfMXFuekdoRER3R20tZ3ZtV3M?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "糖尿病"
-        }
-      ]
-    },
-    {
       "id": "831108d90998",
       "title": "深圳男遭精神病患持刀追砍 發千份傳單尋目擊證人",
       "published": "2026-12-11T09:18:58+00:00",
@@ -2213,25 +2534,6 @@
           "type": "indication",
           "name": "psychotic disorder",
           "keyword": "精神病"
-        }
-      ]
-    },
-    {
-      "id": "a51febf8190c",
-      "title": "第二型糖尿病運動指引時隔14年大翻修 專家示警光走路不夠 - LIFE 生活網",
-      "published": "2026-12-11T01:16:20+00:00",
-      "summary": "第二型糖尿病運動指引時隔14年大翻修 專家示警光走路不夠&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQSzctQzVSdHNIY0w5b09sZEZIQTlhUFU2aXo0OHNFOTZrdElldFZaRktOaUswclpaWWpaU1VoanNXTUdCZmhhMi1SazY4dzBqd3ZqVTJ1dE41WW5Yd1ZNdHgwTm14WFdzcVNXcFZpMllnTHlQSGtES3JRT09QVE9VNTZuUTVuRndwVndIaWRFeG9xRVNyS1ZOOFNwR0RoVDc2NFRtX183QWRSVURmYVgyakkxRjB1cG92eDdTX29SSWN4STVDZ1FpY2tieHRrTzlmY1pJY25kTlgybFlId0F1LUlETHFHMHREZ29MbTVNMU1wMHVYeUVSeFlQUEt5NFVFLXBTTlMxbTFDTXhzTVpUZ3VQZkxqaU4zejVua1FEcWZodGRCNU1YZmY5YnhBaXk3dVlaRTg5elJvUlVrZklzZFU4cEhrY2NYVm41YnFsQmFnbFFnQmJ5RDNzUFRrakV0SGczZ2FiSWFkaHBDaTg1ZHJKMDVwcHM?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "type 2 diabetes mellitus",
-          "keyword": "第二型糖尿病"
         }
       ]
     },
@@ -3477,25 +3779,6 @@
       ]
     },
     {
-      "id": "658848124184",
-      "title": "常吃7類食物降低大腸癌風險！鮮奶、優格、青菜都入列",
-      "published": "2026-12-12T06:54:54+00:00",
-      "summary": "常吃7類食物降低大腸癌風險！鮮奶、優格、青菜都入列&nbsp;&nbsp;Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUFJCWlNTMVBRbTJObjNoRnJ0b1p2Nm5nbWdvakxLU1FDN1hNaVFSdEhkeE9VSzJ3SHNOeWEwOU9Dc1d6UU9zOGZaVGxEbnEtWXdMT2xqTWRrYjJ0MXRnb1NxUzNPWEMwSHAxSDhYQVNhT3FTUmNWVmRnb09ISXQ2cXI3R3pKMm1hdjNTWnVIcWliMUFTZzlUbHNDTFEwbndNbmh3aFF0emtKaTI5ekJPVEdnQlJndFJFRWc4V2owUExjVExvV2ozWnMtNEx0bjNfNGxEdzB6TEtyOU04UUsxY3FxcWxZRmxCLXFRbG5JRHZ6WS10LWdNMUg5SS1meUVMOFY0ejVmcnlEOVZPYWZkQkhzcVhYQ0ZvUVppcnJfNVZGbWV6QkE1NndjdWRURUVUeXUzQWZGSzJGaS15MXVPVnBQZXlzdks1UXlybUQwQ0FvVk1h?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "大腸癌"
-        }
-      ]
-    },
-    {
       "id": "1a961d600f18",
       "title": "煲劇迷之反思系列-《精神病房也會迎來清晨》 - U Lifestyle",
       "published": "2026-12-12T06:32:36+00:00",
@@ -3553,30 +3836,6 @@
       ]
     },
     {
-      "id": "25537e39d5b6",
-      "title": "肌肉量成抗病盾牌 研究：多11公斤中風與糖尿病風險降兩成 - LIFE 生活網",
-      "published": "2026-12-11T05:04:30+00:00",
-      "summary": "肌肉量成抗病盾牌 研究：多11公斤中風與糖尿病風險降兩成&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQTF8wa3ZHNVo2dzBFMnptVlVURmgtbGtCX2RkbGh3RE00SGpuZU0ySnQwR292N2liRW1oWW84elRVeUtwLTVDREhPcW9lZ3RLU283a1gzYkFieVJZOFdZQl8wMUhyM3E5UklFbGlxc1R2bEIxTFVVVmM4WmhVSmxxZWZiVGR6MHFhSWRJSm9xaEI1S0F2MTF6T1dObk9CemlNeVVSS2tWOHl2eHhicm9kNlNlZGZBUUwxdGI3bmNmbnRxcnoxZmJ3bXJwOTMtd0hVOEo1Mzd5S0ozY21QaXdvTnpqUnBJWlVORXJZd3JBa0U2QUFZN2FxRlgyZC1jMzNlWnBQZ2pOREFzXy1GTmdtcjM5ZExwSE5ndTR1VzA1MjRjUm41c3RWYVhNTHJzcW5kWF9CNDdlajlLaUdOOGlfZkp3WGdzRmF4WTZtOVhndFVybEJfX1ByRTdBQ1FCVDVYQ3VSd1NuWlpHYk5B?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "糖尿病"
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風"
-        }
-      ]
-    },
-    {
       "id": "bf8fc7f9307b",
       "title": "深圳男遭精神病漢追斬恐殘廢 憂兇徒獲輕判 派逾千傳單尋證人",
       "published": "2026-12-11T02:30:05+00:00",
@@ -3611,25 +3870,6 @@
           "type": "indication",
           "name": "psychotic disorder",
           "keyword": "精神病"
-        }
-      ]
-    },
-    {
-      "id": "64e1a6f62a08",
-      "title": "無症狀不代表沒罹病 專家解析第一型與第二型糖尿病關鍵差異 - LIFE 生活網",
-      "published": "2026-12-10T07:35:21+00:00",
-      "summary": "無症狀不代表沒罹病 專家解析第一型與第二型糖尿病關鍵差異&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxPTFhsSzdSY09ueUpXTUhuazFSU3p1WkppdmRrS3U3S3kyYzBDVmN4OElHUk01RWZRU0VUU2FLMklXazNYRDM3aUpSdE41NVlDR29DOExrcjI4Qm5aOHhRQVJzSFlUVk1wcGVfSW1rWjZLRVNUSmc5TkhlZjFMeVBTa2E1Zzl5NE0yMFZwUHJ2cG5GU3ZOVThXOTlDLUZXTHQtc0pRUjQ4eXVSQUVROGotVU9nazJLVTNYbmU4ZFUzbXdUekI2N3VDaGRNR3A3MVl2U1R5OV9Jd2F6WEEyMDYzV2VNU0hOeDRxNktCWVZQV09udGVJa3lXbWdjeFd3VjNFTmc1QXM1OE1mY0xjbUR6UDdwTU1ocENlcVo5RjUwdnQ4di1yeE9MLVc2NmNwUmNjRS1LY1BQTHlISklQM2tuQlA4RUt5SFhXVVhPWTJHZXZ6a1VJMmR2c2NLY3JWWlJiaDFEWlpqVlVzamJIOVB3OFBRQVdXeGx5N0NGWlk3bEVvTEc0NktNRXlVUEg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "type 2 diabetes mellitus",
-          "keyword": "第二型糖尿病"
         }
       ]
     },

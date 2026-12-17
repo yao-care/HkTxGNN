@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Flucloxacillin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Flucloxacillin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Flucloxacillin 有什麼相關新聞？">
-<strong>Flucloxacillin</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Flucloxacillin</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/flucloxacillin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [討論牆 | 眼睛紅癢有分泌物是結膜炎嗎？細菌病毒過敏差別與照護 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNUkI3N01wZkh4S1g5VWFaaDJhZDNIV21vZEVveW05V2VCQWYyd0pUdTM2ZUNGTC1MR0ZGS1M0MDZFRGhWRXRITkZKVUJmM3FlT0IxdGlDUW1faUVUWlFKcFRCOXI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">結膜炎</span>
+
+<span class="news-basis">對應：「結膜炎」→ 預測適應症「結膜炎 (conjunctivitis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNUkI3N01wZkh4S1g5VWFaaDJhZDNIV21vZEVveW05V2VCQWYyd0pUdTM2ZUNGTC1MR0ZGS1M0MDZFRGhWRXRITkZKVUJmM3FlT0IxdGlDUW1faUVUWlFKcFRCOXI?oc=5)
+
+---
 
 ### [台灣每年仍有漢生病病例！藥廠捐贈藥物支持長期防治](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wcXU2WkdEVDNJMTF1elFjQ3YxSEJIQ1dDZHV2VTdacTByWTZ2TTBvSklBeXluTkUtRV9LX3lNMUUwbFp0aktBdk1hZzVJZ2NkLVZhZFNn?oc=5)
 

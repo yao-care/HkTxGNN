@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cycloserine 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Cycloserine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Cycloserine 有什麼相關新聞？">
-<strong>Cycloserine</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cycloserine</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
+
+### [討論牆 | 眼睛紅癢有分泌物是結膜炎嗎？細菌病毒過敏差別與照護 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNUkI3N01wZkh4S1g5VWFaaDJhZDNIV21vZEVveW05V2VCQWYyd0pUdTM2ZUNGTC1MR0ZGS1M0MDZFRGhWRXRITkZKVUJmM3FlT0IxdGlDUW1faUVUWlFKcFRCOXI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">結膜炎</span>
+
+<span class="news-basis">對應：「結膜炎」→ 預測適應症「結膜炎 (conjunctivitis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNUkI3N01wZkh4S1g5VWFaaDJhZDNIV21vZEVveW05V2VCQWYyd0pUdTM2ZUNGTC1MR0ZGS1M0MDZFRGhWRXRITkZKVUJmM3FlT0IxdGlDUW1faUVUWlFKcFRCOXI?oc=5)
+
+---
 
 ### [胰臟癌術後胃輕癱怎麼辦？北榮雷射加傳統針灸 助83歲婦拔除鼻胃管恢復經口進食](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPcURnX2VjckhJZWJhMEtqM2RJaUllSkowbmQtVWFCSU5yNzNvbE45a21JMU4yMTVxNXhLU256Q0FNTzVNNnJuUWhsVEJpaDdsWTdXa09oU3lPdG55dEQ0TUR6YnJzaGQ5RUtaamRxMXRPUmJETG9pcC1OR2Q5eTU1UXBnb0JTNUZFWGlULTVPNG1MUXVsZzRnLUstTUhhSHVUYUFiR0diRXdtV2R1a1dGYktQbTFQdVlNMHdvNnNQZVRUWG9Lall2UG45MEt0QjhJMnF4X0x5c1gza1N5YVN5ZDNDcnVjRXFZTnZjSnZ0bFR0M3lSbU1tYzhoVmFGSktTVWtJb1lmSXF5VE5PczZqelpMaE5wSWdJUjVxRHFDNjVDOVVzZWlZajh1SC1QQTVlak5ic0QxaHhTaUdlb19wWDNJbVRmb3BVUXVxRDFNMXVqTTR5Rzk4eHMtb2Rfd3U3UlNSOUhBaVJ3LU1LTUp6elQ2WURRdWx6ajhoOGU2ZmJja3d2d3hCbldqQjlOb09ReGQ3TXB0emtWSHpXLVo4T0piREZ3VHZKLV81UDEzMmhmUjVhekJnWklkRWlfcUh6ZTVkc2V3ajhNRHluVG5WNlZiN3pzRTR4S1hqdzB1SmxrcDIzVDhWc0RRQmg1RDVW?oc=5)
 

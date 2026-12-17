@@ -1,7 +1,722 @@
 {
-  "generated": "2026-12-16T21:19:18.999337+00:00",
-  "count": 637,
+  "generated": "2026-12-17T06:18:44.159621+00:00",
+  "count": 648,
   "news": [
+    {
+      "id": "44e80818f09e",
+      "title": "麻疹「3C症狀」易當感冒　醫：出疹前4天就能傳染",
+      "published": "2026-12-17T03:33:00+00:00",
+      "sources": [
+        {
+          "name": "ETtoday健康雲",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RY25QUHlRV0pJZ1ZWZWxDOFZtSkFJOEFJbi1TaHVFSUJFMk1jeEliVHhTTlpiTDdMaTBZNk9WbGR1NWVyZFh0RFlIVnV5VDdC0gFPQVVfeXFMTlEyNUM4NDRYY0pjNWhtdzZiLXdpaEU5Q0tER3Jla0ptb3M4T1R4QzR1dEVPaEh0bnRhZ3dtOS0zeVJqNlRMc0stMUh4YzdDRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51ac0ecb40f2",
+      "title": "日本營養師推薦5種長壽水果！蘋果1吃法降大腸癌風險50％",
+      "published": "2026-12-16T23:59:52+00:00",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTU5mZ1FNVDJGX3ZISlFISzFUS3JBQUUzWVR2Z3hJeE1DZHh6YUtKNFI1WHJRZEZURUVGal9UUlVPR0MxbWpTWGJfUUgtMVl2NlQxNzhSQWJYS2ItZmo0TFQ4NmJ1amRuZWV4WVVrQXh6NkY0Zm5VZEcwWnRtdkp4MWpyX3dYNzY4aVZuWi1HTzZmQWlORmpndHhzbElmVmZnQURLLWtPb1E5NWZjMkd4UXNFNFBGYm1WMlNkbnNsc2hSTkxnRXVWaWprcUJJaVdRSXljT2ZmVDMzNGxXUDJVWVhfakxoYWZKSDYzSkd1SUJQaVQ3Vl9DdzUxQ2lVZVA5N0lWLTh6RU8tLXJDLVZKdGdtNjhibk5reTM4VFBXZFZyQV9FVk93bWZWazM0R0g3eG1XOER0Q1VGQ215dV9wOFJKTFJERnlocjhSaWtwZktvdWVlWGV1UDZpamZlYnlMU1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸癌",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "952fb7bd2e68",
+      "title": "討論牆 | 眼睛紅癢有分泌物是結膜炎嗎？細菌病毒過敏差別與照護 - LINE TODAY",
+      "published": "2026-12-15T16:00:30+00:00",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNUkI3N01wZkh4S1g5VWFaaDJhZDNIV21vZEVveW05V2VCQWYyd0pUdTM2ZUNGTC1MR0ZGS1M0MDZFRGhWRXRITkZKVUJmM3FlT0IxdGlDUW1faUVUWlFKcFRCOXI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "結膜炎",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "Loperamide",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18be0a34b45e",
+      "title": "防中風新藥三期未達標 出血風險未增加",
+      "published": "2026-12-15T07:30:00+00:00",
+      "sources": [
+        {
+          "name": "短新聞SHOTNEWS",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50TGx2RWVhZjBHbXFaNC1QNjliemRkc3ZQSG03M21HRDBZelFoTGhsSmNPWVJudlZOSkgyR0RZTk1UVEF5RG1EZWtEcHVIWWJIOE1ITw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce6130afc205",
+      "title": "Cabaletta Bio 肌炎試驗患者接受 CAR-T 輸注後死亡，全面暫停 RESET 所有試驗給藥 - BigGo 財經",
+      "published": "2026-12-14T14:25:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo 財經",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYSU5ZMFZ0bjZQZHVfNEkxSU1FcEIyY3pLNzI5cmczbEVEalk4cXVzU3NqTW9KcmgtcWVUVS1XSklmTlNySElsQzl0LTBRSDk0ejZ2SkY1X3ZBUVhMZ0pra2d0NlJVTWlOQnBIbUZheC1DY280VEc0Mm5n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "肌炎",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "304370abc45d",
+      "title": "中風危機｜溫差大增風險！醫學會揭10大誘因：天氣急變、熬夜、少喝水也中招| 健康解「迷」 - 醫學通識- 健康好人生 - etnet 經濟通",
+      "published": "2026-12-14T06:38:06+00:00",
+      "sources": [
+        {
+          "name": "etnet 經濟通",
+          "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNbENCS0ZpNmJ3YlJvbkFBTUVvakhsWmxMbjhZaF9ueFRJdXRDUHVQcWlpZlZxOXFaSURZbzdzcHFrdEpCVXFHemQ2VWo1OFRoalNNX21DdXdIWVRIRG5Mb2FiVVZtTzZGS3V5WmgyYW83MzR6REF5OXZOS1d3VVdVSjNCT0dJTGw0X1pYM3JIV25JLWtJQ2dOd1dEUllVU3M3dkNLbWwyU2JLVjhqVlRraWNVLWFZbmtmUHZnRnhSWGN1ZFctb08zdmJ5eUk1aTYwTmtlcXF3Q3h2NVFRSDJGMEtDUUZGb0IzX2JtV3YzQkhlejh6Tmk5TklTb3RDcGZ6MmxVS2VwcHNySm9TM2ZqeTlfNzdGM0xUQndIUGYtMjY2Q3FycEFndnZZNHBpSkFsNjQwQ3Q5ZGFwQ2lZZHlSV2YxZnBPSmpzMTd0RjV5ek8wRGhXMjJ1RDh6T3IxMUcxM0xNeDFNcFM2SDRKTUljQW42al9YOXRFNnl5VjBWaDZNaVJlR0g5OVVpUHlSMWRlRnNYbnlXdmNiWkN3WFpha1VqWmhSVnc4YVZPVndadmN1SGcwTG9DekFzRzNGZWZjTld6UExmUGctSGhkbzBSd3BORXFBeHRJWXBvb2FDU1BaWllBd0NNMDB1Y0pBMk45cHNvbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08d7fc904ba4",
+      "title": "糖尿病視網膜病變",
+      "published": "2026-12-14T06:23:00+00:00",
+      "sources": [
+        {
+          "name": "maygoddejia.com.tw",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObXkxSnhoUEd4ZzRxYlRIeDVIWllkYVd3MU9HX1hvRzI0R0M2cmFPTFBPMzFzZFAyLXhtN1NWSFR5RW0yVmVOOVhpWWktMU1SY1JybXZwM3dJQklHWk9FQWV0WWVuaTk5NXMyT0dmN3A1WFlKSEJoN0pjdFg1RVY4SkotdkdoMmlIM3p1RGl6cWlsdjcwWjk4TUVKZzJGWHdNakZYaVBnNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "糖尿病視網膜病變",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "sotatercept",
+              "name": "Sotatercept",
+              "url": "/drugs/sotatercept/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f55efb43447d",
+      "title": "抽菸恐加速失明 研究指第1型糖尿病患視網膜病變風險激增48% - LIFE 生活網",
+      "published": "2026-12-14T04:06:37+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPb09kVFN5MmN4OVEyeFNjOFFDbTRwVnYyQVhRWVRsZTZuY2I5RXdDTk1rQXk5NlJfS0JDNHJsZXJHa0tpdUJ2U3k1VFdTT0R5QVJEcndNSktwaGFZSHlLU2QyUkJ3Wk1GY1NkSVIwMGwtUDlqdzduNFlnbWRXRTNvZFlBVnBOdjVnOUZRTUQxdHp4WTNXZEFPOGNsSGxiQTBSLThMOTBreF9iektwblVXRVluZHE5eDZvUW44NUdEaFJmaEFTS2o4Zi1wSnRMODFRNnh6ZEtmRjh5Ni1rdHQ2eVU5RWliQjg3bThEbzNPSUlxR3JodVhHMEtjM3JSWlQ1QXVuNnpJQkJyWFJFSS1LSThQdlZyeTJkbHROM3dZV3ZLYV9rOTlWN2FUMHJ3SFk5Ympsc0ZQakl3YWJTZDdwU1pKc3dqWm91SDBGSlZFczZKclJRRWFFVENZOEg1clhvY0w2ZXdwTVJFQ2EybjZEaFVfZEtMaDNa?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0d444cd72d44",
+      "title": "天氣轉鼻敏感/濕疹/哮喘頻發 11種發物忌進食 中醫推介5款抗敏食療",
+      "published": "2026-12-14T03:18:17+00:00",
+      "sources": [
+        {
+          "name": "singtao.ca",
+          "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQVTY3dFhKLTdndThFa18tdDZKZGQwSmE5ZXlaVUdjY0RkdnVReVI0QzJmU29WdnQ5Uks4THJRQS1oTFZ5ZmF4T0d3cFlHbmJzRlNJV1JKdkx4MlhCNVI4WGJJdlQ5djdjNEtGU0RoUHBrQzBlM1dWVG1BYVBqekR6NW9URl9jTGpaemVDZXl6UXU1OF9UUHBiUFY3NlpwZllwUXAwRTFYVmNvQUJLTnNOMGhmbE9QMHI0SDJIUE5mSnpXenZBdDRGXzBHZXc5SlRyR0t6Y3pVWEcxOFh2OWRkeUxPdjFSVVFEZ3FWeUJpNlAwTGUxZEkxZmwyMXQwNkxlTERuVGNXY3lqcDBBSnRHS2xPejJBT21WWktKTFhLX0pGOGY3ZUVIby1ZTjAweWQwU1dZNzVFMEE5SkZkWjZPQUdjMVU4WkR0bTdMU1JyaHpGU1JFaDA0WW1GYmFGTXE1RjVrNG94SVhxNnBwUUNyV3VfbGJOZkFpLVdYbDdISUozcVRvbTI4d1V4U1NIVkYxUWNwU0ZEbmhiazROT3g4dkh2RlZfWkhIN0J6Z2p2SdIBjwFBVV95cUxQQlMtSUpiMFVmOTk1a1dnTGZZdDhJY3prb0dDZ2VjWjVJZWlXTkRZODVTWmVQdjJKU0RsRzMxNHVqQ0p6TzlUZ2V6WEtWbDFFMmt1c1lTZGFfYUlEMG1Dc2RwelZNc25iUnItV19MWkViTmxGZklhbjBXSV9DUDJJVTRvcjZYR3I4SjVpdU9IVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "哮喘",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b94642709592",
+      "title": "方力申中風父出院回家休養 抱愛女Isla教做握拳手勢為爺爺打氣",
+      "published": "2026-12-13T14:15:33+00:00",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQd0RfQ2FOZXZMTUw1SHVsQzQtR3hRMW02dTE0Sm9vTTVqV1FsdUFtMFRaZFRKSEpKWWRlV1NjSzNDMkZtRjByOVFXeG1qa2Rad2xIRklSLURicHVmUzlUNE5ySzN2eDNpbVZXX3Vjd19QS3J5NVBDblQxT2VvVVdWTnJ0bURsM09tcFJ1bkRjRTZiSDVsRnFRU1ZTVnJreTZYUDVzdl9aVDg1ZHp1Ymg1SEJnUl8xQTY5NmtmODMtdjM4TlhwYkNZU0ZRS255RjBrLUxoaTBXWkZtZ2ZsWXl2VGVKLUZXQTNlNXl2UG5aZEVfT2xZamgwdzI3T3JQV09URl9xZkVGLXpHV0xhc09tMFVublF3NXBJZFo1R04waHhtYkZrcWk3d29ZQm9oTWV4YkRUTkRSM1V0ai1oOVVvYVNpTDRXdmR5OVNEUXI3aDg3VUpZSDVxTXlENkprSHpFV1M4OURIaFFId0lFMW9uZlpaeXVWVFJkVEVYdGhKSHQzNjFNZzl3VXlLS1FlUXlhSFRscFFPd3lFMVN4dkFxMUJtOE9hVnpvMWNsWmFyZlJXU1Ey?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "720b2d9df3f3",
+      "title": "方力申帶女兒為中風父出院打氣 Isla握拳表情肉緊萌爆 方爸爸曾一度右半身體完全癱瘓",
+      "published": "2026-12-13T09:03:24+00:00",
+      "sources": [
+        {
+          "name": "singtao.ca",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQzJ3NVlFdm1OYkZ3T19JMDZGTmEtTl9RYjc1VTJGeXcta2NoMHI3emlBZmNWNFJGMWZXUHNQR0hkdUVpbURGZEp4aEh3RXdtdG9CR1RZLURqNHJ1d045eEJ3anBzTlBkQnZkQ2FldzJjQnFCRG1ISDZQVWd1cVlwVVMyZUVObXBpN2NyOVdxVGV1N2tYQ2FQLXRxVFBPb3Q5RlVOYmxPSnpVU2dMVGVlcFNEQXJ2STNoNjhBTGdBb3A3bkV5SUVwWFMxQWMwZ2VCYmg3QVZTMjdCdm1lZTJ0Yi0tRjhlcUtsdXVMcFoyYjNDaDRIUEZXYXc1YnItbjlmZkU4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07f879aca52d",
+      "title": "方力申父親出院康復中 全家打氣 中風一度致右半身癱瘓",
+      "published": "2026-12-13T08:30:26+00:00",
+      "sources": [
+        {
+          "name": "Singtaousa",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzZ6MzY0c2xTdnVBaG1CTnU5RlBDdmt3dW5yaERCeTY3MnRoOVBTMXdiTjVnZjd2X2NXS0hQd1h5Y2R3d00xTlkxMDl2T05CRTlYOEE4eGFodDhfRFRmVUNiNEdxeW5tMVNMeDN5YnduMVVvVzV1bDZhWXVYdXlDWldnRkN6Q3lDQmdBOUln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "658848124184",
+      "title": "常吃7類食物降低大腸癌風險！鮮奶、優格、青菜都入列",
+      "published": "2026-12-12T06:54:54+00:00",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUFJCWlNTMVBRbTJObjNoRnJ0b1p2Nm5nbWdvakxLU1FDN1hNaVFSdEhkeE9VSzJ3SHNOeWEwOU9Dc1d6UU9zOGZaVGxEbnEtWXdMT2xqTWRrYjJ0MXRnb1NxUzNPWEMwSHAxSDhYQVNhT3FTUmNWVmRnb09ISXQ2cXI3R3pKMm1hdjNTWnVIcWliMUFTZzlUbHNDTFEwbndNbmh3aFF0emtKaTI5ekJPVEdnQlJndFJFRWc4V2owUExjVExvV2ozWnMtNEx0bjNfNGxEdzB6TEtyOU04UUsxY3FxcWxZRmxCLXFRbG5JRHZ6WS10LWdNMUg5SS1meUVMOFY0ejVmcnlEOVZPYWZkQkhzcVhYQ0ZvUVppcnJfNVZGbWV6QkE1NndjdWRURUVUeXUzQWZGSzJGaS15MXVPVnBQZXlzdks1UXlybUQwQ0FvVk1h?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸癌",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "92cce5cac9b0",
+      "title": "姊罹肌炎弟辭職照料生活陷困境 新北隱慈善會捐13萬助就醫",
+      "published": "2026-12-12T03:42:19+00:00",
+      "sources": [
+        {
+          "name": "自由時報",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QbGplSmtZRlZLcjB4TUl5cVJGdVhfeTYyQkJPam01VExVVGdBdHFrT3ZmX1B5bktVU3gzMnNBSFhkRV9SSkpPUXhYTTVnbGtuMUZnZERibWNCUUNSMDZjWDlPakbSAWpBVV95cUxNVXZBZ0ZNaUVJRHR4ZUpMR09lSjZKMk5wYzJYcjdDYk9yNWJyd0Qwb1pIakFqMGlsTWVCZVJaUmplYnFkMWJ1ckdCNnFQZ0psQkhwb0RuWkdXT2ZiQ2Q2WVBxTG5mdjFsdVRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "肌炎",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05dcf1ba183b",
+      "title": "瑞典成立健康實驗室 結合AI馬匹研究跨足兒童糖尿病 - LIFE 生活網",
+      "published": "2026-12-12T02:14:51+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEw1X0VyQnJpZVg3c0RvQkpFc2ZOenZybEFkakx3X2l6T2g4VFBvSTNDd04xNm9ncFlfMHI0MWdBdmNJWEFMUy1wTkk2c1lCN1ozVmxVM1NwWkVkT3hlMll0TnRKMERpUmlGWllaOVY1SXU5R21jS2wyeEotNmJMcmZSbXNHZkRpTXMwOHozU3Z2b1hrSlNlQVlzdDZCYXpTYzhYUTNxY0JaQUNZTkpabjB6VTJtOXJuR2Q2SDRDU3hya0wxb19WM0drSVVTU3psQ281QVZrYU80NGZQNEJuQ1lvM3JoNlhNUGY0T2RnWERJS2IyYmh1VEZFRHgyTlNiQ09PVlNxdVZjV1ExcThWWk11WERPNzl6bE9DUXp4eERDcnhpM0xwT2dQYS1XYU5Wb0poSnFmRmcwNjRNamx4MHZfMXFuekdoRER3R20tZ3ZtV3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7a277d95b845",
+      "title": "跨國臨床試驗證實 App個人化指導助高風險孕婦防範妊娠糖尿病 - LIFE 生活網",
+      "published": "2026-12-11T06:58:47+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNLXZYTW03eWtxVzdwTWxKdUdaRV9hYWd3TEh4aTV6anMyeGw5M3FxcWZHUUxfUDFZcHRQOElpZXRHX3g4UHNPUWJsV1VHcTRJdVlUaGJNSjlzeEo3dnVDWjFRQTdkVEdOdDJKYmV2dm9sUFZkNE5fendSaEhEV1lNS21iZ3UxUmtweGFtbC1yRW9XQW1ZQTg1b3BqZkN6VHBVaFBWbGhYLUx6OERCWFFaUldPa0FpMm5fZFdFbWs4MG8yN0JBRWVnRDQ5aGN0Qi1HQXgzazQ5eU5wQXRBUDVSM1ZSQjE4aWRGWE5BX29PNERhUDBpdEl0OHpGN3NoNlM1MlZDcndJeHNReEVfZTFVaUJuZkx1UTZhemVxY2lKQ1JZSFkzeGNUblNrUjlIeEh0QjJ4WHZkUnlUbmFDdXhJM3lKTVhlbzJBa1FsWHBEYlVFYzc3b1JvU25XZ2hpLWd6VUR6cXlGTGdKMTNBQ29xQUhBUzhCUzBMLTBzdHZvOXFNV0tq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "25537e39d5b6",
+      "title": "肌肉量成抗病盾牌 研究：多11公斤中風與糖尿病風險降兩成 - LIFE 生活網",
+      "published": "2026-12-11T05:04:30+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQTF8wa3ZHNVo2dzBFMnptVlVURmgtbGtCX2RkbGh3RE00SGpuZU0ySnQwR292N2liRW1oWW84elRVeUtwLTVDREhPcW9lZ3RLU283a1gzYkFieVJZOFdZQl8wMUhyM3E5UklFbGlxc1R2bEIxTFVVVmM4WmhVSmxxZWZiVGR6MHFhSWRJSm9xaEI1S0F2MTF6T1dObk9CemlNeVVSS2tWOHl2eHhicm9kNlNlZGZBUUwxdGI3bmNmbnRxcnoxZmJ3bXJwOTMtd0hVOEo1Mzd5S0ozY21QaXdvTnpqUnBJWlVORXJZd3JBa0U2QUFZN2FxRlgyZC1jMzNlWnBQZ2pOREFzXy1GTmdtcjM5ZExwSE5ndTR1VzA1MjRjUm41c3RWYVhNTHJzcW5kWF9CNDdlajlLaUdOOGlfZkp3WGdzRmF4WTZtOVhndFVybEJfX1ByRTdBQ1FCVDVYQ3VSd1NuWlpHYk5B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a51febf8190c",
+      "title": "第二型糖尿病運動指引時隔14年大翻修 專家示警光走路不夠 - LIFE 生活網",
+      "published": "2026-12-11T01:16:20+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQSzctQzVSdHNIY0w5b09sZEZIQTlhUFU2aXo0OHNFOTZrdElldFZaRktOaUswclpaWWpaU1VoanNXTUdCZmhhMi1SazY4dzBqd3ZqVTJ1dE41WW5Yd1ZNdHgwTm14WFdzcVNXcFZpMllnTHlQSGtES3JRT09QVE9VNTZuUTVuRndwVndIaWRFeG9xRVNyS1ZOOFNwR0RoVDc2NFRtX183QWRSVURmYVgyakkxRjB1cG92eDdTX29SSWN4STVDZ1FpY2tieHRrTzlmY1pJY25kTlgybFlId0F1LUlETHFHMHREZ29MbTVNMU1wMHVYeUVSeFlQUEt5NFVFLXBTTlMxbTFDTXhzTVpUZ3VQZkxqaU4zejVua1FEcWZodGRCNU1YZmY5YnhBaXk3dVlaRTg5elJvUlVrZklzZFU4cEhrY2NYVm41YnFsQmFnbFFnQmJ5RDNzUFRrakV0SGczZ2FiSWFkaHBDaTg1ZHJKMDVwcHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "type 2 diabetes mellitus",
+          "keyword": "第二型糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8039761e4e31",
+      "title": "照護線上》RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問",
+      "published": "2026-12-11T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "自由評論網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aeaec15d93c6",
+      "title": "方力申中風父親即將出院 透露其健康情況難離港出行",
+      "published": "2026-12-10T15:44:59+00:00",
+      "sources": [
+        {
+          "name": "on.cc東網",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHNRMmMtQzhSS256cFFKck1GeGZXSTZJUXh6cDBQS2JtNEhjWEtPNmlncGtRQ3N6YzU5SWRCeWlNU1hDYy1DZ1F5UDZReGhyY0tNOG51SkhBSU5ydk9Yd0lNX2ZmNzlDSzdFWl94cWZNY0xWTDB2ZUdEWTdmUWdtWkVodndOVEI4cEZVYTl2OUEzV00tYUVF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93e02c03bbc9",
+      "title": "爬兩層樓就腳軟、眼皮冒紫紅疹！醫揭「皮肌炎」警訊：拖延恐傷心肺",
+      "published": "2026-12-10T11:50:00+00:00",
+      "sources": [
+        {
+          "name": "民視新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMeWNMQm54ZDlKQ0pITUtrN3pRZ2U4WmRNNm1UbVd5OFhUaEcwRTZ2c01aMWM0WVlYa0k5RnFaX01yRVhHLW1XQmt3Mi1NMDRwRVJ5eGdodHBjM0RyNllrOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "肌炎",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "64e1a6f62a08",
+      "title": "無症狀不代表沒罹病 專家解析第一型與第二型糖尿病關鍵差異 - LIFE 生活網",
+      "published": "2026-12-10T07:35:21+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxPTFhsSzdSY09ueUpXTUhuazFSU3p1WkppdmRrS3U3S3kyYzBDVmN4OElHUk01RWZRU0VUU2FLMklXazNYRDM3aUpSdE41NVlDR29DOExrcjI4Qm5aOHhRQVJzSFlUVk1wcGVfSW1rWjZLRVNUSmc5TkhlZjFMeVBTa2E1Zzl5NE0yMFZwUHJ2cG5GU3ZOVThXOTlDLUZXTHQtc0pRUjQ4eXVSQUVROGotVU9nazJLVTNYbmU4ZFUzbXdUekI2N3VDaGRNR3A3MVl2U1R5OV9Jd2F6WEEyMDYzV2VNU0hOeDRxNktCWVZQV09udGVJa3lXbWdjeFd3VjNFTmc1QXM1OE1mY0xjbUR6UDdwTU1ocENlcVo5RjUwdnQ4di1yeE9MLVc2NmNwUmNjRS1LY1BQTHlISklQM2tuQlA4RUt5SFhXVVhPWTJHZXZ6a1VJMmR2c2NLY3JWWlJiaDFEWlpqVlVzamJIOVB3OFBRQVdXeGx5N0NGWlk3bEVvTEc0NktNRXlVUEg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "type 2 diabetes mellitus",
+          "keyword": "第二型糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "f417f3c789a0",
       "title": "運動完別急灌冰茶！醫揭「背後真相」 大口猛喝恐引心律不整",
@@ -2415,99 +3130,6 @@
       ]
     },
     {
-      "id": "08d7fc904ba4",
-      "title": "糖尿病視網膜病變",
-      "published": "2026-12-14T06:23:00+00:00",
-      "sources": [
-        {
-          "name": "maygoddejia.com.tw",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObXkxSnhoUEd4ZzRxYlRIeDVIWllkYVd3MU9HX1hvRzI0R0M2cmFPTFBPMzFzZFAyLXhtN1NWSFR5RW0yVmVOOVhpWWktMU1SY1JybXZwM3dJQklHWk9FQWV0WWVuaTk5NXMyT0dmN3A1WFlKSEJoN0pjdFg1RVY4SkotdkdoMmlIM3p1RGl6cWlsdjcwWjk4TUVKZzJGWHdNakZYaVBnNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "糖尿病視網膜病變",
-          "related_drugs": [
-            {
-              "slug": "denosumab",
-              "name": "Denosumab",
-              "url": "/drugs/denosumab/"
-            },
-            {
-              "slug": "ginseng",
-              "name": "Ginseng",
-              "url": "/drugs/ginseng/"
-            },
-            {
-              "slug": "guselkumab",
-              "name": "Guselkumab",
-              "url": "/drugs/guselkumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            },
-            {
-              "slug": "pegfilgrastim",
-              "name": "Pegfilgrastim",
-              "url": "/drugs/pegfilgrastim/"
-            },
-            {
-              "slug": "sotatercept",
-              "name": "Sotatercept",
-              "url": "/drugs/sotatercept/"
-            },
-            {
-              "slug": "tildrakizumab",
-              "name": "Tildrakizumab",
-              "url": "/drugs/tildrakizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f55efb43447d",
-      "title": "抽菸恐加速失明 研究指第1型糖尿病患視網膜病變風險激增48% - LIFE 生活網",
-      "published": "2026-12-14T04:06:37+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPb09kVFN5MmN4OVEyeFNjOFFDbTRwVnYyQVhRWVRsZTZuY2I5RXdDTk1rQXk5NlJfS0JDNHJsZXJHa0tpdUJ2U3k1VFdTT0R5QVJEcndNSktwaGFZSHlLU2QyUkJ3Wk1GY1NkSVIwMGwtUDlqdzduNFlnbWRXRTNvZFlBVnBOdjVnOUZRTUQxdHp4WTNXZEFPOGNsSGxiQTBSLThMOTBreF9iektwblVXRVluZHE5eDZvUW44NUdEaFJmaEFTS2o4Zi1wSnRMODFRNnh6ZEtmRjh5Ni1rdHQ2eVU5RWliQjg3bThEbzNPSUlxR3JodVhHMEtjM3JSWlQ1QXVuNnpJQkJyWFJFSS1LSThQdlZyeTJkbHROM3dZV3ZLYV9rOTlWN2FUMHJ3SFk5Ympsc0ZQakl3YWJTZDdwU1pKc3dqWm91SDBGSlZFczZKclJRRWFFVENZOEg1clhvY0w2ZXdwTVJFQ2EybjZEaFVfZEtMaDNa?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "糖尿病",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "0d444cd72d44",
-      "title": "天氣轉鼻敏感/濕疹/哮喘頻發 11種發物忌進食 中醫推介5款抗敏食療",
-      "published": "2026-12-14T03:18:17+00:00",
-      "sources": [
-        {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQVTY3dFhKLTdndThFa18tdDZKZGQwSmE5ZXlaVUdjY0RkdnVReVI0QzJmU29WdnQ5Uks4THJRQS1oTFZ5ZmF4T0d3cFlHbmJzRlNJV1JKdkx4MlhCNVI4WGJJdlQ5djdjNEtGU0RoUHBrQzBlM1dWVG1BYVBqekR6NW9URl9jTGpaemVDZXl6UXU1OF9UUHBiUFY3NlpwZllwUXAwRTFYVmNvQUJLTnNOMGhmbE9QMHI0SDJIUE5mSnpXenZBdDRGXzBHZXc5SlRyR0t6Y3pVWEcxOFh2OWRkeUxPdjFSVVFEZ3FWeUJpNlAwTGUxZEkxZmwyMXQwNkxlTERuVGNXY3lqcDBBSnRHS2xPejJBT21WWktKTFhLX0pGOGY3ZUVIby1ZTjAweWQwU1dZNzVFMEE5SkZkWjZPQUdjMVU4WkR0bTdMU1JyaHpGU1JFaDA0WW1GYmFGTXE1RjVrNG94SVhxNnBwUUNyV3VfbGJOZkFpLVdYbDdISUozcVRvbTI4d1V4U1NIVkYxUWNwU0ZEbmhiazROT3g4dkh2RlZfWkhIN0J6Z2p2SdIBjwFBVV95cUxQQlMtSUpiMFVmOTk1a1dnTGZZdDhJY3prb0dDZ2VjWjVJZWlXTkRZODVTWmVQdjJKU0RsRzMxNHVqQ0p6TzlUZ2V6WEtWbDFFMmt1c1lTZGFfYUlEMG1Dc2RwelZNc25iUnItV19MWkViTmxGZklhbjBXSV9DUDJJVTRvcjZYR3I4SjVpdU9IVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "哮喘",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "45cdfeafe612",
       "title": "视频 | 哥哥精神分裂症失踪逾1年 女子转错路口竟幸运重逢 - 国际 - 带你看世界 - Sin Chew Daily",
       "published": "2026-12-13T23:23:37+00:00",
@@ -2557,41 +3179,6 @@
               "slug": "selegiline",
               "name": "Selegiline",
               "url": "/drugs/selegiline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b94642709592",
-      "title": "方力申中風父出院回家休養 抱愛女Isla教做握拳手勢為爺爺打氣",
-      "published": "2026-12-13T14:15:33+00:00",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQd0RfQ2FOZXZMTUw1SHVsQzQtR3hRMW02dTE0Sm9vTTVqV1FsdUFtMFRaZFRKSEpKWWRlV1NjSzNDMkZtRjByOVFXeG1qa2Rad2xIRklSLURicHVmUzlUNE5ySzN2eDNpbVZXX3Vjd19QS3J5NVBDblQxT2VvVVdWTnJ0bURsM09tcFJ1bkRjRTZiSDVsRnFRU1ZTVnJreTZYUDVzdl9aVDg1ZHp1Ymg1SEJnUl8xQTY5NmtmODMtdjM4TlhwYkNZU0ZRS255RjBrLUxoaTBXWkZtZ2ZsWXl2VGVKLUZXQTNlNXl2UG5aZEVfT2xZamgwdzI3T3JQV09URl9xZkVGLXpHV0xhc09tMFVublF3NXBJZFo1R04waHhtYkZrcWk3d29ZQm9oTWV4YkRUTkRSM1V0ai1oOVVvYVNpTDRXdmR5OVNEUXI3aDg3VUpZSDVxTXlENkprSHpFV1M4OURIaFFId0lFMW9uZlpaeXVWVFJkVEVYdGhKSHQzNjFNZzl3VXlLS1FlUXlhSFRscFFPd3lFMVN4dkFxMUJtOE9hVnpvMWNsWmFyZlJXU1Ey?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
             }
           ]
         }
@@ -2653,95 +3240,6 @@
       ]
     },
     {
-      "id": "720b2d9df3f3",
-      "title": "方力申帶女兒為中風父出院打氣 Isla握拳表情肉緊萌爆 方爸爸曾一度右半身體完全癱瘓",
-      "published": "2026-12-13T09:03:24+00:00",
-      "sources": [
-        {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQzJ3NVlFdm1OYkZ3T19JMDZGTmEtTl9RYjc1VTJGeXcta2NoMHI3emlBZmNWNFJGMWZXUHNQR0hkdUVpbURGZEp4aEh3RXdtdG9CR1RZLURqNHJ1d045eEJ3anBzTlBkQnZkQ2FldzJjQnFCRG1ISDZQVWd1cVlwVVMyZUVObXBpN2NyOVdxVGV1N2tYQ2FQLXRxVFBPb3Q5RlVOYmxPSnpVU2dMVGVlcFNEQXJ2STNoNjhBTGdBb3A3bkV5SUVwWFMxQWMwZ2VCYmg3QVZTMjdCdm1lZTJ0Yi0tRjhlcUtsdXVMcFoyYjNDaDRIUEZXYXc1YnItbjlmZkU4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "07f879aca52d",
-      "title": "方力申父親出院康復中 全家打氣 中風一度致右半身癱瘓",
-      "published": "2026-12-13T08:30:26+00:00",
-      "sources": [
-        {
-          "name": "Singtaousa",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzZ6MzY0c2xTdnVBaG1CTnU5RlBDdmt3dW5yaERCeTY3MnRoOVBTMXdiTjVnZjd2X2NXS0hQd1h5Y2R3d00xTlkxMDl2T05CRTlYOEE4eGFodDhfRFRmVUNiNEdxeW5tMVNMeDN5YnduMVVvVzV1bDZhWXVYdXlDWldnRkN6Q3lDQmdBOUln?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "05dcf1ba183b",
-      "title": "瑞典成立健康實驗室 結合AI馬匹研究跨足兒童糖尿病 - LIFE 生活網",
-      "published": "2026-12-12T02:14:51+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEw1X0VyQnJpZVg3c0RvQkpFc2ZOenZybEFkakx3X2l6T2g4VFBvSTNDd04xNm9ncFlfMHI0MWdBdmNJWEFMUy1wTkk2c1lCN1ozVmxVM1NwWkVkT3hlMll0TnRKMERpUmlGWllaOVY1SXU5R21jS2wyeEotNmJMcmZSbXNHZkRpTXMwOHozU3Z2b1hrSlNlQVlzdDZCYXpTYzhYUTNxY0JaQUNZTkpabjB6VTJtOXJuR2Q2SDRDU3hya0wxb19WM0drSVVTU3psQ281QVZrYU80NGZQNEJuQ1lvM3JoNlhNUGY0T2RnWERJS2IyYmh1VEZFRHgyTlNiQ09PVlNxdVZjV1ExcThWWk11WERPNzl6bE9DUXp4eERDcnhpM0xwT2dQYS1XYU5Wb0poSnFmRmcwNjRNamx4MHZfMXFuekdoRER3R20tZ3ZtV3M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "糖尿病",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "831108d90998",
       "title": "深圳男遭精神病患持刀追砍 發千份傳單尋目擊證人",
       "published": "2026-12-11T09:18:58+00:00",
@@ -2756,25 +3254,6 @@
           "type": "indication",
           "name": "psychotic disorder",
           "keyword": "精神病",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "a51febf8190c",
-      "title": "第二型糖尿病運動指引時隔14年大翻修 專家示警光走路不夠 - LIFE 生活網",
-      "published": "2026-12-11T01:16:20+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQSzctQzVSdHNIY0w5b09sZEZIQTlhUFU2aXo0OHNFOTZrdElldFZaRktOaUswclpaWWpaU1VoanNXTUdCZmhhMi1SazY4dzBqd3ZqVTJ1dE41WW5Yd1ZNdHgwTm14WFdzcVNXcFZpMllnTHlQSGtES3JRT09QVE9VNTZuUTVuRndwVndIaWRFeG9xRVNyS1ZOOFNwR0RoVDc2NFRtX183QWRSVURmYVgyakkxRjB1cG92eDdTX29SSWN4STVDZ1FpY2tieHRrTzlmY1pJY25kTlgybFlId0F1LUlETHFHMHREZ29MbTVNMU1wMHVYeUVSeFlQUEt5NFVFLXBTTlMxbTFDTXhzTVpUZ3VQZkxqaU4zejVua1FEcWZodGRCNU1YZmY5YnhBaXk3dVlaRTg5elJvUlVrZklzZFU4cEhrY2NYVm41YnFsQmFnbFFnQmJ5RDNzUFRrakV0SGczZ2FiSWFkaHBDaTg1ZHJKMDVwcHM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "type 2 diabetes mellitus",
-          "keyword": "第二型糖尿病",
           "related_drugs": []
         }
       ]
@@ -6734,46 +7213,6 @@
       ]
     },
     {
-      "id": "658848124184",
-      "title": "常吃7類食物降低大腸癌風險！鮮奶、優格、青菜都入列",
-      "published": "2026-12-12T06:54:54+00:00",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUFJCWlNTMVBRbTJObjNoRnJ0b1p2Nm5nbWdvakxLU1FDN1hNaVFSdEhkeE9VSzJ3SHNOeWEwOU9Dc1d6UU9zOGZaVGxEbnEtWXdMT2xqTWRrYjJ0MXRnb1NxUzNPWEMwSHAxSDhYQVNhT3FTUmNWVmRnb09ISXQ2cXI3R3pKMm1hdjNTWnVIcWliMUFTZzlUbHNDTFEwbndNbmh3aFF0emtKaTI5ekJPVEdnQlJndFJFRWc4V2owUExjVExvV2ozWnMtNEx0bjNfNGxEdzB6TEtyOU04UUsxY3FxcWxZRmxCLXFRbG5JRHZ6WS10LWdNMUg5SS1meUVMOFY0ejVmcnlEOVZPYWZkQkhzcVhYQ0ZvUVppcnJfNVZGbWV6QkE1NndjdWRURUVUeXUzQWZGSzJGaS15MXVPVnBQZXlzdks1UXlybUQwQ0FvVk1h?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "大腸癌",
-          "related_drugs": [
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            },
-            {
-              "slug": "hydroxyurea",
-              "name": "Hydroxyurea",
-              "url": "/drugs/hydroxyurea/"
-            },
-            {
-              "slug": "melphalan",
-              "name": "Melphalan",
-              "url": "/drugs/melphalan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1a961d600f18",
       "title": "煲劇迷之反思系列-《精神病房也會迎來清晨》 - U Lifestyle",
       "published": "2026-12-12T06:32:36+00:00",
@@ -6983,47 +7422,6 @@
       ]
     },
     {
-      "id": "25537e39d5b6",
-      "title": "肌肉量成抗病盾牌 研究：多11公斤中風與糖尿病風險降兩成 - LIFE 生活網",
-      "published": "2026-12-11T05:04:30+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQTF8wa3ZHNVo2dzBFMnptVlVURmgtbGtCX2RkbGh3RE00SGpuZU0ySnQwR292N2liRW1oWW84elRVeUtwLTVDREhPcW9lZ3RLU283a1gzYkFieVJZOFdZQl8wMUhyM3E5UklFbGlxc1R2bEIxTFVVVmM4WmhVSmxxZWZiVGR6MHFhSWRJSm9xaEI1S0F2MTF6T1dObk9CemlNeVVSS2tWOHl2eHhicm9kNlNlZGZBUUwxdGI3bmNmbnRxcnoxZmJ3bXJwOTMtd0hVOEo1Mzd5S0ozY21QaXdvTnpqUnBJWlVORXJZd3JBa0U2QUFZN2FxRlgyZC1jMzNlWnBQZ2pOREFzXy1GTmdtcjM5ZExwSE5ndTR1VzA1MjRjUm41c3RWYVhNTHJzcW5kWF9CNDdlajlLaUdOOGlfZkp3WGdzRmF4WTZtOVhndFVybEJfX1ByRTdBQ1FCVDVYQ3VSd1NuWlpHYk5B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "糖尿病",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bf8fc7f9307b",
       "title": "深圳男遭精神病漢追斬恐殘廢 憂兇徒獲輕判 派逾千傳單尋證人",
       "published": "2026-12-11T02:30:05+00:00",
@@ -7057,25 +7455,6 @@
           "type": "indication",
           "name": "psychotic disorder",
           "keyword": "精神病",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "64e1a6f62a08",
-      "title": "無症狀不代表沒罹病 專家解析第一型與第二型糖尿病關鍵差異 - LIFE 生活網",
-      "published": "2026-12-10T07:35:21+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxPTFhsSzdSY09ueUpXTUhuazFSU3p1WkppdmRrS3U3S3kyYzBDVmN4OElHUk01RWZRU0VUU2FLMklXazNYRDM3aUpSdE41NVlDR29DOExrcjI4Qm5aOHhRQVJzSFlUVk1wcGVfSW1rWjZLRVNUSmc5TkhlZjFMeVBTa2E1Zzl5NE0yMFZwUHJ2cG5GU3ZOVThXOTlDLUZXTHQtc0pRUjQ4eXVSQUVROGotVU9nazJLVTNYbmU4ZFUzbXdUekI2N3VDaGRNR3A3MVl2U1R5OV9Jd2F6WEEyMDYzV2VNU0hOeDRxNktCWVZQV09udGVJa3lXbWdjeFd3VjNFTmc1QXM1OE1mY0xjbUR6UDdwTU1ocENlcVo5RjUwdnQ4di1yeE9MLVc2NmNwUmNjRS1LY1BQTHlISklQM2tuQlA4RUt5SFhXVVhPWTJHZXZ6a1VJMmR2c2NLY3JWWlJiaDFEWlpqVlVzamJIOVB3OFBRQVdXeGx5N0NGWlk3bEVvTEc0NktNRXlVUEg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "type 2 diabetes mellitus",
-          "keyword": "第二型糖尿病",
           "related_drugs": []
         }
       ]

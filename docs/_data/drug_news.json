@@ -15,12 +15,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Acarbose 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/acetazolamide/": [
@@ -180,6 +180,18 @@
       "url": "/news/intracerebral-hemorrhage/",
       "title": "腦出血 (intracerebral hemorrhage) 相關新聞",
       "count": 9
+    }
+  ],
+  "/drugs/ampicillin/": [
+    {
+      "url": "/news/ampicillin/",
+      "title": "Ampicillin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/amylmetacresol/": [
@@ -362,6 +374,18 @@
     {
       "url": "/news/epiglottitis/",
       "title": "會厭炎 (epiglottitis) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/bacitracin/": [
+    {
+      "url": "/news/bacitracin/",
+      "title": "Bacitracin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
       "count": 1
     }
   ],
@@ -675,12 +699,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Carboplatin 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -806,12 +830,12 @@
     {
       "url": "/news/cetuximab/",
       "title": "Cetuximab 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -1256,12 +1280,17 @@
     {
       "url": "/news/cycloserine/",
       "title": "Cycloserine 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/insomnia/",
       "title": "失眠 (insomnia) 相關新聞",
       "count": 15
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/gastroparesis/",
@@ -1455,7 +1484,12 @@
     {
       "url": "/news/dexrazoxane/",
       "title": "Dexrazoxane 相關新聞",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/bronchitis/",
@@ -1529,6 +1563,11 @@
       "url": "/news/rhinitis/",
       "title": "鼻炎 (rhinitis) 相關新聞",
       "count": 7
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/dobutamine/": [
@@ -1675,12 +1714,12 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Empagliflozin 相關新聞",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -2017,7 +2056,7 @@
     {
       "url": "/news/flucloxacillin/",
       "title": "Flucloxacillin 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2028,6 +2067,11 @@
       "url": "/news/leprosy/",
       "title": "漢生病 (leprosy) 相關新聞",
       "count": 5
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/fludarabine/": [
@@ -2086,6 +2130,18 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "關節炎 (rheumatoid arthritis) 相關新聞",
       "count": 6
+    }
+  ],
+  "/drugs/fluorometholone/": [
+    {
+      "url": "/news/fluorometholone/",
+      "title": "Fluorometholone 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/fluorouracil/": [
@@ -2217,12 +2273,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Gemcitabine 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -2287,12 +2343,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Glimepiride 相關新聞",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -2316,7 +2372,12 @@
     {
       "url": "/news/granisetron/",
       "title": "Granisetron 相關新聞",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/bronchitis/",
@@ -2461,7 +2522,7 @@
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -2570,17 +2631,17 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol 相關新聞",
-      "count": 5
+      "count": 8
+    },
+    {
+      "url": "/news/myositis/",
+      "title": "肌炎 (myositis) 相關新聞",
+      "count": 4
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "過敏性休克 (anaphylaxis) 相關新聞",
       "count": 4
-    },
-    {
-      "url": "/news/myositis/",
-      "title": "肌炎 (myositis) 相關新聞",
-      "count": 1
     }
   ],
   "/drugs/indomethacin/": [
@@ -2713,6 +2774,11 @@
     {
       "url": "/news/isoniazid/",
       "title": "Isoniazid 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
       "count": 1
     },
     {
@@ -2962,7 +3028,7 @@
     {
       "url": "/news/levofloxacin/",
       "title": "Levofloxacin 相關新聞",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/pneumonia/",
@@ -2973,6 +3039,11 @@
       "url": "/news/sinusitis/",
       "title": "鼻竇炎 (sinusitis) 相關新聞",
       "count": 7
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/lidocaine/": [
@@ -3008,6 +3079,18 @@
     {
       "url": "/news/pre-malignant-neoplasm/",
       "title": "癌前病變 (pre-malignant neoplasm) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/loperamide/": [
+    {
+      "url": "/news/loperamide/",
+      "title": "Loperamide 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
       "count": 1
     }
   ],
@@ -3122,7 +3205,7 @@
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -3229,12 +3312,12 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin 相關新聞",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -3425,12 +3508,17 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Moxifloxacin 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
       "count": 9
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/naftidrofuryl/": [
@@ -3633,12 +3721,17 @@
     {
       "url": "/news/olopatadine/",
       "title": "Olopatadine 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rhinitis/",
       "title": "鼻炎 (rhinitis) 相關新聞",
       "count": 7
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/omalizumab/": [
@@ -3727,12 +3820,17 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Oxytetracycline 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
       "count": 9
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/bronchitis/",
@@ -4015,12 +4113,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone 相關新聞",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -4313,12 +4411,12 @@
     {
       "url": "/news/ranibizumab/",
       "title": "Ranibizumab 相關新聞",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -4441,24 +4539,34 @@
     {
       "url": "/news/rifabutin/",
       "title": "Rifabutin 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
       "title": "漢生病 (leprosy) 相關新聞",
       "count": 5
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/rifampicin/": [
     {
       "url": "/news/rifampicin/",
       "title": "Rifampicin 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "關節炎 (rheumatoid arthritis) 相關新聞",
       "count": 6
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/tuberculosis/",
@@ -4836,6 +4944,11 @@
     {
       "url": "/news/streptomycin/",
       "title": "Streptomycin 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
       "count": 1
     },
     {
@@ -5127,6 +5240,18 @@
       "url": "/news/insomnia/",
       "title": "失眠 (insomnia) 相關新聞",
       "count": 15
+    }
+  ],
+  "/drugs/tobramycin/": [
+    {
+      "url": "/news/tobramycin/",
+      "title": "Tobramycin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/tocilizumab/": [
@@ -5423,12 +5548,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/vinblastine/": [

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Streptomycin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Streptomycin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Streptomycin 有什麼相關新聞？">
-<strong>Streptomycin</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Streptomycin</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [討論牆 | 眼睛紅癢有分泌物是結膜炎嗎？細菌病毒過敏差別與照護 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNUkI3N01wZkh4S1g5VWFaaDJhZDNIV21vZEVveW05V2VCQWYyd0pUdTM2ZUNGTC1MR0ZGS1M0MDZFRGhWRXRITkZKVUJmM3FlT0IxdGlDUW1faUVUWlFKcFRCOXI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">結膜炎</span>
+
+<span class="news-basis">對應：「結膜炎」→ 預測適應症「結膜炎 (conjunctivitis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNUkI3N01wZkh4S1g5VWFaaDJhZDNIV21vZEVveW05V2VCQWYyd0pUdTM2ZUNGTC1MR0ZGS1M0MDZFRGhWRXRITkZKVUJmM3FlT0IxdGlDUW1faUVUWlFKcFRCOXI?oc=5)
+
+---
 
 ### [兒童肺結核療程縮短至4個月 無國界醫生研究證實完治率達95% - LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQQzlaSnVGaktyTURTaW5jWGthdEEtbFA3RXlnRjh0Rkh6M3Z4dlVNTkdkWm04WXR0R3IybTYyOW4xNDNfdTFlVW1aUmtEMk0zLVNGTTV4R0lSc19DcEVqaDJ1blhqUTQyMGZmQm4waEhZbExaVUdOY3lWWnFJM3d2MG5XRkV0cno3N1VZTnc2Z0FOTVlwS0V2MVlkc0R0ZGJna08xWTV1R3ZUeGZSOFRubEdBNFlEVDZkbm5mM1VPdzVFMFNnZnhNTk5reWhleHRYYmQ1N1JPaDNjNzFweVVVQXJRWktRWEltMVRYRmY3MUl3VHlHQTN0X2RjSC1FdDJKYzVranZjaXVBTlJBZElUX2VjYlF4eV9ldDAzNmZudGdXay1OcTJGS3p2cFppeXA2X0l2SlBpU1RVZ2ZVaFltV1RSQVB1MFpBSnVHcmlzd1dCMHdoaVZSNDZkRGU4TDE1QXh1U1RtNEFPYjN3NGhwSWd2Ql9ZRmJO?oc=5)
 

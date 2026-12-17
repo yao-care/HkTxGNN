@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Acarbose 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/acarbose/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Acarbose 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Acarbose 有什麼相關新聞？">
-<strong>Acarbose</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Acarbose</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
 
 ### [每十人就有一人罹患糖尿病 健保放寬GLP-1藥物給付 帶來新希望](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Q3pCcDRjME9IS2lpZDMzTE9FRTN4Rzl4ZFdxV0VZdlZ0TVg5amhaaWx2MHVGdndrWEVSdTBUdHFVTGJzY1Z6S21EUlNtdk4taGxFT3BGMnRIbmRZRHlCeFp1NFNEa2YyNGc?oc=5)
 
@@ -100,6 +100,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「糖尿病」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEw1X0VyQnJpZVg3c0RvQkpFc2ZOenZybEFkakx3X2l6T2g4VFBvSTNDd04xNm9ncFlfMHI0MWdBdmNJWEFMUy1wTkk2c1lCN1ozVmxVM1NwWkVkT3hlMll0TnRKMERpUmlGWllaOVY1SXU5R21jS2wyeEotNmJMcmZSbXNHZkRpTXMwOHozU3Z2b1hrSlNlQVlzdDZCYXpTYzhYUTNxY0JaQUNZTkpabjB6VTJtOXJuR2Q2SDRDU3hya0wxb19WM0drSVVTU3psQ281QVZrYU80NGZQNEJuQ1lvM3JoNlhNUGY0T2RnWERJS2IyYmh1VEZFRHgyTlNiQ09PVlNxdVZjV1ExcThWWk11WERPNzl6bE9DUXp4eERDcnhpM0xwT2dQYS1XYU5Wb0poSnFmRmcwNjRNamx4MHZfMXFuekdoRER3R20tZ3ZtV3M?oc=5)
+
+---
+
+### [跨國臨床試驗證實 App個人化指導助高風險孕婦防範妊娠糖尿病 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNLXZYTW03eWtxVzdwTWxKdUdaRV9hYWd3TEh4aTV6anMyeGw5M3FxcWZHUUxfUDFZcHRQOElpZXRHX3g4UHNPUWJsV1VHcTRJdVlUaGJNSjlzeEo3dnVDWjFRQTdkVEdOdDJKYmV2dm9sUFZkNE5fendSaEhEV1lNS21iZ3UxUmtweGFtbC1yRW9XQW1ZQTg1b3BqZkN6VHBVaFBWbGhYLUx6OERCWFFaUldPa0FpMm5fZFdFbWs4MG8yN0JBRWVnRDQ5aGN0Qi1HQXgzazQ5eU5wQXRBUDVSM1ZSQjE4aWRGWE5BX29PNERhUDBpdEl0OHpGN3NoNlM1MlZDcndJeHNReEVfZTFVaUJuZkx1UTZhemVxY2lKQ1JZSFkzeGNUblNrUjlIeEh0QjJ4WHZkUnlUbmFDdXhJM3lKTVhlbzJBa1FsWHBEYlVFYzc3b1JvU25XZ2hpLWd6VUR6cXlGTGdKMTNBQ29xQUhBUzhCUzBMLTBzdHZvOXFNV0tq?oc=5)
+
+2026-12-11 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNLXZYTW03eWtxVzdwTWxKdUdaRV9hYWd3TEh4aTV6anMyeGw5M3FxcWZHUUxfUDFZcHRQOElpZXRHX3g4UHNPUWJsV1VHcTRJdVlUaGJNSjlzeEo3dnVDWjFRQTdkVEdOdDJKYmV2dm9sUFZkNE5fendSaEhEV1lNS21iZ3UxUmtweGFtbC1yRW9XQW1ZQTg1b3BqZkN6VHBVaFBWbGhYLUx6OERCWFFaUldPa0FpMm5fZFdFbWs4MG8yN0JBRWVnRDQ5aGN0Qi1HQXgzazQ5eU5wQXRBUDVSM1ZSQjE4aWRGWE5BX29PNERhUDBpdEl0OHpGN3NoNlM1MlZDcndJeHNReEVfZTFVaUJuZkx1UTZhemVxY2lKQ1JZSFkzeGNUblNrUjlIeEh0QjJ4WHZkUnlUbmFDdXhJM3lKTVhlbzJBa1FsWHBEYlVFYzc3b1JvU25XZ2hpLWd6VUR6cXlGTGdKMTNBQ29xQUhBUzhCUzBMLTBzdHZvOXFNV0tq?oc=5)
 
 ---
 
