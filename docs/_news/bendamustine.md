@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Bendamustine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Bendamustine 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 相關新聞（50 則）
+
+### [美國癌症年會揭多項血液腫瘤新突破 新型免疫藥物一年無惡化率破七成 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPWjN4QzRtdEx6ZUpUTXlHOWRJbjN0Q2laQVp5ZndsdGgwc0o3RlpFT0tWV0czVEJTcVFLMWluNWJfVUViNl83V1FmVDdsNS1QdldfT1pXMEFZTmR0dlBoQzZNYzR3Rm91TnN0NXE1ZXo1WlRLUk1TQ3YzVV9vam9WcENkME1odEU2R244c09vUk1VOEFERW5iamtKSlJKNVlTc1VraUdKN1FUOGh1NE9HcVVKOTBQT0FmWXVCT1NIaS1NdnhjM2NhcjdhX0N3SE9rcmY4QnRVN0YzR1dwLVNELWl1aGZaUjRXY2p4UjNoNlF1ellRRVVjN0RiUGtET1c3U3pqb1Q5VnZ0ZmthMEFhREtDVVh5bkw5bk9QXzg0aGRMNVN6ZWZOMGloa2pYcXNweG5EUHRPR3N0cHJaa3ZVLVBOUUFJM0Q5dUpXdEtTQlBidTIySVlhZGthVE5ST0hFU2RINjFDaUlIMWFmbHVzek5Za0NPSVB0c19NQ1lwcDFkOEw2V2hNRE9KN181aWJxbGZyeG0xMlRFQjhXQTFKUjNxUGU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPWjN4QzRtdEx6ZUpUTXlHOWRJbjN0Q2laQVp5ZndsdGgwc0o3RlpFT0tWV0czVEJTcVFLMWluNWJfVUViNl83V1FmVDdsNS1QdldfT1pXMEFZTmR0dlBoQzZNYzR3Rm91TnN0NXE1ZXo1WlRLUk1TQ3YzVV9vam9WcENkME1odEU2R244c09vUk1VOEFERW5iamtKSlJKNVlTc1VraUdKN1FUOGh1NE9HcVVKOTBQT0FmWXVCT1NIaS1NdnhjM2NhcjdhX0N3SE9rcmY4QnRVN0YzR1dwLVNELWl1aGZaUjRXY2p4UjNoNlF1ellRRVVjN0RiUGtET1c3U3pqb1Q5VnZ0ZmthMEFhREtDVVh5bkw5bk9QXzg0aGRMNVN6ZWZOMGloa2pYcXNweG5EUHRPR3N0cHJaa3ZVLVBOUUFJM0Q5dUpXdEtTQlBidTIySVlhZGthVE5ST0hFU2RINjFDaUlIMWFmbHVzek5Za0NPSVB0c19NQ1lwcDFkOEw2V2hNRE9KN181aWJxbGZyeG0xMlRFQjhXQTFKUjNxUGU?oc=5)
+
+---
 
 ### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NTk9aQ0tpek1uemJuSXZpLU5uWGEzT1FlZnlsejdYN1ctc2g0U1QyN19BMDdXZERUeEdhM2ZJX3AzaGo2aUhfdmRDQQ?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTN4cHZQVm5HVFZqVGk2S2FxbW41bXdTaVdVNjFDdUxON2daSnFyWFRubC1JQnY5QmJSa0IyaWZoLUxqeHpHaUNsWTlxXzh6eHNjeXVXYzlCQTdKR01TNnU1WUVCVkNCdnlwTUpYZ2xSV1paMlFQZTZpTGpmVk9tUUtn?oc=5)
-
----
-
-### [全球兩成癌症藏共通弱點 跨國研究揪出腫瘤結構重組關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNZGpfb3FQSTU5VW9fYUhKLVlvU2x4VTNBSEJUbThRWnRHWm1NZmN4bHh2WlJrU2dWcl8wRWRiU3pNRzVqYV9lZ2F1cF80MXEtVUx0eWFYUjByUndvR00zTjF2SEdXNWtKWFVUME1uVFVGSFJMVFhsZG1xU2YtNml6bndDUFVaZjhYbzZOd1NjOHYwUDEtMWNPRWhveEpZU09qaTkybGZ1LWVUTlQyaUs4aHYtNnpOakpORkxwZDctYU1GanRST0NrNWdoWXBobWRkcVZZc3JxX0pPQnB0TmI1QUhEdHNSYzJLaUVadGVmdjgtaVVqWkNiMUgyVlFTdDZRcFJrRlBMZ3ZMcThEd2ZidzdjbVE5OE83YVFRbTFyOVlUZ2IwRGRQM1E0MjhOSy1CclRYeHQxay12SGhuN2x5dll0dG9PTmpiTWJXUmtQTUxKb2JLX2NvM3ZOUEVlRTZONHUxMU03cV9HbHhfVFQyT3lvdVA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNZGpfb3FQSTU5VW9fYUhKLVlvU2x4VTNBSEJUbThRWnRHWm1NZmN4bHh2WlJrU2dWcl8wRWRiU3pNRzVqYV9lZ2F1cF80MXEtVUx0eWFYUjByUndvR00zTjF2SEdXNWtKWFVUME1uVFVGSFJMVFhsZG1xU2YtNml6bndDUFVaZjhYbzZOd1NjOHYwUDEtMWNPRWhveEpZU09qaTkybGZ1LWVUTlQyaUs4aHYtNnpOakpORkxwZDctYU1GanRST0NrNWdoWXBobWRkcVZZc3JxX0pPQnB0TmI1QUhEdHNSYzJLaUVadGVmdjgtaVVqWkNiMUgyVlFTdDZRcFJrRlBMZ3ZMcThEd2ZidzdjbVE5OE83YVFRbTFyOVlUZ2IwRGRQM1E0MjhOSy1CclRYeHQxay12SGhuN2x5dll0dG9PTmpiTWJXUmtQTUxKb2JLX2NvM3ZOUEVlRTZONHUxMU03cV9HbHhfVFQyT3lvdVA?oc=5)
 
 ---
 

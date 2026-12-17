@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Methoxsalen 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/methoxsalen/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Methoxsalen 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Methoxsalen 有什麼相關新聞？">
-<strong>Methoxsalen</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Methoxsalen</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/methoxsalen/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
 
 ### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NTk9aQ0tpek1uemJuSXZpLU5uWGEzT1FlZnlsejdYN1ctc2g0U1QyN19BMDdXZERUeEdhM2ZJX3AzaGo2aUhfdmRDQQ?oc=5)
 
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「霍奇金淋巴瘤」→ 原適應症</span>
 
 來源: [樂聯網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NTk9aQ0tpek1uemJuSXZpLU5uWGEzT1FlZnlsejdYN1ctc2g0U1QyN19BMDdXZERUeEdhM2ZJX3AzaGo2aUhfdmRDQQ?oc=5)
+
+---
+
+### [亞盛醫藥執行長楊大俊：EED抑制劑在T細胞淋巴瘤中位無惡化存活期達19個月，目標2027年遞交新藥申請 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
 
 ---
 

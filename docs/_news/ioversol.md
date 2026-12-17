@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ioversol 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/ioversol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Ioversol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Ioversol 有什麼相關新聞？">
-<strong>Ioversol</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ioversol</strong> 目前有 <strong>36 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（36 則）
+
+### [聯邦制藥(03933)：UBT251注射液(肥胖合併膝骨關節炎) 獲中國新藥臨牀試驗默示許可作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肥胖</span> <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5)
+
+---
+
+### [肯亞成千兒童罹風濕性心臟病 慈善組織攜手醫院補貼百萬手術費 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+---
+
+### [歐洲亞洲常用骨關節炎藥物雙醋瑞因 最大規模臨床試驗證實無效 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxNUjBubWZ0U0pETUZoeTRzbnlONGUwWG5GdHg2ZlZYMmRIcGNIU0o4OHBBbkZFVmNsVmNmTTVaSFdUWlNMRS1XLThPREhud2RGZnlEbjNGS1g2YUtyZHp4RldwV0QtaEIwSFdabE45d3RwRXRSNkkwb21oVHVLVnphZnMzUW1tVkhhd2RKcXJHWUZvUzc1WmhCcU9OcWgyYTdpOVJTcXluWURFUzdQR3laS1dDcXlnRG5ZUEMzSTM3VHRGMUNaQ3F1b0NVVDNQUDhwMjcxWWwxMGViaU1PVllDX0FGUUc0aWdQSWtlWnNJQV9Pano0X29NTW04OHAySVNRam41Ylp4UkNtV3ZQZ1dGTGVjYTNCQWhQMHlnSl9kN05DLUdJWGVLSjRtMUdQNkdaNWxodEZETFFMeFVMYko5UkhyTk4wWFZyWnNxUTBseUVfM054ZWNYZzdsTGxDTE9zTjhQcVltOFVySWkzTWY2a1lRNkV3QXQ5SlhwR21LYzg1ekRJNGlQLWg1T2VOZXhlaWNScU9YZHk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxNUjBubWZ0U0pETUZoeTRzbnlONGUwWG5GdHg2ZlZYMmRIcGNIU0o4OHBBbkZFVmNsVmNmTTVaSFdUWlNMRS1XLThPREhud2RGZnlEbjNGS1g2YUtyZHp4RldwV0QtaEIwSFdabE45d3RwRXRSNkkwb21oVHVLVnphZnMzUW1tVkhhd2RKcXJHWUZvUzc1WmhCcU9OcWgyYTdpOVJTcXluWURFUzdQR3laS1dDcXlnRG5ZUEMzSTM3VHRGMUNaQ3F1b0NVVDNQUDhwMjcxWWwxMGViaU1PVllDX0FGUUc0aWdQSWtlWnNJQV9Pano0X29NTW04OHAySVNRam41Ylp4UkNtV3ZQZ1dGTGVjYTNCQWhQMHlnSl9kN05DLUdJWGVLSjRtMUdQNkdaNWxodEZETFFMeFVMYko5UkhyTk4wWFZyWnNxUTBseUVfM054ZWNYZzdsTGxDTE9zTjhQcVltOFVySWkzTWY2a1lRNkV3QXQ5SlhwR21LYzg1ekRJNGlQLWg1T2VOZXhlaWNScU9YZHk?oc=5)
+
+---
 
 ### [影音／紐約女童罹患脫髮症 巧遇同病舞者「摘帽相認」 共舞影片按讚破千萬](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HbHNNMDVNcjh5aWUySE9jdENyOEptZF96Y3JMV0t5ZmhnYmFkRXU2TkIzRElUY3lDYVNxU2c4a0k3OE9mcENBc1VYNnM2Qnc?oc=5)
 
@@ -100,6 +130,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iRkR5T3h4TlU3cEM3NFNtRG5Pd29yemlDN0NIc0xZQ0o2bHFhM1M4bC1hcHlsTnRSbWN4eVQ5LVVvZk5VQjktVGRVTUw3OE1oWVVETWZUZG9HUHdjTWJIYWxn0gFnQVVfeXFMT09Jd21VNUo5M1hPdDQyYnhFemVJX3dEbVprNFU0NjdJcHh6bTRIbVR1cXl4OFhKNkQ5Y2IxOE1RS2pvM1VjNDZWQkwySlowQ2xEb0V6T0tjUmFkanltN2xOS2xWa3kxMA?oc=5)
+
+---
+
+### [韓國Hyundai Bioscience子公司Penitrium Bio放棄類風濕事業，全力投入抗癌藥…向CnPharm支付30億韓元技術授權金 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE51OXgxQWxoWkNBWktoRWhCUVY0TmZORks3QjdxWjVMT3dCZW1vR1l1dlFhV3FXRkxYUjlVX3pIVVhFMHk2NkNwSEtGSENFMnpjREVZTWtEQU9jcXJlQ3FIaXdWaGZCRjJOclJ2QnU2NVNjMGdLMlpEVHZR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE51OXgxQWxoWkNBWktoRWhCUVY0TmZORks3QjdxWjVMT3dCZW1vR1l1dlFhV3FXRkxYUjlVX3pIVVhFMHk2NkNwSEtGSENFMnpjREVZTWtEQU9jcXJlQ3FIaXdWaGZCRjJOclJ2QnU2NVNjMGdLMlpEVHZR?oc=5)
 
 ---
 

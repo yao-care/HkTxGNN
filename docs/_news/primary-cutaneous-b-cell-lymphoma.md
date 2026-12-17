@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞"
+title: "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。10 則新聞、10 個相關藥物。"
+description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。11 則新聞、10 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# 淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞
+# 淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="淋巴癌 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>10 則</strong>相關新聞報導，10 個相關藥物。
+<p class="key-answer" data-question="淋巴瘤 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
+<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>11 則</strong>相關新聞報導，10 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「淋巴癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「淋巴瘤」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [亞盛醫藥執行長楊大俊：EED抑制劑在T細胞淋巴瘤中位無惡化存活期達19個月，目標2027年遞交新藥申請 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
+
+2026-12-15
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
+
+---
 
 ### [ABBV 艾伯維藥品- AbbVie 淋巴癌雙抗搶二線，羅氏去年在美國碰壁- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
 

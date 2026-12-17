@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Hyaluronidase 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/hyaluronidase/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Hyaluronidase 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Hyaluronidase 有什麼相關新聞？">
-<strong>Hyaluronidase</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Hyaluronidase</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
+
+### [甩開偶包！baby大玩鬥雞眼　搞怪自拍照曝光](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JOHdnRzV1cjZpemlaYl9jUFFTREFkcHR1eE5KZFNyR3hhR19adVdIRFdYSzd6MVZrbmhUR2RMQ1BSSDRZOF9n0gFLQVVfeXFMUFJFQVMxdnBxb3VPdTY1ZVJTUHlLY3ZpcXE3ejg4S05KRjNsblYzMUhUMlpENW5KTTEyS3JmM2JUN2ZSLVppaHhBWjU0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">鬥雞眼</span>
+
+<span class="news-basis">對應：「鬥雞眼」→ 預測適應症「斜視 (esotropia)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JOHdnRzV1cjZpemlaYl9jUFFTREFkcHR1eE5KZFNyR3hhR19adVdIRFdYSzd6MVZrbmhUR2RMQ1BSSDRZOF9n0gFLQVVfeXFMUFJFQVMxdnBxb3VPdTY1ZVJTUHlLY3ZpcXE3ejg4S05KRjNsblYzMUhUMlpENW5KTTEyS3JmM2JUN2ZSLVppaHhBWjU0?oc=5)
+
+---
 
 ### [糖尿病視網膜病變](https://news.google.com/rss/articles/CBMipwFBVV95cUxObXkxSnhoUEd4ZzRxYlRIeDVIWllkYVd3MU9HX1hvRzI0R0M2cmFPTFBPMzFzZFAyLXhtN1NWSFR5RW0yVmVOOVhpWWktMU1SY1JybXZwM3dJQklHWk9FQWV0WWVuaTk5NXMyT0dmN3A1WFlKSEJoN0pjdFg1RVY4SkotdkdoMmlIM3p1RGl6cWlsdjcwWjk4TUVKZzJGWHdNakZYaVBnNA?oc=5)
 

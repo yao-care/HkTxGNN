@@ -53,6 +53,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [宣明智中風後康復出院！林文伯探望老友 相約再打麻將](https://news.google.com/rss/articles/CBMie0FVX3lxTFBSYXlyX0tQTloweWJ1bWsyeGRIdzVfVGFzckk5aDBSeDc4UE12b2tPZ3FiYkFhZ1FjMVdteXE4UEdvekItODZKMkxRU2R3SU5sOVhOQnpVekpTbWw2UHltcjJ0UTZwM2pvcnVTQmZQVUd3a0xhcjh0M1dlRQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
+
+來源: [財訊](https://news.google.com/rss/articles/CBMie0FVX3lxTFBSYXlyX0tQTloweWJ1bWsyeGRIdzVfVGFzckk5aDBSeDc4UE12b2tPZ3FiYkFhZ1FjMVdteXE4UEdvekItODZKMkxRU2R3SU5sOVhOQnpVekpTbWw2UHltcjJ0UTZwM2pvcnVTQmZQVUd3a0xhcjh0M1dlRQ?oc=5)
+
+---
+
 ### [防中風新藥三期未達標 出血風險未增加](https://news.google.com/rss/articles/CBMiVEFVX3lxTE50TGx2RWVhZjBHbXFaNC1QNjliemRkc3ZQSG03M21HRDBZelFoTGhsSmNPWVJudlZOSkgyR0RZTk1UVEF5RG1EZWtEcHVIWWJIOE1ITw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">中風</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「腦中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00YmdVTXV4V1NyR2hyZW1QSUMtSEQ0RzdXcENqNjRKOUZHMHFZZXNsSWFnZ3J6WE5xa2lSd0VFZTdCNmowTTRRem9xb3BpRV9jU1BuZzh3?oc=5)
-
----
-
-### [從半癱到重新站起來走路 臺中醫院腦中風團隊跨科搶救白衣天使 | 觀傳媒 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IYTlsZEtzYlRDNGxla3YxLU1TclQwemx2U04ybUZlVm90ZjcxSFZrLV8yTGgxZXBqemNJdnlnNktkZ3BYMk9GTjMzeHZoeWhjWTJvNHNn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「腦中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IYTlsZEtzYlRDNGxla3YxLU1TclQwemx2U04ybUZlVm90ZjcxSFZrLV8yTGgxZXBqemNJdnlnNktkZ3BYMk9GTjMzeHZoeWhjWTJvNHNn?oc=5)
 
 ---
 

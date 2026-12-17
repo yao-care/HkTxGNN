@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Amlodipine 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Amlodipine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Amlodipine 有什麼相關新聞？">
-<strong>Amlodipine</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Amlodipine</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（11 則）
+
+### [男子復健後昏倒腦出血醫院有無陪同義務？法院揭關鍵| 法律前線| 社會](https://news.google.com/rss/articles/CBMie0FVX3lxTE5VdmNWd0h1RWM2TkZud0Y1czUxc3hHOUVZUTVYc1VTaDZBZC0zWFJFWExzNlRmalpOYTcwMkltbkZPTlFERGRkRWRjMjJhUE9hMmhUR0FCc2VPaWdWdng0aFdaWE8yWmRrdXVjOVJsX2pWUmxIY0piWlM1QQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMie0FVX3lxTE5VdmNWd0h1RWM2TkZud0Y1czUxc3hHOUVZUTVYc1VTaDZBZC0zWFJFWExzNlRmalpOYTcwMkltbkZPTlFERGRkRWRjMjJhUE9hMmhUR0FCc2VPaWdWdng0aFdaWE8yWmRrdXVjOVJsX2pWUmxIY0piWlM1QQ?oc=5)
+
+---
+
+### [開車「因未注意」把行人撞到顱內出血喪命！肇事駕駛隔年死了…陽間沒轍](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fV3hieWUtaVJJVnd5WFYwc0kyUUZib2UwNERMamxabUZZX05FN1FYTXQ5WDF4NGt4TUV5Q0ZmVFFJR202bHI5UdIBTEFVX3lxTE9YVjZYSDJGSnF1dmRfU0J3d2prRXpUYnpKSlNUVDY2MzA2elpJNGFfVWpoTnNxckFoNEx5ZlMzZFFjZzdLdVNQdjBiUWY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">顱內出血</span>
+
+<span class="news-basis">對應：「顱內出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fV3hieWUtaVJJVnd5WFYwc0kyUUZib2UwNERMamxabUZZX05FN1FYTXQ5WDF4NGt4TUV5Q0ZmVFFJR202bHI5UdIBTEFVX3lxTE9YVjZYSDJGSnF1dmRfU0J3d2prRXpUYnpKSlNUVDY2MzA2elpJNGFfVWpoTnNxckFoNEx5ZlMzZFFjZzdLdVNQdjBiUWY?oc=5)
+
+---
 
 ### [本周爆款短影音｜光復救災腦出血消防員重生／南鯤鯓金爐死者生前對話曝](https://news.google.com/rss/articles/CBMiygNBVV95cUxOX3ZUV0hRaEhVT0R1YTRISjFlYlA1SU5fYlhIeHJzMUlzY0l3aTlqRWlLYTYtRDk5UlNaelRMd3lhczVoQnF3bTVWU2hsRWRqNlhWbi1LTWtGc20zTkJ4Q3ExbnE4NDJXWEZfZkQtS211MFNiUXpZV1oyUHhOU3ZXTDM4Q3J1Z2dTOXdoalhxanpfM0xLdkZZTEl5ODZ3Z1I2ZTBkZnVYUGJ0YkhJeFd4cFdmdFF0T1d3a1BuRjllVzZ1TkR5TktTbDMyV1JGQ1I0ZThfc0dRWUpmV1RBT1ZTcTFfWXFEZXk5ZW9qaS1ONldwb1E4V0ZJbDFRQWJtSld3VUhTS1N4S0ZXMnl4MzRoOGNadUx0V0xFWEVoeG9HTXdpVGlVT1d1cUpqMUJ2dHBRZUFGZFIxRDJYM1lVa0NrUjBScFZuZU5uVzVrVXIwLUdVb0ZFN2k3aWsxdG5rRE9qUWtFM1ZtQ2pIejZ6bm92VUZCMVZWOFFKS1pYVVZ3YUNvbVBQY1RydWd5blRZQjYwS0NRZDZ6S3BCQ3NpdVhJVV9ySWNtb1dyZDRmMUN4S3ZvUWRUZWRQNS1jSVlJVEQtQUhWWTluSi01QQ?oc=5)
 

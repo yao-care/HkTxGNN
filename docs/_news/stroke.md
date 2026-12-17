@@ -34,6 +34,14 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [宣明智中風後康復出院！林文伯探望老友 相約再打麻將](https://news.google.com/rss/articles/CBMie0FVX3lxTFBSYXlyX0tQTloweWJ1bWsyeGRIdzVfVGFzckk5aDBSeDc4UE12b2tPZ3FiYkFhZ1FjMVdteXE4UEdvekItODZKMkxRU2R3SU5sOVhOQnpVekpTbWw2UHltcjJ0UTZwM2pvcnVTQmZQVUd3a0xhcjh0M1dlRQ?oc=5)
+
+2026-12-16
+
+來源: [財訊](https://news.google.com/rss/articles/CBMie0FVX3lxTFBSYXlyX0tQTloweWJ1bWsyeGRIdzVfVGFzckk5aDBSeDc4UE12b2tPZ3FiYkFhZ1FjMVdteXE4UEdvekItODZKMkxRU2R3SU5sOVhOQnpVekpTbWw2UHltcjJ0UTZwM2pvcnVTQmZQVUd3a0xhcjh0M1dlRQ?oc=5)
+
+---
+
 ### [防中風新藥三期未達標 出血風險未增加](https://news.google.com/rss/articles/CBMiVEFVX3lxTE50TGx2RWVhZjBHbXFaNC1QNjliemRkc3ZQSG03M21HRDBZelFoTGhsSmNPWVJudlZOSkgyR0RZTk1UVEF5RG1EZWtEcHVIWWJIOE1ITw?oc=5)
 
 2026-12-15
@@ -423,14 +431,6 @@ last_modified_at: 2026-12-17
 2026-12-05
 
 來源: [經濟日報](https://news.google.com/rss/articles/CBMifkFVX3lxTE1MaWxCRDhlcllOVHNZeXhqZ0tDQmhLV2lTMTk3U2FGblAzN0s1WFBVdGswV1hCZW5EaVFEZldkS0stLV9LcEZTQXhwWmdySlNmd2RyVXZOOG91a3UwdHdFLUxMM2t4ZFVfbGdjbWIxQ1JrNWM1V0tEVTFBM1ktQdIBYkFVX3lxTE9uNFdpUmZITjdkMWNHb0FmMnhLS2xYU2l5eWRGZ3ZtY21HOVg0Z1EyaDRXNjBiUmZsRlp6VFRpRVJ3aUtyMmJPVkZhd0xUdjBrRWxoSDdVYWQtcWtDMVhOejZR?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tZi1aZFNEelBjQTc5TG5JMDBudFZwWFY5T2ZUNG9LQ21qME5GdW1ReHpycHRQTzZ2YXd2Ty0yV2VvdGdTMFkyZTdWaW0xTDJV0gFWQVVfeXFMT3ZEb01nZ2lUUjU3RFA0WUg0YWM4eHJfZ3ZQVkx2QmFzMW5aWU4xNUNZU01sMWE5MW1SWkE4XzdEMExLXzkzNVFtUUFaVFYyOGxOZzdjdWc?oc=5)
-
----
-
-### [元旦起夜間假日缺血性腦中風評估費翻倍 健保最高給6千點](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQkNKMXc1UHJObnJxTUI5YnhCejBoQXZiRTFIZWF2WFdib2lXaEJoTUFCdVN5VnNOMWhDakhkOHphTEVZUFJrYVdMdTR5Q1RZbkdiNjQ2cTRBUzM4MVNFaXJEcWk?oc=5)
-
-2026-12-05
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQkNKMXc1UHJObnJxTUI5YnhCejBoQXZiRTFIZWF2WFdib2lXaEJoTUFCdVN5VnNOMWhDakhkOHphTEVZUFJrYVdMdTR5Q1RZbkdiNjQ2cTRBUzM4MVNFaXJEcWk?oc=5)
 
 ---
 

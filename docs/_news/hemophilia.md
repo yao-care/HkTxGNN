@@ -3,9 +3,9 @@ layout: default
 title: "血友病 (hemophilia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "血友病 (hemophilia) 的相關健康新聞報導。1 則新聞、7 個相關藥物。"
+description: "血友病 (hemophilia) 的相關健康新聞報導。3 則新聞、7 個相關藥物。"
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # 血友病 (hemophilia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="血友病 (hemophilia) 有什麼相關新聞？">
-<strong>血友病 (hemophilia)</strong> 目前有 <strong>1 則</strong>相關新聞報導，7 個相關藥物。
+<strong>血友病 (hemophilia)</strong> 目前有 <strong>3 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（3 則）
+
+### [助血友病友一臂之力！新樓醫上線公益捐款](https://news.google.com/rss/articles/CBMiUkFVX3lxTE42TGd5ejJ0aGxoXzZDZGFPSzk0TThTNmFHM0VRaFdiYjFJM1JxOVY2aGJWajQxNTBlbmw3WHRmUHpXZnZIdlJoU1RGZUJXbmJCWGc?oc=5)
+
+2026-12-12
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE42TGd5ejJ0aGxoXzZDZGFPSzk0TThTNmFHM0VRaFdiYjFJM1JxOVY2aGJWajQxNTBlbmw3WHRmUHpXZnZIdlJoU1RGZUJXbmJCWGc?oc=5)
+
+---
+
+### [新樓醫院血友病中心舉辦「新知同行」衛教講座 同步啟動「肌少症輔助計畫」與線上公益捐款平台 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzNSOFV5cHFaVFMyd2Ezcl9rMmVndFE4eVlNSDRuakZZMVV1TExWb2JqZGVPUGp0Q3lldlltNHY5MFFrRzh5aGVQckRrUE5hc2pDQ0dWOWxyX0tDSmZobFFIUDcweXh3Yko4X29RalFucFBQSmx3eGJHZWxTZVBTNU5QZnFTci1NeTRXYw?oc=5)
+
+2026-12-12
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzNSOFV5cHFaVFMyd2Ezcl9rMmVndFE4eVlNSDRuakZZMVV1TExWb2JqZGVPUGp0Q3lldlltNHY5MFFrRzh5aGVQckRrUE5hc2pDQ0dWOWxyX0tDSmZobFFIUDcweXh3Yko4X29RalFucFBQSmx3eGJHZWxTZVBTNU5QZnFTci1NeTRXYw?oc=5)
+
+---
 
 ### [神州細胞(688520.SH)：SCT810擬用於A型/B型血友病](https://news.google.com/rss/articles/CBMiakFVX3lxTE44eEFtYmZfS2pNQUhBUTZBbXE1YmtsbDhVV3Y4d3pDTjhVcS03T3dzb2N3MGJNNXV1cTFXMWFCajRMV1hJV3JnN2szWklSYTBXTGpxNTFURGtkSGpkSUpodkJqMHF6RzFDc0E?oc=5)
 

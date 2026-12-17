@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Orlistat 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/orlistat/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Orlistat 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Orlistat 有什麼相關新聞？">
-<strong>Orlistat</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Orlistat</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [聯邦制藥(03933)：UBT251注射液(肥胖合併膝骨關節炎) 獲中國新藥臨牀試驗默示許可作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肥胖</span> <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「肥胖」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5)
+
+---
 
 ### [職安局推「零時間運動」 久坐增肥胖心血管病風險](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOc0pPVy1HX0xWWU9YYlcyM0RYSnFrSXRSOFRZblhkZ3dXdDFlWUNXNUxIczZfYkJZOE1RbnpJWlJYTFllbkozd0NBX3BXTTdIb0M0MkZpZTFvZllNWm53NktuWEZsUkM3Y2JsRkxDY0VRUVQtM0xmMHZZMVBfZlFTMlVvcWJIOUphLUZkLThkQmFTLXVEZVpWRkxrVHZCanhNZnQ0aG84S1l5UURJcmJXUklmMmcxeFJpMGtaT1BHTjBaam1xZFZDcnJxYU40RjRpOGd2eUdnTDZXNDhuUEktVzcxRHYxY1BBdVp2REtkcFNBY1BFeFRLT0MyeFQ0WmhsRjUxVHZLS3R6UHFSYVVQS01ZSEFIYkFHSlAzWm5XSXJiYlRNaHBpdkN3ZzhPd3lEclNONEZDZ0ZvejRKeVdmUnh5VTRXSHZUaDVGTXJzYmg5eFpDdzZnYnNQaWt4YzVIclF1c3BPekJHQzJWYkdZ?oc=5)
 
