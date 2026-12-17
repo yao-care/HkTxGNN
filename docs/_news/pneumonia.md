@@ -3,9 +3,9 @@ layout: default
 title: "肺炎 (pneumonia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肺炎 (pneumonia) 的相關健康新聞報導。9 則新聞、9 個相關藥物。"
+description: "肺炎 (pneumonia) 的相關健康新聞報導。10 則新聞、9 個相關藥物。"
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 肺炎 (pneumonia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="肺炎 (pneumonia) 有什麼相關新聞？">
-<strong>肺炎 (pneumonia)</strong> 目前有 <strong>9 則</strong>相關新聞報導，9 個相關藥物。
+<strong>肺炎 (pneumonia)</strong> 目前有 <strong>10 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [「會走路的肺炎」9歲童高燒40度狂咳家長別當感冒 - TEEPR 亮新聞](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNNTUyZ1ZfRVg5VHlRWTQ5UmI1emxkVWkxZFpvUmRhLWZhd0RmUTVTV2FtWDh0OUtXU2o1QVY0Mmp3dE1peWM0eTVkU3RON0VVdDJfeE43Y1F6Z2psMDA0X3ZyeS0zaHRVYkFCVFlWejN3dnhtOW1xdzA4U3hrT2RIcEtvbUJWcURDMmRHeHhJMm4wdnNsQnJKdWlfSkN1YXFWSGYzOW1UNENwcjNhYlVzcW5KSklJZFVHeDJQYnJEeXJqYkd5RktTMU5RTnlNVUpKQlNVZUU0bFM0MnlSYnRrZWlBQ1pweVZSQjFxRUlvbDdhNkoyMnd2SkJ2aUFORDN4bWg4NjNJVVlrdk1YSTFaYVN3cVNSenEzOXNvaFFDUmxkUlpHazkwNXIxd2JrZVFhTHZRdkhqd3RvRHR5TU05bVZuRHhtYzZzQTJhYWltVmNmRTl2TzU4?oc=5)
+
+2026-12-16
+
+來源: [TEEPR 亮新聞](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNNTUyZ1ZfRVg5VHlRWTQ5UmI1emxkVWkxZFpvUmRhLWZhd0RmUTVTV2FtWDh0OUtXU2o1QVY0Mmp3dE1peWM0eTVkU3RON0VVdDJfeE43Y1F6Z2psMDA0X3ZyeS0zaHRVYkFCVFlWejN3dnhtOW1xdzA4U3hrT2RIcEtvbUJWcURDMmRHeHhJMm4wdnNsQnJKdWlfSkN1YXFWSGYzOW1UNENwcjNhYlVzcW5KSklJZFVHeDJQYnJEeXJqYkd5RktTMU5RTnlNVUpKQlNVZUU0bFM0MnlSYnRrZWlBQ1pweVZSQjFxRUlvbDdhNkoyMnd2SkJ2aUFORDN4bWg4NjNJVVlrdk1YSTFaYVN3cVNSenEzOXNvaFFDUmxkUlpHazkwNXIxd2JrZVFhTHZRdkhqd3RvRHR5TU05bVZuRHhtYzZzQTJhYWltVmNmRTl2TzU4?oc=5)
+
+---
 
 ### [9歲童腹痛、高燒40度 竟是「會走路肺炎」作祟](https://news.google.com/rss/articles/CBMinAJBVV95cUxQN3lLSVNDRXlCMGhERi04X28wc3RWVFVwZ2FwLVY5dEhHZER1Z3ZPcmcxTHlhZU5qdHh3alFKTTA3bW5mNmVVY2gyeUZVRGxQZVYzeEU5QjBzMmNkeHdOUHlXVFkxMmJqY1FJRUs5UmstZGpiaEhfR3ltMTFpMnFJVDlGOGpBQUN2cHI2YkI5MFhaU2VPQTZ1azNjRVZHeE54QnMtQVNSRXpMbEtiN3pIV3FoTGhNbGNTRV9FaXZUY3NFWXJOaExWbTdQLWtISjFENEFramhUc3NDX3lDMl9GQUl4azVoNDN6aXRYX28yY1JLUkZjeU53VU5TdjJGcVFkY2otb2g2Sl9wVTRST1A0d2oxN3c5TkcyOTFJYw?oc=5)
 

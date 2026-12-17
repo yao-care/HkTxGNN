@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cimetidine 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/cimetidine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Cimetidine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Cimetidine 有什麼相關新聞？">
-<strong>Cimetidine</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Cimetidine</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/cimetidine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（3 則）
+
+### [網民實測超有效全方位逆齡精華！暗粒/暗瘡消失、玫瑰痤瘡都適用！ - U Beauty](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNMGQ2S0tGQldlNFpJS05MTm5uUHA0Rk9IaWw1SF96dndJajJYNTh6RWJfZktaVjhHWVVtQjdPcGJ1ZUdUYmU5Y2Q5QkhDc2ZKUEF1bUduaEFVOUhQejZlaXcwWF93aWRLZkFCZW5wcFlWazkwazlJSWZGcDh0b2pJaG1oVU1CUHREdG41WEdpVkd1WlpMWnpna2x4SGY3TWp2LXUzcEZUUGFvX3pGNVdvWXpab1FLZ19ZQUFDUnVLZHEtSUJieDdtYm5EWW9RSkNyM1NocWJrTjBsV1BMX052OGdic05oRUNoaEx6Q25wLUU3NmZscDR3QjhXVVJtSy13X1IwdFZucjhGQ1pzM2I1dEh4NE1SWWdtSG5YZVRTcERXZnFJUHhkWTdqVFl4aXhkdjRoLS0tQ1pQb0c2YjdWNGFvSzNoNlBQUnpkX3BNZHJFcDJYOENKd3JnbnM0WXoyM21zaVhfUmgybkZhVVpOT2VR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">痤瘡</span>
+
+<span class="news-basis">對應：「痤瘡」→ 預測適應症「痤瘡 (acne (disease))」（L5）</span>
+
+來源: [U Beauty](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNMGQ2S0tGQldlNFpJS05MTm5uUHA0Rk9IaWw1SF96dndJajJYNTh6RWJfZktaVjhHWVVtQjdPcGJ1ZUdUYmU5Y2Q5QkhDc2ZKUEF1bUduaEFVOUhQejZlaXcwWF93aWRLZkFCZW5wcFlWazkwazlJSWZGcDh0b2pJaG1oVU1CUHREdG41WEdpVkd1WlpMWnpna2x4SGY3TWp2LXUzcEZUUGFvX3pGNVdvWXpab1FLZ19ZQUFDUnVLZHEtSUJieDdtYm5EWW9RSkNyM1NocWJrTjBsV1BMX052OGdic05oRUNoaEx6Q25wLUU3NmZscDR3QjhXVVJtSy13X1IwdFZucjhGQ1pzM2I1dEh4NE1SWWdtSG5YZVRTcERXZnFJUHhkWTdqVFl4aXhkdjRoLS0tQ1pQb0c2YjdWNGFvSzNoNlBQUnpkX3BNZHJFcDJYOENKd3JnbnM0WXoyM21zaVhfUmgybkZhVVpOT2VR?oc=5)
+
+---
+
+### [23歲男無視蛀牙搞到狂生暗瘡！醫生揭口腔發炎恐怖後果：出現這5徵兆速驗牙 - UHK 港生活](https://news.google.com/rss/articles/CBMingNBVV95cUxPWDJacG5iR1FoZjlwaHBFc250RkZieUlvSUo4Nl9PdDl4WThkWm9hMzQ5NkUtWkN4eGFMSUZIWWxWb0t3OWZCNTlXMmJwUUFhM01Rdzl0emdzVnZLUFRSOU83MnB0amltd1RhTHJteWg5OFVZQXFNb1pNNmpULWdGb0x3X3ZwYnE1d0tMTjFoOE5PTXRKUnY1RlRjUlZJcFp0NDZBODdqMlZTWkxZTEtHVUxvbWVtd2VqeXB4VFAycFJZbUkxYVNpTU80SkJnRnRLdHpGdE1yX3I3dHFCcGRwYkthU2M4RVpqMTNNZFJ2ejF2MkVDeTVmdUZqR3J3RldJTUdwMjB1UHdGT0pCZW10azFEYXhKZkZGX1E5MHZneDBrcFhnRkxJX3Q0M0FNS01udV91UmN3enNPV0cwVEx5TEZTWGR4S3NUVERwRVNRcWVPekVkT2dTYzlFZnBxNjU5dGNCbHhvZno3dlN5dmZ0SXlSekc2cEU4YkhLeUFTQTFLZWJfUDJ4djBzUUgxZ3ZiREo1NDNCb1VSSXV3VVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">暗瘡</span>
+
+<span class="news-basis">對應：「暗瘡」→ 預測適應症「痤瘡 (acne (disease))」（L5）</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMingNBVV95cUxPWDJacG5iR1FoZjlwaHBFc250RkZieUlvSUo4Nl9PdDl4WThkWm9hMzQ5NkUtWkN4eGFMSUZIWWxWb0t3OWZCNTlXMmJwUUFhM01Rdzl0emdzVnZLUFRSOU83MnB0amltd1RhTHJteWg5OFVZQXFNb1pNNmpULWdGb0x3X3ZwYnE1d0tMTjFoOE5PTXRKUnY1RlRjUlZJcFp0NDZBODdqMlZTWkxZTEtHVUxvbWVtd2VqeXB4VFAycFJZbUkxYVNpTU80SkJnRnRLdHpGdE1yX3I3dHFCcGRwYkthU2M4RVpqMTNNZFJ2ejF2MkVDeTVmdUZqR3J3RldJTUdwMjB1UHdGT0pCZW10azFEYXhKZkZGX1E5MHZneDBrcFhnRkxJX3Q0M0FNS01udV91UmN3enNPV0cwVEx5TEZTWGR4S3NUVERwRVNRcWVPekVkT2dTYzlFZnBxNjU5dGNCbHhvZno3dlN5dmZ0SXlSekc2cEU4YkhLeUFTQTFLZWJfUDJ4djBzUUgxZ3ZiREo1NDNCb1VSSXV3VVE?oc=5)
+
+---
 
 ### [泰國壽司郎吞拿魚壽司疑現活蟲 嚴重恐引發胃穿孔敗血症](https://news.google.com/rss/articles/CBMikANBVV95cUxPMXNBcXlwdEpySTRiVXozX01xdktuRGpBcFo1NTZac0NSRlF6WXJQakI4VzRVYnFZcGhtVDgzOHlpcE50ZHJfSExETVFQWE94LU9lQXZiaUc3eTZEZVFEN2k5aFZ5N0JsX1VobFhEWnJtX18zSFB5MEdFWVBxLWpjVEZqempkQVlqc1BOVGRMLVJKRGRaNHliVHk1UFU4NGFIRlVNSFgzeUJ6MkN4OW1mS0JtczFZZXZ1OHZHUTNZcnNIb3hUUHVJZE5IaGdneHRPM2ZNUW1NVl9Ib3gtM1I5UWlYRHlZZGJLckpRSHdhbVdHbnRMRFBKTEJzRXpiUXBsejNyTjEzNHQ2Ql93enBBanl5bmhUd056NGQ0RnlZTEt2SE9aMkwwN01ocW9LZzU3eG5IVVZfSThadm1BV3NGTVMtUFZrVi1tTUpYTVVvTEprWUxhYXZwbFc0UXpCTllVNnRfQXNUZ0lXTHZZWWxGdndHcmlWTzNjYVMwOFlsU0FUeHI5bEpZOEt5Q1dCamoy?oc=5)
 

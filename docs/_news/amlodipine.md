@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Amlodipine 有什麼相關新聞？">
-<strong>Amlodipine</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Amlodipine</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（13 則）
+
+### [南韓演歌歌手朴圭利34歲急性腦出血險死！ 14年後仍留外斜視後遺症 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFB5aFN1S1VLam4yTzZxSFdITk1fcW81U1RNSWNuQ3Ayd3lVWXZQcm5HdlJEYjhhTk8yNG5FR2JmcWphcmJldEJuallaZXVCTWpvVUY5VmxSNXl5TDdBZlduZHJqWnJpYklST3dqQVBlSDcxZkJRUkIw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFB5aFN1S1VLam4yTzZxSFdITk1fcW81U1RNSWNuQ3Ayd3lVWXZQcm5HdlJEYjhhTk8yNG5FR2JmcWphcmJldEJuallaZXVCTWpvVUY5VmxSNXl5TDdBZlduZHJqWnJpYklST3dqQVBlSDcxZkJRUkIw?oc=5)
+
+---
 
 ### [男子復健後昏倒腦出血醫院有無陪同義務？法院揭關鍵| 法律前線| 社會](https://news.google.com/rss/articles/CBMie0FVX3lxTE5VdmNWd0h1RWM2TkZud0Y1czUxc3hHOUVZUTVYc1VTaDZBZC0zWFJFWExzNlRmalpOYTcwMkltbkZPTlFERGRkRWRjMjJhUE9hMmhUR0FCc2VPaWdWdng0aFdaWE8yWmRrdXVjOVJsX2pWUmxIY0piWlM1QQ?oc=5)
 
@@ -50,6 +60,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMie0FVX3lxTE5VdmNWd0h1RWM2TkZud0Y1czUxc3hHOUVZUTVYc1VTaDZBZC0zWFJFWExzNlRmalpOYTcwMkltbkZPTlFERGRkRWRjMjJhUE9hMmhUR0FCc2VPaWdWdng0aFdaWE8yWmRrdXVjOVJsX2pWUmxIY0piWlM1QQ?oc=5)
+
+---
+
+### [女歌手腦出血險喪命…超慘後遺症纏身14年 頭痛發病「像西瓜被切開」](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DQkJUVVgtRUs1WGRfRy1BSUcwNlkwc0tuNDl1MW9PbTUwcW04WVR0MHNOQzl2aXpOTDFNNDdidzd2bVBtUGxuY0J4c1lkbkJFbjQ5aU5wTS1sd0RHVWpwQ1d4OA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DQkJUVVgtRUs1WGRfRy1BSUcwNlkwc0tuNDl1MW9PbTUwcW04WVR0MHNOQzl2aXpOTDFNNDdidzd2bVBtUGxuY0J4c1lkbkJFbjQ5aU5wTS1sd0RHVWpwQ1d4OA?oc=5)
 
 ---
 

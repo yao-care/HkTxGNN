@@ -42,6 +42,14 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [眼睛也會中風？單眼無痛性視力下降恐是警訊！ 視網膜靜脈阻塞關鍵五問，眼科醫師詳解治療與健保攻略](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMm9uSmkzNmZMTUY1cE92OG9NeXNNZlRmVTduOGxmSlRjMzhLSzNHLUh5T0RnNUwyMklGZ1RVR1drR0VuWG1oRU1WbzhYYVFvNmtmZFN2ZmlyanEzOE9UZERwMExUVlVEdlhPNzBoVHpXN2NvbFFiX0lMYkFIODdaZEFSWTUtX2YwU1E?oc=5)
+
+2026-12-16
+
+來源: [照護線上](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMm9uSmkzNmZMTUY1cE92OG9NeXNNZlRmVTduOGxmSlRjMzhLSzNHLUh5T0RnNUwyMklGZ1RVR1drR0VuWG1oRU1WbzhYYVFvNmtmZFN2ZmlyanEzOE9UZERwMExUVlVEdlhPNzBoVHpXN2NvbFFiX0lMYkFIODdaZEFSWTUtX2YwU1E?oc=5)
+
+---
+
 ### [防中風新藥三期未達標 出血風險未增加](https://news.google.com/rss/articles/CBMiVEFVX3lxTE50TGx2RWVhZjBHbXFaNC1QNjliemRkc3ZQSG03M21HRDBZelFoTGhsSmNPWVJudlZOSkgyR0RZTk1UVEF5RG1EZWtEcHVIWWJIOE1ITw?oc=5)
 
 2026-12-15
@@ -423,14 +431,6 @@ last_modified_at: 2026-12-17
 2026-12-05
 
 來源: [觀傳媒](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZcG83eWtpRVlSbFNUazZHT2hZZ0FyOTJGQlUzZFBKTUs3OEc1cGhJOGdOT1BZZFNlSGg2V0xUTUkzVHBsTVhxVVlkTHY1a2VlbVN1S2hmcw?oc=5)
-
----
-
-### [搶救腦中風、主動脈剝離 6小時內手術健保獎勵5000點 明年元旦上路](https://news.google.com/rss/articles/CBMifkFVX3lxTE1MaWxCRDhlcllOVHNZeXhqZ0tDQmhLV2lTMTk3U2FGblAzN0s1WFBVdGswV1hCZW5EaVFEZldkS0stLV9LcEZTQXhwWmdySlNmd2RyVXZOOG91a3UwdHdFLUxMM2t4ZFVfbGdjbWIxQ1JrNWM1V0tEVTFBM1ktQdIBYkFVX3lxTE9uNFdpUmZITjdkMWNHb0FmMnhLS2xYU2l5eWRGZ3ZtY21HOVg0Z1EyaDRXNjBiUmZsRlp6VFRpRVJ3aUtyMmJPVkZhd0xUdjBrRWxoSDdVYWQtcWtDMVhOejZR?oc=5)
-
-2026-12-05
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMifkFVX3lxTE1MaWxCRDhlcllOVHNZeXhqZ0tDQmhLV2lTMTk3U2FGblAzN0s1WFBVdGswV1hCZW5EaVFEZldkS0stLV9LcEZTQXhwWmdySlNmd2RyVXZOOG91a3UwdHdFLUxMM2t4ZFVfbGdjbWIxQ1JrNWM1V0tEVTFBM1ktQdIBYkFVX3lxTE9uNFdpUmZITjdkMWNHb0FmMnhLS2xYU2l5eWRGZ3ZtY21HOVg0Z1EyaDRXNjBiUmZsRlp6VFRpRVJ3aUtyMmJPVkZhd0xUdjBrRWxoSDdVYWQtcWtDMVhOejZR?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tZi1aZFNEelBjQTc5TG5JMDBudFZwWFY5T2ZUNG9LQ21qME5GdW1ReHpycHRQTzZ2YXd2Ty0yV2VvdGdTMFkyZTdWaW0xTDJV0gFWQVVfeXFMT3ZEb01nZ2lUUjU3RFA0WUg0YWM4eHJfZ3ZQVkx2QmFzMW5aWU4xNUNZU01sMWE5MW1SWkE4XzdEMExLXzkzNVFtUUFaVFYyOGxOZzdjdWc?oc=5)
 
 ---
 

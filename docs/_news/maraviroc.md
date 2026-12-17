@@ -44,6 +44,16 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [網民實測超有效全方位逆齡精華！暗粒/暗瘡消失、玫瑰痤瘡都適用！ - U Beauty](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNMGQ2S0tGQldlNFpJS05MTm5uUHA0Rk9IaWw1SF96dndJajJYNTh6RWJfZktaVjhHWVVtQjdPcGJ1ZUdUYmU5Y2Q5QkhDc2ZKUEF1bUduaEFVOUhQejZlaXcwWF93aWRLZkFCZW5wcFlWazkwazlJSWZGcDh0b2pJaG1oVU1CUHREdG41WEdpVkd1WlpMWnpna2x4SGY3TWp2LXUzcEZUUGFvX3pGNVdvWXpab1FLZ19ZQUFDUnVLZHEtSUJieDdtYm5EWW9RSkNyM1NocWJrTjBsV1BMX052OGdic05oRUNoaEx6Q25wLUU3NmZscDR3QjhXVVJtSy13X1IwdFZucjhGQ1pzM2I1dEh4NE1SWWdtSG5YZVRTcERXZnFJUHhkWTdqVFl4aXhkdjRoLS0tQ1pQb0c2YjdWNGFvSzNoNlBQUnpkX3BNZHJFcDJYOENKd3JnbnM0WXoyM21zaVhfUmgybkZhVVpOT2VR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">痤瘡</span>
+
+<span class="news-basis">對應：「痤瘡」→ 預測適應症「痤瘡 (acne (disease))」（L5）</span>
+
+來源: [U Beauty](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNMGQ2S0tGQldlNFpJS05MTm5uUHA0Rk9IaWw1SF96dndJajJYNTh6RWJfZktaVjhHWVVtQjdPcGJ1ZUdUYmU5Y2Q5QkhDc2ZKUEF1bUduaEFVOUhQejZlaXcwWF93aWRLZkFCZW5wcFlWazkwazlJSWZGcDh0b2pJaG1oVU1CUHREdG41WEdpVkd1WlpMWnpna2x4SGY3TWp2LXUzcEZUUGFvX3pGNVdvWXpab1FLZ19ZQUFDUnVLZHEtSUJieDdtYm5EWW9RSkNyM1NocWJrTjBsV1BMX052OGdic05oRUNoaEx6Q25wLUU3NmZscDR3QjhXVVJtSy13X1IwdFZucjhGQ1pzM2I1dEh4NE1SWWdtSG5YZVRTcERXZnFJUHhkWTdqVFl4aXhkdjRoLS0tQ1pQb0c2YjdWNGFvSzNoNlBQUnpkX3BNZHJFcDJYOENKd3JnbnM0WXoyM21zaVhfUmgybkZhVVpOT2VR?oc=5)
+
+---
+
 ### [美國癌症年會揭多項血液腫瘤新突破 新型免疫藥物一年無惡化率破七成 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPWjN4QzRtdEx6ZUpUTXlHOWRJbjN0Q2laQVp5ZndsdGgwc0o3RlpFT0tWV0czVEJTcVFLMWluNWJfVUViNl83V1FmVDdsNS1QdldfT1pXMEFZTmR0dlBoQzZNYzR3Rm91TnN0NXE1ZXo1WlRLUk1TQ3YzVV9vam9WcENkME1odEU2R244c09vUk1VOEFERW5iamtKSlJKNVlTc1VraUdKN1FUOGh1NE9HcVVKOTBQT0FmWXVCT1NIaS1NdnhjM2NhcjdhX0N3SE9rcmY4QnRVN0YzR1dwLVNELWl1aGZaUjRXY2p4UjNoNlF1ellRRVVjN0RiUGtET1c3U3pqb1Q5VnZ0ZmthMEFhREtDVVh5bkw5bk9QXzg0aGRMNVN6ZWZOMGloa2pYcXNweG5EUHRPR3N0cHJaa3ZVLVBOUUFJM0Q5dUpXdEtTQlBidTIySVlhZGthVE5ST0hFU2RINjFDaUlIMWFmbHVzek5Za0NPSVB0c19NQ1lwcDFkOEw2V2hNRE9KN181aWJxbGZyeG0xMlRFQjhXQTFKUjNxUGU?oc=5)
 
 2026-12-16 <span class="news-indication-tag">癌症</span>
@@ -51,6 +61,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPWjN4QzRtdEx6ZUpUTXlHOWRJbjN0Q2laQVp5ZndsdGgwc0o3RlpFT0tWV0czVEJTcVFLMWluNWJfVUViNl83V1FmVDdsNS1QdldfT1pXMEFZTmR0dlBoQzZNYzR3Rm91TnN0NXE1ZXo1WlRLUk1TQ3YzVV9vam9WcENkME1odEU2R244c09vUk1VOEFERW5iamtKSlJKNVlTc1VraUdKN1FUOGh1NE9HcVVKOTBQT0FmWXVCT1NIaS1NdnhjM2NhcjdhX0N3SE9rcmY4QnRVN0YzR1dwLVNELWl1aGZaUjRXY2p4UjNoNlF1ellRRVVjN0RiUGtET1c3U3pqb1Q5VnZ0ZmthMEFhREtDVVh5bkw5bk9QXzg0aGRMNVN6ZWZOMGloa2pYcXNweG5EUHRPR3N0cHJaa3ZVLVBOUUFJM0Q5dUpXdEtTQlBidTIySVlhZGthVE5ST0hFU2RINjFDaUlIMWFmbHVzek5Za0NPSVB0c19NQ1lwcDFkOEw2V2hNRE9KN181aWJxbGZyeG0xMlRFQjhXQTFKUjNxUGU?oc=5)
+
+---
+
+### [23歲男無視蛀牙搞到狂生暗瘡！醫生揭口腔發炎恐怖後果：出現這5徵兆速驗牙 - UHK 港生活](https://news.google.com/rss/articles/CBMingNBVV95cUxPWDJacG5iR1FoZjlwaHBFc250RkZieUlvSUo4Nl9PdDl4WThkWm9hMzQ5NkUtWkN4eGFMSUZIWWxWb0t3OWZCNTlXMmJwUUFhM01Rdzl0emdzVnZLUFRSOU83MnB0amltd1RhTHJteWg5OFVZQXFNb1pNNmpULWdGb0x3X3ZwYnE1d0tMTjFoOE5PTXRKUnY1RlRjUlZJcFp0NDZBODdqMlZTWkxZTEtHVUxvbWVtd2VqeXB4VFAycFJZbUkxYVNpTU80SkJnRnRLdHpGdE1yX3I3dHFCcGRwYkthU2M4RVpqMTNNZFJ2ejF2MkVDeTVmdUZqR3J3RldJTUdwMjB1UHdGT0pCZW10azFEYXhKZkZGX1E5MHZneDBrcFhnRkxJX3Q0M0FNS01udV91UmN3enNPV0cwVEx5TEZTWGR4S3NUVERwRVNRcWVPekVkT2dTYzlFZnBxNjU5dGNCbHhvZno3dlN5dmZ0SXlSekc2cEU4YkhLeUFTQTFLZWJfUDJ4djBzUUgxZ3ZiREo1NDNCb1VSSXV3VVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">暗瘡</span>
+
+<span class="news-basis">對應：「暗瘡」→ 預測適應症「痤瘡 (acne (disease))」（L5）</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMingNBVV95cUxPWDJacG5iR1FoZjlwaHBFc250RkZieUlvSUo4Nl9PdDl4WThkWm9hMzQ5NkUtWkN4eGFMSUZIWWxWb0t3OWZCNTlXMmJwUUFhM01Rdzl0emdzVnZLUFRSOU83MnB0amltd1RhTHJteWg5OFVZQXFNb1pNNmpULWdGb0x3X3ZwYnE1d0tMTjFoOE5PTXRKUnY1RlRjUlZJcFp0NDZBODdqMlZTWkxZTEtHVUxvbWVtd2VqeXB4VFAycFJZbUkxYVNpTU80SkJnRnRLdHpGdE1yX3I3dHFCcGRwYkthU2M4RVpqMTNNZFJ2ejF2MkVDeTVmdUZqR3J3RldJTUdwMjB1UHdGT0pCZW10azFEYXhKZkZGX1E5MHZneDBrcFhnRkxJX3Q0M0FNS01udV91UmN3enNPV0cwVEx5TEZTWGR4S3NUVERwRVNRcWVPekVkT2dTYzlFZnBxNjU5dGNCbHhvZno3dlN5dmZ0SXlSekc2cEU4YkhLeUFTQTFLZWJfUDJ4djBzUUgxZ3ZiREo1NDNCb1VSSXV3VVE?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE1zanRsaFlYdVZoMERnbWdhcXROYzhRLVl2X2ZWd1NmY3psUmdIMFktTkg0QW84WXRWNGF3ZVg1aUhXckFHZWJveFBNX3Bqa3FyVlFINlJsZ250N2NjTE1uUXhyN1FiTHM0TVNESQ?oc=5)
-
----
-
-### [【北海道日本火腿鬥士】山崎福也與因小兒癌症等住院的孩子們約定「200局數。只能努力了」…19年前從奇蹟中生還，訪問北大醫院｜洋聯.com｜職業棒球](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EeEx0bl9pSXdUZDBHZC16V3R2VXpjbmYzbW14U0V0c2k1bHk0bURiRU9McVRNVm9yT1RKX1BFTVJKWHMtbTQtd0otUUtRdmx3ejhORjZlYmNiaUxxeGU0RzhLRWo?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EeEx0bl9pSXdUZDBHZC16V3R2VXpjbmYzbW14U0V0c2k1bHk0bURiRU9McVRNVm9yT1RKX1BFTVJKWHMtbTQtd0otUUtRdmx3ejhORjZlYmNiaUxxeGU0RzhLRWo?oc=5)
-
----
-
-### [個人化癌症疫苗迎突破！復發或死亡風險降42%，上市前還有兩道關卡](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NQlJHSjJ5a1ZKcUVUcFlXRjMtVl9DZ1YtcUV3RC0tSzlVc2pocm1vci0zSkxrNVZwbndSVXlyTHUybzY2WjlnZ2tvckRiQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [天下雜誌](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NQlJHSjJ5a1ZKcUVUcFlXRjMtVl9DZ1YtcUV3RC0tSzlVc2pocm1vci0zSkxrNVZwbndSVXlyTHUybzY2WjlnZ2tvckRiQQ?oc=5)
 
 ---
 

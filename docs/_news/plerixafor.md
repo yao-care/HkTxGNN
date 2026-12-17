@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Plerixafor 有什麼相關新聞？">
-<strong>Plerixafor</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Plerixafor</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（33 則）
+## 相關新聞（34 則）
 
 ### [穿戴裝置追蹤血癌患者步數 美學會發表居家連續監測成果 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQUG5DajJxMVJJMHNJQUJpNUpBMTV5MU5BTUpEdzZRbTkxTHRlY1lvVm9tSlNFeVlLdF9wZ3M1WE1PWVZnYnVJbGpxVUc3R3RTR0lLVF9jRXJwOHp2Vzc3RHhWV0Q1OTNBcHhsRE5BSjNHa0cxV3RFMW5EdWVmRHVHWUJFNVN3MU5ZREd5NjVFeXFqQ3k3aGRDcDZzbmNUWW5Yc0o4TFI3UDlYRC1oRkN1OE43RmRSQUFEU0ZUaF9qOFpnNUxOTlVia0c1bTVhUUY2R0dzZ05jUUljTGJqT19pMFV0Q0J4YVlOeXNrcE0yVXh4bVYwOEdnMUFyb1ZXSkxDaExGbWhvUG1Ha3NnZTRybVRwbjBfMmxhSURaYmpDbFVSMEJtT2lXSHJ1UFlBdWhDdmFuc2FKOVI0MnNJODBPX21QeG5IRDNxcTNRWDlhQWJhV0dVSGR3RWw0Y1JxUG10bTF5S2VaMHpzMTJzanRsTmJGQTY?oc=5)
 
@@ -167,6 +167,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「白血病」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNelNlRWtVUEU2OHh4VjdOdTB2X0FXcEU1bGExMHVYaDRoN0t5NkVWLWQ4Z0djRmFFYWJ0X3hYMExfUDd1aEpxSWR1dmYyRWt4M0lqckp4NzZvei1NY0NIV2xuY0IybHhvTk04ZGhTcDA1OXZUNGRmczJ1dnA2M0FZSExQS2NQTXdMcldqQnR2SW40dzJMQWJqLVRNdFJVVmE1RTJGNTVfLVNjMU1nNFYxR0ZSOUtfckpKSnRNWU8ybHlRUWcyNDF4amRvM3N3WkJTQWxKV2NBWnpILW1Wc1ZfdjR4ZnhwSGZNUDJCekVILWlidlNlNDJUY3Zlay1zSGFJM0pnQnpaaHZUcU1nUzloaEEwZ3JGeFF3NDdfODdGNnhKR2pPd29GQXFkeGpxVHZSMlNhWW5NOGpFTkxTYVlHUktRRXJ4dmRZLXhDRWNiSnk?oc=5)
+
+---
+
+### [雙抗組合降低近九成惡化風險 骨髓瘤免疫治療迎新進展 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNZ0R1UVNZZzJRU3ByOTRtZ1pMdUhUMEFORjJIZGkya2gtQnNRZ3g3UnB3aHNKTm5iWjliaFJKemZGemR2dDVNTnFqR3NUbVNYYmJkUkhuWVh6Q0hfeWZaNDhHdUtVeV9kWkJTUE9pTkxNRDl0b3hOWHh4bjBKa0xsUDVlTE5jUktGTTAwdWN6TVZUYmJnTGI2RWVISnRGbjF5aFRBeEFEUmJLSHI4SDhyWlpUS0JUb21JR0NJRms1RmR6LTMwOHVQUkVYMjBUVjRSRVp0STZfVlNjaE5iY3p0UW91Z1ZnbEJZTm9FbEtnUUpoSFBmaXFqUnQ4VHR2RXF3LUQxeFVCU1o3d3p2OVdmWlJsR29wVVRlNVZaSS1mZWJhLW9EUml2Vzl3OWZHdzV1a3FXZUVwWDFaWldaZk5zdi04UFgwLWlHZDV0Rm8xNFo2MlpBRUUwV2tnWHU1T0hXUElBZDRWRVM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">骨髓瘤</span>
+
+<span class="news-basis">對應：「骨髓瘤」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNZ0R1UVNZZzJRU3ByOTRtZ1pMdUhUMEFORjJIZGkya2gtQnNRZ3g3UnB3aHNKTm5iWjliaFJKemZGemR2dDVNTnFqR3NUbVNYYmJkUkhuWVh6Q0hfeWZaNDhHdUtVeV9kWkJTUE9pTkxNRDl0b3hOWHh4bjBKa0xsUDVlTE5jUktGTTAwdWN6TVZUYmJnTGI2RWVISnRGbjF5aFRBeEFEUmJLSHI4SDhyWlpUS0JUb21JR0NJRms1RmR6LTMwOHVQUkVYMjBUVjRSRVp0STZfVlNjaE5iY3p0UW91Z1ZnbEJZTm9FbEtnUUpoSFBmaXFqUnQ4VHR2RXF3LUQxeFVCU1o3d3p2OVdmWlJsR29wVVRlNVZaSS1mZWJhLW9EUml2Vzl3OWZHdzV1a3FXZUVwWDFaWldaZk5zdi04UFgwLWlHZDV0Rm8xNFo2MlpBRUUwV2tnWHU1T0hXUElBZDRWRVM?oc=5)
 
 ---
 

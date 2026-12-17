@@ -3,9 +3,9 @@ layout: default
 title: "頭痛 (migraine) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "頭痛 (migraine) 的相關健康新聞報導。4 則新聞、4 個相關藥物。"
+description: "頭痛 (migraine) 的相關健康新聞報導。6 則新聞、4 個相關藥物。"
 permalink: /news/migraine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # 頭痛 (migraine) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="頭痛 (migraine) 有什麼相關新聞？">
-<strong>頭痛 (migraine)</strong> 目前有 <strong>4 則</strong>相關新聞報導，4 個相關藥物。
+<strong>頭痛 (migraine)</strong> 目前有 <strong>6 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（6 則）
+
+### [你也會「氣象性頭痛」嗎？5大高危族群注意，專家教3招拉耳舒緩不適](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NbHlMZ3ZYaEVrcGxiQVIwOXMtWUZ1bW9uaU9FYWlKWjVjVDZ5d1MwR2FrZjBEWjN3Q0Q4WUhxN2FCT2dRMnE2bjJvdGdoN1U?oc=5)
+
+2026-12-17
+
+來源: [女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NbHlMZ3ZYaEVrcGxiQVIwOXMtWUZ1bW9uaU9FYWlKWjVjVDZ5d1MwR2FrZjBEWjN3Q0Q4WUhxN2FCT2dRMnE2bjJvdGdoN1U?oc=5)
+
+---
+
+### [女歌手腦出血險喪命…超慘後遺症纏身14年 頭痛發病「像西瓜被切開」](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DQkJUVVgtRUs1WGRfRy1BSUcwNlkwc0tuNDl1MW9PbTUwcW04WVR0MHNOQzl2aXpOTDFNNDdidzd2bVBtUGxuY0J4c1lkbkJFbjQ5aU5wTS1sd0RHVWpwQ1d4OA?oc=5)
+
+2026-12-16
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DQkJUVVgtRUs1WGRfRy1BSUcwNlkwc0tuNDl1MW9PbTUwcW04WVR0MHNOQzl2aXpOTDFNNDdidzd2bVBtUGxuY0J4c1lkbkJFbjQ5aU5wTS1sd0RHVWpwQ1d4OA?oc=5)
+
+---
 
 ### [經常頭痛恐是腦動脈瘤警訊？吳明珠曝降壓祕訣 喝菊花茶護血管防中風 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
 

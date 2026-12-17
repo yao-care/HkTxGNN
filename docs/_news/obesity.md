@@ -3,7 +3,7 @@ layout: default
 title: "肥胖 (obesity) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肥胖 (obesity) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
+description: "肥胖 (obesity) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
 permalink: /news/obesity/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="肥胖 (obesity) 有什麼相關新聞？">
-<strong>肥胖 (obesity)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
+<strong>肥胖 (obesity)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
 
 ### [聯邦制藥(03933)：UBT251注射液(肥胖合併膝骨關節炎) 獲中國新藥臨牀試驗默示許可作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5)
 
 2026-12-15
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5)
+
+---
+
+### [青少年肥胖非意志力不足 美國診所推線上醫療減重 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPa1NjWHBuNjFGUExRZEt6dVVVdzJxM1B4RWtkbHNaaVJiSDYxU2FEX2FubTJCeGwxdHJYN0daNUhUYWgzODNPZTFTazFXMWw0TEZtb0wyYktyNUNOeU11bUpLMmtqQXFDRkdrMEduazZ6cEpFUkdhUzR3cy1MMG5xMUJDVE9yMy1MTFNIeE1PdktVcV93bjJrSHZnbXNydjZ2NE8yd2R4NUhWVEh4RXlRTmdDWFZuZUlVMXB5TWp3cTE3ZTY3TXN6Y1NwdHZJRS05VkwzZlZubzNEcEVmSVJ4UkFqdUdoVEZfeW1xWHA4aVJqcXlqLUhNNGo5Y0ItZHpWZU5GWTM5bkVhcm83eFljMGptNEw4OVhIQmljZ04yMlUxS0ZqTjVCTTBTaXpWQk54RW5sdldxTmtKd3ZoYlpfRF9GS1NzWkthczVReURveGI?oc=5)
+
+2026-12-15
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPa1NjWHBuNjFGUExRZEt6dVVVdzJxM1B4RWtkbHNaaVJiSDYxU2FEX2FubTJCeGwxdHJYN0daNUhUYWgzODNPZTFTazFXMWw0TEZtb0wyYktyNUNOeU11bUpLMmtqQXFDRkdrMEduazZ6cEpFUkdhUzR3cy1MMG5xMUJDVE9yMy1MTFNIeE1PdktVcV93bjJrSHZnbXNydjZ2NE8yd2R4NUhWVEh4RXlRTmdDWFZuZUlVMXB5TWp3cTE3ZTY3TXN6Y1NwdHZJRS05VkwzZlZubzNEcEVmSVJ4UkFqdUdoVEZfeW1xWHA4aVJqcXlqLUhNNGo5Y0ItZHpWZU5GWTM5bkVhcm83eFljMGptNEw4OVhIQmljZ04yMlUxS0ZqTjVCTTBTaXpWQk54RW5sdldxTmtKd3ZoYlpfRF9GS1NzWkthczVReURveGI?oc=5)
 
 ---
 

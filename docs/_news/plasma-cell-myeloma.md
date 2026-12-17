@@ -3,7 +3,7 @@ layout: default
 title: "多發性骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。8 則新聞、2 個相關藥物。"
+description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。9 則新聞、2 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="多發性骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>8 則</strong>相關新聞報導，2 個相關藥物。
+<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>9 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
 
 ### [《骨髓瘤》 免疫療法藥物 elranatamab 顯著延長多發性骨髓瘤患者無惡化存活期，三期臨床試驗成果發表於《新英格蘭醫學雜誌》](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UR3FhM3c0TTRlX0JRdUM0U05JcE1NSnN1NHFfaEJlUmJCQlpQNTlBaXJtVnExR25jSXVzZ3pZdjRCVXJxWmMxMGlkQ24zSUtkekJNcGN4cEZQQlpBNHZvWUxTTWtpbUVMaE5lMUN3?oc=5)
 
@@ -101,6 +101,14 @@ last_modified_at: 2026-12-17
 2026-12-15
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxOZ3oyLXV3V0h0YWhCQkNUa3BER1pZOV9ubHI4Q3hDcE5SNkx5Z2Z1b2Jkb0xJLVRtYVdBZzZocWFXSjY3bTFTUDI0TUowZWdnM21aNzZpZFZ4ajJyLXhlX3dnWFVxa0NvSzdPRTMwNkhVcUN0NVVTTVRNLXB6MzlpOE9naFZ1bFdENWFfQ04wbXBlczdWeWZ3OVNYb0plNVFVMDVtYnBMWkszTWtlS2RfUER3QWJzTXJLTTFaaWJNdTM3dDdNQjUxT2J2SHRKMGpXRGFmUmhnTUZsQkhWOVJWWUt1OTcyTXZJQkxsQ1Uzd1dfVFdDN3NjblRYemJXV2dhdVlzSkprbUlna0VMVDhocWZTNFNpR09BUmRMNkozLWVOUDJtVXR1dkpQUzJSSmVjajRvdEpBakRYVEtVNEdLcldqZWQ4Z1FzMnBKc2pMUmR0cXdienp1STh5TVIxWmhqVEx2RFVkZzd1QzYzTDNjR19rNjFuVkw2LWc5LUp6WmJtOG9TWXVNMVR4aFdnOFBGNkhnWXpsbV8?oc=5)
+
+---
+
+### [雙抗組合降低近九成惡化風險 骨髓瘤免疫治療迎新進展 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNZ0R1UVNZZzJRU3ByOTRtZ1pMdUhUMEFORjJIZGkya2gtQnNRZ3g3UnB3aHNKTm5iWjliaFJKemZGemR2dDVNTnFqR3NUbVNYYmJkUkhuWVh6Q0hfeWZaNDhHdUtVeV9kWkJTUE9pTkxNRDl0b3hOWHh4bjBKa0xsUDVlTE5jUktGTTAwdWN6TVZUYmJnTGI2RWVISnRGbjF5aFRBeEFEUmJLSHI4SDhyWlpUS0JUb21JR0NJRms1RmR6LTMwOHVQUkVYMjBUVjRSRVp0STZfVlNjaE5iY3p0UW91Z1ZnbEJZTm9FbEtnUUpoSFBmaXFqUnQ4VHR2RXF3LUQxeFVCU1o3d3p2OVdmWlJsR29wVVRlNVZaSS1mZWJhLW9EUml2Vzl3OWZHdzV1a3FXZUVwWDFaWldaZk5zdi04UFgwLWlHZDV0Rm8xNFo2MlpBRUUwV2tnWHU1T0hXUElBZDRWRVM?oc=5)
+
+2026-12-15
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNZ0R1UVNZZzJRU3ByOTRtZ1pMdUhUMEFORjJIZGkya2gtQnNRZ3g3UnB3aHNKTm5iWjliaFJKemZGemR2dDVNTnFqR3NUbVNYYmJkUkhuWVh6Q0hfeWZaNDhHdUtVeV9kWkJTUE9pTkxNRDl0b3hOWHh4bjBKa0xsUDVlTE5jUktGTTAwdWN6TVZUYmJnTGI2RWVISnRGbjF5aFRBeEFEUmJLSHI4SDhyWlpUS0JUb21JR0NJRms1RmR6LTMwOHVQUkVYMjBUVjRSRVp0STZfVlNjaE5iY3p0UW91Z1ZnbEJZTm9FbEtnUUpoSFBmaXFqUnQ4VHR2RXF3LUQxeFVCU1o3d3p2OVdmWlJsR29wVVRlNVZaSS1mZWJhLW9EUml2Vzl3OWZHdzV1a3FXZUVwWDFaWldaZk5zdi04UFgwLWlHZDV0Rm8xNFo2MlpBRUUwV2tnWHU1T0hXUElBZDRWRVM?oc=5)
 
 ---
 

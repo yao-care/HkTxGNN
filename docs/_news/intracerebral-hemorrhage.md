@@ -3,7 +3,7 @@ layout: default
 title: "腦出血 (intracerebral hemorrhage) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "腦出血 (intracerebral hemorrhage) 的相關健康新聞報導。11 則新聞、3 個相關藥物。"
+description: "腦出血 (intracerebral hemorrhage) 的相關健康新聞報導。13 則新聞、3 個相關藥物。"
 permalink: /news/intracerebral-hemorrhage/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="腦出血 (intracerebral hemorrhage) 有什麼相關新聞？">
-<strong>腦出血 (intracerebral hemorrhage)</strong> 目前有 <strong>11 則</strong>相關新聞報導，3 個相關藥物。
+<strong>腦出血 (intracerebral hemorrhage)</strong> 目前有 <strong>13 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,29 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（13 則）
+
+### [南韓演歌歌手朴圭利34歲急性腦出血險死！ 14年後仍留外斜視後遺症 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFB5aFN1S1VLam4yTzZxSFdITk1fcW81U1RNSWNuQ3Ayd3lVWXZQcm5HdlJEYjhhTk8yNG5FR2JmcWphcmJldEJuallaZXVCTWpvVUY5VmxSNXl5TDdBZlduZHJqWnJpYklST3dqQVBlSDcxZkJRUkIw?oc=5)
+
+2026-12-17
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFB5aFN1S1VLam4yTzZxSFdITk1fcW81U1RNSWNuQ3Ayd3lVWXZQcm5HdlJEYjhhTk8yNG5FR2JmcWphcmJldEJuallaZXVCTWpvVUY5VmxSNXl5TDdBZlduZHJqWnJpYklST3dqQVBlSDcxZkJRUkIw?oc=5)
+
+---
 
 ### [男子復健後昏倒腦出血醫院有無陪同義務？法院揭關鍵| 法律前線| 社會](https://news.google.com/rss/articles/CBMie0FVX3lxTE5VdmNWd0h1RWM2TkZud0Y1czUxc3hHOUVZUTVYc1VTaDZBZC0zWFJFWExzNlRmalpOYTcwMkltbkZPTlFERGRkRWRjMjJhUE9hMmhUR0FCc2VPaWdWdng0aFdaWE8yWmRrdXVjOVJsX2pWUmxIY0piWlM1QQ?oc=5)
 
 2026-12-17
 
 來源: [UDN](https://news.google.com/rss/articles/CBMie0FVX3lxTE5VdmNWd0h1RWM2TkZud0Y1czUxc3hHOUVZUTVYc1VTaDZBZC0zWFJFWExzNlRmalpOYTcwMkltbkZPTlFERGRkRWRjMjJhUE9hMmhUR0FCc2VPaWdWdng0aFdaWE8yWmRrdXVjOVJsX2pWUmxIY0piWlM1QQ?oc=5)
+
+---
+
+### [女歌手腦出血險喪命…超慘後遺症纏身14年 頭痛發病「像西瓜被切開」](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DQkJUVVgtRUs1WGRfRy1BSUcwNlkwc0tuNDl1MW9PbTUwcW04WVR0MHNOQzl2aXpOTDFNNDdidzd2bVBtUGxuY0J4c1lkbkJFbjQ5aU5wTS1sd0RHVWpwQ1d4OA?oc=5)
+
+2026-12-16
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DQkJUVVgtRUs1WGRfRy1BSUcwNlkwc0tuNDl1MW9PbTUwcW04WVR0MHNOQzl2aXpOTDFNNDdidzd2bVBtUGxuY0J4c1lkbkJFbjQ5aU5wTS1sd0RHVWpwQ1d4OA?oc=5)
 
 ---
 

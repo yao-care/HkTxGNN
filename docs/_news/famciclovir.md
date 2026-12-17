@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Famciclovir 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Famciclovir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Famciclovir 有什麼相關新聞？">
-<strong>Famciclovir</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Famciclovir</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
 
 ### [吳日言2歲半細仔返港突發出水痘「一發不可收拾」隔空視像安撫 籲家長留意疫苗接種](https://news.google.com/rss/articles/CBMi-wNBVV95cUxPS2Qxd1lBSl9FcUJqdmJCYm1zTWVjd3Bsd25EWENIYzdFSjh5bTlhaXhpWkZ3bUhXY1dtNW8zVzY1eVVnWnNGMEgtS1pabW9Gbm5wTEk5RXFXWHdYRURCV19Hc3RCLUpLSFc4S0k2cTF4SXNacmlramJ3Qjh2OGRoS0cteE00TXBGXzJfYWw4emdlRFBlT0h2VENBemFlZ2l5X1pmWnpJSV9UZmNfTXNIN2E4cFhQd003TzNpLW8ydVppQkVCYm4yc3dpcjVMM0dTRktIZjhWQy03YWpEb3d6V2EtWGFjZ2daNGdFbDNaTGwtYkdzUTFJZWIwYnpNckZkUWZMbzVzb3BsWmxfWFB4bzdoNTlid2VFbklDaHBMUF9mdUtaLWFfZnEtYWVyV0lrVVhaNmpxMWZoZjNONHNYellFWVNlcG9pbjFCcEdnOHotc09PWno2R1haNV9NS0ljbkROQ040VHRsenBfV2w5eVRkbTZBMHBSNm5OS0EwY21lWXBwTDN4OFlZaWRhZGpOdzluTFV4Wjh6NmJZNUNtZUFCVHVTREd2N1lBTGhWVFVjNWpfdUFlTDdhOHpNOGVmYjc3cU1DWVBzUTdCTDhQNHhZb2RFOXYycE9DVnc2VnduVnYxN0dxb0ZzVjc0bE1ta3V3amdGMWE5d00?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「出水痘」→ 預測適應症「chickenpox」（L5）</span>
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMi-wNBVV95cUxPS2Qxd1lBSl9FcUJqdmJCYm1zTWVjd3Bsd25EWENIYzdFSjh5bTlhaXhpWkZ3bUhXY1dtNW8zVzY1eVVnWnNGMEgtS1pabW9Gbm5wTEk5RXFXWHdYRURCV19Hc3RCLUpLSFc4S0k2cTF4SXNacmlramJ3Qjh2OGRoS0cteE00TXBGXzJfYWw4emdlRFBlT0h2VENBemFlZ2l5X1pmWnpJSV9UZmNfTXNIN2E4cFhQd003TzNpLW8ydVppQkVCYm4yc3dpcjVMM0dTRktIZjhWQy03YWpEb3d6V2EtWGFjZ2daNGdFbDNaTGwtYkdzUTFJZWIwYnpNckZkUWZMbzVzb3BsWmxfWFB4bzdoNTlid2VFbklDaHBMUF9mdUtaLWFfZnEtYWVyV0lrVVhaNmpxMWZoZjNONHNYellFWVNlcG9pbjFCcEdnOHotc09PWno2R1haNV9NS0ljbkROQ040VHRsenBfV2w5eVRkbTZBMHBSNm5OS0EwY21lWXBwTDN4OFlZaWRhZGpOdzluTFV4Wjh6NmJZNUNtZUFCVHVTREd2N1lBTGhWVFVjNWpfdUFlTDdhOHpNOGVmYjc3cU1DWVBzUTdCTDhQNHhZb2RFOXYycE9DVnc2VnduVnYxN0dxb0ZzVjc0bE1ta3V3amdGMWE5d00?oc=5)
+
+---
+
+### [約有1800萬美國成年人患有長新冠。諾和諾德治療該疾病的切入點：患者的親身經歷。](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaE14MVZiTjRBT3pPcDkzZE12aDdiWXN4NGZ2MjNwR0xCNWx4T1QyWUJfM3pTT2JLX2NEWHVLWERJTktXSG5OSWdpVHF4cl90cTJmRDU1Q2JQMThMY1hEQnVmZWlCTXJTZFdtOVRubW1vQklFT2JCWDNtV2VtRFlzZXZqSzlKSkNPcW9IRG0ydHY1cHVDLVEtSVd1dGZmRlZvTU5Fa2dUbVVUVU5E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">長新冠</span>
+
+<span class="news-basis">對應：「長新冠」→ 預測適應症「sequela of COVID-19」（L5）</span>
+
+來源: [Moomoo](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaE14MVZiTjRBT3pPcDkzZE12aDdiWXN4NGZ2MjNwR0xCNWx4T1QyWUJfM3pTT2JLX2NEWHVLWERJTktXSG5OSWdpVHF4cl90cTJmRDU1Q2JQMThMY1hEQnVmZWlCTXJTZFdtOVRubW1vQklFT2JCWDNtV2VtRFlzZXZqSzlKSkNPcW9IRG0ydHY1cHVDLVEtSVd1dGZmRlZvTU5Fa2dUbVVUVU5E?oc=5)
 
 ---
 

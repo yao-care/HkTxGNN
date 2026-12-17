@@ -3,7 +3,7 @@ layout: default
 title: "糖尿病 (diabetes mellitus) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。19 則新聞、14 個相關藥物。"
+description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。21 則新聞、14 個相關藥物。"
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="糖尿病 (diabetes mellitus) 有什麼相關新聞？">
-<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>19 則</strong>相關新聞報導，14 個相關藥物。
+<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>21 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（21 則）
 
 ### [每十人就有一人罹患糖尿病 健保放寬GLP-1藥物給付 帶來新希望](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Q3pCcDRjME9IS2lpZDMzTE9FRTN4Rzl4ZFdxV0VZdlZ0TVg5amhaaWx2MHVGdndrWEVSdTBUdHFVTGJzY1Z6S21EUlNtdk4taGxFT3BGMnRIbmRZRHlCeFp1NFNEa2YyNGc?oc=5)
 
@@ -51,6 +51,14 @@ last_modified_at: 2026-12-17
 2026-12-16
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VWC10WW40RGI2OUZZZWxCQm9zT19NTWpiNDByWkd5SjlhaUhzQXF3TTlkcUVQS1cxVzJxTGktTnNuTXJqNnI1aE5WejBCcFFnSi1qOExR?oc=5)
+
+---
+
+### [常見糖尿病藥物投藥兩週 美研究證實可降心臟發炎細胞 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQTDJ1MkZMT002YkNER0RCYV9EZmdUWXVXNDMzbFh6YzBPTXllN0h2dzlFdUtzRzBYX19mSnpkOC1FdzlpdGYtb1ZueldRRFdGandNeV9HNVNuSUFBYjhxamRzVHVWNVRweVltLW9kYjE0Ti1GNDNkR3Nvb1R3dTdyZVdBNllDdVE5d0F2c3c5UFY2VFhwVGc0VzlrTFMtdHpmZ1N0N3JqcWhzd1pRZEl4WjlpUkdYbE8yY2JrYldtWk9VckVYSzQ0RUVGQVpoRXBWRHd0N2N2UmlBbHhRbFNJZGF6QlBuZTdkR1F0c3BsRVQ3MEV5eGpTVUtqQ09jUUp6U21FRWFOT0d0cy1MU2d2ejNueVRzVVRWV0RQbHBSR3llR2NjY1JrelNGVG9WalhjM3FpeVpianRWTE9oc3NvOTlmbzdOdzk2SUUwM08zNnAwdXdGZnJwWU1MQXpDeEczSU94c0p4a04?oc=5)
+
+2026-12-15
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQTDJ1MkZMT002YkNER0RCYV9EZmdUWXVXNDMzbFh6YzBPTXllN0h2dzlFdUtzRzBYX19mSnpkOC1FdzlpdGYtb1ZueldRRFdGandNeV9HNVNuSUFBYjhxamRzVHVWNVRweVltLW9kYjE0Ti1GNDNkR3Nvb1R3dTdyZVdBNllDdVE5d0F2c3c5UFY2VFhwVGc0VzlrTFMtdHpmZ1N0N3JqcWhzd1pRZEl4WjlpUkdYbE8yY2JrYldtWk9VckVYSzQ0RUVGQVpoRXBWRHd0N2N2UmlBbHhRbFNJZGF6QlBuZTdkR1F0c3BsRVQ3MEV5eGpTVUtqQ09jUUp6U21FRWFOT0d0cy1MU2d2ejNueVRzVVRWV0RQbHBSR3llR2NjY1JrelNGVG9WalhjM3FpeVpianRWTE9oc3NvOTlmbzdOdzk2SUUwM08zNnAwdXdGZnJwWU1MQXpDeEczSU94c0p4a04?oc=5)
 
 ---
 
@@ -187,6 +195,14 @@ last_modified_at: 2026-12-17
 2026-11-29
 
 來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYTFo0cGlxNkhldkxlNG9MelhEb0VFZmRyNE16Z3JvZnFPMVdCUHhWMEJZSTBGdkpnbkpFdXFfQVVqLTk5ZEhzTEQzaWtBQ0tzcWVGYnpMRG1kU3FjakJmNnByTTdVYnJvVXE5ZUl4c0ZSdGRWYVNEM1dKMnRlZw?oc=5)
+
+---
+
+### [社區藥物名冊下月30日推出 糖尿病專利藥四星期僅120元](https://news.google.com/rss/articles/CBMid0FVX3lxTE9EXzhpYzJ6S092QlBXT0NSeGw1LW5QdlNvdDVJMG9hWVlfN1dqbmtPVHVJdDJaV3dtYTNUQ0pfYnJlc25QdDcxQVQ1YVhHNEZ3Q05nS2tHNXhVYXpzaVFBR2I1U1JvYVNUYzktczE2aTJnNE5NQm1Z?oc=5)
+
+2026-11-26
+
+來源: [香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE9EXzhpYzJ6S092QlBXT0NSeGw1LW5QdlNvdDVJMG9hWVlfN1dqbmtPVHVJdDJaV3dtYTNUQ0pfYnJlc25QdDcxQVQ1YVhHNEZ3Q05nS2tHNXhVYXpzaVFBR2I1U1JvYVNUYzktczE2aTJnNE5NQm1Z?oc=5)
 
 ---
 
