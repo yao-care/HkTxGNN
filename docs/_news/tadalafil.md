@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Tadalafil 有什麼相關新聞？">
-<strong>Tadalafil</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Tadalafil</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/tadalafil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（11 則）
+
+### [勃起功能障礙與內膜異位症成心臟病警訊 美新指南示警生殖健康風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNTkg0QkVib0pBdHZCTlYyUGRIZWxSZmt5RDhoRkgxX0xNZmRBbXk1czlXR1YyM196eGxrR3FZYXVreTVzSTUyMlFPWjBSV1E5bUZHVUZ5a0pCT0dqTEM2ZERpTjdNT0ptWkV6NXcxN0pYQ3N1N05ZMzlQOW9IaG1seDRreUc4T29KS214VkpJMzg0YXBUZHBFcUZYaE15Y2Z3OHRmSVdxYk1VZHN4Y1M0N245N3dzS3p1REpJY1NyMDhMMjdycDRhOU9ZU2RtY0ZQNUZwdk1UbWpjS0JzcTV0MmhkclVNQ0ZreUlmQW1OUTRSOG9tVFkwZUNWNjhMWHpmdVZfd3hkVjl2Mi1KWXRnRWFReVVaNGZROWZzRVlia1VSQURRYU5VaXY3NWF0MGlSc2JMN0ZzV1c0Tnd6RlU3OURaeWg5U3NPeEFMNU5sV2NCUGl0TzRtWEM5YVhBSzFSVE12T0w2UFhuUkFoSDZ6UV8ya2gzQXIzM2tvTExYWldLQi1wMzNuT05iSU84SnNCTXpjaGRjUnR5c0JQNW9LVlhwQ20?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起功能障礙</span>
+
+<span class="news-basis">對應：「勃起功能障礙」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNTkg0QkVib0pBdHZCTlYyUGRIZWxSZmt5RDhoRkgxX0xNZmRBbXk1czlXR1YyM196eGxrR3FZYXVreTVzSTUyMlFPWjBSV1E5bUZHVUZ5a0pCT0dqTEM2ZERpTjdNT0ptWkV6NXcxN0pYQ3N1N05ZMzlQOW9IaG1seDRreUc4T29KS214VkpJMzg0YXBUZHBFcUZYaE15Y2Z3OHRmSVdxYk1VZHN4Y1M0N245N3dzS3p1REpJY1NyMDhMMjdycDRhOU9ZU2RtY0ZQNUZwdk1UbWpjS0JzcTV0MmhkclVNQ0ZreUlmQW1OUTRSOG9tVFkwZUNWNjhMWHpmdVZfd3hkVjl2Mi1KWXRnRWFReVVaNGZROWZzRVlia1VSQURRYU5VaXY3NWF0MGlSc2JMN0ZzV1c0Tnd6RlU3OURaeWg5U3NPeEFMNU5sV2NCUGl0TzRtWEM5YVhBSzFSVE12T0w2UFhuUkFoSDZ6UV8ya2gzQXIzM2tvTExYWldLQi1wMzNuT05iSU84SnNCTXpjaGRjUnR5c0JQNW9LVlhwQ20?oc=5)
+
+---
+
+### [勃起功能障礙與內膜異位症成心臟病警訊 美新指南示警生殖健康風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZ3BVczVJWENlbnlqX0VJTjdWVUhfVmR5TnlodUtTUTN1UWxnSmFhX1EtZnBXb0dvd2VWMFVGNURNMTJZNFB3cE5QQWFqa0NsMnltZGxWaGVfaWh4NllDR0VwRElid19DRWlUZ2ZEQllnak1lamR5UFFnQlRnVHdZU3NDVGpKNE5maHVuWHFzV3lFejZha0liVll4VTF0RUVMM05UUEVrYTdyVGYtcGRuTVhQLWVBdElXMThIVjB2cmZLalM5MGM5cWJ6RW1DX2lIeDAtd0xsVXlGVzdNa3JZa3ZUUGs1TDR3dHFzWXRIMTRhcnFJa1AwLUZJYXVSUmRRbFFEbUxyUGFzVTBjZmpESFQ5c1Q5dUgycXVuQjdqYWt5QUxoLVlRY0JfS2NqWU9pZVRMeDV4LW9uN1FMOGU5bFVvdnlCanprcGlGa0RpM1ZkZkU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起功能障礙</span>
+
+<span class="news-basis">對應：「勃起功能障礙」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZ3BVczVJWENlbnlqX0VJTjdWVUhfVmR5TnlodUtTUTN1UWxnSmFhX1EtZnBXb0dvd2VWMFVGNURNMTJZNFB3cE5QQWFqa0NsMnltZGxWaGVfaWh4NllDR0VwRElid19DRWlUZ2ZEQllnak1lamR5UFFnQlRnVHdZU3NDVGpKNE5maHVuWHFzV3lFejZha0liVll4VTF0RUVMM05UUEVrYTdyVGYtcGRuTVhQLWVBdElXMThIVjB2cmZLalM5MGM5cWJ6RW1DX2lIeDAtd0xsVXlGVzdNa3JZa3ZUUGs1TDR3dHFzWXRIMTRhcnFJa1AwLUZJYXVSUmRRbFFEbUxyUGFzVTBjZmpESFQ5c1Q5dUgycXVuQjdqYWt5QUxoLVlRY0JfS2NqWU9pZVRMeDV4LW9uN1FMOGU5bFVvdnlCanprcGlGa0RpM1ZkZkU?oc=5)
+
+---
 
 ### [勃起障礙恐是心臟病警訊 研究指心血管急症恐在2至5年內發生 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
 

@@ -42,6 +42,16 @@ last_modified_at: 2026-12-18
 
 ## 相關新聞（50 則）
 
+### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「尤因氏肉瘤 (Ewing sarcoma)」（L1）</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
+
 ### [膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
 
 2026-12-17 <span class="news-indication-tag">癌症</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「尤因氏肉瘤 (Ewing sarcoma)」（L1）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeGtLdEJ4WkVFbVJWU21wTDhmd21uclczX0FBUTlCWVktNVJSTWJTVGlIUGxvZXFicVdvaTBvcXhhUVRyX3pkUEJnbUFfbGdNVXB5aFlhRWhObTNDdTZJNzhnTnFOQWcyZG9ZdjBnaEN6bUJhVEtaN3VrNnFKd0xmX05Pc3pTd1ZnTHVmWS1KazlROHd2VHJfSW1NemU3aVgzZFQzczJlZGVMVlphc0Y3bm9jLVhHUmFLM1Z6WkdSYmFXN2dLMkM5dThTSTR2anpvRm91bzBxTTFaeUZnTEJCT1ZGMnE3OUpuZUxmYjV5RWdyZGx0QlM2dTViVkJCQUw1NlQ0QjVrZXp2aC1MT3RPWm9uNkNKUWszZXk3NVdxNkxjNzJnY1NOWG55ellKRmo4TmNNbU1SOWFUNlZhQnFrSFJ2dDZ2c2FnNWllOVZ3aC1rcVIwTVZqbVNQdFhtVFUtckZ0MERSRUo5R3NEZHc?oc=5)
-
----
-
-### [張文宏：未來二十年，很多人不是死於腫瘤，而是死於這種疾病](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnJDN2pIdmVHdzJ1ZXRoVnBqX04tWnItUTZFbWdCd2EwTVFQMDJwcFY2VFBvSVFiUWZxaDNYcGpOS2FzaTJHaVpuTi1SN3p1OUl1bzFKTTNEQ2JpOXF6cnh4azA1UnU5eWRibjB5MGlhMHdkay1oMWg3bzhLeUZqREFmTVlHV2FfS29lLXRYMA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「尤因氏肉瘤 (Ewing sarcoma)」（L1）</span>
-
-來源: [鉅亨號](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnJDN2pIdmVHdzJ1ZXRoVnBqX04tWnItUTZFbWdCd2EwTVFQMDJwcFY2VFBvSVFiUWZxaDNYcGpOS2FzaTJHaVpuTi1SN3p1OUl1bzFKTTNEQ2JpOXF6cnh4azA1UnU5eWRibjB5MGlhMHdkay1oMWg3bzhLeUZqREFmTVlHV2FfS29lLXRYMA?oc=5)
 
 ---
 

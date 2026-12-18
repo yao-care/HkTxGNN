@@ -3,9 +3,9 @@ layout: default
 title: "血管疾病 (vascular disease) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "血管疾病 (vascular disease) 的相關健康新聞報導。17 則新聞、6 個相關藥物。"
+description: "血管疾病 (vascular disease) 的相關健康新聞報導。19 則新聞、6 個相關藥物。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 血管疾病 (vascular disease) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="血管疾病 (vascular disease) 有什麼相關新聞？">
-<strong>血管疾病 (vascular disease)</strong> 目前有 <strong>17 則</strong>相關新聞報導，6 個相關藥物。
+<strong>血管疾病 (vascular disease)</strong> 目前有 <strong>19 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,23 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（19 則）
+
+### [年紀輕、身材瘦，床事卻不靈？可能是心血管疾病警訊，醫教3招改善性功能](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FaWoxeDFMVlNLWTNPTkN4bE12OGtYR3B0Q3J5dndXWFNzblo2b1N6eWJ0NVhycm5GYVF1MmRaTlVYZFF4d1RUSzVJYmFqRWdCckJDTXhWOHY?oc=5)
+
+2026-12-17
+
+來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FaWoxeDFMVlNLWTNPTkN4bE12OGtYR3B0Q3J5dndXWFNzblo2b1N6eWJ0NVhycm5GYVF1MmRaTlVYZFF4d1RUSzVJYmFqRWdCckJDTXhWOHY?oc=5)
+
+---
+
+### [天冷手指發白、發紫又麻木！留意雷諾氏現象走路腳痛也可能是血管疾病警訊- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUVBWEhFMGxTc3pyTWRIN2RDRk1qcWJsTEptaTY5LUoxZjlPNVl2NDhXWUNwRUc0Vy11d01NYnNPdG9ka1pBaUpiTXhoam9mSndZREFFeWN0NExqOVlCM2FfM2dhOWxTZU1BUjNCaXhVZzZMZ01kNHdxdDhHOENlV0tWOG9NYUc2?oc=5)
+
+2026-12-16
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUVBWEhFMGxTc3pyTWRIN2RDRk1qcWJsTEptaTY5LUoxZjlPNVl2NDhXWUNwRUc0Vy11d01NYnNPdG9ka1pBaUpiTXhoam9mSndZREFFeWN0NExqOVlCM2FfM2dhOWxTZU1BUjNCaXhVZzZMZ01kNHdxdDhHOENlV0tWOG9NYUc2?oc=5)
+
+---
 
 ### [慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵| TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVZpdDdUT1l4MzlXZU9QelIzY2x3Unkzd0JCQ1gxYmtheWJfZUtqRlhybnNST2pJOFdxd2EtX0VKQ2VtYnZVMkpkY2lZTEpONk91VTFwLTFUMFI2dTU4Mi13SDhQTzM5OXdBbUlaNFdlMU1QX05kTGJqWTNXUGlDekd6V0ZTemplUzVv?oc=5)
 

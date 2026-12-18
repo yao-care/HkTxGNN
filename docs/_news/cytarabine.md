@@ -43,6 +43,16 @@ last_modified_at: 2026-12-18
 
 ## 相關新聞（50 則）
 
+### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
+
 ### [膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
 
 2026-12-17 <span class="news-indication-tag">癌症</span>
@@ -263,16 +273,6 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [7旬婦全身痠痛半年 頸椎斷層驚見「肺癌骨轉移」](https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cXl1cDRuRFZ3bTIwYU9SaTFubERxV0x5TmhPbk9OaHZ1c1kxVWRXQ2JicW8xZjdQV05kVzJ0VXJiWjhlUWJoVXFiNHN6amZscEE3ZEw2dVJ3NlU?oc=5)
-
-2026-12-11 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cXl1cDRuRFZ3bTIwYU9SaTFubERxV0x5TmhPbk9OaHZ1c1kxVWRXQ2JicW8xZjdQV05kVzJ0VXJiWjhlUWJoVXFiNHN6amZscEE3ZEw2dVJ3NlU?oc=5)
-
----
-
 ### [淋巴癌婦兩度呼吸衰竭 「健保免疫新藥」助消滅腫瘤活性](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
 
 2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
@@ -280,6 +280,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
+
+---
+
+### [7旬婦全身痠痛半年 頸椎斷層驚見「肺癌骨轉移」](https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cXl1cDRuRFZ3bTIwYU9SaTFubERxV0x5TmhPbk9OaHZ1c1kxVWRXQ2JicW8xZjdQV05kVzJ0VXJiWjhlUWJoVXFiNHN6amZscEE3ZEw2dVJ3NlU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cXl1cDRuRFZ3bTIwYU9SaTFubERxV0x5TmhPbk9OaHZ1c1kxVWRXQ2JicW8xZjdQV05kVzJ0VXJiWjhlUWJoVXFiNHN6amZscEE3ZEw2dVJ3NlU?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
 
 來源: [鉅亨號](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnJDN2pIdmVHdzJ1ZXRoVnBqX04tWnItUTZFbWdCd2EwTVFQMDJwcFY2VFBvSVFiUWZxaDNYcGpOS2FzaTJHaVpuTi1SN3p1OUl1bzFKTTNEQ2JpOXF6cnh4azA1UnU5eWRibjB5MGlhMHdkay1oMWg3bzhLeUZqREFmTVlHV2FfS29lLXRYMA?oc=5)
-
----
-
-### [乳房腫瘤追蹤7年倍增卻怕開刀留疤？ 醫：真空輔助微創手術兼顧治療與美觀 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaWJ4OHBUSmo2Q2w2aUJIdXhPY3J2QmJJWDBiY2lsTG55MktGMHJwcFlyR0lKOE9RdkxfY1B4RXAtVERPTWJJMmZDaGotTlFUeHY5RkpZTVBCMjdHU2FtbFhqNmxNWmdfV3lTdHVoOE9jUEdiMlc5WXJKcjdhalhoVm80YWF2QTYzS0ZTMzBBQWNnXzgxT205WmY0alNac0dqa0RicW5qd2dBNWRtaGtOeTczQjFtRkZHa0tOR1VoX1VEeDEzT3k5LTYtclViZXdDektNZG9uUjFma2ZqWmlRdncwa2FkaXdmN1otUHEwNmZ3VkNqLWNPWEJtSzBSVzhzRmxkX25uYkNfNjNnN0xGM2NvZTAwcGJhX19KTHlrUXg0NlNiZmJyWVJEU3c4dlZoRnRIdXNTaldNUU5IeEZVRWVYMnc1dUpKb1RCYjdFYXF0OGNSc0tYc3UySDlRR3RtTTd4VkFXQmE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
-
-來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaWJ4OHBUSmo2Q2w2aUJIdXhPY3J2QmJJWDBiY2lsTG55MktGMHJwcFlyR0lKOE9RdkxfY1B4RXAtVERPTWJJMmZDaGotTlFUeHY5RkpZTVBCMjdHU2FtbFhqNmxNWmdfV3lTdHVoOE9jUEdiMlc5WXJKcjdhalhoVm80YWF2QTYzS0ZTMzBBQWNnXzgxT205WmY0alNac0dqa0RicW5qd2dBNWRtaGtOeTczQjFtRkZHa0tOR1VoX1VEeDEzT3k5LTYtclViZXdDektNZG9uUjFma2ZqWmlRdncwa2FkaXdmN1otUHEwNmZ3VkNqLWNPWEJtSzBSVzhzRmxkX25uYkNfNjNnN0xGM2NvZTAwcGJhX19KTHlrUXg0NlNiZmJyWVJEU3c4dlZoRnRIdXNTaldNUU5IeEZVRWVYMnc1dUpKb1RCYjdFYXF0OGNSc0tYc3UySDlRR3RtTTd4VkFXQmE?oc=5)
 
 ---
 

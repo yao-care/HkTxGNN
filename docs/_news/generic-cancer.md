@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "癌症 相關新聞"
+title: "腫瘤 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "癌症 的相關健康新聞報導。50 則新聞、27 個相關藥物。"
+description: "腫瘤 的相關健康新聞報導。50 則新聞、27 個相關藥物。"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-18
 ---
 
-# 癌症 相關新聞
+# 腫瘤 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="癌症 有什麼相關新聞？">
-<strong>癌症</strong> 目前有 <strong>50 則</strong>相關新聞報導，27 個相關藥物。
+<p class="key-answer" data-question="腫瘤 有什麼相關新聞？">
+<strong>腫瘤</strong> 目前有 <strong>50 則</strong>相關新聞報導，27 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「癌症」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腫瘤」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -56,6 +56,14 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 相關新聞（50 則）
+
+### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+2026-12-18
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
 
 ### [膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
 
@@ -446,14 +454,6 @@ last_modified_at: 2026-12-18
 2026-12-07
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTN4cHZQVm5HVFZqVGk2S2FxbW41bXdTaVdVNjFDdUxON2daSnFyWFRubC1JQnY5QmJSa0IyaWZoLUxqeHpHaUNsWTlxXzh6eHNjeXVXYzlCQTdKR01TNnU1WUVCVkNCdnlwTUpYZ2xSV1paMlFQZTZpTGpmVk9tUUtn?oc=5)
-
----
-
-### [全球兩成癌症藏共通弱點 跨國研究揪出腫瘤結構重組關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNZGpfb3FQSTU5VW9fYUhKLVlvU2x4VTNBSEJUbThRWnRHWm1NZmN4bHh2WlJrU2dWcl8wRWRiU3pNRzVqYV9lZ2F1cF80MXEtVUx0eWFYUjByUndvR00zTjF2SEdXNWtKWFVUME1uVFVGSFJMVFhsZG1xU2YtNml6bndDUFVaZjhYbzZOd1NjOHYwUDEtMWNPRWhveEpZU09qaTkybGZ1LWVUTlQyaUs4aHYtNnpOakpORkxwZDctYU1GanRST0NrNWdoWXBobWRkcVZZc3JxX0pPQnB0TmI1QUhEdHNSYzJLaUVadGVmdjgtaVVqWkNiMUgyVlFTdDZRcFJrRlBMZ3ZMcThEd2ZidzdjbVE5OE83YVFRbTFyOVlUZ2IwRGRQM1E0MjhOSy1CclRYeHQxay12SGhuN2x5dll0dG9PTmpiTWJXUmtQTUxKb2JLX2NvM3ZOUEVlRTZONHUxMU03cV9HbHhfVFQyT3lvdVA?oc=5)
-
-2026-12-07
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNZGpfb3FQSTU5VW9fYUhKLVlvU2x4VTNBSEJUbThRWnRHWm1NZmN4bHh2WlJrU2dWcl8wRWRiU3pNRzVqYV9lZ2F1cF80MXEtVUx0eWFYUjByUndvR00zTjF2SEdXNWtKWFVUME1uVFVGSFJMVFhsZG1xU2YtNml6bndDUFVaZjhYbzZOd1NjOHYwUDEtMWNPRWhveEpZU09qaTkybGZ1LWVUTlQyaUs4aHYtNnpOakpORkxwZDctYU1GanRST0NrNWdoWXBobWRkcVZZc3JxX0pPQnB0TmI1QUhEdHNSYzJLaUVadGVmdjgtaVVqWkNiMUgyVlFTdDZRcFJrRlBMZ3ZMcThEd2ZidzdjbVE5OE83YVFRbTFyOVlUZ2IwRGRQM1E0MjhOSy1CclRYeHQxay12SGhuN2x5dll0dG9PTmpiTWJXUmtQTUxKb2JLX2NvM3ZOUEVlRTZONHUxMU03cV9HbHhfVFQyT3lvdVA?oc=5)
 
 ---
 

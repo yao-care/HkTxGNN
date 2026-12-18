@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Doxycycline 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Doxycycline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Doxycycline 有什麼相關新聞？">
-<strong>Doxycycline</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Doxycycline</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（15 則）
 
 ### [網民實測超有效全方位逆齡精華！暗粒/暗瘡消失、玫瑰痤瘡都適用！ - U Beauty](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNMGQ2S0tGQldlNFpJS05MTm5uUHA0Rk9IaWw1SF96dndJajJYNTh6RWJfZktaVjhHWVVtQjdPcGJ1ZUdUYmU5Y2Q5QkhDc2ZKUEF1bUduaEFVOUhQejZlaXcwWF93aWRLZkFCZW5wcFlWazkwazlJSWZGcDh0b2pJaG1oVU1CUHREdG41WEdpVkd1WlpMWnpna2x4SGY3TWp2LXUzcEZUUGFvX3pGNVdvWXpab1FLZ19ZQUFDUnVLZHEtSUJieDdtYm5EWW9RSkNyM1NocWJrTjBsV1BMX052OGdic05oRUNoaEx6Q25wLUU3NmZscDR3QjhXVVJtSy13X1IwdFZucjhGQ1pzM2I1dEh4NE1SWWdtSG5YZVRTcERXZnFJUHhkWTdqVFl4aXhkdjRoLS0tQ1pQb0c2YjdWNGFvSzNoNlBQUnpkX3BNZHJFcDJYOENKd3JnbnM0WXoyM21zaVhfUmgybkZhVVpOT2VR?oc=5)
 
@@ -81,6 +81,26 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「暗瘡」→ 原適應症</span>
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMingNBVV95cUxPWDJacG5iR1FoZjlwaHBFc250RkZieUlvSUo4Nl9PdDl4WThkWm9hMzQ5NkUtWkN4eGFMSUZIWWxWb0t3OWZCNTlXMmJwUUFhM01Rdzl0emdzVnZLUFRSOU83MnB0amltd1RhTHJteWg5OFVZQXFNb1pNNmpULWdGb0x3X3ZwYnE1d0tMTjFoOE5PTXRKUnY1RlRjUlZJcFp0NDZBODdqMlZTWkxZTEtHVUxvbWVtd2VqeXB4VFAycFJZbUkxYVNpTU80SkJnRnRLdHpGdE1yX3I3dHFCcGRwYkthU2M4RVpqMTNNZFJ2ejF2MkVDeTVmdUZqR3J3RldJTUdwMjB1UHdGT0pCZW10azFEYXhKZkZGX1E5MHZneDBrcFhnRkxJX3Q0M0FNS01udV91UmN3enNPV0cwVEx5TEZTWGR4S3NUVERwRVNRcWVPekVkT2dTYzlFZnBxNjU5dGNCbHhvZno3dlN5dmZ0SXlSekc2cEU4YkhLeUFTQTFLZWJfUDJ4djBzUUgxZ3ZiREo1NDNCb1VSSXV3VVE?oc=5)
+
+---
+
+### [流感疫情緩降仍增16死…40多歲男肺炎住院 敗血性休克、呼吸衰竭亡](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTWFXOWYyc1d1NjRwNVo1RkRqamhVenpCNHJDdndjbkVWWmFrMG1MNXZOX3BISVVpUVcyaTFSWjkxYUREcWtLTndDM2ttZXdZ0gFWQVVfeXFMUHBZZFRqbXFoeEJxcS1BTWs1aEM0VDhPYWF6LUhjckt2Qkd0Ni1Rb2Vna3FBeXZQdFQzOWZBUlYyWXJZTEJod2tFaFJMaHowVnVvaE9XX2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">流感</span> <span class="news-indication-tag">呼吸衰竭</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTWFXOWYyc1d1NjRwNVo1RkRqamhVenpCNHJDdndjbkVWWmFrMG1MNXZOX3BISVVpUVcyaTFSWjkxYUREcWtLTndDM2ttZXdZ0gFWQVVfeXFMUHBZZFRqbXFoeEJxcS1BTWs1aEM0VDhPYWF6LUhjckt2Qkd0Ni1Rb2Vna3FBeXZQdFQzOWZBUlYyWXJZTEJod2tFaFJMaHowVnVvaE9XX2c?oc=5) · [udn](https://news.google.com/rss/articles/CBMickFVX3lxTE1GRnc4cXFHN05DVTBqaENuWEpmazB2VHVydF9GUFZUNHJXb2xkMmVlclRPbS0yNEJHdF8xY29VbHVvcFZSYVRsa1p5M0JMY2hhWWtvaEgzNWIxUXFoTWlkQzYyWjdNUXpQX1FXcGFLWmNudw?oc=5)
+
+---
+
+### [長期臥床長者染流感 朴子醫院：當心併發肺炎與失能](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zbDFaZEpoS2xCVk1kcHJsZmxPNGRveV9WUFZzbFc3OFlpWFBxWVFKRkJTS3V4ZGtJWVlKS3kxemcxV29zTHg2LW94WWluS2RXLXk2YnFrdkg2ZjQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [信吉衛視+](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zbDFaZEpoS2xCVk1kcHJsZmxPNGRveV9WUFZzbFc3OFlpWFBxWVFKRkJTS3V4ZGtJWVlKS3kxemcxV29zTHg2LW94WWluS2RXLXk2YnFrdkg2ZjQ?oc=5)
 
 ---
 

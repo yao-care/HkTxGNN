@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Entecavir 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/entecavir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Entecavir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Entecavir 有什麼相關新聞？">
-<strong>Entecavir</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Entecavir</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（21 則）
+
+### [健康解碼｜香港大學醫學院內科學系臨床副教授麥龍兒醫生—丙型肝炎](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQM3JlU1YxZzQwY2toWkQteGlVcTJHekxaNm9SRHhhbEpZYWR4aHY4MGlBMWI5TkZSR3g2WC1STFA0TWUyZG8xMy1LczJRWU5UcFBwLUlPYjUyLUo4a1gza2VpVnV2YTFqSU5DUmlBU21zTEtiUHNzZzFRc2JyX0lNVUNQYTFpRDA5dzk1N0tVMXBmR2theXdMaWxjcDdiUjl4Nkd3MEZYTGIxVEpVb292c0ppRGliTkJEeFllT3h4eHVtRUF6UmdNRmZSNWdRX0M5ZzdZbzhwcWIwZG05bU5ncUoxSlkxQ3pHUWVzSG1qMUpuZ3VoZkc4Q3o4bHQxWTMtaWZxcnNLRVpaQ3lGZTJPTFNteDZEcDZScnZhN1hScVR0bTRnSE40OXBnSXdiaGNvSGgxdElqRUdrSVpRZ2hoS0t1V0I0YjNBMkdTZ0tjMG1ZSE1ZUExvd0l5ekt3WW5jT2dzOG5rWjlHcmIzY2JQTll2YkE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">丙型肝炎</span>
+
+<span class="news-basis">對應：「丙型肝炎」→ 預測適應症「hepatitis C virus infection」（L4）</span>
+
+來源: [i-cable.com](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQM3JlU1YxZzQwY2toWkQteGlVcTJHekxaNm9SRHhhbEpZYWR4aHY4MGlBMWI5TkZSR3g2WC1STFA0TWUyZG8xMy1LczJRWU5UcFBwLUlPYjUyLUo4a1gza2VpVnV2YTFqSU5DUmlBU21zTEtiUHNzZzFRc2JyX0lNVUNQYTFpRDA5dzk1N0tVMXBmR2theXdMaWxjcDdiUjl4Nkd3MEZYTGIxVEpVb292c0ppRGliTkJEeFllT3h4eHVtRUF6UmdNRmZSNWdRX0M5ZzdZbzhwcWIwZG05bU5ncUoxSlkxQ3pHUWVzSG1qMUpuZ3VoZkc4Q3o4bHQxWTMtaWZxcnNLRVpaQ3lGZTJPTFNteDZEcDZScnZhN1hScVR0bTRnSE40OXBnSXdiaGNvSGgxdElqRUdrSVpRZ2hoS0t1V0I0YjNBMkdTZ0tjMG1ZSE1ZUExvd0l5ekt3WW5jT2dzOG5rWjlHcmIzY2JQTll2YkE?oc=5)
+
+---
 
 ### [大香港早晨第3343集 - 漢宣帝權鬥，徐如林疾如風！但感情用事遺禍後世！ / 公屋走廊吸煙口角變打鬥最後武士刀還擊到底喺邊食煙先唔影響人？ / 64歲女子感染大鼠戊型肝炎曾光顧柴灣四間食肆餐廳賴商場污糟惹老鼠/ 台男偷拍女大生，行動兩次均失敗！不自量力理](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBOU1fUnprOWsweEthdm54NWhBSllwZnRyUFdSZmxIOWMzZ3FFSGtTY2ZXMnpheDR6WXltM1B2dW5IRHRQUjhWSHUwZWRGNkhuSEE?oc=5)
 

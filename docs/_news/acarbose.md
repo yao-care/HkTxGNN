@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Acarbose 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/acarbose/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Acarbose 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Acarbose 有什麼相關新聞？">
-<strong>Acarbose</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Acarbose</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（22 則）
 
 ### [每十人就有一人罹患糖尿病 健保放寬GLP-1藥物給付 帶來新希望](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Q3pCcDRjME9IS2lpZDMzTE9FRTN4Rzl4ZFdxV0VZdlZ0TVg5amhaaWx2MHVGdndrWEVSdTBUdHFVTGJzY1Z6S21EUlNtdk4taGxFT3BGMnRIbmRZRHlCeFp1NFNEa2YyNGc?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「糖尿病」→ 原適應症</span>
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Q3pCcDRjME9IS2lpZDMzTE9FRTN4Rzl4ZFdxV0VZdlZ0TVg5amhaaWx2MHVGdndrWEVSdTBUdHFVTGJzY1Z6S21EUlNtdk4taGxFT3BGMnRIbmRZRHlCeFp1NFNEa2YyNGc?oc=5)
+
+---
+
+### [近四分之一年輕糖友控糖不佳！健保明年放寬部分糖尿病藥物給付 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlZyZHRPRzVfV1A2WDJGYzRYWVVSWGV4WDJQekV3Z1dEQ3M4aEhmaTBHRGpETU0xUjdKTG85LUFuMzFaaWdrb1N0MWxMV0RlRmtkdzNGM1FYTlJkZ201QVJ1b09LcHhGOW9XMUlRX3ZGY3UzX2o2Ym5mcGRZVXRCRjN5N0lYTFFuOURtVVR2T3FrRVk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlZyZHRPRzVfV1A2WDJGYzRYWVVSWGV4WDJQekV3Z1dEQ3M4aEhmaTBHRGpETU0xUjdKTG85LUFuMzFaaWdrb1N0MWxMV0RlRmtkdzNGM1FYTlJkZ201QVJ1b09LcHhGOW9XMUlRX3ZGY3UzX2o2Ym5mcGRZVXRCRjN5N0lYTFFuOURtVVR2T3FrRVk?oc=5)
 
 ---
 

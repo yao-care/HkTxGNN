@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、11 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 感冒 (common cold) 相關新聞
@@ -46,6 +46,14 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+2026-12-18
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
 
 ### [醫sick醫識｜換季鼻塞噴嚏 反覆發作恐非感冒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
 
@@ -437,14 +445,6 @@ last_modified_at: 2026-12-17
 2026-12-02
 
 來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
-
----
-
-### [久咳多痰易喘別當感冒或老化 苗栗醫院提醒恐是肺阻塞警訊](https://news.google.com/rss/articles/CBMiOkFVX3lxTFBpdzlNd1VQZ3dVVE5BTTFUQlVESlo5MDBoc3dFYmcxMUpUcDJST19LWnBQWWN5Skt0X1E?oc=5)
-
-2026-12-02
-
-來源: [ENN台灣電報](https://news.google.com/rss/articles/CBMiOkFVX3lxTFBpdzlNd1VQZ3dVVE5BTTFUQlVESlo5MDBoc3dFYmcxMUpUcDJST19LWnBQWWN5Skt0X1E?oc=5)
 
 ---
 

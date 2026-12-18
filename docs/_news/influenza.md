@@ -3,9 +3,9 @@ layout: default
 title: "流感 (influenza) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "流感 (influenza) 的相關健康新聞報導。12 則新聞、1 個相關藥物。"
+description: "流感 (influenza) 的相關健康新聞報導。15 則新聞、1 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 流感 (influenza) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="流感 (influenza) 有什麼相關新聞？">
-<strong>流感 (influenza)</strong> 目前有 <strong>12 則</strong>相關新聞報導，1 個相關藥物。
+<strong>流感 (influenza)</strong> 目前有 <strong>15 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（15 則）
+
+### [流感上周增16死　40多歲男發病後好好壞壞「住院1個月亡」](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yRXdjTkpfWEl3T1M3ZDl1SEJ3cFRuS0VYYlhSZnhaMlR3WUdGdGVVMmZJS0VOZFlqN1BHRzhVQnZLcGMySG5wNlhueWJRUm5s0gFPQVVfeXFMUDBONEl6ZVpXbU16bWtoMkZFNENfc2dJWWd3eVoyT3pFNFJKdmdQY0FCWmdYTVczNEtXSEkzU3pfSTN3T0xBc2hjODE2blFHZw?oc=5)
+
+2026-12-15
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yRXdjTkpfWEl3T1M3ZDl1SEJ3cFRuS0VYYlhSZnhaMlR3WUdGdGVVMmZJS0VOZFlqN1BHRzhVQnZLcGMySG5wNlhueWJRUm5s0gFPQVVfeXFMUDBONEl6ZVpXbU16bWtoMkZFNENfc2dJWWd3eVoyT3pFNFJKdmdQY0FCWmdYTVczNEtXSEkzU3pfSTN3T0xBc2hjODE2blFHZw?oc=5)
+
+---
+
+### [流感疫情緩降仍增16死…40多歲男肺炎住院 敗血性休克、呼吸衰竭亡](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTWFXOWYyc1d1NjRwNVo1RkRqamhVenpCNHJDdndjbkVWWmFrMG1MNXZOX3BISVVpUVcyaTFSWjkxYUREcWtLTndDM2ttZXdZ0gFWQVVfeXFMUHBZZFRqbXFoeEJxcS1BTWs1aEM0VDhPYWF6LUhjckt2Qkd0Ni1Rb2Vna3FBeXZQdFQzOWZBUlYyWXJZTEJod2tFaFJMaHowVnVvaE9XX2c?oc=5)
+
+2026-12-15
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTWFXOWYyc1d1NjRwNVo1RkRqamhVenpCNHJDdndjbkVWWmFrMG1MNXZOX3BISVVpUVcyaTFSWjkxYUREcWtLTndDM2ttZXdZ0gFWQVVfeXFMUHBZZFRqbXFoeEJxcS1BTWs1aEM0VDhPYWF6LUhjckt2Qkd0Ni1Rb2Vna3FBeXZQdFQzOWZBUlYyWXJZTEJod2tFaFJMaHowVnVvaE9XX2c?oc=5) · [udn](https://news.google.com/rss/articles/CBMickFVX3lxTE1GRnc4cXFHN05DVTBqaENuWEpmazB2VHVydF9GUFZUNHJXb2xkMmVlclRPbS0yNEJHdF8xY29VbHVvcFZSYVRsa1p5M0JMY2hhWWtvaEgzNWIxUXFoTWlkQzYyWjdNUXpQX1FXcGFLWmNudw?oc=5)
+
+---
+
+### [長期臥床長者染流感 朴子醫院：當心併發肺炎與失能](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zbDFaZEpoS2xCVk1kcHJsZmxPNGRveV9WUFZzbFc3OFlpWFBxWVFKRkJTS3V4ZGtJWVlKS3kxemcxV29zTHg2LW94WWluS2RXLXk2YnFrdkg2ZjQ?oc=5)
+
+2026-12-14
+
+來源: [信吉衛視+](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zbDFaZEpoS2xCVk1kcHJsZmxPNGRveV9WUFZzbFc3OFlpWFBxWVFKRkJTS3V4ZGtJWVlKS3kxemcxV29zTHg2LW94WWluS2RXLXk2YnFrdkg2ZjQ?oc=5)
+
+---
 
 ### [普通感冒和流感分不清？ 醫生揭示主要差異](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWX2gxb1BVSm5hcl9aQ0dhSV96ejRxS3Z3ZW5nbkNOY1BYZ05DbmI4Y1hmRng1NXlHbHBUaXdoVkllR29iNENLSE80TXc5aVRzMng1aHk5SzJGUTlIeDR3YXZn0gFnQVVfeXFMT0lXdlUzVDVPUlBZbk1YY09tLUUxYnhiLUQzYXoyMVNkN3hDaHlxWDFlZWhxT0YwZ0lsdHVnMVA1blFvVHFDVUJ2eGFmcmRIa19CNWprOVNubG9QRmZkb2N0OVdqMkZzNA?oc=5)
 

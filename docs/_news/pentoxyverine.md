@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pentoxyverine 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/pentoxyverine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Pentoxyverine 相關新聞
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
 
 ### [醫sick醫識｜換季鼻塞噴嚏 反覆發作恐非感冒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「普通感冒」→ 原適應症</span>
 
 來源: [東方新地](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNYk9xemFTclM3UUN5cTNCUEVBank3R0VId3h0NG9hSUVQRUFuUEZJM2NwNW15SE9hZ0FHUTBTOGZxNW0tRHVrWlJTX2Qtal9POWhDcEtTYURON2JxS0JFWDZMSVFuekVmbjNwRFFsYUdyVUlmcC1JOXZKcndzaVJCRmNNS3hNWi05MFZUb1dqQ0VCVUZadVBjS1NpU0lrbmx1TC1mR0ZjdGhlMnBkX0RXODVHdzA0WGdzeVpuekhCcmt5ZXFNUjFXS0pDZnMySFQycWN6SjlTNXdpUzdtLWVld1pkbHhwYWdyMHB2ZlU5Rm5xUzFSNlk1ejZVWlppdmlJMDFWdzlDcHRGT3EzRmJMWjU4TTM0Z2x2M1JoSldsOF9wX2VfQWZ6UDBaelBvdFlpNExzMl8yM2lBdnpVOGJfQ0lERjJxM1EwYnF0OGpnRmU?oc=5)
-
----
-
-### [討論牆 | 怕老人、小孩被傳染！人妻感冒竟被婆家要求搬回家 網酸：生病就變外人 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rNFlDVWFwcDl4TkNFdTRBYWpKdWpYbXczLXdsdXQ3TUFCdFlwdHpyQTcyajRrTHVBX2dteGUyNkprRWppdlo0c1V3Y3hMdGVNV3pYY2hWbnBzaFl0aUg1cmVQREE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rNFlDVWFwcDl4TkNFdTRBYWpKdWpYbXczLXdsdXQ3TUFCdFlwdHpyQTcyajRrTHVBX2dteGUyNkprRWppdlo0c1V3Y3hMdGVNV3pYY2hWbnBzaFl0aUg1cmVQREE?oc=5)
 
 ---
 

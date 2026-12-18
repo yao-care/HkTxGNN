@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Zanamivir 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Zanamivir 相關新聞
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
 
 ### [醫sick醫識｜換季鼻塞噴嚏 反覆發作恐非感冒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
 
@@ -96,6 +106,26 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [流感上周增16死　40多歲男發病後好好壞壞「住院1個月亡」](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yRXdjTkpfWEl3T1M3ZDl1SEJ3cFRuS0VYYlhSZnhaMlR3WUdGdGVVMmZJS0VOZFlqN1BHRzhVQnZLcGMySG5wNlhueWJRUm5s0gFPQVVfeXFMUDBONEl6ZVpXbU16bWtoMkZFNENfc2dJWWd3eVoyT3pFNFJKdmdQY0FCWmdYTVczNEtXSEkzU3pfSTN3T0xBc2hjODE2blFHZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「流感」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yRXdjTkpfWEl3T1M3ZDl1SEJ3cFRuS0VYYlhSZnhaMlR3WUdGdGVVMmZJS0VOZFlqN1BHRzhVQnZLcGMySG5wNlhueWJRUm5s0gFPQVVfeXFMUDBONEl6ZVpXbU16bWtoMkZFNENfc2dJWWd3eVoyT3pFNFJKdmdQY0FCWmdYTVczNEtXSEkzU3pfSTN3T0xBc2hjODE2blFHZw?oc=5)
+
+---
+
+### [流感疫情緩降仍增16死…40多歲男肺炎住院 敗血性休克、呼吸衰竭亡](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTWFXOWYyc1d1NjRwNVo1RkRqamhVenpCNHJDdndjbkVWWmFrMG1MNXZOX3BISVVpUVcyaTFSWjkxYUREcWtLTndDM2ttZXdZ0gFWQVVfeXFMUHBZZFRqbXFoeEJxcS1BTWs1aEM0VDhPYWF6LUhjckt2Qkd0Ni1Rb2Vna3FBeXZQdFQzOWZBUlYyWXJZTEJod2tFaFJMaHowVnVvaE9XX2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">流感</span> <span class="news-indication-tag">呼吸衰竭</span>
+
+<span class="news-basis">對應：「流感」→ 原適應症</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTWFXOWYyc1d1NjRwNVo1RkRqamhVenpCNHJDdndjbkVWWmFrMG1MNXZOX3BISVVpUVcyaTFSWjkxYUREcWtLTndDM2ttZXdZ0gFWQVVfeXFMUHBZZFRqbXFoeEJxcS1BTWs1aEM0VDhPYWF6LUhjckt2Qkd0Ni1Rb2Vna3FBeXZQdFQzOWZBUlYyWXJZTEJod2tFaFJMaHowVnVvaE9XX2c?oc=5) · [udn](https://news.google.com/rss/articles/CBMickFVX3lxTE1GRnc4cXFHN05DVTBqaENuWEpmazB2VHVydF9GUFZUNHJXb2xkMmVlclRPbS0yNEJHdF8xY29VbHVvcFZSYVRsa1p5M0JMY2hhWWtvaEgzNWIxUXFoTWlkQzYyWjdNUXpQX1FXcGFLWmNudw?oc=5)
+
+---
+
 ### [別把 RSV 當感冒！嘉義醫院加強衛教 守護社區長輩呼吸道健康](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LbGw3SlRoVzhLeC1MSV80d3NIU01hZWswVmMzeFVBc21pUl9GWERkdWs2U1UzRDFNQW5Mcnp6WkFmN0JaQllLSV9SblVrSUVVNi1VaDk1bkJMMUdzeGE1bjlB?oc=5)
 
 2026-12-14 <span class="news-indication-tag">感冒</span>
@@ -133,6 +163,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xaWstRGQ5Y2FKYUk5SVBsWkJ6NFV2U0w3S0F4S0JSSXlPM2xhdlU1ZV9tc1lqWnoyMXlYQWtQQ0xFNkphNERiNldzYi14TnBBSkVr?oc=5)
+
+---
+
+### [長期臥床長者染流感 朴子醫院：當心併發肺炎與失能](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zbDFaZEpoS2xCVk1kcHJsZmxPNGRveV9WUFZzbFc3OFlpWFBxWVFKRkJTS3V4ZGtJWVlKS3kxemcxV29zTHg2LW94WWluS2RXLXk2YnFrdkg2ZjQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「流感」→ 原適應症</span>
+
+來源: [信吉衛視+](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zbDFaZEpoS2xCVk1kcHJsZmxPNGRveV9WUFZzbFc3OFlpWFBxWVFKRkJTS3V4ZGtJWVlKS3kxemcxV29zTHg2LW94WWluS2RXLXk2YnFrdkg2ZjQ?oc=5)
 
 ---
 
@@ -494,46 +534,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [A Day Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxQRk52T2I5UXBiSzQ2WWRfQVJ2RldQTWhsSmE3WFJCZ1lUMXpYY3RHNms0OUIxa01mQTJ0cEJoRm4tUUtPN1ZVYjRhelhGY1lBYjF0bVVoOTBaUWlQbHdITExQS3JnQ0FVTTcxOHNJQjdDTHFzd1V6eFpDa25QN21NdVY5VHlCR3pYSGZZVWdKVDBUb2V1XzdpX3dHWXJGQQ?oc=5)
-
----
-
-### [快速測試套裝推介︱精選6款高CP值流感快速抗原測試！最平$20入手便利妥/INDICAID 10分鐘極速出結果 - UHK 港生活](https://news.google.com/rss/articles/CBMi1gRBVV95cUxPdXlXd19aR294RjhxWWpDRFVkOW80ZFEzaFlDZkR1ZkJpZ1hxbk1sYzI2NUJFR2pEaG83TzRwSnNYY3d1c3lXM1pvQVlpLUxWdWZHZTJIWnNzX3JybWROOHJmcEpoalNiMGM1ckQtY01PR3ZDU2ZjYXFSNXhtY1lNS09obXZORlAxaWhKRW9wMVFSelBHbDZiVVdIN29uZEV5elRVdmpLZVVQeTBFbEk3dVlWbGtlODRzbHU4QnNlUXhGTWZ4VlpZQkd0QU1DcHlHU2NHc3F1cDdIOURsTk5QOF9RTTRRWS1lSFF0ZGQxaGl4QkJWR3J0eUpXc3VVU1NLemcxd2xVSVJ2ZjJHSi1IMEd3VDdycFZoNHhmNmp6ZGYwZjY5VHN1MWpWZWhVOHNtcFpEM0VlbUtFOE9sTzFTNzlnNDYwS3lsX0daVmU4aW8xRzJob05qSXJWNVlobUhNUTVLcGNiOERnY1VhUzNtSk1ndW1LUkY5SzZWTTdjaWxoQWNUZm8zcWRwVVpGWHZuMzdZc0VoSXkyQWpwem9SQnFTeGkyYXloQldmSzdOTWljUWZGQUJ3TWU3LWdIcTVnT0d1UWVxQ2MyNW1Ta2MtUDh2R1FDWHQ5UVhpTkg4OTRSYTBNZU1fWGRfdUU1X0x4LU0xM1NhcWNBenA0eFJIQXlvSXNoNHEtTG91ekExR0NqRi04RWo5SjEyenY1MEFZbHNIeGgwbmlHVFQxZGM4MDF2T1Z0Z2h5ZVlZREN4VHpmaVUyeFFzZWozaEZoVE9Rdmh2YVdB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「流感」→ 原適應症</span>
-
-來源: [UHK 港生活](https://news.google.com/rss/articles/CBMi1gRBVV95cUxPdXlXd19aR294RjhxWWpDRFVkOW80ZFEzaFlDZkR1ZkJpZ1hxbk1sYzI2NUJFR2pEaG83TzRwSnNYY3d1c3lXM1pvQVlpLUxWdWZHZTJIWnNzX3JybWROOHJmcEpoalNiMGM1ckQtY01PR3ZDU2ZjYXFSNXhtY1lNS09obXZORlAxaWhKRW9wMVFSelBHbDZiVVdIN29uZEV5elRVdmpLZVVQeTBFbEk3dVlWbGtlODRzbHU4QnNlUXhGTWZ4VlpZQkd0QU1DcHlHU2NHc3F1cDdIOURsTk5QOF9RTTRRWS1lSFF0ZGQxaGl4QkJWR3J0eUpXc3VVU1NLemcxd2xVSVJ2ZjJHSi1IMEd3VDdycFZoNHhmNmp6ZGYwZjY5VHN1MWpWZWhVOHNtcFpEM0VlbUtFOE9sTzFTNzlnNDYwS3lsX0daVmU4aW8xRzJob05qSXJWNVlobUhNUTVLcGNiOERnY1VhUzNtSk1ndW1LUkY5SzZWTTdjaWxoQWNUZm8zcWRwVVpGWHZuMzdZc0VoSXkyQWpwem9SQnFTeGkyYXloQldmSzdOTWljUWZGQUJ3TWU3LWdIcTVnT0d1UWVxQ2MyNW1Ta2MtUDh2R1FDWHQ5UVhpTkg4OTRSYTBNZU1fWGRfdUU1X0x4LU0xM1NhcWNBenA0eFJIQXlvSXNoNHEtTG91ekExR0NqRi04RWo5SjEyenY1MEFZbHNIeGgwbmlHVFQxZGM4MDF2T1Z0Z2h5ZVlZREN4VHpmaVUyeFFzZWozaEZoVE9Rdmh2YVdB?oc=5)
-
----
-
-### [大雪禁忌與習俗｜即睇袪寒暖胃食材防感冒 附大雪暖胃食療推介](https://news.google.com/rss/articles/CBMipANBVV95cUxQMWRJNHRub2VreG5EaFVNbjQwT2JySHZuLUxrNGt4NklzclpGRVBreVNLeE5lWGIwMWJRMm1LT3dnSGpCejdDNzBvY2kxMlZEaVhXMDBaMmVVYkpYLVJhdktCbEtvUHQwSXZrVlUyQkZqUkVtS3lkTUstQlFlN1VyTWRkeFlaMnNweXpXQmlnS1lnaFhRM2t4cXY2QkdVRHlJREthVU5vdEUzSFlBRXhGLWFSdU55cFpGS25oQlQwaGE1a2lUaDdVcUhaMGFwVDdQVnBFYUNUVkd4NjBPaTVkaUFSN0trV2JsejVJNlZVM2xPN25qWHpEV1JIWGFheDRyUmdqeFV1ajFFRFB6T09abGhxUEQ3dVFyZ1VJVmIwZE92QnVSbUFIcnk1U21ZeExlU0pnVkRiSnpocVJVVUVGTElxRk84RGxGMTlEMDNXR0dxOXlfRFVNQUI4YTBoRTJjc25CQVczQVRRV2YzeTJscUVEbDA1b0paRV8yMzVXQXhRa1UxNFRPQVJKcXpRUUVKTGFSQU0xR2wyN2lkTkF5Ty1WLWw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMipANBVV95cUxQMWRJNHRub2VreG5EaFVNbjQwT2JySHZuLUxrNGt4NklzclpGRVBreVNLeE5lWGIwMWJRMm1LT3dnSGpCejdDNzBvY2kxMlZEaVhXMDBaMmVVYkpYLVJhdktCbEtvUHQwSXZrVlUyQkZqUkVtS3lkTUstQlFlN1VyTWRkeFlaMnNweXpXQmlnS1lnaFhRM2t4cXY2QkdVRHlJREthVU5vdEUzSFlBRXhGLWFSdU55cFpGS25oQlQwaGE1a2lUaDdVcUhaMGFwVDdQVnBFYUNUVkd4NjBPaTVkaUFSN0trV2JsejVJNlZVM2xPN25qWHpEV1JIWGFheDRyUmdqeFV1ajFFRFB6T09abGhxUEQ3dVFyZ1VJVmIwZE92QnVSbUFIcnk1U21ZeExlU0pnVkRiSnpocVJVVUVGTElxRk84RGxGMTlEMDNXR0dxOXlfRFVNQUI4YTBoRTJjc25CQVczQVRRV2YzeTJscUVEbDA1b0paRV8yMzVXQXhRa1UxNFRPQVJKcXpRUUVKTGFSQU0xR2wyN2lkTkF5Ty1WLWw?oc=5)
-
----
-
-### [討論牆 | 感冒就醫揪出頸部腫塊！南部女感染弓形蟲 感染源不明 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNSl81ZkZIb1BVVk5KbjVkc1RVX050R0xoUFdmTnUyM1ByWm5qZS1oclZvX2RBaTctLW1Ralp4ZTF4ZFJvSzZSV1dfUnF3T2Q2MkYxUWJOLTBvYXdJR1F2OUpBMVU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNSl81ZkZIb1BVVk5KbjVkc1RVX050R0xoUFdmTnUyM1ByWm5qZS1oclZvX2RBaTctLW1Ralp4ZTF4ZFJvSzZSV1dfUnF3T2Q2MkYxUWJOLTBvYXdJR1F2OUpBMVU?oc=5)
-
----
-
-### [子曰論健康EP 35｜端午連假想出國玩！碰上感冒、流感怎麼辦？旅平險有賠嗎？](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFsUmR6SWhsZFZTdVRwcDJaQ0Uzd3QyMkdQajFUT3lQUkxFM2V5QUx5MUtqVWR6d1BDRlFiUHRNYWhmYi1xNHFBVFpYQml6elB3SWJuOXBNSEVVMGhuRENZT1VnVjkxTTlCU3RYU1VjVktEb0h3VTU0ZVVWb3k1VzdyU2RUUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">流感</span> <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「流感」→ 原適應症；「感冒」→ 原適應症</span>
-
-來源: [自由時報](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFsUmR6SWhsZFZTdVRwcDJaQ0Uzd3QyMkdQajFUT3lQUkxFM2V5QUx5MUtqVWR6d1BDRlFiUHRNYWhmYi1xNHFBVFpYQml6elB3SWJuOXBNSEVVMGhuRENZT1VnVjkxTTlCU3RYU1VjVktEb0h3VTU0ZVVWb3k1VzdyU2RUUQ?oc=5)
 
 ---
 
