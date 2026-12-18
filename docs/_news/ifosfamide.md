@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ifosfamide 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ifosfamide 相關新聞
@@ -104,6 +104,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [乳癌治療︱乳癌術後仍可能復發 輔助治療有助降低復發風險](https://news.google.com/rss/articles/CBMilgNBVV95cUxObTg1NEU5WkdVMEk5VVNwdlozQkpudzQ5Q0lqYXZ3ZXFXaXE5YnFiVWZoai1nUUdGTEtsQzVZQmFQWVZLZ2FhNllTVzZYNFUtZ2t6bTBjMnltWmlHSFJxY1AtcnFhalhiQUxkZE1WM1p0WGZzdmVNZ1NSamdQeDg1aENkamxncUFXRE1UQjZkSXdGRm5oTjRpWDlZYkxFeUpqZk9GSU0wVUxJYXk2NDBFV016OXFaQ2JPb24zNzV3MlpoMXoxSzFJMGp2UmdfaTN0WjVLSUhMRmxUdTktNzZsc3FuSzAycC14RTNzanJVU1V6V0xIdUtOeGZLVTdUV1JuZFBlVXNtSHh1dHlDZHgwWHhnYlljTktuTmpkRFQ0aVh3bV84d2UxeEMzUV9xSEVobGRXdzJjU0NNTHltTzVsYjlqOHJhV0g1Z1lrTnFLZWpTM3BMVjdud2FrMzd0TjY2NVRDUWI4c2ZPdUdLRjRqUVlMREQ5WTliQnVvTEhMbmd0TnNSZ1UydWxZM0pKUDVmZTRuOUpB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMilgNBVV95cUxObTg1NEU5WkdVMEk5VVNwdlozQkpudzQ5Q0lqYXZ3ZXFXaXE5YnFiVWZoai1nUUdGTEtsQzVZQmFQWVZLZ2FhNllTVzZYNFUtZ2t6bTBjMnltWmlHSFJxY1AtcnFhalhiQUxkZE1WM1p0WGZzdmVNZ1NSamdQeDg1aENkamxncUFXRE1UQjZkSXdGRm5oTjRpWDlZYkxFeUpqZk9GSU0wVUxJYXk2NDBFV016OXFaQ2JPb24zNzV3MlpoMXoxSzFJMGp2UmdfaTN0WjVLSUhMRmxUdTktNzZsc3FuSzAycC14RTNzanJVU1V6V0xIdUtOeGZLVTdUV1JuZFBlVXNtSHh1dHlDZHgwWHhnYlljTktuTmpkRFQ0aVh3bV84d2UxeEMzUV9xSEVobGRXdzJjU0NNTHltTzVsYjlqOHJhV0g1Z1lrTnFLZWpTM3BMVjdud2FrMzd0TjY2NVRDUWI4c2ZPdUdLRjRqUVlMREQ5WTliQnVvTEhMbmd0TnNSZ1UydWxZM0pKUDVmZTRuOUpB?oc=5)
+
+---
+
 ### [【即時新聞】Incyte(INCY)血癌新療法試驗數據亮眼，獲華爾街肯定帶動股價上揚-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUW9RZ1B6UEx5UEtrMnJha2VCWF9ZSm1jRWwzOTVqZnJma3p1RjhfRk5FWnBYd3dEclNxcjJnRjRNS1F0RUJGTVZpcGRGM04wZy1rcHdicmdhci1uSXNVMnhwSnNJdFU2NWFfbVFZazlyamVja2xuYjFsY3pycFFmdWQyVQ?oc=5)
 
 2026-12-14 <span class="news-indication-tag">血癌</span>
@@ -171,6 +181,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxObko0d3Jkb0lvTE1KTU5VdngyeWltUmFoNHdpR25YYXRHS2RPcDQ4NGlaV0Z4b3JrNjJqTjd1VjQzbjhXYnJHeWxfOVl0dmJZdVllY0lFUlhyTFlQaVVycmdTakpobG1GQjljUS04WmdBUkxZcUhhNW1EcXVsNzIwaEhzMHByS2R1SGcxNmV6UGVGcjUtenZaV2JFMFNxTEdmTy1TQ1pLNnA5NlVoOUJycGMzWm5yS1ZtcUxoQ3FnRHEtWWp1WGIwTk84elhQb3E3Q2hmX1M2UVJpa1UwWGtmWW5fdEFLZ0Z6bENyeF85ekVYdzBVZFJsclVCQ3hpc0dWcC1JWXIyRWQ0YTBKSUhiU19oQ18tbXhOY29OUC1DRlFSTC1fRW11TnRUTzBzTkhoR2FfcFZvLXpjcDZUN2tRd1YtMDNJX0lCazdmYlgyRlNLM1ExTVg1alIwbjRTVmlDTnc?oc=5)
+
+---
+
+### [懷孕29週確診乳癌 美年輕媽媽催生抗癌度過母子難關 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQVjZYbk5qME05YnQ0UzlZdlFtaDF4cjdUY3VrZFVTLTB1VFoxdi1CODBrbmVTT1U0WXAzMWZwYTRLSFpERmJfdUsyeS02ZTlVYkRway1xaG9kNi1aYWd0ZFpCX1NpTHltSnE0RFF2LXU5SHg1UHpULUxIWUdiRmNMUHVpMnVMb2Z4cVpRc3VUYVk3Sl92c0s2c1FmbWtQUUpzay1BWDB1OFJYUEZGTFIxcFVvUHhvYWQ5eVY3Z244MjB6cE5tZEZTNGNRQWZ6dnNYQ2pja01qc2Y3TjhXNXU3YWpvWWxUUVJaUW52LVpnT09VV2xaWFhsOG1obnUtam0wR3lpU19wbFJlbU5tT3NDYlRuWEpOZkhYUGQxWTFoQzBqOFU4ZnFVZFM0R3U1QVV3Qjd1dWpiNUpVYjNVdGJmbEtTNzRnZWN2WUpPZ3BnRkVNRFU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQVjZYbk5qME05YnQ0UzlZdlFtaDF4cjdUY3VrZFVTLTB1VFoxdi1CODBrbmVTT1U0WXAzMWZwYTRLSFpERmJfdUsyeS02ZTlVYkRway1xaG9kNi1aYWd0ZFpCX1NpTHltSnE0RFF2LXU5SHg1UHpULUxIWUdiRmNMUHVpMnVMb2Z4cVpRc3VUYVk3Sl92c0s2c1FmbWtQUUpzay1BWDB1OFJYUEZGTFIxcFVvUHhvYWQ5eVY3Z244MjB6cE5tZEZTNGNRQWZ6dnNYQ2pja01qc2Y3TjhXNXU3YWpvWWxUUVJaUW52LVpnT09VV2xaWFhsOG1obnUtam0wR3lpU19wbFJlbU5tT3NDYlRuWEpOZkhYUGQxWTFoQzBqOFU4ZnFVZFM0R3U1QVV3Qjd1dWpiNUpVYjNVdGJmbEtTNzRnZWN2WUpPZ3BnRkVNRFU?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOa3ZKV2d6ZUtVU0xzUF83b0NQcXZ1MWNudGNmTlNCb2pWWm1hSFhlVGRoLWlDN014YmRHcl9uVUJBdnFkX0RHaTMxWi03Z1RfVl8yd0J4V0FEQXNmMjRBNmJyUUVlcEtmODVBaWV6a3BoaGU5eU1ZTlJ3QkFsSnpHM3lNMXhNYkpJRzUydUR1WHhpNkRTejJFUTJhZzMwNUE4OGFuZVIwaHVTekhDQ1hsdUo1Qnlta2ZqdTIxUkRqMmREWUJKbW1peTRpNDUySVhkb3NmN1V0ZG8wVWg2bG9FNklZbVdPTTh4bnZndkJXWXVqelVod2VGWXQxQ1kwZUQ2T0VaQUZrMEUyZWJxUEpvR1JCSzhzZV9LZUtIejVxdnJWU0FseGc4V1BUeG82QkZjZVl1bHdxRmp2dGxGNHBEeXF5Zy1waFBxYWZtVExEVXktQk1hZ3d0Sk9zZEdDZTc1anYxX0lnejFuMjBaeERkTEk2RnJzaHhXYllCU2kwVnB2UEk?oc=5)
-
----
-
-### [獨居伯急性白血病路倒獲社工一路陪伴 家屬捐物資盼遺愛人間](https://news.google.com/rss/articles/CBMifkFVX3lxTFBleUJ5UlBIcHdmZE14SU9VRlYwYzJYVlQ3UEo3YmV4cldyN3YzRWkyRFBVbWx6MFY3QVdyTzIwR09waDVyMUJLZlJQTUIxdlBFckd0c2pFQU44RGlScGljSllCTjZ5azV3TTUxX1BCazNkYS03SEYzbUx3Q3oyQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBleUJ5UlBIcHdmZE14SU9VRlYwYzJYVlQ3UEo3YmV4cldyN3YzRWkyRFBVbWx6MFY3QVdyTzIwR09waDVyMUJLZlJQTUIxdlBFckd0c2pFQU44RGlScGljSllCTjZ5azV3TTUxX1BCazNkYS03SEYzbUx3Q3oyQQ?oc=5)
-
----
-
-### [晚期乳癌腦膜轉移迎突破 實驗療法助患者中位存活期飆至36個月 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPN2dPOVFIMkRxSS1HbmxMMFlsQVRCUXdzbnA3LURBNHMzUkdzZzIyRzFGMDZBREFKVVV4cVFfOFJacmpSU3d5eEF5Vk9fTXJuUURqVDNucVFFT2l1Ny1DZUpLdm9oNUZlYWw3UEFqRV8zZmJuc0RCQklnZTVlYnA3aGRaVkZwNlNlMnZjbVl0OTQ5Zk9nQWRkNFVEQmZOc2ZtY2lQWENSaHdvN09pWFI4bmltU2FlSEhjNk5LRHBzRzl3MHR6SXJKQWVTNTFVbTdQNXhJV3hiUUF1eU4tQ01lSDAtSmxtaDhfUS1lanRRcm00cEdhUFBsZUo5cjJzTEs3U0dNam8tRFVGcWx1S0xyX2pFWUlpWWhiVlRHQzRNaWwxZklBbnVaVHBfT3d4a1BnZlVObFRZbkRpSkFpdEotVTdVcWl0bFg5cXJHTEU3aUEwVDZucGZaNFNoOUJsdndrcjRXUkc1MFU4Rmh1VXEyTzI3Uk1IVTYzY3daZnFYZTY1M1FBbHBOUU9HYloyakk?oc=5)
-
-2026-12-05 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPN2dPOVFIMkRxSS1HbmxMMFlsQVRCUXdzbnA3LURBNHMzUkdzZzIyRzFGMDZBREFKVVV4cVFfOFJacmpSU3d5eEF5Vk9fTXJuUURqVDNucVFFT2l1Ny1DZUpLdm9oNUZlYWw3UEFqRV8zZmJuc0RCQklnZTVlYnA3aGRaVkZwNlNlMnZjbVl0OTQ5Zk9nQWRkNFVEQmZOc2ZtY2lQWENSaHdvN09pWFI4bmltU2FlSEhjNk5LRHBzRzl3MHR6SXJKQWVTNTFVbTdQNXhJV3hiUUF1eU4tQ01lSDAtSmxtaDhfUS1lanRRcm00cEdhUFBsZUo5cjJzTEs3U0dNam8tRFVGcWx1S0xyX2pFWUlpWWhiVlRHQzRNaWwxZklBbnVaVHBfT3d4a1BnZlVObFRZbkRpSkFpdEotVTdVcWl0bFg5cXJHTEU3aUEwVDZucGZaNFNoOUJsdndrcjRXUkc1MFU4Rmh1VXEyTzI3Uk1IVTYzY3daZnFYZTY1M1FBbHBOUU9HYloyakk?oc=5)
 
 ---
 

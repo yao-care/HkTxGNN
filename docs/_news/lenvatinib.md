@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Lenvatinib 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/lenvatinib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Lenvatinib 相關新聞
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L3）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
+
+---
 
 ### [美國癌症年會揭多項血液腫瘤新突破 新型免疫藥物一年無惡化率破七成 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPWjN4QzRtdEx6ZUpUTXlHOWRJbjN0Q2laQVp5ZndsdGgwc0o3RlpFT0tWV0czVEJTcVFLMWluNWJfVUViNl83V1FmVDdsNS1QdldfT1pXMEFZTmR0dlBoQzZNYzR3Rm91TnN0NXE1ZXo1WlRLUk1TQ3YzVV9vam9WcENkME1odEU2R244c09vUk1VOEFERW5iamtKSlJKNVlTc1VraUdKN1FUOGh1NE9HcVVKOTBQT0FmWXVCT1NIaS1NdnhjM2NhcjdhX0N3SE9rcmY4QnRVN0YzR1dwLVNELWl1aGZaUjRXY2p4UjNoNlF1ellRRVVjN0RiUGtET1c3U3pqb1Q5VnZ0ZmthMEFhREtDVVh5bkw5bk9QXzg0aGRMNVN6ZWZOMGloa2pYcXNweG5EUHRPR3N0cHJaa3ZVLVBOUUFJM0Q5dUpXdEtTQlBidTIySVlhZGthVE5ST0hFU2RINjFDaUlIMWFmbHVzek5Za0NPSVB0c19NQ1lwcDFkOEw2V2hNRE9KN181aWJxbGZyeG0xMlRFQjhXQTFKUjNxUGU?oc=5)
 
@@ -166,6 +176,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L3）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiigJBVV95cUxQelM0ajNUVmF1SXNjXzlHd2VOMG95U3ZLVlk0dUNXbmVxcmFmVW92RUc1X2FPeVNKS3FIelh0VUwzUzBZOTRQalR3RTc0V0dSMkw4TG9NSGhOTmhVRWlDampiM0NjRmR3TFl0bi1KU240MHdFUUdXWWpDdEZYeHd4bE03TFc2bm84MTloREdlbnBYOHZQR0hhOThkX1I3SkZJWUJWLVp2Y1BLOGNEOU84V3NmY1FSR2RWWGZoRXVPck4tdTJSUXJnN1QtZWM4MC0yaHZJc1V4dVhZX2JWenhOZmdkVTh5SUVIdkxxQVpOV0FuLUVqZVNzSEo4Tm5UNWRfUXRScDJoLTBfUQ?oc=5)
+
+---
+
+### [PSA僅微幅超標竟藏癌症危機！66歲男接受奈米刀治療保「性」福](https://news.google.com/rss/articles/CBMiSkFVX3lxTE94Y2lqbUtuZVFnSFZGVDJhLTZZbEZRVjBILWR6bVF5dlBKbU93V1NNYU9xaDlvTW81b0dPOGE5NFhkU2tyWVRBYV9n?oc=5)
+
+2026-12-11 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L3）</span>
+
+來源: [更生新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTE94Y2lqbUtuZVFnSFZGVDJhLTZZbEZRVjBILWR6bVF5dlBKbU93V1NNYU9xaDlvTW81b0dPOGE5NFhkU2tyWVRBYV9n?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L3）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNZGpfb3FQSTU5VW9fYUhKLVlvU2x4VTNBSEJUbThRWnRHWm1NZmN4bHh2WlJrU2dWcl8wRWRiU3pNRzVqYV9lZ2F1cF80MXEtVUx0eWFYUjByUndvR00zTjF2SEdXNWtKWFVUME1uVFVGSFJMVFhsZG1xU2YtNml6bndDUFVaZjhYbzZOd1NjOHYwUDEtMWNPRWhveEpZU09qaTkybGZ1LWVUTlQyaUs4aHYtNnpOakpORkxwZDctYU1GanRST0NrNWdoWXBobWRkcVZZc3JxX0pPQnB0TmI1QUhEdHNSYzJLaUVadGVmdjgtaVVqWkNiMUgyVlFTdDZRcFJrRlBMZ3ZMcThEd2ZidzdjbVE5OE83YVFRbTFyOVlUZ2IwRGRQM1E0MjhOSy1CclRYeHQxay12SGhuN2x5dll0dG9PTmpiTWJXUmtQTUxKb2JLX2NvM3ZOUEVlRTZONHUxMU03cV9HbHhfVFQyT3lvdVA?oc=5)
-
----
-
-### [【即時新聞】Verastem(VSTM)肺癌新藥見效，46%患者腫瘤縮小力拼二期試驗過關](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXpwU0ZacjBCX1FvMF9vOHRaWmMxUUU3NjdVV01TSjVwbTRZQUpfSmFoc0ttNGh1Y205c1BqRzY0QW15dW9CREZyaGFIcXJzM3BGanJVMWtHY0xoRHhjV0NQdUF5VXNrbWpkMGUxU0dIMzZvWE53cjc0MTZzMDhwXzVzcThYY2xCbjJyZUQ1cEk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L3）</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXpwU0ZacjBCX1FvMF9vOHRaWmMxUUU3NjdVV01TSjVwbTRZQUpfSmFoc0ttNGh1Y205c1BqRzY0QW15dW9CREZyaGFIcXJzM3BGanJVMWtHY0xoRHhjV0NQdUF5VXNrbWpkMGUxU0dIMzZvWE53cjc0MTZzMDhwXzVzcThYY2xCbjJyZUQ1cEk?oc=5)
-
----
-
-### [實驗口服藥VS-7375對抗KRAS G12D肺癌現曙光？46%患者腫瘤縮小、但存樣本小與追蹤短疑慮](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXhEUW1UX1poaUwzTEFoT0R0WFowdFM2dEdORWltdW9RWmdaTEdfU1BsME1RWGVHSzExM0NJdkpsRHo5WmpwU3NNeXNxZ2hsSmNkdkpBYUljald2QTE3UTRPZnFOQzhzSkhsVlg3S2swZFhRZjdERF9rMEpaa01fVEtrQ29wQy02WVNFbmZn?oc=5)
-
-2026-12-06 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L3）</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXhEUW1UX1poaUwzTEFoT0R0WFowdFM2dEdORWltdW9RWmdaTEdfU1BsME1RWGVHSzExM0NJdkpsRHo5WmpwU3NNeXNxZ2hsSmNkdkpBYUljald2QTE3UTRPZnFOQzhzSkhsVlg3S2swZFhRZjdERF9rMEpaa01fVEtrQ29wQy02WVNFbmZn?oc=5)
 
 ---
 

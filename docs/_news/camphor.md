@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Camphor 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/camphor/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Camphor 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Camphor 有什麼相關新聞？">
-<strong>Camphor</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Camphor</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
+
+### [勃起障礙恐是心臟病警訊 研究指心血管急症恐在2至5年內發生 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「勃起障礙」→ 預測適應症「勃起功能障礙 (Erectile Dysfunction) (erectile dysfunction (disease))」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
+
+---
 
 ### [心臟病不只是男性專利 美最新指引納入生育史與勃起障礙警訊 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxOU2Z3U2t3X1QyN19aTmU3YWV3cUUzb0pGVHZPdkdrRWFPUUtxSzY4a1ZoX0VTTk1VeHdNS3RoXzQwYjF5QVdORl9saE5xek04SXh6dmt0WFViQ0x3NG42bU5xNDZySVVOTU9tTDZtcG9VX2pwVWluYi1tWk1rQzMtSkNJV2w5aXQ2Rk5JRXBCeWFNcU80LUZJUmcwclBrSFlkNG9UaVJiSEhwazlYYTBsRDdsVXRmZ0ZhQVFCOXFuYm5ReGNveVZDWXk4XzFMTEEwRUR6MVQ3ZXNwWFNmT3RxZDlpZDNnUG1UcV9mYUdQY2tzWDNPQy0talJKOWt0a2pPU0w0ZEgtbTRCZ1BBT1ZMMWdsN0dUNVYtRzlfQmxWQXFqcEdsTlI0eTZYTXU4aFp2LVdWc25ZLVZfR3pwMUppemxLQUlPOU00a0FjY19ZQ0YwX0JvSTd5STRvaURrMTdmZllUNm9hMUtKZXlNcUhQLWlVbkRHRHR2VzFpU1cwT3pNd2o2Q1NkdUNNRjM?oc=5)
 

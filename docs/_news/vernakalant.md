@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Vernakalant 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/vernakalant/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Vernakalant 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Vernakalant 有什麼相關新聞？">
-<strong>Vernakalant</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Vernakalant</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/vernakalant/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
+
+### [冰咖啡狂灌恐心房顫動 醫揭最佳飲用溫度](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96YkFGYlA1c2N0VHRNbDJDR1l1TU5YR1I3MU1odG1uclJwSEpaeDhKaU1vRjk4cV8xRzBoaXBKTjJGVTBJdlRCS2F6U0xxc3IyckZZ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心房顫動</span>
+
+<span class="news-basis">對應：「心房顫動」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96YkFGYlA1c2N0VHRNbDJDR1l1TU5YR1I3MU1odG1uclJwSEpaeDhKaU1vRjk4cV8xRzBoaXBKTjJGVTBJdlRCS2F6U0xxc3IyckZZ?oc=5)
+
+---
 
 ### [運動完別急灌冰茶！醫揭「背後真相」 大口猛喝恐引心律不整](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pbDN4aEdEY0diZ3hKZlBsTEctZ194OTdYMGdXQnZXS2FMRFBaOG10SGtNczFSQnZVLTc4LXBUeVpFcHNXTXd1U2lDdDBFX2lx?oc=5)
 

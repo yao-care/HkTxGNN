@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Evocalcet 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/evocalcet/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Evocalcet 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Evocalcet 有什麼相關新聞？">
-<strong>Evocalcet</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Evocalcet</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/evocalcet/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [GLP-1不是瘦瘦針！醫揭5大用藥風險：膽結石、胰臟炎、肌肉流失都要注意 | 信傳媒 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwNnVwaGt5dUFGWTk0ZEV2SXhHSUtPMmtIaGJ0dEhpZlZkRXI2dWtteDl3QlNqZlg5REdacG9keVdxN2ZQUlpWNWtmM3BjUy1ST0VaNFd3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">胰臟炎</span>
+
+<span class="news-basis">對應：「胰臟炎」→ 預測適應症「pancreatitis」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwNnVwaGt5dUFGWTk0ZEV2SXhHSUtPMmtIaGJ0dEhpZlZkRXI2dWtteDl3QlNqZlg5REdacG9keVdxN2ZQUlpWNWtmM3BjUy1ST0VaNFd3?oc=5)
+
+---
 
 ### [劉明珠突發胰臟炎 水米不進暴瘦10斤](https://news.google.com/rss/articles/CBMilAFBVV95cUxOU3hDVjgta1Vkd0c3Y0JmWUpkTmhuQW1iZGxCMndDcEM3dGNZN18taUZ5V05SMnZhUm80U190cjNkWnBHdnVJakhjSU1BVkVrTVpGU1VsdTNSVW53RDR4QXVVS2JSOHBzUmxJOU5wVWJpbEpfWUVMUkxPaE5fSTFlTXF5T2JSN2c0bjZNTjlmcWg0U01a?oc=5)
 

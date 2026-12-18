@@ -525,12 +525,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Bicalutamide 相關新聞",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/leprosy/",
@@ -636,12 +636,12 @@
     {
       "url": "/news/cabazitaxel/",
       "title": "Cabazitaxel 相關新聞",
-      "count": 47
+      "count": 49
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -699,12 +699,12 @@
     {
       "url": "/news/camphor/",
       "title": "Camphor 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/erectile-dysfunction/",
       "title": "勃起障礙 (erectile dysfunction) 相關新聞",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/capecitabine/": [
@@ -747,12 +747,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Carboplatin 相關新聞",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -878,12 +878,12 @@
     {
       "url": "/news/cetuximab/",
       "title": "Cetuximab 相關新聞",
-      "count": 19
+      "count": 23
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -929,12 +929,12 @@
     {
       "url": "/news/chlorobutanol/",
       "title": "Chlorobutanol 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/erectile-dysfunction/",
       "title": "勃起障礙 (erectile dysfunction) 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1496,16 +1496,16 @@
     {
       "url": "/news/degarelix/",
       "title": "Degarelix 相關新聞",
-      "count": 2
+      "count": 5
+    },
+    {
+      "url": "/news/prostate-carcinoma/",
+      "title": "攝護腺癌 (prostate carcinoma) 相關新聞",
+      "count": 4
     },
     {
       "url": "/news/cold-urticaria/",
       "title": "冷蕁麻疹 (cold urticaria) 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/prostate-carcinoma/",
-      "title": "前列腺癌 (prostate carcinoma) 相關新聞",
       "count": 1
     }
   ],
@@ -1769,8 +1769,8 @@
     },
     {
       "url": "/news/atrial-fibrillation/",
-      "title": "心律不整 (atrial fibrillation) 相關新聞",
-      "count": 7
+      "title": "心房顫動 (atrial fibrillation) 相關新聞",
+      "count": 8
     }
   ],
   "/drugs/dupilumab/": [
@@ -1830,12 +1830,12 @@
     {
       "url": "/news/enrofloxacin/",
       "title": "Enrofloxacin 相關新聞",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/heart-failure/",
@@ -2022,7 +2022,7 @@
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/clear-cell-renal-carcinoma/",
@@ -2039,12 +2039,12 @@
     {
       "url": "/news/evocalcet/",
       "title": "Evocalcet 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/pancreatitis/",
       "title": "胰臟炎 (pancreatitis) 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hyperphosphatemia/",
@@ -2140,8 +2140,8 @@
     },
     {
       "url": "/news/atrial-fibrillation/",
-      "title": "心律不整 (atrial fibrillation) 相關新聞",
-      "count": 7
+      "title": "心房顫動 (atrial fibrillation) 相關新聞",
+      "count": 8
     }
   ],
   "/drugs/flubendazole/": [
@@ -2293,12 +2293,12 @@
     {
       "url": "/news/flutamide/",
       "title": "Flutamide 相關新聞",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/prostate-carcinoma/",
-      "title": "前列腺癌 (prostate carcinoma) 相關新聞",
-      "count": 1
+      "title": "攝護腺癌 (prostate carcinoma) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/fluvoxamine/": [
@@ -2387,12 +2387,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Gemcitabine 相關新聞",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -2641,12 +2641,12 @@
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -2690,7 +2690,7 @@
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -2881,12 +2881,12 @@
     {
       "url": "/news/irinotecan/",
       "title": "Irinotecan 相關新聞",
-      "count": 39
+      "count": 41
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -3031,24 +3031,24 @@
     {
       "url": "/news/lanadelumab/",
       "title": "Lanadelumab 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/pancreatitis/",
       "title": "胰臟炎 (pancreatitis) 相關新聞",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/lapatinib/": [
     {
       "url": "/news/lapatinib/",
       "title": "Lapatinib 相關新聞",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -3377,12 +3377,12 @@
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -3750,12 +3750,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab 相關新聞",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/psoriasis/",
-      "title": "牛皮癬 (psoriasis) 相關新聞",
-      "count": 13
+      "title": "乾癬 (psoriasis) 相關新聞",
+      "count": 14
     },
     {
       "url": "/news/bronchitis/",
@@ -4176,12 +4176,12 @@
     {
       "url": "/news/pertuzumab/",
       "title": "Pertuzumab 相關新聞",
-      "count": 39
+      "count": 41
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -4571,12 +4571,12 @@
     {
       "url": "/news/propafenone/",
       "title": "Propafenone 相關新聞",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/heart-failure/",
@@ -4823,12 +4823,12 @@
     {
       "url": "/news/risankizumab/",
       "title": "Risankizumab 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/psoriasis/",
-      "title": "牛皮癬 (psoriasis) 相關新聞",
-      "count": 13
+      "title": "乾癬 (psoriasis) 相關新聞",
+      "count": 14
     },
     {
       "url": "/news/dermatitis/",
@@ -5143,12 +5143,12 @@
     {
       "url": "/news/sorafenib/",
       "title": "Sorafenib 相關新聞",
-      "count": 39
+      "count": 41
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -5235,12 +5235,12 @@
     {
       "url": "/news/tadalafil/",
       "title": "Tadalafil 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/erectile-dysfunction/",
       "title": "勃起障礙 (erectile dysfunction) 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -5532,12 +5532,12 @@
     {
       "url": "/news/topotecan/",
       "title": "Topotecan 相關新聞",
-      "count": 39
+      "count": 41
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -5554,12 +5554,12 @@
     {
       "url": "/news/trabectedin/",
       "title": "Trabectedin 相關新聞",
-      "count": 39
+      "count": 41
     },
     {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -5711,12 +5711,12 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Ustekinumab 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/psoriasis/",
-      "title": "牛皮癬 (psoriasis) 相關新聞",
-      "count": 13
+      "title": "乾癬 (psoriasis) 相關新聞",
+      "count": 14
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -5803,12 +5803,12 @@
     {
       "url": "/news/vernakalant/",
       "title": "Vernakalant 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/atrial-fibrillation/",
-      "title": "心律不整 (atrial fibrillation) 相關新聞",
-      "count": 7
+      "title": "心房顫動 (atrial fibrillation) 相關新聞",
+      "count": 8
     }
   ],
   "/drugs/vildagliptin/": [

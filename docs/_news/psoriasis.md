@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "牛皮癬 (psoriasis) 相關新聞"
+title: "乾癬 (psoriasis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "牛皮癬 (psoriasis) 的相關健康新聞報導。13 則新聞、3 個相關藥物。"
+description: "乾癬 (psoriasis) 的相關健康新聞報導。14 則新聞、3 個相關藥物。"
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
-# 牛皮癬 (psoriasis) 相關新聞
+# 乾癬 (psoriasis) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="牛皮癬 (psoriasis) 有什麼相關新聞？">
-<strong>牛皮癬 (psoriasis)</strong> 目前有 <strong>13 則</strong>相關新聞報導，3 個相關藥物。
+<p class="key-answer" data-question="乾癬 (psoriasis) 有什麼相關新聞？">
+<strong>乾癬 (psoriasis)</strong> 目前有 <strong>14 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「牛皮癬」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「乾癬」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（14 則）
+
+### [健保12月1日放寬7類疾病用藥給付，克隆氏症、乾癬誰適用？](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5)
+
+2026-12-17
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5)
+
+---
 
 ### [Oruka Therapeutics的ORKA-001在2a期試驗中展現持久牛皮癬清除效果 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
 
