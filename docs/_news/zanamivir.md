@@ -56,6 +56,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [日韓追雪返台3症狀速就醫！麻疹3症狀極似感冒 出疹前後4天最毒](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yQXRMeXc0TWJwc2FLWkhOamliNlg0dGc0RWJPSE1GR0dSU3padW1Xc2ZEeHdYcnJVTFJBV2trNDBJdGh2U0Q3NERRSF9ZS2tV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yQXRMeXc0TWJwc2FLWkhOamliNlg0dGc0RWJPSE1GR0dSU3padW1Xc2ZEeHdYcnJVTFJBV2trNDBJdGh2U0Q3NERRSF9ZS2tV?oc=5)
+
+---
+
 ### [麻疹「3C症狀」易當感冒　醫：出疹前4天就能傳染](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RY25QUHlRV0pJZ1ZWZWxDOFZtSkFJOEFJbi1TaHVFSUJFMk1jeEliVHhTTlpiTDdMaTBZNk9WbGR1NWVyZFh0RFlIVnV5VDdC0gFPQVVfeXFMTlEyNUM4NDRYY0pjNWhtdzZiLXdpaEU5Q0tER3Jla0ptb3M4T1R4QzR1dEVPaEh0bnRhZ3dtOS0zeVJqNlRMc0stMUh4YzdDRQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">感冒</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1YTl5YWdKVWljUE9LUXNnX3FTYWhYYmhHUS04S0MwZTFXSFZjRUdMU3paNFdlTjktZXBHVnk1aEFMVnltMmZiQXhSN21EbGFSSUNkTWo4UlVRZjFnbGtnaXowVVFfdWNPUG1kYTM4RW1SR1lvaVdvXzdTcTLSAVZBVV95cUxNSzRwWmpSX3hBTkhIdUMtQzBORl9VdUhxTjBxaDgtSktXZXAyMFpEVXJTNF8wUW4xcnI5WGZHZnZ3Q3JTa3cwVkZPLUJzNkRBR3A1bkdYdw?oc=5)
-
----
-
-### [秘魯強制絕育計畫，超過 30 萬女性受害！只是看感冒卻被結紮，受害者至今沒討回公道 - A Day Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxQRk52T2I5UXBiSzQ2WWRfQVJ2RldQTWhsSmE3WFJCZ1lUMXpYY3RHNms0OUIxa01mQTJ0cEJoRm4tUUtPN1ZVYjRhelhGY1lBYjF0bVVoOTBaUWlQbHdITExQS3JnQ0FVTTcxOHNJQjdDTHFzd1V6eFpDa25QN21NdVY5VHlCR3pYSGZZVWdKVDBUb2V1XzdpX3dHWXJGQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [A Day Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxQRk52T2I5UXBiSzQ2WWRfQVJ2RldQTWhsSmE3WFJCZ1lUMXpYY3RHNms0OUIxa01mQTJ0cEJoRm4tUUtPN1ZVYjRhelhGY1lBYjF0bVVoOTBaUWlQbHdITExQS3JnQ0FVTTcxOHNJQjdDTHFzd1V6eFpDa25QN21NdVY5VHlCR3pYSGZZVWdKVDBUb2V1XzdpX3dHWXJGQQ?oc=5)
 
 ---
 

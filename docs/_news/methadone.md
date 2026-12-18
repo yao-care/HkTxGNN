@@ -61,6 +61,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [日韓追雪返台3症狀速就醫！麻疹3症狀極似感冒 出疹前後4天最毒](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yQXRMeXc0TWJwc2FLWkhOamliNlg0dGc0RWJPSE1GR0dSU3padW1Xc2ZEeHdYcnJVTFJBV2trNDBJdGh2U0Q3NERRSF9ZS2tV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yQXRMeXc0TWJwc2FLWkhOamliNlg0dGc0RWJPSE1GR0dSU3padW1Xc2ZEeHdYcnJVTFJBV2trNDBJdGh2U0Q3NERRSF9ZS2tV?oc=5)
+
+---
+
 ### [麻疹「3C症狀」易當感冒　醫：出疹前4天就能傳染](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RY25QUHlRV0pJZ1ZWZWxDOFZtSkFJOEFJbi1TaHVFSUJFMk1jeEliVHhTTlpiTDdMaTBZNk9WbGR1NWVyZFh0RFlIVnV5VDdC0gFPQVVfeXFMTlEyNUM4NDRYY0pjNWhtdzZiLXdpaEU5Q0tER3Jla0ptb3M4T1R4QzR1dEVPaEh0bnRhZ3dtOS0zeVJqNlRMc0stMUh4YzdDRQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">感冒</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
 
 來源: [udn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nT19uMENyZlRSMGNoa3p6a25tbnduLWF1QjNhc3Z1Tng4VERfcGJyazhyUGtzYnc1TG1kWFNsZUZpMk9aSGhiMThILVdXT1Y4WW1iNmhB0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
-
----
-
-### [感冒吃維生素C 效果有限 過量恐腹瀉](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
-
-來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
 
 ---
 

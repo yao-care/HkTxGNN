@@ -55,6 +55,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [日韓追雪返台3症狀速就醫！麻疹3症狀極似感冒 出疹前後4天最毒](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yQXRMeXc0TWJwc2FLWkhOamliNlg0dGc0RWJPSE1GR0dSU3padW1Xc2ZEeHdYcnJVTFJBV2trNDBJdGh2U0Q3NERRSF9ZS2tV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yQXRMeXc0TWJwc2FLWkhOamliNlg0dGc0RWJPSE1GR0dSU3padW1Xc2ZEeHdYcnJVTFJBV2trNDBJdGh2U0Q3NERRSF9ZS2tV?oc=5)
+
+---
+
 ### [麻疹「3C症狀」易當感冒　醫：出疹前4天就能傳染](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RY25QUHlRV0pJZ1ZWZWxDOFZtSkFJOEFJbi1TaHVFSUJFMk1jeEliVHhTTlpiTDdMaTBZNk9WbGR1NWVyZFh0RFlIVnV5VDdC0gFPQVVfeXFMTlEyNUM4NDRYY0pjNWhtdzZiLXdpaEU5Q0tER3Jla0ptb3M4T1R4QzR1dEVPaEh0bnRhZ3dtOS0zeVJqNlRMc0stMUh4YzdDRQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">感冒</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [自由時報](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHFsUmR6SWhsZFZTdVRwcDJaQ0Uzd3QyMkdQajFUT3lQUkxFM2V5QUx5MUtqVWR6d1BDRlFiUHRNYWhmYi1xNHFBVFpYQml6elB3SWJuOXBNSEVVMGhuRENZT1VnVjkxTTlCU3RYU1VjVktEb0h3VTU0ZVVWb3k1VzdyU2RUUQ?oc=5)
-
----
-
-### [流感症狀｜流感定普通感冒點樣分？把握48小時治療黃金期一文看清檢測時機、3大應對方法| 呼吸道疾病](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNYk9xemFTclM3UUN5cTNCUEVBank3R0VId3h0NG9hSUVQRUFuUEZJM2NwNW15SE9hZ0FHUTBTOGZxNW0tRHVrWlJTX2Qtal9POWhDcEtTYURON2JxS0JFWDZMSVFuekVmbjNwRFFsYUdyVUlmcC1JOXZKcndzaVJCRmNNS3hNWi05MFZUb1dqQ0VCVUZadVBjS1NpU0lrbmx1TC1mR0ZjdGhlMnBkX0RXODVHdzA0WGdzeVpuekhCcmt5ZXFNUjFXS0pDZnMySFQycWN6SjlTNXdpUzdtLWVld1pkbHhwYWdyMHB2ZlU5Rm5xUzFSNlk1ejZVWlppdmlJMDFWdzlDcHRGT3EzRmJMWjU4TTM0Z2x2M1JoSldsOF9wX2VfQWZ6UDBaelBvdFlpNExzMl8yM2lBdnpVOGJfQ0lERjJxM1EwYnF0OGpnRmU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">流感</span> <span class="news-indication-tag">普通感冒</span>
-
-<span class="news-basis">對應：「普通感冒」→ 原適應症</span>
-
-來源: [東方新地](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNYk9xemFTclM3UUN5cTNCUEVBank3R0VId3h0NG9hSUVQRUFuUEZJM2NwNW15SE9hZ0FHUTBTOGZxNW0tRHVrWlJTX2Qtal9POWhDcEtTYURON2JxS0JFWDZMSVFuekVmbjNwRFFsYUdyVUlmcC1JOXZKcndzaVJCRmNNS3hNWi05MFZUb1dqQ0VCVUZadVBjS1NpU0lrbmx1TC1mR0ZjdGhlMnBkX0RXODVHdzA0WGdzeVpuekhCcmt5ZXFNUjFXS0pDZnMySFQycWN6SjlTNXdpUzdtLWVld1pkbHhwYWdyMHB2ZlU5Rm5xUzFSNlk1ejZVWlppdmlJMDFWdzlDcHRGT3EzRmJMWjU4TTM0Z2x2M1JoSldsOF9wX2VfQWZ6UDBaelBvdFlpNExzMl8yM2lBdnpVOGJfQ0lERjJxM1EwYnF0OGpnRmU?oc=5)
 
 ---
 

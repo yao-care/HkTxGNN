@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Acyclovir 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Acyclovir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Acyclovir 有什麼相關新聞？">
-<strong>Acyclovir</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Acyclovir</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [日本數百萬人受長新冠所苦 專家示警過度勉強恐加重病情 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMGhNSzktcTFocE1jSHdfUE9XZTA1aHdhNUMxc3dvcHZUdWRFX3ZTazhsc00xWUI3OEVUZmdsTklYU19YSE1GSUFjcmU4X1dPX3I2VGNZb0U5R0s3ejhMbWJMSnA3VTdZNGduZEtJaTdxWTB1VnlpNGVRbEs4NmlBMm82cXNkYmJGdUFRTkxvYnBWNVRuNFpwVlZvNkF3amJLZml2VlNYcWYtTVp3dzdmYWpJdVFEOWV4RnJPeVdacF9na1RxWHo1Y20wUXlicWVmX1dka3BYR1UxdGZ6a3NNcWFmY1VJVW0zY1BYVWx3aHZRckluT3RNYzZRVjJHZWFVZW52dnlOS3MzbWdfZ1BBN0FONlJ2MGc1b3lUNkhUM0ExVGZXVEtoSWdRUGpPRUd1SGdOSnJka0M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">長新冠</span>
+
+<span class="news-basis">對應：「長新冠」→ 預測適應症「sequela of COVID-19」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMGhNSzktcTFocE1jSHdfUE9XZTA1aHdhNUMxc3dvcHZUdWRFX3ZTazhsc00xWUI3OEVUZmdsTklYU19YSE1GSUFjcmU4X1dPX3I2VGNZb0U5R0s3ejhMbWJMSnA3VTdZNGduZEtJaTdxWTB1VnlpNGVRbEs4NmlBMm82cXNkYmJGdUFRTkxvYnBWNVRuNFpwVlZvNkF3amJLZml2VlNYcWYtTVp3dzdmYWpJdVFEOWV4RnJPeVdacF9na1RxWHo1Y20wUXlicWVmX1dka3BYR1UxdGZ6a3NNcWFmY1VJVW0zY1BYVWx3aHZRckluT3RNYzZRVjJHZWFVZW52dnlOS3MzbWdfZ1BBN0FONlJ2MGc1b3lUNkhUM0ExVGZXVEtoSWdRUGpPRUd1SGdOSnJka0M?oc=5)
+
+---
 
 ### [約有1800萬美國成年人患有長新冠。諾和諾德治療該疾病的切入點：患者的親身經歷。](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaE14MVZiTjRBT3pPcDkzZE12aDdiWXN4NGZ2MjNwR0xCNWx4T1QyWUJfM3pTT2JLX2NEWHVLWERJTktXSG5OSWdpVHF4cl90cTJmRDU1Q2JQMThMY1hEQnVmZWlCTXJTZFdtOVRubW1vQklFT2JCWDNtV2VtRFlzZXZqSzlKSkNPcW9IRG0ydHY1cHVDLVEtSVd1dGZmRlZvTU5Fa2dUbVVUVU5E?oc=5)
 

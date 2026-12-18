@@ -68,12 +68,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir 相關新聞",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "長新冠 (sequela of covid-19) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/adapalene/": [
@@ -1067,12 +1067,12 @@
     {
       "url": "/news/cladribine/",
       "title": "Cladribine 相關新聞",
-      "count": 13
+      "count": 26
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 13
+      "count": 26
     }
   ],
   "/drugs/clarithromycin/": [
@@ -2056,16 +2056,16 @@
     {
       "url": "/news/famciclovir/",
       "title": "Famciclovir 相關新聞",
+      "count": 3
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "長新冠 (sequela of covid-19) 相關新聞",
       "count": 2
     },
     {
       "url": "/news/chickenpox/",
       "title": "出水痘 (chickenpox) 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/sequela-of-covid-19/",
-      "title": "長新冠 (sequela of covid-19) 相關新聞",
       "count": 1
     }
   ],
@@ -2257,12 +2257,12 @@
     {
       "url": "/news/fluorouracil/",
       "title": "Fluorouracil 相關新聞",
-      "count": 13
+      "count": 26
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 13
+      "count": 26
     }
   ],
   "/drugs/fluoxetine/": [
@@ -4055,16 +4055,16 @@
     {
       "url": "/news/paliperidone/",
       "title": "Paliperidone 相關新聞",
-      "count": 20
-    },
-    {
-      "url": "/news/schizophrenia/",
-      "title": "精神分裂症 (schizophrenia) 相關新聞",
-      "count": 10
+      "count": 21
     },
     {
       "url": "/news/psychotic-disorder/",
       "title": "精神病 (psychotic disorder) 相關新聞",
+      "count": 11
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "精神分裂症 (schizophrenia) 相關新聞",
       "count": 10
     }
   ],
@@ -5835,14 +5835,14 @@
       "count": 50
     },
     {
+      "url": "/news/liver-sarcoma/",
+      "title": "肝癌 (liver sarcoma) 相關新聞",
+      "count": 26
+    },
+    {
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 24
-    },
-    {
-      "url": "/news/liver-sarcoma/",
-      "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 13
     }
   ],
   "/drugs/vinorelbine/": [

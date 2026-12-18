@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Famciclovir 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Famciclovir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Famciclovir 有什麼相關新聞？">
-<strong>Famciclovir</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Famciclovir</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [日本數百萬人受長新冠所苦 專家示警過度勉強恐加重病情 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMGhNSzktcTFocE1jSHdfUE9XZTA1aHdhNUMxc3dvcHZUdWRFX3ZTazhsc00xWUI3OEVUZmdsTklYU19YSE1GSUFjcmU4X1dPX3I2VGNZb0U5R0s3ejhMbWJMSnA3VTdZNGduZEtJaTdxWTB1VnlpNGVRbEs4NmlBMm82cXNkYmJGdUFRTkxvYnBWNVRuNFpwVlZvNkF3amJLZml2VlNYcWYtTVp3dzdmYWpJdVFEOWV4RnJPeVdacF9na1RxWHo1Y20wUXlicWVmX1dka3BYR1UxdGZ6a3NNcWFmY1VJVW0zY1BYVWx3aHZRckluT3RNYzZRVjJHZWFVZW52dnlOS3MzbWdfZ1BBN0FONlJ2MGc1b3lUNkhUM0ExVGZXVEtoSWdRUGpPRUd1SGdOSnJka0M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">長新冠</span>
+
+<span class="news-basis">對應：「長新冠」→ 預測適應症「sequela of COVID-19」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMGhNSzktcTFocE1jSHdfUE9XZTA1aHdhNUMxc3dvcHZUdWRFX3ZTazhsc00xWUI3OEVUZmdsTklYU19YSE1GSUFjcmU4X1dPX3I2VGNZb0U5R0s3ejhMbWJMSnA3VTdZNGduZEtJaTdxWTB1VnlpNGVRbEs4NmlBMm82cXNkYmJGdUFRTkxvYnBWNVRuNFpwVlZvNkF3amJLZml2VlNYcWYtTVp3dzdmYWpJdVFEOWV4RnJPeVdacF9na1RxWHo1Y20wUXlicWVmX1dka3BYR1UxdGZ6a3NNcWFmY1VJVW0zY1BYVWx3aHZRckluT3RNYzZRVjJHZWFVZW52dnlOS3MzbWdfZ1BBN0FONlJ2MGc1b3lUNkhUM0ExVGZXVEtoSWdRUGpPRUd1SGdOSnJka0M?oc=5)
+
+---
 
 ### [吳日言2歲半細仔返港突發出水痘「一發不可收拾」隔空視像安撫 籲家長留意疫苗接種](https://news.google.com/rss/articles/CBMi-wNBVV95cUxPS2Qxd1lBSl9FcUJqdmJCYm1zTWVjd3Bsd25EWENIYzdFSjh5bTlhaXhpWkZ3bUhXY1dtNW8zVzY1eVVnWnNGMEgtS1pabW9Gbm5wTEk5RXFXWHdYRURCV19Hc3RCLUpLSFc4S0k2cTF4SXNacmlramJ3Qjh2OGRoS0cteE00TXBGXzJfYWw4emdlRFBlT0h2VENBemFlZ2l5X1pmWnpJSV9UZmNfTXNIN2E4cFhQd003TzNpLW8ydVppQkVCYm4yc3dpcjVMM0dTRktIZjhWQy03YWpEb3d6V2EtWGFjZ2daNGdFbDNaTGwtYkdzUTFJZWIwYnpNckZkUWZMbzVzb3BsWmxfWFB4bzdoNTlid2VFbklDaHBMUF9mdUtaLWFfZnEtYWVyV0lrVVhaNmpxMWZoZjNONHNYellFWVNlcG9pbjFCcEdnOHotc09PWno2R1haNV9NS0ljbkROQ040VHRsenBfV2w5eVRkbTZBMHBSNm5OS0EwY21lWXBwTDN4OFlZaWRhZGpOdzluTFV4Wjh6NmJZNUNtZUFCVHVTREd2N1lBTGhWVFVjNWpfdUFlTDdhOHpNOGVmYjc3cU1DWVBzUTdCTDhQNHhZb2RFOXYycE9DVnc2VnduVnYxN0dxb0ZzVjc0bE1ta3V3amdGMWE5d00?oc=5)
 
