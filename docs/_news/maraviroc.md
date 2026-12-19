@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Maraviroc 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Maraviroc 相關新聞
@@ -211,6 +211,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OVUlWUGQySUlKLV9BaTJpZm5TX2xKVVJXQjJFTlRHdXJ0a1Rtc0ZiSGVGQUZyM3czSzg4a2lwc3BHRTNBQjFOSjEzS3ZzSmdqRjJlZg?oc=5)
+
+---
+
+### [動不動瘀青、發燒是白血病前兆？4 大急性血癌症狀與自測指南](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [Heho健康](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
 
 來源: [AAstocks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2kyY0FqOHNTaHFZWGwxRF9wX0pxY0R6TWFvNkRhNEp6MHJxNnpSdC1nSlZqbThKaW9EMk1OYUtHLThabDBKM0kxYm5ndURRNDhqdExnWDZCbG9ZRzZJTzNFUExtUngwWUZPRk5XZEpyOWtRbFRtczVhc1IxakF3ZmYxak52SlotdVVIUFdnWWdYb2Z3RXByVllzSjd5X0tnZjlhQ21nTVA?oc=5)
-
----
-
-### [癌症原來真係有樣睇！醫生搭𨋢察覺同事面色異常暗沉勸做腸鏡驚揭患大腸癌3大典型癌症面相公開 - UHK 港生活](https://news.google.com/rss/articles/CBMi4ARBVV95cUxONkdSQW1ERGhmdU5LVTd0UlFScnBMMkxNaElPREd4MDZra255dDVrM2dFdTNYTEI0MHVVMTJwNlY2QW1ISmFKaWgtTHNNNlEyNHhCVXhsaFVjTDNzVldSOHFST250aFNRcElBVWNCQ2lsdzBnclc4ei1wZWZ4eEJGXzlmMnZYZ2puWlZ0bWV1cnN6OFVvWmVYYnU3Q2JZWVBRdV95cEdwLWR5dGE4TVJGamZfWnBKZUxRY2loQlFkc0g3N2RSUkFnclI5MGROQ2MyS21YLW9WQVc5WVVKWjNXeUJEYjBhWjJQaXhrc3ltUm1xcFZVMHBKZ1B0bm1jTVJ2bW9IY2FOVnhDMjVlZ3ZVQnFQTnBPOUM1Z2xmMmVMRjV6Q2ZrZnYteHJ3STdra2NYdnlaTE5UQVBMUEVNRFNEbDZwbk1DUF9vR0loT3FmRVE3TmlNTU1xc1M0SnQtQkQ4b09WaFZMUU1xSnptN3czczFIM1FQT08tQ3Q1UWJfaDRYbTVCb1BHcnRVXzFXWnRnYzU1UloxcmIyMHB2aXUtUm5GRmQyWFAxWnpNN29EOTlwdEVLdTJJVlppcjdIMEk4RmRsZ3Q0RlZlWGRVcUg5ZzFvYWZpRDQ4cUNtQmg0UEE3Vl9WRFJpaDVNeXZ0R3ZsaFAwQnk5TGZBclhUVTFVUFVObWpYRXBOVHFnTjFlQWl5UFo2RXZCWTBpejg2Z0kxS0ktWXU1ZU5QSWJuYjFvaXYwRDZ3bTQwdkNhS2NiQUhyemVzNW44Z3dIUzYxVWZhQTVheFpXWXRtSVcwSVZmVw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [UHK 港生活](https://news.google.com/rss/articles/CBMi4ARBVV95cUxONkdSQW1ERGhmdU5LVTd0UlFScnBMMkxNaElPREd4MDZra255dDVrM2dFdTNYTEI0MHVVMTJwNlY2QW1ISmFKaWgtTHNNNlEyNHhCVXhsaFVjTDNzVldSOHFST250aFNRcElBVWNCQ2lsdzBnclc4ei1wZWZ4eEJGXzlmMnZYZ2puWlZ0bWV1cnN6OFVvWmVYYnU3Q2JZWVBRdV95cEdwLWR5dGE4TVJGamZfWnBKZUxRY2loQlFkc0g3N2RSUkFnclI5MGROQ2MyS21YLW9WQVc5WVVKWjNXeUJEYjBhWjJQaXhrc3ltUm1xcFZVMHBKZ1B0bm1jTVJ2bW9IY2FOVnhDMjVlZ3ZVQnFQTnBPOUM1Z2xmMmVMRjV6Q2ZrZnYteHJ3STdra2NYdnlaTE5UQVBMUEVNRFNEbDZwbk1DUF9vR0loT3FmRVE3TmlNTU1xc1M0SnQtQkQ4b09WaFZMUU1xSnptN3czczFIM1FQT08tQ3Q1UWJfaDRYbTVCb1BHcnRVXzFXWnRnYzU1UloxcmIyMHB2aXUtUm5GRmQyWFAxWnpNN29EOTlwdEVLdTJJVlppcjdIMEk4RmRsZ3Q0RlZlWGRVcUg5ZzFvYWZpRDQ4cUNtQmg0UEE3Vl9WRFJpaDVNeXZ0R3ZsaFAwQnk5TGZBclhUVTFVUFVObWpYRXBOVHFnTjFlQWl5UFo2RXZCWTBpejg2Z0kxS0ktWXU1ZU5QSWJuYjFvaXYwRDZ3bTQwdkNhS2NiQUhyemVzNW44Z3dIUzYxVWZhQTVheFpXWXRtSVcwSVZmVw?oc=5)
 
 ---
 

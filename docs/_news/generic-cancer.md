@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "腫瘤 的相關健康新聞報導。50 則新聞、27 個相關藥物。"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 腫瘤 相關新聞
@@ -158,6 +158,14 @@ last_modified_at: 2026-12-18
 2026-12-14
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OVUlWUGQySUlKLV9BaTJpZm5TX2xKVVJXQjJFTlRHdXJ0a1Rtc0ZiSGVGQUZyM3czSzg4a2lwc3BHRTNBQjFOSjEzS3ZzSmdqRjJlZg?oc=5)
+
+---
+
+### [動不動瘀青、發燒是白血病前兆？4 大急性血癌症狀與自測指南](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
+
+2026-12-14
+
+來源: [Heho健康](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
 
 ---
 
@@ -446,14 +454,6 @@ last_modified_at: 2026-12-18
 2026-12-07
 
 來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE1zanRsaFlYdVZoMERnbWdhcXROYzhRLVl2X2ZWd1NmY3psUmdIMFktTkg0QW84WXRWNGF3ZVg1aUhXckFHZWJveFBNX3Bqa3FyVlFINlJsZ250N2NjTE1uUXhyN1FiTHM0TVNESQ?oc=5)
-
----
-
-### [【北海道日本火腿鬥士】山崎福也與因小兒癌症等住院的孩子們約定「200局數。只能努力了」…19年前從奇蹟中生還，訪問北大醫院｜洋聯.com｜職業棒球](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EeEx0bl9pSXdUZDBHZC16V3R2VXpjbmYzbW14U0V0c2k1bHk0bURiRU9McVRNVm9yT1RKX1BFTVJKWHMtbTQtd0otUUtRdmx3ejhORjZlYmNiaUxxeGU0RzhLRWo?oc=5)
-
-2026-12-07
-
-來源: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EeEx0bl9pSXdUZDBHZC16V3R2VXpjbmYzbW14U0V0c2k1bHk0bURiRU9McVRNVm9yT1RKX1BFTVJKWHMtbTQtd0otUUtRdmx3ejhORjZlYmNiaUxxeGU0RzhLRWo?oc=5)
 
 ---
 

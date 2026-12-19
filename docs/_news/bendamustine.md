@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Bendamustine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Bendamustine 相關新聞
@@ -191,6 +191,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OVUlWUGQySUlKLV9BaTJpZm5TX2xKVVJXQjJFTlRHdXJ0a1Rtc0ZiSGVGQUZyM3czSzg4a2lwc3BHRTNBQjFOSjEzS3ZzSmdqRjJlZg?oc=5)
+
+---
+
+### [動不動瘀青、發燒是白血病前兆？4 大急性血癌症狀與自測指南](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [Heho健康](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFByZFZ3STlaazdnOTllSGJXbzhIVzZXZzZnZS0zOUo4c2gySnhBbkhDbmRwZUxuSE5GQU00Q0JZUVBuVXlPTjJwMzAxUGJRS1dSdFRzakdDN0lDNnhYSjlJdEhB0gFnQVVfeXFMTWFzdUZhRGpSbE9qanNmTGhWN1JXY18ybFdDc1RySDBjUXY2ek9oUnpVRlh2Y3Y1U1RzSkdJOElEdl9BdWREUXhyRVVNZnZaY3B5cEt3QVU2aVNJZ0trLWhtVFBOdjd4dw?oc=5)
-
----
-
-### [Agenus在2026年ESMO亞洲大會上報告BOT+BAL在五種過去對免疫治療抗藥之癌症中的長期生存獲益與廣泛臨床活性 - Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
 
 ---
 

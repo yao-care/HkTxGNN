@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ofatumumab 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Ofatumumab 相關新聞
@@ -148,6 +148,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [白血病標靶組合療法告捷 七年無惡化存活率衝破九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPeS15UnhWcFFmNHlOZGdlcHY1U21rcXhKTVRuSDVXZGJHNXlxcDdQSG9JeFh5ZjF1X195UWpKQjBtN09WZUJDcG4yUk4wdTg3S1NiWDJtLVVGY01WLWc3dUlLbzJhRmFYbENsemZHcEZMaFlrYTdlUFpVa1V6ZzA0YTNuWUFPd0xUekh3b0dZUDhuSkF3VzhQYWJITDRKaHdCX3ZjWjl5eDU1Y0RsUWNqcXh6b1BBNmFaYTMtTUFBdTNvN0h3RzhxZ2N0V3VqUTkzeTZDMHVVd2xjRFFreWJJaU1GamhKa3NkN2RYQjVZUlhXdmMyM3Z1d1QtdEVWYXVfZWt2Y2RLQjQyOHJiT1VKUXd6LWhkLURqcm9ESlBDSEw4My05ZXp2NnN0cmNrYjdfVVM2cllVRXJuYzZqUndZMVJsOE1DRDk2WGtLejVueWF2M09YeWczaVA1VjY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPeS15UnhWcFFmNHlOZGdlcHY1U21rcXhKTVRuSDVXZGJHNXlxcDdQSG9JeFh5ZjF1X195UWpKQjBtN09WZUJDcG4yUk4wdTg3S1NiWDJtLVVGY01WLWc3dUlLbzJhRmFYbENsemZHcEZMaFlrYTdlUFpVa1V6ZzA0YTNuWUFPd0xUekh3b0dZUDhuSkF3VzhQYWJITDRKaHdCX3ZjWjl5eDU1Y0RsUWNqcXh6b1BBNmFaYTMtTUFBdTNvN0h3RzhxZ2N0V3VqUTkzeTZDMHVVd2xjRFFreWJJaU1GamhKa3NkN2RYQjVZUlhXdmMyM3Z1d1QtdEVWYXVfZWt2Y2RLQjQyOHJiT1VKUXd6LWhkLURqcm9ESlBDSEw4My05ZXp2NnN0cmNrYjdfVVM2cllVRXJuYzZqUndZMVJsOE1DRDk2WGtLejVueWF2M09YeWczaVA1VjY?oc=5)
+
+---
+
 ### [急性骨髓性白血病新療法 標靶合併化療顯著提升存活率 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNNTZuR3B4eGs1bEh6VjNaUmJ2TWNERDA1eldpMUNQajNlWm1UQTAzRGFHWkRic2c1N29FTHI5ODM0WmtlSTNpMDNYVS1tU1VRel9adWlUaEwyVUxLX1BzY2JrMF83RTcyTHhYUmFHOUpZV0NPVEtLQTFHSFFWUlAxZWtzSnExMkhiWHVqVkVQcUdwTHJQdWw4Uy1wNnR6UEllZG5WRjNrUGJ1RGxzVERCLXFzd1dodzFFWnRzelZYaU5yb0x3ZXpqQVdjTmt3U3RrdWFVUGtZTFhRSk9CSmxYNURfajc3NGxhRzc5Nm1ydXBNSTd2dW1LVVNkYnlmVEthZjctMW1HS0NqbHpqQ09ld1J3QUt5UkxBak9HSkVCLUdsdmFrTWd1NUsyNE8yeXZ6a2FtaXEzczRFa2VVNE5MbVRiOFFYMDdkWkNidFZpSE51TVVVWGo3dGJHZ01QNUxLamVackdwdDg?oc=5)
 
 2026-12-16 <span class="news-indication-tag">骨髓性白血病</span>
@@ -225,6 +235,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OVUlWUGQySUlKLV9BaTJpZm5TX2xKVVJXQjJFTlRHdXJ0a1Rtc0ZiSGVGQUZyM3czSzg4a2lwc3BHRTNBQjFOSjEzS3ZzSmdqRjJlZg?oc=5)
+
+---
+
+### [動不動瘀青、發燒是白血病前兆？4 大急性血癌症狀與自測指南](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）；「血癌」→ 原適應症</span>
+
+來源: [Heho健康](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPZDBJcUJZc2tid1BZdGJ6WGtSd1c1VVhJY1Y0UTRxc1QtclM3Tmh5cXpPOEQ3YllqbHhJMXJZZXRneXVFczZXYUpXTklydWZYTHpBRHg0aHlfdXJmdG1xSXVmZDVVZ29zcDI4cUFtUU9nVzFVNG1sdnRHRGgzZWRPdXpwZTlEaG5zay1kT251YkladmJ3MGhPMnY0QnJ6NzVfSFY4dWxEbTNwa001c3MzOVhveE5XSmZiN0s2RFNiRmcyQVIyVjhCdmZQa21DeG1WZUFYSTRGcmpIOWRMZGxMUDdURWNqVUJkbFRTUDY2bEpMZFpVQ3gxazdKaGE2U1FBRVdQYXpDV3JzTlNNZVJESTZNSWVGbTc0UVBzclFYZzQxX3FyQWdxN21ucEpqQmsxaW9ickFNckdKQktTYmpXdjU3ck8wWUNJdEQ0N294WnRWVXFOY2E1U25jbVNzYWFYRWtlajdacm9kUENYYUQ0TThpSUE?oc=5)
-
----
-
-### [【即時新聞】傳必治妥施貴寶(BMY)擬斥資20億美元，併購血癌生技公司！](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZnBMZVRlcndJQUpBZ0ctajVRanRtcGpybDdObl81a3YzeVVhbTNHdEtuc0F6OVV1cVAzSU5WQ3U5ejNleUF4U3FZUktzQUdubnE0SGlicl9lUmQyY1N2S1d0Z04yTzVXdWUxczdRbXNRUllzWlN6V3Q2LTh5MjMtMFJKaTV6U0hybnkxU29PcUs?oc=5)
-
-2026-12-10 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZnBMZVRlcndJQUpBZ0ctajVRanRtcGpybDdObl81a3YzeVVhbTNHdEtuc0F6OVV1cVAzSU5WQ3U5ejNleUF4U3FZUktzQUdubnE0SGlicl9lUmQyY1N2S1d0Z04yTzVXdWUxczdRbXNRUllzWlN6V3Q2LTh5MjMtMFJKaTV6U0hybnkxU29PcUs?oc=5)
-
----
-
-### [Bristol-Myers Squibb 擬斥逾20億美元收購血癌新藥公司 Halia，併購案最快週四公告](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFpZaGlXMHY4d25heV9UZ19pSEtBSXU5UUdibk1qTkxiTDE0UGtLdGQ0eXVUVEp1bE9xRVdnVU1qX1pMX0laRTY4MUEwYnR3Z2ZsUG5VN2JBNVIybDR0bEhpMzRpSjJTR01hSVJXZXdDVzVRdjl2cFgyNHVJRXc4ZjNuV0hlQklzUlRidmNR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFpZaGlXMHY4d25heV9UZ19pSEtBSXU5UUdibk1qTkxiTDE0UGtLdGQ0eXVUVEp1bE9xRVdnVU1qX1pMX0laRTY4MUEwYnR3Z2ZsUG5VN2JBNVIybDR0bEhpMzRpSjJTR01hSVJXZXdDVzVRdjl2cFgyNHVJRXc4ZjNuV0hlQklzUlRidmNR?oc=5)
 
 ---
 

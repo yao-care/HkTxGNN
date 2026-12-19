@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ciclesonide 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/ciclesonide/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Ciclesonide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Ciclesonide 有什麼相關新聞？">
-<strong>Ciclesonide</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Ciclesonide</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（18 則）
+
+### [《新創動態》鼻腔沖洗照護整合升級，人因洗鼻器提升過敏性鼻炎依從性](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeG8zMjkwOXdIaElRVlFXYW9JSEd1RzdfbUJSVXYtOHFlMGZOSEgzQ1ZDeDZOSWY4X0VKMGRrQWVESWhrRE5OZWx3VjhDVFFBYXg0ZkFBMG9NdXFTZjZvb2tfdnctWGpBQ0tDTGI1c0VxRUlGazF2aDhmNTk4NGVKZUVNam81cnR2QUdqa0owR3Z3S2sxeXMzcEc1WUJhbnBxem1ncTFWUHpjQXQ0Q0haWQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「鼻炎」→ 原適應症</span>
+
+來源: [國家新創獎](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeG8zMjkwOXdIaElRVlFXYW9JSEd1RzdfbUJSVXYtOHFlMGZOSEgzQ1ZDeDZOSWY4X0VKMGRrQWVESWhrRE5OZWx3VjhDVFFBYXg0ZkFBMG9NdXFTZjZvb2tfdnctWGpBQ0tDTGI1c0VxRUlGazF2aDhmNTk4NGVKZUVNam81cnR2QUdqa0owR3Z3S2sxeXMzcEc1WUJhbnBxem1ncTFWUHpjQXQ0Q0haWQ?oc=5)
+
+---
+
+### [冬至調體質把握三九貼！鼻過敏、氣喘族適用 敷貼時間、禁忌一次看](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
+
+---
+
+### [冬至後進入三九貼時節 中醫師：不能取代氣喘用藥 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1BVT3ZjYUlubnl3Q0M5WGZIY1dGRzVsQk5lbk5BMUZ0dGs0ODRmbzd4Z25tUHY0aUNmZEYyYUw4Zm5neGlVWWYyN1NxREpOWmpsSHBack1ZQlBKbHlsMzNuRENVYk5PWV9HLUNYNnZkaVZQUWFNbzJlTGRGdnR3NFBCZFFHZklKazZZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1BVT3ZjYUlubnl3Q0M5WGZIY1dGRzVsQk5lbk5BMUZ0dGs0ODRmbzd4Z25tUHY0aUNmZEYyYUw4Zm5neGlVWWYyN1NxREpOWmpsSHBack1ZQlBKbHlsMzNuRENVYk5PWV9HLUNYNnZkaVZQUWFNbzJlTGRGdnR3NFBCZFFHZklKazZZ?oc=5)
+
+---
 
 ### [過敏性鼻炎早上一直打噴嚏怎麼辦？洗鼻用藥與居家防蟎- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWtzTXhQdVpFUFRxbEtDS1F0TlBYN3dYdDc2clo3alk4RW9SVnpLM1ptMFZRNXNyX3NuMVBhZ3k2ZEI3ME95QkFoNGl1TlBoRllMeU1xUEptLTlmRVAyNUl1OVREYnd3NkNFY28ydDRsUGFRR3pLZklZTjJKdjZnN2VnUTJKbzZON2JEMGxPZUl4TDQ?oc=5)
 

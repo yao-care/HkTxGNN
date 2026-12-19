@@ -3,9 +3,9 @@ layout: default
 title: "鼻炎 (rhinitis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "鼻炎 (rhinitis) 的相關健康新聞報導。7 則新聞、10 個相關藥物。"
+description: "鼻炎 (rhinitis) 的相關健康新聞報導。8 則新聞、10 個相關藥物。"
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # 鼻炎 (rhinitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="鼻炎 (rhinitis) 有什麼相關新聞？">
-<strong>鼻炎 (rhinitis)</strong> 目前有 <strong>7 則</strong>相關新聞報導，10 個相關藥物。
+<strong>鼻炎 (rhinitis)</strong> 目前有 <strong>8 則</strong>相關新聞報導，10 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
+
+### [《新創動態》鼻腔沖洗照護整合升級，人因洗鼻器提升過敏性鼻炎依從性](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeG8zMjkwOXdIaElRVlFXYW9JSEd1RzdfbUJSVXYtOHFlMGZOSEgzQ1ZDeDZOSWY4X0VKMGRrQWVESWhrRE5OZWx3VjhDVFFBYXg0ZkFBMG9NdXFTZjZvb2tfdnctWGpBQ0tDTGI1c0VxRUlGazF2aDhmNTk4NGVKZUVNam81cnR2QUdqa0owR3Z3S2sxeXMzcEc1WUJhbnBxem1ncTFWUHpjQXQ0Q0haWQ?oc=5)
+
+2026-12-17
+
+來源: [國家新創獎](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeG8zMjkwOXdIaElRVlFXYW9JSEd1RzdfbUJSVXYtOHFlMGZOSEgzQ1ZDeDZOSWY4X0VKMGRrQWVESWhrRE5OZWx3VjhDVFFBYXg0ZkFBMG9NdXFTZjZvb2tfdnctWGpBQ0tDTGI1c0VxRUlGazF2aDhmNTk4NGVKZUVNam81cnR2QUdqa0owR3Z3S2sxeXMzcEc1WUJhbnBxem1ncTFWUHpjQXQ0Q0haWQ?oc=5)
+
+---
 
 ### [過敏性鼻炎早上一直打噴嚏怎麼辦？洗鼻用藥與居家防蟎- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWtzTXhQdVpFUFRxbEtDS1F0TlBYN3dYdDc2clo3alk4RW9SVnpLM1ptMFZRNXNyX3NuMVBhZ3k2ZEI3ME95QkFoNGl1TlBoRllMeU1xUEptLTlmRVAyNUl1OVREYnd3NkNFY28ydDRsUGFRR3pLZklZTjJKdjZnN2VnUTJKbzZON2JEMGxPZUl4TDQ?oc=5)
 

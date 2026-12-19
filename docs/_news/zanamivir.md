@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Zanamivir 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Zanamivir 相關新聞
@@ -46,6 +46,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [這波感冒拖3周！一票人崩潰「咳爆、黏痰卡喉嚨」　醫揭4原因](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uZmJZbDVxdGdtYi1LQXdEU3JQMFRGWUNOYmhkNU40N3IwSkJGczhNMlBHQVd5UnFxX0FUeElaeGVIenJkLWJYNVlqRU5tN3Ew0gFPQVVfeXFMTmdGazBVdlM0ZWFxb2lLa196T3JxREYzR1JJbU45Z3dUTmVZWUxWd0pSQTkwUFRmMXZSekVxUGFRVko2cU1FQXlrUUQwcUJOTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uZmJZbDVxdGdtYi1LQXdEU3JQMFRGWUNOYmhkNU40N3IwSkJGczhNMlBHQVd5UnFxX0FUeElaeGVIenJkLWJYNVlqRU5tN3Ew0gFPQVVfeXFMTmdGazBVdlM0ZWFxb2lLa196T3JxREYzR1JJbU45Z3dUTmVZWUxWd0pSQTkwUFRmMXZSekVxUGFRVko2cU1FQXlrUUQwcUJOTQ?oc=5)
+
+---
+
 ### [醫sick醫識｜換季鼻塞噴嚏 反覆發作恐非感冒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
 
 2026-12-17 <span class="news-indication-tag">感冒</span>
@@ -66,6 +76,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [小孩得流感、爸媽接著倒！醫揭家庭防疫最大盲點50歲後肺炎鏈球菌風險增！20、21價怎麼選？關鍵在「這」](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qLW9ORHNhTll0QmJ2WkVMNE5adENXQzY1QVF0OUg0QzJ3TF9KLVJ2NlFfWTk2YVF6UGozUkFQdURLNmUzczZJTVl1S2xXaU1nSmMxVG8ySm5JcUl0OEZnUVczVlJJcWFjVWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「流感」→ 原適應症</span>
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qLW9ORHNhTll0QmJ2WkVMNE5adENXQzY1QVF0OUg0QzJ3TF9KLVJ2NlFfWTk2YVF6UGozUkFQdURLNmUzczZJTVl1S2xXaU1nSmMxVG8ySm5JcUl0OEZnUVczVlJJcWFjVWc?oc=5)
+
+---
+
 ### [麻疹「3C症狀」易當感冒　醫：出疹前4天就能傳染](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RY25QUHlRV0pJZ1ZWZWxDOFZtSkFJOEFJbi1TaHVFSUJFMk1jeEliVHhTTlpiTDdMaTBZNk9WbGR1NWVyZFh0RFlIVnV5VDdC0gFPQVVfeXFMTlEyNUM4NDRYY0pjNWhtdzZiLXdpaEU5Q0tER3Jla0ptb3M4T1R4QzR1dEVPaEh0bnRhZ3dtOS0zeVJqNlRMc0stMUh4YzdDRQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">感冒</span>
@@ -73,6 +93,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RY25QUHlRV0pJZ1ZWZWxDOFZtSkFJOEFJbi1TaHVFSUJFMk1jeEliVHhTTlpiTDdMaTBZNk9WbGR1NWVyZFh0RFlIVnV5VDdC0gFPQVVfeXFMTlEyNUM4NDRYY0pjNWhtdzZiLXdpaEU5Q0tER3Jla0ptb3M4T1R4QzR1dEVPaEh0bnRhZ3dtOS0zeVJqNlRMc0stMUh4YzdDRQ?oc=5)
+
+---
+
+### [以為只是小感冒！29歲男鼻塞拖1個月竟變「顱內感染」 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kMl9NMTkzUW42eHV3VlFNdUZxZlFQSDVscnkyUkY3YXZfT0lDZzBBbHctS1g5aDNTX08zSkxTUlZFaG5XM0hzU3l3amZOa3lwTFNsNW5R?oc=5)
+
+2026-12-17 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kMl9NMTkzUW42eHV3VlFNdUZxZlFQSDVscnkyUkY3YXZfT0lDZzBBbHctS1g5aDNTX08zSkxTUlZFaG5XM0hzU3l3amZOa3lwTFNsNW5R?oc=5)
 
 ---
 
@@ -504,36 +534,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMi2wNBVV95cUxNUUw3ZE9jVUZPNGVJdjZCd05aczNKcmFQNlNpckgzVUU5VXY3UGVfRkROMmdoTG5OdzNvbGVTNlpKeGZ5MEVUeTVQeE5UVmlLZUxHU3ZyQXRfcTVwXzJkUnVaQnlJX20zcWJrNVVFMUozUDU1WDV4Z1pZVTUzdk5oSzR1anBEalRsREw4YUJOVGhCT2NHU0pudlBhRHowQy04blRvLXY0blFsSWFfdElkV2dtaW1FMEx6Rm5pUjUyM1V0US14Um95MUpfcFRMcW5MUnFhYmExUjNWaVVZcnVocFNMZF9qUlF3MkQzX3BTLXFLNEMtX0VfNUdJbUtnUkw2NU56cS1ic1RSWnZKVnZoNjB0NWtzenVQeENmdVhfcVJIR01mdC1zdGR4bW9RcENoNW1BQUhDV3BtWkpiVkdZMEhhM0lBd2QzT24wQlN4REZqX2twdUtheTEzNFZ2YlptWFNXb0lGZGNxX3dWU28tajFvS3A3eWNkTTdEMkoxN0dJa2xxUUJza0ZqNmQ5dmczeFA4engzdHgxckRYY2xTaHQwcElIR0lFbVREQ1d4WFE2RWRlNkRsNlpTcnpDVzFCYWx0WFM0Vkd6Y2tKbGowdk9Wd0lwQUVHaW9n?oc=5)
-
----
-
-### [美國疫苗接種率停滯，Griffin：心臟病發後打流感疫苗可降47%一年內死亡風險 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">心臟病發</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「流感」→ 原適應症</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
-
----
-
-### [面對H1N1新流感 中醫的治療防疫](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1h0NW5DS0MwdFhxX0RlYUQ1ekVHTGFudW91ampMM3E1OEhtVEFDYjJPdGJBRl8xR2E4anhhVmNiRng1SDNiTUt3MDNpZDZkMmpzY2RoNDR1RFdOSHhFN2Y0SFVHNUxQaDlFdTRDZUFiWmRhWUs0dkZNRWVmWTNJa0JQNkVHbGNhZTRsb1ZoOXZkMXYxMkJKeDR6cXZGNS1xc0NHWFU3cWdTcjMyeTBpT0tkZWRaUTdfLUM5RjBhSzY0dGk3dk5EVnFVYjlyRDBF?oc=5)
-
-2026-12-05 <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「流感」→ 原適應症</span>
-
-來源: [台中慈濟醫院](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1h0NW5DS0MwdFhxX0RlYUQ1ekVHTGFudW91ampMM3E1OEhtVEFDYjJPdGJBRl8xR2E4anhhVmNiRng1SDNiTUt3MDNpZDZkMmpzY2RoNDR1RFdOSHhFN2Y0SFVHNUxQaDlFdTRDZUFiWmRhWUs0dkZNRWVmWTNJa0JQNkVHbGNhZTRsb1ZoOXZkMXYxMkJKeDR6cXZGNS1xc0NHWFU3cWdTcjMyeTBpT0tkZWRaUTdfLUM5RjBhSzY0dGk3dk5EVnFVYjlyRDBF?oc=5)
-
----
-
-### [市場忽冷忽熱讓人感冒？平衡策略投資溫度正合適](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1YTl5YWdKVWljUE9LUXNnX3FTYWhYYmhHUS04S0MwZTFXSFZjRUdMU3paNFdlTjktZXBHVnk1aEFMVnltMmZiQXhSN21EbGFSSUNkTWo4UlVRZjFnbGtnaXowVVFfdWNPUG1kYTM4RW1SR1lvaVdvXzdTcTLSAVZBVV95cUxNSzRwWmpSX3hBTkhIdUMtQzBORl9VdUhxTjBxaDgtSktXZXAyMFpEVXJTNF8wUW4xcnI5WGZHZnZ3Q3JTa3cwVkZPLUJzNkRBR3A1bkdYdw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1YTl5YWdKVWljUE9LUXNnX3FTYWhYYmhHUS04S0MwZTFXSFZjRUdMU3paNFdlTjktZXBHVnk1aEFMVnltMmZiQXhSN21EbGFSSUNkTWo4UlVRZjFnbGtnaXowVVFfdWNPUG1kYTM4RW1SR1lvaVdvXzdTcTLSAVZBVV95cUxNSzRwWmpSX3hBTkhIdUMtQzBORl9VdUhxTjBxaDgtSktXZXAyMFpEVXJTNF8wUW4xcnI5WGZHZnZ3Q3JTa3cwVkZPLUJzNkRBR3A1bkdYdw?oc=5)
 
 ---
 

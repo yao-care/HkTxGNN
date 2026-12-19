@@ -3,9 +3,9 @@ layout: default
 title: "流感 (influenza) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "流感 (influenza) 的相關健康新聞報導。15 則新聞、1 個相關藥物。"
+description: "流感 (influenza) 的相關健康新聞報導。16 則新聞、1 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 流感 (influenza) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="流感 (influenza) 有什麼相關新聞？">
-<strong>流感 (influenza)</strong> 目前有 <strong>15 則</strong>相關新聞報導，1 個相關藥物。
+<strong>流感 (influenza)</strong> 目前有 <strong>16 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
+
+### [小孩得流感、爸媽接著倒！醫揭家庭防疫最大盲點50歲後肺炎鏈球菌風險增！20、21價怎麼選？關鍵在「這」](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qLW9ORHNhTll0QmJ2WkVMNE5adENXQzY1QVF0OUg0QzJ3TF9KLVJ2NlFfWTk2YVF6UGozUkFQdURLNmUzczZJTVl1S2xXaU1nSmMxVG8ySm5JcUl0OEZnUVczVlJJcWFjVWc?oc=5)
+
+2026-12-17
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qLW9ORHNhTll0QmJ2WkVMNE5adENXQzY1QVF0OUg0QzJ3TF9KLVJ2NlFfWTk2YVF6UGozUkFQdURLNmUzczZJTVl1S2xXaU1nSmMxVG8ySm5JcUl0OEZnUVczVlJJcWFjVWc?oc=5)
+
+---
 
 ### [流感上周增16死　40多歲男發病後好好壞壞「住院1個月亡」](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yRXdjTkpfWEl3T1M3ZDl1SEJ3cFRuS0VYYlhSZnhaMlR3WUdGdGVVMmZJS0VOZFlqN1BHRzhVQnZLcGMySG5wNlhueWJRUm5s0gFPQVVfeXFMUDBONEl6ZVpXbU16bWtoMkZFNENfc2dJWWd3eVoyT3pFNFJKdmdQY0FCWmdYTVczNEtXSEkzU3pfSTN3T0xBc2hjODE2blFHZw?oc=5)
 

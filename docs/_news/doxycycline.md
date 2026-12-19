@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Doxycycline 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Doxycycline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Doxycycline 有什麼相關新聞？">
-<strong>Doxycycline</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Doxycycline</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
 
 ### [網民實測超有效全方位逆齡精華！暗粒/暗瘡消失、玫瑰痤瘡都適用！ - U Beauty](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNMGQ2S0tGQldlNFpJS05MTm5uUHA0Rk9IaWw1SF96dndJajJYNTh6RWJfZktaVjhHWVVtQjdPcGJ1ZUdUYmU5Y2Q5QkhDc2ZKUEF1bUduaEFVOUhQejZlaXcwWF93aWRLZkFCZW5wcFlWazkwazlJSWZGcDh0b2pJaG1oVU1CUHREdG41WEdpVkd1WlpMWnpna2x4SGY3TWp2LXUzcEZUUGFvX3pGNVdvWXpab1FLZ19ZQUFDUnVLZHEtSUJieDdtYm5EWW9RSkNyM1NocWJrTjBsV1BMX052OGdic05oRUNoaEx6Q25wLUU3NmZscDR3QjhXVVJtSy13X1IwdFZucjhGQ1pzM2I1dEh4NE1SWWdtSG5YZVRTcERXZnFJUHhkWTdqVFl4aXhkdjRoLS0tQ1pQb0c2YjdWNGFvSzNoNlBQUnpkX3BNZHJFcDJYOENKd3JnbnM0WXoyM21zaVhfUmgybkZhVVpOT2VR?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「痤瘡」→ 原適應症</span>
 
 來源: [U Beauty](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNMGQ2S0tGQldlNFpJS05MTm5uUHA0Rk9IaWw1SF96dndJajJYNTh6RWJfZktaVjhHWVVtQjdPcGJ1ZUdUYmU5Y2Q5QkhDc2ZKUEF1bUduaEFVOUhQejZlaXcwWF93aWRLZkFCZW5wcFlWazkwazlJSWZGcDh0b2pJaG1oVU1CUHREdG41WEdpVkd1WlpMWnpna2x4SGY3TWp2LXUzcEZUUGFvX3pGNVdvWXpab1FLZ19ZQUFDUnVLZHEtSUJieDdtYm5EWW9RSkNyM1NocWJrTjBsV1BMX052OGdic05oRUNoaEx6Q25wLUU3NmZscDR3QjhXVVJtSy13X1IwdFZucjhGQ1pzM2I1dEh4NE1SWWdtSG5YZVRTcERXZnFJUHhkWTdqVFl4aXhkdjRoLS0tQ1pQb0c2YjdWNGFvSzNoNlBQUnpkX3BNZHJFcDJYOENKd3JnbnM0WXoyM21zaVhfUmgybkZhVVpOT2VR?oc=5)
+
+---
+
+### [小孩得流感、爸媽接著倒！醫揭家庭防疫最大盲點50歲後肺炎鏈球菌風險增！20、21價怎麼選？關鍵在「這」](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qLW9ORHNhTll0QmJ2WkVMNE5adENXQzY1QVF0OUg0QzJ3TF9KLVJ2NlFfWTk2YVF6UGozUkFQdURLNmUzczZJTVl1S2xXaU1nSmMxVG8ySm5JcUl0OEZnUVczVlJJcWFjVWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qLW9ORHNhTll0QmJ2WkVMNE5adENXQzY1QVF0OUg0QzJ3TF9KLVJ2NlFfWTk2YVF6UGozUkFQdURLNmUzczZJTVl1S2xXaU1nSmMxVG8ySm5JcUl0OEZnUVczVlJJcWFjVWc?oc=5)
 
 ---
 

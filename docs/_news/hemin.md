@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Hemin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/hemin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Hemin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Hemin 有什麼相關新聞？">
-<strong>Hemin</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Hemin</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/hemin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [助血友病友一臂之力！新樓醫上線公益捐款 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeW81ZGstcld2RF9rb19jNW9LcmpKRTB3WXBZRXVIMmxzbW1YWWtPS0QzV1Y2YlJhR19mM2FDR215d1prT3NkS0VZU0ZLR0NldUl0VFQySGUtZHo3N0Q4ZUk3YUZHTHpyY0tsRW9GRFh6aEc2ei1PeU9uTXRfazFSZXRBemhtdlFmbmkxcFRDOA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeW81ZGstcld2RF9rb19jNW9LcmpKRTB3WXBZRXVIMmxzbW1YWWtPS0QzV1Y2YlJhR19mM2FDR215d1prT3NkS0VZU0ZLR0NldUl0VFQySGUtZHo3N0Q4ZUk3YUZHTHpyY0tsRW9GRFh6aEc2ei1PeU9uTXRfazFSZXRBemhtdlFmbmkxcFRDOA?oc=5)
+
+---
 
 ### [助血友病友一臂之力！新樓醫上線公益捐款](https://news.google.com/rss/articles/CBMiUkFVX3lxTE42TGd5ejJ0aGxoXzZDZGFPSzk0TThTNmFHM0VRaFdiYjFJM1JxOVY2aGJWajQxNTBlbmw3WHRmUHpXZnZIdlJoU1RGZUJXbmJCWGc?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cetuximab 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Cetuximab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Cetuximab 有什麼相關新聞？">
-<strong>Cetuximab</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Cetuximab</strong> 目前有 <strong>24 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（24 則）
+
+### [皮膚鱗狀細胞癌](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iTFpvTm8xWFJkYklSaGVieTBYU24weXNmWDJIUG1BQkxTdlM1anNnZEMzMk1NQ2cyQUw4NlNYaFljWUNER3lDVmROdVp6eUU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">鱗狀細胞癌</span>
+
+<span class="news-basis">對應：「鱗狀細胞癌」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iTFpvTm8xWFJkYklSaGVieTBYU24weXNmWDJIUG1BQkxTdlM1anNnZEMzMk1NQ2cyQUw4NlNYaFljWUNER3lDVmROdVp6eUU?oc=5)
+
+---
 
 ### [父子吃素仍得大腸癌 專家曝3缺口：不吃紅肉不等於0風險](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVGN1d25Yc0o1VWFHNzBmNncyV1M5dUIyQ3RXYVBMRDJCTzdQSlc0aUZscVZxQVJ0LWtpaTI4MmJHeTlJLU9YMmF3aGx3N2oyUk1sTGlFTG91LWUtNHdweU85bVNBSUdCZjFyRURn?oc=5)
 
