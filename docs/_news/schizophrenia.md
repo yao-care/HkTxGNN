@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "精神分裂症 (schizophrenia) 相關新聞"
+title: "思覺失調 (schizophrenia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "精神分裂症 (schizophrenia) 的相關健康新聞報導。10 則新聞、12 個相關藥物。"
+description: "思覺失調 (schizophrenia) 的相關健康新聞報導。12 則新聞、12 個相關藥物。"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
-# 精神分裂症 (schizophrenia) 相關新聞
+# 思覺失調 (schizophrenia) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="精神分裂症 (schizophrenia) 有什麼相關新聞？">
-<strong>精神分裂症 (schizophrenia)</strong> 目前有 <strong>10 則</strong>相關新聞報導，12 個相關藥物。
+<p class="key-answer" data-question="思覺失調 (schizophrenia) 有什麼相關新聞？">
+<strong>思覺失調 (schizophrenia)</strong> 目前有 <strong>12 則</strong>相關新聞報導，12 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「精神分裂症」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「思覺失調」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -48,7 +48,23 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（12 則）
+
+### [綠葉製藥思覺失調新劑型獲FDA核准 打一針管六週擴大給藥彈性](https://news.google.com/rss/articles/CBMiREFVX3lxTE42NU1lWGwwd2Q4SDU1b0EzUlV5c2ppeVdDS2JjdUZPY1ZPODZIeV9SWmd6YXhxS1p0ZGczcEdXc3BVMXB5?oc=5)
+
+2026-12-16
+
+來源: [民生電子報](https://news.google.com/rss/articles/CBMiREFVX3lxTE42NU1lWGwwd2Q4SDU1b0EzUlV5c2ppeVdDS2JjdUZPY1ZPODZIeV9SWmd6YXhxS1p0ZGczcEdXc3BVMXB5?oc=5)
+
+---
+
+### [綠葉製藥思覺失調新劑型獲FDA核准 打一針管六週擴大給藥彈性 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMingNBVV95cUxQYTFrU0xESVFnbF93a1p2dEthOEtteEViS2piaGQ0d09vakNTSk5yMlBEUExJTWl0YzNhQldyWFd4eXhNcm9NSGt5M3h6Qmowa1hqU0RFWmpXQWhNcXMwUWNJZkJpcXQwSm8wWFc5SG1YUVpIMElCWk52bFFJTURlczk0Mzh5LVBRTE5fQjZPOUdwZ0tyWkJJXzVuaEZWcVhDUUZHMHd4ZF9OanJiXzgtVU02QWxIV2dOdENFOHhEbTkyY1ZBUDNUYkdLOV9fMjhpTFJ2N0tXRmxLSnE4NXFjWHVld1hiMXlpWlU1VlV3dnp3NHdXOGotRDg4MVdSX095ZkhhQ0V6VnBqOUtENWdBc29ONjQwWmRKWlJndzRZandlMXBvbGVPOURDSFhUOEx3UTRJdXB1NEI5SG91YXFtY0tvbl9SWmhza2ZFeEZIU1lCU3ZsRmNSbkNPMUJDeFJjUW5WTjJzdDMyOUhXeWZXXzZVMmdxUnZBNFgtS2Q2ZzZsdG05Qk1NNFJkUG5FdW9obGt6N3Z2M3g0c2dRN3c?oc=5)
+
+2026-12-16
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMingNBVV95cUxQYTFrU0xESVFnbF93a1p2dEthOEtteEViS2piaGQ0d09vakNTSk5yMlBEUExJTWl0YzNhQldyWFd4eXhNcm9NSGt5M3h6Qmowa1hqU0RFWmpXQWhNcXMwUWNJZkJpcXQwSm8wWFc5SG1YUVpIMElCWk52bFFJTURlczk0Mzh5LVBRTE5fQjZPOUdwZ0tyWkJJXzVuaEZWcVhDUUZHMHd4ZF9OanJiXzgtVU02QWxIV2dOdENFOHhEbTkyY1ZBUDNUYkdLOV9fMjhpTFJ2N0tXRmxLSnE4NXFjWHVld1hiMXlpWlU1VlV3dnp3NHdXOGotRDg4MVdSX095ZkhhQ0V6VnBqOUtENWdBc29ONjQwWmRKWlJndzRZandlMXBvbGVPOURDSFhUOEx3UTRJdXB1NEI5SG91YXFtY0tvbl9SWmhza2ZFeEZIU1lCU3ZsRmNSbkNPMUJDeFJjUW5WTjJzdDMyOUhXeWZXXzZVMmdxUnZBNFgtS2Q2ZzZsdG05Qk1NNFJkUG5FdW9obGt6N3Z2M3g0c2dRN3c?oc=5)
+
+---
 
 ### [视频 | 哥哥精神分裂症失踪逾1年 女子转错路口竟幸运重逢 - 国际 - 带你看世界 - Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZE40SVM1ZUtQb3d3Z2xzVFRxb1pxbFliRGZ5YTdpbnpqOVVMblNlRVBkYWJMT1Y1VGV2aGw4Nm9mWS0xazF2QTdibWlJaS1STkJnRVNDTXdEcVpXSVprTkhVMW9kNzcwR3B6WldhWVUtOXVVMzhxaTJBVF9JYnZmTzhzbUI?oc=5)
 

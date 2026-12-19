@@ -1,7 +1,324 @@
 {
-  "generated": "2026-12-19T05:33:53.636048+00:00",
-  "count": 764,
+  "generated": "2026-12-19T12:40:33.878478+00:00",
+  "count": 811,
   "news": [
+    {
+      "id": "1e652b956c57",
+      "title": "專家提醒慎防聖誕心臟病 節日期間應注意保護心臟健康",
+      "published": "2026-12-19T12:00:38+00:00",
+      "sources": [
+        {
+          "name": "巴士的報",
+          "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOVVdiR2FfRld2T0hLb0NENGRYWTNGbjVoMTFFaUdpdXljQWhnRUY3d0NFRnF3NVlEN1dPZ1JBWjhzVDl3RXhFdlp3bE12cDUtYmg5SVdTZnR6YlhsOWlnQk9ycmRLUUF1cDZodVN1bWU1d2dBTVpFZW1yLVpucUdhanRpSlpadEJGQ2VPZXpGZERiQUlGblN1OFRUYnBnZE1YZHVKWEhGQmkzSFZCS3c4X25PLUJMcnhXNXhGRE9ob0dJbkR3UmJvMEZFMGcxVUcweGtJWmVLRC1YTlZHd0ZOMzFoWmYyZ194SFRhX2pQZms0YmJNRFd3Uk5XQmlVZVB5M21NZnhCSzdpQWlBRVBqRFFnUDhzU2x3WHZaNzlFR1ZnbTBORzFkSjJhMWp1NE53X0h6TDVvU1plX29mYzhPUHJWQjM2aVZMS3Q2eXpWSFVUVnJfckk1MG44S3BDZnZ0ZUpjZlVid2hlWW5jMXlB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b3155dfdf92",
+      "title": "心衰竭有望在家追蹤！手機如何讀取關鍵指標？答案藏在這個設計",
+      "published": "2026-12-19T09:34:00+00:00",
+      "sources": [
+        {
+          "name": "自由健康網",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sWkFQUTdTNkhid1I5SGxPUGhfRllqaVBjVVlBd2xIVkdNN0E5OHRCeFNLWHl1WHRTM0RsR2VfaWRzY1E1dlhDTHhQVnkyQUpUd0toZHJoZ2JzNTRNaTBlVjdOZzA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "心衰竭",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "84eeaa88b7e1",
+      "title": "討論牆 | 智慧戒指 Oura 攜手美政府 開發心臟衰竭預測 AI - LINE TODAY",
+      "published": "2026-12-19T08:21:40+00:00",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EeWFLZzNOTE5PSjJ4M1YydWprSkxRTFNScG1hVG1uNEt2RFhFeUNLWjZON0JLUzlWWVF2UE8yaXhUeWVWeUtLS1BZUnBxTnFpSkdzOVpCNW41ZllBYzNIQkNoODk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "心臟衰竭",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2cd53216bfb",
+      "title": "智慧戒指 Oura 攜手美政府 開發心臟衰竭預測 AI - 商傳媒 - SUN MEDIA",
+      "published": "2026-12-19T07:31:17+00:00",
+      "sources": [
+        {
+          "name": "商傳媒 - SUN MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOeFlNWFJ2YnlfSWJ2UmJUVy1DaXlhQm11cGhKLXlMNWdaWi1NLUtqa3F1WVpQWldYWXpldXJMQnFxSkE1RDJkaWZrNkprdENDTk9DRmQ5YTJYd2JvNHJBbGtLZTFXOFpUcEx6NjdCX1lnLUJTMC1oUlM3cko1SnR2eTA4NFZhUEdaa21NQm1JZkxqQWxuVkF6a1ljbzdxblZIZENkcmM0T1RUeUM4NXA5Szl3MjVnNW05OUNwSkFYWmxHVHJlOUFpOExfLXRpdzNoRW15WjdxdGlvSGhkRndfblRhb0ZONXplMGNDbUdfVDY1T0JYTloybU9kb3IxeS13NlppYVRMUkROUjIyU2Zyck8xbnZJRFR2OWpsMHdaNnJScFJOekdVTUNBS0xTX0NuaEFOZi1xQW9SLWV5b3lsZFE0WDFHcUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "心臟衰竭",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "378ddb8e9ef4",
+      "title": "討論牆| 女性心臟病不只症狀不同！研究揭治療反應、用藥策略也有差異性別醫學成精準照護關鍵 - LINE TODAY",
+      "published": "2026-12-19T02:00:36+00:00",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ib3lvYTRBYTM1elRNN20tTmlJT0NZS092VklKZFF4WmE2U19UT2VqU2lITTlGUVNJUHpaVjhqemNHVW9Hd0F4c01ob3V6bklXSzh5RW1HRlloQURZRVNPU2NBTDY?oc=5"
+        },
+        {
+          "name": "信傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UFJ5TmRLVHQzS3B5MWpIVDFBR2p4X1lINDMxUHVqNnZZVGlXODRCZm9SZzVxdUpDMWlGRmJmV0QyR3hOUU8xemo4QlFiaE4yWVdTV1FCekxBdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d6056e9332c",
+      "title": "美國企業輕忽強迫症 醫療與隱形成本每年虛耗 510 億美元 - LIFE 生活網",
+      "published": "2026-12-19T04:37:38+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNSDdxNGJOV3pYMlRQZUhiblI2cF9MOHhkQlVZaHA1UlVKVXhFekRKbEZBenJwd3V5dF91akgycDJOSVl0Uk5BQmZ0MHhySDhpbHZyUUp0cmF3a0U2RFZEcnBYQ3k1SWRsNThlQlcyUnhEdUNNb1NkSGlCRnlnQ1J1VzdJQWhxYW5NUVItdHJ3R09aQ1BVRGQtN2ZBU3hXQV90NENLZ2FsVzFPZnZvUzYzRTNjX3Z0V2xEWU9vcnRQOHpETmpxQlRpOFVpeGZTNFdqNDc0b1gtWkNTRmVuQmNpdlJlZGdRQkNNZW01OXBNYzRBUE1qelN3cC03WF9xMVdnS2FhdHF5LWlHM1NCVG0wckFPR1UycFFCWmYxSEdteUs4aW1PTE12NG1IYXQzWXU2Y3l4MVZGLUZVWG5rMFRZNUxrSHQ4b08zZC11TElqazdzVUZUWUVYOUJkaE5jZ0FFTVFv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsessive-compulsive disorder",
+          "keyword": "強迫症",
+          "related_drugs": [
+            {
+              "slug": "citalopram",
+              "name": "Citalopram",
+              "url": "/drugs/citalopram/"
+            },
+            {
+              "slug": "desvenlafaxine",
+              "name": "Desvenlafaxine",
+              "url": "/drugs/desvenlafaxine/"
+            },
+            {
+              "slug": "duloxetine",
+              "name": "Duloxetine",
+              "url": "/drugs/duloxetine/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42333982208f",
+      "title": "年底聚餐多恐誘發心梗！ 醫：胸悶、冒冷汗別當吃太飽",
+      "published": "2026-12-19T02:01:50+00:00",
+      "sources": [
+        {
+          "name": "四季線上4gTV",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXTUg1RlU5VjZRdXJfcWpqdEdEWFBCV2NXaEtqVVFPdkxrOEhGSVJPZWROSlRQejRGaUFfbGZsYmdfV1FhMFZQaGE0azM5XzFXM2F5Smtaaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心梗",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "42052fc9d84a",
+      "title": "美國發布新版心臟病預防指南 風險評估下修至30歲 - LIFE 生活網",
+      "published": "2026-12-19T01:38:05+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPUzl1SER0c29FRFExc0FxR1JWRlJDZHIyTGV2VzlrWmtjQUo1QzJwYjVlN2F2VnNkUTdjT21sdmJnVWhYcC14b0wzc1BzWnNpeTI0WjdGZFV3cl9mYWl0RUFjZkxYVXozRmZIdE1OSHdPU1E0Mmk1T1IyaUVMSmNZOFJqamVRVUJ6WkRaeDlBOWlqU05SNkI5cm9OekRqVmdvX0tuM3ZsRGJYUWpIUDlpZ3J5aUJoWUdocTNpUGpkQk54alZYOTAxVG4wc29DcFNjOHkxUTRGdjlMWm0yWG1qMEkzclpCNnl2WmpxbUJYbU1aM1VPd0JmNE9VUl9Tb1NDcGlsZXNZaUdwVDZpeEFKS3JCbnE2NUp6OHFGYlpyZUlfWms0NGt1YS1oLS01ZDViYUhaMVVGd3dpR2pEYWFXWjI0SFRZdk0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6721c713b125",
+      "title": "寄養家庭︱吳雨霏罕晒寄養BB浸浴片3子女爭住餵奶零呷醋 因細女患先天心臟病決心回饋社會",
+      "published": "2026-12-19T01:00:00+00:00",
+      "sources": [
+        {
+          "name": "香港經濟日報HKET",
+          "link": "https://news.google.com/rss/articles/CBMitgRBVV95cUxOVU05YklvaEstZGRqTWZldzg2Qml6Z3FRaFFFS1I1WXFEblotaU9kdk5TYjNWR3hHb2pyaER4YzJzOWhaOXlUZWNGYjlzVktFdDgzS3FobzFGNDhlTDhoaUlEc2J3ZWlSeEt2b1R3S3NWNkhMamRVbW9qbXRZem85ZjVpNWwwX2NKQWVwWTN3QVQ5QUxQcFJuWXJWeWZhQ0ZPLXhPZW1lUjM1YjlUUlFfM2NhQ2VnR0hlWVAxZzhZR2hId1FzUDlVei1KSHJ2YTgxX1ROdmV0N0xGM0VCS2FZbWtNQm1uZThEUDFwell6RjFhRDZfMm5QV3R0Ulp6clJSNzFsWXVwSTg1bXlKTEFxa2kzZ051WnpfVkZhNjk2TE54T2NmS2tYamFEU0plNzFTdU9ncjdXQS1KZEZfR0ZKSzNPbHBkZ09fMGt2M3N6aUNKODJvdUZKNEd5RlFsTzVXZkI0Mlh3cVdBZi0xRmtRNGJBRVIyS1ozWGhoUmhsQ1VxaXp4T2kwOFMwWDlwRHE3dk9EYWM2OF9EUEhqTnA5N1hNdXZFUHJXbWVfN01LbG1pVVp5QzV4ZmNwTXB1c1BCdklUMlRIeUpXTXViVHctRmwxV1N3dS1tLXpEWTl6ZkozYUhFczNpbTFkOXVBUUItY09jR3NFQXl6eFM5LTdRblgxZFo2U1REdm95WkZTems5OFVxaG1wSkUyaUprRTM5cFd6RzZrRFpTSjlxX0xOdWdiSGhwUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f91ee0624de8",
+      "title": "台北榮總啟用AI訓練雲，將整合4類醫療資料研究心臟衰竭",
+      "published": "2026-12-18T22:30:00+00:00",
+      "sources": [
+        {
+          "name": "maygoddejia.com.tw",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SNE1aUUFhdWM1TTZSdmdfR0FGXzM3VkVaakRPamllX2lPTGlGekdSYjYzOFRtZklIaWN5ZEllRGl3cjh5enBiVzU5RQ?oc=5"
+        },
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOMHpMYklsSGF5RDNidkcyWVY5TmRGQURPQlZYZjY2TF9ueWR4Yjd5R0dtaFNXb19aU0ZfTUVFQ3R2dWV0UlpXYUszNDJLdjdqMURucFFpT1hQMExlYTF2OHZ2bzVRdjlZY2JsSEt2dk9MWXA3V0N5N01ObG5UbWRDMEI2NXdlZGFaWm5WUEMxMDR3dDM4cjVwR0Y4U01FYU05U1VxRW1PUTNNdVplWGZYQzN4Qm5yVVprdlBpdzI5YTN6M2JULXdubmFNd21XU0E3M3JvWUxqMmJWd0ZjV2tmb3hZd1JYZzZ2a2dOXzJfRTZXVzg3TEtYQXd3MTBLRkRubWw4UGJlLVo5OXR4MUI4THptYmJKbjdIcDEzdnpXejhCb1BPM0pjTldiMVlseFBQSmZld29yU3A0d240MHR6SGdUMVNYM0gzSk42aXR1Z3Z3QmxpUU80eWN4QWx5NVpF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "心臟衰竭",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a0863f6e9c3e",
       "title": "葵涌醫院新大樓開幕 「治療村」助精神病患 陳健波：是香港的進步",
@@ -22,27 +339,202 @@
       ]
     },
     {
-      "id": "c691b2d9f484",
-      "title": "皮膚鱗狀細胞癌",
-      "published": "2026-12-18T09:00:37+00:00",
+      "id": "3bf660998d2f",
+      "title": "喉嚨痛到流口水？小心急性會厭炎鎖喉",
+      "published": "2026-12-18T12:47:00+00:00",
       "sources": [
         {
-          "name": "三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iTFpvTm8xWFJkYklSaGVieTBYU24weXNmWDJIUG1BQkxTdlM1anNnZEMzMk1NQ2cyQUw4NlNYaFljWUNER3lDVmROdVp6eUU?oc=5"
+          "name": "東森新聞",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VMzhpRzcweElnM1U1bXVYaThWeXo3TlBTblZ3Z2xPWnVjLXRNU1BqTUQwVHRiRi1QcXdHWkl6NXN3UUJSTHpkeEQwejAzQWF5T3dtUw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "squamous cell carcinoma",
-          "keyword": "鱗狀細胞癌",
+          "name": "epiglottitis",
+          "keyword": "急性會厭炎",
           "related_drugs": [
             {
-              "slug": "roxadustat",
-              "name": "Roxadustat",
-              "url": "/drugs/roxadustat/"
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "aztreonam",
+              "name": "Aztreonam",
+              "url": "/drugs/aztreonam/"
+            },
+            {
+              "slug": "ceftazidime",
+              "name": "Ceftazidime",
+              "url": "/drugs/ceftazidime/"
+            },
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "fosfomycin",
+              "name": "Fosfomycin",
+              "url": "/drugs/fosfomycin/"
+            },
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "phenoxymethylpenicillin",
+              "name": "Phenoxymethylpenicillin",
+              "url": "/drugs/phenoxymethylpenicillin/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "cd6dd7ced33b",
+      "title": "心肌梗塞好發清晨！心臟科醫師揭5個晨間護心習慣",
+      "published": "2026-12-18T12:23:37+00:00",
+      "sources": [
+        {
+          "name": "經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwZnQ3NFJSeHN6Y0pleXFSaHU4WlBEZDFKMzR0UUFTeklMd3hLQ1BaS0oxMEZNZkxLSm14SU1SZWJKRE45M2FiNGdZcWxDNGZ1YnJENE95T21pd9IBX0FVX3lxTE1DQ1pJOTBWMmVGR1ZWTTJMeHRrV1pTaHBBaG5NQkxZWGstdERtMjhzZkVmU3NMTU85VXY1VUdxNWhZdDIwaGlXRjMtUndCT0gxVUNRMFBXUU42aFM4Y3Yw?oc=5"
+        },
+        {
+          "name": "經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DQ1pJOTBWMmVGR1ZWTTJMeHRrV1pTaHBBaG5NQkxZWGstdERtMjhzZkVmU3NMTU85VXY1VUdxNWhZdDIwaGlXRjMtUndCT0gxVUNRMFBXUU42aFM4Y3Yw0gFfQVVfeXFMTUNDWkk5MFYyZUZHVlZNMkx4dGtXWlNocEFobk1CTFlYay10RG0yOHNmRWZTc0xNTzlVdjVVR3E1aFl0MjBoaVdGMy1Sd0JPSDFVQ1EwUFdRTjZoUzhjdjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心肌梗塞",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "00b3b4dda219",
+      "title": "討論牆 | 年底聚餐多恐誘發心梗！ 醫：胸悶、冒冷汗別當吃太飽 - LINE TODAY",
+      "published": "2026-12-18T11:11:35+00:00",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkcjdzWl9qa0doTzUxN0FxT3dQbmwxZ01wbGppdzBrb014RXRPeFdPVmd1VFRLSDVzLW1GM1FZSDJ0OWRWb3BZTGtRVHl6S0RmUlpBMU91Z05RTWxMcFoxQTdoT2E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心梗",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7d0c336e0efb",
+      "title": "新增7款新藥獲「1+」審批註冊 包括心肌病、晚期肺癌及精神分裂藥物 (18:45) - 20261218 - 港聞",
+      "published": "2026-12-18T10:45:59+00:00",
+      "sources": [
+        {
+          "name": "明報新聞網",
+          "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQT1Y3MHlnZUZCZEJuWk83dU9xcThtVERrVV9tY0lZUUpydVo5M2JpRF9ZeThVN1dPTG5YZW9pMWt0NU1QTVREdmZPdWdPa1R3cUVIVWJuR1dtVF81aW9fVlhIazhjRlFLNFZXNzI2bG10eDRTaWhoLVlQNUVWOWRZY2tiSXlyTHREUW80TldkbnNoRUw4SHFKLUFaakNpRHdhSVc2eEEtQXlxRVY2aGVPWjZzNkpNNm0zQ2FXaHNVUWxDTEYwTzd1eG10bndheDVELU5RRHJVdTRVLU9uaGRkbzZaOXpXYmFQMXJlRlNjVjdqUDB4Qm04d0loRFI2bVFLcmNHZy1vdHhMMmMxR3Z0WDFSMnU0SFFuanpiSnB2NkR5RldrakNlWENYc1RRaFA1Vy05TnhlVlFoZWplSmpUU3NqREMzZlgwdUdQVlJwRjc5ZkROcGRSTlJMdWFadzNOeWdkZlo4YkVUcUJUeWhOMnhCdW5ETndteXdhUlYwQlc1RnRfdHIxMnZubUVCcEJZRFhDR2Y1cTlzLWVPUEd4Qy13alhkcG9IazJ3RFJBN3RHMGlEZEplMFVIeXd4NFgySms2eTV0a1R4czFTOWJGSkZ5MWhwWlAzY01sZkR1d3RCaE1fTWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺癌",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "mitoxantrone",
+              "name": "Mitoxantrone",
+              "url": "/drugs/mitoxantrone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "心肌病",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee81685914d6",
+      "title": "討論牆 | 糖尿病、心臟病4大慢性病是共通元凶 醫曝2招有助改善 - LINE TODAY",
+      "published": "2026-12-18T08:28:57+00:00",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1raTQwaW5ZdEU4VDRWZGJaR1oyRXl1NU1FUlY1cUsyVkRiNXZsZG5UT0ZFUXJIYzBGRGhXcEoxQWx2WHJTUWlfdW00cGJleGpyZkZwLVhiZ0RIMXYtYXlpZWRERVI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
         }
       ]
     },
@@ -71,6 +563,1076 @@
               "slug": "telbivudine",
               "name": "Telbivudine",
               "url": "/drugs/telbivudine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a8b057a64ce",
+      "title": "「1+」機制再多七款新藥獲批註冊 包括治療心肌病、晚期肺癌等",
+      "published": "2026-12-18T05:56:34+00:00",
+      "sources": [
+        {
+          "name": "i-CABLE",
+          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOQm5oZmhrbzdIRHh4M0hISTlqV0JmVG9tUm95SjJZQzJ2cUNUemtMSFh2NGhLTDdnb2NzMmxOTjJZNm5wYVBqYVNMQlpQTVJOd2RkOVhPMjVzQmtDZ2RRUTZ6dG1EUXFydnYxajN5c3FfbWk4eTlOMlZMcDVWa293d1lhbzFBbnZPUE1wQkt1U2IzR0dCQjJRaU85dk5OaUZ2cndUbFBKMWR0R3FLeWE3Mkk4X2loVjMxQURDdlByeWZXdU1ETTVqOHNWbFo4cXE0UzlwTHg1ckwtWlZLNkZGa05aelZuWTdjOUx1eW14RHlLbmt0UEpaNF9vbWRYUXp4SENrS0JXblh0UWhURVBSeEQ1Wm5JOGF1bWFOdWRWNzBycW1wd1BucXVhOFVncVZYVU0zbVBpZ0V4NThoN1JaSzFtRTdmdEFJeWZDZkoxa0FvSVdZTDZUWFlLNVpEdUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺癌",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "mitoxantrone",
+              "name": "Mitoxantrone",
+              "url": "/drugs/mitoxantrone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "心肌病",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3508be93a9a8",
+      "title": "更年期胸悶是熱潮紅？心臟病？醫指３觀察，發現警訊速撥119 - LIFE 生活網",
+      "published": "2026-12-18T05:49:01+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPaWpIWDgwbHkwYlVVX3FXTGNrODF2cHVsU2t1Skl3YnFTbXVRSDN5TWFkSnhkUHgyTU9mQVpQREZFb1psX2ctWUdRcUYyZkdrSTNqeGRMUHpDai1ZZkVTWTJvUTZ2dmJTOUNraE50QmxJdVNxeFRuQlQ2dnh0SUhpd1A1Y3drTmhKa1hXd1NURDNVd0dfN0dWd2tyVDJWNkdubXotRVhQV1JoQXZtajAtdkFTRXJkdGdiQ0pKd1VqOVpMZ1R1cjdsc2tEam9XSnY2VTNqank1a0JmZU1UR1ZLaXZIUW5jZDNEZjE2UXJWWE1fUUJvNVQ3Ym5WMEpDaFRLVkxiSUJURGx2RTh6aHlKWjQ1bmhreWtBMTNGRlREalZqOVYyT1RkNGhNM0M5amtBRW04Z0x6RFlwSUxhd3ZWVGc1cGJGcGNNRmd3amNjdmN3QjltZlEzOGdUNkhhbjY2ZVZv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3e6cf45c8d6",
+      "title": "57歲導遊爬知本「好漢坡」猝逝！帶團走600階突倒地…熟齡族登山別輕忽心肌梗塞7大警訊：胸悶逾5分鐘快就醫",
+      "published": "2026-12-18T04:19:00+00:00",
+      "sources": [
+        {
+          "name": "幸福熟齡",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16Zk1HWC1fUUNqVTZjMTlPOV8wdG1hLXNsS1Y3R2xQOUNQUzI4elJpZVgzZC1ZcVZNV2E2SGljektRbkRWbEpRekxsVDFMZEtwXzV4dmZyd1Z5d1ZFUlVKTTZkcEpkRWxGNjlmZFVKVGJ1eW12eUFZc21ldw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心肌梗塞",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a10ec04f39ce",
+      "title": "反覆發燒不一定是感冒！心臟瓣膜長「菌塊」恐引發血管栓塞，醫提醒「3類症狀」別輕忽",
+      "published": "2026-12-18T02:45:28+00:00",
+      "sources": [
+        {
+          "name": "良醫健康網",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRWhtUTBQTDFJNTYyR3FnMGx0VzRxbVRKN1p6eXp1MXdxQl8wMFd2eThuVlBHR01BTnREMVNNci1yVDdLdkRrZENEMldFS0ZOcVNZRklSZlpGVXpQM2d0RFk1Um0wdmNlWGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "27cd61a67dd6",
+      "title": "勃起功能障礙與內膜異位症成心臟病警訊 美新指南示警生殖健康風險 - LIFE 生活網",
+      "published": "2026-12-18T01:07:10+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxNTkg0QkVib0pBdHZCTlYyUGRIZWxSZmt5RDhoRkgxX0xNZmRBbXk1czlXR1YyM196eGxrR3FZYXVreTVzSTUyMlFPWjBSV1E5bUZHVUZ5a0pCT0dqTEM2ZERpTjdNT0ptWkV6NXcxN0pYQ3N1N05ZMzlQOW9IaG1seDRreUc4T29KS214VkpJMzg0YXBUZHBFcUZYaE15Y2Z3OHRmSVdxYk1VZHN4Y1M0N245N3dzS3p1REpJY1NyMDhMMjdycDRhOU9ZU2RtY0ZQNUZwdk1UbWpjS0JzcTV0MmhkclVNQ0ZreUlmQW1OUTRSOG9tVFkwZUNWNjhMWHpmdVZfd3hkVjl2Mi1KWXRnRWFReVVaNGZROWZzRVlia1VSQURRYU5VaXY3NWF0MGlSc2JMN0ZzV1c0Tnd6RlU3OURaeWg5U3NPeEFMNU5sV2NCUGl0TzRtWEM5YVhBSzFSVE12T0w2UFhuUkFoSDZ6UV8ya2gzQXIzM2tvTExYWldLQi1wMzNuT05iSU84SnNCTXpjaGRjUnR5c0JQNW9LVlhwQ20?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "erectile dysfunction",
+          "keyword": "勃起功能障礙",
+          "related_drugs": [
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e511612b0f10",
+      "title": "調查發現心血管病患疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗",
+      "published": "2026-12-18T01:05:26+00:00",
+      "sources": [
+        {
+          "name": "healthyD",
+          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "肺炎",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "507c5630721e",
+      "title": "流感症狀有哪些？發燒、痠痛別當感冒，醫提醒高風險族群慎防重症 - PChome Online 新聞",
+      "published": "2026-12-18T01:00:00+00:00",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR21zTUFlS3EzNHBHVHpHMERKQVpFVjd1cUVaZW9rWWdhWjROcU9EdXFkM2dDc3FOT3NkT0lWcHV4QkRKdEZDZ1lURXVCWFF4alVDTGQtNGlveC01VjFnTG9jS3dFSW9SX2locEFYU3dzeE1RdnZhR3MydFpUUkZXTFNVN0U1WFdmWWltaU9Fb1U4UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2eca846ea79",
+      "title": "急性心肌梗塞｜40歲壯男冬天踩單車突心梗！心臟科醫生：有運動習慣非免死金牌溫差大慎防「血管抽筋」",
+      "published": "2026-12-18T00:55:25+00:00",
+      "sources": [
+        {
+          "name": "healthyD",
+          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNM3BMdUd6SGdJV1pyTC1fcXVFZzZGYWdaZDB1bzdZcWFjVDVyejJGT0Z6eXJPa0pBaldOVUVIZTlValE0OS1RdTU5Z0xtYWJXS19FbEFfWDhXSnlWb203MlhVYmRudDk3WXJJMGJQOGZrNFBKbVF6ZW9mYWE3RUhMLS11bVRGYmV4Xy1kdzhfNXZuQ2hmV0szNHU5bElKdDdXeENfU1BSbl9ZS1BndkpxX3R5NWxoMjJpRUlJeGZSejEzSHo3LWdOVV85OWh2Q2pDQnRnMlM2Z2VCaV9GUnZ4aE9hWTY0MTBYVThaTFhBZ3JIUHZuT01iYkpJZ2JsczNwMC1TU0VJeHY1VlVRLTV4TW42LUJnYklsT1RMWWxJUnE5bXNIZm5SQVpEWHNqbVo3WDVZYXc4anRxd0drN3JMMmFtTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心肌梗塞",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "91675678e68e",
+      "title": "調查發現心血管疾病患者疫苗接種率偏低 香港心臟專科學院促市民盡快接種",
+      "published": "2026-12-17T15:13:27+00:00",
+      "sources": [
+        {
+          "name": "巴士的報",
+          "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNSzVZd2swc2hEUHBmaVV4eTV6NDVqVVdzYmFoS3lhY183Q094MXlmc0lqNU4yZnFBSkhCbkxGQ2xMaDBOUzR1YmFSRUZjZEVGSXVRZ2NnQklxTktIdmZmSmFvZ2RLdHRRY0dMTjZHUjd1QXdLX2RnQUsyeXc0azgxQjVvSlZXZk0yeUh3UnNucVh3VjBjR2R3eWlLcjNnZTFNU0RDNVZ2WTNfS1Y2SUFRV0ZSbUpLM0s2dVJXd3lrLVBoS2tRaGFxdE0zblFWREJtSnloZ2F5MUlRMDdmQzhESFZleUNNbWJVZExfM2JZSXA5YVJDNmRQSW9yX0JndUhXX1N4ekRiNlNHcmZxdUZ4Zkw5V3NjblNPdU5RQ3UzWDNNR0lKdXZhMFR6bENsLWx3U2dNaGN5VkYyVkJxdEQyUDA4NHJVaFhBcFh1QXh0QklnRlJEMmt0QVZpemVraFBZVlJxNXNDalZQZmVfcTBN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "血管疾病",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d19d1b0c37bb",
+      "title": "冬天染「1病」小心！前3天風險最大 醫示警：心臟病發率恐飆6倍",
+      "published": "2026-12-17T14:14:37+00:00",
+      "sources": [
+        {
+          "name": "三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CZ04yb2JrbDEwLTNBdmFvQ1F6ZFhSdktmcEZibHZKalhkTjc4N1hNVVBtRmhQOVNkWHJoZHJVSURWcjcxN2FDRFRSbms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心臟病發",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "042a262b88d1",
+      "title": "感冒也能“傷心”？出現這些信號，當心是心肌炎（美中报导）",
+      "published": "2026-12-17T14:11:09+00:00",
+      "sources": [
+        {
+          "name": "uschinews.com",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdURXRmdkbEhFallqSXJCOE95ay15LXg3emZQeHlMaUotZHRtYkdLREF2Wll6QWRKek8wdnpwZ2lEYWFNTGZKZmRPT05sQkktX3JqVmZTQXl4bGRHSUkxZGxuSkZzX1hzMGVRRjZxaUZJbGtWcm1sOG5mQzVpVnlDSWdENGg2d1ZJSDduSVJ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "肌炎",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5536b517ff98",
+      "title": "北榮啟用AI算力二號雲 病歷資料不出院、首攻心衰竭研究",
+      "published": "2026-12-17T10:36:00+00:00",
+      "sources": [
+        {
+          "name": "自由健康網",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92OFlIRkM4ZHdtYXhjbWY5VFZpSGpkSGcwaFBlczVjMVMtSEd5X1Q4SUQtd2JWcjNHM2wwWkdVSjVPT2FjUUpqVnRoY01RcnhaVGdsS2tVZndOUm1IR0gzSDljaS0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "心衰竭",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e22a41c2bb14",
+      "title": "疫苗接種｜高血壓婦人無打流感針染甲流誘發心梗翌日亡 香港心臟專科學院揭疫苗2大謬誤",
+      "published": "2026-12-17T09:55:38+00:00",
+      "sources": [
+        {
+          "name": "香港經濟日報HKET",
+          "link": "https://news.google.com/rss/articles/CBMiswRBVV95cUxQVmlRVDNueTRuZGV1Yzk4ZWl2QmdTcmxrcHJMclRla0Q0d1hGeHpIOW9HY2l2VlhnY3hZNXV0bTB5UHdKUVMxLWJsNW8wdGJTZDBHbEVmVTJrX1Uzc0FJRUhGS3gwcW9OLWpTdE02cXdZM0VrN3NXaEo1dXBDT0Nhck9QbU1fOVZwckpjRXBkYlJFcEdvUUZuSVowVUV3ek01TXY2VUtBakZIT3FpSl9WWnJoYThlZmdzaE5fazlDWmI0R2k4Tl9FYzc5bXBuYmVIU0tISmF1V1JQQ1V4Q1J5dV9PUGRNYTdtbEVTbmJHSU0xcnNTVkxGLU1wVklhNHBscmFnVlhUaTN3VGllY1NoZ1p2X3JmQUhsOTQzcFI4T2dqelZYOWZwQm8yWDN2REhEeEpaR25XWlUzVnRKS1RHN1ZiMnZKZU1UcWhTdVZfMzZadnRHWllzMU1sQWN2OERKaHd1QVBYZ0l3ZUJNbnpPNk1IX3lVQXRoUVBtc3lOLVJzeHFtdmN0bGxvNEZPSXpOT2g0MHJnYmltTXVJNEVZZlBwdDgyYkpkclhxbUtaakRvbVBUM3NXZXhvMnV5WlRqakJMVVA4bmNhakRIVjVpRXVsSEp4S3hPTkxwSmtWUE1DaXNMOGpOdkhENEUtZTFnNEVfamJ2TjlyT3RjWkRNVXBWTkRRdGlBM2RfSGZNYXA1N2dJUmYtOUwxaEc1ejdWZDdlaEVJV2RrM3RQLVkzN3o3aw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "高血壓",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心梗",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0a349725eeb5",
+      "title": "討論牆 | 冷氣團快來了！重症醫曝「這時間」害心梗、猝死：不是戶外 - LINE TODAY",
+      "published": "2026-12-17T05:55:31+00:00",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkUXVhQTNaQWZnSU1hbUxMUTBFNU8xTTd6ZlhrakdFbHVWM3Npd0w4S2k0OUJybzNFdmpVaV9OczJFTENUWGhIejVPaFBQTTdfa0xUaC03dGJGeXlzd0t2N3dtZ3U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心梗",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2eefb5a59ccc",
+      "title": "睡覺冒2異狀別當小事醫：心臟衰竭早期徵兆- 健康",
+      "published": "2026-12-17T02:58:24+00:00",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBweHlCeFI3MWEydVZkc3ZBWDl5RlNqc1U4ME5VTlk2VmdKeHRDV1gxa21vNWlDMVhmUlRyN2F5V1RKWjIyXzAycGRNUDRsOGstV3VlTUtxLUU2Q2RUWWpnUnpUT0RRVlBCYzFDSmN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "心臟衰竭",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "485400923803",
+      "title": "睡覺時「這動作」要注意！醫示警：恐是心臟衰竭前兆",
+      "published": "2026-12-17T01:30:00+00:00",
+      "sources": [
+        {
+          "name": "東森新聞",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NdkpLWFAtb3NkaFZKNzN6V3ZTYlo3dk03SC1fdzBmYVRSNkRUYVNfaG5kcDJsWTV4X2JjM1FBdmw1c3o1aE05UWxkYXpyVVdUNjFTSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "心臟衰竭",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "249b4b7a40db",
+      "title": "83歲翁心內膜炎 免開刀導管除菌塊",
+      "published": "2026-12-16T22:16:09+00:00",
+      "sources": [
+        {
+          "name": "中華新聞雲／中華日報",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YNUQ3cFNwclVWdXZIRk9uRm9YUXZWUG82Q1ZwTHJXYVZjMVZTZUFKYmN1WHRYOENaNUo1djhhUWw5RkJ0RDdvTndpZWhDX0NCQ1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "心內膜炎",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "89ecaa3fcb80",
+      "title": "討論牆 | 長者開胸及體外循環風險高！感染性心內膜炎合併脊椎炎 微創導管治療改善瓣膜逆流 - LINE TODAY",
+      "published": "2026-12-16T13:55:01+00:00",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rR3pPa0p3MHREUUdSMGJpdlljdV9SYkY4b1hkVW4zamdRdGkwTndrVkc0cmt6OUgzNERHYTlsSS1nRkUxcVZ1SldPNE5IOFRBRXBDYU43dkR0OXh0bWlVSVpNZ0Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "心內膜炎",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "105b67f3c43d",
+      "title": "長者開胸及體外循環風險高！感染性心內膜炎合併脊椎炎 微創導管治療改善瓣膜逆流 - PChome Online 新聞",
+      "published": "2026-12-16T07:55:16+00:00",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlducjZfaHNuc0ZqR1RrbUdIQ01qMlhXbDVHSjQ5TkRJNk9iMFJoZS0wYko0V1BNQWs0TElSNDd0SHlUSG9GVFhKZmd4TkoxODNkZHJTUVFiTE85Zk1aSTgwTWVDSXdvNmYySm1ueGpFTlRnSk5vS0tqU2RWbEhpTUdVSVc3UG9JMHFaRVhURmZXTENV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "心內膜炎",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c9b0459a2305",
+      "title": "心臟病成美國女性頭號死因 半數患者不自知面臨隱形風險",
+      "published": "2026-12-16T05:44:21+00:00",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNQ052a0dPQUxjcWNkd0VfREZRY21iRlNFQjhzdENndHRjV183aG5nZDdhU2JlWndma0Z5UFREZHJ1VGpqNmpacV9IM0NTbkJRUlNQZHJNd3pVOHNhSTVjOGdKaHZERUlyXzEzRGVVdWZHQ05sLTV5YnFIaVBMN1B5TldJR1FQUW9PalNpamFCTGNCNV9BY0VEc2M2NmdobG5zRWdmWl9RVkxyVkdzdUtOdzJQc3Z5aV9iNE1mQVlRdVpvUExqLTdSU1JnNFdWZ1F5OW5COHNJYUNxUnV3TTlmUUNoRkEyTWxCeWZGNnRnZTZVWjhtX0VRQlYyZEd2ZWc0SlFRd0N4cnRMZlllVmZTRUN0RUpfNUVyTHpERkRZb19DMkhhZndUaWZ6WEcyNWs1azBpNmN1ZUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbf0158c3310",
+      "title": "綠葉製藥思覺失調新劑型獲FDA核准 打一針管六週擴大給藥彈性",
+      "published": "2026-12-16T03:27:31+00:00",
+      "sources": [
+        {
+          "name": "民生電子報",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE42NU1lWGwwd2Q4SDU1b0EzUlV5c2ppeVdDS2JjdUZPY1ZPODZIeV9SWmd6YXhxS1p0ZGczcEdXc3BVMXB5?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "思覺失調",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8fe76e1811f9",
+      "title": "綠葉製藥思覺失調新劑型獲FDA核准 打一針管六週擴大給藥彈性 - 商傳媒 - SUN MEDIA",
+      "published": "2026-12-16T00:08:32+00:00",
+      "sources": [
+        {
+          "name": "商傳媒 - SUN MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxQYTFrU0xESVFnbF93a1p2dEthOEtteEViS2piaGQ0d09vakNTSk5yMlBEUExJTWl0YzNhQldyWFd4eXhNcm9NSGt5M3h6Qmowa1hqU0RFWmpXQWhNcXMwUWNJZkJpcXQwSm8wWFc5SG1YUVpIMElCWk52bFFJTURlczk0Mzh5LVBRTE5fQjZPOUdwZ0tyWkJJXzVuaEZWcVhDUUZHMHd4ZF9OanJiXzgtVU02QWxIV2dOdENFOHhEbTkyY1ZBUDNUYkdLOV9fMjhpTFJ2N0tXRmxLSnE4NXFjWHVld1hiMXlpWlU1VlV3dnp3NHdXOGotRDg4MVdSX095ZkhhQ0V6VnBqOUtENWdBc29ONjQwWmRKWlJndzRZandlMXBvbGVPOURDSFhUOEx3UTRJdXB1NEI5SG91YXFtY0tvbl9SWmhza2ZFeEZIU1lCU3ZsRmNSbkNPMUJDeFJjUW5WTjJzdDMyOUhXeWZXXzZVMmdxUnZBNFgtS2Q2ZzZsdG05Qk1NNFJkUG5FdW9obGt6N3Z2M3g0c2dRN3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "思覺失調",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0c9ef99860ce",
+      "title": "日本查處糖尿病藥 Mounjaro 越境代購 首度鎖定東京與大阪 5 家診所 - 商傳媒 - SUN MEDIA",
+      "published": "2026-12-15T23:36:59+00:00",
+      "sources": [
+        {
+          "name": "商傳媒 - SUN MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOSmN4cENTTE5QZTg2U2UyQjhNTk5sQzJTbHpYbENabnZESXZoUkQ4dXljN0JGZ2Z2c2M1ZVFFSk02SkJRUktLVF9YZGswZW4ycUNVQUpNT19CcFhzMnhNaDBuLUZ3YVo4Y1NHcWZPNUlkTkhrb2ptdVJ1Q1JIeGhNV19pMHU1TThiZGNBV2ktRloyR2xIMVBsX0JyMlRHQlh6WS1IVnlsQ1o2RFA1SnhlR2dpeDRHVHl2WDFmRzdvVUhtRU1qY2tEdV9FSWVYaEY0bWp6cldNVEc5bXRnV0NXTnpFcEltVUd5a0ZEbnBsNm5sX1BvN1ptUWdPbkJlN0llZkRoM3hiRlU3WWs2TS13dExldDEyUnBRbDQtVzNEZW9FcHFkUnNlcFUtdnJYU3FQajRRZVR3U0ZtRWc5eHo1MkFKT3B3TkFqOUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "糖尿病",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0b72a56ad5e0",
+      "title": "體測跑1000米 初中生心臟病發亡",
+      "published": "2026-12-15T23:27:28+00:00",
+      "sources": [
+        {
+          "name": "東方日報",
+          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOMkQzQ3hRbng3cDBtV0lxZWExMXRDaTJDR3djSnRWQ0lPR2lPVENFZi1FSDd4N1VUbE9yYWwxcVJLUmgwYW8xNlBQS0xLYkZ3NjVIT18yaHh0d2NEdlJtUFRGVXJLNzBFaHVqeGFEXzJldzFNMnpwM0xOeFdKdnhaUW80Q3JveUFVcGZGUmNsUnFpeC03Sk5NYmRCZVlqVUdqb1FHaXBXeW5rOVBJNHNISk1yQ1VSdmRYNm5KVTN2V2l6VkFLNHk1Z3VFU3ZPRGxxZTBWUUh6cGI1ajllUmJENlRyaW1rNlhOVmtQR3pCTTM3ZEVDT1p3NEs4SF9PQlBJRE13Q3dSandiWGljc3ZOUjdPaDZjOGc4SFBKTjZNeXFMdG5QS0VtMGhYWEptVnNNV2lsamN4VTlCbHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心臟病發",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5f31557f1ad2",
+      "title": "台日心律權威齊聚醫療科技展，八大創新解決方案重塑心房顫動照護鏈",
+      "published": "2026-12-15T13:40:16+00:00",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVndYY0tQdFcwYmRJRUZhQkdsNmVCajFKeFkxY1ZkbFFQSmIwSWt3QmtSM1VoNTN0Ykt2VWhSNkdZNXp5Z2szTVYtbTVrQUxtTjdpZ0pzRjE3MEVTVjZHRUlwcnRMX3hUMlQtakt1T0xEczJ4NkJHYnotTEhBRGo1QnVZMklndUIzelBF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atrial fibrillation",
+          "keyword": "心房顫動",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1294f7c096de",
+      "title": "你也有「晚睡強迫症」嗎？小心膽氣透支",
+      "published": "2026-12-15T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "台灣大紀元",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSG9admtkanpSZ0NORjhlRzJQMG9CQWRwRGRzR3czVEhocnoxLUhSVlQ5QWFsbzdVSHJWVHktYWRlZW1zM1hGQkduZk5uUmFvanByZ0VncXdwZk9NVVY4MUlOSnpwSy1ndGd4Tnh4OF9uek5JMmsxVHZaSkVJcVR1c3Jra295SHhHY0JCUVYwa2ZFTEhZRk9wcU5CbnNFVXdqRGthVW12bG1aYkN4QXR2a0ZLX2JVallneC1zLVhHTm9EZGkzV1BKdzhNUU44cGZpeVRUaVRYUTFhN01mbjQyMkpON2txUWg1WjQ5MzhzUm40NncxbUJ2R0JfT09VNkxINUhzbU10bEpIdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsessive-compulsive disorder",
+          "keyword": "強迫症",
+          "related_drugs": [
+            {
+              "slug": "citalopram",
+              "name": "Citalopram",
+              "url": "/drugs/citalopram/"
+            },
+            {
+              "slug": "desvenlafaxine",
+              "name": "Desvenlafaxine",
+              "url": "/drugs/desvenlafaxine/"
+            },
+            {
+              "slug": "duloxetine",
+              "name": "Duloxetine",
+              "url": "/drugs/duloxetine/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b34e6def9ec3",
+      "title": "音樂高管產後心衰竭險喪命 接掌公益倡議為女性健康發聲 - LIFE 生活網",
+      "published": "2026-12-15T08:03:12+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOVEVHeFpmV3NybEM0TlVxZ0ZRdXRpY0oteU9md05uSFdZVXplRFNPcGFRbVVUdFRhSnZ6NWl2eUZlUXBJaS1lRTZkeWlqWnFuOXBuYUdVVWxVdXI3MjluRUJfelJ2YjA4a09ad3ZuTUEtNUdoTFFicm5MQjU5cGNmdElCakF6MG9ROVRCSGxRcXNLa004MlY5UzdjdHJScnBueWFIWjZialZVaTNPRk5VNzFEZXJDRXZ4YmZWSzRndjNmZjFLWHp3TmFfc1g0clZqck9yZjEtUG5pWGViaGNyTTk1dFdjZlFESElETFRCX3ZvSU9zMl81cTVPazlEeGs1NzEtaWp1dExZY21JUmlnYUU4V2xMNjlGOFNCREtDRDRUelU1cEQ5UUo0T3FDY1g0WVQyTjdvcGN0UDZXaTR1NGV2bG5HVTZGUks2LUxhWU1hZ3hYN1pNY2hVNGVfY0hkVUpQdGd3YkN1T1Babk85b1NneDM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "心衰竭",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c946dd563326",
+      "title": "南亞族群心臟病發平均僅53歲 專家疾呼推廣急救 - LIFE 生活網",
+      "published": "2026-12-15T04:32:28+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQZXR4eGM1SU9HQkVrR2N4WUk3NXpMdWVsaW9yNEhBZDJhN3EtbE1wa3p2bGl4ajZKakpobnNhUHJseXFpN1JualJvQlNiMXRkeU9OM1Z1SllMd3pxZEVRTS1Zb05OZEpxek9YQjVMeFVzNDdBMTMyNmxaNUthbzVCUUdQNmN4d1U4c2RhNm1aNkhyMzYwMXBPVW5FTENLVHRlVE9XQ3oyVGQ1UnZVZ3hDX29ES2JUbjgxRTNCMmI3elZ0Tl81aUV4WjZ3VTVFUnk4aER2bDlvejlEcnlTYXg5cVk0ekp3eFZaZWo4NXcwVU1DYVZaaXU5b2NCRVRGRzYteXNCU1NhYkgtb1BPa2gwWW9xVmUwMVk1WFJnTl9WdU9ydmpjOHlpNWdMZzZwdzNfMGZlQTJobDJkbjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心臟病發",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "98467fa577c5",
+      "title": "食魚油保心血管？50歲男竟食到中風出血！名醫警告：這1類人「越補越出事」附正確服用方法 - UHK 港生活",
+      "published": "2026-12-15T00:51:41+00:00",
+      "sources": [
+        {
+          "name": "UHK 港生活",
+          "link": "https://news.google.com/rss/articles/CBMijARBVV95cUxQWWVKbGMxV3VXLXF1NU9pZDZKcFYzVVVqNFVidTJIT1BWVG1SdDJQa3N2cTY0TWRfQ2Z3MXRCc1Zka2k4RjhpaGVCOW56b1kzLW9RM1pVaDgxNXFyelBPQ1hrNWtfVjk2TzZvOUJ1M1B2UUI2WU5Ycy1GVEZyNDhkWmNpbU83SWlCeDhDWVY1SEY5dnZ2RWZCZGJLZEQyX3RDaW00RHNiMzVyUm93RVVueF9fNlUxcERxbG9rdVUya2N2VzRlUWJNWncwaHBhd2o0bXp5QzBHZFBxRzYyS2lfSGY5bDFYd2dwSzN2alhWTUFzSzN6LTJueHQyWGRLdUhZU3ZDUUxKM3Y1TTY4T1BEblVBMEFaN015SjFxVFlibmltR05Oa21XLUppcl91NzE1QndYUnVYNGVBV1UyeGF2MGc1UEVpdzZxc1RjenBnVlI0ZE9XS09FZTEwSlgwaFVBVlJpX3FkZkI4eEp1ZXZyeS1PRlZBdmJWcG00dHc1bDNPazQ1cURMclBtcHUySDY4cHlMekp1eUlBSmlnZFU0RDNVc2ROZGNkSHZKSV9iam1tYXBPOXp5QTBOTGxkLTctdkt1TTBUSmJzcUtDbHBOWDdKZ1dMa1dsaFNRM2hkNTZLTmw4UGNtb0RwNmdhUkY0bHFQcmpBTUhMamVjeFlpYmVFSGdpdk9WUVQ2TQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13760629de88",
+      "title": "初中生體測跑1000米後心臟病發亡 多部門介入",
+      "published": "2026-12-14T18:07:38+00:00",
+      "sources": [
+        {
+          "name": "on.cc東網",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbFVCZVFHV18zSm9SUTI2T2gza2xmMzRVbGZrdTR4dDhrTWlzRHZ6OGRZdVhLX2UwdWN1T2djTmRHb1UzMjJBbkhicDFSZWVtYnB5ZzRpUlNucUgyZk44YWVwMkdRUFl1cktXX2V4eGxfeGF1QUo1TFExSUIyU0FrcXZMV3NNczdTbkow?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心臟病發",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "26bf332f81aa",
+      "title": "倫敦研究利用人工智能和運動捕捉技術揭示心臟運動與心臟病風險的關聯",
+      "published": "2026-12-14T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "TechRitual",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56bXdXaDR3QmNHRThHWDBHR0g0R1VDNmNzUC1PNFlIU1dYdUZvMFd0NmIxNk1aUEZ0Smd0VlNTM2RITTJRMm4xVUF2b0hmSVVrVEZxTWQ1c2kxQWs2WnRxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b04943628c21",
+      "title": "醫藥／骨盆腔長期發炎 恐釀不孕",
+      "published": "2026-12-13T06:10:00+00:00",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YVDBKOXdzNXBHZEFkNTRTNFN4TlFYSlMzTWdvX3BjZHlaV0ZOaFlNV1BYdHRTN3dVNWxna0NFQUdFbDdHQ1kwR0F4RkNQWmxfYzZIa1d2LUptLXVURXhXWFJn0gFnQVVfeXFMT3pYY0NLeS1iSUYzOUZfMUhZTGFlYjYweUFQSVh5WDM3VUxuRjdzU3hiVzJSbjJCTzVya056a2RJUVk1bnNIMnJEQ2VuWUM0Mm0zRjFHX2JKdDAtVjBPQmlGZ1NXb2M0Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infertility",
+          "keyword": "不孕",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6c61ebf14295",
+      "title": "林依輪險因心梗去世",
+      "published": "2026-12-13T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "Singtaousa",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYlNnRklHTm5zcW1xNGw2bDFXRFlRSGZnVENmSGxNUTc0VHBHZUdkdnRQeVA3enAwRUR0eDZpNlJ6OGU3c1NXaF85OVduNF9EMWJ0TGRQeERxZEtjMXQxcmpBeDN0OG0yQjRORHNOb0RrajIxaDQ5QjkxOGZ4MHBfQWZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心梗",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "abdb3d37c16c",
+      "title": "名醫簡邦平首創「GG長度公式」 68歲驟逝疑心律不整",
+      "published": "2026-12-13T02:19:43+00:00",
+      "sources": [
+        {
+          "name": "中天新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xWV9OVTUyVU1fX2Ryc3ZBVzk2TTZJSF9EaTJJcDYwTzROdHlfTjh2dU1SRUttcXhIZG9fSGw5Y0c2ZEd6dzdjUHh1NXVkM1JJV2tN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atrial fibrillation",
+          "keyword": "心律不整",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fb916a4107b1",
+      "title": "便祕竟然會要命？48歲男腸道菌失衡突發心肌梗塞",
+      "published": "2026-12-13T01:44:18+00:00",
+      "sources": [
+        {
+          "name": "中天新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50UVE1RDQ3Q1dhdGQzNTAxOVhPeGg4TDdxRXZzcmpzYUJUdlpqTHRZSDlfNTBtZ0Y3TjVBemRKaGx1SmlCYW4xTFRVWFhtM29uWlZZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心肌梗塞",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c691b2d9f484",
+      "title": "皮膚鱗狀細胞癌",
+      "published": "2026-12-18T09:00:37+00:00",
+      "sources": [
+        {
+          "name": "三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iTFpvTm8xWFJkYklSaGVieTBYU24weXNmWDJIUG1BQkxTdlM1anNnZEMzMk1NQ2cyQUw4NlNYaFljWUNER3lDVmROdVp6eUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "squamous cell carcinoma",
+          "keyword": "鱗狀細胞癌",
+          "related_drugs": [
+            {
+              "slug": "roxadustat",
+              "name": "Roxadustat",
+              "url": "/drugs/roxadustat/"
             }
           ]
         }
@@ -3954,53 +5516,6 @@
       ]
     },
     {
-      "id": "27cd61a67dd6",
-      "title": "勃起功能障礙與內膜異位症成心臟病警訊 美新指南示警生殖健康風險 - LIFE 生活網",
-      "published": "2026-12-18T01:07:10+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxNTkg0QkVib0pBdHZCTlYyUGRIZWxSZmt5RDhoRkgxX0xNZmRBbXk1czlXR1YyM196eGxrR3FZYXVreTVzSTUyMlFPWjBSV1E5bUZHVUZ5a0pCT0dqTEM2ZERpTjdNT0ptWkV6NXcxN0pYQ3N1N05ZMzlQOW9IaG1seDRreUc4T29KS214VkpJMzg0YXBUZHBFcUZYaE15Y2Z3OHRmSVdxYk1VZHN4Y1M0N245N3dzS3p1REpJY1NyMDhMMjdycDRhOU9ZU2RtY0ZQNUZwdk1UbWpjS0JzcTV0MmhkclVNQ0ZreUlmQW1OUTRSOG9tVFkwZUNWNjhMWHpmdVZfd3hkVjl2Mi1KWXRnRWFReVVaNGZROWZzRVlia1VSQURRYU5VaXY3NWF0MGlSc2JMN0ZzV1c0Tnd6RlU3OURaeWg5U3NPeEFMNU5sV2NCUGl0TzRtWEM5YVhBSzFSVE12T0w2UFhuUkFoSDZ6UV8ya2gzQXIzM2tvTExYWldLQi1wMzNuT05iSU84SnNCTXpjaGRjUnR5c0JQNW9LVlhwQ20?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart_disease",
-          "keyword": "心臟病",
-          "related_drugs": [
-            {
-              "slug": "enrofloxacin",
-              "name": "Enrofloxacin",
-              "url": "/drugs/enrofloxacin/"
-            },
-            {
-              "slug": "propafenone",
-              "name": "Propafenone",
-              "url": "/drugs/propafenone/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "erectile dysfunction",
-          "keyword": "勃起功能障礙",
-          "related_drugs": [
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9e72990e4f8b",
       "title": "勃起功能障礙與內膜異位症成心臟病警訊 美新指南示警生殖健康風險 - 商傳媒 - SUN MEDIA",
       "published": "2026-12-18T01:07:10+00:00",
@@ -4189,36 +5704,6 @@
           "name": "influenza",
           "keyword": "流感",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b34e6def9ec3",
-      "title": "音樂高管產後心衰竭險喪命 接掌公益倡議為女性健康發聲 - LIFE 生活網",
-      "published": "2026-12-15T08:03:12+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOVEVHeFpmV3NybEM0TlVxZ0ZRdXRpY0oteU9md05uSFdZVXplRFNPcGFRbVVUdFRhSnZ6NWl2eUZlUXBJaS1lRTZkeWlqWnFuOXBuYUdVVWxVdXI3MjluRUJfelJ2YjA4a09ad3ZuTUEtNUdoTFFicm5MQjU5cGNmdElCakF6MG9ROVRCSGxRcXNLa004MlY5UzdjdHJScnBueWFIWjZialZVaTNPRk5VNzFEZXJDRXZ4YmZWSzRndjNmZjFLWHp3TmFfc1g0clZqck9yZjEtUG5pWGViaGNyTTk1dFdjZlFESElETFRCX3ZvSU9zMl81cTVPazlEeGs1NzEtaWp1dExZY21JUmlnYUU4V2xMNjlGOFNCREtDRDRUelU1cEQ5UUo0T3FDY1g0WVQyTjdvcGN0UDZXaTR1NGV2bG5HVTZGUks2LUxhWU1hZ3hYN1pNY2hVNGVfY0hkVUpQdGd3YkN1T1Babk85b1NneDM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart failure",
-          "keyword": "心衰竭",
-          "related_drugs": [
-            {
-              "slug": "enrofloxacin",
-              "name": "Enrofloxacin",
-              "url": "/drugs/enrofloxacin/"
-            },
-            {
-              "slug": "propafenone",
-              "name": "Propafenone",
-              "url": "/drugs/propafenone/"
-            }
-          ]
         }
       ]
     },
@@ -5129,36 +6614,6 @@
           "name": "atrial fibrillation",
           "keyword": "心律不整",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "df46f2459644",
-      "title": "心臟病成美國女性頭號死因 半數患者不自知面臨隱形風險 - 商傳媒 - SUN MEDIA",
-      "published": "2026-12-16T05:44:21+00:00",
-      "sources": [
-        {
-          "name": "商傳媒 - SUN MEDIA",
-          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNQ052a0dPQUxjcWNkd0VfREZRY21iRlNFQjhzdENndHRjV183aG5nZDdhU2JlWndma0Z5UFREZHJ1VGpqNmpacV9IM0NTbkJRUlNQZHJNd3pVOHNhSTVjOGdKaHZERUlyXzEzRGVVdWZHQ05sLTV5YnFIaVBMN1B5TldJR1FQUW9PalNpamFCTGNCNV9BY0VEc2M2NmdobG5zRWdmWl9RVkxyVkdzdUtOdzJQc3Z5aV9iNE1mQVlRdVpvUExqLTdSU1JnNFdWZ1F5OW5COHNJYUNxUnV3TTlmUUNoRkEyTWxCeWZGNnRnZTZVWjhtX0VRQlYyZEd2ZWc0SlFRd0N4cnRMZlllVmZTRUN0RUpfNUVyTHpERkRZb19DMkhhZndUaWZ6WEcyNWs1azBpNmN1ZUk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart_disease",
-          "keyword": "心臟病",
-          "related_drugs": [
-            {
-              "slug": "enrofloxacin",
-              "name": "Enrofloxacin",
-              "url": "/drugs/enrofloxacin/"
-            },
-            {
-              "slug": "propafenone",
-              "name": "Propafenone",
-              "url": "/drugs/propafenone/"
-            }
-          ]
         }
       ]
     },

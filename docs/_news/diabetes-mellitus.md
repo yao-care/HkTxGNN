@@ -3,9 +3,9 @@ layout: default
 title: "糖尿病 (diabetes mellitus) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。22 則新聞、14 個相關藥物。"
+description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。24 則新聞、14 個相關藥物。"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 糖尿病 (diabetes mellitus) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="糖尿病 (diabetes mellitus) 有什麼相關新聞？">
-<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>22 則</strong>相關新聞報導，14 個相關藥物。
+<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>24 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（24 則）
+
+### [討論牆 | 糖尿病、心臟病4大慢性病是共通元凶 醫曝2招有助改善 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1raTQwaW5ZdEU4VDRWZGJaR1oyRXl1NU1FUlY1cUsyVkRiNXZsZG5UT0ZFUXJIYzBGRGhXcEoxQWx2WHJTUWlfdW00cGJleGpyZkZwLVhiZ0RIMXYtYXlpZWRERVI?oc=5)
+
+2026-12-18
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1raTQwaW5ZdEU4VDRWZGJaR1oyRXl1NU1FUlY1cUsyVkRiNXZsZG5UT0ZFUXJIYzBGRGhXcEoxQWx2WHJTUWlfdW00cGJleGpyZkZwLVhiZ0RIMXYtYXlpZWRERVI?oc=5)
+
+---
 
 ### [每十人就有一人罹患糖尿病 健保放寬GLP-1藥物給付 帶來新希望](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Q3pCcDRjME9IS2lpZDMzTE9FRTN4Rzl4ZFdxV0VZdlZ0TVg5amhaaWx2MHVGdndrWEVSdTBUdHFVTGJzY1Z6S21EUlNtdk4taGxFT3BGMnRIbmRZRHlCeFp1NFNEa2YyNGc?oc=5)
 
@@ -59,6 +67,14 @@ last_modified_at: 2026-12-18
 2026-12-16
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VWC10WW40RGI2OUZZZWxCQm9zT19NTWpiNDByWkd5SjlhaUhzQXF3TTlkcUVQS1cxVzJxTGktTnNuTXJqNnI1aE5WejBCcFFnSi1qOExR?oc=5)
+
+---
+
+### [日本查處糖尿病藥 Mounjaro 越境代購 首度鎖定東京與大阪 5 家診所 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiygJBVV95cUxOSmN4cENTTE5QZTg2U2UyQjhNTk5sQzJTbHpYbENabnZESXZoUkQ4dXljN0JGZ2Z2c2M1ZVFFSk02SkJRUktLVF9YZGswZW4ycUNVQUpNT19CcFhzMnhNaDBuLUZ3YVo4Y1NHcWZPNUlkTkhrb2ptdVJ1Q1JIeGhNV19pMHU1TThiZGNBV2ktRloyR2xIMVBsX0JyMlRHQlh6WS1IVnlsQ1o2RFA1SnhlR2dpeDRHVHl2WDFmRzdvVUhtRU1qY2tEdV9FSWVYaEY0bWp6cldNVEc5bXRnV0NXTnpFcEltVUd5a0ZEbnBsNm5sX1BvN1ptUWdPbkJlN0llZkRoM3hiRlU3WWs2TS13dExldDEyUnBRbDQtVzNEZW9FcHFkUnNlcFUtdnJYU3FQajRRZVR3U0ZtRWc5eHo1MkFKT3B3TkFqOUE?oc=5)
+
+2026-12-15
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiygJBVV95cUxOSmN4cENTTE5QZTg2U2UyQjhNTk5sQzJTbHpYbENabnZESXZoUkQ4dXljN0JGZ2Z2c2M1ZVFFSk02SkJRUktLVF9YZGswZW4ycUNVQUpNT19CcFhzMnhNaDBuLUZ3YVo4Y1NHcWZPNUlkTkhrb2ptdVJ1Q1JIeGhNV19pMHU1TThiZGNBV2ktRloyR2xIMVBsX0JyMlRHQlh6WS1IVnlsQ1o2RFA1SnhlR2dpeDRHVHl2WDFmRzdvVUhtRU1qY2tEdV9FSWVYaEY0bWp6cldNVEc5bXRnV0NXTnpFcEltVUd5a0ZEbnBsNm5sX1BvN1ptUWdPbkJlN0llZkRoM3hiRlU3WWs2TS13dExldDEyUnBRbDQtVzNEZW9FcHFkUnNlcFUtdnJYU3FQajRRZVR3U0ZtRWc5eHo1MkFKT3B3TkFqOUE?oc=5)
 
 ---
 

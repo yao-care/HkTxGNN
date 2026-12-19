@@ -3,9 +3,9 @@ layout: default
 title: "肌炎 (myositis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肌炎 (myositis) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
+description: "肌炎 (myositis) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
 permalink: /news/myositis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # 肌炎 (myositis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="肌炎 (myositis) 有什麼相關新聞？">
-<strong>肌炎 (myositis)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
+<strong>肌炎 (myositis)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [感冒也能“傷心”？出現這些信號，當心是心肌炎（美中报导）](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdURXRmdkbEhFallqSXJCOE95ay15LXg3emZQeHlMaUotZHRtYkdLREF2Wll6QWRKek8wdnpwZ2lEYWFNTGZKZmRPT05sQkktX3JqVmZTQXl4bGRHSUkxZGxuSkZzX1hzMGVRRjZxaUZJbGtWcm1sOG5mQzVpVnlDSWdENGg2d1ZJSDduSVJ3?oc=5)
+
+2026-12-17
+
+來源: [uschinews.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdURXRmdkbEhFallqSXJCOE95ay15LXg3emZQeHlMaUotZHRtYkdLREF2Wll6QWRKek8wdnpwZ2lEYWFNTGZKZmRPT05sQkktX3JqVmZTQXl4bGRHSUkxZGxuSkZzX1hzMGVRRjZxaUZJbGtWcm1sOG5mQzVpVnlDSWdENGg2d1ZJSDduSVJ3?oc=5)
+
+---
 
 ### [Cabaletta Bio 肌炎試驗患者接受 CAR-T 輸注後死亡，全面暫停 RESET 所有試驗給藥 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBYSU5ZMFZ0bjZQZHVfNEkxSU1FcEIyY3pLNzI5cmczbEVEalk4cXVzU3NqTW9KcmgtcWVUVS1XSklmTlNySElsQzl0LTBRSDk0ejZ2SkY1X3ZBUVhMZ0pra2d0NlJVTWlOQnBIbUZheC1DY280VEc0Mm5n?oc=5)
 

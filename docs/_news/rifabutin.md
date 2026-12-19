@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Rifabutin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Rifabutin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Rifabutin 有什麼相關新聞？">
-<strong>Rifabutin</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Rifabutin</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-17
 <li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
 <li>結膜炎 (conjunctivitis)</li>
 <li>痲瘋病 (leprosy)</li>
-<li>endocarditis</li>
+<li class="indication-matched">endocarditis<span class="indication-tag">📰 心內膜炎</span></li>
 <li>肺囊蟲病 (pneumocystosis)</li>
 <li>貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)</li>
 <li>猴免疫缺陷病毒感染 (simian immunodeficiency virus infection)</li>
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（9 則）
+
+### [83歲翁心內膜炎 免開刀導管除菌塊](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YNUQ3cFNwclVWdXZIRk9uRm9YUXZWUG82Q1ZwTHJXYVZjMVZTZUFKYmN1WHRYOENaNUo1djhhUWw5RkJ0RDdvTndpZWhDX0NCQ1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心內膜炎</span>
+
+<span class="news-basis">對應：「心內膜炎」→ 預測適應症「endocarditis」（L5）</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YNUQ3cFNwclVWdXZIRk9uRm9YUXZWUG82Q1ZwTHJXYVZjMVZTZUFKYmN1WHRYOENaNUo1djhhUWw5RkJ0RDdvTndpZWhDX0NCQ1E?oc=5)
+
+---
+
+### [討論牆 | 長者開胸及體外循環風險高！感染性心內膜炎合併脊椎炎 微創導管治療改善瓣膜逆流 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rR3pPa0p3MHREUUdSMGJpdlljdV9SYkY4b1hkVW4zamdRdGkwTndrVkc0cmt6OUgzNERHYTlsSS1nRkUxcVZ1SldPNE5IOFRBRXBDYU43dkR0OXh0bWlVSVpNZ0Y?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心內膜炎</span>
+
+<span class="news-basis">對應：「心內膜炎」→ 預測適應症「endocarditis」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rR3pPa0p3MHREUUdSMGJpdlljdV9SYkY4b1hkVW4zamdRdGkwTndrVkc0cmt6OUgzNERHYTlsSS1nRkUxcVZ1SldPNE5IOFRBRXBDYU43dkR0OXh0bWlVSVpNZ0Y?oc=5)
+
+---
+
+### [長者開胸及體外循環風險高！感染性心內膜炎合併脊椎炎 微創導管治療改善瓣膜逆流 - PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlducjZfaHNuc0ZqR1RrbUdIQ01qMlhXbDVHSjQ5TkRJNk9iMFJoZS0wYko0V1BNQWs0TElSNDd0SHlUSG9GVFhKZmd4TkoxODNkZHJTUVFiTE85Zk1aSTgwTWVDSXdvNmYySm1ueGpFTlRnSk5vS0tqU2RWbEhpTUdVSVc3UG9JMHFaRVhURmZXTENV?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心內膜炎</span>
+
+<span class="news-basis">對應：「心內膜炎」→ 預測適應症「endocarditis」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlducjZfaHNuc0ZqR1RrbUdIQ01qMlhXbDVHSjQ5TkRJNk9iMFJoZS0wYko0V1BNQWs0TElSNDd0SHlUSG9GVFhKZmd4TkoxODNkZHJTUVFiTE85Zk1aSTgwTWVDSXdvNmYySm1ueGpFTlRnSk5vS0tqU2RWbEhpTUdVSVc3UG9JMHFaRVhURmZXTENV?oc=5)
+
+---
 
 ### [討論牆 | 眼睛紅癢有分泌物是結膜炎嗎？細菌病毒過敏差別與照護 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNUkI3N01wZkh4S1g5VWFaaDJhZDNIV21vZEVveW05V2VCQWYyd0pUdTM2ZUNGTC1MR0ZGS1M0MDZFRGhWRXRITkZKVUJmM3FlT0IxdGlDUW1faUVUWlFKcFRCOXI?oc=5)
 

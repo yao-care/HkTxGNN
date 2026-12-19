@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pramipexole 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Pramipexole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Pramipexole 有什麼相關新聞？">
-<strong>Pramipexole</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Pramipexole</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/pramipexole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（16 則）
+
+### [綠葉製藥思覺失調新劑型獲FDA核准 打一針管六週擴大給藥彈性](https://news.google.com/rss/articles/CBMiREFVX3lxTE42NU1lWGwwd2Q4SDU1b0EzUlV5c2ppeVdDS2JjdUZPY1ZPODZIeV9SWmd6YXhxS1p0ZGczcEdXc3BVMXB5?oc=5)
+
+2026-12-16 <span class="news-indication-tag">思覺失調</span>
+
+<span class="news-basis">對應：「思覺失調」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
+
+來源: [民生電子報](https://news.google.com/rss/articles/CBMiREFVX3lxTE42NU1lWGwwd2Q4SDU1b0EzUlV5c2ppeVdDS2JjdUZPY1ZPODZIeV9SWmd6YXhxS1p0ZGczcEdXc3BVMXB5?oc=5)
+
+---
+
+### [綠葉製藥思覺失調新劑型獲FDA核准 打一針管六週擴大給藥彈性 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMingNBVV95cUxQYTFrU0xESVFnbF93a1p2dEthOEtteEViS2piaGQ0d09vakNTSk5yMlBEUExJTWl0YzNhQldyWFd4eXhNcm9NSGt5M3h6Qmowa1hqU0RFWmpXQWhNcXMwUWNJZkJpcXQwSm8wWFc5SG1YUVpIMElCWk52bFFJTURlczk0Mzh5LVBRTE5fQjZPOUdwZ0tyWkJJXzVuaEZWcVhDUUZHMHd4ZF9OanJiXzgtVU02QWxIV2dOdENFOHhEbTkyY1ZBUDNUYkdLOV9fMjhpTFJ2N0tXRmxLSnE4NXFjWHVld1hiMXlpWlU1VlV3dnp3NHdXOGotRDg4MVdSX095ZkhhQ0V6VnBqOUtENWdBc29ONjQwWmRKWlJndzRZandlMXBvbGVPOURDSFhUOEx3UTRJdXB1NEI5SG91YXFtY0tvbl9SWmhza2ZFeEZIU1lCU3ZsRmNSbkNPMUJDeFJjUW5WTjJzdDMyOUhXeWZXXzZVMmdxUnZBNFgtS2Q2ZzZsdG05Qk1NNFJkUG5FdW9obGt6N3Z2M3g0c2dRN3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">思覺失調</span>
+
+<span class="news-basis">對應：「思覺失調」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMingNBVV95cUxQYTFrU0xESVFnbF93a1p2dEthOEtteEViS2piaGQ0d09vakNTSk5yMlBEUExJTWl0YzNhQldyWFd4eXhNcm9NSGt5M3h6Qmowa1hqU0RFWmpXQWhNcXMwUWNJZkJpcXQwSm8wWFc5SG1YUVpIMElCWk52bFFJTURlczk0Mzh5LVBRTE5fQjZPOUdwZ0tyWkJJXzVuaEZWcVhDUUZHMHd4ZF9OanJiXzgtVU02QWxIV2dOdENFOHhEbTkyY1ZBUDNUYkdLOV9fMjhpTFJ2N0tXRmxLSnE4NXFjWHVld1hiMXlpWlU1VlV3dnp3NHdXOGotRDg4MVdSX095ZkhhQ0V6VnBqOUtENWdBc29ONjQwWmRKWlJndzRZandlMXBvbGVPOURDSFhUOEx3UTRJdXB1NEI5SG91YXFtY0tvbl9SWmhza2ZFeEZIU1lCU3ZsRmNSbkNPMUJDeFJjUW5WTjJzdDMyOUhXeWZXXzZVMmdxUnZBNFgtS2Q2ZzZsdG05Qk1NNFJkUG5FdW9obGt6N3Z2M3g0c2dRN3c?oc=5)
+
+---
 
 ### [视频 | 哥哥精神分裂症失踪逾1年 女子转错路口竟幸运重逢 - 国际 - 带你看世界 - Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZE40SVM1ZUtQb3d3Z2xzVFRxb1pxbFliRGZ5YTdpbnpqOVVMblNlRVBkYWJMT1Y1VGV2aGw4Nm9mWS0xazF2QTdibWlJaS1STkJnRVNDTXdEcVpXSVprTkhVMW9kNzcwR3B6WldhWVUtOXVVMzhxaTJBVF9JYnZmTzhzbUI?oc=5)
 

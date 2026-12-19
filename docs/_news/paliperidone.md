@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Paliperidone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/paliperidone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Paliperidone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Paliperidone 有什麼相關新聞？">
-<strong>Paliperidone</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Paliperidone</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/paliperidone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（23 則）
 
 ### [葵涌醫院新大樓開幕 「治療村」助精神病患 陳健波：是香港的進步](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNZUdwUWZqU01Eb1dGV2VNbzlvX1pkMDJmRGdsdVQ0bEhLY0tqRk1sLTlpZEVrUEdCUFFSVjNxUjd5cV9OVklxWldXcGZjQlhKRUQ3dDBTc1hSYUhLbXdDM1ljY1BIeDltSVh2ZlhPQ1B2UFprUS14OEstNWFUUUhLdk5lcHJUcWZuT1NlQ1ZhUnNFb1JzNUZhY0QxY2Y1ZHNEYzNGNGhpNWZiaml3YTVGdFRNc0F6WHh6UkUxWFNFVkwxQ2hTQVhFbVBxUlVUR2ZKV0QwVGVLMkxZVG9SLWV5eTdGN1dMVWFVbnAzMjl5OWdXQ2F1YmhOVnh4c056VXhFandXRlpuZFBUTkpEd3pTWXQ0YkdLaWRxTzZ3cVh5RUJveXFKZlhpdmxDZWtOSnpNMm10WmE2M1dxZDI4STRodXZFbGVqdW1pLS1lWlB0OEV5VW8?oc=5)
 
@@ -50,6 +50,26 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「精神病」→ 原適應症</span>
 
 來源: [i-CABLE](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNZUdwUWZqU01Eb1dGV2VNbzlvX1pkMDJmRGdsdVQ0bEhLY0tqRk1sLTlpZEVrUEdCUFFSVjNxUjd5cV9OVklxWldXcGZjQlhKRUQ3dDBTc1hSYUhLbXdDM1ljY1BIeDltSVh2ZlhPQ1B2UFprUS14OEstNWFUUUhLdk5lcHJUcWZuT1NlQ1ZhUnNFb1JzNUZhY0QxY2Y1ZHNEYzNGNGhpNWZiaml3YTVGdFRNc0F6WHh6UkUxWFNFVkwxQ2hTQVhFbVBxUlVUR2ZKV0QwVGVLMkxZVG9SLWV5eTdGN1dMVWFVbnAzMjl5OWdXQ2F1YmhOVnh4c056VXhFandXRlpuZFBUTkpEd3pTWXQ0YkdLaWRxTzZ3cVh5RUJveXFKZlhpdmxDZWtOSnpNMm10WmE2M1dxZDI4STRodXZFbGVqdW1pLS1lWlB0OEV5VW8?oc=5)
+
+---
+
+### [綠葉製藥思覺失調新劑型獲FDA核准 打一針管六週擴大給藥彈性](https://news.google.com/rss/articles/CBMiREFVX3lxTE42NU1lWGwwd2Q4SDU1b0EzUlV5c2ppeVdDS2JjdUZPY1ZPODZIeV9SWmd6YXhxS1p0ZGczcEdXc3BVMXB5?oc=5)
+
+2026-12-16 <span class="news-indication-tag">思覺失調</span>
+
+<span class="news-basis">對應：「思覺失調」→ 原適應症</span>
+
+來源: [民生電子報](https://news.google.com/rss/articles/CBMiREFVX3lxTE42NU1lWGwwd2Q4SDU1b0EzUlV5c2ppeVdDS2JjdUZPY1ZPODZIeV9SWmd6YXhxS1p0ZGczcEdXc3BVMXB5?oc=5)
+
+---
+
+### [綠葉製藥思覺失調新劑型獲FDA核准 打一針管六週擴大給藥彈性 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMingNBVV95cUxQYTFrU0xESVFnbF93a1p2dEthOEtteEViS2piaGQ0d09vakNTSk5yMlBEUExJTWl0YzNhQldyWFd4eXhNcm9NSGt5M3h6Qmowa1hqU0RFWmpXQWhNcXMwUWNJZkJpcXQwSm8wWFc5SG1YUVpIMElCWk52bFFJTURlczk0Mzh5LVBRTE5fQjZPOUdwZ0tyWkJJXzVuaEZWcVhDUUZHMHd4ZF9OanJiXzgtVU02QWxIV2dOdENFOHhEbTkyY1ZBUDNUYkdLOV9fMjhpTFJ2N0tXRmxLSnE4NXFjWHVld1hiMXlpWlU1VlV3dnp3NHdXOGotRDg4MVdSX095ZkhhQ0V6VnBqOUtENWdBc29ONjQwWmRKWlJndzRZandlMXBvbGVPOURDSFhUOEx3UTRJdXB1NEI5SG91YXFtY0tvbl9SWmhza2ZFeEZIU1lCU3ZsRmNSbkNPMUJDeFJjUW5WTjJzdDMyOUhXeWZXXzZVMmdxUnZBNFgtS2Q2ZzZsdG05Qk1NNFJkUG5FdW9obGt6N3Z2M3g0c2dRN3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">思覺失調</span>
+
+<span class="news-basis">對應：「思覺失調」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMingNBVV95cUxQYTFrU0xESVFnbF93a1p2dEthOEtteEViS2piaGQ0d09vakNTSk5yMlBEUExJTWl0YzNhQldyWFd4eXhNcm9NSGt5M3h6Qmowa1hqU0RFWmpXQWhNcXMwUWNJZkJpcXQwSm8wWFc5SG1YUVpIMElCWk52bFFJTURlczk0Mzh5LVBRTE5fQjZPOUdwZ0tyWkJJXzVuaEZWcVhDUUZHMHd4ZF9OanJiXzgtVU02QWxIV2dOdENFOHhEbTkyY1ZBUDNUYkdLOV9fMjhpTFJ2N0tXRmxLSnE4NXFjWHVld1hiMXlpWlU1VlV3dnp3NHdXOGotRDg4MVdSX095ZkhhQ0V6VnBqOUtENWdBc29ONjQwWmRKWlJndzRZandlMXBvbGVPOURDSFhUOEx3UTRJdXB1NEI5SG91YXFtY0tvbl9SWmhza2ZFeEZIU1lCU3ZsRmNSbkNPMUJDeFJjUW5WTjJzdDMyOUhXeWZXXzZVMmdxUnZBNFgtS2Q2ZzZsdG05Qk1NNFJkUG5FdW9obGt6N3Z2M3g0c2dRN3c?oc=5)
 
 ---
 

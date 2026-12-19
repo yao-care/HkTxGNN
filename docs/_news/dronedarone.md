@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Dronedarone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Dronedarone 相關新聞
@@ -153,6 +153,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [台日心律權威齊聚醫療科技展，八大創新解決方案重塑心房顫動照護鏈](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVndYY0tQdFcwYmRJRUZhQkdsNmVCajFKeFkxY1ZkbFFQSmIwSWt3QmtSM1VoNTN0Ykt2VWhSNkdZNXp5Z2szTVYtbTVrQUxtTjdpZ0pzRjE3MEVTVjZHRUlwcnRMX3hUMlQtakt1T0xEczJ4NkJHYnotTEhBRGo1QnVZMklndUIzelBF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心房顫動</span>
+
+<span class="news-basis">對應：「心房顫動」→ 原適應症</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVndYY0tQdFcwYmRJRUZhQkdsNmVCajFKeFkxY1ZkbFFQSmIwSWt3QmtSM1VoNTN0Ykt2VWhSNkdZNXp5Z2szTVYtbTVrQUxtTjdpZ0pzRjE3MEVTVjZHRUlwcnRMX3hUMlQtakt1T0xEczJ4NkJHYnotTEhBRGo1QnVZMklndUIzelBF?oc=5)
+
+---
+
 ### [防中風新藥三期未達標 出血風險未增加](https://news.google.com/rss/articles/CBMiVEFVX3lxTE50TGx2RWVhZjBHbXFaNC1QNjliemRkc3ZQSG03M21HRDBZelFoTGhsSmNPWVJudlZOSkgyR0RZTk1UVEF5RG1EZWtEcHVIWWJIOE1ITw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">中風</span>
@@ -170,6 +180,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BWlUyMFRUNVJjV1RLVlMyVnhFX1VaT1hLTUphbDhrTTVaOWo5WUM3WWV6eEJ6NTdxOUFBSnhaNVJMMmtUZzM5LVc4NW9WTUJKNEE?oc=5)
+
+---
+
+### [食魚油保心血管？50歲男竟食到中風出血！名醫警告：這1類人「越補越出事」附正確服用方法 - UHK 港生活](https://news.google.com/rss/articles/CBMijARBVV95cUxQWWVKbGMxV3VXLXF1NU9pZDZKcFYzVVVqNFVidTJIT1BWVG1SdDJQa3N2cTY0TWRfQ2Z3MXRCc1Zka2k4RjhpaGVCOW56b1kzLW9RM1pVaDgxNXFyelBPQ1hrNWtfVjk2TzZvOUJ1M1B2UUI2WU5Ycy1GVEZyNDhkWmNpbU83SWlCeDhDWVY1SEY5dnZ2RWZCZGJLZEQyX3RDaW00RHNiMzVyUm93RVVueF9fNlUxcERxbG9rdVUya2N2VzRlUWJNWncwaHBhd2o0bXp5QzBHZFBxRzYyS2lfSGY5bDFYd2dwSzN2alhWTUFzSzN6LTJueHQyWGRLdUhZU3ZDUUxKM3Y1TTY4T1BEblVBMEFaN015SjFxVFlibmltR05Oa21XLUppcl91NzE1QndYUnVYNGVBV1UyeGF2MGc1UEVpdzZxc1RjenBnVlI0ZE9XS09FZTEwSlgwaFVBVlJpX3FkZkI4eEp1ZXZyeS1PRlZBdmJWcG00dHc1bDNPazQ1cURMclBtcHUySDY4cHlMekp1eUlBSmlnZFU0RDNVc2ROZGNkSHZKSV9iam1tYXBPOXp5QTBOTGxkLTctdkt1TTBUSmJzcUtDbHBOWDdKZ1dMa1dsaFNRM2hkNTZLTmw4UGNtb0RwNmdhUkY0bHFQcmpBTUhMamVjeFlpYmVFSGdpdk9WUVQ2TQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMijARBVV95cUxQWWVKbGMxV3VXLXF1NU9pZDZKcFYzVVVqNFVidTJIT1BWVG1SdDJQa3N2cTY0TWRfQ2Z3MXRCc1Zka2k4RjhpaGVCOW56b1kzLW9RM1pVaDgxNXFyelBPQ1hrNWtfVjk2TzZvOUJ1M1B2UUI2WU5Ycy1GVEZyNDhkWmNpbU83SWlCeDhDWVY1SEY5dnZ2RWZCZGJLZEQyX3RDaW00RHNiMzVyUm93RVVueF9fNlUxcERxbG9rdVUya2N2VzRlUWJNWncwaHBhd2o0bXp5QzBHZFBxRzYyS2lfSGY5bDFYd2dwSzN2alhWTUFzSzN6LTJueHQyWGRLdUhZU3ZDUUxKM3Y1TTY4T1BEblVBMEFaN015SjFxVFlibmltR05Oa21XLUppcl91NzE1QndYUnVYNGVBV1UyeGF2MGc1UEVpdzZxc1RjenBnVlI0ZE9XS09FZTEwSlgwaFVBVlJpX3FkZkI4eEp1ZXZyeS1PRlZBdmJWcG00dHc1bDNPazQ1cURMclBtcHUySDY4cHlMekp1eUlBSmlnZFU0RDNVc2ROZGNkSHZKSV9iam1tYXBPOXp5QTBOTGxkLTctdkt1TTBUSmJzcUtDbHBOWDdKZ1dMa1dsaFNRM2hkNTZLTmw4UGNtb0RwNmdhUkY0bHFQcmpBTUhMamVjeFlpYmVFSGdpdk9WUVQ2TQ?oc=5)
 
 ---
 
@@ -210,6 +230,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
 
 來源: [Singtaousa](https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzZ6MzY0c2xTdnVBaG1CTnU5RlBDdmt3dW5yaERCeTY3MnRoOVBTMXdiTjVnZjd2X2NXS0hQd1h5Y2R3d00xTlkxMDl2T05CRTlYOEE4eGFodDhfRFRmVUNiNEdxeW5tMVNMeDN5YnduMVVvVzV1bDZhWXVYdXlDWldnRkN6Q3lDQmdBOUln?oc=5)
+
+---
+
+### [名醫簡邦平首創「GG長度公式」 68歲驟逝疑心律不整](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xWV9OVTUyVU1fX2Ryc3ZBVzk2TTZJSF9EaTJJcDYwTzROdHlfTjh2dU1SRUttcXhIZG9fSGw5Y0c2ZEd6dzdjUHh1NXVkM1JJV2tN?oc=5)
+
+2026-12-13 <span class="news-indication-tag">心律不整</span>
+
+<span class="news-basis">對應：「心律不整」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xWV9OVTUyVU1fX2Ryc3ZBVzk2TTZJSF9EaTJJcDYwTzROdHlfTjh2dU1SRUttcXhIZG9fSGw5Y0c2ZEd6dzdjUHh1NXVkM1JJV2tN?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KVzZuNGt4TGVJd2t0TnE0VHJFRnBhTnJ2Yk4ydi0zZUdseEZnLThrNk01UjJ4aEhpUDFEY0lET1U2aUFwS1N1eGZtbDZkQQ?oc=5)
-
----
-
-### [「瘦瘦針」只能自費？健保給付方案曝光：曾中風、心肌梗塞者皆可申請| 專欄](https://news.google.com/rss/articles/CBMiSEFVX3lxTE16dHVEVUphRE95MVZPNXdXUzJvVGxuQXR5Z1p5T2VTcXFoSFBSak9KS0g3OVpTeC0xUkplbGpGQVZVNlRzejZZcw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE16dHVEVUphRE95MVZPNXdXUzJvVGxuQXR5Z1p5T2VTcXFoSFBSak9KS0g3OVpTeC0xUkplbGpGQVZVNlRzejZZcw?oc=5)
-
----
-
-### [健康主題館／搶救中風 每一步都不能拖](https://news.google.com/rss/articles/CBMickFVX3lxTE9DbU01RXMxbmdoUTYwZEdONy1TcnVGbENwU0VaVlM4eUs2SjVfS29RdVBBOG1mX0VCWUZLNFk4YVhaVEZMZ014R2ZhaFFaRGpIYXdjTXNLTmU4YTlVNXJhTDdhbVl5Ym93Rmc3d2FTM2lkZ9IBVkFVX3lxTE9XZG4tcmJGNEt5Ym1GRkppOVpzQzRmUm41QWthVmRmTXdyaUJfVnU4VVBPUGg0b0tJYjRkWDhYLTVRZ1dPRUZoMG1meWVlUFk5eGEwQkVB?oc=5)
-
-2026-12-06 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE9DbU01RXMxbmdoUTYwZEdONy1TcnVGbENwU0VaVlM4eUs2SjVfS29RdVBBOG1mX0VCWUZLNFk4YVhaVEZMZ014R2ZhaFFaRGpIYXdjTXNLTmU4YTlVNXJhTDdhbVl5Ym93Rmc3d2FTM2lkZ9IBVkFVX3lxTE9XZG4tcmJGNEt5Ym1GRkppOVpzQzRmUm41QWthVmRmTXdyaUJfVnU4VVBPUGg0b0tJYjRkWDhYLTVRZ1dPRUZoMG1meWVlUFk5eGEwQkVB?oc=5)
-
----
-
-### [馬斯克80歲父疑「小中風」送ICU 曾自誇「日訓4小時」造就富豪兒](https://news.google.com/rss/articles/CBMi8AJBVV95cUxObmhPWmpvT2J3NXVoWkJRYTNTcXpjSEF0M0ZiM2RLUDRSZ0NEWEZOX0h5TjNOZHdIaEFidl9PRjNNd1lzaEFkR05EMDh2WlRBbXloZkU0TVdraVNXcTdPY1RsSUExT1FfbG1XdUZpbVNQOEoyM0NEeW0zeWZqRkUwOVAyQ3VMdWN1djZDbzEySmJqaXlEQWlRSnpnVnFtV3pJQUY4VWdBN2dZM0FucDE5Q19YUFJoNmZxNEtaN0xXOHdJX183NEZLLU5uVG1LOVhHTFQyUFJ5Zkt1TU1RcDlQSU5pYloxbUZHWWt1c3NtVzgzY19sZTJiUllxWW9wUXZYaU9mM1AzWHJNY3FCaWxIakpnZmNJdWwwUW1VTGdtRk5vbHY4VkxWX3pBbUg4VUxram9wX3oyMXlsSG9GdlF3cV9qMk9mY0RGWHN1VGUtU28xRUJkd1BIT1Y5ZF8zYlR4c3E2czczRjFwX3pMR3RJTw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
-
-來源: [星島頭條](https://news.google.com/rss/articles/CBMi8AJBVV95cUxObmhPWmpvT2J3NXVoWkJRYTNTcXpjSEF0M0ZiM2RLUDRSZ0NEWEZOX0h5TjNOZHdIaEFidl9PRjNNd1lzaEFkR05EMDh2WlRBbXloZkU0TVdraVNXcTdPY1RsSUExT1FfbG1XdUZpbVNQOEoyM0NEeW0zeWZqRkUwOVAyQ3VMdWN1djZDbzEySmJqaXlEQWlRSnpnVnFtV3pJQUY4VWdBN2dZM0FucDE5Q19YUFJoNmZxNEtaN0xXOHdJX183NEZLLU5uVG1LOVhHTFQyUFJ5Zkt1TU1RcDlQSU5pYloxbUZHWWt1c3NtVzgzY19sZTJiUllxWW9wUXZYaU9mM1AzWHJNY3FCaWxIakpnZmNJdWwwUW1VTGdtRk5vbHY4VkxWX3pBbUg4VUxram9wX3oyMXlsSG9GdlF3cV9qMk9mY0RGWHN1VGUtU28xRUJkd1BIT1Y5ZF8zYlR4c3E2czczRjFwX3pMR3RJTw?oc=5)
 
 ---
 

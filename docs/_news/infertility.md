@@ -3,9 +3,9 @@ layout: default
 title: "不孕 (infertility) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "不孕 (infertility) 的相關健康新聞報導。1 則新聞、1 個相關藥物。"
+description: "不孕 (infertility) 的相關健康新聞報導。2 則新聞、1 個相關藥物。"
 permalink: /news/infertility/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # 不孕 (infertility) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="不孕 (infertility) 有什麼相關新聞？">
-<strong>不孕 (infertility)</strong> 目前有 <strong>1 則</strong>相關新聞報導，1 個相關藥物。
+<strong>不孕 (infertility)</strong> 目前有 <strong>2 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [醫藥／骨盆腔長期發炎 恐釀不孕](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YVDBKOXdzNXBHZEFkNTRTNFN4TlFYSlMzTWdvX3BjZHlaV0ZOaFlNV1BYdHRTN3dVNWxna0NFQUdFbDdHQ1kwR0F4RkNQWmxfYzZIa1d2LUptLXVURXhXWFJn0gFnQVVfeXFMT3pYY0NLeS1iSUYzOUZfMUhZTGFlYjYweUFQSVh5WDM3VUxuRjdzU3hiVzJSbjJCTzVya056a2RJUVk1bnNIMnJEQ2VuWUM0Mm0zRjFHX2JKdDAtVjBPQmlGZ1NXb2M0Yw?oc=5)
+
+2026-12-13
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YVDBKOXdzNXBHZEFkNTRTNFN4TlFYSlMzTWdvX3BjZHlaV0ZOaFlNV1BYdHRTN3dVNWxna0NFQUdFbDdHQ1kwR0F4RkNQWmxfYzZIa1d2LUptLXVURXhXWFJn0gFnQVVfeXFMT3pYY0NLeS1iSUYzOUZfMUhZTGFlYjYweUFQSVh5WDM3VUxuRjdzU3hiVzJSbjJCTzVya056a2RJUVk1bnNIMnJEQ2VuWUM0Mm0zRjFHX2JKdDAtVjBPQmlGZ1NXb2M0Yw?oc=5)
+
+---
 
 ### [楊謹華拼8年49歲懷孕！曾智希不孕路坎坷羨慕不放棄 - ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BelBGbmpDZ0V0bHA0alh2VkJOYzVPc3NPeFh1a2dXNExOTmcyVV9CeDZEeklEdDRETVg5M1o5Q1RmbWlrT3p3V2xHcndLQdIBTEFVX3lxTFA3azlFbzBDejdLdnB0NWc1dE4tbDBnazRmbEstLTR1QVcwNS1tTmVwZEFYcWk0U0xqVXp3dWE2X3BKallNcWlFMlByVkI?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "心衰竭 (heart failure) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心衰竭 (heart failure) 的相關健康新聞報導。6 則新聞、2 個相關藥物。"
+description: "心衰竭 (heart failure) 的相關健康新聞報導。13 則新聞、2 個相關藥物。"
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # 心衰竭 (heart failure) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="心衰竭 (heart failure) 有什麼相關新聞？">
-<strong>心衰竭 (heart failure)</strong> 目前有 <strong>6 則</strong>相關新聞報導，2 個相關藥物。
+<strong>心衰竭 (heart failure)</strong> 目前有 <strong>13 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（13 則）
+
+### [心衰竭有望在家追蹤！手機如何讀取關鍵指標？答案藏在這個設計](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sWkFQUTdTNkhid1I5SGxPUGhfRllqaVBjVVlBd2xIVkdNN0E5OHRCeFNLWHl1WHRTM0RsR2VfaWRzY1E1dlhDTHhQVnkyQUpUd0toZHJoZ2JzNTRNaTBlVjdOZzA?oc=5)
+
+2026-12-19
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sWkFQUTdTNkhid1I5SGxPUGhfRllqaVBjVVlBd2xIVkdNN0E5OHRCeFNLWHl1WHRTM0RsR2VfaWRzY1E1dlhDTHhQVnkyQUpUd0toZHJoZ2JzNTRNaTBlVjdOZzA?oc=5)
+
+---
+
+### [討論牆 | 智慧戒指 Oura 攜手美政府 開發心臟衰竭預測 AI - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EeWFLZzNOTE5PSjJ4M1YydWprSkxRTFNScG1hVG1uNEt2RFhFeUNLWjZON0JLUzlWWVF2UE8yaXhUeWVWeUtLS1BZUnBxTnFpSkdzOVpCNW41ZllBYzNIQkNoODk?oc=5)
+
+2026-12-19
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EeWFLZzNOTE5PSjJ4M1YydWprSkxRTFNScG1hVG1uNEt2RFhFeUNLWjZON0JLUzlWWVF2UE8yaXhUeWVWeUtLS1BZUnBxTnFpSkdzOVpCNW41ZllBYzNIQkNoODk?oc=5)
+
+---
+
+### [智慧戒指 Oura 攜手美政府 開發心臟衰竭預測 AI - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMixwJBVV95cUxOeFlNWFJ2YnlfSWJ2UmJUVy1DaXlhQm11cGhKLXlMNWdaWi1NLUtqa3F1WVpQWldYWXpldXJMQnFxSkE1RDJkaWZrNkprdENDTk9DRmQ5YTJYd2JvNHJBbGtLZTFXOFpUcEx6NjdCX1lnLUJTMC1oUlM3cko1SnR2eTA4NFZhUEdaa21NQm1JZkxqQWxuVkF6a1ljbzdxblZIZENkcmM0T1RUeUM4NXA5Szl3MjVnNW05OUNwSkFYWmxHVHJlOUFpOExfLXRpdzNoRW15WjdxdGlvSGhkRndfblRhb0ZONXplMGNDbUdfVDY1T0JYTloybU9kb3IxeS13NlppYVRMUkROUjIyU2Zyck8xbnZJRFR2OWpsMHdaNnJScFJOekdVTUNBS0xTX0NuaEFOZi1xQW9SLWV5b3lsZFE0WDFHcUk?oc=5)
+
+2026-12-19
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMixwJBVV95cUxOeFlNWFJ2YnlfSWJ2UmJUVy1DaXlhQm11cGhKLXlMNWdaWi1NLUtqa3F1WVpQWldYWXpldXJMQnFxSkE1RDJkaWZrNkprdENDTk9DRmQ5YTJYd2JvNHJBbGtLZTFXOFpUcEx6NjdCX1lnLUJTMC1oUlM3cko1SnR2eTA4NFZhUEdaa21NQm1JZkxqQWxuVkF6a1ljbzdxblZIZENkcmM0T1RUeUM4NXA5Szl3MjVnNW05OUNwSkFYWmxHVHJlOUFpOExfLXRpdzNoRW15WjdxdGlvSGhkRndfblRhb0ZONXplMGNDbUdfVDY1T0JYTloybU9kb3IxeS13NlppYVRMUkROUjIyU2Zyck8xbnZJRFR2OWpsMHdaNnJScFJOekdVTUNBS0xTX0NuaEFOZi1xQW9SLWV5b3lsZFE0WDFHcUk?oc=5)
+
+---
+
+### [台北榮總啟用AI訓練雲，將整合4類醫療資料研究心臟衰竭](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SNE1aUUFhdWM1TTZSdmdfR0FGXzM3VkVaakRPamllX2lPTGlGekdSYjYzOFRtZklIaWN5ZEllRGl3cjh5enBiVzU5RQ?oc=5)
+
+2026-12-18
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SNE1aUUFhdWM1TTZSdmdfR0FGXzM3VkVaakRPamllX2lPTGlGekdSYjYzOFRtZklIaWN5ZEllRGl3cjh5enBiVzU5RQ?oc=5) · [LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOMHpMYklsSGF5RDNidkcyWVY5TmRGQURPQlZYZjY2TF9ueWR4Yjd5R0dtaFNXb19aU0ZfTUVFQ3R2dWV0UlpXYUszNDJLdjdqMURucFFpT1hQMExlYTF2OHZ2bzVRdjlZY2JsSEt2dk9MWXA3V0N5N01ObG5UbWRDMEI2NXdlZGFaWm5WUEMxMDR3dDM4cjVwR0Y4U01FYU05U1VxRW1PUTNNdVplWGZYQzN4Qm5yVVprdlBpdzI5YTN6M2JULXdubmFNd21XU0E3M3JvWUxqMmJWd0ZjV2tmb3hZd1JYZzZ2a2dOXzJfRTZXVzg3TEtYQXd3MTBLRkRubWw4UGJlLVo5OXR4MUI4THptYmJKbjdIcDEzdnpXejhCb1BPM0pjTldiMVlseFBQSmZld29yU3A0d240MHR6SGdUMVNYM0gzSk42aXR1Z3Z3QmxpUU80eWN4QWx5NVpF?oc=5)
+
+---
+
+### [北榮啟用AI算力二號雲 病歷資料不出院、首攻心衰竭研究](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92OFlIRkM4ZHdtYXhjbWY5VFZpSGpkSGcwaFBlczVjMVMtSEd5X1Q4SUQtd2JWcjNHM2wwWkdVSjVPT2FjUUpqVnRoY01RcnhaVGdsS2tVZndOUm1IR0gzSDljaS0?oc=5)
+
+2026-12-17
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92OFlIRkM4ZHdtYXhjbWY5VFZpSGpkSGcwaFBlczVjMVMtSEd5X1Q4SUQtd2JWcjNHM2wwWkdVSjVPT2FjUUpqVnRoY01RcnhaVGdsS2tVZndOUm1IR0gzSDljaS0?oc=5)
+
+---
+
+### [睡覺冒2異狀別當小事醫：心臟衰竭早期徵兆- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTFBweHlCeFI3MWEydVZkc3ZBWDl5RlNqc1U4ME5VTlk2VmdKeHRDV1gxa21vNWlDMVhmUlRyN2F5V1RKWjIyXzAycGRNUDRsOGstV3VlTUtxLUU2Q2RUWWpnUnpUT0RRVlBCYzFDSmN3?oc=5)
+
+2026-12-17
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBweHlCeFI3MWEydVZkc3ZBWDl5RlNqc1U4ME5VTlk2VmdKeHRDV1gxa21vNWlDMVhmUlRyN2F5V1RKWjIyXzAycGRNUDRsOGstV3VlTUtxLUU2Q2RUWWpnUnpUT0RRVlBCYzFDSmN3?oc=5)
+
+---
+
+### [睡覺時「這動作」要注意！醫示警：恐是心臟衰竭前兆](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NdkpLWFAtb3NkaFZKNzN6V3ZTYlo3dk03SC1fdzBmYVRSNkRUYVNfaG5kcDJsWTV4X2JjM1FBdmw1c3o1aE05UWxkYXpyVVdUNjFTSQ?oc=5)
+
+2026-12-17
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NdkpLWFAtb3NkaFZKNzN6V3ZTYlo3dk03SC1fdzBmYVRSNkRUYVNfaG5kcDJsWTV4X2JjM1FBdmw1c3o1aE05UWxkYXpyVVdUNjFTSQ?oc=5)
+
+---
 
 ### [音樂高管產後心衰竭險喪命 接掌公益倡議為女性健康發聲 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOVEVHeFpmV3NybEM0TlVxZ0ZRdXRpY0oteU9md05uSFdZVXplRFNPcGFRbVVUdFRhSnZ6NWl2eUZlUXBJaS1lRTZkeWlqWnFuOXBuYUdVVWxVdXI3MjluRUJfelJ2YjA4a09ad3ZuTUEtNUdoTFFicm5MQjU5cGNmdElCakF6MG9ROVRCSGxRcXNLa004MlY5UzdjdHJScnBueWFIWjZialZVaTNPRk5VNzFEZXJDRXZ4YmZWSzRndjNmZjFLWHp3TmFfc1g0clZqck9yZjEtUG5pWGViaGNyTTk1dFdjZlFESElETFRCX3ZvSU9zMl81cTVPazlEeGs1NzEtaWp1dExZY21JUmlnYUU4V2xMNjlGOFNCREtDRDRUelU1cEQ5UUo0T3FDY1g0WVQyTjdvcGN0UDZXaTR1NGV2bG5HVTZGUks2LUxhWU1hZ3hYN1pNY2hVNGVfY0hkVUpQdGd3YkN1T1Babk85b1NneDM?oc=5)
 
