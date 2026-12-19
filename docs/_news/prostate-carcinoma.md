@@ -3,9 +3,9 @@ layout: default
 title: "攝護腺癌 (prostate carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "攝護腺癌 (prostate carcinoma) 的相關健康新聞報導。4 則新聞、2 個相關藥物。"
+description: "攝護腺癌 (prostate carcinoma) 的相關健康新聞報導。5 則新聞、2 個相關藥物。"
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 攝護腺癌 (prostate carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="攝護腺癌 (prostate carcinoma) 有什麼相關新聞？">
-<strong>攝護腺癌 (prostate carcinoma)</strong> 目前有 <strong>4 則</strong>相關新聞報導，2 個相關藥物。
+<strong>攝護腺癌 (prostate carcinoma)</strong> 目前有 <strong>5 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
 
 ### [6旬男罹早期攝護腺癌 奈米刀治療保「性」福](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeENKY1ZXZ1ZkTDItR1dkMzlYN05vTmlPeFY2dXY4aXFwRi1BYmpPSVkwUFN0T29leU5aVURDX2tyc1V4Xzk3dGllbUhkX0xWbEl5bDdCMFFkd0JSQ0prcDlHSXFlam4xOE5zR2VBLW5JRENPMUJpNjhXR2RCX3R5cXJlVml6WHdGQ3l4ZVc3LTNjYTg4WTQ5V0VWd3hVVHdqclJjRUpYbkRzU2dkTUp4d0dYV1I4TWVlSTQ2NDJfTHRDVVlLdE1paG1ISk9RdlF0R3I5YUU1UFM2U21pZ2tZ?oc=5)
 
@@ -46,6 +46,14 @@ last_modified_at: 2026-12-18
 2026-12-13
 
 來源: [大宇宙新聞民時新聞|](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdjQtd2t1dzBraHZWUGk4aGJablk5aTgtVHktNDBma3M2WUJpcVJHdWdxVndYXzBNZlVWaEJLZjJDaWdacW1KOHRWYVNxcFBtdjllUDRveW1vM3Y3NTJtOUg3dnhpYTdWMXpWQUxrQlNjekZjNGVLVDgwRmRaTXo5SXpyX2ktRUtiT2g3LTQ3U0VWSUo1NGo2OGV1cHhoek1KNklkNjJ3cjN0WE1hQzMyQmozZ0xXaWRFa2ZBSlRlYlJTXzNSY2FmNjNjczNad2puWW9BcVdkR0JzODdxcVVyWDZvOElGX29CUEd2RHlSNGJHOVlFMWd1NVV6OA?oc=5)
+
+---
+
+### [攝護腺癌治療新選擇 奈米刀降低尿失禁、性功能障礙風險](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBydHNIRU1VNlhNNXhoVFBwYnZTTWJvRWh1ZHFkeUhsbGxTNXF1dUdCODFfVkZlQ3otZ3lWeldONlQ4b0YxT0xjclNxZVM2dw?oc=5)
+
+2026-12-13
+
+來源: [享新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBydHNIRU1VNlhNNXhoVFBwYnZTTWJvRWh1ZHFkeUhsbGxTNXF1dUdCODFfVkZlQ3otZ3lWeldONlQ4b0YxT0xjclNxZVM2dw?oc=5)
 
 ---
 

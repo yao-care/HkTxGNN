@@ -3,7 +3,7 @@ layout: default
 title: "血友病 (hemophilia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "血友病 (hemophilia) 的相關健康新聞報導。4 則新聞、7 個相關藥物。"
+description: "血友病 (hemophilia) 的相關健康新聞報導。9 則新聞、7 個相關藥物。"
 permalink: /news/hemophilia/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="血友病 (hemophilia) 有什麼相關新聞？">
-<strong>血友病 (hemophilia)</strong> 目前有 <strong>4 則</strong>相關新聞報導，7 個相關藥物。
+<strong>血友病 (hemophilia)</strong> 目前有 <strong>9 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（9 則）
+
+### [94要客訴 &sol; 血友病童媽呼喚武漢包機！誰在作怪？](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1veTBQTXU4UlpCVkFlRmEwYnJuZEhPUE0zU2RxN29Qb2FUY2V4aHpaUEF5eUEwekNPekRhSzFNYWQydjBLaFJuLU1tcGg4OWhlMTdV?oc=5)
+
+2026-12-18
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1veTBQTXU4UlpCVkFlRmEwYnJuZEhPUE0zU2RxN29Qb2FUY2V4aHpaUEF5eUEwekNPekRhSzFNYWQydjBLaFJuLU1tcGg4OWhlMTdV?oc=5)
+
+---
+
+### [B型血友病基因治療取得藥證近兩年 病友盼及早納入健保給付](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zSmxxbDF0bXkyM3dSMFhjMG56NEhpMnBVaFhMN1c4S2JrZHpkVTdZdHVlRmxGczh4UWREbkxyX1hnelV4VzRCOUlSWWVEdVNCcHNfVzBR?oc=5)
+
+2026-12-15
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zSmxxbDF0bXkyM3dSMFhjMG56NEhpMnBVaFhMN1c4S2JrZHpkVTdZdHVlRmxGczh4UWREbkxyX1hnelV4VzRCOUlSWWVEdVNCcHNfVzBR?oc=5)
+
+---
+
+### [血友病新藥2年數據 逾半病童改月打1針](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VdnVlMmZIeVV1SmdnaHRlc3lFVmdjQjdHalRnSWdIVmdBbGh5dUlTcjRGOVVzWkRoa1hiR1hBdDJ6TXhrd0lsN09pM29JcEl0UFE?oc=5)
+
+2026-12-15
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VdnVlMmZIeVV1SmdnaHRlc3lFVmdjQjdHalRnSWdIVmdBbGh5dUlTcjRGOVVzWkRoa1hiR1hBdDJ6TXhrd0lsN09pM29JcEl0UFE?oc=5)
+
+---
+
+### [Novo公司用於治療A型血友病的在研藥物Denecimig在2026年ASH年會上展示積極的長期3期臨床結果](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWZmcEN1QW5pTUN2OG53aGlUM0M4Wjd0ZldCcERrZlhkT2NOb3pici0tVGttS2x0T2ZqWHl1bGsxbWllc3dmZEh0REdyTUw4VF9Rb29pNGpodXpQOF9yQk83NzRxNnIzZmNwNFBsc3dOLXF2M2M0eUJkdktOQkNMRUZfN05RMVZoN1ZxcVRFbTJwOElDbl9QajZKMF9neGU2OTlfTTZydHRjQ0xXR1RlMGdOSXdwVEw0dzJ5RUxPVVVzS1k?oc=5)
+
+2026-12-14
+
+來源: [Moomoo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWZmcEN1QW5pTUN2OG53aGlUM0M4Wjd0ZldCcERrZlhkT2NOb3pici0tVGttS2x0T2ZqWHl1bGsxbWllc3dmZEh0REdyTUw4VF9Rb29pNGpodXpQOF9yQk83NzRxNnIzZmNwNFBsc3dOLXF2M2M0eUJkdktOQkNMRUZfN05RMVZoN1ZxcVRFbTJwOElDbl9QajZKMF9neGU2OTlfTTZydHRjQ0xXR1RlMGdOSXdwVEw0dzJ5RUxPVVVzS1k?oc=5)
+
+---
+
+### [助血友病友一臂之力！新樓醫上線公益捐款](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QTzBJN0dtNGhqN2oyWGc4ZjQ1bzJqQ09aZlh2WG1MNy1wc0R0alRWLV9od09DNmVPVVhrVU00XzdUajdGX1VPYjZRQm1kV2lhbVN0WmZmVWt3QlBycGZPaA?oc=5)
+
+2026-12-13
+
+來源: [勁報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QTzBJN0dtNGhqN2oyWGc4ZjQ1bzJqQ09aZlh2WG1MNy1wc0R0alRWLV9od09DNmVPVVhrVU00XzdUajdGX1VPYjZRQm1kV2lhbVN0WmZmVWt3QlBycGZPaA?oc=5)
+
+---
 
 ### [助血友病友一臂之力！新樓醫上線公益捐款 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeW81ZGstcld2RF9rb19jNW9LcmpKRTB3WXBZRXVIMmxzbW1YWWtPS0QzV1Y2YlJhR19mM2FDR215d1prT3NkS0VZU0ZLR0NldUl0VFQySGUtZHo3N0Q4ZUk3YUZHTHpyY0tsRW9GRFh6aEc2ei1PeU9uTXRfazFSZXRBemhtdlFmbmkxcFRDOA?oc=5)
 
