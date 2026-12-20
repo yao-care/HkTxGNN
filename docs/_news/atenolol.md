@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Atenolol 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/atenolol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Atenolol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Atenolol 有什麼相關新聞？">
-<strong>Atenolol</strong> 目前有 <strong>49 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Atenolol</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（49 則）
+## 相關新聞（50 則）
+
+### [冷氣團來了！醫揭「上衣穿超多」沒有用 1舉動心梗風險降18% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
+
+---
 
 ### [年底聚餐多恐誘發心梗！ 醫：胸悶、冒冷汗別當吃太飽](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXTUg1RlU5VjZRdXJfcWpqdEdEWFBCV2NXaEtqVVFPdkxrOEhGSVJPZWROSlRQejRGaUFfbGZsYmdfV1FhMFZQaGE0azM5XzFXM2F5Smtaaw?oc=5)
 

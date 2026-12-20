@@ -155,6 +155,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [慢性病患投票率偏低 美國癌症協會研究：癌症病友成唯一例外 - LIFE 生活網](https://news.google.com/rss/articles/CBMiggNBVV95cUxQZUc1VVhZeW52dVVlWHBHeFd6NksxekNESW5ZSE9mZl9VaURrTENmdnY5OXZVSk45ZDA1eWVWcEhHRHNDQkdhc2xvcGM3Qk43QW50MTVGVlYyUFdTdFhGLVh6T05BXzR6ZkZ4cWhtZmJyTzJ1ZWV0RGFsdVJfNHdVWXlLRXJuVkZnLU1zcjVVSktpTkNKN1hlZllDdlJTLXozWGJiOEVaYnlpUThnSHdFNGUyRGI4bFlFX2k3Unl5a3JhM014Z1J4WlBOUE5IcUxxaEJQX1p3eHp5T041YnNNXzB4akRQeEMtS0dQcm1weFJSV0h1cDBJRTNLTnp3YkFBaE5ELTBRdkVwWm4tNjhMTUxJenBPTVdjdVFwU2RLejBmXzdWYk1lQ0tWN29iSC1tdWI5N0xvQ2RlRV83Y0lKVGJCYlI3Q1I4QWxJcVVTSVhlcUEzRXZoNm16TnFLU2xNcEZRenllR25KZnFmd3JuU0lkeDVYa2swSHB4RVFROEFyQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiggNBVV95cUxQZUc1VVhZeW52dVVlWHBHeFd6NksxekNESW5ZSE9mZl9VaURrTENmdnY5OXZVSk45ZDA1eWVWcEhHRHNDQkdhc2xvcGM3Qk43QW50MTVGVlYyUFdTdFhGLVh6T05BXzR6ZkZ4cWhtZmJyTzJ1ZWV0RGFsdVJfNHdVWXlLRXJuVkZnLU1zcjVVSktpTkNKN1hlZllDdlJTLXozWGJiOEVaYnlpUThnSHdFNGUyRGI4bFlFX2k3Unl5a3JhM014Z1J4WlBOUE5IcUxxaEJQX1p3eHp5T041YnNNXzB4akRQeEMtS0dQcm1weFJSV0h1cDBJRTNLTnp3YkFBaE5ELTBRdkVwWm4tNjhMTUxJenBPTVdjdVFwU2RLejBmXzdWYk1lQ0tWN29iSC1tdWI5N0xvQ2RlRV83Y0lKVGJCYlI3Q1I4QWxJcVVTSVhlcUEzRXZoNm16TnFLU2xNcEZRenllR25KZnFmd3JuU0lkeDVYa2swSHB4RVFROEFyQQ?oc=5)
+
+---
+
 ### [免開刀聲波碎腫瘤 美國引進Histotripsy肝癌治療新技術 - LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxNLTROSUxTVDRtWGdVdGNZMDA1cEstbnNkOHk4eGszbFYya3hlX0dlSldVdEwxb0g5SS1VemdWckxNUHhkM3k3QWNGVnV3YU5tdlQ4eWV0ZXFLR0NGLUNweXhDeU9HcTlyU21hS252TWsyUlpDVDY0UkplaXRvSnQ0dVJvM1FzcS04UTRhSGhVcUZhQ3lWQ29ERV9TNGVYQXdyZE5haWpTazItRmZFT3o3REd4WlUyM3JHZXp4NHpNNG9OUjVscXlzTEYwS1BLWm5tLXkySEhyblhheWEtcVR6SFo5VTRtWlZqdjBqb1J4cVgyZmJ3WXlDbkhraUFvaFFNdVQzV3hyQURtTG5DanVCMkxxY3NMYUt6dzNHUDlWRU44ZG5oRHhSVlJYWDJyMmM?oc=5)
 
 2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
@@ -265,7 +275,7 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [肺癌標靶治療出現抗藥性怎麼辦？重新掌握腫瘤特性，接力治療延續希望- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdKZVRValhXMzI3OUhqdFJhaWNoZGFjZlU2WXppWVVBVk1CZXZwbGZ5RHZVN0tqZFNwVkp0RnNfUHJtUlpJbDZzOFpzc0psQV85T21wNDVxcGdBMnZmdXNrZ09TZXZNQ21tV0R1NjZkNEtwNUZvNFVUMTRONERGWkdObi14czhEcnJ6VEtOVWljQQ?oc=5)
+### [肺癌標靶治療出現抗藥性怎麼辦？重新掌握腫瘤特性，接力治療延續希望 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdKZVRValhXMzI3OUhqdFJhaWNoZGFjZlU2WXppWVVBVk1CZXZwbGZ5RHZVN0tqZFNwVkp0RnNfUHJtUlpJbDZzOFpzc0psQV85T21wNDVxcGdBMnZmdXNrZ09TZXZNQ21tV0R1NjZkNEtwNUZvNFVUMTRONERGWkdObi14czhEcnJ6VEtOVWljQQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
 
 來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
-
----
-
-### [美癌症五年存活率達七成創新高 標靶與疫苗迎醫療轉折點 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQVk9TOFFZNVlYYmhxcDRPY0ZoUzVUYUE4Wm5qUFlrcXhybGVVNFBZY3Z1VXhKajBCMktMSW12amxxZ2NVd1BNSU9rWkV3alRGNzEtcV83bGEzT2Q3clk2R2NOUWVCd3MtYlRsZ1E4YjBHNDJ2dUVDYndpU291V2ktVzFQSklBNERNYndhUU10TDlFSDNUTC1yOHVqS2xRU0RYQThxMTlEN3NhV3UwNzhUdzkzenRZY2NSd1pZOFd6a0JsTEp6TnF6YWt2aGVGR3RtX3VQZ3RCakRXMnZ3UzZ6bjA2OHVhR0FyeTZ6dWloSmNjMDRpSHdLN18wWnE5bEZSUFBlcVl2SlJTQWdaS3FYdVU3eTBBaTRyRlZJUGNKLVBSNG9uM1EzbzN2b0N1NUY3ZEZ5aU5XekI?oc=5)
-
-2026-12-10 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQVk9TOFFZNVlYYmhxcDRPY0ZoUzVUYUE4Wm5qUFlrcXhybGVVNFBZY3Z1VXhKajBCMktMSW12amxxZ2NVd1BNSU9rWkV3alRGNzEtcV83bGEzT2Q3clk2R2NOUWVCd3MtYlRsZ1E4YjBHNDJ2dUVDYndpU291V2ktVzFQSklBNERNYndhUU10TDlFSDNUTC1yOHVqS2xRU0RYQThxMTlEN3NhV3UwNzhUdzkzenRZY2NSd1pZOFd6a0JsTEp6TnF6YWt2aGVGR3RtX3VQZ3RCakRXMnZ3UzZ6bjA2OHVhR0FyeTZ6dWloSmNjMDRpSHdLN18wWnE5bEZSUFBlcVl2SlJTQWdaS3FYdVU3eTBBaTRyRlZJUGNKLVBSNG9uM1EzbzN2b0N1NUY3ZEZ5aU5XekI?oc=5)
 
 ---
 

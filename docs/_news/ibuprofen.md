@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Ibuprofen 有什麼相關新聞？">
-<strong>Ibuprofen</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Ibuprofen</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（21 則）
+
+### [每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+---
+
+### [《新創動態》AI量測膝關節間隙 臺中榮總KneeNet讓骨關節炎診斷更精準透明](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdER5WjMzclhzNjVjLWw1T1J0d3RXRGZDX0tKWEVQVEZud2swMktVakc5YVJ2UzlQdXpXeU1raGxYMERobGt2OUg3a09mbVk2ZC1qNlZIVHFDQlUzRGYyMWNiSlUwWUhMSDZfQThnX0tJamJNcEtNSnhWa09PbXQtbFhsUzY2dEtEN2dMZC16YXVzTTFBNWQya3h6Q3psV1QxOU8xeHp1bC13NWMydGVCYg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
+
+來源: [國家新創獎](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdER5WjMzclhzNjVjLWw1T1J0d3RXRGZDX0tKWEVQVEZud2swMktVakc5YVJ2UzlQdXpXeU1raGxYMERobGt2OUg3a09mbVk2ZC1qNlZIVHFDQlUzRGYyMWNiSlUwWUhMSDZfQThnX0tJamJNcEtNSnhWa09PbXQtbFhsUzY2dEtEN2dMZC16YXVzTTFBNWQya3h6Q3psV1QxOU8xeHp1bC13NWMydGVCYg?oc=5)
+
+---
 
 ### [你也會「氣象性頭痛」嗎？5大高危族群注意，專家教3招拉耳舒緩不適](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NbHlMZ3ZYaEVrcGxiQVIwOXMtWUZ1bW9uaU9FYWlKWjVjVDZ5d1MwR2FrZjBEWjN3Q0Q4WUhxN2FCT2dRMnE2bjJvdGdoN1U?oc=5)
 

@@ -145,6 +145,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [以為只是小感冒！29歲男鼻塞拖1個月 竟變「顱內感染」昏迷送ICU](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GWTc3clV0MzR5RFgyR3RzUk1YYXM4TGZ0Z1o0ZlBMMmluWElGU05DMi0xQjdsY3RaRzhzdHl6ZWhDM2EzWUdRalRBVTFnOVdtcFpaZ1dwVk5iaUpfNFE4eg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GWTc3clV0MzR5RFgyR3RzUk1YYXM4TGZ0Z1o0ZlBMMmluWElGU05DMi0xQjdsY3RaRzhzdHl6ZWhDM2EzWUdRalRBVTFnOVdtcFpaZ1dwVk5iaUpfNFE4eg?oc=5)
+
+---
+
 ### [以為只是小感冒！29歲男鼻塞拖1個月 竟變「顱內感染」昏迷送ICU](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWV203OWpBMzNBbzk2Z2tMT0FZRjJ4N3ViaVdEY1B4VkhZOWJQcXBpYm5JRnlEVUFIbzZPZXY0QnhWSVFiRlloc2o4bTN1Wi0wanMtX2lBV2d1eW9VVjZvd0ZPUXc?oc=5)
 
 2026-12-17 <span class="news-indication-tag">感冒</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [Facebook](https://news.google.com/rss/articles/CBMizgRBVV95cUxOVWQwcUlHNHV5WkI4LWZhWUhwYkc4VncwUFBHaGFSeUZlQnQ2T2lJWmZKWVpMdm9qV2NVTVljZGxtQ1lNcU55Q24xT1A3dkdZbnJnU1Z2WnRmX011WmV4eTFwNzhoLTN2blJCZUVuanNQM1Ixc0lGaWc2M3ZwZXBxYmtBam1PTGRDMnhXNldxTWtiNlZlZ1JVTU1EYVlpZG0zekNYV3NXbU03bkNHMkU1Z2d4c3JRZm5hRDVGcnRDcXNvaU9XU0I4OXBLdVk2ZlI1VGcyUmZJM0tEVzBzNGJQajA0cUhUdEtTWWJSQjVGU1cwbXBiQWc1bjAxd3gzLXJBd3V5MFo2a1R2dzdKVXE5MG0tMndKMmZERUNRTG5aUFYyV2k1MFdqMFBwVVozRHB2SHg2U1d1MG5aTjM5dTFGcDNHdDE4TzUxazJwQVliX1huYjRYb1A1VThKMFVpaDgycEluSXQyRUMwMFFNVXFldnk2QzZ2TUdxM1VsWFFydVY5Zm1velB4cVRFSS1NRk5uc0VhMnNWWEhaOWVvekhHdXEzbU1nd3gydUotTHpPRklhWncyMjREUHpObHhKbWlibWN0YkJxS3dqUmxUUHA5YWhJRVlxNnJoQ3FtekVQUUxTN2E3N2pEb3NCQkFycWtDbTRXM0Z4S29BQU5hdDZZVlFKTEZaeHdndFpPNWFYZ2RPUlJhM2c0TU9TS2c1eXVIMzVuUHBta2kxZElIX0tnUEZiN1FQX2Y2bDc3eGhlLURIQTFBQnhhUlhFU1pRdw?oc=5)
-
----
-
-### [RSV不只是感冒！嬰幼兒感染恐呼吸衰竭 醫：喝奶中斷、睡不好都是警訊](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zRjhjR0prZ2xCOUh6Z0dONk5vdFF2VTE2QkNuYTh3WE9VbmNhUVV1V1RmeXZ1dXVKbmtLVWhfRVg5aUxBQlp5STlJODUtaDBfSXNKZEdoNWhud01tTnM1dG1fMGE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">呼吸衰竭</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zRjhjR0prZ2xCOUh6Z0dONk5vdFF2VTE2QkNuYTh3WE9VbmNhUVV1V1RmeXZ1dXVKbmtLVWhfRVg5aUxBQlp5STlJODUtaDBfSXNKZEdoNWhud01tTnM1dG1fMGE?oc=5)
 
 ---
 

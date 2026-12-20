@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ciclesonide 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/ciclesonide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ciclesonide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Ciclesonide 有什麼相關新聞？">
-<strong>Ciclesonide</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Ciclesonide</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
 
 ### [《新創動態》鼻腔沖洗照護整合升級，人因洗鼻器提升過敏性鼻炎依從性](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeG8zMjkwOXdIaElRVlFXYW9JSEd1RzdfbUJSVXYtOHFlMGZOSEgzQ1ZDeDZOSWY4X0VKMGRrQWVESWhrRE5OZWx3VjhDVFFBYXg0ZkFBMG9NdXFTZjZvb2tfdnctWGpBQ0tDTGI1c0VxRUlGazF2aDhmNTk4NGVKZUVNam81cnR2QUdqa0owR3Z3S2sxeXMzcEc1WUJhbnBxem1ncTFWUHpjQXQ0Q0haWQ?oc=5)
 
@@ -56,6 +56,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
+
+---
+
+### [冬至後進入三九貼時節 中醫師：不能取代氣喘用藥 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdV9FMVN5em1FVFVkeExqaTMxdUs3Zmx6Zl8wMVY0Sm9PbENtMkhSX1ZhN3Bkak1aU0FSOUYxeU9lWFEwZUhVc3o2R1dBYmpXaWZ0NW5ubUJ0eFlZaGNvTjVNMkVleHJBWHBSLV9oNDJDeWhKeXpQYlFIa2NCNXJiV1JTM1JsU3hSSzZFMnk3dVNwbWtGTXpWNElfSWQ0SmdjX3o2bmRPYzFLSFNSX3EwRDM2cWp2dkVtWHZkOWpvNWZIRno3SHJBbEFyQ295b2ROOTN4MV9hU2MtOTdwYkZKb05Vekx1QXY1Z0hWSzFjTlltb2VIcGVYeWZITlpFdEpJSlRhRlFmTk5sSjhMRE5OUkVwYktDTmNlelNCM1RGUThwanp4SC1lMnI0NW52SGhtXzJMRUI2cmdxcXN2RUpXMGc0ZHdKN25rSXB1Y045WmtSYjludWE2U1AzTEN0NXBTb0lCR3pQNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdV9FMVN5em1FVFVkeExqaTMxdUs3Zmx6Zl8wMVY0Sm9PbENtMkhSX1ZhN3Bkak1aU0FSOUYxeU9lWFEwZUhVc3o2R1dBYmpXaWZ0NW5ubUJ0eFlZaGNvTjVNMkVleHJBWHBSLV9oNDJDeWhKeXpQYlFIa2NCNXJiV1JTM1JsU3hSSzZFMnk3dVNwbWtGTXpWNElfSWQ0SmdjX3o2bmRPYzFLSFNSX3EwRDM2cWp2dkVtWHZkOWpvNWZIRno3SHJBbEFyQ295b2ROOTN4MV9hU2MtOTdwYkZKb05Vekx1QXY1Z0hWSzFjTlltb2VIcGVYeWZITlpFdEpJSlRhRlFmTk5sSjhMRE5OUkVwYktDTmNlelNCM1RGUThwanp4SC1lMnI0NW52SGhtXzJMRUI2cmdxcXN2RUpXMGc0ZHdKN25rSXB1Y045WmtSYjludWE2U1AzTEN0NXBTb0lCR3pQNA?oc=5)
 
 ---
 

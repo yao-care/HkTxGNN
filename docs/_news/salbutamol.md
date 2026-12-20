@@ -142,6 +142,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [以為只是小感冒！29歲男鼻塞拖1個月 竟變「顱內感染」昏迷送ICU](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GWTc3clV0MzR5RFgyR3RzUk1YYXM4TGZ0Z1o0ZlBMMmluWElGU05DMi0xQjdsY3RaRzhzdHl6ZWhDM2EzWUdRalRBVTFnOVdtcFpaZ1dwVk5iaUpfNFE4eg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GWTc3clV0MzR5RFgyR3RzUk1YYXM4TGZ0Z1o0ZlBMMmluWElGU05DMi0xQjdsY3RaRzhzdHl6ZWhDM2EzWUdRalRBVTFnOVdtcFpaZ1dwVk5iaUpfNFE4eg?oc=5)
+
+---
+
 ### [以為只是小感冒！29歲男鼻塞拖1個月 竟變「顱內感染」昏迷送ICU](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWV203OWpBMzNBbzk2Z2tMT0FZRjJ4N3ViaVdEY1B4VkhZOWJQcXBpYm5JRnlEVUFIbzZPZXY0QnhWSVFiRlloc2o4bTN1Wi0wanMtX2lBV2d1eW9VVjZvd0ZPUXc?oc=5)
 
 2026-12-17 <span class="news-indication-tag">感冒</span>
@@ -179,6 +189,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
 
 來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TM2ZYX0gwMWZCeXM2WmtBNWlFei16ZjJkbHJZYldSRkYtSEJTRDRLeGUwT1ZPTkE0b3hiaEhweHhnUWQ1Wjdsb3QxWldob3PSAVRBVV95cUxOaTdHWUlUWm4tZW5kc1V5THZMcnhzNVN0SXh3UGVnanVLMTl2MS1YWnd2NGVfak05R1IwMHFFeVNZLXBwSTBHOUhFOVpCSGdBSHNaSEI?oc=5)
+
+---
+
+### [冬至後進入三九貼時節 中醫師：不能取代氣喘用藥 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdV9FMVN5em1FVFVkeExqaTMxdUs3Zmx6Zl8wMVY0Sm9PbENtMkhSX1ZhN3Bkak1aU0FSOUYxeU9lWFEwZUhVc3o2R1dBYmpXaWZ0NW5ubUJ0eFlZaGNvTjVNMkVleHJBWHBSLV9oNDJDeWhKeXpQYlFIa2NCNXJiV1JTM1JsU3hSSzZFMnk3dVNwbWtGTXpWNElfSWQ0SmdjX3o2bmRPYzFLSFNSX3EwRDM2cWp2dkVtWHZkOWpvNWZIRno3SHJBbEFyQ295b2ROOTN4MV9hU2MtOTdwYkZKb05Vekx1QXY1Z0hWSzFjTlltb2VIcGVYeWZITlpFdEpJSlRhRlFmTk5sSjhMRE5OUkVwYktDTmNlelNCM1RGUThwanp4SC1lMnI0NW52SGhtXzJMRUI2cmdxcXN2RUpXMGc0ZHdKN25rSXB1Y045WmtSYjludWE2U1AzTEN0NXBTb0lCR3pQNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdV9FMVN5em1FVFVkeExqaTMxdUs3Zmx6Zl8wMVY0Sm9PbENtMkhSX1ZhN3Bkak1aU0FSOUYxeU9lWFEwZUhVc3o2R1dBYmpXaWZ0NW5ubUJ0eFlZaGNvTjVNMkVleHJBWHBSLV9oNDJDeWhKeXpQYlFIa2NCNXJiV1JTM1JsU3hSSzZFMnk3dVNwbWtGTXpWNElfSWQ0SmdjX3o2bmRPYzFLSFNSX3EwRDM2cWp2dkVtWHZkOWpvNWZIRno3SHJBbEFyQ295b2ROOTN4MV9hU2MtOTdwYkZKb05Vekx1QXY1Z0hWSzFjTlltb2VIcGVYeWZITlpFdEpJSlRhRlFmTk5sSjhMRE5OUkVwYktDTmNlelNCM1RGUThwanp4SC1lMnI0NW52SGhtXzJMRUI2cmdxcXN2RUpXMGc0ZHdKN25rSXB1Y045WmtSYjludWE2U1AzTEN0NXBTb0lCR3pQNA?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
 
 來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE44bmlyWmR1ajg1TDdPc2ItMVpCV1plclFGQkV1b3Bva3RiWmlQSFpCeVdTWlBpemxYTnRGeW81VU9BWk1xTzk3ekYwSWZIdjhnTWxKRm9BSmc4QkhuWVQwWFJoVGJ2WThGa3VmcWlYS19YQXZFd1E?oc=5) · [觀傳媒](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YWFNFcU1hZEZXQTRQZzdZU3RBOEZYa1gwN3h1VGRSRE1ZenlQbjZ1NUQ3a19MdXpiZWE3b1d0ZDhuV3NZQ2JRYjA5NmpiaWZCUWFMQjN4TQ?oc=5)
-
----
-
-### [RSV不只是感冒！嬰幼兒感染恐呼吸衰竭 醫：喝奶中斷、睡不好都是警訊](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zRjhjR0prZ2xCOUh6Z0dONk5vdFF2VTE2QkNuYTh3WE9VbmNhUVV1V1RmeXZ1dXVKbmtLVWhfRVg5aUxBQlp5STlJODUtaDBfSXNKZEdoNWhud01tTnM1dG1fMGE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">呼吸衰竭</span>
-
-<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zRjhjR0prZ2xCOUh6Z0dONk5vdFF2VTE2QkNuYTh3WE9VbmNhUVV1V1RmeXZ1dXVKbmtLVWhfRVg5aUxBQlp5STlJODUtaDBfSXNKZEdoNWhud01tTnM1dG1fMGE?oc=5)
-
----
-
-### [氣喘不喘別停藥 慢性發炎恐奪命](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWSU85RUkyc3B1RTRObnZscmsySGNKeXpjMFZ2UWUzcHJQbEtjNkhQQUQ5UUo3c3VaMU9pZXR2Yk5xTndYSUlBUUNwUXd6QkIzNG4yUno5eV9zOXZPZTRKWnBxNlBsN3fSAWdBVV95cUxQVklPOUVJMnNwdUU0Tm52bHJrMkhjSnl6YzBWdlFlM3ByUGxLYzZIUEFEOVFKN3N1WjFPaWV0dmJOcU53WElJQVFDcFF3ekJCMzRuMlJ6OXlfczl2T2U0SlpwcTZQbDd3?oc=5)
-
-2026-12-07 <span class="news-indication-tag">氣喘</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWSU85RUkyc3B1RTRObnZscmsySGNKeXpjMFZ2UWUzcHJQbEtjNkhQQUQ5UUo3c3VaMU9pZXR2Yk5xTndYSUlBUUNwUXd6QkIzNG4yUno5eV9zOXZPZTRKWnBxNlBsN3fSAWdBVV95cUxQVklPOUVJMnNwdUU0Tm52bHJrMkhjSnl6YzBWdlFlM3ByUGxLYzZIUEFEOVFKN3N1WjFPaWV0dmJOcU53WElJQVFDcFF3ekJCMzRuMlJ6OXlfczl2T2U0SlpwcTZQbDd3?oc=5)
 
 ---
 
