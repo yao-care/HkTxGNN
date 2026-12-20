@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Enrofloxacin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/enrofloxacin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-20
 ---
 
 # Enrofloxacin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Enrofloxacin 有什麼相關新聞？">
-<strong>Enrofloxacin</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Enrofloxacin</strong> 目前有 <strong>38 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,227 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/enrofloxacin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（38 則）
+
+### [專家提醒慎防聖誕心臟病 節日期間應注意保護心臟健康](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOVVdiR2FfRld2T0hLb0NENGRYWTNGbjVoMTFFaUdpdXljQWhnRUY3d0NFRnF3NVlEN1dPZ1JBWjhzVDl3RXhFdlp3bE12cDUtYmg5SVdTZnR6YlhsOWlnQk9ycmRLUUF1cDZodVN1bWU1d2dBTVpFZW1yLVpucUdhanRpSlpadEJGQ2VPZXpGZERiQUlGblN1OFRUYnBnZE1YZHVKWEhGQmkzSFZCS3c4X25PLUJMcnhXNXhGRE9ob0dJbkR3UmJvMEZFMGcxVUcweGtJWmVLRC1YTlZHd0ZOMzFoWmYyZ194SFRhX2pQZms0YmJNRFd3Uk5XQmlVZVB5M21NZnhCSzdpQWlBRVBqRFFnUDhzU2x3WHZaNzlFR1ZnbTBORzFkSjJhMWp1NE53X0h6TDVvU1plX29mYzhPUHJWQjM2aVZMS3Q2eXpWSFVUVnJfckk1MG44S3BDZnZ0ZUpjZlVid2hlWW5jMXlB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOVVdiR2FfRld2T0hLb0NENGRYWTNGbjVoMTFFaUdpdXljQWhnRUY3d0NFRnF3NVlEN1dPZ1JBWjhzVDl3RXhFdlp3bE12cDUtYmg5SVdTZnR6YlhsOWlnQk9ycmRLUUF1cDZodVN1bWU1d2dBTVpFZW1yLVpucUdhanRpSlpadEJGQ2VPZXpGZERiQUlGblN1OFRUYnBnZE1YZHVKWEhGQmkzSFZCS3c4X25PLUJMcnhXNXhGRE9ob0dJbkR3UmJvMEZFMGcxVUcweGtJWmVLRC1YTlZHd0ZOMzFoWmYyZ194SFRhX2pQZms0YmJNRFd3Uk5XQmlVZVB5M21NZnhCSzdpQWlBRVBqRFFnUDhzU2x3WHZaNzlFR1ZnbTBORzFkSjJhMWp1NE53X0h6TDVvU1plX29mYzhPUHJWQjM2aVZMS3Q2eXpWSFVUVnJfckk1MG44S3BDZnZ0ZUpjZlVid2hlWW5jMXlB?oc=5)
+
+---
+
+### [心衰竭有望在家追蹤！手機如何讀取關鍵指標？答案藏在這個設計](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sWkFQUTdTNkhid1I5SGxPUGhfRllqaVBjVVlBd2xIVkdNN0E5OHRCeFNLWHl1WHRTM0RsR2VfaWRzY1E1dlhDTHhQVnkyQUpUd0toZHJoZ2JzNTRNaTBlVjdOZzA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">心衰竭</span>
+
+<span class="news-basis">對應：「心衰竭」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sWkFQUTdTNkhid1I5SGxPUGhfRllqaVBjVVlBd2xIVkdNN0E5OHRCeFNLWHl1WHRTM0RsR2VfaWRzY1E1dlhDTHhQVnkyQUpUd0toZHJoZ2JzNTRNaTBlVjdOZzA?oc=5)
+
+---
+
+### [討論牆 | 智慧戒指 Oura 攜手美政府 開發心臟衰竭預測 AI - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EeWFLZzNOTE5PSjJ4M1YydWprSkxRTFNScG1hVG1uNEt2RFhFeUNLWjZON0JLUzlWWVF2UE8yaXhUeWVWeUtLS1BZUnBxTnFpSkdzOVpCNW41ZllBYzNIQkNoODk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">心臟衰竭</span>
+
+<span class="news-basis">對應：「心臟衰竭」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EeWFLZzNOTE5PSjJ4M1YydWprSkxRTFNScG1hVG1uNEt2RFhFeUNLWjZON0JLUzlWWVF2UE8yaXhUeWVWeUtLS1BZUnBxTnFpSkdzOVpCNW41ZllBYzNIQkNoODk?oc=5)
+
+---
+
+### [智慧戒指 Oura 攜手美政府 開發心臟衰竭預測 AI - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMixwJBVV95cUxOeFlNWFJ2YnlfSWJ2UmJUVy1DaXlhQm11cGhKLXlMNWdaWi1NLUtqa3F1WVpQWldYWXpldXJMQnFxSkE1RDJkaWZrNkprdENDTk9DRmQ5YTJYd2JvNHJBbGtLZTFXOFpUcEx6NjdCX1lnLUJTMC1oUlM3cko1SnR2eTA4NFZhUEdaa21NQm1JZkxqQWxuVkF6a1ljbzdxblZIZENkcmM0T1RUeUM4NXA5Szl3MjVnNW05OUNwSkFYWmxHVHJlOUFpOExfLXRpdzNoRW15WjdxdGlvSGhkRndfblRhb0ZONXplMGNDbUdfVDY1T0JYTloybU9kb3IxeS13NlppYVRMUkROUjIyU2Zyck8xbnZJRFR2OWpsMHdaNnJScFJOekdVTUNBS0xTX0NuaEFOZi1xQW9SLWV5b3lsZFE0WDFHcUk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">心臟衰竭</span>
+
+<span class="news-basis">對應：「心臟衰竭」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMixwJBVV95cUxOeFlNWFJ2YnlfSWJ2UmJUVy1DaXlhQm11cGhKLXlMNWdaWi1NLUtqa3F1WVpQWldYWXpldXJMQnFxSkE1RDJkaWZrNkprdENDTk9DRmQ5YTJYd2JvNHJBbGtLZTFXOFpUcEx6NjdCX1lnLUJTMC1oUlM3cko1SnR2eTA4NFZhUEdaa21NQm1JZkxqQWxuVkF6a1ljbzdxblZIZENkcmM0T1RUeUM4NXA5Szl3MjVnNW05OUNwSkFYWmxHVHJlOUFpOExfLXRpdzNoRW15WjdxdGlvSGhkRndfblRhb0ZONXplMGNDbUdfVDY1T0JYTloybU9kb3IxeS13NlppYVRMUkROUjIyU2Zyck8xbnZJRFR2OWpsMHdaNnJScFJOekdVTUNBS0xTX0NuaEFOZi1xQW9SLWV5b3lsZFE0WDFHcUk?oc=5)
+
+---
+
+### [女性心臟病不只症狀不同！研究揭治療反應、用藥策略也有差異 性別醫學成精準照護關鍵](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UFJ5TmRLVHQzS3B5MWpIVDFBR2p4X1lINDMxUHVqNnZZVGlXODRCZm9SZzVxdUpDMWlGRmJmV0QyR3hOUU8xemo4QlFiaE4yWVdTV1FCekxBdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [信傳媒](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UFJ5TmRLVHQzS3B5MWpIVDFBR2p4X1lINDMxUHVqNnZZVGlXODRCZm9SZzVxdUpDMWlGRmJmV0QyR3hOUU8xemo4QlFiaE4yWVdTV1FCekxBdw?oc=5)
+
+---
+
+### [美國發布新版心臟病預防指南 風險評估下修至30歲 - LIFE 生活網](https://news.google.com/rss/articles/CBMixwJBVV95cUxPUzl1SER0c29FRFExc0FxR1JWRlJDZHIyTGV2VzlrWmtjQUo1QzJwYjVlN2F2VnNkUTdjT21sdmJnVWhYcC14b0wzc1BzWnNpeTI0WjdGZFV3cl9mYWl0RUFjZkxYVXozRmZIdE1OSHdPU1E0Mmk1T1IyaUVMSmNZOFJqamVRVUJ6WkRaeDlBOWlqU05SNkI5cm9OekRqVmdvX0tuM3ZsRGJYUWpIUDlpZ3J5aUJoWUdocTNpUGpkQk54alZYOTAxVG4wc29DcFNjOHkxUTRGdjlMWm0yWG1qMEkzclpCNnl2WmpxbUJYbU1aM1VPd0JmNE9VUl9Tb1NDcGlsZXNZaUdwVDZpeEFKS3JCbnE2NUp6OHFGYlpyZUlfWms0NGt1YS1oLS01ZDViYUhaMVVGd3dpR2pEYWFXWjI0SFRZdk0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixwJBVV95cUxPUzl1SER0c29FRFExc0FxR1JWRlJDZHIyTGV2VzlrWmtjQUo1QzJwYjVlN2F2VnNkUTdjT21sdmJnVWhYcC14b0wzc1BzWnNpeTI0WjdGZFV3cl9mYWl0RUFjZkxYVXozRmZIdE1OSHdPU1E0Mmk1T1IyaUVMSmNZOFJqamVRVUJ6WkRaeDlBOWlqU05SNkI5cm9OekRqVmdvX0tuM3ZsRGJYUWpIUDlpZ3J5aUJoWUdocTNpUGpkQk54alZYOTAxVG4wc29DcFNjOHkxUTRGdjlMWm0yWG1qMEkzclpCNnl2WmpxbUJYbU1aM1VPd0JmNE9VUl9Tb1NDcGlsZXNZaUdwVDZpeEFKS3JCbnE2NUp6OHFGYlpyZUlfWms0NGt1YS1oLS01ZDViYUhaMVVGd3dpR2pEYWFXWjI0SFRZdk0?oc=5)
+
+---
+
+### [寄養家庭︱吳雨霏罕晒寄養BB浸浴片3子女爭住餵奶零呷醋 因細女患先天心臟病決心回饋社會](https://news.google.com/rss/articles/CBMitgRBVV95cUxOVU05YklvaEstZGRqTWZldzg2Qml6Z3FRaFFFS1I1WXFEblotaU9kdk5TYjNWR3hHb2pyaER4YzJzOWhaOXlUZWNGYjlzVktFdDgzS3FobzFGNDhlTDhoaUlEc2J3ZWlSeEt2b1R3S3NWNkhMamRVbW9qbXRZem85ZjVpNWwwX2NKQWVwWTN3QVQ5QUxQcFJuWXJWeWZhQ0ZPLXhPZW1lUjM1YjlUUlFfM2NhQ2VnR0hlWVAxZzhZR2hId1FzUDlVei1KSHJ2YTgxX1ROdmV0N0xGM0VCS2FZbWtNQm1uZThEUDFwell6RjFhRDZfMm5QV3R0Ulp6clJSNzFsWXVwSTg1bXlKTEFxa2kzZ051WnpfVkZhNjk2TE54T2NmS2tYamFEU0plNzFTdU9ncjdXQS1KZEZfR0ZKSzNPbHBkZ09fMGt2M3N6aUNKODJvdUZKNEd5RlFsTzVXZkI0Mlh3cVdBZi0xRmtRNGJBRVIyS1ozWGhoUmhsQ1VxaXp4T2kwOFMwWDlwRHE3dk9EYWM2OF9EUEhqTnA5N1hNdXZFUHJXbWVfN01LbG1pVVp5QzV4ZmNwTXB1c1BCdklUMlRIeUpXTXViVHctRmwxV1N3dS1tLXpEWTl6ZkozYUhFczNpbTFkOXVBUUItY09jR3NFQXl6eFM5LTdRblgxZFo2U1REdm95WkZTems5OFVxaG1wSkUyaUprRTM5cFd6RzZrRFpTSjlxX0xOdWdiSGhwUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMitgRBVV95cUxOVU05YklvaEstZGRqTWZldzg2Qml6Z3FRaFFFS1I1WXFEblotaU9kdk5TYjNWR3hHb2pyaER4YzJzOWhaOXlUZWNGYjlzVktFdDgzS3FobzFGNDhlTDhoaUlEc2J3ZWlSeEt2b1R3S3NWNkhMamRVbW9qbXRZem85ZjVpNWwwX2NKQWVwWTN3QVQ5QUxQcFJuWXJWeWZhQ0ZPLXhPZW1lUjM1YjlUUlFfM2NhQ2VnR0hlWVAxZzhZR2hId1FzUDlVei1KSHJ2YTgxX1ROdmV0N0xGM0VCS2FZbWtNQm1uZThEUDFwell6RjFhRDZfMm5QV3R0Ulp6clJSNzFsWXVwSTg1bXlKTEFxa2kzZ051WnpfVkZhNjk2TE54T2NmS2tYamFEU0plNzFTdU9ncjdXQS1KZEZfR0ZKSzNPbHBkZ09fMGt2M3N6aUNKODJvdUZKNEd5RlFsTzVXZkI0Mlh3cVdBZi0xRmtRNGJBRVIyS1ozWGhoUmhsQ1VxaXp4T2kwOFMwWDlwRHE3dk9EYWM2OF9EUEhqTnA5N1hNdXZFUHJXbWVfN01LbG1pVVp5QzV4ZmNwTXB1c1BCdklUMlRIeUpXTXViVHctRmwxV1N3dS1tLXpEWTl6ZkozYUhFczNpbTFkOXVBUUItY09jR3NFQXl6eFM5LTdRblgxZFo2U1REdm95WkZTems5OFVxaG1wSkUyaUprRTM5cFd6RzZrRFpTSjlxX0xOdWdiSGhwUQ?oc=5)
+
+---
+
+### [台北榮總啟用AI訓練雲，將整合4類醫療資料研究心臟衰竭](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SNE1aUUFhdWM1TTZSdmdfR0FGXzM3VkVaakRPamllX2lPTGlGekdSYjYzOFRtZklIaWN5ZEllRGl3cjh5enBiVzU5RQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心臟衰竭</span>
+
+<span class="news-basis">對應：「心臟衰竭」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SNE1aUUFhdWM1TTZSdmdfR0FGXzM3VkVaakRPamllX2lPTGlGekdSYjYzOFRtZklIaWN5ZEllRGl3cjh5enBiVzU5RQ?oc=5) · [LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOMHpMYklsSGF5RDNidkcyWVY5TmRGQURPQlZYZjY2TF9ueWR4Yjd5R0dtaFNXb19aU0ZfTUVFQ3R2dWV0UlpXYUszNDJLdjdqMURucFFpT1hQMExlYTF2OHZ2bzVRdjlZY2JsSEt2dk9MWXA3V0N5N01ObG5UbWRDMEI2NXdlZGFaWm5WUEMxMDR3dDM4cjVwR0Y4U01FYU05U1VxRW1PUTNNdVplWGZYQzN4Qm5yVVprdlBpdzI5YTN6M2JULXdubmFNd21XU0E3M3JvWUxqMmJWd0ZjV2tmb3hZd1JYZzZ2a2dOXzJfRTZXVzg3TEtYQXd3MTBLRkRubWw4UGJlLVo5OXR4MUI4THptYmJKbjdIcDEzdnpXejhCb1BPM0pjTldiMVlseFBQSmZld29yU3A0d240MHR6SGdUMVNYM0gzSk42aXR1Z3Z3QmxpUU80eWN4QWx5NVpF?oc=5)
+
+---
+
+### [討論牆 | 糖尿病、心臟病4大慢性病是共通元凶 醫曝2招有助改善 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1raTQwaW5ZdEU4VDRWZGJaR1oyRXl1NU1FUlY1cUsyVkRiNXZsZG5UT0ZFUXJIYzBGRGhXcEoxQWx2WHJTUWlfdW00cGJleGpyZkZwLVhiZ0RIMXYtYXlpZWRERVI?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1raTQwaW5ZdEU4VDRWZGJaR1oyRXl1NU1FUlY1cUsyVkRiNXZsZG5UT0ZFUXJIYzBGRGhXcEoxQWx2WHJTUWlfdW00cGJleGpyZkZwLVhiZ0RIMXYtYXlpZWRERVI?oc=5)
+
+---
+
+### [更年期胸悶是熱潮紅？心臟病？醫指３觀察，發現警訊速撥119 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPaWpIWDgwbHkwYlVVX3FXTGNrODF2cHVsU2t1Skl3YnFTbXVRSDN5TWFkSnhkUHgyTU9mQVpQREZFb1psX2ctWUdRcUYyZkdrSTNqeGRMUHpDai1ZZkVTWTJvUTZ2dmJTOUNraE50QmxJdVNxeFRuQlQ2dnh0SUhpd1A1Y3drTmhKa1hXd1NURDNVd0dfN0dWd2tyVDJWNkdubXotRVhQV1JoQXZtajAtdkFTRXJkdGdiQ0pKd1VqOVpMZ1R1cjdsc2tEam9XSnY2VTNqank1a0JmZU1UR1ZLaXZIUW5jZDNEZjE2UXJWWE1fUUJvNVQ3Ym5WMEpDaFRLVkxiSUJURGx2RTh6aHlKWjQ1bmhreWtBMTNGRlREalZqOVYyT1RkNGhNM0M5amtBRW04Z0x6RFlwSUxhd3ZWVGc1cGJGcGNNRmd3amNjdmN3QjltZlEzOGdUNkhhbjY2ZVZv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPaWpIWDgwbHkwYlVVX3FXTGNrODF2cHVsU2t1Skl3YnFTbXVRSDN5TWFkSnhkUHgyTU9mQVpQREZFb1psX2ctWUdRcUYyZkdrSTNqeGRMUHpDai1ZZkVTWTJvUTZ2dmJTOUNraE50QmxJdVNxeFRuQlQ2dnh0SUhpd1A1Y3drTmhKa1hXd1NURDNVd0dfN0dWd2tyVDJWNkdubXotRVhQV1JoQXZtajAtdkFTRXJkdGdiQ0pKd1VqOVpMZ1R1cjdsc2tEam9XSnY2VTNqank1a0JmZU1UR1ZLaXZIUW5jZDNEZjE2UXJWWE1fUUJvNVQ3Ym5WMEpDaFRLVkxiSUJURGx2RTh6aHlKWjQ1bmhreWtBMTNGRlREalZqOVYyT1RkNGhNM0M5amtBRW04Z0x6RFlwSUxhd3ZWVGc1cGJGcGNNRmd3amNjdmN3QjltZlEzOGdUNkhhbjY2ZVZv?oc=5)
+
+---
+
+### [勃起功能障礙與內膜異位症成心臟病警訊 美新指南示警生殖健康風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZ3BVczVJWENlbnlqX0VJTjdWVUhfVmR5TnlodUtTUTN1UWxnSmFhX1EtZnBXb0dvd2VWMFVGNURNMTJZNFB3cE5QQWFqa0NsMnltZGxWaGVfaWh4NllDR0VwRElid19DRWlUZ2ZEQllnak1lamR5UFFnQlRnVHdZU3NDVGpKNE5maHVuWHFzV3lFejZha0liVll4VTF0RUVMM05UUEVrYTdyVGYtcGRuTVhQLWVBdElXMThIVjB2cmZLalM5MGM5cWJ6RW1DX2lIeDAtd0xsVXlGVzdNa3JZa3ZUUGs1TDR3dHFzWXRIMTRhcnFJa1AwLUZJYXVSUmRRbFFEbUxyUGFzVTBjZmpESFQ5c1Q5dUgycXVuQjdqYWt5QUxoLVlRY0JfS2NqWU9pZVRMeDV4LW9uN1FMOGU5bFVvdnlCanprcGlGa0RpM1ZkZkU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起功能障礙</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZ3BVczVJWENlbnlqX0VJTjdWVUhfVmR5TnlodUtTUTN1UWxnSmFhX1EtZnBXb0dvd2VWMFVGNURNMTJZNFB3cE5QQWFqa0NsMnltZGxWaGVfaWh4NllDR0VwRElid19DRWlUZ2ZEQllnak1lamR5UFFnQlRnVHdZU3NDVGpKNE5maHVuWHFzV3lFejZha0liVll4VTF0RUVMM05UUEVrYTdyVGYtcGRuTVhQLWVBdElXMThIVjB2cmZLalM5MGM5cWJ6RW1DX2lIeDAtd0xsVXlGVzdNa3JZa3ZUUGs1TDR3dHFzWXRIMTRhcnFJa1AwLUZJYXVSUmRRbFFEbUxyUGFzVTBjZmpESFQ5c1Q5dUgycXVuQjdqYWt5QUxoLVlRY0JfS2NqWU9pZVRMeDV4LW9uN1FMOGU5bFVvdnlCanprcGlGa0RpM1ZkZkU?oc=5)
+
+---
+
+### [勃起功能障礙與內膜異位症成心臟病警訊 美新指南示警生殖健康風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNTkg0QkVib0pBdHZCTlYyUGRIZWxSZmt5RDhoRkgxX0xNZmRBbXk1czlXR1YyM196eGxrR3FZYXVreTVzSTUyMlFPWjBSV1E5bUZHVUZ5a0pCT0dqTEM2ZERpTjdNT0ptWkV6NXcxN0pYQ3N1N05ZMzlQOW9IaG1seDRreUc4T29KS214VkpJMzg0YXBUZHBFcUZYaE15Y2Z3OHRmSVdxYk1VZHN4Y1M0N245N3dzS3p1REpJY1NyMDhMMjdycDRhOU9ZU2RtY0ZQNUZwdk1UbWpjS0JzcTV0MmhkclVNQ0ZreUlmQW1OUTRSOG9tVFkwZUNWNjhMWHpmdVZfd3hkVjl2Mi1KWXRnRWFReVVaNGZROWZzRVlia1VSQURRYU5VaXY3NWF0MGlSc2JMN0ZzV1c0Tnd6RlU3OURaeWg5U3NPeEFMNU5sV2NCUGl0TzRtWEM5YVhBSzFSVE12T0w2UFhuUkFoSDZ6UV8ya2gzQXIzM2tvTExYWldLQi1wMzNuT05iSU84SnNCTXpjaGRjUnR5c0JQNW9LVlhwQ20?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起功能障礙</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNTkg0QkVib0pBdHZCTlYyUGRIZWxSZmt5RDhoRkgxX0xNZmRBbXk1czlXR1YyM196eGxrR3FZYXVreTVzSTUyMlFPWjBSV1E5bUZHVUZ5a0pCT0dqTEM2ZERpTjdNT0ptWkV6NXcxN0pYQ3N1N05ZMzlQOW9IaG1seDRreUc4T29KS214VkpJMzg0YXBUZHBFcUZYaE15Y2Z3OHRmSVdxYk1VZHN4Y1M0N245N3dzS3p1REpJY1NyMDhMMjdycDRhOU9ZU2RtY0ZQNUZwdk1UbWpjS0JzcTV0MmhkclVNQ0ZreUlmQW1OUTRSOG9tVFkwZUNWNjhMWHpmdVZfd3hkVjl2Mi1KWXRnRWFReVVaNGZROWZzRVlia1VSQURRYU5VaXY3NWF0MGlSc2JMN0ZzV1c0Tnd6RlU3OURaeWg5U3NPeEFMNU5sV2NCUGl0TzRtWEM5YVhBSzFSVE12T0w2UFhuUkFoSDZ6UV8ya2gzQXIzM2tvTExYWldLQi1wMzNuT05iSU84SnNCTXpjaGRjUnR5c0JQNW9LVlhwQ20?oc=5)
+
+---
+
+### [北榮啟用AI算力二號雲 病歷資料不出院、首攻心衰竭研究](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92OFlIRkM4ZHdtYXhjbWY5VFZpSGpkSGcwaFBlczVjMVMtSEd5X1Q4SUQtd2JWcjNHM2wwWkdVSjVPT2FjUUpqVnRoY01RcnhaVGdsS2tVZndOUm1IR0gzSDljaS0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">心衰竭</span>
+
+<span class="news-basis">對應：「心衰竭」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92OFlIRkM4ZHdtYXhjbWY5VFZpSGpkSGcwaFBlczVjMVMtSEd5X1Q4SUQtd2JWcjNHM2wwWkdVSjVPT2FjUUpqVnRoY01RcnhaVGdsS2tVZndOUm1IR0gzSDljaS0?oc=5)
+
+---
+
+### [睡覺冒2異狀別當小事醫：心臟衰竭早期徵兆- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTFBweHlCeFI3MWEydVZkc3ZBWDl5RlNqc1U4ME5VTlk2VmdKeHRDV1gxa21vNWlDMVhmUlRyN2F5V1RKWjIyXzAycGRNUDRsOGstV3VlTUtxLUU2Q2RUWWpnUnpUT0RRVlBCYzFDSmN3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">心臟衰竭</span>
+
+<span class="news-basis">對應：「心臟衰竭」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBweHlCeFI3MWEydVZkc3ZBWDl5RlNqc1U4ME5VTlk2VmdKeHRDV1gxa21vNWlDMVhmUlRyN2F5V1RKWjIyXzAycGRNUDRsOGstV3VlTUtxLUU2Q2RUWWpnUnpUT0RRVlBCYzFDSmN3?oc=5)
+
+---
+
+### [勃起障礙恐是心臟病警訊 研究指心血管急症恐在2至5年內發生 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
+
+---
+
+### [睡覺時「這動作」要注意！醫示警：恐是心臟衰竭前兆](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NdkpLWFAtb3NkaFZKNzN6V3ZTYlo3dk03SC1fdzBmYVRSNkRUYVNfaG5kcDJsWTV4X2JjM1FBdmw1c3o1aE05UWxkYXpyVVdUNjFTSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">心臟衰竭</span>
+
+<span class="news-basis">對應：「心臟衰竭」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NdkpLWFAtb3NkaFZKNzN6V3ZTYlo3dk03SC1fdzBmYVRSNkRUYVNfaG5kcDJsWTV4X2JjM1FBdmw1c3o1aE05UWxkYXpyVVdUNjFTSQ?oc=5)
+
+---
+
+### [心臟病成美國女性頭號死因 半數患者不自知面臨隱形風險](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNQ052a0dPQUxjcWNkd0VfREZRY21iRlNFQjhzdENndHRjV183aG5nZDdhU2JlWndma0Z5UFREZHJ1VGpqNmpacV9IM0NTbkJRUlNQZHJNd3pVOHNhSTVjOGdKaHZERUlyXzEzRGVVdWZHQ05sLTV5YnFIaVBMN1B5TldJR1FQUW9PalNpamFCTGNCNV9BY0VEc2M2NmdobG5zRWdmWl9RVkxyVkdzdUtOdzJQc3Z5aV9iNE1mQVlRdVpvUExqLTdSU1JnNFdWZ1F5OW5COHNJYUNxUnV3TTlmUUNoRkEyTWxCeWZGNnRnZTZVWjhtX0VRQlYyZEd2ZWc0SlFRd0N4cnRMZlllVmZTRUN0RUpfNUVyTHpERkRZb19DMkhhZndUaWZ6WEcyNWs1azBpNmN1ZUk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNQ052a0dPQUxjcWNkd0VfREZRY21iRlNFQjhzdENndHRjV183aG5nZDdhU2JlWndma0Z5UFREZHJ1VGpqNmpacV9IM0NTbkJRUlNQZHJNd3pVOHNhSTVjOGdKaHZERUlyXzEzRGVVdWZHQ05sLTV5YnFIaVBMN1B5TldJR1FQUW9PalNpamFCTGNCNV9BY0VEc2M2NmdobG5zRWdmWl9RVkxyVkdzdUtOdzJQc3Z5aV9iNE1mQVlRdVpvUExqLTdSU1JnNFdWZ1F5OW5COHNJYUNxUnV3TTlmUUNoRkEyTWxCeWZGNnRnZTZVWjhtX0VRQlYyZEd2ZWc0SlFRd0N4cnRMZlllVmZTRUN0RUpfNUVyTHpERkRZb19DMkhhZndUaWZ6WEcyNWs1azBpNmN1ZUk?oc=5)
+
+---
+
+### [音樂高管產後心衰竭險喪命 接掌公益倡議為女性健康發聲 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOVEVHeFpmV3NybEM0TlVxZ0ZRdXRpY0oteU9md05uSFdZVXplRFNPcGFRbVVUdFRhSnZ6NWl2eUZlUXBJaS1lRTZkeWlqWnFuOXBuYUdVVWxVdXI3MjluRUJfelJ2YjA4a09ad3ZuTUEtNUdoTFFicm5MQjU5cGNmdElCakF6MG9ROVRCSGxRcXNLa004MlY5UzdjdHJScnBueWFIWjZialZVaTNPRk5VNzFEZXJDRXZ4YmZWSzRndjNmZjFLWHp3TmFfc1g0clZqck9yZjEtUG5pWGViaGNyTTk1dFdjZlFESElETFRCX3ZvSU9zMl81cTVPazlEeGs1NzEtaWp1dExZY21JUmlnYUU4V2xMNjlGOFNCREtDRDRUelU1cEQ5UUo0T3FDY1g0WVQyTjdvcGN0UDZXaTR1NGV2bG5HVTZGUks2LUxhWU1hZ3hYN1pNY2hVNGVfY0hkVUpQdGd3YkN1T1Babk85b1NneDM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心衰竭</span>
+
+<span class="news-basis">對應：「心衰竭」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOVEVHeFpmV3NybEM0TlVxZ0ZRdXRpY0oteU9md05uSFdZVXplRFNPcGFRbVVUdFRhSnZ6NWl2eUZlUXBJaS1lRTZkeWlqWnFuOXBuYUdVVWxVdXI3MjluRUJfelJ2YjA4a09ad3ZuTUEtNUdoTFFicm5MQjU5cGNmdElCakF6MG9ROVRCSGxRcXNLa004MlY5UzdjdHJScnBueWFIWjZialZVaTNPRk5VNzFEZXJDRXZ4YmZWSzRndjNmZjFLWHp3TmFfc1g0clZqck9yZjEtUG5pWGViaGNyTTk1dFdjZlFESElETFRCX3ZvSU9zMl81cTVPazlEeGs1NzEtaWp1dExZY21JUmlnYUU4V2xMNjlGOFNCREtDRDRUelU1cEQ5UUo0T3FDY1g0WVQyTjdvcGN0UDZXaTR1NGV2bG5HVTZGUks2LUxhWU1hZ3hYN1pNY2hVNGVfY0hkVUpQdGd3YkN1T1Babk85b1NneDM?oc=5)
+
+---
+
+### [肯亞成千兒童罹風濕性心臟病 慈善組織攜手醫院補貼百萬手術費 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+---
+
+### [倫敦研究利用人工智能和運動捕捉技術揭示心臟運動與心臟病風險的關聯](https://news.google.com/rss/articles/CBMiYEFVX3lxTE56bXdXaDR3QmNHRThHWDBHR0g0R1VDNmNzUC1PNFlIU1dYdUZvMFd0NmIxNk1aUEZ0Smd0VlNTM2RITTJRMm4xVUF2b0hmSVVrVEZxTWQ1c2kxQWs2WnRxdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [TechRitual](https://news.google.com/rss/articles/CBMiYEFVX3lxTE56bXdXaDR3QmNHRThHWDBHR0g0R1VDNmNzUC1PNFlIU1dYdUZvMFd0NmIxNk1aUEZ0Smd0VlNTM2RITTJRMm4xVUF2b0hmSVVrVEZxTWQ1c2kxQWs2WnRxdw?oc=5)
+
+---
+
+### [心臟病不只是男性專利 美最新指引納入生育史與勃起障礙警訊 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxOU2Z3U2t3X1QyN19aTmU3YWV3cUUzb0pGVHZPdkdrRWFPUUtxSzY4a1ZoX0VTTk1VeHdNS3RoXzQwYjF5QVdORl9saE5xek04SXh6dmt0WFViQ0x3NG42bU5xNDZySVVOTU9tTDZtcG9VX2pwVWluYi1tWk1rQzMtSkNJV2w5aXQ2Rk5JRXBCeWFNcU80LUZJUmcwclBrSFlkNG9UaVJiSEhwazlYYTBsRDdsVXRmZ0ZhQVFCOXFuYm5ReGNveVZDWXk4XzFMTEEwRUR6MVQ3ZXNwWFNmT3RxZDlpZDNnUG1UcV9mYUdQY2tzWDNPQy0talJKOWt0a2pPU0w0ZEgtbTRCZ1BBT1ZMMWdsN0dUNVYtRzlfQmxWQXFqcEdsTlI0eTZYTXU4aFp2LVdWc25ZLVZfR3pwMUppemxLQUlPOU00a0FjY19ZQ0YwX0JvSTd5STRvaURrMTdmZllUNm9hMUtKZXlNcUhQLWlVbkRHRHR2VzFpU1cwT3pNd2o2Q1NkdUNNRjM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxOU2Z3U2t3X1QyN19aTmU3YWV3cUUzb0pGVHZPdkdrRWFPUUtxSzY4a1ZoX0VTTk1VeHdNS3RoXzQwYjF5QVdORl9saE5xek04SXh6dmt0WFViQ0x3NG42bU5xNDZySVVOTU9tTDZtcG9VX2pwVWluYi1tWk1rQzMtSkNJV2w5aXQ2Rk5JRXBCeWFNcU80LUZJUmcwclBrSFlkNG9UaVJiSEhwazlYYTBsRDdsVXRmZ0ZhQVFCOXFuYm5ReGNveVZDWXk4XzFMTEEwRUR6MVQ3ZXNwWFNmT3RxZDlpZDNnUG1UcV9mYUdQY2tzWDNPQy0talJKOWt0a2pPU0w0ZEgtbTRCZ1BBT1ZMMWdsN0dUNVYtRzlfQmxWQXFqcEdsTlI0eTZYTXU4aFp2LVdWc25ZLVZfR3pwMUppemxLQUlPOU00a0FjY19ZQ0YwX0JvSTd5STRvaURrMTdmZllUNm9hMUtKZXlNcUhQLWlVbkRHRHR2VzFpU1cwT3pNd2o2Q1NkdUNNRjM?oc=5)
+
+---
+
+### [心臟病不只是男性專利 美最新指引納入生育史與勃起障礙警訊 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOcFQ5VFd2SUJuMTNvMW1qU1NIVFVxQ2NuN0hoQU9OaGhrbUVXdDU4dHNuWGNlNTNnZ3ZkbEpZM3ZxQkVWQzBHNjRVYXVpVHV0eXFSNDA2aWh0dzVHdzlrZFNRb2dvRGpVbXlBUGIybXRJUWpGVjZPU0VvUUVibWEtZW9CeFM0YktHVW5sREF0SWpyX3pHaXRlWXZueXl6WWVRSUliTzBpbUI4Q0J3QlNQWHU1ZVJLUVJDTmJOdVBFVFNjRTRSRkx0NmVwU1VwM19Tc0VmU2szdGo0VHppa1pFZDcwTGJ3ZzZ6X3V3ckI0b3hTUGlyZ2J5dklVbE9tbmJ5a2szS1lXd0dKYWVxS2dScjBHRVpkejBHMmpoYW5lc21fY0hyUGtNNnpXY0U5TEFBQTV6X1VXbnRDWm02bzVoTkRXYw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOcFQ5VFd2SUJuMTNvMW1qU1NIVFVxQ2NuN0hoQU9OaGhrbUVXdDU4dHNuWGNlNTNnZ3ZkbEpZM3ZxQkVWQzBHNjRVYXVpVHV0eXFSNDA2aWh0dzVHdzlrZFNRb2dvRGpVbXlBUGIybXRJUWpGVjZPU0VvUUVibWEtZW9CeFM0YktHVW5sREF0SWpyX3pHaXRlWXZueXl6WWVRSUliTzBpbUI4Q0J3QlNQWHU1ZVJLUVJDTmJOdVBFVFNjRTRSRkx0NmVwU1VwM19Tc0VmU2szdGo0VHppa1pFZDcwTGJ3ZzZ6X3V3ckI0b3hTUGlyZ2J5dklVbE9tbmJ5a2szS1lXd0dKYWVxS2dScjBHRVpkejBHMmpoYW5lc21fY0hyUGtNNnpXY0U5TEFBQTV6X1VXbnRDWm02bzVoTkRXYw?oc=5)
+
+---
 
 ### [量腰圍抓出心血管警訊 研究指胰島素阻抗增1.5倍心臟病風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUJMTGZpNmtZN1R0MmY3YUZpc21SRFctQWtQY09MeXVJc0FwUFNmS0lkYXg0S3JPTWx3YmRrRGNWeEFiS3c4UnZzMmdJVVVTZkYtVmZOTmotdEN3WTZYMTYtOVFWcmQyY1VWSUZhZE5mcFFWN3JselFkbnE3WmQzWVR5azZoQ3ZJRktRR1JCUkQxTVlyci0tZ25QNlRyeUJKV0c2aUUxZjl6TTNIUWRNeWEwQjVySS1RWk4wcndpUXExZUpRcmhmQTVRLTBiMGtlMWg5dndwZ1V2eGVwNTY4V0lyYW85Y0hCWnpRc0JSSzhMdk42UGFOZXBISkhvUjhQX2N3UzUtYzk2YXNLMkRXdFV6WjhIZjNmQktaekpTQS1GMndMMVFPZmtMendYOEhSY3czNVQ4VzRSUzlFRjRxYThqeVBrZTJ4bUR5V0hIMkhGbHZqcm9XclJKQTVrTUpycXl2LUw5aVB0YlZLaGs4RkIydThQRFk?oc=5)
 

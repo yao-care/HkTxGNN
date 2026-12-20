@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Desoximetasone 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/desoximetasone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Desoximetasone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Desoximetasone 有什麼相關新聞？">
-<strong>Desoximetasone</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Desoximetasone</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/desoximetasone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（13 則）
+
+### [亞盛醫藥執行長楊大俊：EED抑制劑在T細胞淋巴瘤中位無惡化存活期達19個月，目標2027年遞交新藥申請 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
+
+---
+
+### [ABBV 艾伯維藥品- AbbVie 淋巴癌雙抗搶二線，羅氏去年在美國碰壁- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
+
+2026-12-15 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
+
+---
+
+### [朱珠拆下髮片、露出斑禿畫面太震撼 針對角色回應了](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">斑禿</span>
+
+<span class="news-basis">對應：「斑禿」→ 預測適應症「圓禿 (alopecia areata)」（L2）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
+
+---
 
 ### [淋巴癌婦兩度呼吸衰竭 「健保免疫新藥」助消滅腫瘤活性](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
 

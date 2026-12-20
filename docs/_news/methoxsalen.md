@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Methoxsalen 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/methoxsalen/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Methoxsalen 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Methoxsalen 有什麼相關新聞？">
-<strong>Methoxsalen</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Methoxsalen</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/methoxsalen/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（13 則）
+
+### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NTk9aQ0tpek1uemJuSXZpLU5uWGEzT1FlZnlsejdYN1ctc2g0U1QyN19BMDdXZERUeEdhM2ZJX3AzaGo2aUhfdmRDQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">霍奇金淋巴瘤</span>
+
+<span class="news-basis">對應：「霍奇金淋巴瘤」→ 原適應症</span>
+
+來源: [樂聯網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NTk9aQ0tpek1uemJuSXZpLU5uWGEzT1FlZnlsejdYN1ctc2g0U1QyN19BMDdXZERUeEdhM2ZJX3AzaGo2aUhfdmRDQQ?oc=5)
+
+---
+
+### [亞盛醫藥執行長楊大俊：EED抑制劑在T細胞淋巴瘤中位無惡化存活期達19個月，目標2027年遞交新藥申請 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
+
+---
+
+### [ABBV 艾伯維藥品- AbbVie 淋巴癌雙抗搶二線，羅氏去年在美國碰壁- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
+
+2026-12-15 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 原適應症</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
+
+---
+
+### [Arvinas公佈zaloblideg治療非霍奇金淋巴瘤的第一期臨床數據 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE4zRHlWSGNyVGZHZ2pPV0t2bDVaQ3N5QmJ1TTMtLVRGSG84RVBLeDc5cThMQTJaTksybFVYZmhLVzdZZGZ3aFB1aU05N2xMWHZMOUxHLTFwNzVpVmVhRENldFdMUEV5LUF5RmM3aTFpcEY?oc=5)
+
+2026-12-14 <span class="news-indication-tag">霍奇金淋巴瘤</span>
+
+<span class="news-basis">對應：「霍奇金淋巴瘤」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE4zRHlWSGNyVGZHZ2pPV0t2bDVaQ3N5QmJ1TTMtLVRGSG84RVBLeDc5cThMQTJaTksybFVYZmhLVzdZZGZ3aFB1aU05N2xMWHZMOUxHLTFwNzVpVmVhRENldFdMUEV5LUF5RmM3aTFpcEY?oc=5)
+
+---
 
 ### [淋巴癌婦兩度呼吸衰竭 「健保免疫新藥」助消滅腫瘤活性](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
 

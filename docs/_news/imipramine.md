@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Imipramine 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/imipramine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # Imipramine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Imipramine 有什麼相關新聞？">
-<strong>Imipramine</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Imipramine</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/imipramine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（3 則）
+
+### [美國企業輕忽強迫症 醫療與隱形成本每年虛耗 510 億美元 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNSDdxNGJOV3pYMlRQZUhiblI2cF9MOHhkQlVZaHA1UlVKVXhFekRKbEZBenJwd3V5dF91akgycDJOSVl0Uk5BQmZ0MHhySDhpbHZyUUp0cmF3a0U2RFZEcnBYQ3k1SWRsNThlQlcyUnhEdUNNb1NkSGlCRnlnQ1J1VzdJQWhxYW5NUVItdHJ3R09aQ1BVRGQtN2ZBU3hXQV90NENLZ2FsVzFPZnZvUzYzRTNjX3Z0V2xEWU9vcnRQOHpETmpxQlRpOFVpeGZTNFdqNDc0b1gtWkNTRmVuQmNpdlJlZGdRQkNNZW01OXBNYzRBUE1qelN3cC03WF9xMVdnS2FhdHF5LWlHM1NCVG0wckFPR1UycFFCWmYxSEdteUs4aW1PTE12NG1IYXQzWXU2Y3l4MVZGLUZVWG5rMFRZNUxrSHQ4b08zZC11TElqazdzVUZUWUVYOUJkaE5jZ0FFTVFv?oc=5)
+
+2026-12-19 <span class="news-indication-tag">強迫症</span>
+
+<span class="news-basis">對應：「強迫症」→ 預測適應症「強迫症 (obsessive-compulsive disorder)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNSDdxNGJOV3pYMlRQZUhiblI2cF9MOHhkQlVZaHA1UlVKVXhFekRKbEZBenJwd3V5dF91akgycDJOSVl0Uk5BQmZ0MHhySDhpbHZyUUp0cmF3a0U2RFZEcnBYQ3k1SWRsNThlQlcyUnhEdUNNb1NkSGlCRnlnQ1J1VzdJQWhxYW5NUVItdHJ3R09aQ1BVRGQtN2ZBU3hXQV90NENLZ2FsVzFPZnZvUzYzRTNjX3Z0V2xEWU9vcnRQOHpETmpxQlRpOFVpeGZTNFdqNDc0b1gtWkNTRmVuQmNpdlJlZGdRQkNNZW01OXBNYzRBUE1qelN3cC03WF9xMVdnS2FhdHF5LWlHM1NCVG0wckFPR1UycFFCWmYxSEdteUs4aW1PTE12NG1IYXQzWXU2Y3l4MVZGLUZVWG5rMFRZNUxrSHQ4b08zZC11TElqazdzVUZUWUVYOUJkaE5jZ0FFTVFv?oc=5)
+
+---
+
+### [你也有「晚睡強迫症」嗎？小心膽氣透支](https://news.google.com/rss/articles/CBMiigJBVV95cUxOSG9admtkanpSZ0NORjhlRzJQMG9CQWRwRGRzR3czVEhocnoxLUhSVlQ5QWFsbzdVSHJWVHktYWRlZW1zM1hGQkduZk5uUmFvanByZ0VncXdwZk9NVVY4MUlOSnpwSy1ndGd4Tnh4OF9uek5JMmsxVHZaSkVJcVR1c3Jra295SHhHY0JCUVYwa2ZFTEhZRk9wcU5CbnNFVXdqRGthVW12bG1aYkN4QXR2a0ZLX2JVallneC1zLVhHTm9EZGkzV1BKdzhNUU44cGZpeVRUaVRYUTFhN01mbjQyMkpON2txUWg1WjQ5MzhzUm40NncxbUJ2R0JfT09VNkxINUhzbU10bEpIdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">強迫症</span>
+
+<span class="news-basis">對應：「強迫症」→ 預測適應症「強迫症 (obsessive-compulsive disorder)」（L5）</span>
+
+來源: [台灣大紀元](https://news.google.com/rss/articles/CBMiigJBVV95cUxOSG9admtkanpSZ0NORjhlRzJQMG9CQWRwRGRzR3czVEhocnoxLUhSVlQ5QWFsbzdVSHJWVHktYWRlZW1zM1hGQkduZk5uUmFvanByZ0VncXdwZk9NVVY4MUlOSnpwSy1ndGd4Tnh4OF9uek5JMmsxVHZaSkVJcVR1c3Jra295SHhHY0JCUVYwa2ZFTEhZRk9wcU5CbnNFVXdqRGthVW12bG1aYkN4QXR2a0ZLX2JVallneC1zLVhHTm9EZGkzV1BKdzhNUU44cGZpeVRUaVRYUTFhN01mbjQyMkpON2txUWg1WjQ5MzhzUm40NncxbUJ2R0JfT09VNkxINUhzbU10bEpIdw?oc=5)
+
+---
 
 ### [屯門過度活躍症男童行為不當遭趕離家 51歲父親涉虐兒被捕](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEVvbDNycmdqNXJqZ21HSkNpdjhmRWZ1U1pCZC1lMkdUMGl2b1VJQVNVeVBhcS1Hc2xQZ3p0MWN4VFhuTVlKYkx4TERBVWtuTlNfYWhQQ2VkbkRBczBJeUtKYkhlM0Z3R0lpZks2bU5OVmFEbkZ6WGJzZUVlRHl6cjhacVFQelJJWmpV?oc=5)
 

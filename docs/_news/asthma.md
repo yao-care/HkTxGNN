@@ -3,9 +3,9 @@ layout: default
 title: "氣喘 (asthma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "氣喘 (asthma) 的相關健康新聞報導。6 則新聞、4 個相關藥物。"
+description: "氣喘 (asthma) 的相關健康新聞報導。9 則新聞、4 個相關藥物。"
 permalink: /news/asthma/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-19
 ---
 
 # 氣喘 (asthma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="氣喘 (asthma) 有什麼相關新聞？">
-<strong>氣喘 (asthma)</strong> 目前有 <strong>6 則</strong>相關新聞報導，4 個相關藥物。
+<strong>氣喘 (asthma)</strong> 目前有 <strong>9 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（9 則）
+
+### [冬至調體質把握三九貼！鼻過敏、氣喘族適用 敷貼時間、禁忌一次看](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
+
+2026-12-17
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
+
+---
+
+### [冬至後進入三九貼時節 中醫師：不能取代氣喘用藥 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1BVT3ZjYUlubnl3Q0M5WGZIY1dGRzVsQk5lbk5BMUZ0dGs0ODRmbzd4Z25tUHY0aUNmZEYyYUw4Zm5neGlVWWYyN1NxREpOWmpsSHBack1ZQlBKbHlsMzNuRENVYk5PWV9HLUNYNnZkaVZQUWFNbzJlTGRGdnR3NFBCZFFHZklKazZZ?oc=5)
+
+2026-12-16
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1BVT3ZjYUlubnl3Q0M5WGZIY1dGRzVsQk5lbk5BMUZ0dGs0ODRmbzd4Z25tUHY0aUNmZEYyYUw4Zm5neGlVWWYyN1NxREpOWmpsSHBack1ZQlBKbHlsMzNuRENVYk5PWV9HLUNYNnZkaVZQUWFNbzJlTGRGdnR3NFBCZFFHZklKazZZ?oc=5)
+
+---
+
+### [天氣轉鼻敏感/濕疹/哮喘頻發 11種發物忌進食 中醫推介5款抗敏食療](https://news.google.com/rss/articles/CBMirwNBVV95cUxQVTY3dFhKLTdndThFa18tdDZKZGQwSmE5ZXlaVUdjY0RkdnVReVI0QzJmU29WdnQ5Uks4THJRQS1oTFZ5ZmF4T0d3cFlHbmJzRlNJV1JKdkx4MlhCNVI4WGJJdlQ5djdjNEtGU0RoUHBrQzBlM1dWVG1BYVBqekR6NW9URl9jTGpaemVDZXl6UXU1OF9UUHBiUFY3NlpwZllwUXAwRTFYVmNvQUJLTnNOMGhmbE9QMHI0SDJIUE5mSnpXenZBdDRGXzBHZXc5SlRyR0t6Y3pVWEcxOFh2OWRkeUxPdjFSVVFEZ3FWeUJpNlAwTGUxZEkxZmwyMXQwNkxlTERuVGNXY3lqcDBBSnRHS2xPejJBT21WWktKTFhLX0pGOGY3ZUVIby1ZTjAweWQwU1dZNzVFMEE5SkZkWjZPQUdjMVU4WkR0bTdMU1JyaHpGU1JFaDA0WW1GYmFGTXE1RjVrNG94SVhxNnBwUUNyV3VfbGJOZkFpLVdYbDdISUozcVRvbTI4d1V4U1NIVkYxUWNwU0ZEbmhiazROT3g4dkh2RlZfWkhIN0J6Z2p2SdIBjwFBVV95cUxQQlMtSUpiMFVmOTk1a1dnTGZZdDhJY3prb0dDZ2VjWjVJZWlXTkRZODVTWmVQdjJKU0RsRzMxNHVqQ0p6TzlUZ2V6WEtWbDFFMmt1c1lTZGFfYUlEMG1Dc2RwelZNc25iUnItV19MWkViTmxGZklhbjBXSV9DUDJJVTRvcjZYR3I4SjVpdU9IVQ?oc=5)
+
+2026-12-14
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMirwNBVV95cUxQVTY3dFhKLTdndThFa18tdDZKZGQwSmE5ZXlaVUdjY0RkdnVReVI0QzJmU29WdnQ5Uks4THJRQS1oTFZ5ZmF4T0d3cFlHbmJzRlNJV1JKdkx4MlhCNVI4WGJJdlQ5djdjNEtGU0RoUHBrQzBlM1dWVG1BYVBqekR6NW9URl9jTGpaemVDZXl6UXU1OF9UUHBiUFY3NlpwZllwUXAwRTFYVmNvQUJLTnNOMGhmbE9QMHI0SDJIUE5mSnpXenZBdDRGXzBHZXc5SlRyR0t6Y3pVWEcxOFh2OWRkeUxPdjFSVVFEZ3FWeUJpNlAwTGUxZEkxZmwyMXQwNkxlTERuVGNXY3lqcDBBSnRHS2xPejJBT21WWktKTFhLX0pGOGY3ZUVIby1ZTjAweWQwU1dZNzVFMEE5SkZkWjZPQUdjMVU4WkR0bTdMU1JyaHpGU1JFaDA0WW1GYmFGTXE1RjVrNG94SVhxNnBwUUNyV3VfbGJOZkFpLVdYbDdISUozcVRvbTI4d1V4U1NIVkYxUWNwU0ZEbmhiazROT3g4dkh2RlZfWkhIN0J6Z2p2SdIBjwFBVV95cUxQQlMtSUpiMFVmOTk1a1dnTGZZdDhJY3prb0dDZ2VjWjVJZWlXTkRZODVTWmVQdjJKU0RsRzMxNHVqQ0p6TzlUZ2V6WEtWbDFFMmt1c1lTZGFfYUlEMG1Dc2RwelZNc25iUnItV19MWkViTmxGZklhbjBXSV9DUDJJVTRvcjZYR3I4SjVpdU9IVQ?oc=5)
+
+---
 
 ### [易氣喘是心血管病警號？10大強心肺有氧運動排名 榜首好過散步！](https://news.google.com/rss/articles/CBMiswNBVV95cUxOam1sTHBPMFZJV1VTOUVINU5CZjk2cFpYMTlEd0h3ODhIOHZDWjdHb3VYeDI4TmYxano3Vy0ycndqS2tBSk5VejNJcTVzeGRTRm5heWJicDVIWVFoQWRMYzRsYmxYVmhOOTdZZ3hBeWNQRFNDS3RseldoVk9Ra0ZvMThPNFBxRGFXWEw1STMtUE5teHFydnFRc0hmX0ZPSU9ieU9NVmxEZlFudHp3ZFVOWTVhbGRHU3o0THU4U0hqTkM0Z282VHEwQmNmOHBPbUVDVHozcDRfNnRBVUh4SnFOekhGTVdfbUtOZ1lmRGdvYVFqSV9mcUlFd3JIYU5NWkdES3ZPaGc2ekNLcjRubnhqeTlKbDFXUm83R0VTcllrYUtwQlNBWXdPOUNRWHVtdkl2ZHBvbjNUYjFvVU1fSFI5bVB0V3RFQ01lMnIzYXYwT1FXYTlIYmIzQjF6WVNKWnV3QVNlZXJrU0F6QVZWb01kRlRaZEppTnJqVnRvRFlqX2RhSHFrUTRQUk41dHVLRlZKLWtIN2c1emRLN1VJOG11bWZudWdLM0t1NUxJRU9rNTRTWjA?oc=5)
 

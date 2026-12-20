@@ -3,9 +3,9 @@ layout: default
 title: "乾癬 (psoriasis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "乾癬 (psoriasis) 的相關健康新聞報導。12 則新聞、3 個相關藥物。"
+description: "乾癬 (psoriasis) 的相關健康新聞報導。14 則新聞、3 個相關藥物。"
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # 乾癬 (psoriasis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="乾癬 (psoriasis) 有什麼相關新聞？">
-<strong>乾癬 (psoriasis)</strong> 目前有 <strong>12 則</strong>相關新聞報導，3 個相關藥物。
+<strong>乾癬 (psoriasis)</strong> 目前有 <strong>14 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（14 則）
+
+### [健保12月1日放寬7類疾病用藥給付，克隆氏症、乾癬誰適用？](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5)
+
+2026-12-17
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5)
+
+---
+
+### [Oruka Therapeutics的ORKA-001在2a期試驗中展現持久牛皮癬清除效果 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
+
+2026-12-14
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
+
+---
 
 ### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
 

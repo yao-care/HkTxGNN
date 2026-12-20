@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Telmisartan 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Telmisartan 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Telmisartan 有什麼相關新聞？">
-<strong>Telmisartan</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Telmisartan</strong> 目前有 <strong>41 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,117 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（41 則）
+
+### [調查發現心血管疾病患者疫苗接種率偏低 香港心臟專科學院促市民盡快接種](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNSzVZd2swc2hEUHBmaVV4eTV6NDVqVVdzYmFoS3lhY183Q094MXlmc0lqNU4yZnFBSkhCbkxGQ2xMaDBOUzR1YmFSRUZjZEVGSXVRZ2NnQklxTktIdmZmSmFvZ2RLdHRRY0dMTjZHUjd1QXdLX2RnQUsyeXc0azgxQjVvSlZXZk0yeUh3UnNucVh3VjBjR2R3eWlLcjNnZTFNU0RDNVZ2WTNfS1Y2SUFRV0ZSbUpLM0s2dVJXd3lrLVBoS2tRaGFxdE0zblFWREJtSnloZ2F5MUlRMDdmQzhESFZleUNNbWJVZExfM2JZSXA5YVJDNmRQSW9yX0JndUhXX1N4ekRiNlNHcmZxdUZ4Zkw5V3NjblNPdU5RQ3UzWDNNR0lKdXZhMFR6bENsLWx3U2dNaGN5VkYyVkJxdEQyUDA4NHJVaFhBcFh1QXh0QklnRlJEMmt0QVZpemVraFBZVlJxNXNDalZQZmVfcTBN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNSzVZd2swc2hEUHBmaVV4eTV6NDVqVVdzYmFoS3lhY183Q094MXlmc0lqNU4yZnFBSkhCbkxGQ2xMaDBOUzR1YmFSRUZjZEVGSXVRZ2NnQklxTktIdmZmSmFvZ2RLdHRRY0dMTjZHUjd1QXdLX2RnQUsyeXc0azgxQjVvSlZXZk0yeUh3UnNucVh3VjBjR2R3eWlLcjNnZTFNU0RDNVZ2WTNfS1Y2SUFRV0ZSbUpLM0s2dVJXd3lrLVBoS2tRaGFxdE0zblFWREJtSnloZ2F5MUlRMDdmQzhESFZleUNNbWJVZExfM2JZSXA5YVJDNmRQSW9yX0JndUhXX1N4ekRiNlNHcmZxdUZ4Zkw5V3NjblNPdU5RQ3UzWDNNR0lKdXZhMFR6bENsLWx3U2dNaGN5VkYyVkJxdEQyUDA4NHJVaFhBcFh1QXh0QklnRlJEMmt0QVZpemVraFBZVlJxNXNDalZQZmVfcTBN?oc=5)
+
+---
+
+### [年紀輕、身材瘦，床事卻不靈？可能是心血管疾病警訊，醫教3招改善性功能](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FaWoxeDFMVlNLWTNPTkN4bE12OGtYR3B0Q3J5dndXWFNzblo2b1N6eWJ0NVhycm5GYVF1MmRaTlVYZFF4d1RUSzVJYmFqRWdCckJDTXhWOHY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FaWoxeDFMVlNLWTNPTkN4bE12OGtYR3B0Q3J5dndXWFNzblo2b1N6eWJ0NVhycm5GYVF1MmRaTlVYZFF4d1RUSzVJYmFqRWdCckJDTXhWOHY?oc=5)
+
+---
+
+### [疫苗接種｜高血壓婦人無打流感針染甲流誘發心梗翌日亡 香港心臟專科學院揭疫苗2大謬誤](https://news.google.com/rss/articles/CBMiswRBVV95cUxQVmlRVDNueTRuZGV1Yzk4ZWl2QmdTcmxrcHJMclRla0Q0d1hGeHpIOW9HY2l2VlhnY3hZNXV0bTB5UHdKUVMxLWJsNW8wdGJTZDBHbEVmVTJrX1Uzc0FJRUhGS3gwcW9OLWpTdE02cXdZM0VrN3NXaEo1dXBDT0Nhck9QbU1fOVZwckpjRXBkYlJFcEdvUUZuSVowVUV3ek01TXY2VUtBakZIT3FpSl9WWnJoYThlZmdzaE5fazlDWmI0R2k4Tl9FYzc5bXBuYmVIU0tISmF1V1JQQ1V4Q1J5dV9PUGRNYTdtbEVTbmJHSU0xcnNTVkxGLU1wVklhNHBscmFnVlhUaTN3VGllY1NoZ1p2X3JmQUhsOTQzcFI4T2dqelZYOWZwQm8yWDN2REhEeEpaR25XWlUzVnRKS1RHN1ZiMnZKZU1UcWhTdVZfMzZadnRHWllzMU1sQWN2OERKaHd1QVBYZ0l3ZUJNbnpPNk1IX3lVQXRoUVBtc3lOLVJzeHFtdmN0bGxvNEZPSXpOT2g0MHJnYmltTXVJNEVZZlBwdDgyYkpkclhxbUtaakRvbVBUM3NXZXhvMnV5WlRqakJMVVA4bmNhakRIVjVpRXVsSEp4S3hPTkxwSmtWUE1DaXNMOGpOdkhENEUtZTFnNEVfamJ2TjlyT3RjWkRNVXBWTkRRdGlBM2RfSGZNYXA1N2dJUmYtOUwxaEc1ejdWZDdlaEVJV2RrM3RQLVkzN3o3aw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiswRBVV95cUxQVmlRVDNueTRuZGV1Yzk4ZWl2QmdTcmxrcHJMclRla0Q0d1hGeHpIOW9HY2l2VlhnY3hZNXV0bTB5UHdKUVMxLWJsNW8wdGJTZDBHbEVmVTJrX1Uzc0FJRUhGS3gwcW9OLWpTdE02cXdZM0VrN3NXaEo1dXBDT0Nhck9QbU1fOVZwckpjRXBkYlJFcEdvUUZuSVowVUV3ek01TXY2VUtBakZIT3FpSl9WWnJoYThlZmdzaE5fazlDWmI0R2k4Tl9FYzc5bXBuYmVIU0tISmF1V1JQQ1V4Q1J5dV9PUGRNYTdtbEVTbmJHSU0xcnNTVkxGLU1wVklhNHBscmFnVlhUaTN3VGllY1NoZ1p2X3JmQUhsOTQzcFI4T2dqelZYOWZwQm8yWDN2REhEeEpaR25XWlUzVnRKS1RHN1ZiMnZKZU1UcWhTdVZfMzZadnRHWllzMU1sQWN2OERKaHd1QVBYZ0l3ZUJNbnpPNk1IX3lVQXRoUVBtc3lOLVJzeHFtdmN0bGxvNEZPSXpOT2g0MHJnYmltTXVJNEVZZlBwdDgyYkpkclhxbUtaakRvbVBUM3NXZXhvMnV5WlRqakJMVVA4bmNhakRIVjVpRXVsSEp4S3hPTkxwSmtWUE1DaXNMOGpOdkhENEUtZTFnNEVfamJ2TjlyT3RjWkRNVXBWTkRRdGlBM2RfSGZNYXA1N2dJUmYtOUwxaEc1ejdWZDdlaEVJV2RrM3RQLVkzN3o3aw?oc=5)
+
+---
+
+### [南韓演歌歌手朴圭利34歲急性腦出血險死！ 14年後仍留外斜視後遺症 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFB5aFN1S1VLam4yTzZxSFdITk1fcW81U1RNSWNuQ3Ayd3lVWXZQcm5HdlJEYjhhTk8yNG5FR2JmcWphcmJldEJuallaZXVCTWpvVUY5VmxSNXl5TDdBZlduZHJqWnJpYklST3dqQVBlSDcxZkJRUkIw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFB5aFN1S1VLam4yTzZxSFdITk1fcW81U1RNSWNuQ3Ayd3lVWXZQcm5HdlJEYjhhTk8yNG5FR2JmcWphcmJldEJuallaZXVCTWpvVUY5VmxSNXl5TDdBZlduZHJqWnJpYklST3dqQVBlSDcxZkJRUkIw?oc=5)
+
+---
+
+### [男子復健後昏倒腦出血醫院有無陪同義務？法院揭關鍵| 法律前線| 社會](https://news.google.com/rss/articles/CBMie0FVX3lxTE5VdmNWd0h1RWM2TkZud0Y1czUxc3hHOUVZUTVYc1VTaDZBZC0zWFJFWExzNlRmalpOYTcwMkltbkZPTlFERGRkRWRjMjJhUE9hMmhUR0FCc2VPaWdWdng0aFdaWE8yWmRrdXVjOVJsX2pWUmxIY0piWlM1QQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMie0FVX3lxTE5VdmNWd0h1RWM2TkZud0Y1czUxc3hHOUVZUTVYc1VTaDZBZC0zWFJFWExzNlRmalpOYTcwMkltbkZPTlFERGRkRWRjMjJhUE9hMmhUR0FCc2VPaWdWdng0aFdaWE8yWmRrdXVjOVJsX2pWUmxIY0piWlM1QQ?oc=5)
+
+---
+
+### [天冷手指發白、發紫又麻木！留意雷諾氏現象走路腳痛也可能是血管疾病警訊- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUVBWEhFMGxTc3pyTWRIN2RDRk1qcWJsTEptaTY5LUoxZjlPNVl2NDhXWUNwRUc0Vy11d01NYnNPdG9ka1pBaUpiTXhoam9mSndZREFFeWN0NExqOVlCM2FfM2dhOWxTZU1BUjNCaXhVZzZMZ01kNHdxdDhHOENlV0tWOG9NYUc2?oc=5)
+
+2026-12-16 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUVBWEhFMGxTc3pyTWRIN2RDRk1qcWJsTEptaTY5LUoxZjlPNVl2NDhXWUNwRUc0Vy11d01NYnNPdG9ka1pBaUpiTXhoam9mSndZREFFeWN0NExqOVlCM2FfM2dhOWxTZU1BUjNCaXhVZzZMZ01kNHdxdDhHOENlV0tWOG9NYUc2?oc=5)
+
+---
+
+### [女歌手腦出血險喪命…超慘後遺症纏身14年 頭痛發病「像西瓜被切開」](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DQkJUVVgtRUs1WGRfRy1BSUcwNlkwc0tuNDl1MW9PbTUwcW04WVR0MHNOQzl2aXpOTDFNNDdidzd2bVBtUGxuY0J4c1lkbkJFbjQ5aU5wTS1sd0RHVWpwQ1d4OA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DQkJUVVgtRUs1WGRfRy1BSUcwNlkwc0tuNDl1MW9PbTUwcW04WVR0MHNOQzl2aXpOTDFNNDdidzd2bVBtUGxuY0J4c1lkbkJFbjQ5aU5wTS1sd0RHVWpwQ1d4OA?oc=5)
+
+---
+
+### [開車「因未注意」把行人撞到顱內出血喪命！肇事駕駛隔年死了…陽間沒轍](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fV3hieWUtaVJJVnd5WFYwc0kyUUZib2UwNERMamxabUZZX05FN1FYTXQ5WDF4NGt4TUV5Q0ZmVFFJR202bHI5UdIBTEFVX3lxTE9YVjZYSDJGSnF1dmRfU0J3d2prRXpUYnpKSlNUVDY2MzA2elpJNGFfVWpoTnNxckFoNEx5ZlMzZFFjZzdLdVNQdjBiUWY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">顱內出血</span>
+
+<span class="news-basis">對應：「顱內出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fV3hieWUtaVJJVnd5WFYwc0kyUUZib2UwNERMamxabUZZX05FN1FYTXQ5WDF4NGt4TUV5Q0ZmVFFJR202bHI5UdIBTEFVX3lxTE9YVjZYSDJGSnF1dmRfU0J3d2prRXpUYnpKSlNUVDY2MzA2elpJNGFfVWpoTnNxckFoNEx5ZlMzZFFjZzdLdVNQdjBiUWY?oc=5)
+
+---
+
+### [慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵| TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVZpdDdUT1l4MzlXZU9QelIzY2x3Unkzd0JCQ1gxYmtheWJfZUtqRlhybnNST2pJOFdxd2EtX0VKQ2VtYnZVMkpkY2lZTEpONk91VTFwLTFUMFI2dTU4Mi13SDhQTzM5OXdBbUlaNFdlMU1QX05kTGJqWTNXUGlDekd6V0ZTemplUzVv?oc=5)
+
+2026-12-15 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVZpdDdUT1l4MzlXZU9QelIzY2x3Unkzd0JCQ1gxYmtheWJfZUtqRlhybnNST2pJOFdxd2EtX0VKQ2VtYnZVMkpkY2lZTEpONk91VTFwLTFUMFI2dTU4Mi13SDhQTzM5OXdBbUlaNFdlMU1QX05kTGJqWTNXUGlDekd6V0ZTemplUzVv?oc=5)
+
+---
+
+### [影音／慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yT1lxdU51alFuWVI5QXRIdWlSRFJoMXd3WVplY29vXzJKUnJicVBzR0hkM1liY2dGWWVzbHoyNXFQMzNYVm4wc3NKeUJIUGN6?oc=5)
+
+2026-12-15 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yT1lxdU51alFuWVI5QXRIdWlSRFJoMXd3WVplY29vXzJKUnJicVBzR0hkM1liY2dGWWVzbHoyNXFQMzNYVm4wc3NKeUJIUGN6?oc=5)
+
+---
+
+### [醫管局香港島聯網設全港首個心血管疾病綜合醫療中心](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeXliMHozR2U1SjgzcDh6X00xZ0IxbzVMaUh2OU12bmJrVzhhdlpBMGRDQ3ZYZXh2a09SNkZqNEM0LUNaYWRrakRzTEViVHJDRzMyR2NGOVlzby1NWXptSHhMVWJWajFyTzVSTGlaUzliLW1iQzF1NXAyNEtXR2xiY3dINlFsMHZHUEJDeU1uMTRZZGlxNFdoeTJYVnZNTHNVVE9KM3hHQjRhWUt6LU01NnFfc01MUjNTd2Qyc0pwaXdYS0huOEUxdzh6cFZUNFFsWEJvNVRITURlQ3hESEp5OUtkMmV0aHIxd1RJRDc2T0JINmNWTG9lUFRCU0ZDbzlQVlgwb2FnLU4zcHZPbXhQR0gwaUxvaXE0cHZaYlJsT2RrV1g1MFdYaWRvV20xVkVzLTRsbmFsY0s2LS1xNVBnNGh4UWlRUGp6dzFSX05UOWs5d0YzMndvYzU3SDdWNk9ocTF1NkF2OFdRUk9MeGc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeXliMHozR2U1SjgzcDh6X00xZ0IxbzVMaUh2OU12bmJrVzhhdlpBMGRDQ3ZYZXh2a09SNkZqNEM0LUNaYWRrakRzTEViVHJDRzMyR2NGOVlzby1NWXptSHhMVWJWajFyTzVSTGlaUzliLW1iQzF1NXAyNEtXR2xiY3dINlFsMHZHUEJDeU1uMTRZZGlxNFdoeTJYVnZNTHNVVE9KM3hHQjRhWUt6LU01NnFfc01MUjNTd2Qyc0pwaXdYS0huOEUxdzh6cFZUNFFsWEJvNVRITURlQ3hESEp5OUtkMmV0aHIxd1RJRDc2T0JINmNWTG9lUFRCU0ZDbzlQVlgwb2FnLU4zcHZPbXhQR0gwaUxvaXE0cHZaYlJsT2RrV1g1MFdYaWRvV20xVkVzLTRsbmFsY0s2LS1xNVBnNGh4UWlRUGp6dzFSX05UOWs5d0YzMndvYzU3SDdWNk9ocTF1NkF2OFdRUk9MeGc?oc=5)
+
+---
 
 ### [本周爆款短影音｜光復救災腦出血消防員重生／南鯤鯓金爐死者生前對話曝](https://news.google.com/rss/articles/CBMiygNBVV95cUxOX3ZUV0hRaEhVT0R1YTRISjFlYlA1SU5fYlhIeHJzMUlzY0l3aTlqRWlLYTYtRDk5UlNaelRMd3lhczVoQnF3bTVWU2hsRWRqNlhWbi1LTWtGc20zTkJ4Q3ExbnE4NDJXWEZfZkQtS211MFNiUXpZV1oyUHhOU3ZXTDM4Q3J1Z2dTOXdoalhxanpfM0xLdkZZTEl5ODZ3Z1I2ZTBkZnVYUGJ0YkhJeFd4cFdmdFF0T1d3a1BuRjllVzZ1TkR5TktTbDMyV1JGQ1I0ZThfc0dRWUpmV1RBT1ZTcTFfWXFEZXk5ZW9qaS1ONldwb1E4V0ZJbDFRQWJtSld3VUhTS1N4S0ZXMnl4MzRoOGNadUx0V0xFWEVoeG9HTXdpVGlVT1d1cUpqMUJ2dHBRZUFGZFIxRDJYM1lVa0NrUjBScFZuZU5uVzVrVXIwLUdVb0ZFN2k3aWsxdG5rRE9qUWtFM1ZtQ2pIejZ6bm92VUZCMVZWOFFKS1pYVVZ3YUNvbVBQY1RydWd5blRZQjYwS0NRZDZ6S3BCQ3NpdVhJVV9ySWNtb1dyZDRmMUN4S3ZvUWRUZWRQNS1jSVlJVEQtQUhWWTluSi01QQ?oc=5)
 
@@ -50,6 +160,26 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiygNBVV95cUxOX3ZUV0hRaEhVT0R1YTRISjFlYlA1SU5fYlhIeHJzMUlzY0l3aTlqRWlLYTYtRDk5UlNaelRMd3lhczVoQnF3bTVWU2hsRWRqNlhWbi1LTWtGc20zTkJ4Q3ExbnE4NDJXWEZfZkQtS211MFNiUXpZV1oyUHhOU3ZXTDM4Q3J1Z2dTOXdoalhxanpfM0xLdkZZTEl5ODZ3Z1I2ZTBkZnVYUGJ0YkhJeFd4cFdmdFF0T1d3a1BuRjllVzZ1TkR5TktTbDMyV1JGQ1I0ZThfc0dRWUpmV1RBT1ZTcTFfWXFEZXk5ZW9qaS1ONldwb1E4V0ZJbDFRQWJtSld3VUhTS1N4S0ZXMnl4MzRoOGNadUx0V0xFWEVoeG9HTXdpVGlVT1d1cUpqMUJ2dHBRZUFGZFIxRDJYM1lVa0NrUjBScFZuZU5uVzVrVXIwLUdVb0ZFN2k3aWsxdG5rRE9qUWtFM1ZtQ2pIejZ6bm92VUZCMVZWOFFKS1pYVVZ3YUNvbVBQY1RydWd5blRZQjYwS0NRZDZ6S3BCQ3NpdVhJVV9ySWNtb1dyZDRmMUN4S3ZvUWRUZWRQNS1jSVlJVEQtQUhWWTluSi01QQ?oc=5)
+
+---
+
+### [天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成 - LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxNajVSOGI1Y04wT3hpbnpHQ1A1UzdIY3VsT0N2blFzVjUzYWMxbGVRdDVjUElHTUJQUXNGRUowOGxmRHMtYUZEb1FjOHVBbVUxZ3RUY1ByZ042X0lYZ3hIRy1VT0RBbVIyR2JQb2FPSi1kTUlHMWJ2REM0Rkg4ZENiZTJoX0ZDRTNmTUhDa3pHVTlQMWk5T3FPWXNnMk9iaG1uRjY2ZXk2N3loeWo3OEVqbTFlbXlhNS0yTjlOejVHaXZLNTBzX25nanMwZWZRZGpqZXlxT1VwUXNkNWlGdDZCQklyNW1iYUlqTUFnNjdqQV83UW45d185dTdnUDAwLTVfTXR3Z1g1NFhyUUQyMmtnWEVXSmhmR2s1SkpPM3BaU21kcmJiLTVXNzBfV3lreVhIUDJ6dVVULTkxUmJZSHNwNkpNU3NkcndSb1hpY2NJQmR0WWRhSHI2YmRLOEI4Q1FMQjhNNHU0RUlKOHJCVTZBUFFOM2NiZkplVjdHQmdLV0MtXzBvaUpLZWRyR0oxVTF1alkwMF9reTQtUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxNajVSOGI1Y04wT3hpbnpHQ1A1UzdIY3VsT0N2blFzVjUzYWMxbGVRdDVjUElHTUJQUXNGRUowOGxmRHMtYUZEb1FjOHVBbVUxZ3RUY1ByZ042X0lYZ3hIRy1VT0RBbVIyR2JQb2FPSi1kTUlHMWJ2REM0Rkg4ZENiZTJoX0ZDRTNmTUhDa3pHVTlQMWk5T3FPWXNnMk9iaG1uRjY2ZXk2N3loeWo3OEVqbTFlbXlhNS0yTjlOejVHaXZLNTBzX25nanMwZWZRZGpqZXlxT1VwUXNkNWlGdDZCQklyNW1iYUlqTUFnNjdqQV83UW45d185dTdnUDAwLTVfTXR3Z1g1NFhyUUQyMmtnWEVXSmhmR2s1SkpPM3BaU21kcmJiLTVXNzBfV3lreVhIUDJ6dVVULTkxUmJZSHNwNkpNU3NkcndSb1hpY2NJQmR0WWRhSHI2YmRLOEI4Q1FMQjhNNHU0RUlKOHJCVTZBUFFOM2NiZkplVjdHQmdLV0MtXzBvaUpLZWRyR0oxVTF1alkwMF9reTQtUQ?oc=5)
+
+---
+
+### [天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
 
 ---
 
@@ -151,6 +281,26 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5RQzBsSVZpTVJqa1FWemRrY2ZUd3QzeUI5TnA1VmpIMGh2RlRnSmp4NkhQZTFaRDBqU0MyaFpETS01RUthcFV0aDNtYW9BMEk5RVh6TjM2U1plc1VBNFJBRGZocWxyemNUZFlneUZ3?oc=5)
+
+---
+
+### [社區藥物名冊本月底推出共涵蓋151項藥物覆蓋糖尿病、高血壓、慢性乙型肝炎、骨質疏鬆、甲狀腺疾病、眼科及皮膚科等](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOS2N5TWpfbVhVWGFiWURUdnF5MFVtNnVhVTNGYjI3UnJDdDItb1hzTUs1ZmN2VXpSbUxGb01yUW9DSXdTTnFHZjVySEplbGNGVjF4bGhwa09TR3lKN0JVVV9HZjdmQk90Qm94a1psVEtoMFQ4S3NpbHY1bWUzeGxVNGhnZ0xUZnpqcDdfS2FDSThXX1QtWnQ1SGlDZmFFU2FiRkFxMjVZY0haeEdCaEJnSHc1NHZ3ZXo1b1hGM0tqQTJBRUdOcUJNVm1HZnJES0VvM3B2NGhZT3ZfR3VSSVU0NXV2Qnp6MTIxcFByRjBmWFVMSkhTNXVVV1JZVUlFNTVfQ0ZQWXpfU2pqbWlZcFI1RC1xakxxT0RiOUg2UVVMODcyMXlIdGtUYlBqWTQ1OVltRVphOVVVRXVnUXRVT0Y4WDh5SnNxOGw3blExZ0FkOWZnWk0?oc=5)
+
+2026-12-10 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">骨質疏鬆</span> <span class="news-indication-tag">慢性乙型肝炎</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [healthyD](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOS2N5TWpfbVhVWGFiWURUdnF5MFVtNnVhVTNGYjI3UnJDdDItb1hzTUs1ZmN2VXpSbUxGb01yUW9DSXdTTnFHZjVySEplbGNGVjF4bGhwa09TR3lKN0JVVV9HZjdmQk90Qm94a1psVEtoMFQ4S3NpbHY1bWUzeGxVNGhnZ0xUZnpqcDdfS2FDSThXX1QtWnQ1SGlDZmFFU2FiRkFxMjVZY0haeEdCaEJnSHc1NHZ3ZXo1b1hGM0tqQTJBRUdOcUJNVm1HZnJES0VvM3B2NGhZT3ZfR3VSSVU0NXV2Qnp6MTIxcFByRjBmWFVMSkhTNXVVV1JZVUlFNTVfQ0ZQWXpfU2pqbWlZcFI1RC1xakxxT0RiOUg2UVVMODcyMXlIdGtUYlBqWTQ1OVltRVphOVVVRXVnUXRVT0Y4WDh5SnNxOGw3blExZ0FkOWZnWk0?oc=5)
+
+---
+
+### [英國失智症死亡人數25年暴增1.65倍 心血管疾病反降半 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxPMFBfYXZLdFJFU19mN2tHU1A3VGtXT0d2R2Y1SFZvUEFrQ1htaDJRX3dzMWxZaWdKdjVKdi03UHJvdUVBUkc2Rnh0R2REeUdiWEtDMVFiY2NZODhiQTUxTkpfTVNwaHh5VFFaYUNvZVpyMzRua19LTkhsdzFwVmNaUjJuUTBOVTFjMWRPUFZRVl93S3BrSU9GcU1qVEtER2Nnb0pocDlkLXdQdUZQRFBmSDdpQW9lNldSdGx6Z1VaT0FmRTAwb29BNFQwREhvQ1VHd1JsWUp0NUFRQmhlSUljMks3MGR0R3F3M1RtTmJoemhZcF8yUWQyZk12a0VuZmRGWnUxdjVDUDNWbDlIaHZfaUFkTkNab2xJZlNTQnhsVkViWGN1N044V1NQeENMZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxPMFBfYXZLdFJFU19mN2tHU1A3VGtXT0d2R2Y1SFZvUEFrQ1htaDJRX3dzMWxZaWdKdjVKdi03UHJvdUVBUkc2Rnh0R2REeUdiWEtDMVFiY2NZODhiQTUxTkpfTVNwaHh5VFFaYUNvZVpyMzRua19LTkhsdzFwVmNaUjJuUTBOVTFjMWRPUFZRVl93S3BrSU9GcU1qVEtER2Nnb0pocDlkLXdQdUZQRFBmSDdpQW9lNldSdGx6Z1VaT0FmRTAwb29BNFQwREhvQ1VHd1JsWUp0NUFRQmhlSUljMks3MGR0R3F3M1RtTmJoemhZcF8yUWQyZk12a0VuZmRGWnUxdjVDUDNWbDlIaHZfaUFkTkNab2xJZlNTQnhsVkViWGN1N044V1NQeENMZw?oc=5)
 
 ---
 
@@ -281,16 +431,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HQTRGTllkUDcydmRWYXdtNkZvNHlMX2ROU0xUWFZ3bUJ0eXhwclZwcU1GQ3d2WTZka1ZBbnlIbUpVdUlrWmpRek1ycWRqNGUxVVM1N2R3?oc=5)
-
----
-
-### [社區藥物名冊下月底推出共涵蓋151項藥物覆蓋糖尿病、高血壓、慢性乙型肝炎、骨質疏鬆、甲狀腺疾病、眼科及皮膚科等](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOS2N5TWpfbVhVWGFiWURUdnF5MFVtNnVhVTNGYjI3UnJDdDItb1hzTUs1ZmN2VXpSbUxGb01yUW9DSXdTTnFHZjVySEplbGNGVjF4bGhwa09TR3lKN0JVVV9HZjdmQk90Qm94a1psVEtoMFQ4S3NpbHY1bWUzeGxVNGhnZ0xUZnpqcDdfS2FDSThXX1QtWnQ1SGlDZmFFU2FiRkFxMjVZY0haeEdCaEJnSHc1NHZ3ZXo1b1hGM0tqQTJBRUdOcUJNVm1HZnJES0VvM3B2NGhZT3ZfR3VSSVU0NXV2Qnp6MTIxcFByRjBmWFVMSkhTNXVVV1JZVUlFNTVfQ0ZQWXpfU2pqbWlZcFI1RC1xakxxT0RiOUg2UVVMODcyMXlIdGtUYlBqWTQ1OVltRVphOVVVRXVnUXRVT0Y4WDh5SnNxOGw3blExZ0FkOWZnWk0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">骨質疏鬆</span> <span class="news-indication-tag">慢性乙型肝炎</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [healthyD](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOS2N5TWpfbVhVWGFiWURUdnF5MFVtNnVhVTNGYjI3UnJDdDItb1hzTUs1ZmN2VXpSbUxGb01yUW9DSXdTTnFHZjVySEplbGNGVjF4bGhwa09TR3lKN0JVVV9HZjdmQk90Qm94a1psVEtoMFQ4S3NpbHY1bWUzeGxVNGhnZ0xUZnpqcDdfS2FDSThXX1QtWnQ1SGlDZmFFU2FiRkFxMjVZY0haeEdCaEJnSHc1NHZ3ZXo1b1hGM0tqQTJBRUdOcUJNVm1HZnJES0VvM3B2NGhZT3ZfR3VSSVU0NXV2Qnp6MTIxcFByRjBmWFVMSkhTNXVVV1JZVUlFNTVfQ0ZQWXpfU2pqbWlZcFI1RC1xakxxT0RiOUg2UVVMODcyMXlIdGtUYlBqWTQ1OVltRVphOVVVRXVnUXRVT0Y4WDh5SnNxOGw3blExZ0FkOWZnWk0?oc=5)
 
 ---
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "acyclovir"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "common wart", "post-infectious neuralgia", "hepatitis C induced liver cirrhosis", "eosinophilic pustular folliculitis", "sequela of COVID-19", "vulvovaginal candidiasis", "papular urticaria", "disease of orbital region", "epidemic keratoconjunctivitis"]
-last_modified_at: 2026-11-24
-description: "Acyclovir：預測新適應症為點狀上皮角膜結膜炎 (punctate epithelial keratoconjunctivitis)（證據等級 L5）。香港藥劑製品註冊：130 張（有效 128 張）"
+last_modified_at: 2026-12-15
+description: "Acyclovir：預測新適應症為點狀上皮角膜結膜炎 (punctate epithelial keratoconjunctivitis)（證據等級 L5）。香港藥劑製品註冊：130 張（有效 127 張）"
 ---
 
 # Acyclovir
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**點狀上皮角膜結膜炎 (punctate epithelial
 | 預測新適應症 | 點狀上皮角膜結膜炎 (punctate epithelial keratoconjunctivitis) |
 | TxGNN 預測分數 | 0.9967 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 128 張／共 130 張） |
-| 許可證數 | 130 張（有效 128 張） |
+| 香港上市 | 上市中（有效許可證 127 張／共 130 張） |
+| 許可證數 | 130 張（有效 127 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？

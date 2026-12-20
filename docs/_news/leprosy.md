@@ -3,9 +3,9 @@ layout: default
 title: "漢生病 (leprosy) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "漢生病 (leprosy) 的相關健康新聞報導。3 則新聞、11 個相關藥物。"
+description: "漢生病 (leprosy) 的相關健康新聞報導。5 則新聞、11 個相關藥物。"
 permalink: /news/leprosy/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # 漢生病 (leprosy) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="漢生病 (leprosy) 有什麼相關新聞？">
-<strong>漢生病 (leprosy)</strong> 目前有 <strong>3 則</strong>相關新聞報導，11 個相關藥物。
+<strong>漢生病 (leprosy)</strong> 目前有 <strong>5 則</strong>相關新聞報導，11 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（5 則）
 
 ### [台灣每年仍有漢生病病例！藥廠捐贈藥物支持長期防治](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wcXU2WkdEVDNJMTF1elFjQ3YxSEJIQ1dDZHV2VTdacTByWTZ2TTBvSklBeXluTkUtRV9LX3lNMUUwbFp0aktBdk1hZzVJZ2NkLVZhZFNn?oc=5)
 
@@ -53,6 +53,22 @@ last_modified_at: 2026-12-13
 2026-12-10
 
 來源: [台灣好新聞](https://news.google.com/rss/articles/CBMijANBVV95cUxQbEotN0UtYUV6a2dONTFqWUlMa1FUZ2cyYThTY1RSLUNTUHdDa19PWTZpejhidU5sYlE3bFV5Ym54clRubjhxd2h6TTNVMmk1ZmpLSHBnMzQ2dTR1YjhuQzcyWlJ6bWZJSk9fV1BrUVREZGp3b093SHVvcGJNNzNjLVZ4YzR6R1JmVHRqNC1haFVtbElNaHRKcUxNUUZiNXRuZVRfWTFsN0RCX1RlYWw2YVZXeEpyRW51VXZ6UE8yZ2toZWxzQWR3eXV4eVctOUdndWdWMExZc1BGVDdTTmczMlRHV0NMYUJIdVBSSFNSWXVOaG5SMk9QN05RWEZIQXJNRUZicVE1cXVnblhUVk9GajNZRENkOXI2SlQwUDJzVlh1RmlFT1UzOXpnYU90cHlGaVdmRk9taU1aNEVrc0xDdVNJM3RuRUlndm5kOUJWMWkyaHIwVDJON3J5VVUtUlFGQS1oMnVJMFl6UW53eUNLVEs2eDFyZ1M1QnU2aFMwM0dOLTg5SnY1WU9RUU8?oc=5)
+
+---
+
+### [諾華九度藥物捐贈樂生醫院 守護漢生病病友用藥權益](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTE1MazVaYUZnZktXbnJodmZIVmNrNV9tSzRkWXNyMDBod3FlZ3JOUTkyblBqTDBRcHVFdnRwWThBdnIxSlViTVBoVHF5UE1veGc?oc=5)
+
+2026-12-10
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTE1MazVaYUZnZktXbnJodmZIVmNrNV9tSzRkWXNyMDBod3FlZ3JOUTkyblBqTDBRcHVFdnRwWThBdnIxSlViTVBoVHF5UE1veGc?oc=5)
+
+---
+
+### [諾華九度藥物捐贈樂生醫院 以永續行動共創沒有漢生病的世界](https://news.google.com/rss/articles/CBMiOkFVX3lxTE11NGxnaHZTTzlmMXdEd1o4RXZ5dG1iYTVMWk5CVFgteTVHNlVGTGxmVHZ4MzhTMVRKb0E?oc=5)
+
+2026-12-09
+
+來源: [ENN台灣電報](https://news.google.com/rss/articles/CBMiOkFVX3lxTE11NGxnaHZTTzlmMXdEd1o4RXZ5dG1iYTVMWk5CVFgteTVHNlVGTGxmVHZ4MzhTMVRKb0E?oc=5)
 
 ---
 

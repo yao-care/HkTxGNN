@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Indacaterol 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-19
 ---
 
 # Indacaterol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Indacaterol 有什麼相關新聞？">
-<strong>Indacaterol</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Indacaterol</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（9 則）
+
+### [感冒也能“傷心”？出現這些信號，當心是心肌炎（美中报导）](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdURXRmdkbEhFallqSXJCOE95ay15LXg3emZQeHlMaUotZHRtYkdLREF2Wll6QWRKek8wdnpwZ2lEYWFNTGZKZmRPT05sQkktX3JqVmZTQXl4bGRHSUkxZGxuSkZzX1hzMGVRRjZxaUZJbGtWcm1sOG5mQzVpVnlDSWdENGg2d1ZJSDduSVJ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">肌炎</span>
+
+<span class="news-basis">對應：「肌炎」→ 預測適應症「myositis」（L5）</span>
+
+來源: [uschinews.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdURXRmdkbEhFallqSXJCOE95ay15LXg3emZQeHlMaUotZHRtYkdLREF2Wll6QWRKek8wdnpwZ2lEYWFNTGZKZmRPT05sQkktX3JqVmZTQXl4bGRHSUkxZGxuSkZzX1hzMGVRRjZxaUZJbGtWcm1sOG5mQzVpVnlDSWdENGg2d1ZJSDduSVJ3?oc=5)
+
+---
+
+### [Cabaletta Bio 肌炎試驗患者接受 CAR-T 輸注後死亡，全面暫停 RESET 所有試驗給藥 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBYSU5ZMFZ0bjZQZHVfNEkxSU1FcEIyY3pLNzI5cmczbEVEalk4cXVzU3NqTW9KcmgtcWVUVS1XSklmTlNySElsQzl0LTBRSDk0ejZ2SkY1X3ZBUVhMZ0pra2d0NlJVTWlOQnBIbUZheC1DY280VEc0Mm5n?oc=5)
+
+2026-12-14 <span class="news-indication-tag">肌炎</span>
+
+<span class="news-basis">對應：「肌炎」→ 預測適應症「myositis」（L5）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBYSU5ZMFZ0bjZQZHVfNEkxSU1FcEIyY3pLNzI5cmczbEVEalk4cXVzU3NqTW9KcmgtcWVUVS1XSklmTlNySElsQzl0LTBRSDk0ejZ2SkY1X3ZBUVhMZ0pra2d0NlJVTWlOQnBIbUZheC1DY280VEc0Mm5n?oc=5)
+
+---
+
+### [姊罹肌炎弟辭職照料生活陷困境 新北隱慈善會捐13萬助就醫](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QbGplSmtZRlZLcjB4TUl5cVJGdVhfeTYyQkJPam01VExVVGdBdHFrT3ZmX1B5bktVU3gzMnNBSFhkRV9SSkpPUXhYTTVnbGtuMUZnZERibWNCUUNSMDZjWDlPakbSAWpBVV95cUxNVXZBZ0ZNaUVJRHR4ZUpMR09lSjZKMk5wYzJYcjdDYk9yNWJyd0Qwb1pIakFqMGlsTWVCZVJaUmplYnFkMWJ1ckdCNnFQZ0psQkhwb0RuWkdXT2ZiQ2Q2WVBxTG5mdjFsdVRR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">肌炎</span>
+
+<span class="news-basis">對應：「肌炎」→ 預測適應症「myositis」（L5）</span>
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QbGplSmtZRlZLcjB4TUl5cVJGdVhfeTYyQkJPam01VExVVGdBdHFrT3ZmX1B5bktVU3gzMnNBSFhkRV9SSkpPUXhYTTVnbGtuMUZnZERibWNCUUNSMDZjWDlPakbSAWpBVV95cUxNVXZBZ0ZNaUVJRHR4ZUpMR09lSjZKMk5wYzJYcjdDYk9yNWJyd0Qwb1pIakFqMGlsTWVCZVJaUmplYnFkMWJ1ckdCNnFQZ0psQkhwb0RuWkdXT2ZiQ2Q2WVBxTG5mdjFsdVRR?oc=5)
+
+---
+
+### [爬兩層樓就腳軟、眼皮冒紫紅疹！醫揭「皮肌炎」警訊：拖延恐傷心肺](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMeWNMQm54ZDlKQ0pITUtrN3pRZ2U4WmRNNm1UbVd5OFhUaEcwRTZ2c01aMWM0WVlYa0k5RnFaX01yRVhHLW1XQmt3Mi1NMDRwRVJ5eGdodHBjM0RyNllrOQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">肌炎</span>
+
+<span class="news-basis">對應：「肌炎」→ 預測適應症「myositis」（L5）</span>
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMeWNMQm54ZDlKQ0pITUtrN3pRZ2U4WmRNNm1UbVd5OFhUaEcwRTZ2c01aMWM0WVlYa0k5RnFaX01yRVhHLW1XQmt3Mi1NMDRwRVJ5eGdodHBjM0RyNllrOQ?oc=5)
+
+---
 
 ### [腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xcmlHN21uRlZRMDIybHMyQlZXdEliR3NCTHUxNGdXLV9tOFlaLU9pZU51WjM5TzlRR3dnVmNyMU5LX3lwLUROVzZ4RFJVQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cycloserine 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Cycloserine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Cycloserine 有什麼相關新聞？">
-<strong>Cycloserine</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cycloserine</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（20 則）
+
+### [網民實測超有效全方位逆齡精華！暗粒/暗瘡消失、玫瑰痤瘡都適用！ - U Beauty](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNMGQ2S0tGQldlNFpJS05MTm5uUHA0Rk9IaWw1SF96dndJajJYNTh6RWJfZktaVjhHWVVtQjdPcGJ1ZUdUYmU5Y2Q5QkhDc2ZKUEF1bUduaEFVOUhQejZlaXcwWF93aWRLZkFCZW5wcFlWazkwazlJSWZGcDh0b2pJaG1oVU1CUHREdG41WEdpVkd1WlpMWnpna2x4SGY3TWp2LXUzcEZUUGFvX3pGNVdvWXpab1FLZ19ZQUFDUnVLZHEtSUJieDdtYm5EWW9RSkNyM1NocWJrTjBsV1BMX052OGdic05oRUNoaEx6Q25wLUU3NmZscDR3QjhXVVJtSy13X1IwdFZucjhGQ1pzM2I1dEh4NE1SWWdtSG5YZVRTcERXZnFJUHhkWTdqVFl4aXhkdjRoLS0tQ1pQb0c2YjdWNGFvSzNoNlBQUnpkX3BNZHJFcDJYOENKd3JnbnM0WXoyM21zaVhfUmgybkZhVVpOT2VR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">痤瘡</span>
+
+<span class="news-basis">對應：「痤瘡」→ 預測適應症「痤瘡 (acne (disease))」（L5）</span>
+
+來源: [U Beauty](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNMGQ2S0tGQldlNFpJS05MTm5uUHA0Rk9IaWw1SF96dndJajJYNTh6RWJfZktaVjhHWVVtQjdPcGJ1ZUdUYmU5Y2Q5QkhDc2ZKUEF1bUduaEFVOUhQejZlaXcwWF93aWRLZkFCZW5wcFlWazkwazlJSWZGcDh0b2pJaG1oVU1CUHREdG41WEdpVkd1WlpMWnpna2x4SGY3TWp2LXUzcEZUUGFvX3pGNVdvWXpab1FLZ19ZQUFDUnVLZHEtSUJieDdtYm5EWW9RSkNyM1NocWJrTjBsV1BMX052OGdic05oRUNoaEx6Q25wLUU3NmZscDR3QjhXVVJtSy13X1IwdFZucjhGQ1pzM2I1dEh4NE1SWWdtSG5YZVRTcERXZnFJUHhkWTdqVFl4aXhkdjRoLS0tQ1pQb0c2YjdWNGFvSzNoNlBQUnpkX3BNZHJFcDJYOENKd3JnbnM0WXoyM21zaVhfUmgybkZhVVpOT2VR?oc=5)
+
+---
+
+### [23歲男無視蛀牙搞到狂生暗瘡！醫生揭口腔發炎恐怖後果：出現這5徵兆速驗牙 - UHK 港生活](https://news.google.com/rss/articles/CBMingNBVV95cUxPWDJacG5iR1FoZjlwaHBFc250RkZieUlvSUo4Nl9PdDl4WThkWm9hMzQ5NkUtWkN4eGFMSUZIWWxWb0t3OWZCNTlXMmJwUUFhM01Rdzl0emdzVnZLUFRSOU83MnB0amltd1RhTHJteWg5OFVZQXFNb1pNNmpULWdGb0x3X3ZwYnE1d0tMTjFoOE5PTXRKUnY1RlRjUlZJcFp0NDZBODdqMlZTWkxZTEtHVUxvbWVtd2VqeXB4VFAycFJZbUkxYVNpTU80SkJnRnRLdHpGdE1yX3I3dHFCcGRwYkthU2M4RVpqMTNNZFJ2ejF2MkVDeTVmdUZqR3J3RldJTUdwMjB1UHdGT0pCZW10azFEYXhKZkZGX1E5MHZneDBrcFhnRkxJX3Q0M0FNS01udV91UmN3enNPV0cwVEx5TEZTWGR4S3NUVERwRVNRcWVPekVkT2dTYzlFZnBxNjU5dGNCbHhvZno3dlN5dmZ0SXlSekc2cEU4YkhLeUFTQTFLZWJfUDJ4djBzUUgxZ3ZiREo1NDNCb1VSSXV3VVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">暗瘡</span>
+
+<span class="news-basis">對應：「暗瘡」→ 預測適應症「痤瘡 (acne (disease))」（L5）</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMingNBVV95cUxPWDJacG5iR1FoZjlwaHBFc250RkZieUlvSUo4Nl9PdDl4WThkWm9hMzQ5NkUtWkN4eGFMSUZIWWxWb0t3OWZCNTlXMmJwUUFhM01Rdzl0emdzVnZLUFRSOU83MnB0amltd1RhTHJteWg5OFVZQXFNb1pNNmpULWdGb0x3X3ZwYnE1d0tMTjFoOE5PTXRKUnY1RlRjUlZJcFp0NDZBODdqMlZTWkxZTEtHVUxvbWVtd2VqeXB4VFAycFJZbUkxYVNpTU80SkJnRnRLdHpGdE1yX3I3dHFCcGRwYkthU2M4RVpqMTNNZFJ2ejF2MkVDeTVmdUZqR3J3RldJTUdwMjB1UHdGT0pCZW10azFEYXhKZkZGX1E5MHZneDBrcFhnRkxJX3Q0M0FNS01udV91UmN3enNPV0cwVEx5TEZTWGR4S3NUVERwRVNRcWVPekVkT2dTYzlFZnBxNjU5dGNCbHhvZno3dlN5dmZ0SXlSekc2cEU4YkhLeUFTQTFLZWJfUDJ4djBzUUgxZ3ZiREo1NDNCb1VSSXV3VVE?oc=5)
+
+---
+
+### [討論牆 | 眼睛紅癢有分泌物是結膜炎嗎？細菌病毒過敏差別與照護 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNUkI3N01wZkh4S1g5VWFaaDJhZDNIV21vZEVveW05V2VCQWYyd0pUdTM2ZUNGTC1MR0ZGS1M0MDZFRGhWRXRITkZKVUJmM3FlT0IxdGlDUW1faUVUWlFKcFRCOXI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">結膜炎</span>
+
+<span class="news-basis">對應：「結膜炎」→ 預測適應症「結膜炎 (conjunctivitis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNUkI3N01wZkh4S1g5VWFaaDJhZDNIV21vZEVveW05V2VCQWYyd0pUdTM2ZUNGTC1MR0ZGS1M0MDZFRGhWRXRITkZKVUJmM3FlT0IxdGlDUW1faUVUWlFKcFRCOXI?oc=5)
+
+---
 
 ### [胰臟癌術後胃輕癱怎麼辦？北榮雷射加傳統針灸 助83歲婦拔除鼻胃管恢復經口進食](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPcURnX2VjckhJZWJhMEtqM2RJaUllSkowbmQtVWFCSU5yNzNvbE45a21JMU4yMTVxNXhLU256Q0FNTzVNNnJuUWhsVEJpaDdsWTdXa09oU3lPdG55dEQ0TUR6YnJzaGQ5RUtaamRxMXRPUmJETG9pcC1OR2Q5eTU1UXBnb0JTNUZFWGlULTVPNG1MUXVsZzRnLUstTUhhSHVUYUFiR0diRXdtV2R1a1dGYktQbTFQdVlNMHdvNnNQZVRUWG9Lall2UG45MEt0QjhJMnF4X0x5c1gza1N5YVN5ZDNDcnVjRXFZTnZjSnZ0bFR0M3lSbU1tYzhoVmFGSktTVWtJb1lmSXF5VE5PczZqelpMaE5wSWdJUjVxRHFDNjVDOVVzZWlZajh1SC1QQTVlak5ic0QxaHhTaUdlb19wWDNJbVRmb3BVUXVxRDFNMXVqTTR5Rzk4eHMtb2Rfd3U3UlNSOUhBaVJ3LU1LTUp6elQ2WURRdWx6ajhoOGU2ZmJja3d2d3hCbldqQjlOb09ReGQ3TXB0emtWSHpXLVo4T0piREZ3VHZKLV81UDEzMmhmUjVhekJnWklkRWlfcUh6ZTVkc2V3ajhNRHluVG5WNlZiN3pzRTR4S1hqdzB1SmxrcDIzVDhWc0RRQmg1RDVW?oc=5)
 

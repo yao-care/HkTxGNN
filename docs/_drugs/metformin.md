@@ -5,7 +5,7 @@ parent: 僅模型預測 (L5)
 nav_order: 568
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Metformin：預測新適應症為典型僵人症候群 (Classic Stiff Person Syndrome)（證據等級 L5）。原適應症：第二型糖尿病 (Type 2 Diabetes Mellitus)"
 monitor_inn: "Metformin"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy"]
@@ -52,8 +52,8 @@ TxGNN 模型預測它可能對**典型僵人症候群 (Classic Stiff Person Synd
 | 預測新適應症 | 典型僵人症候群 (Classic Stiff Person Syndrome) |
 | TxGNN 預測分數 | 0.9945 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 112 張／共 114 張） |
-| 許可證數 | 114 張（有效 112 張） |
+| 香港上市 | 上市中（有效許可證 114 張／共 116 張） |
+| 許可證數 | 116 張（有效 114 張） |
 | 建議決策 | Hold |
 
 註：原適應症取自 TxGNN 模型（深度學習）所用的適應症資料，香港許可證的核准適應症文字在本次資料中皆為空白。預測分數來自 TxGNN 模型（深度學習），可能反映模型從相關疾病間學到的相似性，並非生物學證據。
@@ -111,7 +111,7 @@ TxGNN 模型預測它可能對**典型僵人症候群 (Classic Stiff Person Synd
 | HK-65175 | METFORMIN SANDOZ TABLETS 500MG | 單一成分 | SANDOZ HONG KONG LIMITED | 有效 |
 | HK-66869 | METPHAR XR 750 EXTENDED-RELEASE TABLETS 750MG | 單一成分 | PRIMAL CHEMICAL CO LTD | 有效 |
 
-上表列出其中 5 張（共 114 張）。
+上表列出其中 5 張（共 116 張）。
 
 <!-- licenses:end -->
 

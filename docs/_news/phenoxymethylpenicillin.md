@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Phenoxymethylpenicillin 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/phenoxymethylpenicillin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-19
 ---
 
 # Phenoxymethylpenicillin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Phenoxymethylpenicillin 有什麼相關新聞？">
-<strong>Phenoxymethylpenicillin</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Phenoxymethylpenicillin</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/phenoxymethylpenicillin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [喉嚨痛到流口水？小心急性會厭炎鎖喉](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VMzhpRzcweElnM1U1bXVYaThWeXo3TlBTblZ3Z2xPWnVjLXRNU1BqTUQwVHRiRi1QcXdHWkl6NXN3UUJSTHpkeEQwejAzQWF5T3dtUw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">急性會厭炎</span>
+
+<span class="news-basis">對應：「急性會厭炎」→ 預測適應症「會厭炎 (epiglottitis)」（L5）</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VMzhpRzcweElnM1U1bXVYaThWeXo3TlBTblZ3Z2xPWnVjLXRNU1BqTUQwVHRiRi1QcXdHWkl6NXN3UUJSTHpkeEQwejAzQWF5T3dtUw?oc=5)
+
+---
 
 ### [喉嚨痛狂流口水？小心會厭炎奪命](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wZjU3QUlZV29KVFBlNXRDQW9hUWdaeDVkNXhCYjdOMnNEZFduM1NlVzdVWkNRSko3ZkphMjliVDlsSThHWnpob3JiWXlFZzVWU2dHYw?oc=5)
 

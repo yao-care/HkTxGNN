@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Flutamide 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/flutamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-19
 ---
 
 # Flutamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Flutamide 有什麼相關新聞？">
-<strong>Flutamide</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Flutamide</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/flutamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（5 則）
+
+### [6旬男罹早期攝護腺癌 奈米刀治療保「性」福](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeENKY1ZXZ1ZkTDItR1dkMzlYN05vTmlPeFY2dXY4aXFwRi1BYmpPSVkwUFN0T29leU5aVURDX2tyc1V4Xzk3dGllbUhkX0xWbEl5bDdCMFFkd0JSQ0prcDlHSXFlam4xOE5zR2VBLW5JRENPMUJpNjhXR2RCX3R5cXJlVml6WHdGQ3l4ZVc3LTNjYTg4WTQ5V0VWd3hVVHdqclJjRUpYbkRzU2dkTUp4d0dYV1I4TWVlSTQ2NDJfTHRDVVlLdE1paG1ISk9RdlF0R3I5YUU1UFM2U21pZ2tZ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「攝護腺癌」→ 原適應症</span>
+
+來源: [臺灣時報](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeENKY1ZXZ1ZkTDItR1dkMzlYN05vTmlPeFY2dXY4aXFwRi1BYmpPSVkwUFN0T29leU5aVURDX2tyc1V4Xzk3dGllbUhkX0xWbEl5bDdCMFFkd0JSQ0prcDlHSXFlam4xOE5zR2VBLW5JRENPMUJpNjhXR2RCX3R5cXJlVml6WHdGQ3l4ZVc3LTNjYTg4WTQ5V0VWd3hVVHdqclJjRUpYbkRzU2dkTUp4d0dYV1I4TWVlSTQ2NDJfTHRDVVlLdE1paG1ISk9RdlF0R3I5YUU1UFM2U21pZ2tZ?oc=5)
+
+---
+
+### [揪出攝護腺癌 奈米刀治療保「性」福](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdjQtd2t1dzBraHZWUGk4aGJablk5aTgtVHktNDBma3M2WUJpcVJHdWdxVndYXzBNZlVWaEJLZjJDaWdacW1KOHRWYVNxcFBtdjllUDRveW1vM3Y3NTJtOUg3dnhpYTdWMXpWQUxrQlNjekZjNGVLVDgwRmRaTXo5SXpyX2ktRUtiT2g3LTQ3U0VWSUo1NGo2OGV1cHhoek1KNklkNjJ3cjN0WE1hQzMyQmozZ0xXaWRFa2ZBSlRlYlJTXzNSY2FmNjNjczNad2puWW9BcVdkR0JzODdxcVVyWDZvOElGX29CUEd2RHlSNGJHOVlFMWd1NVV6OA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「攝護腺癌」→ 原適應症</span>
+
+來源: [大宇宙新聞民時新聞|](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdjQtd2t1dzBraHZWUGk4aGJablk5aTgtVHktNDBma3M2WUJpcVJHdWdxVndYXzBNZlVWaEJLZjJDaWdacW1KOHRWYVNxcFBtdjllUDRveW1vM3Y3NTJtOUg3dnhpYTdWMXpWQUxrQlNjekZjNGVLVDgwRmRaTXo5SXpyX2ktRUtiT2g3LTQ3U0VWSUo1NGo2OGV1cHhoek1KNklkNjJ3cjN0WE1hQzMyQmozZ0xXaWRFa2ZBSlRlYlJTXzNSY2FmNjNjczNad2puWW9BcVdkR0JzODdxcVVyWDZvOElGX29CUEd2RHlSNGJHOVlFMWd1NVV6OA?oc=5)
+
+---
+
+### [攝護腺癌治療新選擇 奈米刀降低尿失禁、性功能障礙風險](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBydHNIRU1VNlhNNXhoVFBwYnZTTWJvRWh1ZHFkeUhsbGxTNXF1dUdCODFfVkZlQ3otZ3lWeldONlQ4b0YxT0xjclNxZVM2dw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「攝護腺癌」→ 原適應症</span>
+
+來源: [享新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBydHNIRU1VNlhNNXhoVFBwYnZTTWJvRWh1ZHFkeUhsbGxTNXF1dUdCODFfVkZlQ3otZ3lWeldONlQ4b0YxT0xjclNxZVM2dw?oc=5)
+
+---
+
+### [PSA略高揪出早期攝護腺癌 奈米刀精準消融免除漏尿危機](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0syZ3VkUXp1YVdlelRDNlY5UmNFUlV0eFpLRnp5eHpkZ0I5WFp4c0t4UWFUOC1kZUIwb1JyQjR2ZTBzN05jUVhldWxPV0JINjZ2TzYwVTNzY0E1NHZjRHFUT0NVSmIzeDR6NXhZcE5qQklHck5pVzNTeU1sMkVESE1mdl9PMkZubEw3cUoxT3JTMEN0cXY0QjNXaUN5SkFz?oc=5)
+
+2026-12-11 <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「攝護腺癌」→ 原適應症</span>
+
+來源: [全國廣播M-Radio](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0syZ3VkUXp1YVdlelRDNlY5UmNFUlV0eFpLRnp5eHpkZ0I5WFp4c0t4UWFUOC1kZUIwb1JyQjR2ZTBzN05jUVhldWxPV0JINjZ2TzYwVTNzY0E1NHZjRHFUT0NVSmIzeDR6NXhZcE5qQklHck5pVzNTeU1sMkVESE1mdl9PMkZubEw3cUoxT3JTMEN0cXY0QjNXaUN5SkFz?oc=5)
+
+---
 
 ### [恆瑞醫藥(01276)：氟唑帕利膠囊獲批新增前列腺癌領域首個適應症 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9uMmc1TGJYX2dIb3FBN2N3QzlkaDM4czlLMnBYeENZV0FPM2R6bURYVDg5RHJtMVhUSDJ5bmtJbzV2NGNsd243M2hBbGtLeXVHenlTR2xJUUY5XzR1WGtlQ1FCZ09KMmVXYVJ1M0M1UXY?oc=5)
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "RANITIDINE"
 predicted_indications: ["peptic ulcer perforation", "duodenal obstruction", "gastroduodenitis", "Smouldering systemic mastocytosis", "abnormality of glucagon secretion", "lymphoadenopathic mastocytosis with eosinophilia"]
-last_modified_at: 2026-11-24
-description: "Ranitidine：預測新適應症為消化性潰瘍穿孔 (peptic ulcer perforation)（證據等級 L5）。香港藥劑製品註冊：3 張（有效 3 張）"
+last_modified_at: 2026-12-15
+description: "Ranitidine：預測新適應症為消化性潰瘍穿孔 (peptic ulcer perforation)（證據等級 L5）。香港藥劑製品註冊：3 張（有效 2 張）"
 ---
 
 # Ranitidine
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**消化性潰瘍穿孔 (Peptic Ulcer Perforation)
 | 預測新適應症 | 消化性潰瘍穿孔 (peptic ulcer perforation) |
 | TxGNN 預測分數 | 0.9988 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 3 張／共 3 張） |
-| 許可證數 | 3 張（有效 3 張） |
+| 香港上市 | 上市中（有效許可證 2 張／共 3 張） |
+| 許可證數 | 3 張（有效 2 張） |
 | 建議決策 | Hold |
 
 **證據等級說明：** 所提供的文獻中，沒有任何一篇直接研究 ranitidine 用於消化性潰瘍穿孔。多數為 NSAID 相關潰瘍、幽門螺旋桿菌或一般潰瘍的回顧與病例報告，因此依規則判定為 L5。
@@ -91,7 +91,7 @@ TxGNN 模型預測它可能對**消化性潰瘍穿孔 (Peptic Ulcer Perforation)
 
 | 許可證號 | 品名 | 類別 | 持證商 | 狀態 |
 |------|------|------|------|------|
-| HK-41546 | EUROTAC TAB 150MG | 單一成分 | EUROPHARM LAB CO LTD | 有效 |
+| HK-41546 | EUROTAC TAB 150MG | 單一成分 | EUROPHARM LAB CO LTD | 已註銷 |
 | HK-60962 | STOMACHAL TAB 150MG | 單一成分 | FORTUNE NATIONAL (HONG KONG) LIMITED | 有效 |
 | HK-55824 | RANTIN TAB 150MG | 單一成分 | HANG LUNG TRADING (H.K.) CO | 有效 |
 

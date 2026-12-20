@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "鬼剃頭 (alopecia areata) 相關新聞"
+title: "斑禿 (alopecia areata) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "鬼剃頭 (alopecia areata) 的相關健康新聞報導。1 則新聞、5 個相關藥物。"
+description: "斑禿 (alopecia areata) 的相關健康新聞報導。2 則新聞、5 個相關藥物。"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
-# 鬼剃頭 (alopecia areata) 相關新聞
+# 斑禿 (alopecia areata) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="鬼剃頭 (alopecia areata) 有什麼相關新聞？">
-<strong>鬼剃頭 (alopecia areata)</strong> 目前有 <strong>1 則</strong>相關新聞報導，5 個相關藥物。
+<p class="key-answer" data-question="斑禿 (alopecia areata) 有什麼相關新聞？">
+<strong>斑禿 (alopecia areata)</strong> 目前有 <strong>2 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「鬼剃頭」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「斑禿」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [朱珠拆下髮片、露出斑禿畫面太震撼 針對角色回應了](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
+
+2026-12-13
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
+
+---
 
 ### [穩交女友爸媽竟逼娶越配！還祭「1扯蛋條件」 他壓力大到鬼剃頭 醫傻眼：八點檔都不敢這樣演](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5a08xYmlSWEVZVFBLeEVoTVB1SjRvdnB6R1UyV0lhekN0S2tROEI0LWxJZXhLQVpya0RVUE5SWWNtVDQyUE1kZURrdVhlTUpqdnRV?oc=5)
 

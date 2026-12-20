@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Lactulose 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/lactulose/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # Lactulose 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Lactulose 有什麼相關新聞？">
-<strong>Lactulose</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Lactulose</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
 
 ### [SonoMotion免麻醉超音波碎腎結石募資7600萬美元 首批系統進美國醫院](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wa0otcVhYR25PdF9hdk5wNVVXTHNKU25pUWFQVUJjTnBYOWY2VWlWY185bXBtUGxSU1NiNDI4dU9MNGF4LXRJS19pRFRqbzhnWWc?oc=5)
 
@@ -54,7 +54,7 @@ last_modified_at: 2026-12-12
 
 ### [日日飲綠色蔬菜湯/綠拿鐵排毒？醫生警告：飲錯隨時生腎石＋關節痛 - U Food](https://news.google.com/rss/articles/CBMirANBVV95cUxQOGJ1alg5WHVhcTVIOURyajFYWGQ2R0RTTlEtQVhaZ1hQaGZkXzhZd2pmc3gxNURycHBsZ1dCcXB4b0hZd1ZYd2c1TnhNdms2d0MyNkVUcWR3WkZubEJNeHRoVGlXbHh1RUdzR2RPUlZjUEFTaVFwMUZPbENsbG9ib3N5MVJhWHVCdG5ONjZ6UlliNDZBZkdTSHZoRmkxNi1nUHJkZURwMnJlOXdtRU9tUk5xWVJ1clFHaXNQbWZON1BpRE5obXZtUGlTYXRSUmx4c0dhRDJxVU00RGZfWndPd3FjRUtUdFpUZUlqQU92X1AwcHUzM0RqenlBQ2N4dmk5Wk5mWDdRVFpta2FQSG9LX1BWQ2lSNHJUWldoaXRmZUdvVXJkR0VnY1ZvaS0zbWlQVk9IcXBPU1otWG43QUN0Rm9QN1pyU2FJUVZQdmstU3dqbHh6ZTJQXzNaN3MzTWx2Y3ByN05tVm43M2JKOWFZZFVjLWlxb2ZrclZZWWJwYV81Y1UxU0xaMmw4bG5ubEFFLTF2SXFlR2RPZmxHMEtfQS1ONTJ3V2ZWYV9nZA?oc=5)
 
-2026-12-12 <span class="news-indication-tag">腎石</span>
+2026-12-11 <span class="news-indication-tag">腎石</span>
 
 <span class="news-basis">對應：「腎石」→ 預測適應症「腎結石 (nephrolithiasis)」（L5）</span>
 
@@ -69,6 +69,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「腎結石」→ 預測適應症「腎結石 (nephrolithiasis)」（L5）</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92VzFyMzIxQWpCcVhKVWdITlVjQmtPMUZiYlZSN2Z3QkJNSkJhVldmODF0bkctSGFGQ25GME5CdFliWUhQNUdkRWpvU2IwdjVFbkxZWi00RmtiWF9IVVgzQmpmN0M?oc=5) · [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rMGdxR0VSdkFaRGdzRGpTRzFJNkpjVlY0Y1VjVjZucHdlaHVsRnI5SGZLNzlhQk1HRDNqRFNSM0xyMk5uX3F5UjJRci1HY3hNWnExcjQ0ejZQdw?oc=5)
+
+---
+
+### [禮邦醫藥(09637.HK)AP306治療接受維持性血液透析患者高磷血症臨床完成入組](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkJHNWJLVXZ4Z3BYVXYtMmFzU2h1M1NqZk1YMFJ6ZzVMeTRuZDcwUW1lclo1c1NaNmVEc0lfUTd2MHVWN1FEQ1RPQThvaVM4V2ltZk9lNy0zMExyUU5tNDdKRjItNEVkMmFmUkFua216WGhkRkpiTkhPd0ZlcnJlWnBEUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">高磷血症</span>
+
+<span class="news-basis">對應：「高磷血症」→ 預測適應症「高磷血症 (Hyperphosphatemia) (hyperphosphatemia (disease))」（L5）</span>
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkJHNWJLVXZ4Z3BYVXYtMmFzU2h1M1NqZk1YMFJ6ZzVMeTRuZDcwUW1lclo1c1NaNmVEc0lfUTd2MHVWN1FEQ1RPQThvaVM4V2ltZk9lNy0zMExyUU5tNDdKRjItNEVkMmFmUkFua216WGhkRkpiTkhPd0ZlcnJlWnBEUQ?oc=5)
 
 ---
 

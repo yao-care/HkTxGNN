@@ -5,7 +5,7 @@ parent: 僅模型預測 (L5)
 nav_order: 893
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Tramadol：預測新適應症為肢中段發育不良 Hunter-Thompson 型 (Acromesomelic Dysplasia…（證據等級 L5）。原適應症：骨關節炎 (osteoarthritis)、關節病變 (arthropathy)"
 monitor_inn: "Tramadol"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "juvenile idiopathic arthritis", "juvenile arthritis due to defect in LACC1", "rheumatoid nodulosis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis"]
@@ -52,8 +52,8 @@ TxGNN 模型預測它可能對**肢中段發育不良 Hunter-Thompson 型 (Acrom
 | 預測新適應症 | 肢中段發育不良 Hunter-Thompson 型 (Acromesomelic Dysplasia, Hunter-Thompson Type) |
 | TxGNN 預測分數 | 0.9999 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 43 張／共 44 張） |
-| 許可證數 | 44 張（有效 43 張） |
+| 香港上市 | 上市中（有效許可證 44 張／共 45 張） |
+| 許可證數 | 45 張（有效 44 張） |
 | 建議決策 | Hold |
 
 ---
@@ -104,7 +104,7 @@ Hunter-Thompson 型肢中段發育不良是一種遺傳性骨骼發育疾病，�
 | HK-44533 | SEFMAL CAP 50MG | 單一成分 | HEALTH ALLIANCE INTERNATIONAL CO LTD | 有效 |
 | HK-41704 | TRAMADOL 50 STADA CAP 50MG | 單一成分 | STADA PHARMACEUTICALS (ASIA) LIMITED | 有效 |
 
-上表列出其中 5 張（共 44 張）。
+上表列出其中 5 張（共 45 張）。
 
 <!-- licenses:end -->
 

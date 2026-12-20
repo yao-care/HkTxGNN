@@ -5,10 +5,10 @@ parent: 僅模型預測 (L5)
 nav_order: 340
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "ESOMEPRAZOLE"
 predicted_indications: ["duodenal obstruction"]
-description: "Esomeprazole：預測新適應症為Duodenal obstruction（證據等級 L5）。香港藥劑製品註冊：59 張（有效 59 張）"
+description: "Esomeprazole：預測新適應症為Duodenal obstruction（證據等級 L5）。香港藥劑製品註冊：59 張（有效 58 張）"
 ---
 
 # Esomeprazole
@@ -50,8 +50,8 @@ Esomeprazole 是質子幫浦抑制劑，原本用於消化性潰瘍、胃食道�
 | 預測新適應症 | Duodenal obstruction |
 | TxGNN 預測分數 | 0.9945 |
 | 證據等級 | L5（僅有模型預測；唯一文獻為泛論性回顧，未直接討論此適應症） |
-| 香港上市 | 上市中（有效許可證 59 張／共 59 張） |
-| 許可證數 | 59 張（有效 59 張） |
+| 香港上市 | 上市中（有效許可證 58 張／共 59 張） |
+| 許可證數 | 59 張（有效 58 張） |
 | 建議決策 | Hold |
 
 ---

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Rivaroxaban 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Rivaroxaban 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Rivaroxaban 有什麼相關新聞？">
-<strong>Rivaroxaban</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Rivaroxaban</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,57 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（19 則）
+
+### [肯亞成千兒童罹風濕性心臟病 慈善組織攜手醫院補貼百萬手術費 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+---
+
+### [8旬翁痛風自行吃止痛藥 引發急性腎損傷](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrQ29sd0dvTTVDTkRrWTVMVFlwZUdSWW1UZTkydkNRVHJVMFlhTGRKVmhyaTZHcGVzSWpLLS12Y3I1X2Z1X1pqTHdmalBCT2s1T01uRDA5UFdZeE0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrQ29sd0dvTTVDTkRrWTVMVFlwZUdSWW1UZTkydkNRVHJVMFlhTGRKVmhyaTZHcGVzSWpLLS12Y3I1X2Z1X1pqTHdmalBCT2s1T01uRDA5UFdZeE0?oc=5)
+
+---
+
+### [8旬翁腹瀉又痛風發作 照常服慢性病藥竟緊急洗腎](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NUUh5QXRveWNMMUhhc3QyRHpzS2ZtendBTWxHdWh6QlZia3c2V25nbHZud3owTy1MaVUwWnF5bjREMW1CZEZleXNocmdkQmM50gFWQVVfeXFMTnNmWWhXbUVoblhLX1VVOERoa0U2a2Z6SllNLVZ5eWRzTElxODF3cmJ4aVBIYWJyY3l6UmhrN1RGMGFOZjBiTmZjNWQtOFQ5RldNaF9VTWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NUUh5QXRveWNMMUhhc3QyRHpzS2ZtendBTWxHdWh6QlZia3c2V25nbHZud3owTy1MaVUwWnF5bjREMW1CZEZleXNocmdkQmM50gFWQVVfeXFMTnNmWWhXbUVoblhLX1VVOERoa0U2a2Z6SllNLVZ5eWRzTElxODF3cmJ4aVBIYWJyY3l6UmhrN1RGMGFOZjBiTmZjNWQtOFQ5RldNaF9VTWc?oc=5)
+
+---
+
+### [慢性病80歲翁痛風任意吃止痛藥 引發急性腎損傷洗腎](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GLXU5R2ZKRFUtd3YyTFl0SEhxelF5OEcxVGc5aWZVV1hXNm13Vi1ITFk1NDE4cXVLeDE5VUt2R0xBbm13M0VvaXZDN1o0bUpFUzlXcXNGRVV3RWwtY1FtMjZuMlQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GLXU5R2ZKRFUtd3YyTFl0SEhxelF5OEcxVGc5aWZVV1hXNm13Vi1ITFk1NDE4cXVLeDE5VUt2R0xBbm13M0VvaXZDN1o0bUpFUzlXcXNGRVV3RWwtY1FtMjZuMlQ?oc=5)
+
+---
+
+### [不吃海鮮也痛風 含糖飲才是地雷](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZWVVuX1FwdGwxLTJfZUpOLTIyZ25lcGhfblowY0xYNEZ3d0hycWRsRExjT1hOUFZYY0VYaDhlZ0FrTk1MNzFvdWdWcUhrWERzckE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZWVVuX1FwdGwxLTJfZUpOLTIyZ25lcGhfblowY0xYNEZ3d0hycWRsRExjT1hOUFZYY0VYaDhlZ0FrTk1MNzFvdWdWcUhrWERzckE?oc=5)
+
+---
 
 ### [痛風發作靠止痛藥「硬撐」10年 30歲男確診末期腎病 需終身洗腎](https://news.google.com/rss/articles/CBMioANBVV95cUxQZHNYRnZabFVjY3VEc0thQU1rYXI1aXAyVG42aGVjbFU0dnlCSlBTd1FhUEQ0LTMyTS1XT3BMM0xJSTRteTd6RV9kM2ZVeHNKbHN0MTJwQnN5bjZyRkwzNGN2VTZ2anROQ2pXaVAwam5sSzZMRFBmVERRdUVnakl5bHBpMThRRG53V3pQWndCRk85MTh2U2JrTGpZWUZveS02aENfQXlnbm5XdXAtbUY0a254dlYwbnhzS3N6TnhySHltY0JqcVh3MVFsUUJTTUpRYnlvZmg2UGZrWmR1c05QX1YzQUFYdWduM1lKZUNCRlR6MzhhTDkySWFiaVFzckxIWTQzMjFRVHRGcWQ4bFltSldYSjZOcXBNZnRWMWEwOWkxMmxHME9tZGF6WkJ5VG5Tc0JYN2pnQWROYzhrSDM1RFNzWmE4TWtGbmt3TXQxOGViaXExVzIzYnBZLUl5UlZCbE44LXI3dnUzWloxWndKZ3ROQXJZamlRbjNtSU9mZ3dIVElUbTQwNW0zUmVWUGtIN0RqZG9sWC1HZ1NQcTFPRA?oc=5)
 
@@ -45,6 +95,26 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxQZHNYRnZabFVjY3VEc0thQU1rYXI1aXAyVG42aGVjbFU0dnlCSlBTd1FhUEQ0LTMyTS1XT3BMM0xJSTRteTd6RV9kM2ZVeHNKbHN0MTJwQnN5bjZyRkwzNGN2VTZ2anROQ2pXaVAwam5sSzZMRFBmVERRdUVnakl5bHBpMThRRG53V3pQWndCRk85MTh2U2JrTGpZWUZveS02aENfQXlnbm5XdXAtbUY0a254dlYwbnhzS3N6TnhySHltY0JqcVh3MVFsUUJTTUpRYnlvZmg2UGZrWmR1c05QX1YzQUFYdWduM1lKZUNCRlR6MzhhTDkySWFiaVFzckxIWTQzMjFRVHRGcWQ4bFltSldYSjZOcXBNZnRWMWEwOWkxMmxHME9tZGF6WkJ5VG5Tc0JYN2pnQWROYzhrSDM1RFNzWmE4TWtGbmt3TXQxOGViaXExVzIzYnBZLUl5UlZCbE44LXI3dnUzWloxWndKZ3ROQXJZamlRbjNtSU9mZ3dIVElUbTQwNW0zUmVWUGtIN0RqZG9sWC1HZ1NQcTFPRA?oc=5)
+
+---
+
+### [韓國Hyundai Bioscience子公司Penitrium Bio放棄類風濕事業，全力投入抗癌藥…向CnPharm支付30億韓元技術授權金 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE51OXgxQWxoWkNBWktoRWhCUVY0TmZORks3QjdxWjVMT3dCZW1vR1l1dlFhV3FXRkxYUjlVX3pIVVhFMHk2NkNwSEtGSENFMnpjREVZTWtEQU9jcXJlQ3FIaXdWaGZCRjJOclJ2QnU2NVNjMGdLMlpEVHZR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE51OXgxQWxoWkNBWktoRWhCUVY0TmZORks3QjdxWjVMT3dCZW1vR1l1dlFhV3FXRkxYUjlVX3pIVVhFMHk2NkNwSEtGSENFMnpjREVZTWtEQU9jcXJlQ3FIaXdWaGZCRjJOclJ2QnU2NVNjMGdLMlpEVHZR?oc=5)
+
+---
+
+### [不吃海鮮仍痛風！醫揭「4大飲食地雷」恐害尿酸飆 含糖飲料入列](https://news.google.com/rss/articles/CBMihgNBVV95cUxNQVpLWEoxSTBJUFlYQ3Y3cUVhRElvdlotWWd1MTRJUmp4d0VfbElmRW5SMEhOanpxSXlOT0VKaW9DS1RpM3hUYVNVcThiVmc1aW9vWGd3LXE1ck85UE1DSWpRRE5EWFZjRzBtNE9weTFPeWRMSHNKUzNnRXhxNmkyWUVRdnZwdlBWZE5xbUFfcTBndHNsWWRMSzc2TmZ5LUM5NFJQakdaSEJmaGFsWlRLRWpEbnQwWERfU3hxaE4zMnlFUlBpVU5OTHdnekFCQkNtaEtMekNPQlY1S1V2SEZZSm91TF9iM25jdHVfbm5GemU3SVMwUDZjRmNmUFZLa2x5S19RNF9KTTJYZlQ2eHBaTGFkODJFVHlQTW1QYnpiQlNfMnpqX2Y1eUdRb1FhU2ZYSjhlSURCZmtuRXpuSVJlMF9nS3lCOFhsdGh2TGpKdEFndENYSHhxaXB5R0ZScGJZV0lLTU1uTUFhODFuLVA1SV9FalJWcXF4OG05SWc1MmFROENNS3c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMihgNBVV95cUxNQVpLWEoxSTBJUFlYQ3Y3cUVhRElvdlotWWd1MTRJUmp4d0VfbElmRW5SMEhOanpxSXlOT0VKaW9DS1RpM3hUYVNVcThiVmc1aW9vWGd3LXE1ck85UE1DSWpRRE5EWFZjRzBtNE9weTFPeWRMSHNKUzNnRXhxNmkyWUVRdnZwdlBWZE5xbUFfcTBndHNsWWRMSzc2TmZ5LUM5NFJQakdaSEJmaGFsWlRLRWpEbnQwWERfU3hxaE4zMnlFUlBpVU5OTHdnekFCQkNtaEtMekNPQlY1S1V2SEZZSm91TF9iM25jdHVfbm5GemU3SVMwUDZjRmNmUFZLa2x5S19RNF9KTTJYZlQ2eHBaTGFkODJFVHlQTW1QYnpiQlNfMnpqX2Y1eUdRb1FhU2ZYSjhlSURCZmtuRXpuSVJlMF9nS3lCOFhsdGh2TGpKdEFndENYSHhxaXB5R0ZScGJZV0lLTU1uTUFhODFuLVA1SV9FalJWcXF4OG05SWc1MmFROENNS3c?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Hydroxocobalamin 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/hydroxocobalamin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Hydroxocobalamin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Hydroxocobalamin 有什麼相關新聞？">
-<strong>Hydroxocobalamin</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Hydroxocobalamin</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/hydroxocobalamin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [必治妥砸18億美元 押注口服貧血新藥](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kamx4YXpsM191WlZkajdJQVBNVGRoNGZDazluZnlUOENvSkRQVEZIVWVqcG1vRWU0MXp5Sk5FUHMwa2NXRE44OTh0eUZ2OVFidDhkeA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">貧血</span>
+
+<span class="news-basis">對應：「貧血」→ 原適應症</span>
+
+來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kamx4YXpsM191WlZkajdJQVBNVGRoNGZDazluZnlUOENvSkRQVEZIVWVqcG1vRWU0MXp5Sk5FUHMwa2NXRE44OTh0eUZ2OVFidDhkeA?oc=5)
+
+---
 
 ### [膀胱腫瘤怕開刀 血尿拖成重度貧血](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pcTZWQmRHbWJVWmExeUtjS3EwZ3V1WGNTQ293OXR5dkRLeGlVZEM3SjlfQjIxcENoU0tjMkliWkdXcXlzRlVwOXJRVXV1Z2tZdTFtWjEzSThHbWc?oc=5)
 

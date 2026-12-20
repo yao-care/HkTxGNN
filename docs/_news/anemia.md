@@ -3,9 +3,9 @@ layout: default
 title: "貧血 (anemia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "貧血 (anemia) 的相關健康新聞報導。2 則新聞、3 個相關藥物。"
+description: "貧血 (anemia) 的相關健康新聞報導。3 則新聞、3 個相關藥物。"
 permalink: /news/anemia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # 貧血 (anemia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="貧血 (anemia) 有什麼相關新聞？">
-<strong>貧血 (anemia)</strong> 目前有 <strong>2 則</strong>相關新聞報導，3 個相關藥物。
+<strong>貧血 (anemia)</strong> 目前有 <strong>3 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [必治妥砸18億美元 押注口服貧血新藥](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kamx4YXpsM191WlZkajdJQVBNVGRoNGZDazluZnlUOENvSkRQVEZIVWVqcG1vRWU0MXp5Sk5FUHMwa2NXRE44OTh0eUZ2OVFidDhkeA?oc=5)
+
+2026-12-11
+
+來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kamx4YXpsM191WlZkajdJQVBNVGRoNGZDazluZnlUOENvSkRQVEZIVWVqcG1vRWU0MXp5Sk5FUHMwa2NXRE44OTh0eUZ2OVFidDhkeA?oc=5)
+
+---
 
 ### [膀胱腫瘤怕開刀 血尿拖成重度貧血](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pcTZWQmRHbWJVWmExeUtjS3EwZ3V1WGNTQ293OXR5dkRLeGlVZEM3SjlfQjIxcENoU0tjMkliWkdXcXlzRlVwOXJRVXV1Z2tZdTFtWjEzSThHbWc?oc=5)
 

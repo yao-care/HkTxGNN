@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Lacosamide 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Lacosamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Lacosamide 有什麼相關新聞？">
-<strong>Lacosamide</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Lacosamide</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（17 則）
+
+### [美國企業輕忽強迫症 醫療與隱形成本每年虛耗 510 億美元 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNSDdxNGJOV3pYMlRQZUhiblI2cF9MOHhkQlVZaHA1UlVKVXhFekRKbEZBenJwd3V5dF91akgycDJOSVl0Uk5BQmZ0MHhySDhpbHZyUUp0cmF3a0U2RFZEcnBYQ3k1SWRsNThlQlcyUnhEdUNNb1NkSGlCRnlnQ1J1VzdJQWhxYW5NUVItdHJ3R09aQ1BVRGQtN2ZBU3hXQV90NENLZ2FsVzFPZnZvUzYzRTNjX3Z0V2xEWU9vcnRQOHpETmpxQlRpOFVpeGZTNFdqNDc0b1gtWkNTRmVuQmNpdlJlZGdRQkNNZW01OXBNYzRBUE1qelN3cC03WF9xMVdnS2FhdHF5LWlHM1NCVG0wckFPR1UycFFCWmYxSEdteUs4aW1PTE12NG1IYXQzWXU2Y3l4MVZGLUZVWG5rMFRZNUxrSHQ4b08zZC11TElqazdzVUZUWUVYOUJkaE5jZ0FFTVFv?oc=5)
+
+2026-12-19 <span class="news-indication-tag">強迫症</span>
+
+<span class="news-basis">對應：「強迫症」→ 預測適應症「強迫症 (obsessive-compulsive disorder)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNSDdxNGJOV3pYMlRQZUhiblI2cF9MOHhkQlVZaHA1UlVKVXhFekRKbEZBenJwd3V5dF91akgycDJOSVl0Uk5BQmZ0MHhySDhpbHZyUUp0cmF3a0U2RFZEcnBYQ3k1SWRsNThlQlcyUnhEdUNNb1NkSGlCRnlnQ1J1VzdJQWhxYW5NUVItdHJ3R09aQ1BVRGQtN2ZBU3hXQV90NENLZ2FsVzFPZnZvUzYzRTNjX3Z0V2xEWU9vcnRQOHpETmpxQlRpOFVpeGZTNFdqNDc0b1gtWkNTRmVuQmNpdlJlZGdRQkNNZW01OXBNYzRBUE1qelN3cC03WF9xMVdnS2FhdHF5LWlHM1NCVG0wckFPR1UycFFCWmYxSEdteUs4aW1PTE12NG1IYXQzWXU2Y3l4MVZGLUZVWG5rMFRZNUxrSHQ4b08zZC11TElqazdzVUZUWUVYOUJkaE5jZ0FFTVFv?oc=5)
+
+---
+
+### [你也有「晚睡強迫症」嗎？小心膽氣透支](https://news.google.com/rss/articles/CBMiigJBVV95cUxOSG9admtkanpSZ0NORjhlRzJQMG9CQWRwRGRzR3czVEhocnoxLUhSVlQ5QWFsbzdVSHJWVHktYWRlZW1zM1hGQkduZk5uUmFvanByZ0VncXdwZk9NVVY4MUlOSnpwSy1ndGd4Tnh4OF9uek5JMmsxVHZaSkVJcVR1c3Jra295SHhHY0JCUVYwa2ZFTEhZRk9wcU5CbnNFVXdqRGthVW12bG1aYkN4QXR2a0ZLX2JVallneC1zLVhHTm9EZGkzV1BKdzhNUU44cGZpeVRUaVRYUTFhN01mbjQyMkpON2txUWg1WjQ5MzhzUm40NncxbUJ2R0JfT09VNkxINUhzbU10bEpIdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">強迫症</span>
+
+<span class="news-basis">對應：「強迫症」→ 預測適應症「強迫症 (obsessive-compulsive disorder)」（L5）</span>
+
+來源: [台灣大紀元](https://news.google.com/rss/articles/CBMiigJBVV95cUxOSG9admtkanpSZ0NORjhlRzJQMG9CQWRwRGRzR3czVEhocnoxLUhSVlQ5QWFsbzdVSHJWVHktYWRlZW1zM1hGQkduZk5uUmFvanByZ0VncXdwZk9NVVY4MUlOSnpwSy1ndGd4Tnh4OF9uek5JMmsxVHZaSkVJcVR1c3Jra295SHhHY0JCUVYwa2ZFTEhZRk9wcU5CbnNFVXdqRGthVW12bG1aYkN4QXR2a0ZLX2JVallneC1zLVhHTm9EZGkzV1BKdzhNUU44cGZpeVRUaVRYUTFhN01mbjQyMkpON2txUWg1WjQ5MzhzUm40NncxbUJ2R0JfT09VNkxINUhzbU10bEpIdw?oc=5)
+
+---
 
 ### [小水滴還在崩潰！選後失眠怒喊「絕交」 醫師一句話暖救援 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoRXVJenkzQXRsYjhoU0F5bjlwTmRlNlhLZGMybGt1RVFzQ0VKSmNIWnpMblVBZU03UHdCMDR2NW8ybmgxX2J4bjRhYWt2TEtoS3hwaXRHSmVpdkZua3lWTFNqNXc?oc=5)
 

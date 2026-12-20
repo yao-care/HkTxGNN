@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Dorzolamide 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Dorzolamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Dorzolamide 有什麼相關新聞？">
-<strong>Dorzolamide</strong> 目前有 <strong>31 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Dorzolamide</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（31 則）
+## 相關新聞（33 則）
+
+### [流感疫情緩降仍增16死…40多歲男肺炎住院 敗血性休克、呼吸衰竭亡](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTWFXOWYyc1d1NjRwNVo1RkRqamhVenpCNHJDdndjbkVWWmFrMG1MNXZOX3BISVVpUVcyaTFSWjkxYUREcWtLTndDM2ttZXdZ0gFWQVVfeXFMUHBZZFRqbXFoeEJxcS1BTWs1aEM0VDhPYWF6LUhjckt2Qkd0Ni1Rb2Vna3FBeXZQdFQzOWZBUlYyWXJZTEJod2tFaFJMaHowVnVvaE9XX2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">流感</span> <span class="news-indication-tag">呼吸衰竭</span>
+
+<span class="news-basis">對應：「呼吸衰竭」→ 預測適應症「respiratory failure」（L5）</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTWFXOWYyc1d1NjRwNVo1RkRqamhVenpCNHJDdndjbkVWWmFrMG1MNXZOX3BISVVpUVcyaTFSWjkxYUREcWtLTndDM2ttZXdZ0gFWQVVfeXFMUHBZZFRqbXFoeEJxcS1BTWs1aEM0VDhPYWF6LUhjckt2Qkd0Ni1Rb2Vna3FBeXZQdFQzOWZBUlYyWXJZTEJod2tFaFJMaHowVnVvaE9XX2c?oc=5) · [udn](https://news.google.com/rss/articles/CBMickFVX3lxTE1GRnc4cXFHN05DVTBqaENuWEpmazB2VHVydF9GUFZUNHJXb2xkMmVlclRPbS0yNEJHdF8xY29VbHVvcFZSYVRsa1p5M0JMY2hhWWtvaEgzNWIxUXFoTWlkQzYyWjdNUXpQX1FXcGFLWmNudw?oc=5)
+
+---
+
+### [榴槤禁忌｜女子食榴槤配白酒致呼吸衰竭險死 醫生拆解致命原因+5大不宜同吃食物 - U Food](https://news.google.com/rss/articles/CBMi_wNBVV95cUxNWEp2RndPY05TcFFXTm03SmNYQVBNQlM5UDJOdzh1ek5vTGVTWXJKSXZKVGlLdTVHSURBRzV5QWNBdGNOQ2pNT3E1V2Npa2MzMmtnenFIYzZIaXFZOVdMQThZR2w0NVlVRXl1emJoUlgwb2ZPSlluWHhsaE50RHVnT3c1UkVEM296UWRFT1BKVGlsaGxuRkZyd1RKaVliRGgtcVVZT0lDaFotUVBsczd5OWc2M2pfNUlJV0V3M1k3bnRmcVJYTXBpSnI1RTBOMzVEa0ZEX0FRM2lUMTVmSkhfRlpPX1BvSWtnQzQ2VV83b2FabFUyS0FQb3NFOWIwR0NuN2MyaE90azdxWHBraW5iR0xqajVseldXd01WNGVGYXRHUi1hNEFzQlJZMGRWSGNCaVJCcjJNQmxaQ1RBUTlubVVpZkk2TXJDR2xraGc1WTlQcWxtN0tqc2x3NFR0SHQyU0p4QUYtVkxlNlQ4ajZGRmpkY1BHUkVZOUdhUndieDlBMWpRZ3dRZ3pOYVcweEhlOW1KX05iVWxETFh3SDgtRVlzN0dYRDgyT3Q3bHVjNXZ2RTZBcE83alBOTnd1ZXJQNXZsc0x0NE8yTnhXRWpVM3dzRkZ1b2tpaG9ucl9SNlNaUHhsSUxrdGtvb3d3bVFxZ2VvU3pVVlhnMXpPX3lJ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">呼吸衰竭</span>
+
+<span class="news-basis">對應：「呼吸衰竭」→ 預測適應症「respiratory failure」（L5）</span>
+
+來源: [U Food](https://news.google.com/rss/articles/CBMi_wNBVV95cUxNWEp2RndPY05TcFFXTm03SmNYQVBNQlM5UDJOdzh1ek5vTGVTWXJKSXZKVGlLdTVHSURBRzV5QWNBdGNOQ2pNT3E1V2Npa2MzMmtnenFIYzZIaXFZOVdMQThZR2w0NVlVRXl1emJoUlgwb2ZPSlluWHhsaE50RHVnT3c1UkVEM296UWRFT1BKVGlsaGxuRkZyd1RKaVliRGgtcVVZT0lDaFotUVBsczd5OWc2M2pfNUlJV0V3M1k3bnRmcVJYTXBpSnI1RTBOMzVEa0ZEX0FRM2lUMTVmSkhfRlpPX1BvSWtnQzQ2VV83b2FabFUyS0FQb3NFOWIwR0NuN2MyaE90azdxWHBraW5iR0xqajVseldXd01WNGVGYXRHUi1hNEFzQlJZMGRWSGNCaVJCcjJNQmxaQ1RBUTlubVVpZkk2TXJDR2xraGc1WTlQcWxtN0tqc2x3NFR0SHQyU0p4QUYtVkxlNlQ4ajZGRmpkY1BHUkVZOUdhUndieDlBMWpRZ3dRZ3pOYVcweEhlOW1KX05iVWxETFh3SDgtRVlzN0dYRDgyT3Q3bHVjNXZ2RTZBcE83alBOTnd1ZXJQNXZsc0x0NE8yTnhXRWpVM3dzRkZ1b2tpaG9ucl9SNlNaUHhsSUxrdGtvb3d3bVFxZ2VvU3pVVlhnMXpPX3lJ?oc=5)
+
+---
 
 ### [影音／紐約女童罹患脫髮症 巧遇同病舞者「摘帽相認」 共舞影片按讚破千萬](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HbHNNMDVNcjh5aWUySE9jdENyOEptZF96Y3JMV0t5ZmhnYmFkRXU2TkIzRElUY3lDYVNxU2c4a0k3OE9mcENBc1VYNnM2Qnc?oc=5)
 

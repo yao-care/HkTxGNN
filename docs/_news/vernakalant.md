@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Vernakalant 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/vernakalant/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # Vernakalant 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vernakalant 有什麼相關新聞？">
-<strong>Vernakalant</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Vernakalant</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,47 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/vernakalant/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（10 則）
+
+### [冰咖啡狂灌恐心房顫動 醫揭最佳飲用溫度](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96YkFGYlA1c2N0VHRNbDJDR1l1TU5YR1I3MU1odG1uclJwSEpaeDhKaU1vRjk4cV8xRzBoaXBKTjJGVTBJdlRCS2F6U0xxc3IyckZZ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心房顫動</span>
+
+<span class="news-basis">對應：「心房顫動」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE96YkFGYlA1c2N0VHRNbDJDR1l1TU5YR1I3MU1odG1uclJwSEpaeDhKaU1vRjk4cV8xRzBoaXBKTjJGVTBJdlRCS2F6U0xxc3IyckZZ?oc=5)
+
+---
+
+### [運動完別急灌冰茶！醫揭「背後真相」 大口猛喝恐引心律不整](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pbDN4aEdEY0diZ3hKZlBsTEctZ194OTdYMGdXQnZXS2FMRFBaOG10SGtNczFSQnZVLTc4LXBUeVpFcHNXTXd1U2lDdDBFX2lx?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心律不整</span>
+
+<span class="news-basis">對應：「心律不整」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pbDN4aEdEY0diZ3hKZlBsTEctZ194OTdYMGdXQnZXS2FMRFBaOG10SGtNczFSQnZVLTc4LXBUeVpFcHNXTXd1U2lDdDBFX2lx?oc=5)
+
+---
+
+### [台日心律權威齊聚醫療科技展，八大創新解決方案重塑心房顫動照護鏈](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVndYY0tQdFcwYmRJRUZhQkdsNmVCajFKeFkxY1ZkbFFQSmIwSWt3QmtSM1VoNTN0Ykt2VWhSNkdZNXp5Z2szTVYtbTVrQUxtTjdpZ0pzRjE3MEVTVjZHRUlwcnRMX3hUMlQtakt1T0xEczJ4NkJHYnotTEhBRGo1QnVZMklndUIzelBF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心房顫動</span>
+
+<span class="news-basis">對應：「心房顫動」→ 原適應症</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVndYY0tQdFcwYmRJRUZhQkdsNmVCajFKeFkxY1ZkbFFQSmIwSWt3QmtSM1VoNTN0Ykt2VWhSNkdZNXp5Z2szTVYtbTVrQUxtTjdpZ0pzRjE3MEVTVjZHRUlwcnRMX3hUMlQtakt1T0xEczJ4NkJHYnotTEhBRGo1QnVZMklndUIzelBF?oc=5)
+
+---
+
+### [名醫簡邦平首創「GG長度公式」 68歲驟逝疑心律不整](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xWV9OVTUyVU1fX2Ryc3ZBVzk2TTZJSF9EaTJJcDYwTzROdHlfTjh2dU1SRUttcXhIZG9fSGw5Y0c2ZEd6dzdjUHh1NXVkM1JJV2tN?oc=5)
+
+2026-12-13 <span class="news-indication-tag">心律不整</span>
+
+<span class="news-basis">對應：「心律不整」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xWV9OVTUyVU1fX2Ryc3ZBVzk2TTZJSF9EaTJJcDYwTzROdHlfTjh2dU1SRUttcXhIZG9fSGw5Y0c2ZEd6dzdjUHh1NXVkM1JJV2tN?oc=5)
+
+---
 
 ### [亞東醫院引進雙能量消融技術心房顫動治療添新選擇結合脈衝場與射頻消融提升複雜心律不整治療彈性](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOYk1ZX214aE94anR0NjRXU1lOc3hLLUh4WElJNWhvaVJzcm16bE94Z2lheUdlLUhFblhfMjB5b1RkYzlkZ2dYYy1hYnJIQXRTNkE?oc=5)
 

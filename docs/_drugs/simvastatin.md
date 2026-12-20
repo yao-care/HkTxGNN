@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "SIMVASTATIN"
 predicted_indications: ["brain stem infarction", "cholesterol-ester transfer protein deficiency", "HIV infectious disease", "ABri amyloidosis", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
-description: "Simvastatin：預測新適應症為腦幹梗塞 (brain stem infarction)（證據等級 L5）。香港藥劑製品註冊：78 張（有效 72 張）"
+last_modified_at: 2026-12-15
+description: "Simvastatin：預測新適應症為腦幹梗塞 (brain stem infarction)（證據等級 L5）。香港藥劑製品註冊：78 張（有效 70 張）"
 ---
 
 # Simvastatin
@@ -49,8 +49,8 @@ TxGNN 模型預測它可能對**腦幹梗塞 (Brain Stem Infarction)** 有效，
 | 預測新適應症 | 腦幹梗塞 (brain stem infarction) |
 | TxGNN 預測分數 | 0.9941 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 72 張／共 78 張） |
-| 許可證數 | 78 張（有效 72 張） |
+| 香港上市 | 上市中（有效許可證 70 張／共 78 張） |
+| 許可證數 | 78 張（有效 70 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？

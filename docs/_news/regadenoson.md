@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Regadenoson 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/regadenoson/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Regadenoson 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Regadenoson 有什麼相關新聞？">
-<strong>Regadenoson</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Regadenoson</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/regadenoson/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [甩開偶包！baby大玩鬥雞眼　搞怪自拍照曝光](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JOHdnRzV1cjZpemlaYl9jUFFTREFkcHR1eE5KZFNyR3hhR19adVdIRFdYSzd6MVZrbmhUR2RMQ1BSSDRZOF9n0gFLQVVfeXFMUFJFQVMxdnBxb3VPdTY1ZVJTUHlLY3ZpcXE3ejg4S05KRjNsblYzMUhUMlpENW5KTTEyS3JmM2JUN2ZSLVppaHhBWjU0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">鬥雞眼</span>
+
+<span class="news-basis">對應：「鬥雞眼」→ 預測適應症「斜視 (esotropia)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JOHdnRzV1cjZpemlaYl9jUFFTREFkcHR1eE5KZFNyR3hhR19adVdIRFdYSzd6MVZrbmhUR2RMQ1BSSDRZOF9n0gFLQVVfeXFMUFJFQVMxdnBxb3VPdTY1ZVJTUHlLY3ZpcXE3ejg4S05KRjNsblYzMUhUMlpENW5KTTEyS3JmM2JUN2ZSLVppaHhBWjU0?oc=5)
+
+---
 
 ### [腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xcmlHN21uRlZRMDIybHMyQlZXdEliR3NCTHUxNGdXLV9tOFlaLU9pZU51WjM5TzlRR3dnVmNyMU5LX3lwLUROVzZ4RFJVQQ?oc=5)
 

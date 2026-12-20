@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Trazodone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/trazodone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # Trazodone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Trazodone 有什麼相關新聞？">
-<strong>Trazodone</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Trazodone</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（12 則）
+
+### [美國企業輕忽強迫症 醫療與隱形成本每年虛耗 510 億美元 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNSDdxNGJOV3pYMlRQZUhiblI2cF9MOHhkQlVZaHA1UlVKVXhFekRKbEZBenJwd3V5dF91akgycDJOSVl0Uk5BQmZ0MHhySDhpbHZyUUp0cmF3a0U2RFZEcnBYQ3k1SWRsNThlQlcyUnhEdUNNb1NkSGlCRnlnQ1J1VzdJQWhxYW5NUVItdHJ3R09aQ1BVRGQtN2ZBU3hXQV90NENLZ2FsVzFPZnZvUzYzRTNjX3Z0V2xEWU9vcnRQOHpETmpxQlRpOFVpeGZTNFdqNDc0b1gtWkNTRmVuQmNpdlJlZGdRQkNNZW01OXBNYzRBUE1qelN3cC03WF9xMVdnS2FhdHF5LWlHM1NCVG0wckFPR1UycFFCWmYxSEdteUs4aW1PTE12NG1IYXQzWXU2Y3l4MVZGLUZVWG5rMFRZNUxrSHQ4b08zZC11TElqazdzVUZUWUVYOUJkaE5jZ0FFTVFv?oc=5)
+
+2026-12-19 <span class="news-indication-tag">強迫症</span>
+
+<span class="news-basis">對應：「強迫症」→ 預測適應症「強迫症 (obsessive-compulsive disorder)」（L2）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNSDdxNGJOV3pYMlRQZUhiblI2cF9MOHhkQlVZaHA1UlVKVXhFekRKbEZBenJwd3V5dF91akgycDJOSVl0Uk5BQmZ0MHhySDhpbHZyUUp0cmF3a0U2RFZEcnBYQ3k1SWRsNThlQlcyUnhEdUNNb1NkSGlCRnlnQ1J1VzdJQWhxYW5NUVItdHJ3R09aQ1BVRGQtN2ZBU3hXQV90NENLZ2FsVzFPZnZvUzYzRTNjX3Z0V2xEWU9vcnRQOHpETmpxQlRpOFVpeGZTNFdqNDc0b1gtWkNTRmVuQmNpdlJlZGdRQkNNZW01OXBNYzRBUE1qelN3cC03WF9xMVdnS2FhdHF5LWlHM1NCVG0wckFPR1UycFFCWmYxSEdteUs4aW1PTE12NG1IYXQzWXU2Y3l4MVZGLUZVWG5rMFRZNUxrSHQ4b08zZC11TElqazdzVUZUWUVYOUJkaE5jZ0FFTVFv?oc=5)
+
+---
+
+### [你也有「晚睡強迫症」嗎？小心膽氣透支](https://news.google.com/rss/articles/CBMiigJBVV95cUxOSG9admtkanpSZ0NORjhlRzJQMG9CQWRwRGRzR3czVEhocnoxLUhSVlQ5QWFsbzdVSHJWVHktYWRlZW1zM1hGQkduZk5uUmFvanByZ0VncXdwZk9NVVY4MUlOSnpwSy1ndGd4Tnh4OF9uek5JMmsxVHZaSkVJcVR1c3Jra295SHhHY0JCUVYwa2ZFTEhZRk9wcU5CbnNFVXdqRGthVW12bG1aYkN4QXR2a0ZLX2JVallneC1zLVhHTm9EZGkzV1BKdzhNUU44cGZpeVRUaVRYUTFhN01mbjQyMkpON2txUWg1WjQ5MzhzUm40NncxbUJ2R0JfT09VNkxINUhzbU10bEpIdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">強迫症</span>
+
+<span class="news-basis">對應：「強迫症」→ 預測適應症「強迫症 (obsessive-compulsive disorder)」（L2）</span>
+
+來源: [台灣大紀元](https://news.google.com/rss/articles/CBMiigJBVV95cUxOSG9admtkanpSZ0NORjhlRzJQMG9CQWRwRGRzR3czVEhocnoxLUhSVlQ5QWFsbzdVSHJWVHktYWRlZW1zM1hGQkduZk5uUmFvanByZ0VncXdwZk9NVVY4MUlOSnpwSy1ndGd4Tnh4OF9uek5JMmsxVHZaSkVJcVR1c3Jra295SHhHY0JCUVYwa2ZFTEhZRk9wcU5CbnNFVXdqRGthVW12bG1aYkN4QXR2a0ZLX2JVallneC1zLVhHTm9EZGkzV1BKdzhNUU44cGZpeVRUaVRYUTFhN01mbjQyMkpON2txUWg1WjQ5MzhzUm40NncxbUJ2R0JfT09VNkxINUhzbU10bEpIdw?oc=5)
+
+---
 
 ### [聚餐被肉噎到險窒息！男大生罹罕見「吞嚥恐懼症」3月瘦5公斤](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iM2xkaGNwWXBLS3BMUTB3S1E5YUFmV2JpM0dmQWJBY21scHBrdW1adTRTa3JEZHEySm5PdE5uVU94LTFJUVozbkFEQ2FaVkx1RnNVTG5QcGdhLVNabnFaNDVhcXBJVWdkZ1o3bm13?oc=5)
 
