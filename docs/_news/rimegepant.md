@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Rimegepant 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/rimegepant/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Rimegepant 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Rimegepant 有什麼相關新聞？">
-<strong>Rimegepant</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Rimegepant</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/rimegepant/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
 
 ### [你也會「氣象性頭痛」嗎？5大高危族群注意，專家教3招拉耳舒緩不適](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NbHlMZ3ZYaEVrcGxiQVIwOXMtWUZ1bW9uaU9FYWlKWjVjVDZ5d1MwR2FrZjBEWjN3Q0Q4WUhxN2FCT2dRMnE2bjJvdGdoN1U?oc=5)
 
@@ -56,6 +56,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「頭痛」→ 原適應症</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DQkJUVVgtRUs1WGRfRy1BSUcwNlkwc0tuNDl1MW9PbTUwcW04WVR0MHNOQzl2aXpOTDFNNDdidzd2bVBtUGxuY0J4c1lkbkJFbjQ5aU5wTS1sd0RHVWpwQ1d4OA?oc=5)
+
+---
+
+### [男無症狀確診攝護腺癌4期　醫揭危機：骨頭痛已是晚期](https://news.google.com/rss/articles/CBMiUEFVX3lxTE85SUNpaDJWSHpuc3JJcnZrRHNYR2JPTExTaHBUM1NkSmFFTi1UcDNEZlJIa194ZUFLUWhsNnlNZm9Tam9JU1dFaC1tbjQxZ3Rl0gFPQVVfeXFMUDdHNVFXVDh2cXhya3VuMUotRjFNZVJhbTctTUZHYXdKQVZmbnhwQTMxV0xDWU56d0E5UFFYQkhhdzBoX1pybm01d09IM0RxNA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「頭痛」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE85SUNpaDJWSHpuc3JJcnZrRHNYR2JPTExTaHBUM1NkSmFFTi1UcDNEZlJIa194ZUFLUWhsNnlNZm9Tam9JU1dFaC1tbjQxZ3Rl0gFPQVVfeXFMUDdHNVFXVDh2cXhya3VuMUotRjFNZVJhbTctTUZHYXdKQVZmbnhwQTMxV0xDWU56d0E5UFFYQkhhdzBoX1pybm01d09IM0RxNA?oc=5)
 
 ---
 

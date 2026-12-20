@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Maraviroc 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Maraviroc 相關新聞
@@ -43,6 +43,106 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [柔佛醫藥保健首座癌症卓越中心落腳新山 力拚2030年全馬設15處樞紐](https://news.google.com/rss/articles/CBMidkFVX3lxTE4zVTU3bUcwS1c1d08zUFpKT3BGaHlWRWp1bDVPSjduNUlwYjBQNmlpNFJOWVpyYVFxeTgtcmZKcGVqN0ZncnNSRUp6dE1welNTT19XYWR0TWcxbGZXR3NOVVY1OG5sOHRzeHcyUDFjZWlVODNOZWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE4zVTU3bUcwS1c1d08zUFpKT3BGaHlWRWp1bDVPSjduNUlwYjBQNmlpNFJOWVpyYVFxeTgtcmZKcGVqN0ZncnNSRUp6dE1welNTT19XYWR0TWcxbGZXR3NOVVY1OG5sOHRzeHcyUDFjZWlVODNOZWc?oc=5)
+
+---
+
+### [三期癌症](https://news.google.com/rss/articles/CBMicEFVX3lxTE52Q0Q3TEZ6N3ZhUXRLX0tHTFFQNzVHTjAwYUNZd05RS1l3UTlGLV9oX19vNzlhMUEtLVlCQ0FKUDdMWmVMdUFlcHZpQ3NOVjBuZVE4Rkp0VU9mbkx4R0s3cWh4cElDU1ZKZE56cDhaRnA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [GOtrip.hk](https://news.google.com/rss/articles/CBMicEFVX3lxTE52Q0Q3TEZ6N3ZhUXRLX0tHTFFQNzVHTjAwYUNZd05RS1l3UTlGLV9oX19vNzlhMUEtLVlCQ0FKUDdMWmVMdUFlcHZpQ3NOVjBuZVE4Rkp0VU9mbkx4R0s3cWh4cElDU1ZKZE56cDhaRnA?oc=5)
+
+---
+
+### [華人飲食文化 癌症研究和治療中心希望之城鑽研重點](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mdkNETTVPY2pLMWZ3VGZpdS1DRHhtcjdkcDBGNzJ6Y0J3MThiNm1lVFNhX3RhbEt4M3dIRDFCODZCRmFnZ0VlOU8wNG5qeTFZMkRFQWZfS2tlSHJZdTNESDhB0gFnQVVfeXFMUHRWZmRNVEJNb2RBNk5hTTByd1U4cmR5MENoY1I1Mnk1cE8wd1VQNE9wZW1IRmp5aUV5TEpRNW83ZzFvV2Y0TjY2d19QNkpZSHFXdl9mSTE2d21ubVJncW9yTXVGMjdTSQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mdkNETTVPY2pLMWZ3VGZpdS1DRHhtcjdkcDBGNzJ6Y0J3MThiNm1lVFNhX3RhbEt4M3dIRDFCODZCRmFnZ0VlOU8wNG5qeTFZMkRFQWZfS2tlSHJZdTNESDhB0gFnQVVfeXFMUHRWZmRNVEJNb2RBNk5hTTByd1U4cmR5MENoY1I1Mnk1cE8wd1VQNE9wZW1IRmp5aUV5TEpRNW83ZzFvV2Y0TjY2d19QNkpZSHFXdl9mSTE2d21ubVJncW9yTXVGMjdTSQ?oc=5)
+
+---
+
+### [東基舉辦聖誕義賣 支持台東癌症篩檢聯盟](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCSnc3MGtXbFVwRnlBVm5CZ3Z5MGZJMllMWkFucGJLTE45N09lcUNXMmZSSnZpYjhwbzdYc2l3ZFF1WnYydmRQcmhSOA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [台灣教會公報新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCSnc3MGtXbFVwRnlBVm5CZ3Z5MGZJMllMWkFucGJLTE45N09lcUNXMmZSSnZpYjhwbzdYc2l3ZFF1WnYydmRQcmhSOA?oc=5)
+
+---
+
+### [《大嘻哈時代 3》睽違三年開播！Canfree 癌症復發仍堅持登台，熊仔感動喊「他是我看過最有勇氣的人」 - COOL-STYLE 潮流生活網](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeHptdWlISVdfcDlLemxDVTZaNU9fRGYya3lTREFjZ1pQMmY1b3hwUk9Oemx2Q2l2WWdNZV9jSWozS0ZVZFpocU1WWERkRWZ4QWQwbnVSeEEwc1VJNFF0bmJIZ2ZiMF9FaGtKZE5zRzNfZmM3Rm5FQ1Roc0N3WmJvZzg3d1MycmVCc2d3enl3WWstQ0VnRDRQclNoazFGbGkwMEZqM1hWTzNXLTlBS1QtbFA3dFRackNxRk0zeHIxc1NOUEgtZ0pNSmdCSzJUQXoxYmxsbkNJOE1kQnNIMThVdFZGeVlxNG9RS0MyTGZxQUw1VTNYNlJldC1wWE91QjRONzM0dUlObGdVM0NmWEY5V0RUY09tTkc4blh6ODVpWjlfbEwza1pHY0NVUnRIc3RhbXVfWTNVQThhd1FQVGdweHNIaTBCdUJRMzZTVWk2dUlYcTc5UkYwVmY1SGdpQVBGMDlqWjBSZmQyQdIB7wJBVV95cUxONEIxTEFubzFWRVVod3BwTlZ2TVFvVnZxank5czAya0hQcHNJNmI0WFV2WHlrT3RsWXk4ZDJMWG9kN2FLWEIyYklIRHBVVFV4M296NGdEeGQxOTBOcWxtTXRmUmdDQ1FudEdOZHVfQUZ2N3pPQmhEYzlJQjRJLXplYTNVeUt0SURoeEJUcy10N3c2UkY0YkJsMDZpRzUzZ3lyN2NXSXRKMERvaWwtNU9lemMxWURLRXZBb3hxNmFmeGxtaU93QVI5dDZ1V0JvbUljaVY5MUJVQUtsVTJKUmxKakFNNjl6Z0hQQTVCNjdEZklaN1V5OUJJaGpjMEVxaGFfSFZ6RkFRNGlpVEN1VFoxVzBmY0N3RTRKUFRXay1zZ2NLZ1g2YUllcl9OeklzYi1nNlBMSDZ2THUxdFhLcnh2Z3JUaDBRR0k3SElZbkkzLW5IdG5KdmRaRHZvWUpZNzIySmotZGc2M1pJWGJfZU84?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [COOL-STYLE 潮流生活網](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeHptdWlISVdfcDlLemxDVTZaNU9fRGYya3lTREFjZ1pQMmY1b3hwUk9Oemx2Q2l2WWdNZV9jSWozS0ZVZFpocU1WWERkRWZ4QWQwbnVSeEEwc1VJNFF0bmJIZ2ZiMF9FaGtKZE5zRzNfZmM3Rm5FQ1Roc0N3WmJvZzg3d1MycmVCc2d3enl3WWstQ0VnRDRQclNoazFGbGkwMEZqM1hWTzNXLTlBS1QtbFA3dFRackNxRk0zeHIxc1NOUEgtZ0pNSmdCSzJUQXoxYmxsbkNJOE1kQnNIMThVdFZGeVlxNG9RS0MyTGZxQUw1VTNYNlJldC1wWE91QjRONzM0dUlObGdVM0NmWEY5V0RUY09tTkc4blh6ODVpWjlfbEwza1pHY0NVUnRIc3RhbXVfWTNVQThhd1FQVGdweHNIaTBCdUJRMzZTVWk2dUlYcTc5UkYwVmY1SGdpQVBGMDlqWjBSZmQyQdIB7wJBVV95cUxONEIxTEFubzFWRVVod3BwTlZ2TVFvVnZxank5czAya0hQcHNJNmI0WFV2WHlrT3RsWXk4ZDJMWG9kN2FLWEIyYklIRHBVVFV4M296NGdEeGQxOTBOcWxtTXRmUmdDQ1FudEdOZHVfQUZ2N3pPQmhEYzlJQjRJLXplYTNVeUt0SURoeEJUcy10N3c2UkY0YkJsMDZpRzUzZ3lyN2NXSXRKMERvaWwtNU9lemMxWURLRXZBb3hxNmFmeGxtaU93QVI5dDZ1V0JvbUljaVY5MUJVQUtsVTJKUmxKakFNNjl6Z0hQQTVCNjdEZklaN1V5OUJJaGpjMEVxaGFfSFZ6RkFRNGlpVEN1VFoxVzBmY0N3RTRKUFRXay1zZ2NLZ1g2YUllcl9OeklzYi1nNlBMSDZ2THUxdFhLcnh2Z3JUaDBRR0k3SElZbkkzLW5IdG5KdmRaRHZvWUpZNzIySmotZGc2M1pJWGJfZU84?oc=5)
+
+---
+
+### [討論牆 | 選手癌症復發！熊仔親揭抗癌故事 《大嘻哈時代3》暖心安排曝光 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fbERyeXo2LVozczhQdE1aM2xJVXRKWGJxZFREYnVvWGVsZ3hCRHJGNTBzOF9mem90VHNMcURvd3plcGl4SFhOeVBVUlExa2F3S2VyemYtMHVTZWp1ZHZKbzRzZWE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fbERyeXo2LVozczhQdE1aM2xJVXRKWGJxZFREYnVvWGVsZ3hCRHJGNTBzOF9mem90VHNMcURvd3plcGl4SFhOeVBVUlExa2F3S2VyemYtMHVTZWp1ZHZKbzRzZWE?oc=5)
+
+---
+
+### [討論牆 | 國人女性癌症發生率第一！掌握3大利器，早期揪出乳房癌細胞 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳房癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
+
+---
+
+### [選手癌症復發！熊仔親揭抗癌故事 《大嘻哈時代3》暖心安排曝光](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qb3JSa1N3YWt1WnJWLVlNT3ZIUXFrcmFKQ004Z09XTjg4a1NkanFZb1JiVi0yaFNhZFlhenU3dkNXZXd5SUtwYk5ySGU2S1hYc1NV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qb3JSa1N3YWt1WnJWLVlNT3ZIUXFrcmFKQ004Z09XTjg4a1NkanFZb1JiVi0yaFNhZFlhenU3dkNXZXd5SUtwYk5ySGU2S1hYc1NV?oc=5)
+
+---
+
+### [Alumier Labs痤瘡潔膚凝膠更新產品資訊與臨床使用指南](https://news.google.com/rss/articles/CBMisgJBVV95cUxQeTgza1VNbmlJUTRQZmRFM0prMHhUUVpEWVNIdFZCOFFBNnJPQXAxS0JhbFNwb09KT2VBQ2J5NWZ0ZlBKRW1iUDdSXzdsMHBONVNqZTdoVFJsOUVpS0R3dmFBS3IxZlp2S3VhdGhEcVR1czl6QUJyNmF2MjZGQ3dCeG5Gb3VDeUhkem1MSU4wZEQtbE01X185NHBSM1NRMC1VcUlid3BvV3FHQWF4RUhLODNuRF9SRUg5c0k1SUlZSEsxbG1ZZlJIYjNwN2xjY3FNZlR5MzZkQjJBWXhZaGtDbi1SRnNWck1qOU9lZ1ZOWEdmMDlkeElvQzN2b01XSldzRDAtWGFfNDVjbldoT3g2dl8zeTl0dmpJLVhMYXBILTJOMnNHZUIyeFNpcW9PcXVOcnc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">痤瘡</span>
+
+<span class="news-basis">對應：「痤瘡」→ 預測適應症「痤瘡 (acne (disease))」（L5）</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMisgJBVV95cUxQeTgza1VNbmlJUTRQZmRFM0prMHhUUVpEWVNIdFZCOFFBNnJPQXAxS0JhbFNwb09KT2VBQ2J5NWZ0ZlBKRW1iUDdSXzdsMHBONVNqZTdoVFJsOUVpS0R3dmFBS3IxZlp2S3VhdGhEcVR1czl6QUJyNmF2MjZGQ3dCeG5Gb3VDeUhkem1MSU4wZEQtbE01X185NHBSM1NRMC1VcUlid3BvV3FHQWF4RUhLODNuRF9SRUg5c0k1SUlZSEsxbG1ZZlJIYjNwN2xjY3FNZlR5MzZkQjJBWXhZaGtDbi1SRnNWck1qOU9lZ1ZOWEdmMDlkeElvQzN2b01XSldzRDAtWGFfNDVjbldoT3g2dl8zeTl0dmpJLVhMYXBILTJOMnNHZUIyeFNpcW9PcXVOcnc?oc=5)
+
+---
+
+### [名醫看診室》癌症第4期不等於絕症！謝佩穎：仍有治癒個案](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IaEhaMWtDQl9oYWRzZ1FqRU9nNTlGbXhUdG4zdzF1Ty1FSlF1Wm5raVVQSTI1d0pYMmRRS2RiWFhwQjhkb1N0S2ZxRzFUYktuUlZjeTRaMXVVeml0elptUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IaEhaMWtDQl9oYWRzZ1FqRU9nNTlGbXhUdG4zdzF1Ty1FSlF1Wm5raVVQSTI1d0pYMmRRS2RiWFhwQjhkb1N0S2ZxRzFUYktuUlZjeTRaMXVVeml0elptUQ?oc=5)
+
+---
 
 ### [🎧｜B肝病毒測不到仍會得肝癌？高階主管2年半沒追蹤　竟長出5公分腫瘤](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zczBDbGxEclJXbVJMSWVjNlZvNGlCSUVwY3UyZHBIUFFTaVVKTzF5VE44THA0R0RJNllLdXE2SlhvcHBEY2k0NHA3Y1RvYlZFeHpPT0VjNW9YOElKVWhRUndERE7SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
 
@@ -141,6 +241,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPWjN4QzRtdEx6ZUpUTXlHOWRJbjN0Q2laQVp5ZndsdGgwc0o3RlpFT0tWV0czVEJTcVFLMWluNWJfVUViNl83V1FmVDdsNS1QdldfT1pXMEFZTmR0dlBoQzZNYzR3Rm91TnN0NXE1ZXo1WlRLUk1TQ3YzVV9vam9WcENkME1odEU2R244c09vUk1VOEFERW5iamtKSlJKNVlTc1VraUdKN1FUOGh1NE9HcVVKOTBQT0FmWXVCT1NIaS1NdnhjM2NhcjdhX0N3SE9rcmY4QnRVN0YzR1dwLVNELWl1aGZaUjRXY2p4UjNoNlF1ellRRVVjN0RiUGtET1c3U3pqb1Q5VnZ0ZmthMEFhREtDVVh5bkw5bk9QXzg0aGRMNVN6ZWZOMGloa2pYcXNweG5EUHRPR3N0cHJaa3ZVLVBOUUFJM0Q5dUpXdEtTQlBidTIySVlhZGthVE5ST0hFU2RINjFDaUlIMWFmbHVzek5Za0NPSVB0c19NQ1lwcDFkOEw2V2hNRE9KN181aWJxbGZyeG0xMlRFQjhXQTFKUjNxUGU?oc=5)
+
+---
+
+### [大腸直腸癌一線標靶新試驗 11名患者腫瘤全縮小 - LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">直腸癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
 
 ---
 
@@ -251,6 +361,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FS1czdzZMQVBtM0RfTzZDRWpNVVR5RnpFbWZDOXZ1YzdneGpxNlo2SHhUeXBFeXlyNGlKY1Fhb1dheXpDY3pSMFJJSlE?oc=5)
+
+---
+
+### [抗癌新發現！「偉哥」成分干擾膽固醇攝取 研究： 有助阻斷腫瘤轉移](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNQWVqXy1hV3d3TVlzOUQzZE45OXUyVVhxeDN0SDUxV1g4dE1FaXVRakJNcXg4Q3Q2VXptWjdfMGZmVTJKU0lXbXphdUs4bUN2d2pGME9OWE8yNmdzdTM3Y1ExaHFNbEVZLXlYY3ZpV1VlbzBXOFhUcVFUWGFuVFM0N0ZVSm5fSUhocUZsX25hU0NlOHJQNGtNaVl0RlNGM0hfbWlFT3o1WXNqbEkxRUxxcE1NR3d3bjZtMmRiZldWMWdaUTNLbVM4UDU5TFIyczAtN3kzbkI3dk1qeURXMnRyWHg2bm45SEZuY0FTeUdrV1N4VWNzZG04VGQ1amRnVXowQ1NGUGZ0MVNIa2c0bTQyakJHcnJONzREa0RyMWs5aHEtU2NuelEtcmR2cFg1TVFLcWRpdlFKZ3dnUEFrNHFQaVZRY0thTjJuaXlhalE2TXBTbkRJVExxMURUQmxCZjFTNDlxeEcxTEJxWEJEU1c0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNQWVqXy1hV3d3TVlzOUQzZE45OXUyVVhxeDN0SDUxV1g4dE1FaXVRakJNcXg4Q3Q2VXptWjdfMGZmVTJKU0lXbXphdUs4bUN2d2pGME9OWE8yNmdzdTM3Y1ExaHFNbEVZLXlYY3ZpV1VlbzBXOFhUcVFUWGFuVFM0N0ZVSm5fSUhocUZsX25hU0NlOHJQNGtNaVl0RlNGM0hfbWlFT3o1WXNqbEkxRUxxcE1NR3d3bjZtMmRiZldWMWdaUTNLbVM4UDU5TFIyczAtN3kzbkI3dk1qeURXMnRyWHg2bm45SEZuY0FTeUdrV1N4VWNzZG04VGQ1amRnVXowQ1NGUGZ0MVNIa2c0bTQyakJHcnJONzREa0RyMWs5aHEtU2NuelEtcmR2cFg1TVFLcWRpdlFKZ3dnUEFrNHFQaVZRY0thTjJuaXlhalE2TXBTbkRJVExxMURUQmxCZjFTNDlxeEcxTEJxWEJEU1c0?oc=5)
 
 ---
 
@@ -421,126 +541,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxOYXdrYXVDOWdKRjdWUE1VdU1iUWl2bDBBeERla0pWa2Y2c1NmS2JmWHVwOUlVTzRhOWt5ZmpCVS1paXV0enRoc0wwTnBtLUI5d3d0LTcwenVZejV6NDF6M1BlNWRJMUVYVERHdUJhdE9UdjNqaUxZeEo4T1ltMDZUUmQtX3NOSk1NSkcwdFVScGl3T2t5SmFvUUZESmRZaUttcVZxUWE5TDZtbDI1LU8wUl8xX3JiUUZ2NmM5RndWeldZdll3X2N5VU5wWDJpeVZIN1I2QU5yb2NURDNHbFFfdjRiMmdZZ1dZVTRnNGpUaDlhUXd4MWxqMVJrQ0lBTUxJSXRMY2NFTE9penBGOW5oUDB0SHV0R1RCSjV1cEFQUkFfTEVhUjhVcnJtYnZ2c3ctcUhrd3p2X2dTRDdzZ0F2NTVybjkzQ2FZb1h1RE41aGV5V0gydDJWdld2ZUxtN3huQ0tzd3dkbWY5MlpTcnJOY010S0dhWkp5dmxpOEZxTVB2Rm1oTkJ6dzNYMG1IU0MwbEYtNE8xSzI0cVZiSzRESlNQbVBCUkVZLXdITjlPcw?oc=5)
-
----
-
-### [腹瀉一周揭晚期大腸癌 40歲女直腸現8厘米腫瘤 醫揭5大早期症狀](https://news.google.com/rss/articles/CBMiowNBVV95cUxQd1J1ejVfbDZ1OTE1OE1JdFc4TVRxbzhiRzA0bmRRMWFYNWVSODdxZHdBTUlhRUoyeERhR0JwNGVjRy1yQnZvamp5VENjQ3lhNEhjaHNrQjhuWGl5SXZ4ZlZKdWZkLTREN0Z1MzN5b0RCN2N3QmdtVHp0RHVYZGZmVGx6S0dEMkZDTWhVNlJCWXRXeURjbnpkVmdpRHdSMTUzV0Z6VVVFNFZLVW9uTDU1c1Jna3RwU3dJMHRIc0xqaHZXbkVtZ044TncxemJETzBZcmtFcEljSGlKUEtSaWdEbks0SUVpc0pBVmJ4bzktRkt6ektpWV9PazF0SVJIUzJEenNCcDFQeWtlMlRST29yYldfQXhMUl9OQzR4clBZXzFDMDZBRTJpS3dKa09JX1d2eUd4VjlHcWpJSEJQckhTV2ZpMG5WcGw4MGV5UHNyVlMtU0xRNERyYm1vQlNtaWpISjlhTkJMRHNVa2I0cEJ1a1BENTBISkRjSXBRMzY2TDdjT21qajBqV01XVXVxTFV3Y2pQWWFST0NXZGNIWmY4Um5LSQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiowNBVV95cUxQd1J1ejVfbDZ1OTE1OE1JdFc4TVRxbzhiRzA0bmRRMWFYNWVSODdxZHdBTUlhRUoyeERhR0JwNGVjRy1yQnZvamp5VENjQ3lhNEhjaHNrQjhuWGl5SXZ4ZlZKdWZkLTREN0Z1MzN5b0RCN2N3QmdtVHp0RHVYZGZmVGx6S0dEMkZDTWhVNlJCWXRXeURjbnpkVmdpRHdSMTUzV0Z6VVVFNFZLVW9uTDU1c1Jna3RwU3dJMHRIc0xqaHZXbkVtZ044TncxemJETzBZcmtFcEljSGlKUEtSaWdEbks0SUVpc0pBVmJ4bzktRkt6ektpWV9PazF0SVJIUzJEenNCcDFQeWtlMlRST29yYldfQXhMUl9OQzR4clBZXzFDMDZBRTJpS3dKa09JX1d2eUd4VjlHcWpJSEJQckhTV2ZpMG5WcGw4MGV5UHNyVlMtU0xRNERyYm1vQlNtaWpISjlhTkJMRHNVa2I0cEJ1a1BENTBISkRjSXBRMzY2TDdjT21qajBqV01XVXVxTFV3Y2pQWWFST0NXZGNIWmY4Um5LSQ?oc=5)
-
----
-
-### [HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
-
----
-
-### [美癌症五年存活率達七成創新高 標靶與疫苗迎醫療轉折點 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQVk9TOFFZNVlYYmhxcDRPY0ZoUzVUYUE4Wm5qUFlrcXhybGVVNFBZY3Z1VXhKajBCMktMSW12amxxZ2NVd1BNSU9rWkV3alRGNzEtcV83bGEzT2Q3clk2R2NOUWVCd3MtYlRsZ1E4YjBHNDJ2dUVDYndpU291V2ktVzFQSklBNERNYndhUU10TDlFSDNUTC1yOHVqS2xRU0RYQThxMTlEN3NhV3UwNzhUdzkzenRZY2NSd1pZOFd6a0JsTEp6TnF6YWt2aGVGR3RtX3VQZ3RCakRXMnZ3UzZ6bjA2OHVhR0FyeTZ6dWloSmNjMDRpSHdLN18wWnE5bEZSUFBlcVl2SlJTQWdaS3FYdVU3eTBBaTRyRlZJUGNKLVBSNG9uM1EzbzN2b0N1NUY3ZEZ5aU5XekI?oc=5)
-
-2026-12-10 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQVk9TOFFZNVlYYmhxcDRPY0ZoUzVUYUE4Wm5qUFlrcXhybGVVNFBZY3Z1VXhKajBCMktMSW12amxxZ2NVd1BNSU9rWkV3alRGNzEtcV83bGEzT2Q3clk2R2NOUWVCd3MtYlRsZ1E4YjBHNDJ2dUVDYndpU291V2ktVzFQSklBNERNYndhUU10TDlFSDNUTC1yOHVqS2xRU0RYQThxMTlEN3NhV3UwNzhUdzkzenRZY2NSd1pZOFd6a0JsTEp6TnF6YWt2aGVGR3RtX3VQZ3RCakRXMnZ3UzZ6bjA2OHVhR0FyeTZ6dWloSmNjMDRpSHdLN18wWnE5bEZSUFBlcVl2SlJTQWdaS3FYdVU3eTBBaTRyRlZJUGNKLVBSNG9uM1EzbzN2b0N1NUY3ZEZ5aU5XekI?oc=5)
-
----
-
-### [美癌症五年存活率達七成創新高 標靶與疫苗迎醫療轉折點 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPZDBJcUJZc2tid1BZdGJ6WGtSd1c1VVhJY1Y0UTRxc1QtclM3Tmh5cXpPOEQ3YllqbHhJMXJZZXRneXVFczZXYUpXTklydWZYTHpBRHg0aHlfdXJmdG1xSXVmZDVVZ29zcDI4cUFtUU9nVzFVNG1sdnRHRGgzZWRPdXpwZTlEaG5zay1kT251YkladmJ3MGhPMnY0QnJ6NzVfSFY4dWxEbTNwa001c3MzOVhveE5XSmZiN0s2RFNiRmcyQVIyVjhCdmZQa21DeG1WZUFYSTRGcmpIOWRMZGxMUDdURWNqVUJkbFRTUDY2bEpMZFpVQ3gxazdKaGE2U1FBRVdQYXpDV3JzTlNNZVJESTZNSWVGbTc0UVBzclFYZzQxX3FyQWdxN21ucEpqQmsxaW9ickFNckdKQktTYmpXdjU3ck8wWUNJdEQ0N294WnRWVXFOY2E1U25jbVNzYWFYRWtlajdacm9kUENYYUQ0TThpSUE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPZDBJcUJZc2tid1BZdGJ6WGtSd1c1VVhJY1Y0UTRxc1QtclM3Tmh5cXpPOEQ3YllqbHhJMXJZZXRneXVFczZXYUpXTklydWZYTHpBRHg0aHlfdXJmdG1xSXVmZDVVZ29zcDI4cUFtUU9nVzFVNG1sdnRHRGgzZWRPdXpwZTlEaG5zay1kT251YkladmJ3MGhPMnY0QnJ6NzVfSFY4dWxEbTNwa001c3MzOVhveE5XSmZiN0s2RFNiRmcyQVIyVjhCdmZQa21DeG1WZUFYSTRGcmpIOWRMZGxMUDdURWNqVUJkbFRTUDY2bEpMZFpVQ3gxazdKaGE2U1FBRVdQYXpDV3JzTlNNZVJESTZNSWVGbTc0UVBzclFYZzQxX3FyQWdxN21ucEpqQmsxaW9ickFNckdKQktTYmpXdjU3ck8wWUNJdEQ0N294WnRWVXFOY2E1U25jbVNzYWFYRWtlajdacm9kUENYYUQ0TThpSUE?oc=5)
-
----
-
-### [HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUVkwZm1MRV9GVm5kWXhhS2tSLV9tMTROOV85bjFFZGhxVHhXRy1XTEZHRm1tRmQ1bWpHeFlnOGxtbW1OWm9TS3dKU25faFp4dEE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUVkwZm1MRV9GVm5kWXhhS2tSLV9tMTROOV85bjFFZGhxVHhXRy1XTEZHRm1tRmQ1bWpHeFlnOGxtbW1OWm9TS3dKU25faFp4dEE?oc=5)
-
----
-
-### [癌症成因｜壓力大常發嬲會生癌？營養師拆解迷思 一文睇清8大癌症真正元兇 燒賣餃子是加工食品？ - myTV SUPER](https://news.google.com/rss/articles/CBMilgVBVV95cUxQa0l1WXl1VlJ4VUVGY2RnU3lSTl84a2hhSlhXd2tEY3psd2ZjRDdjNHFJaEFxWFlNNXRtb09IZmVRTE1YcWpHYjVEWlBOZ2dpa2FqOWRyNzBvbUNCVkJQOUZNUzA5ZDdVMmN3YktXWS1tZVI5NWhCUnZMWlNtV0pUYWFyNHItM1A0c0o4V2FjaWJiaEI1bXp6U0dNNktaRFJwNjdKNlYzMklMdGI0bXhNbUhkdmUyaEctTW9ScGJ4cUVYaFlZb1FHUGc5dmw2VVhJZ21sUXB4Zm04Tzg5MWZsOWxjTV9PU2p0Tzcwa242WVJHZm1DemJoN1B6Y2dCY2Q5dTcyb2VIXzFpbHl1VmVhOVBmRlBNNDl5WjVENDZWNEpYTUFKVHFNUFJJcnVZRWMwTktLcktaTWRWMG9odDFQeHc0MHpnU1lzSUYyLWp4T2QteGVqWGxOSVRBSF9KUFh3aVppNmY0ZV9aSlFiZGlkRVJRZkJmd19vbW5RMzhRYzZRQXZQRG9XSldRWEN5eGlfSmFiaXJxQ2xYbkhjTlJfa1FDMnJxQjV2NFd5cE9GT0FtTEIwU2VtSEdIREU0QkJtV3RWendNb213Z3JQcm82UzVGYkVuMjlfa1Flb1dQdV9nbjAxeE9rSWZfT0VMdlJWRk5PLVpZMG5PTG5NeGhFbmc1ZGZvbDRzRHhKZ3poOEdvaUlmU1VBWWtJOHN1U3pNTlFQNHcxczg2dkFUUTlRS2hzNTEzamstRGZ0SXJ5NWdoYTh4VFJ4dEVFSW9yNk5vSFBlYldtZVpoM1RmRHhVTWp3MkRYNEdMYkpxaXJ5Vm1xTkVCZmJLYVdVcm1xMXEtd2lwcWVCQkRDX1BRQUtSUGNVY0ZfQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [myTV SUPER](https://news.google.com/rss/articles/CBMilgVBVV95cUxQa0l1WXl1VlJ4VUVGY2RnU3lSTl84a2hhSlhXd2tEY3psd2ZjRDdjNHFJaEFxWFlNNXRtb09IZmVRTE1YcWpHYjVEWlBOZ2dpa2FqOWRyNzBvbUNCVkJQOUZNUzA5ZDdVMmN3YktXWS1tZVI5NWhCUnZMWlNtV0pUYWFyNHItM1A0c0o4V2FjaWJiaEI1bXp6U0dNNktaRFJwNjdKNlYzMklMdGI0bXhNbUhkdmUyaEctTW9ScGJ4cUVYaFlZb1FHUGc5dmw2VVhJZ21sUXB4Zm04Tzg5MWZsOWxjTV9PU2p0Tzcwa242WVJHZm1DemJoN1B6Y2dCY2Q5dTcyb2VIXzFpbHl1VmVhOVBmRlBNNDl5WjVENDZWNEpYTUFKVHFNUFJJcnVZRWMwTktLcktaTWRWMG9odDFQeHc0MHpnU1lzSUYyLWp4T2QteGVqWGxOSVRBSF9KUFh3aVppNmY0ZV9aSlFiZGlkRVJRZkJmd19vbW5RMzhRYzZRQXZQRG9XSldRWEN5eGlfSmFiaXJxQ2xYbkhjTlJfa1FDMnJxQjV2NFd5cE9GT0FtTEIwU2VtSEdIREU0QkJtV3RWendNb213Z3JQcm82UzVGYkVuMjlfa1Flb1dQdV9nbjAxeE9rSWZfT0VMdlJWRk5PLVpZMG5PTG5NeGhFbmc1ZGZvbDRzRHhKZ3poOEdvaUlmU1VBWWtJOHN1U3pNTlFQNHcxczg2dkFUUTlRS2hzNTEzamstRGZ0SXJ5NWdoYTh4VFJ4dEVFSW9yNk5vSFBlYldtZVpoM1RmRHhVTWp3MkRYNEdMYkpxaXJ5Vm1xTkVCZmJLYVdVcm1xMXEtd2lwcWVCQkRDX1BRQUtSUGNVY0ZfQQ?oc=5)
-
----
-
-### [乳癌術前使用 Enhertu 快速清除腫瘤 DNA 者預後更佳 - LIFE 生活網](https://news.google.com/rss/articles/CBMimgJBVV95cUxNU0kxQ1gxX1gwMXQwNzhudmM1QzVEa3BzWW1HbmFUaGlhU0J2bXRiaG1pemR2XzE5aEt0VnpVOFdTcjlJOHB1cW1kcHF4MVVsMHk4YUlscEFnbEM5dW5Jc0R5RjBGRjJ3SGstYzBkWkVhbWtOczhyTENMSzZyeXZBUTdtLWFLSTBiS2JsSE9GalJvVERfQk1PS2RWcXZzX0Q3Zncyc1RYelpwYVpTRERnaklEZENWSmlONmw3cEZTbDJCaVNrWmNpeDBaejB0MEpRMTM4SXEwTnVlSGhtWlNlNUZCYzFRUWlaZ21oSndNRHJhRE5USDh3ZmRPa1NoYUpvcVBTMmxWSXM1UnhORHNvNE54OUZudFR6dGc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgJBVV95cUxNU0kxQ1gxX1gwMXQwNzhudmM1QzVEa3BzWW1HbmFUaGlhU0J2bXRiaG1pemR2XzE5aEt0VnpVOFdTcjlJOHB1cW1kcHF4MVVsMHk4YUlscEFnbEM5dW5Jc0R5RjBGRjJ3SGstYzBkWkVhbWtOczhyTENMSzZyeXZBUTdtLWFLSTBiS2JsSE9GalJvVERfQk1PS2RWcXZzX0Q3Zncyc1RYelpwYVpTRERnaklEZENWSmlONmw3cEZTbDJCaVNrWmNpeDBaejB0MEpRMTM4SXEwTnVlSGhtWlNlNUZCYzFRUWlaZ21oSndNRHJhRE5USDh3ZmRPa1NoYUpvcVBTMmxWSXM1UnhORHNvNE54OUZudFR6dGc?oc=5)
-
----
-
-### [港大研發 | 通過工程化成纖維細胞囊泡，實現腫瘤多模態靶向](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
-
-2026-12-09 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
-
----
-
-### [HER2陽性乳癌術後殘存腫瘤 抗體藥物複合體成升級治療關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeGtLdEJ4WkVFbVJWU21wTDhmd21uclczX0FBUTlCWVktNVJSTWJTVGlIUGxvZXFicVdvaTBvcXhhUVRyX3pkUEJnbUFfbGdNVXB5aFlhRWhObTNDdTZJNzhnTnFOQWcyZG9ZdjBnaEN6bUJhVEtaN3VrNnFKd0xmX05Pc3pTd1ZnTHVmWS1KazlROHd2VHJfSW1NemU3aVgzZFQzczJlZGVMVlphc0Y3bm9jLVhHUmFLM1Z6WkdSYmFXN2dLMkM5dThTSTR2anpvRm91bzBxTTFaeUZnTEJCT1ZGMnE3OUpuZUxmYjV5RWdyZGx0QlM2dTViVkJCQUw1NlQ0QjVrZXp2aC1MT3RPWm9uNkNKUWszZXk3NVdxNkxjNzJnY1NOWG55ellKRmo4TmNNbU1SOWFUNlZhQnFrSFJ2dDZ2c2FnNWllOVZ3aC1rcVIwTVZqbVNQdFhtVFUtckZ0MERSRUo5R3NEZHc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">HER2陽性乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）；「HER2陽性乳癌」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeGtLdEJ4WkVFbVJWU21wTDhmd21uclczX0FBUTlCWVktNVJSTWJTVGlIUGxvZXFicVdvaTBvcXhhUVRyX3pkUEJnbUFfbGdNVXB5aFlhRWhObTNDdTZJNzhnTnFOQWcyZG9ZdjBnaEN6bUJhVEtaN3VrNnFKd0xmX05Pc3pTd1ZnTHVmWS1KazlROHd2VHJfSW1NemU3aVgzZFQzczJlZGVMVlphc0Y3bm9jLVhHUmFLM1Z6WkdSYmFXN2dLMkM5dThTSTR2anpvRm91bzBxTTFaeUZnTEJCT1ZGMnE3OUpuZUxmYjV5RWdyZGx0QlM2dTViVkJCQUw1NlQ0QjVrZXp2aC1MT3RPWm9uNkNKUWszZXk3NVdxNkxjNzJnY1NOWG55ellKRmo4TmNNbU1SOWFUNlZhQnFrSFJ2dDZ2c2FnNWllOVZ3aC1rcVIwTVZqbVNQdFhtVFUtckZ0MERSRUo5R3NEZHc?oc=5)
-
----
-
-### [張文宏：未來二十年，很多人不是死於腫瘤，而是死於這種疾病](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnJDN2pIdmVHdzJ1ZXRoVnBqX04tWnItUTZFbWdCd2EwTVFQMDJwcFY2VFBvSVFiUWZxaDNYcGpOS2FzaTJHaVpuTi1SN3p1OUl1bzFKTTNEQ2JpOXF6cnh4azA1UnU5eWRibjB5MGlhMHdkay1oMWg3bzhLeUZqREFmTVlHV2FfS29lLXRYMA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [鉅亨號](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnJDN2pIdmVHdzJ1ZXRoVnBqX04tWnItUTZFbWdCd2EwTVFQMDJwcFY2VFBvSVFiUWZxaDNYcGpOS2FzaTJHaVpuTi1SN3p1OUl1bzFKTTNEQ2JpOXF6cnh4azA1UnU5eWRibjB5MGlhMHdkay1oMWg3bzhLeUZqREFmTVlHV2FfS29lLXRYMA?oc=5)
-
----
-
-### [乳房腫瘤追蹤7年倍增卻怕開刀留疤？ 醫：真空輔助微創手術兼顧治療與美觀 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaWJ4OHBUSmo2Q2w2aUJIdXhPY3J2QmJJWDBiY2lsTG55MktGMHJwcFlyR0lKOE9RdkxfY1B4RXAtVERPTWJJMmZDaGotTlFUeHY5RkpZTVBCMjdHU2FtbFhqNmxNWmdfV3lTdHVoOE9jUEdiMlc5WXJKcjdhalhoVm80YWF2QTYzS0ZTMzBBQWNnXzgxT205WmY0alNac0dqa0RicW5qd2dBNWRtaGtOeTczQjFtRkZHa0tOR1VoX1VEeDEzT3k5LTYtclViZXdDektNZG9uUjFma2ZqWmlRdncwa2FkaXdmN1otUHEwNmZ3VkNqLWNPWEJtSzBSVzhzRmxkX25uYkNfNjNnN0xGM2NvZTAwcGJhX19KTHlrUXg0NlNiZmJyWVJEU3c4dlZoRnRIdXNTaldNUU5IeEZVRWVYMnc1dUpKb1RCYjdFYXF0OGNSc0tYc3UySDlRR3RtTTd4VkFXQmE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaWJ4OHBUSmo2Q2w2aUJIdXhPY3J2QmJJWDBiY2lsTG55MktGMHJwcFlyR0lKOE9RdkxfY1B4RXAtVERPTWJJMmZDaGotTlFUeHY5RkpZTVBCMjdHU2FtbFhqNmxNWmdfV3lTdHVoOE9jUEdiMlc5WXJKcjdhalhoVm80YWF2QTYzS0ZTMzBBQWNnXzgxT205WmY0alNac0dqa0RicW5qd2dBNWRtaGtOeTczQjFtRkZHa0tOR1VoX1VEeDEzT3k5LTYtclViZXdDektNZG9uUjFma2ZqWmlRdncwa2FkaXdmN1otUHEwNmZ3VkNqLWNPWEJtSzBSVzhzRmxkX25uYkNfNjNnN0xGM2NvZTAwcGJhX19KTHlrUXg0NlNiZmJyWVJEU3c4dlZoRnRIdXNTaldNUU5IeEZVRWVYMnc1dUpKb1RCYjdFYXF0OGNSc0tYc3UySDlRR3RtTTd4VkFXQmE?oc=5)
-
----
-
-### [乳房良性腫瘤一定要留長疤？ 醫解析微創vs傳統手術優缺點與適用條件 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxQQXF6QVJZbkRyR19xNzcyb3EyMVB5SVZtQ1YxTVBYbC1ZVnVaLUdwWWRVTWJES3JXdFpSNlhkR1VzdDJqRmJzM2k5b3pMUU9vR3Z5SXN3SzM4LVhvYzh2b19pRDdlVXBhTk1lQ1lzcXFHTUhmLVpoTHZWQU51dU5YaXFMaUxmTEZYVUZwR2V3VjNLWU1DWXMwUHFzV0phOWtTcDZzdks4WjB5cVd6QkhyNzZ6cURELWxsU1RYSHNjMG1iaUJTaG5SVGJJVTd4TkRFdk5LTzJHY2VyWDJDYWhMbWZDZF8wYnY1TUNOOWlEb0otTVhKNWt2ZXR6SGw5MkVNNFBpWHZHVmg2bVQtaUYtMFNyMmtQTHlmZVF0MG5iX0hnMk1ZeXJqTEV6dWN1dnlXVjRMU0lNOVZPMlNyRE9JdUFBQ2FuWHdLWFMwNjZGRUFKcDRGaXRxTE9DeVZnZmZ6MWNjZFU4ZUdhT1c4UzBLQ3AzUF9GWWtaYm4yYXoyeFlQeVFGUENJWV9sS3ZlMU0?oc=5)
-
-2026-12-08 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxQQXF6QVJZbkRyR19xNzcyb3EyMVB5SVZtQ1YxTVBYbC1ZVnVaLUdwWWRVTWJES3JXdFpSNlhkR1VzdDJqRmJzM2k5b3pMUU9vR3Z5SXN3SzM4LVhvYzh2b19pRDdlVXBhTk1lQ1lzcXFHTUhmLVpoTHZWQU51dU5YaXFMaUxmTEZYVUZwR2V3VjNLWU1DWXMwUHFzV0phOWtTcDZzdks4WjB5cVd6QkhyNzZ6cURELWxsU1RYSHNjMG1iaUJTaG5SVGJJVTd4TkRFdk5LTzJHY2VyWDJDYWhMbWZDZF8wYnY1TUNOOWlEb0otTVhKNWt2ZXR6SGw5MkVNNFBpWHZHVmg2bVQtaUYtMFNyMmtQTHlmZVF0MG5iX0hnMk1ZeXJqTEV6dWN1dnlXVjRMU0lNOVZPMlNyRE9JdUFBQ2FuWHdLWFMwNjZGRUFKcDRGaXRxTE9DeVZnZmZ6MWNjZFU4ZUdhT1c4UzBLQ3AzUF9GWWtaYm4yYXoyeFlQeVFGUENJWV9sS3ZlMU0?oc=5)
 
 ---
 

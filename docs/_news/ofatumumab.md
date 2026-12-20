@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ofatumumab 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ofatumumab 相關新聞
@@ -37,6 +37,106 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [柔佛醫藥保健首座癌症卓越中心落腳新山 力拚2030年全馬設15處樞紐](https://news.google.com/rss/articles/CBMidkFVX3lxTE4zVTU3bUcwS1c1d08zUFpKT3BGaHlWRWp1bDVPSjduNUlwYjBQNmlpNFJOWVpyYVFxeTgtcmZKcGVqN0ZncnNSRUp6dE1welNTT19XYWR0TWcxbGZXR3NOVVY1OG5sOHRzeHcyUDFjZWlVODNOZWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
+
+來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE4zVTU3bUcwS1c1d08zUFpKT3BGaHlWRWp1bDVPSjduNUlwYjBQNmlpNFJOWVpyYVFxeTgtcmZKcGVqN0ZncnNSRUp6dE1welNTT19XYWR0TWcxbGZXR3NOVVY1OG5sOHRzeHcyUDFjZWlVODNOZWc?oc=5)
+
+---
+
+### [三期癌症](https://news.google.com/rss/articles/CBMicEFVX3lxTE52Q0Q3TEZ6N3ZhUXRLX0tHTFFQNzVHTjAwYUNZd05RS1l3UTlGLV9oX19vNzlhMUEtLVlCQ0FKUDdMWmVMdUFlcHZpQ3NOVjBuZVE4Rkp0VU9mbkx4R0s3cWh4cElDU1ZKZE56cDhaRnA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
+
+來源: [GOtrip.hk](https://news.google.com/rss/articles/CBMicEFVX3lxTE52Q0Q3TEZ6N3ZhUXRLX0tHTFFQNzVHTjAwYUNZd05RS1l3UTlGLV9oX19vNzlhMUEtLVlCQ0FKUDdMWmVMdUFlcHZpQ3NOVjBuZVE4Rkp0VU9mbkx4R0s3cWh4cElDU1ZKZE56cDhaRnA?oc=5)
+
+---
+
+### [華人飲食文化 癌症研究和治療中心希望之城鑽研重點](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mdkNETTVPY2pLMWZ3VGZpdS1DRHhtcjdkcDBGNzJ6Y0J3MThiNm1lVFNhX3RhbEt4M3dIRDFCODZCRmFnZ0VlOU8wNG5qeTFZMkRFQWZfS2tlSHJZdTNESDhB0gFnQVVfeXFMUHRWZmRNVEJNb2RBNk5hTTByd1U4cmR5MENoY1I1Mnk1cE8wd1VQNE9wZW1IRmp5aUV5TEpRNW83ZzFvV2Y0TjY2d19QNkpZSHFXdl9mSTE2d21ubVJncW9yTXVGMjdTSQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mdkNETTVPY2pLMWZ3VGZpdS1DRHhtcjdkcDBGNzJ6Y0J3MThiNm1lVFNhX3RhbEt4M3dIRDFCODZCRmFnZ0VlOU8wNG5qeTFZMkRFQWZfS2tlSHJZdTNESDhB0gFnQVVfeXFMUHRWZmRNVEJNb2RBNk5hTTByd1U4cmR5MENoY1I1Mnk1cE8wd1VQNE9wZW1IRmp5aUV5TEpRNW83ZzFvV2Y0TjY2d19QNkpZSHFXdl9mSTE2d21ubVJncW9yTXVGMjdTSQ?oc=5)
+
+---
+
+### [東基舉辦聖誕義賣 支持台東癌症篩檢聯盟](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCSnc3MGtXbFVwRnlBVm5CZ3Z5MGZJMllMWkFucGJLTE45N09lcUNXMmZSSnZpYjhwbzdYc2l3ZFF1WnYydmRQcmhSOA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
+
+來源: [台灣教會公報新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCSnc3MGtXbFVwRnlBVm5CZ3Z5MGZJMllMWkFucGJLTE45N09lcUNXMmZSSnZpYjhwbzdYc2l3ZFF1WnYydmRQcmhSOA?oc=5)
+
+---
+
+### [《大嘻哈時代 3》睽違三年開播！Canfree 癌症復發仍堅持登台，熊仔感動喊「他是我看過最有勇氣的人」 - COOL-STYLE 潮流生活網](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeHptdWlISVdfcDlLemxDVTZaNU9fRGYya3lTREFjZ1pQMmY1b3hwUk9Oemx2Q2l2WWdNZV9jSWozS0ZVZFpocU1WWERkRWZ4QWQwbnVSeEEwc1VJNFF0bmJIZ2ZiMF9FaGtKZE5zRzNfZmM3Rm5FQ1Roc0N3WmJvZzg3d1MycmVCc2d3enl3WWstQ0VnRDRQclNoazFGbGkwMEZqM1hWTzNXLTlBS1QtbFA3dFRackNxRk0zeHIxc1NOUEgtZ0pNSmdCSzJUQXoxYmxsbkNJOE1kQnNIMThVdFZGeVlxNG9RS0MyTGZxQUw1VTNYNlJldC1wWE91QjRONzM0dUlObGdVM0NmWEY5V0RUY09tTkc4blh6ODVpWjlfbEwza1pHY0NVUnRIc3RhbXVfWTNVQThhd1FQVGdweHNIaTBCdUJRMzZTVWk2dUlYcTc5UkYwVmY1SGdpQVBGMDlqWjBSZmQyQdIB7wJBVV95cUxONEIxTEFubzFWRVVod3BwTlZ2TVFvVnZxank5czAya0hQcHNJNmI0WFV2WHlrT3RsWXk4ZDJMWG9kN2FLWEIyYklIRHBVVFV4M296NGdEeGQxOTBOcWxtTXRmUmdDQ1FudEdOZHVfQUZ2N3pPQmhEYzlJQjRJLXplYTNVeUt0SURoeEJUcy10N3c2UkY0YkJsMDZpRzUzZ3lyN2NXSXRKMERvaWwtNU9lemMxWURLRXZBb3hxNmFmeGxtaU93QVI5dDZ1V0JvbUljaVY5MUJVQUtsVTJKUmxKakFNNjl6Z0hQQTVCNjdEZklaN1V5OUJJaGpjMEVxaGFfSFZ6RkFRNGlpVEN1VFoxVzBmY0N3RTRKUFRXay1zZ2NLZ1g2YUllcl9OeklzYi1nNlBMSDZ2THUxdFhLcnh2Z3JUaDBRR0k3SElZbkkzLW5IdG5KdmRaRHZvWUpZNzIySmotZGc2M1pJWGJfZU84?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
+
+來源: [COOL-STYLE 潮流生活網](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeHptdWlISVdfcDlLemxDVTZaNU9fRGYya3lTREFjZ1pQMmY1b3hwUk9Oemx2Q2l2WWdNZV9jSWozS0ZVZFpocU1WWERkRWZ4QWQwbnVSeEEwc1VJNFF0bmJIZ2ZiMF9FaGtKZE5zRzNfZmM3Rm5FQ1Roc0N3WmJvZzg3d1MycmVCc2d3enl3WWstQ0VnRDRQclNoazFGbGkwMEZqM1hWTzNXLTlBS1QtbFA3dFRackNxRk0zeHIxc1NOUEgtZ0pNSmdCSzJUQXoxYmxsbkNJOE1kQnNIMThVdFZGeVlxNG9RS0MyTGZxQUw1VTNYNlJldC1wWE91QjRONzM0dUlObGdVM0NmWEY5V0RUY09tTkc4blh6ODVpWjlfbEwza1pHY0NVUnRIc3RhbXVfWTNVQThhd1FQVGdweHNIaTBCdUJRMzZTVWk2dUlYcTc5UkYwVmY1SGdpQVBGMDlqWjBSZmQyQdIB7wJBVV95cUxONEIxTEFubzFWRVVod3BwTlZ2TVFvVnZxank5czAya0hQcHNJNmI0WFV2WHlrT3RsWXk4ZDJMWG9kN2FLWEIyYklIRHBVVFV4M296NGdEeGQxOTBOcWxtTXRmUmdDQ1FudEdOZHVfQUZ2N3pPQmhEYzlJQjRJLXplYTNVeUt0SURoeEJUcy10N3c2UkY0YkJsMDZpRzUzZ3lyN2NXSXRKMERvaWwtNU9lemMxWURLRXZBb3hxNmFmeGxtaU93QVI5dDZ1V0JvbUljaVY5MUJVQUtsVTJKUmxKakFNNjl6Z0hQQTVCNjdEZklaN1V5OUJJaGpjMEVxaGFfSFZ6RkFRNGlpVEN1VFoxVzBmY0N3RTRKUFRXay1zZ2NLZ1g2YUllcl9OeklzYi1nNlBMSDZ2THUxdFhLcnh2Z3JUaDBRR0k3SElZbkkzLW5IdG5KdmRaRHZvWUpZNzIySmotZGc2M1pJWGJfZU84?oc=5)
+
+---
+
+### [中大研究 | 慢性髓性白血病一線藥物的血管毒性，與一種膽固醇調節蛋白有關](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMNVVBUjZDT0JnekowWm5aanc5ZDA1UC1BcGY1Yk9LTUdDT3oxNlhJV0p0YmZOTkZMSWpIaEFRamg5TzJFLUdRa3FFUmo1RjQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMNVVBUjZDT0JnekowWm5aanc5ZDA1UC1BcGY1Yk9LTUdDT3oxNlhJV0p0YmZOTkZMSWpIaEFRamg5TzJFLUdRa3FFUmo1RjQ?oc=5)
+
+---
+
+### [討論牆 | 選手癌症復發！熊仔親揭抗癌故事 《大嘻哈時代3》暖心安排曝光 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fbERyeXo2LVozczhQdE1aM2xJVXRKWGJxZFREYnVvWGVsZ3hCRHJGNTBzOF9mem90VHNMcURvd3plcGl4SFhOeVBVUlExa2F3S2VyemYtMHVTZWp1ZHZKbzRzZWE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fbERyeXo2LVozczhQdE1aM2xJVXRKWGJxZFREYnVvWGVsZ3hCRHJGNTBzOF9mem90VHNMcURvd3plcGl4SFhOeVBVUlExa2F3S2VyemYtMHVTZWp1ZHZKbzRzZWE?oc=5)
+
+---
+
+### [討論牆 | 國人女性癌症發生率第一！掌握3大利器，早期揪出乳房癌細胞 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳房癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
+
+---
+
+### [選手癌症復發！熊仔親揭抗癌故事 《大嘻哈時代3》暖心安排曝光](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qb3JSa1N3YWt1WnJWLVlNT3ZIUXFrcmFKQ004Z09XTjg4a1NkanFZb1JiVi0yaFNhZFlhenU3dkNXZXd5SUtwYk5ySGU2S1hYc1NV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qb3JSa1N3YWt1WnJWLVlNT3ZIUXFrcmFKQ004Z09XTjg4a1NkanFZb1JiVi0yaFNhZFlhenU3dkNXZXd5SUtwYk5ySGU2S1hYc1NV?oc=5)
+
+---
+
+### [名醫看診室》癌症第4期不等於絕症！謝佩穎：仍有治癒個案](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IaEhaMWtDQl9oYWRzZ1FqRU9nNTlGbXhUdG4zdzF1Ty1FSlF1Wm5raVVQSTI1d0pYMmRRS2RiWFhwQjhkb1N0S2ZxRzFUYktuUlZjeTRaMXVVeml0elptUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IaEhaMWtDQl9oYWRzZ1FqRU9nNTlGbXhUdG4zdzF1Ty1FSlF1Wm5raVVQSTI1d0pYMmRRS2RiWFhwQjhkb1N0S2ZxRzFUYktuUlZjeTRaMXVVeml0elptUQ?oc=5)
+
+---
 
 ### [🎧｜B肝病毒測不到仍會得肝癌？高階主管2年半沒追蹤　竟長出5公分腫瘤](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zczBDbGxEclJXbVJMSWVjNlZvNGlCSUVwY3UyZHBIUFFTaVVKTzF5VE44THA0R0RJNllLdXE2SlhvcHBEY2k0NHA3Y1RvYlZFeHpPT0VjNW9YOElKVWhRUndERE7SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
 
@@ -138,6 +238,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [Charm Therapeutics 放棄 AI 平台押注單一白血病藥物，Beverley Carr 談 8,000 萬美元新資金 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE41NGZBeDl4NG92WjFFUEFad1FuTlc5SzFXaENJbUdUWDd4UGpmRFFaWkNLU2hCN09JZml4T3BfTFRhR0k1M2Q1TWNjcmRKaWVQbEo4WjZCeHgtck1hS0pv?oc=5)
+
+2026-12-16 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE41NGZBeDl4NG92WjFFUEFad1FuTlc5SzFXaENJbUdUWDd4UGpmRFFaWkNLU2hCN09JZml4T3BfTFRhR0k1M2Q1TWNjcmRKaWVQbEo4WjZCeHgtck1hS0pv?oc=5)
+
+---
+
 ### [以為沒事卻變大病！網民揭6大最易忽略身體訊號：頭暈當低血糖竟白血病四期 - UHK 港生活](https://news.google.com/rss/articles/CBMigwVBVV95cUxPNEFZazJBc2lWTEdoRG9keUNkMGFUN0h3Uk5GTFRlbi1SZXZTNlM2NnI5WVF0S0tRcmM0NjRiNmlUX3JTY0E5cFphdTVRRnJKOWNtM0EwMGhkdDRSR1NteDE3X3BhS0o3dGxUZU1LbkFLNVI5aFRTQVBlMUMxTUFtNHE4cFBXTnNZN0t4eV8xSHhJamp1Z1d1OUpRaUFCWHE0dzVsYWNyckhfQ1BQckY0QWY3QkRoUGJjc190NUxiLTV3M1MyM2hVRGxfVktjaU5ZVS1IdnNxTFAwUVUwNTZobHdNLS1jQzRZVjF6Y25McU9yLW95V0hZaS1Na0FzcENLUkZiSnFGR1BCdFlPOWQxMEthUUFndHhQd3VsOERjZjJCQS1OSnIwV3FGdHBZQjB1LThzM1ZwWnZzWTlIelhQaGxWLUVRSGNKNFNNOERmNUhncW9CRzFoTjRPdm1BVzNjMmttTHVlcDExY3dQRVhJQUJ0RW9saGF5eVZlTzFUMkdtWVZGbU0yYVF6RVlqcXNTRjgyZHVuNGp6U2hjM1NYTzZzUDM4MjgtNnd1ZDdhSjhva0R0ZTZ1MUxFTXdJOFN0eFJTUFlLQUtQNTgtWGR5bEk3XzYxUVZDYVo2dUtaMUZDQk1hVzRZTFVPM0o4Ukg1SUljVFNVOVhtcUhuRmNtVDAteFpBNk9McmZ2amZuUDNQV1JSV0lQWTBSSk1KRHJGQ3Zwd3g3bDNuV0JNMm91ZGdhQXJkcmpGNGE0X1cxdE1fUWZzZjBQY1FXc1BpaXVlUW8wbjhlSnU3MFdkV294V0RSaUdncUdFUjdHaUxzb0N3SVRCSGd6ZGlhSHNianVQcGY4?oc=5)
 
 2026-12-16 <span class="news-indication-tag">白血病</span>
@@ -145,6 +255,26 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「白血病」→ 原適應症</span>
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMigwVBVV95cUxPNEFZazJBc2lWTEdoRG9keUNkMGFUN0h3Uk5GTFRlbi1SZXZTNlM2NnI5WVF0S0tRcmM0NjRiNmlUX3JTY0E5cFphdTVRRnJKOWNtM0EwMGhkdDRSR1NteDE3X3BhS0o3dGxUZU1LbkFLNVI5aFRTQVBlMUMxTUFtNHE4cFBXTnNZN0t4eV8xSHhJamp1Z1d1OUpRaUFCWHE0dzVsYWNyckhfQ1BQckY0QWY3QkRoUGJjc190NUxiLTV3M1MyM2hVRGxfVktjaU5ZVS1IdnNxTFAwUVUwNTZobHdNLS1jQzRZVjF6Y25McU9yLW95V0hZaS1Na0FzcENLUkZiSnFGR1BCdFlPOWQxMEthUUFndHhQd3VsOERjZjJCQS1OSnIwV3FGdHBZQjB1LThzM1ZwWnZzWTlIelhQaGxWLUVRSGNKNFNNOERmNUhncW9CRzFoTjRPdm1BVzNjMmttTHVlcDExY3dQRVhJQUJ0RW9saGF5eVZlTzFUMkdtWVZGbU0yYVF6RVlqcXNTRjgyZHVuNGp6U2hjM1NYTzZzUDM4MjgtNnd1ZDdhSjhva0R0ZTZ1MUxFTXdJOFN0eFJTUFlLQUtQNTgtWGR5bEk3XzYxUVZDYVo2dUtaMUZDQk1hVzRZTFVPM0o4Ukg1SUljVFNVOVhtcUhuRmNtVDAteFpBNk9McmZ2amZuUDNQV1JSV0lQWTBSSk1KRHJGQ3Zwd3g3bDNuV0JNMm91ZGdhQXJkcmpGNGE0X1cxdE1fUWZzZjBQY1FXc1BpaXVlUW8wbjhlSnU3MFdkV294V0RSaUdncUdFUjdHaUxzb0N3SVRCSGd6ZGlhSHNianVQcGY4?oc=5)
+
+---
+
+### [沈玉琳血癌！譚敦慈弟「健檢1紅字」1個月後確診　骨髓移植救不回](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTVFBU3lBQ3htQ081R2pGOU5WQTRITEJZQU9FaUlKbkQ2TThLRmtjcWJGSTNrNHRQa0V1bXU0WWIzWENPUzQ3bFVJRXVLaVJOaGVTYnhuSW1lSVZwSDZPV1FzRnptYVZ6LXY3LWx5amNhcVh4XzVBVFI0THR2RzBfelBFUWx3UG5DQzlQRXFIRmdUNVJ2RW9ucmtJWkl6SnItNFRremF6UTZtNnVN0gFMQVVfeXFMUHkwckhFT1g2ajRBMnNJR1IzY25sVkNVMzE5RXVWMEdwTmpoaTIzdHRsOW42UVdaZ2ZIekFsSXdNLUV3dzQ2bXoza243WQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTVFBU3lBQ3htQ081R2pGOU5WQTRITEJZQU9FaUlKbkQ2TThLRmtjcWJGSTNrNHRQa0V1bXU0WWIzWENPUzQ3bFVJRXVLaVJOaGVTYnhuSW1lSVZwSDZPV1FzRnptYVZ6LXY3LWx5amNhcVh4XzVBVFI0THR2RzBfelBFUWx3UG5DQzlQRXFIRmdUNVJ2RW9ucmtJWkl6SnItNFRremF6UTZtNnVN0gFMQVVfeXFMUHkwckhFT1g2ajRBMnNJR1IzY25sVkNVMzE5RXVWMEdwTmpoaTIzdHRsOW42UVdaZ2ZIekFsSXdNLUV3dzQ2bXoza243WQ?oc=5)
+
+---
+
+### [大腸直腸癌一線標靶新試驗 11名患者腫瘤全縮小 - LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">直腸癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
 
 ---
 
@@ -175,6 +305,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「骨髓性白血病」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRHpJNURMTFl3TGR0N05mWFZhT3FRQU90WVZOMmlLZzJqNDlhS0xZQmxWUHZYb2w3LWtBeFU2N2Q0OVRXSExNTUUwaHEyaDYtalVoQkxyemw3cUxmanJEZHZGUDhzTVZrY2I3TF9SeFVGNVZqUmltQXBzckx4RVptYTl4bThfMTJFaXpYdmhhWWhFTmFiOUFGYzRnYXVKRXFzV1dVUzBXMlYtQVJBQlVscUtQRWRZVVNRRXZNdnFYa29udWdwaWhnaWg3eTI2Y25aNWMzcjNXU0VZS0RVVnFYR08wd0RiT2haTFpsdTlOS0hPSjl2NDZrblZMekhFQ21oc3FRUEloVXJMaHJGdjJmNnJQN0RqdklnZVV0YzdLVWtsSkNOZjVpa3lQamhfbzhhbEZ6T1hITHhKUkxSeW92Sm52eUwtY1BvZEE4M05iMGJQNTJZTHMyMVpqN2JoNVJfaDRnUFQ0aV8?oc=5)
+
+---
+
+### [12月16日 Genet新聞: 【天良、聿新科、太景*、浩鼎、南六、生華科、承業醫、神隆、國邑*、仲恩生醫、寶利徠、育世博法說】、【全福生】115年現增發行新股3900萬股認股基準日116/1/19、【仁新*】候選新藥LBS-007急性白血病之第一/二期臨床試驗設計變更以新增一組治療](https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ckZDem80TVVKMnFnZkNON3hSMnNVVVlOblNZejRuam41Z2tWLWtwT2Z5NmxjaExwWkRicFljRm5pV25Ic2xOTWZyaXlCbHJVVGNFc01WTTd6MzJCLUR4Q3hfN09kblI1NlBLTEJR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ckZDem80TVVKMnFnZkNON3hSMnNVVVlOblNZejRuam41Z2tWLWtwT2Z5NmxjaExwWkRicFljRm5pV25Ic2xOTWZyaXlCbHJVVGNFc01WTTd6MzJCLUR4Q3hfN09kblI1NlBLTEJR?oc=5)
 
 ---
 
@@ -308,6 +448,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [抗癌新發現！「偉哥」成分干擾膽固醇攝取 研究： 有助阻斷腫瘤轉移](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNQWVqXy1hV3d3TVlzOUQzZE45OXUyVVhxeDN0SDUxV1g4dE1FaXVRakJNcXg4Q3Q2VXptWjdfMGZmVTJKU0lXbXphdUs4bUN2d2pGME9OWE8yNmdzdTM3Y1ExaHFNbEVZLXlYY3ZpV1VlbzBXOFhUcVFUWGFuVFM0N0ZVSm5fSUhocUZsX25hU0NlOHJQNGtNaVl0RlNGM0hfbWlFT3o1WXNqbEkxRUxxcE1NR3d3bjZtMmRiZldWMWdaUTNLbVM4UDU5TFIyczAtN3kzbkI3dk1qeURXMnRyWHg2bm45SEZuY0FTeUdrV1N4VWNzZG04VGQ1amRnVXowQ1NGUGZ0MVNIa2c0bTQyakJHcnJONzREa0RyMWs5aHEtU2NuelEtcmR2cFg1TVFLcWRpdlFKZ3dnUEFrNHFQaVZRY0thTjJuaXlhalE2TXBTbkRJVExxMURUQmxCZjFTNDlxeEcxTEJxWEJEU1c0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNQWVqXy1hV3d3TVlzOUQzZE45OXUyVVhxeDN0SDUxV1g4dE1FaXVRakJNcXg4Q3Q2VXptWjdfMGZmVTJKU0lXbXphdUs4bUN2d2pGME9OWE8yNmdzdTM3Y1ExaHFNbEVZLXlYY3ZpV1VlbzBXOFhUcVFUWGFuVFM0N0ZVSm5fSUhocUZsX25hU0NlOHJQNGtNaVl0RlNGM0hfbWlFT3o1WXNqbEkxRUxxcE1NR3d3bjZtMmRiZldWMWdaUTNLbVM4UDU5TFIyczAtN3kzbkI3dk1qeURXMnRyWHg2bm45SEZuY0FTeUdrV1N4VWNzZG04VGQ1amRnVXowQ1NGUGZ0MVNIa2c0bTQyakJHcnJONzREa0RyMWs5aHEtU2NuelEtcmR2cFg1TVFLcWRpdlFKZ3dnUEFrNHFQaVZRY0thTjJuaXlhalE2TXBTbkRJVExxMURUQmxCZjFTNDlxeEcxTEJxWEJEU1c0?oc=5)
+
+---
+
 ### [洛加大研究：洛杉磯富裕社區血癌激增 或與這設施有關](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rbUJnN0oxY051bEdQWnBpTDNDWWRhZkFPWUYyVmRPd0ZSSW1KQzk0QmlVT1MzeU1QWXI2RDJ6SXZCQk41QjZDNkFIRWRUZ0dRUzNsQXhNZ2tJU1NhSGZ0R0dGUV9ISVHSAWdBVV95cUxOa21CZzdKMWNOdWxHUFpwaUwzQ1lkYWZBT1lGMlZkT3dGUkltSkM5NEJpVU9TM3lNUFlyNkQyekl2QkJONUI2QzZBSEVkVGdHUVMzbEF4TWdrSVNTYUhmdEdHRlFfSElR?oc=5)
 
 2026-12-12 <span class="news-indication-tag">血癌</span>
@@ -385,156 +535,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
 
 來源: [更生新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTE94Y2lqbUtuZVFnSFZGVDJhLTZZbEZRVjBILWR6bVF5dlBKbU93V1NNYU9xaDlvTW81b0dPOGE5NFhkU2tyWVRBYV9n?oc=5)
-
----
-
-### [柳營奇美醫院引進第四代達文西手術系統 提供泌尿癌症病人高畫質、微創且精準的手術選擇](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RTVBteFFNRGMxdm5tZzRvc09qbHE4M2l1ZXRocEZDX0Z1TU8zU3d4MXMtT3hzdTA0T1owdW9rM0hYV0hIeFhXUGd5Q3ZydDVFWVR6NEVSdmVyNnZ4aFh4ZVJB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
-
-來源: [新媒體經紀人](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RTVBteFFNRGMxdm5tZzRvc09qbHE4M2l1ZXRocEZDX0Z1TU8zU3d4MXMtT3hzdTA0T1owdW9rM0hYV0hIeFhXUGd5Q3ZydDVFWVR6NEVSdmVyNnZ4aFh4ZVJB?oc=5)
-
----
-
-### [柳營奇美醫院引進第四代達文西手術系統提升泌尿癌症病人安全與術後復原品質](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZMC1sdkFnTElWTjVJcHZBMkxvb240dkNJemEyUXZ4QUVnREpnUmw4djhHZkwxaElGRE5MbE9Tcy1hWW1Nc2dkcg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
-
-來源: [台灣民眾電子報](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZMC1sdkFnTElWTjVJcHZBMkxvb240dkNJemEyUXZ4QUVnREpnUmw4djhHZkwxaElGRE5MbE9Tcy1hWW1Nc2dkcg?oc=5)
-
----
-
-### [喉嚨卡卡有異物感不一定是腫瘤嘉基提醒應由專業醫師評估原因- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMimAFBVV95cUxQb01OMWVGb0RGWTFIZEtkcnE3TmhnWGJlTHE2SzJkbVNOY1dLYmxBTVhkQ1d0OTlhbmhFQnN6U2tEdjJNU1JxV2pYUVRjRHpIT014RXBIZjBsdVpldzBHLUEtbDJLRk9QcG1yaFNrYXZSWlRkWHAxYWFvQ2dzQkxoZTcyWDJzY21aOHViVWFOM0FTVnBLOG5neg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMimAFBVV95cUxQb01OMWVGb0RGWTFIZEtkcnE3TmhnWGJlTHE2SzJkbVNOY1dLYmxBTVhkQ1d0OTlhbmhFQnN6U2tEdjJNU1JxV2pYUVRjRHpIT014RXBIZjBsdVpldzBHLUEtbDJLRk9QcG1yaFNrYXZSWlRkWHAxYWFvQ2dzQkxoZTcyWDJzY21aOHViVWFOM0FTVnBLOG5neg?oc=5)
-
----
-
-### [破解血癌抗藥性密碼 歐洲研究委員會挹注 200 萬歐元探討細胞記憶 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNb2dXUmRoSVlZa0ppWEJtMV9UU1lpeDEtNDFIVkZHWlN6QjdTOXROcEFIZjEtQWduZGFwZG5KVmNiZDdJdEEtX2wzY2dpMWxQYTNzcVFmVWJzMkcxNjBWU1dXLVBVUE52MDdJRmw4ekI4eHVVU2M4UFBzSTVaWHRYeTJ4bFZ2ZDcydFZsR0dyaHBIMnNueE1ZZnFBRFczM2tldm5SQTM2bmRJZklBSy1jWXhEeWkweGFMWVlnRUUtZGNGT2FZMHZNcWR2SlVITzJOWWVMZ2FMaGlzbzVGUGZuN042V3FScmJTZ1pVT1RSUDd3Z2xJZlV0bFAtU1gtZ2JkVXZqemlJVTVTWTExbTh1VWFSSGtMYkdMbkFyLXMtakl3cUdyRVBuenZ4N3I4TlZNUHBiT2liVkk3T0pvek9CN2lCZ0VzZlpYNEdOSVl4UVhXSnRmU3N1NlYtcm40N3lrUC0xZGZROEprVGtLV2xF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNb2dXUmRoSVlZa0ppWEJtMV9UU1lpeDEtNDFIVkZHWlN6QjdTOXROcEFIZjEtQWduZGFwZG5KVmNiZDdJdEEtX2wzY2dpMWxQYTNzcVFmVWJzMkcxNjBWU1dXLVBVUE52MDdJRmw4ekI4eHVVU2M4UFBzSTVaWHRYeTJ4bFZ2ZDcydFZsR0dyaHBIMnNueE1ZZnFBRFczM2tldm5SQTM2bmRJZklBSy1jWXhEeWkweGFMWVlnRUUtZGNGT2FZMHZNcWR2SlVITzJOWWVMZ2FMaGlzbzVGUGZuN042V3FScmJTZ1pVT1RSUDd3Z2xJZlV0bFAtU1gtZ2JkVXZqemlJVTVTWTExbTh1VWFSSGtMYkdMbkFyLXMtakl3cUdyRVBuenZ4N3I4TlZNUHBiT2liVkk3T0pvek9CN2lCZ0VzZlpYNEdOSVl4UVhXSnRmU3N1NlYtcm40N3lrUC0xZGZROEprVGtLV2xF?oc=5)
-
----
-
-### [才23歲就走了！越南美妝網紅血癌病逝 生前揭2大壞習慣](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX1lPc0lzdGxQV29ERDR5NGQ5VHFuS3Q3cDM0SktsTEZIaGlad0g5aUZNZy0tR1BBSlQybXhiME1OSzZ2cGlFZ2kyNFNXRnU3WGxGNnM1X1BxemxvNXF1a2NrRzdIc2dzdU01b29RdTQ0aHJyLWgtYUgtWm5nQUJ5aXJhUmN4MG9qcUE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX1lPc0lzdGxQV29ERDR5NGQ5VHFuS3Q3cDM0SktsTEZIaGlad0g5aUZNZy0tR1BBSlQybXhiME1OSzZ2cGlFZ2kyNFNXRnU3WGxGNnM1X1BxemxvNXF1a2NrRzdIc2dzdU01b29RdTQ0aHJyLWgtYUgtWm5nQUJ5aXJhUmN4MG9qcUE?oc=5)
-
----
-
-### [腫瘤在體內越久越有效？癌症免疫治療迎全新生物標記 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNa3FqbFFkWlY0amdGS2xJN0xTQlVJbEhLS01rSlJYdU9vRVlURVgwVk1MZWQyNno3cld3blJ3UXhoM1ZZYkdISl9kVW5EaEhCN2FVZGs2VG02Y0hqYXMxRmFadWlFTnVtUG52MnAtU2k1X1hjWFNockR0c21QeldwSGJubFhLamlKUXNnaDBlMDlmcmhCdVItdTJWcVZTYzE4bUpJM2NON1diQ0s5dDIwX0VKYlJWSjJGWVlaSTVEb1FuVHNUS0l0UnZZOXRzYkZFZ1dUR0gxX2l6aWxJVUJMMllyeERxbll4dFZWdlgxUnBpTnNOSDVlMWxxNzRrWWJMMDdfaWROdjlHVlVjZWZtTUVSdVBhUy1HLXk4MnpjOW4tX2lyOWVjY3RBQm5LTjY5cjFEQnZJM2lra1F1U3BVWVNuMnk0UEhVamt2Vi1mYWFEOFBXWTBRUzcxVDQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNa3FqbFFkWlY0amdGS2xJN0xTQlVJbEhLS01rSlJYdU9vRVlURVgwVk1MZWQyNno3cld3blJ3UXhoM1ZZYkdISl9kVW5EaEhCN2FVZGs2VG02Y0hqYXMxRmFadWlFTnVtUG52MnAtU2k1X1hjWFNockR0c21QeldwSGJubFhLamlKUXNnaDBlMDlmcmhCdVItdTJWcVZTYzE4bUpJM2NON1diQ0s5dDIwX0VKYlJWSjJGWVlaSTVEb1FuVHNUS0l0UnZZOXRzYkZFZ1dUR0gxX2l6aWxJVUJMMllyeERxbll4dFZWdlgxUnBpTnNOSDVlMWxxNzRrWWJMMDdfaWROdjlHVlVjZWZtTUVSdVBhUy1HLXk4MnpjOW4tX2lyOWVjY3RBQm5LTjY5cjFEQnZJM2lra1F1U3BVWVNuMnk0UEhVamt2Vi1mYWFEOFBXWTBRUzcxVDQ?oc=5)
-
----
-
-### [78歲淋巴癌婦兩度呼吸衰竭！健保新藥助腫瘤完全代謝](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Ymw3Z0N4cmlMcWltYlN0T0I4a081TFFVaW9rMnF0NFpqT2NRYUZDVHRxeWdwSWZXeVFtUHNUQk5vWGNKU2pnZFA3WW9DN3pHdkNZ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Ymw3Z0N4cmlMcWltYlN0T0I4a081TFFVaW9rMnF0NFpqT2NRYUZDVHRxeWdwSWZXeVFtUHNUQk5vWGNKU2pnZFA3WW9DN3pHdkNZ?oc=5)
-
----
-
-### [23歲美妝網紅血癌病逝！生前曾揭「2壞習慣」 1700萬粉絲不捨慟別](https://news.google.com/rss/articles/CBMiSkFVX3lxTE03TnpuYi1XNU5HcEVZWTlBUG9IM01WakRHRzBpNVFuSUVoLTExM1VyWXJHVHYzVnpkYkhpTUpsUmxBalBlSHhhRmJR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE03TnpuYi1XNU5HcEVZWTlBUG9IM01WakRHRzBpNVFuSUVoLTExM1VyWXJHVHYzVnpkYkhpTUpsUmxBalBlSHhhRmJR?oc=5)
-
----
-
-### [肝癌：本港第五大常見癌症 乙肝帶菌者患癌機率高？｜最強生命線‧延伸閱讀](https://news.google.com/rss/articles/CBMirwNBVV95cUxOYXdrYXVDOWdKRjdWUE1VdU1iUWl2bDBBeERla0pWa2Y2c1NmS2JmWHVwOUlVTzRhOWt5ZmpCVS1paXV0enRoc0wwTnBtLUI5d3d0LTcwenVZejV6NDF6M1BlNWRJMUVYVERHdUJhdE9UdjNqaUxZeEo4T1ltMDZUUmQtX3NOSk1NSkcwdFVScGl3T2t5SmFvUUZESmRZaUttcVZxUWE5TDZtbDI1LU8wUl8xX3JiUUZ2NmM5RndWeldZdll3X2N5VU5wWDJpeVZIN1I2QU5yb2NURDNHbFFfdjRiMmdZZ1dZVTRnNGpUaDlhUXd4MWxqMVJrQ0lBTUxJSXRMY2NFTE9penBGOW5oUDB0SHV0R1RCSjV1cEFQUkFfTEVhUjhVcnJtYnZ2c3ctcUhrd3p2X2dTRDdzZ0F2NTVybjkzQ2FZb1h1RE41aGV5V0gydDJWdld2ZUxtN3huQ0tzd3dkbWY5MlpTcnJOY010S0dhWkp5dmxpOEZxTVB2Rm1oTkJ6dzNYMG1IU0MwbEYtNE8xSzI0cVZiSzRESlNQbVBCUkVZLXdITjlPcw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
-
-來源: [TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxOYXdrYXVDOWdKRjdWUE1VdU1iUWl2bDBBeERla0pWa2Y2c1NmS2JmWHVwOUlVTzRhOWt5ZmpCVS1paXV0enRoc0wwTnBtLUI5d3d0LTcwenVZejV6NDF6M1BlNWRJMUVYVERHdUJhdE9UdjNqaUxZeEo4T1ltMDZUUmQtX3NOSk1NSkcwdFVScGl3T2t5SmFvUUZESmRZaUttcVZxUWE5TDZtbDI1LU8wUl8xX3JiUUZ2NmM5RndWeldZdll3X2N5VU5wWDJpeVZIN1I2QU5yb2NURDNHbFFfdjRiMmdZZ1dZVTRnNGpUaDlhUXd4MWxqMVJrQ0lBTUxJSXRMY2NFTE9penBGOW5oUDB0SHV0R1RCSjV1cEFQUkFfTEVhUjhVcnJtYnZ2c3ctcUhrd3p2X2dTRDdzZ0F2NTVybjkzQ2FZb1h1RE41aGV5V0gydDJWdld2ZUxtN3huQ0tzd3dkbWY5MlpTcnJOY010S0dhWkp5dmxpOEZxTVB2Rm1oTkJ6dzNYMG1IU0MwbEYtNE8xSzI0cVZiSzRESlNQbVBCUkVZLXdITjlPcw?oc=5)
-
----
-
-### [23歲千萬美妝網紅血癌病逝！生前曾曝「2大壞習慣」 抗癌7個月仍不敵病魔](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pR3pTOXNxNlhDVzlWZjd5RmswMkdpWEExVWhjSXhUOFRTSUJETXpvczl3dERlb2VDWGZHUks5Y3JEbFNWaUlaQWp2TW81TUVYc3JmOXp5TXJEYXMy0gFiQVVfeXFMTUFDVFRtS2tybjR1TVlEbHhQSjNoZ3FOU2t5YkJBeHRUd1JINVZRT0FPaWxES0dnN3czNmw4LWxpR2JoOXRFczVPQUFkdHItTmx4Mzl5dW82WXhLZXRRcFN4cFE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pR3pTOXNxNlhDVzlWZjd5RmswMkdpWEExVWhjSXhUOFRTSUJETXpvczl3dERlb2VDWGZHUks5Y3JEbFNWaUlaQWp2TW81TUVYc3JmOXp5TXJEYXMy0gFiQVVfeXFMTUFDVFRtS2tybjR1TVlEbHhQSjNoZ3FOU2t5YkJBeHRUd1JINVZRT0FPaWxES0dnN3czNmw4LWxpR2JoOXRFczVPQUFkdHItTmx4Mzl5dW82WXhLZXRRcFN4cFE?oc=5) · [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lWkU4TVhRRzVhOGZYVjYzQW5ZQkVfZ3BJa1BtNldyQmowbm9zWF9OcDZPbThXTmRvODVON3ZuVVJGMkNZZ3VKMVVtOGdCRnVrMEpXNVRmd21tZw?oc=5)
-
----
-
-### [腹瀉一周揭晚期大腸癌 40歲女直腸現8厘米腫瘤 醫揭5大早期症狀](https://news.google.com/rss/articles/CBMiowNBVV95cUxQd1J1ejVfbDZ1OTE1OE1JdFc4TVRxbzhiRzA0bmRRMWFYNWVSODdxZHdBTUlhRUoyeERhR0JwNGVjRy1yQnZvamp5VENjQ3lhNEhjaHNrQjhuWGl5SXZ4ZlZKdWZkLTREN0Z1MzN5b0RCN2N3QmdtVHp0RHVYZGZmVGx6S0dEMkZDTWhVNlJCWXRXeURjbnpkVmdpRHdSMTUzV0Z6VVVFNFZLVW9uTDU1c1Jna3RwU3dJMHRIc0xqaHZXbkVtZ044TncxemJETzBZcmtFcEljSGlKUEtSaWdEbks0SUVpc0pBVmJ4bzktRkt6ektpWV9PazF0SVJIUzJEenNCcDFQeWtlMlRST29yYldfQXhMUl9OQzR4clBZXzFDMDZBRTJpS3dKa09JX1d2eUd4VjlHcWpJSEJQckhTV2ZpMG5WcGw4MGV5UHNyVlMtU0xRNERyYm1vQlNtaWpISjlhTkJMRHNVa2I0cEJ1a1BENTBISkRjSXBRMzY2TDdjT21qajBqV01XVXVxTFV3Y2pQWWFST0NXZGNIWmY4Um5LSQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiowNBVV95cUxQd1J1ejVfbDZ1OTE1OE1JdFc4TVRxbzhiRzA0bmRRMWFYNWVSODdxZHdBTUlhRUoyeERhR0JwNGVjRy1yQnZvamp5VENjQ3lhNEhjaHNrQjhuWGl5SXZ4ZlZKdWZkLTREN0Z1MzN5b0RCN2N3QmdtVHp0RHVYZGZmVGx6S0dEMkZDTWhVNlJCWXRXeURjbnpkVmdpRHdSMTUzV0Z6VVVFNFZLVW9uTDU1c1Jna3RwU3dJMHRIc0xqaHZXbkVtZ044TncxemJETzBZcmtFcEljSGlKUEtSaWdEbks0SUVpc0pBVmJ4bzktRkt6ektpWV9PazF0SVJIUzJEenNCcDFQeWtlMlRST29yYldfQXhMUl9OQzR4clBZXzFDMDZBRTJpS3dKa09JX1d2eUd4VjlHcWpJSEJQckhTV2ZpMG5WcGw4MGV5UHNyVlMtU0xRNERyYm1vQlNtaWpISjlhTkJMRHNVa2I0cEJ1a1BENTBISkRjSXBRMzY2TDdjT21qajBqV01XVXVxTFV3Y2pQWWFST0NXZGNIWmY4Um5LSQ?oc=5)
-
----
-
-### [美國必治妥施貴寶18億美元現金收購Halia Therapeutics，押注血癌新藥 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1sSW1yR054WC0tUnllNnRZV2h0MWE3Ym16UlhDTVdxczQydWljR0RLSnlPdjlWdWtQb0N5bzQyQVl0NVVtY0xQeDQ1X2JtSHhvMVFHNng3YjU4M2c1Q21HTmVMN1p0NkFTQjY2TmNnTUxQbVdYT2tMb1BR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1sSW1yR054WC0tUnllNnRZV2h0MWE3Ym16UlhDTVdxczQydWljR0RLSnlPdjlWdWtQb0N5bzQyQVl0NVVtY0xQeDQ1X2JtSHhvMVFHNng3YjU4M2c1Q21HTmVMN1p0NkFTQjY2TmNnTUxQbVdYT2tMb1BR?oc=5)
-
----
-
-### [討論牆| 戰勝血癌強勢回歸！「巧克力歐巴」車炫承抗癌成功，合體宣美重現Waterbomb 經典名場面 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rc3ljSTlRWkpBU3dyY0w2ZjFMRy1Md3FxcWx4Z19HVmZHTDZBMGdCOVJJYk9weEpldl9aWlo3dzJRMHRQQ2luaW1ySURDSG00Wi0yTzBONWVXN2RNMjVVVGJhZ2Q?oc=5)
-
-2026-12-10 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rc3ljSTlRWkpBU3dyY0w2ZjFMRy1Md3FxcWx4Z19HVmZHTDZBMGdCOVJJYk9weEpldl9aWlo3dzJRMHRQQ2luaW1ySURDSG00Wi0yTzBONWVXN2RNMjVVVGJhZ2Q?oc=5)
-
----
-
-### [HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
-
-來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
-
----
-
-### [美癌症五年存活率達七成創新高 標靶與疫苗迎醫療轉折點 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQVk9TOFFZNVlYYmhxcDRPY0ZoUzVUYUE4Wm5qUFlrcXhybGVVNFBZY3Z1VXhKajBCMktMSW12amxxZ2NVd1BNSU9rWkV3alRGNzEtcV83bGEzT2Q3clk2R2NOUWVCd3MtYlRsZ1E4YjBHNDJ2dUVDYndpU291V2ktVzFQSklBNERNYndhUU10TDlFSDNUTC1yOHVqS2xRU0RYQThxMTlEN3NhV3UwNzhUdzkzenRZY2NSd1pZOFd6a0JsTEp6TnF6YWt2aGVGR3RtX3VQZ3RCakRXMnZ3UzZ6bjA2OHVhR0FyeTZ6dWloSmNjMDRpSHdLN18wWnE5bEZSUFBlcVl2SlJTQWdaS3FYdVU3eTBBaTRyRlZJUGNKLVBSNG9uM1EzbzN2b0N1NUY3ZEZ5aU5XekI?oc=5)
-
-2026-12-10 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L2）</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQVk9TOFFZNVlYYmhxcDRPY0ZoUzVUYUE4Wm5qUFlrcXhybGVVNFBZY3Z1VXhKajBCMktMSW12amxxZ2NVd1BNSU9rWkV3alRGNzEtcV83bGEzT2Q3clk2R2NOUWVCd3MtYlRsZ1E4YjBHNDJ2dUVDYndpU291V2ktVzFQSklBNERNYndhUU10TDlFSDNUTC1yOHVqS2xRU0RYQThxMTlEN3NhV3UwNzhUdzkzenRZY2NSd1pZOFd6a0JsTEp6TnF6YWt2aGVGR3RtX3VQZ3RCakRXMnZ3UzZ6bjA2OHVhR0FyeTZ6dWloSmNjMDRpSHdLN18wWnE5bEZSUFBlcVl2SlJTQWdaS3FYdVU3eTBBaTRyRlZJUGNKLVBSNG9uM1EzbzN2b0N1NUY3ZEZ5aU5XekI?oc=5)
 
 ---
 

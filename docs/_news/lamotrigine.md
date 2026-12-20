@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Lamotrigine 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Lamotrigine 相關新聞
@@ -35,6 +35,96 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [柔佛醫藥保健首座癌症卓越中心落腳新山 力拚2030年全馬設15處樞紐](https://news.google.com/rss/articles/CBMidkFVX3lxTE4zVTU3bUcwS1c1d08zUFpKT3BGaHlWRWp1bDVPSjduNUlwYjBQNmlpNFJOWVpyYVFxeTgtcmZKcGVqN0ZncnNSRUp6dE1welNTT19XYWR0TWcxbGZXR3NOVVY1OG5sOHRzeHcyUDFjZWlVODNOZWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE4zVTU3bUcwS1c1d08zUFpKT3BGaHlWRWp1bDVPSjduNUlwYjBQNmlpNFJOWVpyYVFxeTgtcmZKcGVqN0ZncnNSRUp6dE1welNTT19XYWR0TWcxbGZXR3NOVVY1OG5sOHRzeHcyUDFjZWlVODNOZWc?oc=5)
+
+---
+
+### [三期癌症](https://news.google.com/rss/articles/CBMicEFVX3lxTE52Q0Q3TEZ6N3ZhUXRLX0tHTFFQNzVHTjAwYUNZd05RS1l3UTlGLV9oX19vNzlhMUEtLVlCQ0FKUDdMWmVMdUFlcHZpQ3NOVjBuZVE4Rkp0VU9mbkx4R0s3cWh4cElDU1ZKZE56cDhaRnA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [GOtrip.hk](https://news.google.com/rss/articles/CBMicEFVX3lxTE52Q0Q3TEZ6N3ZhUXRLX0tHTFFQNzVHTjAwYUNZd05RS1l3UTlGLV9oX19vNzlhMUEtLVlCQ0FKUDdMWmVMdUFlcHZpQ3NOVjBuZVE4Rkp0VU9mbkx4R0s3cWh4cElDU1ZKZE56cDhaRnA?oc=5)
+
+---
+
+### [華人飲食文化 癌症研究和治療中心希望之城鑽研重點](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mdkNETTVPY2pLMWZ3VGZpdS1DRHhtcjdkcDBGNzJ6Y0J3MThiNm1lVFNhX3RhbEt4M3dIRDFCODZCRmFnZ0VlOU8wNG5qeTFZMkRFQWZfS2tlSHJZdTNESDhB0gFnQVVfeXFMUHRWZmRNVEJNb2RBNk5hTTByd1U4cmR5MENoY1I1Mnk1cE8wd1VQNE9wZW1IRmp5aUV5TEpRNW83ZzFvV2Y0TjY2d19QNkpZSHFXdl9mSTE2d21ubVJncW9yTXVGMjdTSQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mdkNETTVPY2pLMWZ3VGZpdS1DRHhtcjdkcDBGNzJ6Y0J3MThiNm1lVFNhX3RhbEt4M3dIRDFCODZCRmFnZ0VlOU8wNG5qeTFZMkRFQWZfS2tlSHJZdTNESDhB0gFnQVVfeXFMUHRWZmRNVEJNb2RBNk5hTTByd1U4cmR5MENoY1I1Mnk1cE8wd1VQNE9wZW1IRmp5aUV5TEpRNW83ZzFvV2Y0TjY2d19QNkpZSHFXdl9mSTE2d21ubVJncW9yTXVGMjdTSQ?oc=5)
+
+---
+
+### [東基舉辦聖誕義賣 支持台東癌症篩檢聯盟](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCSnc3MGtXbFVwRnlBVm5CZ3Z5MGZJMllMWkFucGJLTE45N09lcUNXMmZSSnZpYjhwbzdYc2l3ZFF1WnYydmRQcmhSOA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [台灣教會公報新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCSnc3MGtXbFVwRnlBVm5CZ3Z5MGZJMllMWkFucGJLTE45N09lcUNXMmZSSnZpYjhwbzdYc2l3ZFF1WnYydmRQcmhSOA?oc=5)
+
+---
+
+### [《大嘻哈時代 3》睽違三年開播！Canfree 癌症復發仍堅持登台，熊仔感動喊「他是我看過最有勇氣的人」 - COOL-STYLE 潮流生活網](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeHptdWlISVdfcDlLemxDVTZaNU9fRGYya3lTREFjZ1pQMmY1b3hwUk9Oemx2Q2l2WWdNZV9jSWozS0ZVZFpocU1WWERkRWZ4QWQwbnVSeEEwc1VJNFF0bmJIZ2ZiMF9FaGtKZE5zRzNfZmM3Rm5FQ1Roc0N3WmJvZzg3d1MycmVCc2d3enl3WWstQ0VnRDRQclNoazFGbGkwMEZqM1hWTzNXLTlBS1QtbFA3dFRackNxRk0zeHIxc1NOUEgtZ0pNSmdCSzJUQXoxYmxsbkNJOE1kQnNIMThVdFZGeVlxNG9RS0MyTGZxQUw1VTNYNlJldC1wWE91QjRONzM0dUlObGdVM0NmWEY5V0RUY09tTkc4blh6ODVpWjlfbEwza1pHY0NVUnRIc3RhbXVfWTNVQThhd1FQVGdweHNIaTBCdUJRMzZTVWk2dUlYcTc5UkYwVmY1SGdpQVBGMDlqWjBSZmQyQdIB7wJBVV95cUxONEIxTEFubzFWRVVod3BwTlZ2TVFvVnZxank5czAya0hQcHNJNmI0WFV2WHlrT3RsWXk4ZDJMWG9kN2FLWEIyYklIRHBVVFV4M296NGdEeGQxOTBOcWxtTXRmUmdDQ1FudEdOZHVfQUZ2N3pPQmhEYzlJQjRJLXplYTNVeUt0SURoeEJUcy10N3c2UkY0YkJsMDZpRzUzZ3lyN2NXSXRKMERvaWwtNU9lemMxWURLRXZBb3hxNmFmeGxtaU93QVI5dDZ1V0JvbUljaVY5MUJVQUtsVTJKUmxKakFNNjl6Z0hQQTVCNjdEZklaN1V5OUJJaGpjMEVxaGFfSFZ6RkFRNGlpVEN1VFoxVzBmY0N3RTRKUFRXay1zZ2NLZ1g2YUllcl9OeklzYi1nNlBMSDZ2THUxdFhLcnh2Z3JUaDBRR0k3SElZbkkzLW5IdG5KdmRaRHZvWUpZNzIySmotZGc2M1pJWGJfZU84?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [COOL-STYLE 潮流生活網](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeHptdWlISVdfcDlLemxDVTZaNU9fRGYya3lTREFjZ1pQMmY1b3hwUk9Oemx2Q2l2WWdNZV9jSWozS0ZVZFpocU1WWERkRWZ4QWQwbnVSeEEwc1VJNFF0bmJIZ2ZiMF9FaGtKZE5zRzNfZmM3Rm5FQ1Roc0N3WmJvZzg3d1MycmVCc2d3enl3WWstQ0VnRDRQclNoazFGbGkwMEZqM1hWTzNXLTlBS1QtbFA3dFRackNxRk0zeHIxc1NOUEgtZ0pNSmdCSzJUQXoxYmxsbkNJOE1kQnNIMThVdFZGeVlxNG9RS0MyTGZxQUw1VTNYNlJldC1wWE91QjRONzM0dUlObGdVM0NmWEY5V0RUY09tTkc4blh6ODVpWjlfbEwza1pHY0NVUnRIc3RhbXVfWTNVQThhd1FQVGdweHNIaTBCdUJRMzZTVWk2dUlYcTc5UkYwVmY1SGdpQVBGMDlqWjBSZmQyQdIB7wJBVV95cUxONEIxTEFubzFWRVVod3BwTlZ2TVFvVnZxank5czAya0hQcHNJNmI0WFV2WHlrT3RsWXk4ZDJMWG9kN2FLWEIyYklIRHBVVFV4M296NGdEeGQxOTBOcWxtTXRmUmdDQ1FudEdOZHVfQUZ2N3pPQmhEYzlJQjRJLXplYTNVeUt0SURoeEJUcy10N3c2UkY0YkJsMDZpRzUzZ3lyN2NXSXRKMERvaWwtNU9lemMxWURLRXZBb3hxNmFmeGxtaU93QVI5dDZ1V0JvbUljaVY5MUJVQUtsVTJKUmxKakFNNjl6Z0hQQTVCNjdEZklaN1V5OUJJaGpjMEVxaGFfSFZ6RkFRNGlpVEN1VFoxVzBmY0N3RTRKUFRXay1zZ2NLZ1g2YUllcl9OeklzYi1nNlBMSDZ2THUxdFhLcnh2Z3JUaDBRR0k3SElZbkkzLW5IdG5KdmRaRHZvWUpZNzIySmotZGc2M1pJWGJfZU84?oc=5)
+
+---
+
+### [討論牆 | 選手癌症復發！熊仔親揭抗癌故事 《大嘻哈時代3》暖心安排曝光 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fbERyeXo2LVozczhQdE1aM2xJVXRKWGJxZFREYnVvWGVsZ3hCRHJGNTBzOF9mem90VHNMcURvd3plcGl4SFhOeVBVUlExa2F3S2VyemYtMHVTZWp1ZHZKbzRzZWE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fbERyeXo2LVozczhQdE1aM2xJVXRKWGJxZFREYnVvWGVsZ3hCRHJGNTBzOF9mem90VHNMcURvd3plcGl4SFhOeVBVUlExa2F3S2VyemYtMHVTZWp1ZHZKbzRzZWE?oc=5)
+
+---
+
+### [討論牆 | 國人女性癌症發生率第一！掌握3大利器，早期揪出乳房癌細胞 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳房癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
+
+---
+
+### [選手癌症復發！熊仔親揭抗癌故事 《大嘻哈時代3》暖心安排曝光](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qb3JSa1N3YWt1WnJWLVlNT3ZIUXFrcmFKQ004Z09XTjg4a1NkanFZb1JiVi0yaFNhZFlhenU3dkNXZXd5SUtwYk5ySGU2S1hYc1NV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qb3JSa1N3YWt1WnJWLVlNT3ZIUXFrcmFKQ004Z09XTjg4a1NkanFZb1JiVi0yaFNhZFlhenU3dkNXZXd5SUtwYk5ySGU2S1hYc1NV?oc=5)
+
+---
+
+### [名醫看診室》癌症第4期不等於絕症！謝佩穎：仍有治癒個案](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IaEhaMWtDQl9oYWRzZ1FqRU9nNTlGbXhUdG4zdzF1Ty1FSlF1Wm5raVVQSTI1d0pYMmRRS2RiWFhwQjhkb1N0S2ZxRzFUYktuUlZjeTRaMXVVeml0elptUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IaEhaMWtDQl9oYWRzZ1FqRU9nNTlGbXhUdG4zdzF1Ty1FSlF1Wm5raVVQSTI1d0pYMmRRS2RiWFhwQjhkb1N0S2ZxRzFUYktuUlZjeTRaMXVVeml0elptUQ?oc=5)
+
+---
 
 ### [🎧｜B肝病毒測不到仍會得肝癌？高階主管2年半沒追蹤　竟長出5公分腫瘤](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zczBDbGxEclJXbVJMSWVjNlZvNGlCSUVwY3UyZHBIUFFTaVVKTzF5VE44THA0R0RJNllLdXE2SlhvcHBEY2k0NHA3Y1RvYlZFeHpPT0VjNW9YOElKVWhRUndERE7SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
 
@@ -126,6 +216,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [大腸直腸癌一線標靶新試驗 11名患者腫瘤全縮小 - LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">直腸癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
+
+---
+
 ### [PFAS︱60歲男患雙重癌症、女患甲狀腺亢進揭體內PFAS毒素嚴重超標元兇竟是家中常見物教6招排毒自救 - U Food](https://news.google.com/rss/articles/CBMivARBVV95cUxQeXhiQ2k1SFdNSTRWaDQ1Vnd4S3NZYUNLdmVwRWxoNkY0S2g4N1hRNTRpcTQzYmRmZ0Y5NGMxdTZrYXRZb2NNeC0zclZGVU5xRnJvc2E4RUctZXFkaWJxaG5VQzUtR1NTSDdqcm94TXZ5WTJFWGNWZ0UycFVBZmFMY3Bjd1BpY2dhNnhVX2RkYmM2TXk5M1dCVktrNDVzRWlnSmpNWVZ0S25PYnJmMDIyS2MxNmJjbHEzcEI2Nk5rWXBlT0trcFJxOE1NN1VfVFZXY0IzNHN2azVVSUlpU1hJTWQxaVg4Qjc1VVFLdzg3V0tkYm05aV9xQ1ZaZVgtSHBvVUlKaXg1dGs2Y21QRDZIZW53U1dsWDB6V1ZYa2VDV2tuaFExWmlnUTZWUC1Pa3BXcnJCeFRFQ1pEM3lNeFJTU0oxN1RLV2FjZTBBQzVFUE4xbkpNR0hONWtraUl5VlpjaC1lQ3d3MWdWQU1uQ1BURk5EWVBIZ3ZKWU0yS1RjelowLTZWTzdlUUlVaC1FV2ZXb1ktSkFpN2Rqblo2Wl96SE5LcHgtYVprSEZIN0VuNTg2RXJnRHlHNTljcDVzZ0h0MGgzQS1WdjBTYUxZRE43ZTNSZFVsOHJaQUt1RE1JMV96VmV2bFA4VWxCRjJXc2E5QUh0Ri1OejJMMTlsUVE3bjcyYUVHcHlKNDRBeHZkajdvcjc1NGFnLVhVekNJdXBZZExQTWRwNDhvaXZUdzExclJXQnhSd05fSGs5eg?oc=5)
 
 2026-12-15 <span class="news-indication-tag">癌症</span>
@@ -213,6 +313,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「癲癇」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijgNBVV95cUxNNDNYcVdBN3FDc3hmY1V1WFRYalMxblQ2clJUdEE5emk4Yk5vaGtLZXI5Z3FVU0I1bUI4LVpsamc2eGZqRElQb3I3RFBVTWJ2REw2cnhPMEhYYlNVdUtYbmZmczFCaG1Hd0lzWXZ5X3ZrOGN1SEthTEI2ZHNXcWVJNzFwYld6RXRuU0JvdDhRNVFKakNQSFBmNFdFY1VzTS14THlVamVKWUZocjhyX3VsUGtLZWRtODlVM3N2eTl2MWpveVBTaDN0NnZVWDhURGx6bng2dmVuOVNzR25ZSG9Ia21KaXhYSWxoWFVkUTh4SlF6RGJadXBXTnlTV2V0Z1VfaFBHNlg4anU0Z1ZPSlprUEo0LU1CcnJTRkNvSy04eDh5SUh2VUQwcUllR2VYMnMtY0hnWGxPMzl2MjQtY3hxci1NRnE0VjNwc082dlZmVnRGdm9FYXYwRXdKZnRhN0JtZVlETUxHZ3kybzFJR3lrUUV1T0JDX3NNejFwZkxfRDlBQTNwY2Y4aUhiQjRXdw?oc=5)
+
+---
+
+### [抗癌新發現！「偉哥」成分干擾膽固醇攝取 研究： 有助阻斷腫瘤轉移](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNQWVqXy1hV3d3TVlzOUQzZE45OXUyVVhxeDN0SDUxV1g4dE1FaXVRakJNcXg4Q3Q2VXptWjdfMGZmVTJKU0lXbXphdUs4bUN2d2pGME9OWE8yNmdzdTM3Y1ExaHFNbEVZLXlYY3ZpV1VlbzBXOFhUcVFUWGFuVFM0N0ZVSm5fSUhocUZsX25hU0NlOHJQNGtNaVl0RlNGM0hfbWlFT3o1WXNqbEkxRUxxcE1NR3d3bjZtMmRiZldWMWdaUTNLbVM4UDU5TFIyczAtN3kzbkI3dk1qeURXMnRyWHg2bm45SEZuY0FTeUdrV1N4VWNzZG04VGQ1amRnVXowQ1NGUGZ0MVNIa2c0bTQyakJHcnJONzREa0RyMWs5aHEtU2NuelEtcmR2cFg1TVFLcWRpdlFKZ3dnUEFrNHFQaVZRY0thTjJuaXlhalE2TXBTbkRJVExxMURUQmxCZjFTNDlxeEcxTEJxWEJEU1c0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNQWVqXy1hV3d3TVlzOUQzZE45OXUyVVhxeDN0SDUxV1g4dE1FaXVRakJNcXg4Q3Q2VXptWjdfMGZmVTJKU0lXbXphdUs4bUN2d2pGME9OWE8yNmdzdTM3Y1ExaHFNbEVZLXlYY3ZpV1VlbzBXOFhUcVFUWGFuVFM0N0ZVSm5fSUhocUZsX25hU0NlOHJQNGtNaVl0RlNGM0hfbWlFT3o1WXNqbEkxRUxxcE1NR3d3bjZtMmRiZldWMWdaUTNLbVM4UDU5TFIyczAtN3kzbkI3dk1qeURXMnRyWHg2bm45SEZuY0FTeUdrV1N4VWNzZG04VGQ1amRnVXowQ1NGUGZ0MVNIa2c0bTQyakJHcnJONzREa0RyMWs5aHEtU2NuelEtcmR2cFg1TVFLcWRpdlFKZ3dnUEFrNHFQaVZRY0thTjJuaXlhalE2TXBTbkRJVExxMURUQmxCZjFTNDlxeEcxTEJxWEJEU1c0?oc=5)
 
 ---
 
@@ -423,116 +533,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
 
 來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
-
----
-
-### [HER2陽性乳癌術後殘存腫瘤 抗體藥物複合體成升級治療關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeGtLdEJ4WkVFbVJWU21wTDhmd21uclczX0FBUTlCWVktNVJSTWJTVGlIUGxvZXFicVdvaTBvcXhhUVRyX3pkUEJnbUFfbGdNVXB5aFlhRWhObTNDdTZJNzhnTnFOQWcyZG9ZdjBnaEN6bUJhVEtaN3VrNnFKd0xmX05Pc3pTd1ZnTHVmWS1KazlROHd2VHJfSW1NemU3aVgzZFQzczJlZGVMVlphc0Y3bm9jLVhHUmFLM1Z6WkdSYmFXN2dLMkM5dThTSTR2anpvRm91bzBxTTFaeUZnTEJCT1ZGMnE3OUpuZUxmYjV5RWdyZGx0QlM2dTViVkJCQUw1NlQ0QjVrZXp2aC1MT3RPWm9uNkNKUWszZXk3NVdxNkxjNzJnY1NOWG55ellKRmo4TmNNbU1SOWFUNlZhQnFrSFJ2dDZ2c2FnNWllOVZ3aC1rcVIwTVZqbVNQdFhtVFUtckZ0MERSRUo5R3NEZHc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">HER2陽性乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNeGtLdEJ4WkVFbVJWU21wTDhmd21uclczX0FBUTlCWVktNVJSTWJTVGlIUGxvZXFicVdvaTBvcXhhUVRyX3pkUEJnbUFfbGdNVXB5aFlhRWhObTNDdTZJNzhnTnFOQWcyZG9ZdjBnaEN6bUJhVEtaN3VrNnFKd0xmX05Pc3pTd1ZnTHVmWS1KazlROHd2VHJfSW1NemU3aVgzZFQzczJlZGVMVlphc0Y3bm9jLVhHUmFLM1Z6WkdSYmFXN2dLMkM5dThTSTR2anpvRm91bzBxTTFaeUZnTEJCT1ZGMnE3OUpuZUxmYjV5RWdyZGx0QlM2dTViVkJCQUw1NlQ0QjVrZXp2aC1MT3RPWm9uNkNKUWszZXk3NVdxNkxjNzJnY1NOWG55ellKRmo4TmNNbU1SOWFUNlZhQnFrSFJ2dDZ2c2FnNWllOVZ3aC1rcVIwTVZqbVNQdFhtVFUtckZ0MERSRUo5R3NEZHc?oc=5)
-
----
-
-### [張文宏：未來二十年，很多人不是死於腫瘤，而是死於這種疾病](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnJDN2pIdmVHdzJ1ZXRoVnBqX04tWnItUTZFbWdCd2EwTVFQMDJwcFY2VFBvSVFiUWZxaDNYcGpOS2FzaTJHaVpuTi1SN3p1OUl1bzFKTTNEQ2JpOXF6cnh4azA1UnU5eWRibjB5MGlhMHdkay1oMWg3bzhLeUZqREFmTVlHV2FfS29lLXRYMA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [鉅亨號](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnJDN2pIdmVHdzJ1ZXRoVnBqX04tWnItUTZFbWdCd2EwTVFQMDJwcFY2VFBvSVFiUWZxaDNYcGpOS2FzaTJHaVpuTi1SN3p1OUl1bzFKTTNEQ2JpOXF6cnh4azA1UnU5eWRibjB5MGlhMHdkay1oMWg3bzhLeUZqREFmTVlHV2FfS29lLXRYMA?oc=5)
-
----
-
-### [乳房腫瘤追蹤7年倍增卻怕開刀留疤？ 醫：真空輔助微創手術兼顧治療與美觀 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaWJ4OHBUSmo2Q2w2aUJIdXhPY3J2QmJJWDBiY2lsTG55MktGMHJwcFlyR0lKOE9RdkxfY1B4RXAtVERPTWJJMmZDaGotTlFUeHY5RkpZTVBCMjdHU2FtbFhqNmxNWmdfV3lTdHVoOE9jUEdiMlc5WXJKcjdhalhoVm80YWF2QTYzS0ZTMzBBQWNnXzgxT205WmY0alNac0dqa0RicW5qd2dBNWRtaGtOeTczQjFtRkZHa0tOR1VoX1VEeDEzT3k5LTYtclViZXdDektNZG9uUjFma2ZqWmlRdncwa2FkaXdmN1otUHEwNmZ3VkNqLWNPWEJtSzBSVzhzRmxkX25uYkNfNjNnN0xGM2NvZTAwcGJhX19KTHlrUXg0NlNiZmJyWVJEU3c4dlZoRnRIdXNTaldNUU5IeEZVRWVYMnc1dUpKb1RCYjdFYXF0OGNSc0tYc3UySDlRR3RtTTd4VkFXQmE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaWJ4OHBUSmo2Q2w2aUJIdXhPY3J2QmJJWDBiY2lsTG55MktGMHJwcFlyR0lKOE9RdkxfY1B4RXAtVERPTWJJMmZDaGotTlFUeHY5RkpZTVBCMjdHU2FtbFhqNmxNWmdfV3lTdHVoOE9jUEdiMlc5WXJKcjdhalhoVm80YWF2QTYzS0ZTMzBBQWNnXzgxT205WmY0alNac0dqa0RicW5qd2dBNWRtaGtOeTczQjFtRkZHa0tOR1VoX1VEeDEzT3k5LTYtclViZXdDektNZG9uUjFma2ZqWmlRdncwa2FkaXdmN1otUHEwNmZ3VkNqLWNPWEJtSzBSVzhzRmxkX25uYkNfNjNnN0xGM2NvZTAwcGJhX19KTHlrUXg0NlNiZmJyWVJEU3c4dlZoRnRIdXNTaldNUU5IeEZVRWVYMnc1dUpKb1RCYjdFYXF0OGNSc0tYc3UySDlRR3RtTTd4VkFXQmE?oc=5)
-
----
-
-### [乳房良性腫瘤一定要留長疤？ 醫解析微創vs傳統手術優缺點與適用條件 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxQQXF6QVJZbkRyR19xNzcyb3EyMVB5SVZtQ1YxTVBYbC1ZVnVaLUdwWWRVTWJES3JXdFpSNlhkR1VzdDJqRmJzM2k5b3pMUU9vR3Z5SXN3SzM4LVhvYzh2b19pRDdlVXBhTk1lQ1lzcXFHTUhmLVpoTHZWQU51dU5YaXFMaUxmTEZYVUZwR2V3VjNLWU1DWXMwUHFzV0phOWtTcDZzdks4WjB5cVd6QkhyNzZ6cURELWxsU1RYSHNjMG1iaUJTaG5SVGJJVTd4TkRFdk5LTzJHY2VyWDJDYWhMbWZDZF8wYnY1TUNOOWlEb0otTVhKNWt2ZXR6SGw5MkVNNFBpWHZHVmg2bVQtaUYtMFNyMmtQTHlmZVF0MG5iX0hnMk1ZeXJqTEV6dWN1dnlXVjRMU0lNOVZPMlNyRE9JdUFBQ2FuWHdLWFMwNjZGRUFKcDRGaXRxTE9DeVZnZmZ6MWNjZFU4ZUdhT1c4UzBLQ3AzUF9GWWtaYm4yYXoyeFlQeVFGUENJWV9sS3ZlMU0?oc=5)
-
-2026-12-08 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxQQXF6QVJZbkRyR19xNzcyb3EyMVB5SVZtQ1YxTVBYbC1ZVnVaLUdwWWRVTWJES3JXdFpSNlhkR1VzdDJqRmJzM2k5b3pMUU9vR3Z5SXN3SzM4LVhvYzh2b19pRDdlVXBhTk1lQ1lzcXFHTUhmLVpoTHZWQU51dU5YaXFMaUxmTEZYVUZwR2V3VjNLWU1DWXMwUHFzV0phOWtTcDZzdks4WjB5cVd6QkhyNzZ6cURELWxsU1RYSHNjMG1iaUJTaG5SVGJJVTd4TkRFdk5LTzJHY2VyWDJDYWhMbWZDZF8wYnY1TUNOOWlEb0otTVhKNWt2ZXR6SGw5MkVNNFBpWHZHVmg2bVQtaUYtMFNyMmtQTHlmZVF0MG5iX0hnMk1ZeXJqTEV6dWN1dnlXVjRMU0lNOVZPMlNyRE9JdUFBQ2FuWHdLWFMwNjZGRUFKcDRGaXRxTE9DeVZnZmZ6MWNjZFU4ZUdhT1c4UzBLQ3AzUF9GWWtaYm4yYXoyeFlQeVFGUENJWV9sS3ZlMU0?oc=5)
-
----
-
-### [癌症原來真係有樣睇！醫生搭𨋢察覺同事面色異常暗沉勸做腸鏡驚揭患大腸癌3大典型癌症面相公開 - UHK 港生活](https://news.google.com/rss/articles/CBMi4ARBVV95cUxONkdSQW1ERGhmdU5LVTd0UlFScnBMMkxNaElPREd4MDZra255dDVrM2dFdTNYTEI0MHVVMTJwNlY2QW1ISmFKaWgtTHNNNlEyNHhCVXhsaFVjTDNzVldSOHFST250aFNRcElBVWNCQ2lsdzBnclc4ei1wZWZ4eEJGXzlmMnZYZ2puWlZ0bWV1cnN6OFVvWmVYYnU3Q2JZWVBRdV95cEdwLWR5dGE4TVJGamZfWnBKZUxRY2loQlFkc0g3N2RSUkFnclI5MGROQ2MyS21YLW9WQVc5WVVKWjNXeUJEYjBhWjJQaXhrc3ltUm1xcFZVMHBKZ1B0bm1jTVJ2bW9IY2FOVnhDMjVlZ3ZVQnFQTnBPOUM1Z2xmMmVMRjV6Q2ZrZnYteHJ3STdra2NYdnlaTE5UQVBMUEVNRFNEbDZwbk1DUF9vR0loT3FmRVE3TmlNTU1xc1M0SnQtQkQ4b09WaFZMUU1xSnptN3czczFIM1FQT08tQ3Q1UWJfaDRYbTVCb1BHcnRVXzFXWnRnYzU1UloxcmIyMHB2aXUtUm5GRmQyWFAxWnpNN29EOTlwdEVLdTJJVlppcjdIMEk4RmRsZ3Q0RlZlWGRVcUg5ZzFvYWZpRDQ4cUNtQmg0UEE3Vl9WRFJpaDVNeXZ0R3ZsaFAwQnk5TGZBclhUVTFVUFVObWpYRXBOVHFnTjFlQWl5UFo2RXZCWTBpejg2Z0kxS0ktWXU1ZU5QSWJuYjFvaXYwRDZ3bTQwdkNhS2NiQUhyemVzNW44Z3dIUzYxVWZhQTVheFpXWXRtSVcwSVZmVw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [UHK 港生活](https://news.google.com/rss/articles/CBMi4ARBVV95cUxONkdSQW1ERGhmdU5LVTd0UlFScnBMMkxNaElPREd4MDZra255dDVrM2dFdTNYTEI0MHVVMTJwNlY2QW1ISmFKaWgtTHNNNlEyNHhCVXhsaFVjTDNzVldSOHFST250aFNRcElBVWNCQ2lsdzBnclc4ei1wZWZ4eEJGXzlmMnZYZ2puWlZ0bWV1cnN6OFVvWmVYYnU3Q2JZWVBRdV95cEdwLWR5dGE4TVJGamZfWnBKZUxRY2loQlFkc0g3N2RSUkFnclI5MGROQ2MyS21YLW9WQVc5WVVKWjNXeUJEYjBhWjJQaXhrc3ltUm1xcFZVMHBKZ1B0bm1jTVJ2bW9IY2FOVnhDMjVlZ3ZVQnFQTnBPOUM1Z2xmMmVMRjV6Q2ZrZnYteHJ3STdra2NYdnlaTE5UQVBMUEVNRFNEbDZwbk1DUF9vR0loT3FmRVE3TmlNTU1xc1M0SnQtQkQ4b09WaFZMUU1xSnptN3czczFIM1FQT08tQ3Q1UWJfaDRYbTVCb1BHcnRVXzFXWnRnYzU1UloxcmIyMHB2aXUtUm5GRmQyWFAxWnpNN29EOTlwdEVLdTJJVlppcjdIMEk4RmRsZ3Q0RlZlWGRVcUg5ZzFvYWZpRDQ4cUNtQmg0UEE3Vl9WRFJpaDVNeXZ0R3ZsaFAwQnk5TGZBclhUVTFVUFVObWpYRXBOVHFnTjFlQWl5UFo2RXZCWTBpejg2Z0kxS0ktWXU1ZU5QSWJuYjFvaXYwRDZ3bTQwdkNhS2NiQUhyemVzNW44Z3dIUzYxVWZhQTVheFpXWXRtSVcwSVZmVw?oc=5)
-
----
-
-### [乳房腫瘤7年大一倍 女怕開刀留長疤 微創0.5公分傷口完整除瘤](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GYm9aM1NVNEtxTDVrOXpZYjFHaFRPSHNSWVNyajVaMmhCVm9Mem1ocDlBUzR0NUlQb2RRWjhBQTV0enpXRjg3Y09EX0ZjVV8zMVc3RzZFN1IwRXF3R19hbkVR0gFiQVVfeXFMTUZib1ozU1U0S3FMNWs5elliMUdoVE9Ic1JZU3JqNVoyaEJWb0x6bWhwOUFTNHQ1SVBvZFFaOEFBNXR6eldGODdjT0RfRmNVXzMxVzdHNkU3UjBFcXdHX2FuRVE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GYm9aM1NVNEtxTDVrOXpZYjFHaFRPSHNSWVNyajVaMmhCVm9Mem1ocDlBUzR0NUlQb2RRWjhBQTV0enpXRjg3Y09EX0ZjVV8zMVc3RzZFN1IwRXF3R19hbkVR0gFiQVVfeXFMTUZib1ozU1U0S3FMNWs5elliMUdoVE9Ic1JZU3JqNVoyaEJWb0x6bWhwOUFTNHQ1SVBvZFFaOEFBNXR6eldGODdjT0RfRmNVXzMxVzdHNkU3UjBFcXdHX2FuRVE?oc=5)
-
----
-
-### [日本研發合成糖導航奈米顆粒 mRNA 癌症疫苗精準直擊免疫細胞 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNUlpFT2NTNWFvaWVNb041UEc5YTB6ZHk4bDBpd0FSa3M0SFhVc1FvUU1uZFRfYkZseENHTnNwdFhFMjVvUGxpNXY4NGRvOVE2WXUyS0poVU5sVGxJX05hSmc3b3JyV19OYTRFYWYyQWE2Q2FkaDhYazhHZGsyMXRYbjNCajhQLXF4REd6QWhDcUt5SWd4TW9DREVNRmJXUi05ck5BS2xORllPOC1qZ3JCOHVyTE4wUFhaZUhfRm1XMmMzakJCRTlxWDk4UWEybnE1SjlaMTJCMFhiSWJLcG9OXy04VjlKdkJYbnBXVE93UjNPdlRjTVZQM0FKcGNqcmZCSUJlVVBFZzlmamJsWGhKS3BiRWNQN3pRNVF0Vm5BVmY1YV8xRkRWbU5FZURDMVVwNVJ4czBJT0h5OG8yQ1RtM0k0bGY2XzREaVEtZzNWRmxPWUExZUZ2aU9xcmVKTkhFQm9XMU16RmxsWHFDSlNV?oc=5)
-
-2026-12-08 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNUlpFT2NTNWFvaWVNb041UEc5YTB6ZHk4bDBpd0FSa3M0SFhVc1FvUU1uZFRfYkZseENHTnNwdFhFMjVvUGxpNXY4NGRvOVE2WXUyS0poVU5sVGxJX05hSmc3b3JyV19OYTRFYWYyQWE2Q2FkaDhYazhHZGsyMXRYbjNCajhQLXF4REd6QWhDcUt5SWd4TW9DREVNRmJXUi05ck5BS2xORllPOC1qZ3JCOHVyTE4wUFhaZUhfRm1XMmMzakJCRTlxWDk4UWEybnE1SjlaMTJCMFhiSWJLcG9OXy04VjlKdkJYbnBXVE93UjNPdlRjTVZQM0FKcGNqcmZCSUJlVVBFZzlmamJsWGhKS3BiRWNQN3pRNVF0Vm5BVmY1YV8xRkRWbU5FZURDMVVwNVJ4czBJT0h5OG8yQ1RtM0k0bGY2XzREaVEtZzNWRmxPWUExZUZ2aU9xcmVKTkhFQm9XMU16RmxsWHFDSlNV?oc=5)
-
----
-
-### [惡性腦瘤免疫治療露曙光 美研究啟動蛋白開關助殺腫瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPaVA2cUM0akZWYTZwVWtyT1ZPeW9BcTdGMEJ0Z1AxQWdhNkRDZjkxbGdTZThxZHUzQklFemdMZXgzX0JCMENFLXloTU1TdnV3SXVtVVJQOHpxTmpBWVM3U1h5bHd2M1Q5a2ptSlB4YzNpUlBXZ21ncFNzX2lEOFlJc1ZPYlB6SkJiMThaamd2emdnTHNzQ2IyU004bE5QSmRLcUpoQkI0N2ZUeG5Ta2RIMVZCUVNZVThEdy1sdFpnbjZWZlNSR3JDZkhHakpoUzFxR3gwUjlVd294SjVnRm4wY0xEUjBEejU5QTJYXzNjOHl5czJPZkFJTW1oeUh1dHRDWW14Z3liaWVBaDJVWDZUTHUxTWZHU1ZMN2FWanNIQnN5UFVveW83eU1faWs5Ukx1WTVwWEZFXzZmMmlHclYwWlUxV0pzcmF3MHU3U3loTVFUdDlGazIwcWhXSVNTTXZHMDRVSWxtcDc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPaVA2cUM0akZWYTZwVWtyT1ZPeW9BcTdGMEJ0Z1AxQWdhNkRDZjkxbGdTZThxZHUzQklFemdMZXgzX0JCMENFLXloTU1TdnV3SXVtVVJQOHpxTmpBWVM3U1h5bHd2M1Q5a2ptSlB4YzNpUlBXZ21ncFNzX2lEOFlJc1ZPYlB6SkJiMThaamd2emdnTHNzQ2IyU004bE5QSmRLcUpoQkI0N2ZUeG5Ta2RIMVZCUVNZVThEdy1sdFpnbjZWZlNSR3JDZkhHakpoUzFxR3gwUjlVd294SjVnRm4wY0xEUjBEejU5QTJYXzNjOHl5czJPZkFJTW1oeUh1dHRDWW14Z3liaWVBaDJVWDZUTHUxTWZHU1ZMN2FWanNIQnN5UFVveW83eU1faWs5Ukx1WTVwWEZFXzZmMmlHclYwWlUxV0pzcmF3MHU3U3loTVFUdDlGazIwcWhXSVNTTXZHMDRVSWxtcDc?oc=5)
-
----
-
-### [愛爾蘭研究揪出乳癌擴散幫凶 阻斷凝血蛋白讓腫瘤轉移大降近八成 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNNkNqSm5NcURsYW5uZmRESXlWb095VVFmaWxZVGpSU0VKSG9WUk4zY3dWdThHb2MtWnhsNDcyaDhFeDl2R3hUU0w4cnQ4Rm55UEF5TE9DMkVudGNMLVpiRVRIZnFIR0JMMXNKZTQ1am9XaGxEUk80cEk5QVdZTnljeE9iS3JTODg2Umo1Y25zOHFZV1VmeGJfMkVPeEJjVkNGTXNoZnFEN0FNcDJIeTBOUTloa2FIMnZkTkptX0ZrVmJLM3JqYkZ4bEQ2eDRmX0NPRXlmQjJLTDFrVVpkajEyVVZHMWZmSFozazZNMmlBYUl3Q0tYVTNUWl9qWHJXNFdyRWpnZEkzRmRCbU5UTlNKa0NmTkpyRHpIMnFta1FqZVluX0VMejkxelhwY01UMUJ1Zk9rcC1TMXdYTE5IbzVVRmhiWTMxODZZMG9xTWV1MjVCcmtpLUxqNnJIaFFoQWQzZFM5T18yM1RGVFJwamRJWVBiZzlZV0lGTzRBeE9jLVlqMXZRU1E4SFBsLWFYcE5QVVlVOHJqT2pxRWwzS3k2U0MyTDA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNNkNqSm5NcURsYW5uZmRESXlWb095VVFmaWxZVGpSU0VKSG9WUk4zY3dWdThHb2MtWnhsNDcyaDhFeDl2R3hUU0w4cnQ4Rm55UEF5TE9DMkVudGNMLVpiRVRIZnFIR0JMMXNKZTQ1am9XaGxEUk80cEk5QVdZTnljeE9iS3JTODg2Umo1Y25zOHFZV1VmeGJfMkVPeEJjVkNGTXNoZnFEN0FNcDJIeTBOUTloa2FIMnZkTkptX0ZrVmJLM3JqYkZ4bEQ2eDRmX0NPRXlmQjJLTDFrVVpkajEyVVZHMWZmSFozazZNMmlBYUl3Q0tYVTNUWl9qWHJXNFdyRWpnZEkzRmRCbU5UTlNKa0NmTkpyRHpIMnFta1FqZVluX0VMejkxelhwY01UMUJ1Zk9rcC1TMXdYTE5IbzVVRmhiWTMxODZZMG9xTWV1MjVCcmtpLUxqNnJIaFFoQWQzZFM5T18yM1RGVFJwamRJWVBiZzlZV0lGTzRBeE9jLVlqMXZRU1E4SFBsLWFYcE5QVVlVOHJqT2pxRWwzS3k2U0MyTDA?oc=5)
-
----
-
-### [自由開講》成立癌症新藥基金，象徵著台灣國家藥品政策的新格局](https://news.google.com/rss/articles/CBMiYkFVX3lxTFByZFZ3STlaazdnOTllSGJXbzhIVzZXZzZnZS0zOUo4c2gySnhBbkhDbmRwZUxuSE5GQU00Q0JZUVBuVXlPTjJwMzAxUGJRS1dSdFRzakdDN0lDNnhYSjlJdEhB0gFnQVVfeXFMTWFzdUZhRGpSbE9qanNmTGhWN1JXY18ybFdDc1RySDBjUXY2ek9oUnpVRlh2Y3Y1U1RzSkdJOElEdl9BdWREUXhyRVVNZnZaY3B5cEt3QVU2aVNJZ0trLWhtVFBOdjd4dw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFByZFZ3STlaazdnOTllSGJXbzhIVzZXZzZnZS0zOUo4c2gySnhBbkhDbmRwZUxuSE5GQU00Q0JZUVBuVXlPTjJwMzAxUGJRS1dSdFRzakdDN0lDNnhYSjlJdEhB0gFnQVVfeXFMTWFzdUZhRGpSbE9qanNmTGhWN1JXY18ybFdDc1RySDBjUXY2ek9oUnpVRlh2Y3Y1U1RzSkdJOElEdl9BdWREUXhyRVVNZnZaY3B5cEt3QVU2aVNJZ0trLWhtVFBOdjd4dw?oc=5)
-
----
-
-### [Agenus在2026年ESMO亞洲大會上報告BOT+BAL在五種過去對免疫治療抗藥之癌症中的長期生存獲益與廣泛臨床活性 - Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。24 則新聞、14 個相關藥物。"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 糖尿病 (diabetes mellitus) 相關新聞
@@ -86,7 +86,7 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [食量變大「體重反而下降」？醫揭1疾病警訊別只想到糖尿病- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1dzYmRzZDJGRTVCdGtQcm9fb1AwUFpOeXZGaHE1bXQ1NEJNRi0xTkFBVzdDWE5mWWRWMHM5aWgzWE0zQ3owVjB3MTRaQ1FnMW50VDU1QUtrZzhPNUZYYnZUSEdzMXppaE5uMzRQa0JNeTllWFhPVC1uTmE3SEktal9hNV9BaDBmT0pYTGhGUEJCUQ?oc=5)
+### [食量變大「體重反而下降」？醫揭1疾病警訊 別只想到糖尿病 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1dzYmRzZDJGRTVCdGtQcm9fb1AwUFpOeXZGaHE1bXQ1NEJNRi0xTkFBVzdDWE5mWWRWMHM5aWgzWE0zQ3owVjB3MTRaQ1FnMW50VDU1QUtrZzhPNUZYYnZUSEdzMXppaE5uMzRQa0JNeTllWFhPVC1uTmE3SEktal9hNV9BaDBmT0pYTGhGUEJCUQ?oc=5)
 
 2026-12-15
 

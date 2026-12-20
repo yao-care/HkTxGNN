@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Dronedarone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Dronedarone 相關新聞
@@ -133,6 +133,26 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [台灣中風患者別只顧復健 亞東研究：治睡眠呼吸中止症恢復差1倍 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5RQ1VkMW9sQ3NkQXBkSnJRclZzT3JmWmVveFFKM3RtemptNGRsMGp5ZUZqTzl3b3ZwRFg3S0Z5UjlJNE8zTkwxZ1l6QlFCWnZvWEYzMjBTUi1KSDg1MzVaLVYya0hCcHpDWnNjUnlXdzFLTkRoTFRB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5RQ1VkMW9sQ3NkQXBkSnJRclZzT3JmWmVveFFKM3RtemptNGRsMGp5ZUZqTzl3b3ZwRFg3S0Z5UjlJNE8zTkwxZ1l6QlFCWnZvWEYzMjBTUi1KSDg1MzVaLVYya0hCcHpDWnNjUnlXdzFLTkRoTFRB?oc=5)
+
+---
+
+### [睡覺打呼突然沒聲音要小心！醫揭恐是睡眠呼吸中止症，中風患者更要注意心臟負擔](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uVHc2Tk80dE45OVBJM2JkN2pvVGhXS3JYSEZSTU9WSTUwTERiRkZ6cndvR0FLbmVVUDZJRDBwcU1FcDk5T0NxSGVtRDZsNDJZQi1N?oc=5)
+
+2026-12-16 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uVHc2Tk80dE45OVBJM2JkN2pvVGhXS3JYSEZSTU9WSTUwTERiRkZ6cndvR0FLbmVVUDZJRDBwcU1FcDk5T0NxSGVtRDZsNDJZQi1N?oc=5)
+
+---
+
 ### [眼睛也會中風？單眼無痛性視力下降恐是警訊！ 視網膜靜脈阻塞關鍵五問，眼科醫師詳解治療與健保攻略](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMm9uSmkzNmZMTUY1cE92OG9NeXNNZlRmVTduOGxmSlRjMzhLSzNHLUh5T0RnNUwyMklGZ1RVR1drR0VuWG1oRU1WbzhYYVFvNmtmZFN2ZmlyanEzOE9UZERwMExUVlVEdlhPNzBoVHpXN2NvbFFiX0lMYkFIODdaZEFSWTUtX2YwU1E?oc=5)
 
 2026-12-16 <span class="news-indication-tag">中風</span>
@@ -160,6 +180,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「心房顫動」→ 原適應症</span>
 
 來源: [GeneOnline](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVndYY0tQdFcwYmRJRUZhQkdsNmVCajFKeFkxY1ZkbFFQSmIwSWt3QmtSM1VoNTN0Ykt2VWhSNkdZNXp5Z2szTVYtbTVrQUxtTjdpZ0pzRjE3MEVTVjZHRUlwcnRMX3hUMlQtakt1T0xEczJ4NkJHYnotTEhBRGo1QnVZMklndUIzelBF?oc=5)
+
+---
+
+### [中風患者睡眠呼吸中止症不容忽視 亞東研究：CPAP治療一年觀察心臟與神經功能變化](https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtOUpPWTJhTVdhZXltbktPMEs3eHcxTzBnMEpiWEdneUhRVGlFMi1LUDJlSmhMVHAtVG5SZlNCdjgzaHhUUkE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
+
+來源: [暢NEWS](https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtOUpPWTJhTVdhZXltbktPMEs3eHcxTzBnMEpiWEdneUhRVGlFMi1LUDJlSmhMVHAtVG5SZlNCdjgzaHhUUkE?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「心房顫動」→ 原適應症</span>
 
 來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQRDZpbHNiS0l6Tk1IZjd3cF9sTm1zNEp0MFpCdlQzdWNOVnBmZlpMcFVkeUY0ZzExNVlPTE12LWpOUHNxZl9CcVpEZXBiTGoxZ1V0UUdUUmxmTVo3eUIxSy1YeV85WnpuRjVKQ1ZiOE5iRXhIZkNNd0VpeGtQb3hESERDMHJ3OE91RC11OUVoYXhtQk93TzhNWU1GZWM0Q3VaSDVwUjk4WmVYRy1kMEQ0NmpwZFRLSnF1TV9QbjJwY1VYclEyeGs0cEJTQU9hNTdzbDZ4VnUzTlJUOFNabVU5QmVRMm9aRnk1TTNieFZIZ3NoZWdLdy04OFRiY3RqMXVyYUVqQkZGYzhKaUFaZHZRdWowVFRCV2RTR05nMXF6RGhBNEthZE9YMWpKWnJuZFYzd0FuN0l1dFlqcWR2Q1dPUHVKMUhUM0YwQkFBcXlDSVNXVWRCLVJfRUZiNTNNSmRGdzBMVjYxWQ?oc=5)
-
----
-
-### [心房顫動反覆發作恐增中風風險 亞東醫院引進雙能量消融新技術](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UYzdOMmtYaDJ5ZkF4bzFZTDUwS0tEaEhvVnhiemhJTUJmcjZyUWg3MExIU0VvLVhYQnVVM2lLSE5PZ1paRV9mbHIwYlBSX0cwOUs4UFY4azJucEVVMGRN0gFfQVVfeXFMTlRjN04ya1hoMnlmQXhvMVlMNTBLS0RoSG9WeGJ6aElNQmZyNnJRaDcwTEhTRW8tWFhCdVUzaUtITk9nWlpFX2ZscjBiUFJfRzA5SzhQVjhrMm5wRVUwZE0?oc=5)
-
-2026-12-07 <span class="news-indication-tag">心房顫動</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「心房顫動」→ 原適應症；「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UYzdOMmtYaDJ5ZkF4bzFZTDUwS0tEaEhvVnhiemhJTUJmcjZyUWg3MExIU0VvLVhYQnVVM2lLSE5PZ1paRV9mbHIwYlBSX0cwOUs4UFY4azJucEVVMGRN0gFfQVVfeXFMTlRjN04ya1hoMnlmQXhvMVlMNTBLS0RoSG9WeGJ6aElNQmZyNnJRaDcwTEhTRW8tWFhCdVUzaUtITk9nWlpFX2ZscjBiUFJfRzA5SzhQVjhrMm5wRVUwZE0?oc=5)
-
----
-
-### [有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍](https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5)
-
-2026-12-07 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5)
-
----
-
-### [56歲男不明原因中風？隱形心律不正竟是元兇 出現3症狀及早就醫](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KVzZuNGt4TGVJd2t0TnE0VHJFRnBhTnJ2Yk4ydi0zZUdseEZnLThrNk01UjJ4aEhpUDFEY0lET1U2aUFwS1N1eGZtbDZkQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KVzZuNGt4TGVJd2t0TnE0VHJFRnBhTnJ2Yk4ydi0zZUdseEZnLThrNk01UjJ4aEhpUDFEY0lET1U2aUFwS1N1eGZtbDZkQQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "皮膚癌 (skin cancer) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "皮膚癌 (skin cancer) 的相關健康新聞報導。1 則新聞、1 個相關藥物。"
+description: "皮膚癌 (skin cancer) 的相關健康新聞報導。2 則新聞、1 個相關藥物。"
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-20
 ---
 
 # 皮膚癌 (skin cancer) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="皮膚癌 (skin cancer) 有什麼相關新聞？">
-<strong>皮膚癌 (skin cancer)</strong> 目前有 <strong>1 則</strong>相關新聞報導，1 個相關藥物。
+<strong>皮膚癌 (skin cancer)</strong> 目前有 <strong>2 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [皮膚癌基金會預計在2026年提供近2,700次篩檢。 - The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1AyN3RtY2FuTHVHVEpkSWRFallUSjBwOUZlMkRHeDVhajBVcFJ5NkllYmRxQS02cjRuRW5mVG5BWG1Td1ZDLXo3TzlpX0ZPOVZnWld4bUxKS08wVmUwdzY4ZU1rTG9oaFVUTmtlX0RqU3pJQUtLeFlkdXJwNGMzR3hGaGp4OWx6Q3BhbWxoZXJPM3dYS2I2b0I3NWZtVlFneENhZ3FTVWU?oc=5)
+
+2026-12-17
+
+來源: [The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1AyN3RtY2FuTHVHVEpkSWRFallUSjBwOUZlMkRHeDVhajBVcFJ5NkllYmRxQS02cjRuRW5mVG5BWG1Td1ZDLXo3TzlpX0ZPOVZnWld4bUxKS08wVmUwdzY4ZU1rTG9oaFVUTmtlX0RqU3pJQUtLeFlkdXJwNGMzR3hGaGp4OWx6Q3BhbWxoZXJPM3dYS2I2b0I3NWZtVlFneENhZ3FTVWU?oc=5)
+
+---
 
 ### [旅遊剪髮意外救一命！理髮師驚見「怪痣」急提醒　男客就醫確診皮膚癌 | 國際 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kampGa1FjaDJ5NkstZUUzcUFmWlZLc1FIdmJhQUQ3SXhDTG5Md3RybEdORXZZaTI1SHlKOGhFd0hGRVJTOS1OTTBoUVU0UVHSAVRBVV95cUxQaXFtR213c3ZuSHFXUjFCbWVuWlRlNDhTcEwtTGZUOWg4eUlYSGpYZWdtcEtkTE52SDd5bGNKQkw5d3NDUUR1bFdULUs1Z1JVWkhhbzA?oc=5)
 

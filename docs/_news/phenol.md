@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Phenol 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/phenol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-20
 ---
 
 # Phenol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Phenol 有什麼相關新聞？">
-<strong>Phenol</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Phenol</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（10 則）
+
+### [討論牆 | 治療異位性皮膚炎不只要有效、還要快速！醫解析 3 大機轉，精準打破惡性循環 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tMUNhMy1Na1YxMjNoeDd6WHQ1MnlZYjZIa3RKNGdrcGppNmlic3JGQ1NkZmJmbWVURzg3bFJUczdGY2tnX0lvTHczeXVQSGMwTjJ1SzlTdjB4Q2RqVWNrM0tydlo?oc=5)
+
+2026-12-20 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tMUNhMy1Na1YxMjNoeDd6WHQ1MnlZYjZIa3RKNGdrcGppNmlic3JGQ1NkZmJmbWVURzg3bFJUczdGY2tnX0lvTHczeXVQSGMwTjJ1SzlTdjB4Q2RqVWNrM0tydlo?oc=5)
+
+---
+
+### [異位性皮膚炎治療別只求「有改善」！醫揭快速止癢與精準控病關鍵](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wVGxlMnBHbDZKNVNWWGg3YmoxWjFPRHl4Q295WmpzZ1hJNG9wNGN3YmF5WlBqUEVxWkdydVRBOHFFendCMjNDdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [台灣民眾電子報](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wVGxlMnBHbDZKNVNWWGg3YmoxWjFPRHl4Q295WmpzZ1hJNG9wNGN3YmF5WlBqUEVxWkdydVRBOHFFendCMjNDdw?oc=5)
+
+---
+
+### [消委會足部護理霜評測︱1款含游離甲醛或致過敏性皮膚炎 4款保濕效果激增突出！ - UHK 港生活](https://news.google.com/rss/articles/CBMijgRBVV95cUxOVUwwZUJ5aFVhanBZcUI1S25zQlBjN0tHTDFDNURvQjhNRzd5SmljMUNydl9WalVZMXVWQUViYldDVG5RRjJvM3JNMzlGX1BsZzlEMU5QMFIxb1NIZjJUM3I5WVhKcWdsbnpocmZTZ2F4cmlVbkNfSmhjUVBJSUlvWnhUUzBvczQwcVotemJZTzRmdmI1cDhSTEgydkNIVlltcTV1azhoZERiQTA5TWpOeTJIZ2g4a3ZEazNCZy1MYTNfZi1ERndiaGxwOFdLemhPRTcyWjI3aEsxSXhtbzN5aVprNzhIZERWM1pYdi1Id0xTN3IxcDdHUVNnRXVVX1JUNEQ2UW1mZUh5QkVLd09KejFnbF9POFoxNUhTcHNVemQtcDh2b1pENDB1MTFoUWk2T01JNk9Qdm9kMF9ZeDJrbV9zcWtralRVUnZCT2ZKN2VTOE0wZWNoRkRJemdiaDJIUlhIdXEyaE94bVUzX0Fjak9LVDBIUkVmRWxfcERTMWlfVi1nNDJpTGp3enZINVFyYXRVR1g4UzBXUUtXeTV0NV9lblhsUW5BcDlKR2tUa21JaU1JZTJ3REE0dzU0bWdDeFQzaUJxYk9VNU1WV2N2X2Mtd3VBQVhBSTFFdUlBMUthRjhnb3VHc25udFo0WWlxbGFpYUpJM0RxRWJIaG9rV0I4S0dzTjhMWWxWZW1R?oc=5)
+
+2026-12-17 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMijgRBVV95cUxOVUwwZUJ5aFVhanBZcUI1S25zQlBjN0tHTDFDNURvQjhNRzd5SmljMUNydl9WalVZMXVWQUViYldDVG5RRjJvM3JNMzlGX1BsZzlEMU5QMFIxb1NIZjJUM3I5WVhKcWdsbnpocmZTZ2F4cmlVbkNfSmhjUVBJSUlvWnhUUzBvczQwcVotemJZTzRmdmI1cDhSTEgydkNIVlltcTV1azhoZERiQTA5TWpOeTJIZ2g4a3ZEazNCZy1MYTNfZi1ERndiaGxwOFdLemhPRTcyWjI3aEsxSXhtbzN5aVprNzhIZERWM1pYdi1Id0xTN3IxcDdHUVNnRXVVX1JUNEQ2UW1mZUh5QkVLd09KejFnbF9POFoxNUhTcHNVemQtcDh2b1pENDB1MTFoUWk2T01JNk9Qdm9kMF9ZeDJrbV9zcWtralRVUnZCT2ZKN2VTOE0wZWNoRkRJemdiaDJIUlhIdXEyaE94bVUzX0Fjak9LVDBIUkVmRWxfcERTMWlfVi1nNDJpTGp3enZINVFyYXRVR1g4UzBXUUtXeTV0NV9lblhsUW5BcDlKR2tUa21JaU1JZTJ3REE0dzU0bWdDeFQzaUJxYk9VNU1WV2N2X2Mtd3VBQVhBSTFFdUlBMUthRjhnb3VHc25udFo0WWlxbGFpYUpJM0RxRWJIaG9rV0I4S0dzTjhMWWxWZW1R?oc=5)
+
+---
+
+### [治療異位性皮膚炎不只要有效、還要快速！醫解析 3 大機轉，精準打破惡性循環 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOTVpcTBscGt3cmJxYUtObTZybGlQdGE4ZnlBcnF2MnNXdngwRmpUWXE0cmppRnlVbTF2TjExVWNsQTZSNDZHR0MyOXU0YnNDMEpHOTUxYVdzaEM2Q1RDSm1hREJRWVhGZFN3RG1iMmtYZGpaelhCcGhXcThzc3gzVVVxWldMOGRBWGtZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOTVpcTBscGt3cmJxYUtObTZybGlQdGE4ZnlBcnF2MnNXdngwRmpUWXE0cmppRnlVbTF2TjExVWNsQTZSNDZHR0MyOXU0YnNDMEpHOTUxYVdzaEM2Q1RDSm1hREJRWVhGZFN3RG1iMmtYZGpaelhCcGhXcThzc3gzVVVxWldMOGRBWGtZ?oc=5)
+
+---
+
+### [異位性皮膚炎發作！37歲女癢到只睡1、2小時 醫揭越抓越癢3原因 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3YlN5bGxmRDVLMGNfOUZZMFJfbkM0U0Y0eWEzT0EyQzR0QUtaTnhOQnIwQWI1TWtZcmlORk5QTFJqcjlmMDhzdUVLQ2R1dHlZc3NZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3YlN5bGxmRDVLMGNfOUZZMFJfbkM0U0Y0eWEzT0EyQzR0QUtaTnhOQnIwQWI1TWtZcmlORk5QTFJqcjlmMDhzdUVLQ2R1dHlZc3NZ?oc=5)
+
+---
 
 ### [嬰兒乳液與乳霜市場展望2035：高階化與異位性皮膚炎照護推動成長 - 新聞與統計](https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGYtUUp0SWFSN0p0LVNyTUFMNHE0WXNHbUhDb3o2T0JoRk1iZGx2MlFyOWxITTB4cEJzNXp3ejVUc0NSR1BZX1prNWZSZ19qdWh5SWcwdTRRRDZ1T0lQOGpSZ1lFLTJ0MDZJUnBPZ3BJTDhWa1J0QjRyZVZXbGMxZ2RqTnRnM2xEenRqLWpLQ1p3eklyVmtjSmhtSEphS3daZzlMaTltTlNLU0RTU3k0NXN1SlFkSVJzT2JLUjVCa2dlNVQ4NUE?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ibuprofen 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Ibuprofen 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Ibuprofen 有什麼相關新聞？">
-<strong>Ibuprofen</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Ibuprofen</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
 
 ### [你也會「氣象性頭痛」嗎？5大高危族群注意，專家教3招拉耳舒緩不適](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NbHlMZ3ZYaEVrcGxiQVIwOXMtWUZ1bW9uaU9FYWlKWjVjVDZ5d1MwR2FrZjBEWjN3Q0Q4WUhxN2FCT2dRMnE2bjJvdGdoN1U?oc=5)
 
@@ -88,6 +88,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxNUjBubWZ0U0pETUZoeTRzbnlONGUwWG5GdHg2ZlZYMmRIcGNIU0o4OHBBbkZFVmNsVmNmTTVaSFdUWlNMRS1XLThPREhud2RGZnlEbjNGS1g2YUtyZHp4RldwV0QtaEIwSFdabE45d3RwRXRSNkkwb21oVHVLVnphZnMzUW1tVkhhd2RKcXJHWUZvUzc1WmhCcU9OcWgyYTdpOVJTcXluWURFUzdQR3laS1dDcXlnRG5ZUEMzSTM3VHRGMUNaQ3F1b0NVVDNQUDhwMjcxWWwxMGViaU1PVllDX0FGUUc0aWdQSWtlWnNJQV9Pano0X29NTW04OHAySVNRam41Ylp4UkNtV3ZQZ1dGTGVjYTNCQWhQMHlnSl9kN05DLUdJWGVLSjRtMUdQNkdaNWxodEZETFFMeFVMYko5UkhyTk4wWFZyWnNxUTBseUVfM054ZWNYZzdsTGxDTE9zTjhQcVltOFVySWkzTWY2a1lRNkV3QXQ5SlhwR21LYzg1ekRJNGlQLWg1T2VOZXhlaWNScU9YZHk?oc=5)
+
+---
+
+### [男無症狀確診攝護腺癌4期　醫揭危機：骨頭痛已是晚期](https://news.google.com/rss/articles/CBMiUEFVX3lxTE85SUNpaDJWSHpuc3JJcnZrRHNYR2JPTExTaHBUM1NkSmFFTi1UcDNEZlJIa194ZUFLUWhsNnlNZm9Tam9JU1dFaC1tbjQxZ3Rl0gFPQVVfeXFMUDdHNVFXVDh2cXhya3VuMUotRjFNZVJhbTctTUZHYXdKQVZmbnhwQTMxV0xDWU56d0E5UFFYQkhhdzBoX1pybm01d09IM0RxNA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「頭痛」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE85SUNpaDJWSHpuc3JJcnZrRHNYR2JPTExTaHBUM1NkSmFFTi1UcDNEZlJIa194ZUFLUWhsNnlNZm9Tam9JU1dFaC1tbjQxZ3Rl0gFPQVVfeXFMUDdHNVFXVDh2cXhya3VuMUotRjFNZVJhbTctTUZHYXdKQVZmbnhwQTMxV0xDWU56d0E5UFFYQkhhdzBoX1pybm01d09IM0RxNA?oc=5)
 
 ---
 
