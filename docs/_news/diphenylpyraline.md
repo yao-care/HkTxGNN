@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Diphenylpyraline 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/diphenylpyraline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Diphenylpyraline 相關新聞
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [喉嚨卡卡像有異物？沒感冒卻吞嚥困難 可能是「喉球症」在作怪](https://news.google.com/rss/articles/CBMiVEFVX3lxTE83OEZyYS05WXRPcjJVNXVqSHhTLU91eWZZbmRIMXRzWE1GRHpRRy1MbTU1SnBtSm9aYUpHNW9RQkZ5S3FGZjhPWGJOMzZaRFlsQ05jdQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE83OEZyYS05WXRPcjJVNXVqSHhTLU91eWZZbmRIMXRzWE1GRHpRRy1MbTU1SnBtSm9aYUpHNW9RQkZ5S3FGZjhPWGJOMzZaRFlsQ05jdQ?oc=5)
+
+---
 
 ### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [Facebook](https://news.google.com/rss/articles/CBMizgRBVV95cUxOVWQwcUlHNHV5WkI4LWZhWUhwYkc4VncwUFBHaGFSeUZlQnQ2T2lJWmZKWVpMdm9qV2NVTVljZGxtQ1lNcU55Q24xT1A3dkdZbnJnU1Z2WnRmX011WmV4eTFwNzhoLTN2blJCZUVuanNQM1Ixc0lGaWc2M3ZwZXBxYmtBam1PTGRDMnhXNldxTWtiNlZlZ1JVTU1EYVlpZG0zekNYV3NXbU03bkNHMkU1Z2d4c3JRZm5hRDVGcnRDcXNvaU9XU0I4OXBLdVk2ZlI1VGcyUmZJM0tEVzBzNGJQajA0cUhUdEtTWWJSQjVGU1cwbXBiQWc1bjAxd3gzLXJBd3V5MFo2a1R2dzdKVXE5MG0tMndKMmZERUNRTG5aUFYyV2k1MFdqMFBwVVozRHB2SHg2U1d1MG5aTjM5dTFGcDNHdDE4TzUxazJwQVliX1huYjRYb1A1VThKMFVpaDgycEluSXQyRUMwMFFNVXFldnk2QzZ2TUdxM1VsWFFydVY5Zm1velB4cVRFSS1NRk5uc0VhMnNWWEhaOWVvekhHdXEzbU1nd3gydUotTHpPRklhWncyMjREUHpObHhKbWlibWN0YkJxS3dqUmxUUHA5YWhJRVlxNnJoQ3FtekVQUUxTN2E3N2pEb3NCQkFycWtDbTRXM0Z4S29BQU5hdDZZVlFKTEZaeHdndFpPNWFYZ2RPUlJhM2c0TU9TS2c1eXVIMzVuUHBta2kxZElIX0tnUEZiN1FQX2Y2bDc3eGhlLURIQTFBQnhhUlhFU1pRdw?oc=5)
-
----
-
-### [RSV不只是感冒！嬰幼兒感染恐呼吸衰竭 醫：喝奶中斷、睡不好都是警訊](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zRjhjR0prZ2xCOUh6Z0dONk5vdFF2VTE2QkNuYTh3WE9VbmNhUVV1V1RmeXZ1dXVKbmtLVWhfRVg5aUxBQlp5STlJODUtaDBfSXNKZEdoNWhud01tTnM1dG1fMGE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">呼吸衰竭</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zRjhjR0prZ2xCOUh6Z0dONk5vdFF2VTE2QkNuYTh3WE9VbmNhUVV1V1RmeXZ1dXVKbmtLVWhfRVg5aUxBQlp5STlJODUtaDBfSXNKZEdoNWhud01tTnM1dG1fMGE?oc=5)
 
 ---
 

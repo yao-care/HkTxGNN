@@ -3,9 +3,9 @@ layout: default
 title: "流感 (influenza) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "流感 (influenza) 的相關健康新聞報導。19 則新聞、1 個相關藥物。"
+description: "流感 (influenza) 的相關健康新聞報導。22 則新聞、1 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 流感 (influenza) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="流感 (influenza) 有什麼相關新聞？">
-<strong>流感 (influenza)</strong> 目前有 <strong>19 則</strong>相關新聞報導，1 個相關藥物。
+<strong>流感 (influenza)</strong> 目前有 <strong>22 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（22 則）
 
 ### [調查發現心血管病患疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5)
 
@@ -56,11 +56,35 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [長期臥床長者染流感 朴子醫院：當心併發肺炎與失能|新創臺灣](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1aXo5MnZlWHkyMm1uNnZSdHFpb2hlbWNtdFAwT3VWOHFuMkYyRV9DU3JGdmxYamtUX1A3bE85VWwtc1ZiNVF3N1dINA?oc=5)
+
+2026-12-17
+
+來源: [僑新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1aXo5MnZlWHkyMm1uNnZSdHFpb2hlbWNtdFAwT3VWOHFuMkYyRV9DU3JGdmxYamtUX1A3bE85VWwtc1ZiNVF3N1dINA?oc=5)
+
+---
+
 ### [小孩得流感、爸媽接著倒！醫揭家庭防疫最大盲點50歲後肺炎鏈球菌風險增！20、21價怎麼選？關鍵在「這」](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qLW9ORHNhTll0QmJ2WkVMNE5adENXQzY1QVF0OUg0QzJ3TF9KLVJ2NlFfWTk2YVF6UGozUkFQdURLNmUzczZJTVl1S2xXaU1nSmMxVG8ySm5JcUl0OEZnUVczVlJJcWFjVWc?oc=5)
 
 2026-12-17
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qLW9ORHNhTll0QmJ2WkVMNE5adENXQzY1QVF0OUg0QzJ3TF9KLVJ2NlFfWTk2YVF6UGozUkFQdURLNmUzczZJTVl1S2xXaU1nSmMxVG8ySm5JcUl0OEZnUVczVlJJcWFjVWc?oc=5)
+
+---
+
+### [流感疫情未歇 中部40多歲男住院月餘不治](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OVWFqNndsR3VocjgtQi1YWnZrLW1mTWxaMmg0dFhzOHRJeVZGTnNtWmRWZHJiRHgyczg2a3NSVnpTTFQ5dzJRV0l2TVJUaHlIeVdN?oc=5)
+
+2026-12-15
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OVWFqNndsR3VocjgtQi1YWnZrLW1mTWxaMmg0dFhzOHRJeVZGTnNtWmRWZHJiRHgyczg2a3NSVnpTTFQ5dzJRV0l2TVJUaHlIeVdN?oc=5)
+
+---
+
+### [加強型流感疫苗擴大接種！ 明年1/5起65歲以上免費打](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uVHBQRURmUy1KTEN0cHZRU0NkNVMxNWprSzUzeUw2MUx1UGV4b2FyY0hXRkdoMHEtdzBFd1NaakNTRDRFTGYyMzJLS3d5N3owUVE?oc=5)
+
+2026-12-15
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uVHBQRURmUy1KTEN0cHZRU0NkNVMxNWprSzUzeUw2MUx1UGV4b2FyY0hXRkdoMHEtdzBFd1NaakNTRDRFTGYyMzJLS3d5N3owUVE?oc=5)
 
 ---
 

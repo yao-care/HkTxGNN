@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Guaiacol 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/guaiacol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Guaiacol 相關新聞
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [喉嚨卡卡像有異物？沒感冒卻吞嚥困難 可能是「喉球症」在作怪](https://news.google.com/rss/articles/CBMiVEFVX3lxTE83OEZyYS05WXRPcjJVNXVqSHhTLU91eWZZbmRIMXRzWE1GRHpRRy1MbTU1SnBtSm9aYUpHNW9RQkZ5S3FGZjhPWGJOMzZaRFlsQ05jdQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE83OEZyYS05WXRPcjJVNXVqSHhTLU91eWZZbmRIMXRzWE1GRHpRRy1MbTU1SnBtSm9aYUpHNW9RQkZ5S3FGZjhPWGJOMzZaRFlsQ05jdQ?oc=5)
+
+---
 
 ### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zRjhjR0prZ2xCOUh6Z0dONk5vdFF2VTE2QkNuYTh3WE9VbmNhUVV1V1RmeXZ1dXVKbmtLVWhfRVg5aUxBQlp5STlJODUtaDBfSXNKZEdoNWhud01tTnM1dG1fMGE?oc=5)
-
----
-
-### [兒童冬天頻感冒鼻塞？中醫提醒「脾土生肺金」 保暖護胃助斷尾](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRERZcTF1a3pUSGY2bU5UUUQ3VlE2WXBzTXVJb2lsQzN0eV9xYWx6TV9vZE55aDZpUkhLUlVNc094RmVGUmVObzBwTzZtZw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRERZcTF1a3pUSGY2bU5UUUQ3VlE2WXBzTXVJb2lsQzN0eV9xYWx6TV9vZE55aDZpUkhLUlVNc094RmVGUmVObzBwTzZtZw?oc=5)
 
 ---
 

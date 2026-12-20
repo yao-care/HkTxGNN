@@ -1,668 +1,551 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-19T21:32:56.499666+00:00",
-  "count": 46,
+  "fetched_at": "2026-12-20T05:26:06.277473+00:00",
+  "count": 37,
   "queries": [
-    "腺肉瘤",
-    "腺苷脫氨酶缺乏症",
-    "膀胱炎",
-    "膀胱腫瘤",
-    "膽固醇酯儲積症",
-    "膽固醇酯貯積症",
-    "膽固醇酯轉運蛋白缺乏症",
-    "膽汁反流",
-    "膽管疾病",
-    "膽管腫瘤",
-    "膽道疾病",
-    "自戀型人格障礙",
-    "自戀型人格障礙症",
-    "自戀性人格障礙",
-    "自毀容貌症",
-    "自癒性火棉嬰兒",
-    "自發性冠狀動脈剝離",
-    "自發性冠狀動脈夾層",
-    "自身免疫性卵巢炎",
-    "自身免疫性血小板減少症",
-    "自體免疫性卵巢炎",
-    "自體免疫性血小板低下症",
-    "致心律不整性右心室心肌病",
-    "致心律失常性右心室心肌病",
-    "舌痛症",
-    "舌頭良性腫瘤",
-    "良性嬰兒陣發性斜頸",
-    "良性枕葉癲癇",
-    "良性生殖系統腫瘤",
-    "良性舌部腫瘤",
-    "花斑癬",
-    "苔蘚樣疾病",
-    "苔蘚樣糠疹",
-    "荷爾蒙受體陽性乳癌",
-    "荷爾蒙陽性乳癌",
-    "萊姆病",
-    "萊希尼亨症候群",
-    "葉酸缺乏性貧血",
-    "葉酸缺乏貧血",
-    "葡萄膜炎",
-    "蒙克伯格動脈硬化",
-    "藍趾症候群",
-    "藍趾綜合症",
-    "藥物引致骨質疏鬆",
-    "藥物性肝損傷",
-    "藥物性肝損害",
-    "藥物性肝炎",
-    "藥物性骨質疏鬆症",
-    "藥物誘發性局部脂肪營養不良",
-    "蘭格漢斯細胞組織細胞增生症",
-    "蠅蛆病",
-    "蠅蛆症",
-    "蠕蟲狀皮膚萎縮",
-    "血友病",
-    "血型不合",
-    "血型不相容",
-    "血小板低下症",
-    "血小板型血管性血友病",
-    "血小板減少性紫斑症",
-    "血小板減少性紫癜"
+    "包涵體肌炎",
+    "化療口腔黏膜炎",
+    "化療引致口腔潰瘍",
+    "化膿性中耳炎",
+    "化膿性關節炎",
+    "十二指腸梗阻",
+    "十二指腸胃反流",
+    "十二指腸胃逆流",
+    "十二指腸阻塞",
+    "卡爾曼綜合症",
+    "卡薩努爾森林病",
+    "卵巢交界性上皮腫瘤",
+    "卵巢交界性腫瘤",
+    "卵巢功能障礙",
+    "卵巢成熟畸胎瘤",
+    "卵巢早衰",
+    "卵巢無性細胞瘤",
+    "卵巢皮樣囊腫",
+    "卵巢透明細胞癌",
+    "原發性卵巢功能不全",
+    "原發性卵巢衰竭",
+    "原發性澱粉樣變性",
+    "原發性皮膚B細胞淋巴瘤",
+    "原發性直立性震顫",
+    "原發性肺淋巴瘤",
+    "原發性遺傳性青光眼",
+    "原發性開角型青光眼",
+    "原發性高草酸尿症",
+    "反應性血小板增多症",
+    "口周肌陣攣伴失神發作",
+    "口瘡",
+    "口腔念珠菌感染",
+    "口腔念珠菌症",
+    "口腔灼熱綜合症",
+    "可逆性後部腦病綜合症",
+    "史契氏症候群",
+    "同合子家族性高膽固醇血症",
+    "含鐵血黃素沉着症",
+    "含鐵血黃素沉著症",
+    "周邊動脈疾病",
+    "周邊動脈閉塞",
+    "周邊血管疾病",
+    "呼吸衰竭",
+    "呼吸道合胞病毒細支氣管炎",
+    "呼吸道畸形",
+    "咽喉炎",
+    "咽白喉",
+    "哮吼",
+    "喉嚨發炎",
+    "喉氣管炎",
+    "喉炎",
+    "單克隆丙種球蛋白病",
+    "單基因肥胖症",
+    "單株丙種球蛋白病",
+    "單株免疫球蛋白病變",
+    "單核細胞性白血病",
+    "單核細胞白血病",
+    "單肢肌萎縮症",
+    "嗜酸性膿皰性毛囊炎",
+    "嚴重先天性中性粒細胞減少症"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "61f80bbe7514",
-      "title": "男性夏日的困擾 泌尿道結石的中西醫治療 - 台中慈濟醫院",
-      "published": "2026-12-19T06:21:20+00:00",
-      "summary": "男性夏日的困擾 泌尿道結石的中西醫治療&nbsp;&nbsp;台中慈濟醫院",
-      "sources": [
-        {
-          "name": "台中慈濟醫院",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5"
-        }
-      ],
-      "query": "膀胱炎"
-    },
-    {
-      "id": "9a807e5084d8",
-      "title": "膀胱癌易多發、復發！膀胱癌存活率高嗎？如何治療？ 醫師一次解答- 健康新聞 - PChome Online 新聞",
-      "published": "2026-12-17T09:00:05+00:00",
-      "summary": "膀胱癌易多發、復發！膀胱癌存活率高嗎？如何治療？ 醫師一次解答- 健康新聞&nbsp;&nbsp;PChome Online 新聞",
-      "sources": [
-        {
-          "name": "PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnpnVnM2YXVCVW16R3JGOGduM0I3ZDgxdkp2ZXo5ZzJ0cThEcDB6YWhjd1ZUNElONzRBNlVWR2x1LTVOUzVZLXNud3U2dDdnbDB1bGxUai1vSjR0T0F5RzVQVDJqQnBUS1B4T0U2dERwNUI2SWxYb3E1Y3VXVGdfWThnUFpFZXVsZVQ3ZnBGOA?oc=5"
-        }
-      ],
-      "query": "膀胱炎"
-    },
-    {
-      "id": "eefdf90af014",
-      "title": "6旬男罹早期攝護腺癌 奈米刀治療保「性」福 - 臺灣時報",
-      "published": "2026-12-14T10:48:00+00:00",
-      "summary": "6旬男罹早期攝護腺癌 奈米刀治療保「性」福&nbsp;&nbsp;臺灣時報",
-      "sources": [
-        {
-          "name": "臺灣時報",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeENKY1ZXZ1ZkTDItR1dkMzlYN05vTmlPeFY2dXY4aXFwRi1BYmpPSVkwUFN0T29leU5aVURDX2tyc1V4Xzk3dGllbUhkX0xWbEl5bDdCMFFkd0JSQ0prcDlHSXFlam4xOE5zR2VBLW5JRENPMUJpNjhXR2RCX3R5cXJlVml6WHdGQ3l4ZVc3LTNjYTg4WTQ5V0VWd3hVVHdqclJjRUpYbkRzU2dkTUp4d0dYV1I4TWVlSTQ2NDJfTHRDVVlLdE1paG1ISk9RdlF0R3I5YUU1UFM2U21pZ2tZ?oc=5"
-        }
-      ],
-      "query": "膀胱炎"
-    },
-    {
-      "id": "a4b5698830f0",
-      "title": "糖友排尿不適 初期症狀不明顯 延誤治療恐敗血症 - 世界新聞網",
-      "published": "2026-12-14T06:00:00+00:00",
-      "summary": "糖友排尿不適 初期症狀不明顯 延誤治療恐敗血症&nbsp;&nbsp;世界新聞網",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwQkNQZXppbmxJXzlZTnNWZU1hamRTNDJZcjVfZy1BRHVnWEgxZ2tGNkFoU3RPdFBnMDB3VGhTNnhBTnVEWUZ3dl9XWmJ2eF9OeHJfLVZtc19rU2xXMEczdndR0gFnQVVfeXFMUC1zMDhTVklwVXpHT2lmYXlscGN1TExwSkRXc3hiSk9QcTB3S0g1dVhzYUhzQzd4djU3Y3NWak5jRVlmbVl1YTBjeHVFbmV6ejZXNmlzOUkzak1DaE5BMjVGU25XTEdfQQ?oc=5"
-        }
-      ],
-      "query": "膀胱炎"
-    },
-    {
-      "id": "09534dee2034",
-      "title": "排尿不順竟藏癌危機！ 66歲男經奈米刀治療保「性」福 - 美麗島電子報",
-      "published": "2026-12-14T02:53:55+00:00",
-      "summary": "排尿不順竟藏癌危機！ 66歲男經奈米刀治療保「性」福&nbsp;&nbsp;美麗島電子報",
-      "sources": [
-        {
-          "name": "美麗島電子報",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FQUk2bkluNy1EcXAwbEhfWHJVLVBsQTRoQ204M2RDWWx1TlktMFFRX2hIVEJydlBhdkJXTjY1ZXNBb0NsaGxFa2F2SGhjZUlNQjNJU200eWswMF9kT1drQXNma1FOUHh2NXE4R2Q5YkpnMmlZTkFlbm13?oc=5"
-        }
-      ],
-      "query": "膀胱炎"
-    },
-    {
-      "id": "1e95c57183dd",
-      "title": "揪出攝護腺癌 奈米刀治療保「性」福 - 大宇宙新聞民時新聞|",
-      "published": "2026-12-13T13:36:38+00:00",
-      "summary": "揪出攝護腺癌 奈米刀治療保「性」福&nbsp;&nbsp;大宇宙新聞民時新聞|",
-      "sources": [
-        {
-          "name": "大宇宙新聞民時新聞|",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdjQtd2t1dzBraHZWUGk4aGJablk5aTgtVHktNDBma3M2WUJpcVJHdWdxVndYXzBNZlVWaEJLZjJDaWdacW1KOHRWYVNxcFBtdjllUDRveW1vM3Y3NTJtOUg3dnhpYTdWMXpWQUxrQlNjekZjNGVLVDgwRmRaTXo5SXpyX2ktRUtiT2g3LTQ3U0VWSUo1NGo2OGV1cHhoek1KNklkNjJ3cjN0WE1hQzMyQmozZ0xXaWRFa2ZBSlRlYlJTXzNSY2FmNjNjczNad2puWW9BcVdkR0JzODdxcVVyWDZvOElGX29CUEd2RHlSNGJHOVlFMWd1NVV6OA?oc=5"
-        }
-      ],
-      "query": "膀胱炎"
-    },
-    {
-      "id": "874b7b030072",
-      "title": "攝護腺癌治療新選擇 奈米刀降低尿失禁、性功能障礙風險 - 享新聞",
-      "published": "2026-12-13T11:53:22+00:00",
-      "summary": "攝護腺癌治療新選擇 奈米刀降低尿失禁、性功能障礙風險&nbsp;&nbsp;享新聞",
-      "sources": [
-        {
-          "name": "享新聞",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBydHNIRU1VNlhNNXhoVFBwYnZTTWJvRWh1ZHFkeUhsbGxTNXF1dUdCODFfVkZlQ3otZ3lWeldONlQ4b0YxT0xjclNxZVM2dw?oc=5"
-        }
-      ],
-      "query": "膀胱炎"
-    },
-    {
-      "id": "cb79785ea619",
-      "title": "花盆藏針孔偷拍近3年！圖書館員詭辯「想了解身體構造差異」 法官4理由駁回減刑 - 鏡報",
-      "published": "2026-12-19T04:13:00+00:00",
-      "summary": "花盆藏針孔偷拍近3年！圖書館員詭辯「想了解身體構造差異」 法官4理由駁回減刑&nbsp;&nbsp;鏡報",
-      "sources": [
-        {
-          "name": "鏡報",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43MktzbUlfdVl3Q0pDM2dzOS1PZXhqWXEzczhJRmJ6SXJfbzN3TkVmQ25OY3EzWldqRVl2X3hEaWNvM0VVcUR5NThFcGlIc0xqMXNV?oc=5"
-        }
-      ],
-      "query": "膀胱腫瘤"
-    },
-    {
-      "id": "47b4bad90bdc",
-      "title": "膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證 - BigGo 財經",
-      "published": "2026-12-17T12:25:00+00:00",
-      "summary": "膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證&nbsp;&nbsp;BigGo 財經",
-      "sources": [
-        {
-          "name": "BigGo 財經",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5"
-        }
-      ],
-      "query": "膀胱腫瘤"
-    },
-    {
-      "id": "920d9c89ba27",
-      "title": "尿液變紅別只當成火氣大！膀胱癌的隱形徵兆 一次教你看懂 - 東森新聞",
-      "published": "2026-12-15T12:57:00+00:00",
-      "summary": "尿液變紅別只當成火氣大！膀胱癌的隱形徵兆 一次教你看懂&nbsp;&nbsp;東森新聞",
-      "sources": [
-        {
-          "name": "東森新聞",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMU040Mko0TVpWdXZIUEZTdTYweHJ5eHlmaWRNQk9PT21CWFJfNnZ0NmIwWW9waDNmWEQ5V1JkejU4NVBFUmdiX2JYUG5TRmZRekRBbg?oc=5"
-        }
-      ],
-      "query": "膀胱腫瘤"
-    },
-    {
-      "id": "67d4c7b178bd",
-      "title": "GLP-1不是瘦瘦針！醫揭5大用藥風險：膽結石、胰臟炎、肌肉流失都要注意 | 信傳媒 - LINE TODAY",
-      "published": "2026-12-17T01:24:43+00:00",
-      "summary": "GLP-1不是瘦瘦針！醫揭5大用藥風險：膽結石、胰臟炎、肌肉流失都要注意 | 信傳媒&nbsp;&nbsp;LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwNnVwaGt5dUFGWTk0ZEV2SXhHSUtPMmtIaGJ0dEhpZlZkRXI2dWtteDl3QlNqZlg5REdacG9keVdxN2ZQUlpWNWtmM3BjUy1ST0VaNFd3?oc=5"
-        }
-      ],
-      "query": "膽道疾病"
-    },
-    {
-      "id": "d2dfb256aadf",
-      "title": "亞馬遜及微軟加入特朗普倡議的「白宮超級智能協定」 已簽協定的企業由6間增至8間 - 堅料網",
-      "published": "2026-12-17T08:02:00+00:00",
-      "summary": "亞馬遜及微軟加入特朗普倡議的「白宮超級智能協定」 已簽協定的企業由6間增至8間&nbsp;&nbsp;堅料網",
-      "sources": [
-        {
-          "name": "堅料網",
-          "link": "https://news.google.com/rss/articles/CBMihgVBVV95cUxNLTNUTFgxQTdETGt5MC12WE5Dc3hnYlJIbzZPMDc4Zmh6YlZWcm90bEFTblBMMW9haU1nZk1maDBtTXRHMV9NRWFUQkVydWlzdnM5VE81d2dFWFpJS21sR0MzcWRkMEdBNjRXX2dHeTRtbW9Hc1A1LXdpeDNXOXBxNHQ2QWR2dHcxcWExdkxvYzJtTzF1el9ObVl0VFdhSmc0blRnanYwX0xSVHJ5UzZMR3lqcGtKTUdLU2o3eE1pYTV0MFFDQzYwR0s3ZkxwYXQxU3F4bm4zeEp4bHJteUJVdUgyLV92Y0VFLUx3S1BUak1UUmxXYjMzQl84NU50TUhvSmNLbm9YaTJ3Nmg5UUhCTHlHRl96Ml95RWR2V3pJVC1PQ1ZUUFgweVozYjNCVDZXeWg3OS1TWmdaSjZHdVpmVm91WDk0NzAyTWhDajRVbW1ValF2Yjh2cXJ5eWpCOVhIYXRmNWJxTXFRcUVVUWo0WmRhS1NNV1FVb2JtbW03akZ5MzVjMHJ3UTNPUVFOUTNYX1dlanlWNXRtcmRqOFhpYmk0MDdaSmZPRDktb0hJcVZBRlNVSXBtZDZ0R2ZwXy1TUlduWlhzUng5YzNqdkIwdUxiNFQtUmN5WFFXTU9kemxOcDNNM1djU3VLaXY2NVR2QzdwZVdrUGF6QjVRTVNfU3pQanhBR1pNdkN6M1ZCU2JycV82QjdNM3Jxdm1PS1VscUV4V2U0TEV0TUNic0VYclB0Z1p5ODFJVk1ma1F3Z3dPb2JHUmZXZjB6cEZ2UDc4aEdmZ0VQMUVXR2g0UGl1dmdUR1UySjNTMC1jREpkWDNHWFJVb1FaNnMyQklNWS1yTXV4Szh3?oc=5"
-        }
-      ],
-      "query": "自戀型人格障礙"
-    },
-    {
-      "id": "c1d172f9a7c0",
-      "title": "女性心臟病不只症狀不同！研究揭治療反應、用藥策略也有差異 性別醫學成精準照護關鍵 - 信傳媒",
-      "published": "2026-12-19T02:00:36+00:00",
-      "summary": "女性心臟病不只症狀不同！研究揭治療反應、用藥策略也有差異 性別醫學成精準照護關鍵&nbsp;&nbsp;信傳媒",
-      "sources": [
-        {
-          "name": "信傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UFJ5TmRLVHQzS3B5MWpIVDFBR2p4X1lINDMxUHVqNnZZVGlXODRCZm9SZzVxdUpDMWlGRmJmV0QyR3hOUU8xemo4QlFiaE4yWVdTV1FCekxBdw?oc=5"
-        }
-      ],
-      "query": "自發性冠狀動脈剝離"
-    },
-    {
-      "id": "68407319b563",
-      "title": "勃起障礙恐是心臟病警訊 研究指心血管急症恐在2至5年內發生 - LIFE 生活網",
-      "published": "2026-12-17T02:14:01+00:00",
-      "summary": "勃起障礙恐是心臟病警訊 研究指心血管急症恐在2至5年內發生&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5"
-        }
-      ],
-      "query": "自發性冠狀動脈剝離"
-    },
-    {
-      "id": "c9b0459a2305",
-      "title": "心臟病成美國女性頭號死因 半數患者不自知面臨隱形風險 - 商傳媒",
-      "published": "2026-12-16T05:44:21+00:00",
-      "summary": "心臟病成美國女性頭號死因 半數患者不自知面臨隱形風險&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNQ052a0dPQUxjcWNkd0VfREZRY21iRlNFQjhzdENndHRjV183aG5nZDdhU2JlWndma0Z5UFREZHJ1VGpqNmpacV9IM0NTbkJRUlNQZHJNd3pVOHNhSTVjOGdKaHZERUlyXzEzRGVVdWZHQ05sLTV5YnFIaVBMN1B5TldJR1FQUW9PalNpamFCTGNCNV9BY0VEc2M2NmdobG5zRWdmWl9RVkxyVkdzdUtOdzJQc3Z5aV9iNE1mQVlRdVpvUExqLTdSU1JnNFdWZ1F5OW5COHNJYUNxUnV3TTlmUUNoRkEyTWxCeWZGNnRnZTZVWjhtX0VRQlYyZEd2ZWc0SlFRd0N4cnRMZlllVmZTRUN0RUpfNUVyTHpERkRZb19DMkhhZndUaWZ6WEcyNWs1azBpNmN1ZUk?oc=5"
-        }
-      ],
-      "query": "自發性冠狀動脈剝離"
-    },
-    {
-      "id": "99a2ac716250",
-      "title": "乳癌治療︱乳癌術後仍可能復發 輔助治療有助降低復發風險 - 香港經濟日報HKET",
-      "published": "2026-12-15T00:00:00+00:00",
-      "summary": "乳癌治療︱乳癌術後仍可能復發 輔助治療有助降低復發風險&nbsp;&nbsp;香港經濟日報HKET",
+      "id": "4c38111ad582",
+      "title": "更年期｜醫生揭4大隱形更年期先兆 中醫教5大自測：平均在46歲 - 香港經濟日報HKET",
+      "published": "2026-12-18T08:56:18+00:00",
+      "summary": "更年期｜醫生揭4大隱形更年期先兆 中醫教5大自測：平均在46歲&nbsp;&nbsp;香港經濟日報HKET",
       "sources": [
         {
           "name": "香港經濟日報HKET",
-          "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxObTg1NEU5WkdVMEk5VVNwdlozQkpudzQ5Q0lqYXZ3ZXFXaXE5YnFiVWZoai1nUUdGTEtsQzVZQmFQWVZLZ2FhNllTVzZYNFUtZ2t6bTBjMnltWmlHSFJxY1AtcnFhalhiQUxkZE1WM1p0WGZzdmVNZ1NSamdQeDg1aENkamxncUFXRE1UQjZkSXdGRm5oTjRpWDlZYkxFeUpqZk9GSU0wVUxJYXk2NDBFV016OXFaQ2JPb24zNzV3MlpoMXoxSzFJMGp2UmdfaTN0WjVLSUhMRmxUdTktNzZsc3FuSzAycC14RTNzanJVU1V6V0xIdUtOeGZLVTdUV1JuZFBlVXNtSHh1dHlDZHgwWHhnYlljTktuTmpkRFQ0aVh3bV84d2UxeEMzUV9xSEVobGRXdzJjU0NNTHltTzVsYjlqOHJhV0g1Z1lrTnFLZWpTM3BMVjdud2FrMzd0TjY2NVRDUWI4c2ZPdUdLRjRqUVlMREQ5WTliQnVvTEhMbmd0TnNSZ1UydWxZM0pKUDVmZTRuOUpB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwVBVV95cUxQUXBDQ1dpWGVNRTNNTWR0SGdHTDJLZmxRVGdwWVlDZnlmUzdWRkZPVWNHd1duMWhIRm4xYWNYU0lJWm1WN2ljRFdEOS12VHBlMVJXcVZpWGNzb1V3R09TNFdmcFUtMjd5c0FQdmllbTR0a1VDa0JfaTFlYkhDazA0OENjVVAwanlmYWN0TTJRcHRSLTByU3dqSkVDTkF3eGxJbnpKNS0tLVVJSkR0dzVlWElINzBHRUQ4ekJBZWZIaHhLYlYtMVVxcjM1NG9PZW53cjhrV25hcE1kYURmRV84VHBrNi1MQm1KZ0V5bzFNN2RaNXpXRzJ0TG94Q0phcGR0QlhwQjBJSF9zR01yckRNbEhHaTR1bTNQeGk0SnFxaHBOdnE3OF9qcVQ1empPTFVuZWY5bFQ1aklzZWhBV245VzdtdERnZWNkM3lwVUFmdXJlVmtMVW9mR291OHp3cHVFUHdYZG5nVTdjVldYbDJCUEFrUTZyVmxnaXFDYXMxUWJCcEVEYTB3VU9JMEZ3T2U1QWVlYlJSak1QQndheHBhSmVhdHBwLUFXZE9KLW1VV1p2bFBFdkI5R20zWmh1RkZrTGVSUzEweG16ejBfeDUtRzBweWhrSm90ZWc5ZzFPZGtIcFpZUVhJdnlOWWdpRENodlRTYVJqZjhSNzU4dGxOY1lybVF4U0NyakctRjZSV1RHTUlwMjFBWUZjQmh2TXNRbTRtQzdzb3pZWFhwaHZhLWxVd3J4Qm5sb0dmQWNjZ0ZWb3dxS1AxalRGWHI2a3FVd1kzeERvMzNXazdNSVRIRDU0RWcwV0JqX3FhUmdtLUcwODBOaFN3UFJ6Y0hjczFuLXpCZXhMdmsyajZKVU5GSXFoYTh5SDhsYnE3MEVPdw?oc=5"
         }
       ],
-      "query": "荷爾蒙受體陽性乳癌"
+      "query": "卵巢早衰"
     },
     {
-      "id": "ba9aa0d729b3",
-      "title": "精準醫療．綻放希望 花蓮慈院分享乳癌治療新資訊 - 中華新聞雲／中華日報",
-      "published": "2026-12-19T11:23:32+00:00",
-      "summary": "精準醫療．綻放希望 花蓮慈院分享乳癌治療新資訊&nbsp;&nbsp;中華新聞雲／中華日報",
-      "sources": [
-        {
-          "name": "中華新聞雲／中華日報",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95OFF6UVdtV1k1S2Exdk84TTd4VU9kTlYtLXFfUUppRXBBMmZpbkczVmsyT1J2ZXl3Nl9SVWt0U1pOUnNLWFlWdnpPRkFNNGJzQ0E?oc=5"
-        }
-      ],
-      "query": "荷爾蒙陽性乳癌"
-    },
-    {
-      "id": "151227b17b79",
-      "title": "精準醫療綻放希望 花蓮慈院分享乳癌治療新資訊 - 青年日報",
-      "published": "2026-12-19T07:54:00+00:00",
-      "summary": "精準醫療綻放希望 花蓮慈院分享乳癌治療新資訊&nbsp;&nbsp;青年日報",
-      "sources": [
-        {
-          "name": "青年日報",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pX29KVG9NcEF1ZWg5WDZCa291cUlBalBkZllLME52emt1b2ItekpfbkV5RUpEVWhYNWpsUFBpam01cmthUmF5WnhsaW1kZ3F4VWNmTEZFUHpRYlVtLThjMlAzMEppeXZBS3VXSFF3?oc=5"
-        }
-      ],
-      "query": "荷爾蒙陽性乳癌"
-    },
-    {
-      "id": "f012aa887eed",
-      "title": "精準醫療綻放希望 花蓮慈院分享乳癌治療新資訊 - LIFE 生活網",
-      "published": "2026-12-19T07:01:18+00:00",
-      "summary": "精準醫療綻放希望 花蓮慈院分享乳癌治療新資訊&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPNl9fMURCWWhDaHlHUHBTUlI4MUVxc3B5NHlTcHIzSmoxRVdlQmsxYzBCN0UtcGVIUUwzZ09abW0tNDZiUmFRNk5HZ2c4YUFUcmpmMnhRUVV0ZmRQb2RlV3lzb1ZOZGZJRGFEWFY3ODRRTllTOGJ4RGF0M3p0a2JvT20xZFo4RHVBR3pyNHl2a0l4bWp0bkdRQmpNTkNIbmxIOVlyVWYyck5NMFZWZWE0UDlZb1VZVTMwcUdDcUNrOUFBWERMNXBzZHFoNG5DaWc0c3ZpN1ozemh4bFhOM3dmSlNBMzBWaFRYUzFtLWZlZlFlR0laa1c4VjBiUC0wTkZDd0x3LUVYY2t6RVpyeERySTRPNG5lUzE5aFplS2NHOWppaVdyakdzazNTUEt4aHVNVlBuZC02b3VTdWZhUFBPSkRNMkI?oc=5"
-        }
-      ],
-      "query": "荷爾蒙陽性乳癌"
-    },
-    {
-      "id": "c453c7aeee90",
-      "title": "肺腺癌標靶抗藥別絕望！醫揭治療2關鍵還有新契機 - 中時新聞網",
-      "published": "2026-12-15T03:55:30+00:00",
-      "summary": "肺腺癌標靶抗藥別絕望！醫揭治療2關鍵還有新契機&nbsp;&nbsp;中時新聞網",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SVERIU3ZCWGhBOFJCejlpSGJwekU1cHhpby05YXNpZWJFQjN0M0g5alhCcjl2QXBvMVpVVld4b09vZEh0dkxvRTFOZ1ljSDZtUmJaczR4WXlVTzVUVjJhd3d1QXVNV05qRmUyaV9R?oc=5"
-        }
-      ],
-      "query": "荷爾蒙陽性乳癌"
-    },
-    {
-      "id": "7340bef1e2fa",
-      "title": "TWiV 1384：Daniel Griffin 醫師的臨床快報｜This Week in Virology - BigGo 財經",
-      "published": "2026-12-18T23:45:01+00:00",
-      "summary": "TWiV 1384：Daniel Griffin 醫師的臨床快報｜This Week in Virology&nbsp;&nbsp;BigGo 財經",
-      "sources": [
-        {
-          "name": "BigGo 財經",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SVEZINU5qemVRdW9pcWFRT1BNakktRE51U3p1YW84cWk3VkROOEtOaUdIMUFpNkhaN24wWlBuWU9SQTFfNGVIemNJYURoc3BpazdnUUc1QnhObUR5QnNvLThzcw?oc=5"
-        }
-      ],
-      "query": "萊姆病"
-    },
-    {
-      "id": "7841297c3a77",
-      "title": "台灣史上首例本土茲卡病毒！8成感染者沒有症狀，不只蚊子叮咬，連性行為也可能傳染 - Cosmopolitan",
-      "published": "2026-12-17T20:41:40+00:00",
-      "summary": "台灣史上首例本土茲卡病毒！8成感染者沒有症狀，不只蚊子叮咬，連性行為也可能傳染&nbsp;&nbsp;Cosmopolitan",
-      "sources": [
-        {
-          "name": "Cosmopolitan",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOUtCd05sSWdGOWU0WF9idkpVRk5zaERRM3EybWFFQ0VrdlFVN1RZdWcwcXlNV3ZKV2FnUXlfSzJpVjJQaV9QMlFRSjRrWlhnLU1uRldfamlnSnZJNHg0enJBc1NlUXRWek5LRUptMndUTWpDNHotcFNrVld0aGs0QXdJSQ?oc=5"
-        }
-      ],
-      "query": "萊姆病"
-    },
-    {
-      "id": "560e08e97ac6",
-      "title": "貝拉哈蒂德 Bella Hadid 告別金髮！「巧克力麂皮棕」回歸，2027髮色趨勢一次看！ - JUKSY 街星",
-      "published": "2026-12-17T12:50:39+00:00",
-      "summary": "貝拉哈蒂德 Bella Hadid 告別金髮！「巧克力麂皮棕」回歸，2027髮色趨勢一次看！&nbsp;&nbsp;JUKSY 街星",
-      "sources": [
-        {
-          "name": "JUKSY 街星",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NRU9Zd3Q3Mm9LT3FRUjhXamF0T2tpTXlwckctRmJkMy05cUJmOHpDYnI4UXJJbVQwb2s3ZS0wRTlraHZESlRNR0ZhU1M?oc=5"
-        }
-      ],
-      "query": "萊姆病"
-    },
-    {
-      "id": "5bebc6a4a4b5",
-      "title": "為什麼這種病如此殘酷｜In a Nutshell - BigGo 財經",
-      "published": "2026-12-15T04:36:46+00:00",
-      "summary": "為什麼這種病如此殘酷｜In a Nutshell&nbsp;&nbsp;BigGo 財經",
-      "sources": [
-        {
-          "name": "BigGo 財經",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoaXFSRU1Vbkk2QVl0cEVkN2tXZEpMZnVvUGdBaGtaRnNMcDBIcGlnX2xSWmQxZk1wRmVrcmRuOW1yUEdPUnVMWF92bkc5eTdPMEZRUDhqMTNuR3A5R0ZISEptdw?oc=5"
-        }
-      ],
-      "query": "萊姆病"
-    },
-    {
-      "id": "719cee531b8b",
-      "title": "日本未檢驗野味流入市面 野生鹿豬半數糞便驗出寄生蟲卵 - LIFE 生活網",
-      "published": "2026-12-14T02:47:07+00:00",
-      "summary": "日本未檢驗野味流入市面 野生鹿豬半數糞便驗出寄生蟲卵&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNc2tIeFNxOU1hNzNWbnhIOUtKVmFISjRvZXFNSTlxa3dkd2pHLV8yWTF0NW1uRDJZUWV5MDhicVVGNTZrLUd1M1Z4cVF2azlOSTBnbWNuN0NsSkFVNlBKWnA2RVdxNmtWek9hLVlxMmVsSVZ3UHlmMklGbW4tUjcwZ2dsNjM1bHJyRnVob2poYWlvV1RTYkRWS2RsME0zYmwwRXhiSVgzQWRBUDVYWTduU2tkdnEwOHVNXzBmbmtsRlhZaVNvQTVWbTgtbFlzTC1SZVF2b19mX2p2bFlfRlhETXhIanFSTnZwa1NDaVNabFc0bFJLREViTGFyZTQ5dmJ6MjRNUkNuNTFWOFd0Ymlfd20wMFhtd000alYxNDNBVklheFZKQWt6SG5JeWdTbXFpUE1zVnpvZVl3dmhCejJmclNJWVlOaFVoRkVycHRWaFNoMW1FU0d5XzZUZzBmN1RjS0U0ZDlqRWtEcW1IY3ZvSm01b2I?oc=5"
-        }
-      ],
-      "query": "萊姆病"
-    },
-    {
-      "id": "cb428121ff5b",
-      "title": "毛孩也能捐血救同伴屏科大動物血庫10年救571隻犬貓捐血犬要20公斤以上- 生活新聞 - PChome Online 新聞",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "毛孩也能捐血救同伴屏科大動物血庫10年救571隻犬貓捐血犬要20公斤以上- 生活新聞&nbsp;&nbsp;PChome Online 新聞",
-      "sources": [
-        {
-          "name": "PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTWVmQi11dm00bWRTS25TbXpGeDNpQjNEaDhnVTA2SjFsdTlrVDluVzhKNjl2M1RiOXBpbGtGWWQyVWU4bmNGUmlidXdGZVFmdXZLeXRyYktvekRVMFNCXy1QTkNNQ0R1OU9aRkNBSVBudHRRTmRyRy1NbVB6Szd6V2x3Rm1nY3RTdGlj?oc=5"
-        }
-      ],
-      "query": "萊姆病"
-    },
-    {
-      "id": "c1bb3a3e46ac",
-      "title": "扶輪社挹注獎助金 助八德身障長照機構失能家庭喘口氣 - 焦點時報",
-      "published": "2026-12-13T07:16:33+00:00",
-      "summary": "扶輪社挹注獎助金 助八德身障長照機構失能家庭喘口氣&nbsp;&nbsp;焦點時報",
-      "sources": [
-        {
-          "name": "焦點時報",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nVDJpOHhVRmNWcUFWazNVVFRfakZwcUlJOUs4RDB4dHRaZHczWkxlZjBjX2x4cl9oaFJUaE1NbUYwaTlBVXZwZ0h0WlZoZ2Y4WGxaNEZPWQ?oc=5"
-        }
-      ],
-      "query": "萊希尼亨症候群"
-    },
-    {
-      "id": "c8d6f2e2570a",
-      "title": "七旬翁黃斑部下大片出血右眼視力驟降中醫大市立醫院把握黃金期藥物合併氣體注射助視力回升- 生活新聞 - PChome Online 新聞",
-      "published": "2026-12-18T07:23:18+00:00",
-      "summary": "七旬翁黃斑部下大片出血右眼視力驟降中醫大市立醫院把握黃金期藥物合併氣體注射助視力回升- 生活新聞&nbsp;&nbsp;PChome Online 新聞",
-      "sources": [
-        {
-          "name": "PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWnRvMlR5MXpGcUthdjJ5UDFrWkc2TFRzUTF4eHlOZnVTNFpFZzhUZnBHdE9ybS0wYnkzOFhCUU5OYmFqNU5HZmNTMmhST2xKZmtZOVBTRGZwR2RMekdzaU1GRFlMdU1fSEVZeUtMaHNtd1JqOGkxcDFvcHNoTHVHOWp6TnVlR2Vm?oc=5"
-        }
-      ],
-      "query": "葡萄膜炎"
-    },
-    {
-      "id": "95fa968640e3",
-      "title": "右眼突現紅影、視力急遽下降！75歲翁黃斑部出血 醫師把握搶救黃金期 - 更生新聞網",
-      "published": "2026-12-18T07:02:12+00:00",
-      "summary": "右眼突現紅影、視力急遽下降！75歲翁黃斑部出血 醫師把握搶救黃金期&nbsp;&nbsp;更生新聞網",
-      "sources": [
-        {
-          "name": "更生新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBieUEwRnFENlBzeDctVGJWWml2bkY0S2NxcEZmSGpucW8wMnJiVUZzb0lJdUw0TVRGaFNLZC1WZ09seUx4eFEyYUt3?oc=5"
-        }
-      ],
-      "query": "葡萄膜炎"
-    },
-    {
-      "id": "fd68df478be6",
-      "title": "健保放寬生物相似藥政策 擴大病友治療機會、促進健保資源永續 - 草根影響力新視野",
-      "published": "2026-12-18T02:45:17+00:00",
-      "summary": "健保放寬生物相似藥政策 擴大病友治療機會、促進健保資源永續&nbsp;&nbsp;草根影響力新視野",
-      "sources": [
-        {
-          "name": "草根影響力新視野",
-          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPZFZ5NUZobHhjOUJDdlJzbENVSk1yeUZ5dktIcHhia1doMmJiOU56Qlhfc18xTTdIaC1vZmVCbEZJdmxSbC1hcndzMWxkNE1IdHhqZVlEWjY2cV91TmRsd01kakhXS1VBX09UMF9wUFU4bHRqdGRzQXlOeEhBaV9PbFJ6Z3dzTm5hbnpvcV9xbWxRY2JybHdiNm5PcjM2OWx6V1A4SWpWMGdPbExlNlRvZEVhenhiRXprQUZkdzBNZ3pRZVE0bGdNZ1A4c3N0WmVzUENhWlVjLXU5ZUY2U256SW9zV1hkMzhGcUVTRS1YREhXSEljSVdxT0dDSFZFMnlEOGZxRUl4TDZUV0xCSDJ3cE0zaDhxbkZHOTFua21jWFVscFlZMnpKNnVpbFRtcFM0V3NVZ0FnS0Q4RjVQUnVzLWYtUEVYTUk?oc=5"
-        }
-      ],
-      "query": "葡萄膜炎"
-    },
-    {
-      "id": "34c219b03fd1",
-      "title": "健保12月1日放寬7類疾病用藥給付，克隆氏症、乾癬誰適用？ - maygoddejia.com.tw",
-      "published": "2026-12-17T09:00:15+00:00",
-      "summary": "健保12月1日放寬7類疾病用藥給付，克隆氏症、乾癬誰適用？&nbsp;&nbsp;maygoddejia.com.tw",
-      "sources": [
-        {
-          "name": "maygoddejia.com.tw",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5"
-        }
-      ],
-      "query": "葡萄膜炎"
-    },
-    {
-      "id": "8b2b69d36821",
-      "title": "眼睛發炎傷視力 新藥三期57%多看3行 - 蕃新聞",
-      "published": "2026-12-16T02:00:00+00:00",
-      "summary": "眼睛發炎傷視力 新藥三期57%多看3行&nbsp;&nbsp;蕃新聞",
-      "sources": [
-        {
-          "name": "蕃新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYXVGQ3pLWW0weU5jM21mMDY0U2tpYzhlZ2llLW8yTmxTY2JodnRzamozQUZFNmd1TWNfLV9TSVp5WUJjVEdvM2NWYVFCa3Z0LVE?oc=5"
-        }
-      ],
-      "query": "葡萄膜炎"
-    },
-    {
-      "id": "90910b747198",
-      "title": "腰背痛「愈動愈不痛」？醫師解析僵直性脊椎炎警訊與治療新選擇 - Hello 醫師",
-      "published": "2026-12-13T15:22:19+00:00",
-      "summary": "腰背痛「愈動愈不痛」？醫師解析僵直性脊椎炎警訊與治療新選擇&nbsp;&nbsp;Hello 醫師",
-      "sources": [
-        {
-          "name": "Hello 醫師",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5"
-        }
-      ],
-      "query": "葡萄膜炎"
-    },
-    {
-      "id": "f9c12e2b7e6c",
-      "title": "冬天浸腳養生暗藏心血管風險？醫生揭2類人泡腳恐致截肢/肺栓塞 - 香港01",
-      "published": "2026-12-13T02:00:31+00:00",
-      "summary": "冬天浸腳養生暗藏心血管風險？醫生揭2類人泡腳恐致截肢/肺栓塞&nbsp;&nbsp;香港01",
+      "id": "1123aacacc15",
+      "title": "更年期情緒低落救星 研究表明連吃8周黑朱古力有效 揭關鍵份量 - 香港01",
+      "published": "2026-12-14T07:02:28+00:00",
+      "summary": "更年期情緒低落救星 研究表明連吃8周黑朱古力有效 揭關鍵份量&nbsp;&nbsp;香港01",
       "sources": [
         {
           "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPRkd6TEsyWGhBSU1IVURLcXB0Yy1GZUdrb0xJZEpVUk1DcGFQUXdaNkNEV3lhNk5XTWltTTBiSVVWdTE1eEhob2ppbllPdUVaMlo1NTgyRmxiUENSTTZUajJ3NFd1cndYYjRwVUZGeDhKTDI3WEVELVdrS0tMc3pnbjdPRWdiLVh0el9XZzJFTE9JaGtaeVNvYnNJUVV6TXg1Y2RidzhlQ21tWW1Dd0V2ZlZKYl9SVnpvck9XcWpXMGNRUmY2LTJGWk1PQ2xmU2V0RFI5eHFIYWZUbzc1Q216RFNoTktPMlhPcGVNRW56LUJxcFhsYlgxODV6WXFuS2pxakFmdFJjR2RGLTh4LTRNdmlrTzdFNlRuRk5Pa09CNjM1N25HcDdIcHRzTC13Z1huYVhJenh5SGJVRW56TVFMUlhQUXh1WHc0NFNPdEd1T3Z5OTd4eWhzajMwdUx2OXdMYXhtTjF1NVB4Y2l5WWNHSEF3bUxtanJHa0ZFeU53M2hGNzktWnUzUEVtQzcya0x5YkpuRmNLSERmOHNjLWdoSWgwblZzampWLUpr?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNY2hVSmstYlU1eEUtRjVudW9oX1FTNWE2a09HSklvemRuVTJZUU0yU3NERkxJMHlLV0JHNEtSSEZPdk9WT0t1Y1VhdUVIUDhhdnFqYTJTQ3I3WkQ0S3FFRjRQWFl5Y3JMcnJ6NWRtTzl5SVg0VDcteEJDQm4zdURxZ1oxZkRpRmRkMklfZUVaNmxKWklIbnNmNVV1WHVvcDc2ZGVmTnA0cmUwZVF5SEFqQ1dkbDZPNFRrQm5ORDltVEhXTVo4Wk1zTEVhdTNieDVQT1U4MWFIUVpfdEIyc2dHa193SVpaZ2ZSRDBqTm13Z1ZJQkRLbVVkWWx2NFVxQloya21QQUJ2X2swYmdmeV9RVEE2bWtyMnRzTWVzZENXSHB0a09rdG8ydTV6R1NMSElmanJpTGlaRnBJOE1KYzdHNmlyeXFSYzVSV3BDeWhjNVhjNTZ2OU5DRHdTNXVmbHRuemtDNnBENjhvVE5IeTlNNnhZSVFKa01UU19oMm4wWUQ5MW1KOGduTU85blQxUXp6dlBpZnhnTDh0MjJ5S0F3WEFNZFQ3T3lXREdIbnZMQXZwRUxwam1RLXdKaVBzQQ?oc=5"
         }
       ],
-      "query": "藍趾症候群"
+      "query": "卵巢早衰"
     },
     {
-      "id": "66bdd0369649",
-      "title": "MRK 261218 122.00P (MRK261218P122000) 股票社區和討論 - Moomoo",
-      "published": "2026-12-18T01:02:54+00:00",
-      "summary": "MRK 261218 122.00P (MRK261218P122000) 股票社區和討論&nbsp;&nbsp;Moomoo",
+      "id": "8c390950f36b",
+      "title": "每天睡逾10小時心血管風險增41% 專家警示恐是慢性病徵兆 - LIFE 生活網",
+      "published": "2026-12-19T03:37:45+00:00",
+      "summary": "每天睡逾10小時心血管風險增41% 專家警示恐是慢性病徵兆&nbsp;&nbsp;LIFE 生活網",
       "sources": [
         {
-          "name": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iMnh4b2ZacU1lSWo0ZHpNenozYlhmX2xMRFdLaGdKbVJtYk5NVGlIQTMzOVI5dzVOYUp6RUNRNG13aWxRamR3X1JvaFVSaGRkM1RyU1p2ajdSMW9aVjBoWW5HM0VmSVJ0Um1XemhJLVRIYlk?oc=5"
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQZ1BjRk5TTDZ0TW5UbWtvNTNrRi1JY0pxS25aTGdBaTFkZUI2dmppMjhTQjZ4Wi01LWtjQzZNTnJzS25ubkIzbW1fRkxnM3ZWNEVWc1E4Q1huQUtCNlBnOE1VUlJRWkNJdG01RU9WbFQ0R3g5a1ByUXlxaVA4Z3VqbFY4VFNndUN3bldvcGtDY1dxcEZXcUdIdll6bDF6VXQ5S2hnMkNJSTlaWXViOWEzSWE2T0F2VUhmalZZYi15MEhRTFNGeEpSZ0N3bWtnVVlYRDBSTFoxa2Jmell3bVhpRTR5ZzVObmIzUGhobXY5b0YyTGxTR1FrdlFmaG41Q1A2UEpaQ0FFY0JIcFR1Y1NQbjg5RVowUGNaUUJ0VWhWR0xKZlUxbW5Ddjl5ZzRYQmd6M1ZuQVFGMXBKYWxjcVpQWnJ0NlozOXpZaUhDQzI2a0hVM01GOGw1UllGenowQ0R6R2c?oc=5"
         }
       ],
-      "query": "蠅蛆病"
+      "query": "原發性卵巢功能不全"
     },
     {
-      "id": "27c25eef7a57",
-      "title": "鮪魚壽司驚見活蛆到處爬！女童已吃完1貫 泰國壽司郎急道歉 | 四方報 | 全球 - NOWnews今日新聞",
-      "published": "2026-12-13T06:58:42+00:00",
-      "summary": "鮪魚壽司驚見活蛆到處爬！女童已吃完1貫 泰國壽司郎急道歉 | 四方報 | 全球&nbsp;&nbsp;NOWnews今日新聞",
+      "id": "42052fc9d84a",
+      "title": "美國發布新版心臟病預防指南 風險評估下修至30歲 - LIFE 生活網",
+      "published": "2026-12-19T01:38:05+00:00",
+      "summary": "美國發布新版心臟病預防指南 風險評估下修至30歲&nbsp;&nbsp;LIFE 生活網",
       "sources": [
         {
-          "name": "NOWnews今日新聞",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MTnNMV3RnUjdtRkxfUVVBMjBEMWpJcmZ0ODhLTG42Q2RqRW41VWc0R0x2d0JUTUpqMTNFeU94cl9UYml1Q1lXTkxtNGc?oc=5"
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPUzl1SER0c29FRFExc0FxR1JWRlJDZHIyTGV2VzlrWmtjQUo1QzJwYjVlN2F2VnNkUTdjT21sdmJnVWhYcC14b0wzc1BzWnNpeTI0WjdGZFV3cl9mYWl0RUFjZkxYVXozRmZIdE1OSHdPU1E0Mmk1T1IyaUVMSmNZOFJqamVRVUJ6WkRaeDlBOWlqU05SNkI5cm9OekRqVmdvX0tuM3ZsRGJYUWpIUDlpZ3J5aUJoWUdocTNpUGpkQk54alZYOTAxVG4wc29DcFNjOHkxUTRGdjlMWm0yWG1qMEkzclpCNnl2WmpxbUJYbU1aM1VPd0JmNE9VUl9Tb1NDcGlsZXNZaUdwVDZpeEFKS3JCbnE2NUp6OHFGYlpyZUlfWms0NGt1YS1oLS01ZDViYUhaMVVGd3dpR2pEYWFXWjI0SFRZdk0?oc=5"
         }
       ],
-      "query": "蠅蛆病"
+      "query": "原發性卵巢功能不全"
     },
     {
-      "id": "4ccbb9ebca78",
-      "title": "94要客訴 &sol; 血友病童媽呼喚武漢包機！誰在作怪？ - 三立新聞",
-      "published": "2026-12-18T17:28:08+00:00",
-      "summary": "94要客訴 &amp;sol 血友病童媽呼喚武漢包機！誰在作怪？&nbsp;&nbsp;三立新聞",
+      "id": "9e72990e4f8b",
+      "title": "勃起功能障礙與內膜異位症成心臟病警訊 美新指南示警生殖健康風險 - 商傳媒 - SUN MEDIA",
+      "published": "2026-12-18T01:07:10+00:00",
+      "summary": "勃起功能障礙與內膜異位症成心臟病警訊 美新指南示警生殖健康風險&nbsp;&nbsp;商傳媒 - SUN MEDIA",
+      "sources": [
+        {
+          "name": "商傳媒 - SUN MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZ3BVczVJWENlbnlqX0VJTjdWVUhfVmR5TnlodUtTUTN1UWxnSmFhX1EtZnBXb0dvd2VWMFVGNURNMTJZNFB3cE5QQWFqa0NsMnltZGxWaGVfaWh4NllDR0VwRElid19DRWlUZ2ZEQllnak1lamR5UFFnQlRnVHdZU3NDVGpKNE5maHVuWHFzV3lFejZha0liVll4VTF0RUVMM05UUEVrYTdyVGYtcGRuTVhQLWVBdElXMThIVjB2cmZLalM5MGM5cWJ6RW1DX2lIeDAtd0xsVXlGVzdNa3JZa3ZUUGs1TDR3dHFzWXRIMTRhcnFJa1AwLUZJYXVSUmRRbFFEbUxyUGFzVTBjZmpESFQ5c1Q5dUgycXVuQjdqYWt5QUxoLVlRY0JfS2NqWU9pZVRMeDV4LW9uN1FMOGU5bFVvdnlCanprcGlGa0RpM1ZkZkU?oc=5"
+        }
+      ],
+      "query": "原發性卵巢功能不全"
+    },
+    {
+      "id": "b34e6def9ec3",
+      "title": "音樂高管產後心衰竭險喪命 接掌公益倡議為女性健康發聲 - LIFE 生活網",
+      "published": "2026-12-15T08:03:12+00:00",
+      "summary": "音樂高管產後心衰竭險喪命 接掌公益倡議為女性健康發聲&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOVEVHeFpmV3NybEM0TlVxZ0ZRdXRpY0oteU9md05uSFdZVXplRFNPcGFRbVVUdFRhSnZ6NWl2eUZlUXBJaS1lRTZkeWlqWnFuOXBuYUdVVWxVdXI3MjluRUJfelJ2YjA4a09ad3ZuTUEtNUdoTFFicm5MQjU5cGNmdElCakF6MG9ROVRCSGxRcXNLa004MlY5UzdjdHJScnBueWFIWjZialZVaTNPRk5VNzFEZXJDRXZ4YmZWSzRndjNmZjFLWHp3TmFfc1g0clZqck9yZjEtUG5pWGViaGNyTTk1dFdjZlFESElETFRCX3ZvSU9zMl81cTVPazlEeGs1NzEtaWp1dExZY21JUmlnYUU4V2xMNjlGOFNCREtDRDRUelU1cEQ5UUo0T3FDY1g0WVQyTjdvcGN0UDZXaTR1NGV2bG5HVTZGUks2LUxhWU1hZ3hYN1pNY2hVNGVfY0hkVUpQdGd3YkN1T1Babk85b1NneDM?oc=5"
+        }
+      ],
+      "query": "原發性卵巢功能不全"
+    },
+    {
+      "id": "cd9a917be982",
+      "title": "低溫血管收縮恐增心臟負擔 專家列冬季心血管防護要點 - LIFE 生活網",
+      "published": "2026-12-13T23:44:25+00:00",
+      "summary": "低溫血管收縮恐增心臟負擔 專家列冬季心血管防護要點&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNaEJ4QVRWQjVUSU1ITWVtaU5td2xmSXRJSnpGU01hQVNXbmY3VnlyNUZ6MmdOeWZualY0cHdwQnNSNjIyUXRfTWYyM0NTa1NkSmJBQ1lRRWQ3TW40SzRPcWxMWHBvOVg5R0FKcEtCZlVWa3lKMURjLWN5UkwzVzhmM0hScmEwUkgwbWpCd2h5bVEyRVFnWXZSMUJMUl9EQ3hxWlZ4MlNGMTBiQVRORTFEbTljZGN2Zl9CRzVjZmhCQkE2VjYwaHdXeWNUaW5vbE9zOUdTVVpSTkk1T3FnY2V5bzBJVXZFTG5kZEVsaUdYUFF4cXhNYTBGUWtma0RhaGI0MDEySXNSLTM4WXR0U0lCTTlQS0VVTVlMZzI3bXI5R1ZoMkJuaGxxTGJXaGY4eTVwdmtGMVprbE84NG9SNUJuanQxbXl1a3NZTG5Mdm1GQmZPdnRkUEp0UElfc1h1aVVTNHkyNHZqU0s?oc=5"
+        }
+      ],
+      "query": "原發性卵巢功能不全"
+    },
+    {
+      "id": "9afc71c10c6b",
+      "title": "日本癲癇診療指引時隔8年大修訂 局部發作首選藥物迎重大變更 - LIFE 生活網",
+      "published": "2026-12-13T22:51:31+00:00",
+      "summary": "日本癲癇診療指引時隔8年大修訂 局部發作首選藥物迎重大變更&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNNDNYcVdBN3FDc3hmY1V1WFRYalMxblQ2clJUdEE5emk4Yk5vaGtLZXI5Z3FVU0I1bUI4LVpsamc2eGZqRElQb3I3RFBVTWJ2REw2cnhPMEhYYlNVdUtYbmZmczFCaG1Hd0lzWXZ5X3ZrOGN1SEthTEI2ZHNXcWVJNzFwYld6RXRuU0JvdDhRNVFKakNQSFBmNFdFY1VzTS14THlVamVKWUZocjhyX3VsUGtLZWRtODlVM3N2eTl2MWpveVBTaDN0NnZVWDhURGx6bng2dmVuOVNzR25ZSG9Ia21KaXhYSWxoWFVkUTh4SlF6RGJadXBXTnlTV2V0Z1VfaFBHNlg4anU0Z1ZPSlprUEo0LU1CcnJTRkNvSy04eDh5SUh2VUQwcUllR2VYMnMtY0hnWGxPMzl2MjQtY3hxci1NRnE0VjNwc082dlZmVnRGdm9FYXYwRXdKZnRhN0JtZVlETUxHZ3kybzFJR3lrUUV1T0JDX3NNejFwZkxfRDlBQTNwY2Y4aUhiQjRXdw?oc=5"
+        }
+      ],
+      "query": "原發性卵巢功能不全"
+    },
+    {
+      "id": "ffdb00a82c18",
+      "title": "基因代理權：誰能決定我們可以改變什麼？——Dyno Therapeutics｜Latent Space - BigGo 財經",
+      "published": "2026-12-17T10:34:43+00:00",
+      "summary": "基因代理權：誰能決定我們可以改變什麼？——Dyno Therapeutics｜Latent Space&nbsp;&nbsp;BigGo 財經",
+      "sources": [
+        {
+          "name": "BigGo 財經",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5VVkwb3lqdTdYRVlSbWFKUUhGaGp5Rk1ud3lIYndoNDY3ODU1Z0QzVDBQLTB4ZktzbzNmMmZoUmNXc1h6NGNTaHZwQ29qTkRUYzBfWUIxdkJSQm1ScXFDdWthTQ?oc=5"
+        }
+      ],
+      "query": "原發性高草酸尿症"
+    },
+    {
+      "id": "7235a6b008ce",
+      "title": "從 AI 平台到單一 AML 押注｜The Bio Report - BigGo 財經",
+      "published": "2026-12-16T10:13:34+00:00",
+      "summary": "從 AI 平台到單一 AML 押注｜The Bio Report&nbsp;&nbsp;BigGo 財經",
+      "sources": [
+        {
+          "name": "BigGo 財經",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FWXdYWVhYeGhCT0QtVVhNaGtBTVhMTXhQTHZJZWRMRzR5SGQtbm9nbDY1SmZOQlVfVDNJX240NDMwbjVwbDdYSXNYMFdTWWdOVldkUEwtMlZHc3ZpWFFJNHRnVQ?oc=5"
+        }
+      ],
+      "query": "原發性高草酸尿症"
+    },
+    {
+      "id": "b2bbd446ca6a",
+      "title": "飲食習慣改變致克隆氏症病例增 如何用藥控制炎症？｜最強生命線‧延伸閱讀 - TVB",
+      "published": "2026-12-16T00:30:00+00:00",
+      "summary": "飲食習慣改變致克隆氏症病例增 如何用藥控制炎症？｜最強生命線‧延伸閱讀&nbsp;&nbsp;TVB",
+      "sources": [
+        {
+          "name": "TVB",
+          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNcWZPWjlaaTh0N3N4cFVjZVJZejQtRHRJeUxfbGJvejZsQWI4N0lGLXdMR19lSzViZGVqMWk2RTJRR3o2QmViSkJiV3Vlc21tZ0xUTjhVV3MwU0hGYmN5WnkwcUN6c0Jyd2p4eXFjWXo2Y1FHdVFSeWxlUTdGUTl3bGVNQkxTT1I1ZW1LUHR4dVhBbmFwb1Z0QmRIc0ZleEJjTXpTaDNFS1haYW11Vkg1M2N4ajk2RDI3cVRFZFRiWDNZemMwWFNYTER1WjlGOXRXTTE5azVzS0NKOEM1SGFtSGszdjdRYkJXc3VuTTd5RWxiZVE4LVhwekFPNU9xMzZMUXRXenRsTjlJN05sTjhCUTFrR1NEM2pVSmNUMFFmd3NwTjJ0cnRnb2lqdjIyZEtqTU1pZjZCNFlLWU4yX0ZDY0p5LXJoUVQ4RmdVa3d5V1U5UW96Sk4wREZZYTM4X3pyZm03eFFJN0VTYWM1TUplQ1pTeE9GQy1GSHJmQ1VNajVwUnR5cTRSODhtV1loa1RlU0dWYm55bndsb3M1SXMtUDEydHRFZUdVaTVqR3FQVk0zWHppb25UVlZiRQ?oc=5"
+        }
+      ],
+      "query": "口瘡"
+    },
+    {
+      "id": "41a5e42db0c0",
+      "title": "GLP-1健保給付2027年元旦放寬，部分糖友糖化血色素門檻降至8.0% - LIFE 生活網",
+      "published": "2026-12-18T13:57:32+00:00",
+      "summary": "GLP-1健保給付2027年元旦放寬，部分糖友糖化血色素門檻降至8.0%&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOWE1OemthdTlvRU55cUhNTlJLZHNSNktiOVBpZW9FTVJKQmdiWEVGME9FZGdDRE1qZmJHelhtMExsNmp1UlA3MnJxcUdEbW9iTVRRSVlPS3h2VVpFWG4wWW5MQkF6cVFuVW95OHlxeXducHBmaFdjY1d5OVNTNVdQNmxnbzRudjBzdVp4VmkzclAwX2VWeEdkNzZkSU0tZ1dja0VkWjJCaHFXMm9LbC1KTU1pMDJJX01feklyeG05bDZZUklYblZMY0c5elpldlVtZng0ZGd6TDFkTnpNV0V6NDlHaG9iR2kwR2NFQ09nWTF6YnhQQlREcDM0QjhvanFWZDRjRkRJZkJ6Z21yNFZwVUZLdUlyU1UzVU5CNU92bHZPd20yck1PNmpXdXRTSW9IcnJkY1RLbmNZdC1IWkNJZTFqdWg?oc=5"
+        }
+      ],
+      "query": "周邊動脈疾病"
+    },
+    {
+      "id": "9c591c1743fc",
+      "title": "冬天手腳冰冷 腎友當心血管問題 - 中華新聞雲／中華日報",
+      "published": "2026-12-17T22:32:05+00:00",
+      "summary": "冬天手腳冰冷 腎友當心血管問題&nbsp;&nbsp;中華新聞雲／中華日報",
+      "sources": [
+        {
+          "name": "中華新聞雲／中華日報",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YRHZPVzdod3VUdVJwVGZmeF9WLTdtWE5KdFhSc2RnS0IwcFJoXzZlN1ZJOS0yc3Z1YmdRVGZrMjA3eDd2YVJqQkw2eTVud0w3Unc?oc=5"
+        }
+      ],
+      "query": "周邊動脈疾病"
+    },
+    {
+      "id": "c4e112f8579f",
+      "title": "天冷手指發白、發紫又麻木！留意雷諾氏現象走路腳痛也可能是血管疾病警訊- 生活新聞 - PChome Online 新聞",
+      "published": "2026-12-16T09:39:48+00:00",
+      "summary": "天冷手指發白、發紫又麻木！留意雷諾氏現象走路腳痛也可能是血管疾病警訊- 生活新聞&nbsp;&nbsp;PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUVBWEhFMGxTc3pyTWRIN2RDRk1qcWJsTEptaTY5LUoxZjlPNVl2NDhXWUNwRUc0Vy11d01NYnNPdG9ka1pBaUpiTXhoam9mSndZREFFeWN0NExqOVlCM2FfM2dhOWxTZU1BUjNCaXhVZzZMZ01kNHdxdDhHOENlV0tWOG9NYUc2?oc=5"
+        }
+      ],
+      "query": "周邊動脈疾病"
+    },
+    {
+      "id": "64ffda551679",
+      "title": "近四分之一年輕糖友控糖不佳！健保明年放寬部分糖尿病藥物給付 - PChome Online 新聞",
+      "published": "2026-12-16T02:00:00+00:00",
+      "summary": "近四分之一年輕糖友控糖不佳！健保明年放寬部分糖尿病藥物給付&nbsp;&nbsp;PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlZyZHRPRzVfV1A2WDJGYzRYWVVSWGV4WDJQekV3Z1dEQ3M4aEhmaTBHRGpETU0xUjdKTG85LUFuMzFaaWdrb1N0MWxMV0RlRmtkdzNGM1FYTlJkZ201QVJ1b09LcHhGOW9XMUlRX3ZGY3UzX2o2Ym5mcGRZVXRCRjN5N0lYTFFuOURtVVR2T3FrRVk?oc=5"
+        }
+      ],
+      "query": "周邊動脈疾病"
+    },
+    {
+      "id": "14b7c7926bc9",
+      "title": "冬天腳冷做2NG行為「6旬男竟洗腎」 醫揭「4招」護腎 | 民視新聞網 - LINE TODAY",
+      "published": "2026-12-14T09:04:59+00:00",
+      "summary": "冬天腳冷做2NG行為「6旬男竟洗腎」 醫揭「4招」護腎 | 民視新聞網&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFalpHMXRGWWlaOVVyV0dZbFcta0V2dzVwdXE1cUpuUEJkSzdIc0h5YVVnVzhYLXlxSDN5aXF6M1hOLW4ycEhVeDZMTjd6NFl6LUh6YlNR?oc=5"
+        }
+      ],
+      "query": "周邊動脈疾病"
+    },
+    {
+      "id": "b50853290b2f",
+      "title": "手腳冰冷難入睡！男睡前「2保暖習慣」 不到2個月提早洗腎 - 三立新聞",
+      "published": "2026-12-14T07:29:19+00:00",
+      "summary": "手腳冰冷難入睡！男睡前「2保暖習慣」 不到2個月提早洗腎&nbsp;&nbsp;三立新聞",
       "sources": [
         {
           "name": "三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1veTBQTXU4UlpCVkFlRmEwYnJuZEhPUE0zU2RxN29Qb2FUY2V4aHpaUEF5eUEwekNPekRhSzFNYWQydjBLaFJuLU1tcGg4OWhlMTdV?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91VmFVdGRnZDNCU2xZU2VyMEJ1LU9KZGtCZWQwVFB0Q2tfT29waWx2bG9heGppbVY3WVJhS2h4QlR3aEVJeHV4TWQ2N2Q?oc=5"
         }
       ],
-      "query": "血友病"
+      "query": "周邊動脈疾病"
     },
     {
-      "id": "1fbd34127927",
-      "title": "B型血友病基因治療取得藥證近兩年 病友盼及早納入健保給付 - 健康醫療網",
-      "published": "2026-12-15T02:00:00+00:00",
-      "summary": "B型血友病基因治療取得藥證近兩年 病友盼及早納入健保給付&nbsp;&nbsp;健康醫療網",
+      "id": "9ff5a9ce74fa",
+      "title": "睡前喝藥酒又貼電熱毯暖腳！62歲男雙腳潰瘍 不到2個月慘洗腎 - TVBS新聞",
+      "published": "2026-12-13T07:13:00+00:00",
+      "summary": "睡前喝藥酒又貼電熱毯暖腳！62歲男雙腳潰瘍 不到2個月慘洗腎&nbsp;&nbsp;TVBS新聞",
       "sources": [
         {
-          "name": "健康醫療網",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zSmxxbDF0bXkyM3dSMFhjMG56NEhpMnBVaFhMN1c4S2JrZHpkVTdZdHVlRmxGczh4UWREbkxyX1hnelV4VzRCOUlSWWVEdVNCcHNfVzBR?oc=5"
+          "name": "TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsTEFZV19hQ182MUZzRHUyZWdPTFNaTUh0NDJNMU1FS001OTFaZE1wNG1WQlA3Yk9NNElxNWRGeEhDdk9PNENIS1UzOVVYSVlK?oc=5"
         }
       ],
-      "query": "血友病"
+      "query": "周邊動脈疾病"
     },
     {
-      "id": "8332fdd368fe",
-      "title": "血友病新藥2年數據 逾半病童改月打1針 - 蕃新聞",
-      "published": "2026-12-15T02:00:00+00:00",
-      "summary": "血友病新藥2年數據 逾半病童改月打1針&nbsp;&nbsp;蕃新聞",
+      "id": "91319d63b0f1",
+      "title": "《社會》新疆爆MERS＋3例、1死 列旅遊警示一級 - 富聯網",
+      "published": "2026-12-20T01:06:00+00:00",
+      "summary": "《社會》新疆爆MERS＋3例、1死 列旅遊警示一級&nbsp;&nbsp;富聯網",
+      "sources": [
+        {
+          "name": "富聯網",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSGJLd2dyT1BhOVc1N0VvV1MwRThpYWQ0SFpiZlI2SGwxRDVXZkM4UElCUTZpMHhEdTRvRVdfRHhTajNhOENRdW81Q3dza1FrZGg3aUk3SWhwZjBnX2pnSXlQMGVRLW1oT1JvMi12QjlmaUFsXzZqYkowWlVtb3BBWVlJb3VSZmhN?oc=5"
+        }
+      ],
+      "query": "呼吸衰竭"
+    },
+    {
+      "id": "3e9f8a1fc2af",
+      "title": "中國新疆爆MERS疫情3人確診1死　疾管署升旅遊警示 - ETtoday健康雲",
+      "published": "2026-12-19T03:17:00+00:00",
+      "summary": "中國新疆爆MERS疫情3人確診1死 疾管署升旅遊警示&nbsp;&nbsp;ETtoday健康雲",
+      "sources": [
+        {
+          "name": "ETtoday健康雲",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TUThtMHRNcnViNVVSR0NDcjltMUk3QVJ2SlNPVjI4LW9TNU5fQjg2Q1ZscU9FODRsQ2VyR3d5eEk3TURCTm5IVGlYMUlMcmhv0gFPQVVfeXFMTzAzWjRXZnFSS2pqSktBak5kRVc4elIzQVFjZWxVVmZRdldlM1ZzR0NUZFdlQlpiYmZJUlVYWnpWb3dNM0xjazdRbWJwclpzaw?oc=5"
+        }
+      ],
+      "query": "呼吸衰竭"
+    },
+    {
+      "id": "44f92fbac3d9",
+      "title": "一度恢復心跳...東海18歲男大生「肉身撞碎車窗噴飛」 搶救5天離世 - 鏡週刊Mirror Media",
+      "published": "2026-12-18T12:45:00+00:00",
+      "summary": "一度恢復心跳...東海18歲男大生「肉身撞碎車窗噴飛」 搶救5天離世&nbsp;&nbsp;鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lMnpzMjJjTFhKelJqdVhtZWY5LTlXeGNYWTlqNGQzd2wwc2lMMVpoWGxIRFR1Q1RpeW01SXAxWk42SmJncnhxSzVvUDQ2N3I3MlhlbVp3M2FjVEU?oc=5"
+        }
+      ],
+      "query": "呼吸衰竭"
+    },
+    {
+      "id": "624b9ac5696a",
+      "title": "安全帽噴飛、車窗遭撞破！東海男大生頭部重創 搶救5天不治 - PChome Online 新聞",
+      "published": "2026-12-18T08:15:44+00:00",
+      "summary": "安全帽噴飛、車窗遭撞破！東海男大生頭部重創 搶救5天不治&nbsp;&nbsp;PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdlpYSF93OWttbnpKZU9BZ1BneGJmQkNQNXg4Ym1qcW5BZ1IwWlIxVmo3QVVUX0l5VHd5OVc4NVZsUEI2OW14czlqS3hjcTUwNFhrdW5EeWl2RG5rZ29aRnJYVG9nNXBhY1RwdHR0VDVqNDZTcGdZT0J1ckVqSjFEOEtLQ0x6S3BFd3NF?oc=5"
+        }
+      ],
+      "query": "呼吸衰竭"
+    },
+    {
+      "id": "13817f15eeb6",
+      "title": "台中驚悚車禍「騎士噴飛撞破車窗」 男大生頭部重創搶救5天不治 - TVBS新聞",
+      "published": "2026-12-18T06:45:00+00:00",
+      "summary": "台中驚悚車禍「騎士噴飛撞破車窗」 男大生頭部重創搶救5天不治&nbsp;&nbsp;TVBS新聞",
+      "sources": [
+        {
+          "name": "TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43aDlPVXk1eTFuWm1iZy1QVnlFSVNRUDZHeHZzYmtFV0ZWMGRfeERLQTdKc1FwRTdaeHdfQVAyUGxfMUgtajJ3MDBoZ1RITzQ?oc=5"
+        }
+      ],
+      "query": "呼吸衰竭"
+    },
+    {
+      "id": "00d7414eebed",
+      "title": "頭撞破轎車玻璃 18歲男大生搶救5天不治 - 鏡週刊Mirror Media",
+      "published": "2026-12-18T06:21:00+00:00",
+      "summary": "頭撞破轎車玻璃 18歲男大生搶救5天不治&nbsp;&nbsp;鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hS2c0R2IwSnZONVdaYUZiU19ZT05kWC0yWGFCdUZtMDRSZnlSeTg4eUY1a2R2bThRQmRxMnVubmFVS0wxVWlLNlJCbTZDSmJYSXU2UHhwQ2tuNHJw?oc=5"
+        }
+      ],
+      "query": "呼吸衰竭"
+    },
+    {
+      "id": "15c5c48286d6",
+      "title": "機車直行撞左轉轎車騰空破窗！東海大學男大生苦撐5天亡 致命3傷勢曝光 - 鏡週刊Mirror Media",
+      "published": "2026-12-18T06:04:00+00:00",
+      "summary": "機車直行撞左轉轎車騰空破窗！東海大學男大生苦撐5天亡 致命3傷勢曝光&nbsp;&nbsp;鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWWXpfM1VLU2doSk9kMUJ5Y3QtVWFBMERScS0zQ1pZa2xGUm9QbF9jWmpkLTFON3JncXFENC1aaU5JcW1vZWlNWHRUNl8wcU4xN0NxMkRPY295aG1VbXhEOUViZ1U?oc=5"
+        }
+      ],
+      "query": "呼吸衰竭"
+    },
+    {
+      "id": "3b4e28bbd1f6",
+      "title": "長期臥床長者染流感 朴子醫院：當心併發肺炎與失能|新創臺灣 - 僑新聞",
+      "published": "2026-12-17T06:00:00+00:00",
+      "summary": "長期臥床長者染流感 朴子醫院：當心併發肺炎與失能|新創臺灣&nbsp;&nbsp;僑新聞",
+      "sources": [
+        {
+          "name": "僑新聞",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1aXo5MnZlWHkyMm1uNnZSdHFpb2hlbWNtdFAwT3VWOHFuMkYyRV9DU3JGdmxYamtUX1A3bE85VWwtc1ZiNVF3N1dINA?oc=5"
+        }
+      ],
+      "query": "呼吸衰竭"
+    },
+    {
+      "id": "fc5308a29f9c",
+      "title": "流感疫情未歇 中部40多歲男住院月餘不治 - 中天新聞網",
+      "published": "2026-12-15T09:09:01+00:00",
+      "summary": "流感疫情未歇 中部40多歲男住院月餘不治&nbsp;&nbsp;中天新聞網",
+      "sources": [
+        {
+          "name": "中天新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OVWFqNndsR3VocjgtQi1YWnZrLW1mTWxaMmg0dFhzOHRJeVZGTnNtWmRWZHJiRHgyczg2a3NSVnpTTFQ5dzJRV0l2TVJUaHlIeVdN?oc=5"
+        }
+      ],
+      "query": "呼吸衰竭"
+    },
+    {
+      "id": "37ed90c35ce7",
+      "title": "加強型流感疫苗擴大接種！ 明年1/5起65歲以上免費打 - 蕃新聞",
+      "published": "2026-12-15T08:58:16+00:00",
+      "summary": "加強型流感疫苗擴大接種！ 明年1/5起65歲以上免費打&nbsp;&nbsp;蕃新聞",
       "sources": [
         {
           "name": "蕃新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VdnVlMmZIeVV1SmdnaHRlc3lFVmdjQjdHalRnSWdIVmdBbGh5dUlTcjRGOVVzWkRoa1hiR1hBdDJ6TXhrd0lsN09pM29JcEl0UFE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uVHBQRURmUy1KTEN0cHZRU0NkNVMxNWprSzUzeUw2MUx1UGV4b2FyY0hXRkdoMHEtdzBFd1NaakNTRDRFTGYyMzJLS3d5N3owUVE?oc=5"
         }
       ],
-      "query": "血友病"
+      "query": "呼吸衰竭"
     },
     {
-      "id": "3889b1301316",
-      "title": "Novo公司用於治療A型血友病的在研藥物Denecimig在2026年ASH年會上展示積極的長期3期臨床結果 - Moomoo",
-      "published": "2026-12-14T20:45:00+00:00",
-      "summary": "Novo公司用於治療A型血友病的在研藥物Denecimig在2026年ASH年會上展示積極的長期3期臨床結果&nbsp;&nbsp;Moomoo",
+      "id": "b676778a9742",
+      "title": "喉嚨卡卡像有異物？沒感冒卻吞嚥困難 可能是「喉球症」在作怪 - 東森新聞",
+      "published": "2026-12-19T06:56:00+00:00",
+      "summary": "喉嚨卡卡像有異物？沒感冒卻吞嚥困難 可能是「喉球症」在作怪&nbsp;&nbsp;東森新聞",
       "sources": [
         {
-          "name": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWZmcEN1QW5pTUN2OG53aGlUM0M4Wjd0ZldCcERrZlhkT2NOb3pici0tVGttS2x0T2ZqWHl1bGsxbWllc3dmZEh0REdyTUw4VF9Rb29pNGpodXpQOF9yQk83NzRxNnIzZmNwNFBsc3dOLXF2M2M0eUJkdktOQkNMRUZfN05RMVZoN1ZxcVRFbTJwOElDbl9QajZKMF9neGU2OTlfTTZydHRjQ0xXR1RlMGdOSXdwVEw0dzJ5RUxPVVVzS1k?oc=5"
+          "name": "東森新聞",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83OEZyYS05WXRPcjJVNXVqSHhTLU91eWZZbmRIMXRzWE1GRHpRRy1MbTU1SnBtSm9aYUpHNW9RQkZ5S3FGZjhPWGJOMzZaRFlsQ05jdQ?oc=5"
         }
       ],
-      "query": "血友病"
+      "query": "咽喉炎"
     },
     {
-      "id": "3f84690c757a",
-      "title": "助血友病友一臂之力！新樓醫上線公益捐款 - 勁報",
-      "published": "2026-12-13T00:15:27+00:00",
-      "summary": "助血友病友一臂之力！新樓醫上線公益捐款&nbsp;&nbsp;勁報",
+      "id": "8ee7ffe8fae3",
+      "title": "沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門 - 中天新聞網",
+      "published": "2026-12-18T09:14:03+00:00",
+      "summary": "沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門&nbsp;&nbsp;中天新聞網",
       "sources": [
         {
-          "name": "勁報",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QTzBJN0dtNGhqN2oyWGc4ZjQ1bzJqQ09aZlh2WG1MNy1wc0R0alRWLV9od09DNmVPVVhrVU00XzdUajdGX1VPYjZRQm1kV2lhbVN0WmZmVWt3QlBycGZPaA?oc=5"
+          "name": "中天新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5"
         }
       ],
-      "query": "血友病"
+      "query": "咽喉炎"
     },
     {
-      "id": "a8175d2b7e3d",
-      "title": "三福生醫攜新加坡Neuratrial以AI活化逾6千名患者臨床數據、助攻干擾素老藥新用 - 環球生技月刊",
-      "published": "2026-12-16T07:27:21+00:00",
-      "summary": "三福生醫攜新加坡Neuratrial以AI活化逾6千名患者臨床數據、助攻干擾素老藥新用&nbsp;&nbsp;環球生技月刊",
+      "id": "851570f35b3e",
+      "title": "雙胞胎重複餵食致厭奶保母認錯 台星愷樂深夜崩潰求助 附專家4大應對厭奶原則 - 星島頭條",
+      "published": "2026-12-16T00:30:15+00:00",
+      "summary": "雙胞胎重複餵食致厭奶保母認錯 台星愷樂深夜崩潰求助 附專家4大應對厭奶原則&nbsp;&nbsp;星島頭條",
       "sources": [
         {
-          "name": "環球生技月刊",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVUzMtZ3JkQXd4bEpEUmFZZHV1RW4waFMyVXFvTGdpWmJwQUg5ZVlSeTAwWGlWcEt0VEw0UnBIZmgwTGFsbEJpb085ZHhSV3RhZWg1Wk0tNEhJOGZTSHFnNERlYU40MjFXQURMZV9kUVRLbjk3ZmR3?oc=5"
+          "name": "星島頭條",
+          "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPeUJCVTFqQUo1eUgtQkc0SVgwWEwwb3BDNi02ekpfOGJfM190UnJwMmtaaEZfcG0tM1FUbmhUdUVTYkY2MGR2UUpjMy1CUFpNckZPeDN3NnVCQ2txMEhVeElXVndKOHUxRy1va01DdmM5Q05peUdTaUFNMGRXam9VLTZ3Qzd0Q1NPbl84UW9qeTJlcVlLZ1lQZW16ZUR6alhZSWp3THhKWkozTG9JNGt3U0s3VEtYcTdGbVlaU3ZqOXpfN2t2YjQ2LWRiXzJxMGdqV3c3MllOVElvdmNsNTh6ZXJBRFJxLUJGdWJpT0dwT21lSEprRnkwOEJYZnZnVXhwWWNjeHdRNmluQjlvX2dzTm1qSE9MNlFZVmVadnJsc1dLSEYyVGc0Mmp5MjNzNDQ5ZFFLaEQyWU10RmZnMWotajR3WFpoU0xGODRzSzh4S3NLOTNCc2xTUXJ3RW9UWnlmWmZ5MjFXWE1RT2ZjQi1lODZabTM0bUQ2ajVRSUJfQUI3TlNVQmFEMzFtNlp2MklKSjdSYnRWV1FOdENiUjFWNnlLNWZwa09OQXVLWkJPdnE4SkY1RUVxVExkSC13TUVXUlhuQzdZQVd4THlVVmtES2NjeURRemhtcERKVV93U2tqS3JUeENUc19YU2NxS05L?oc=5"
         }
       ],
-      "query": "血小板低下症"
+      "query": "咽喉炎"
     },
     {
-      "id": "566042f27a27",
-      "title": "三福生醫與星商簽MOU - UDN",
-      "published": "2026-12-15T15:22:51+00:00",
-      "summary": "三福生醫與星商簽MOU&nbsp;&nbsp;UDN",
+      "id": "8288803656a0",
+      "title": "拚選戰操「燒聲」！沈伯洋立院時事回應 - 三立新聞",
+      "published": "2026-12-19T03:55:56+00:00",
+      "summary": "拚選戰操「燒聲」！沈伯洋立院時事回應&nbsp;&nbsp;三立新聞",
       "sources": [
         {
-          "name": "UDN",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94VkxkWnFfdkF1RUM1X3RjNUxobktBVW90VGR4bXR2SFJsZnpyZjJPZ1QzOE9zLWJHNTNnLXpnaW9yMTB2b1B6cmJILWhUajkw0gFWQVVfeXFMTnFGWEdPSWwyRWJMcWFaV0U0WFVfbzMtUVdHaWlZVTZtd1d1Xy1uRmc0Vk5KVkp4WjBHQW5MUzAwdGRXMFI5clhqclBjZUx2SFZvN1UzVkE?oc=5"
+          "name": "三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuUUZld1plWDR3czViWXQ2bUJGQmg0a2RwOS1KT1VnR1FieE1jei1WS0oybkRmVHl1YUw0am5pZ3ZSTDlIUS15eGwyOWdyWWJGeVFRSg?oc=5"
         }
       ],
-      "query": "血小板低下症"
+      "query": "喉嚨發炎"
     },
     {
-      "id": "2f76c46db49d",
-      "title": "三福生醫與星商簽 MOU - 經濟日報",
-      "published": "2026-12-15T15:22:51+00:00",
-      "summary": "三福生醫與星商簽 MOU&nbsp;&nbsp;經濟日報",
+      "id": "509a8d947e8a",
+      "title": "黎紀君讚劉愷威110分好男友 曾與小糯米通電話讚乖巧懂事 (12:47) - 20261217 - 明報 Our Lifestyle",
+      "published": "2026-12-17T04:47:34+00:00",
+      "summary": "黎紀君讚劉愷威110分好男友 曾與小糯米通電話讚乖巧懂事 (12:47) - 20261217&nbsp;&nbsp;明報 Our Lifestyle",
+      "sources": [
+        {
+          "name": "明報 Our Lifestyle",
+          "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxPa1lpc2J6dDRaYjcxVGExYUxMLWVKS1F0cHNXTUhGbXBCZkgtNUlhLVBHNW1ENzNUSVFCV3pQMzR1bDlEbGl4eldqcVZZcFpfdVM4VTRybGlKT3Z6N0JuN3hUT0VSQmltRDhKRU1peWxMRDg5d2piYm85Q3VmTnBzOHZpYk5KZUZ1cDNtenBlY0FDQkpoWlRyMkpqMVZpSFFtV2RoYUp5cmdrcG8tU3BXdktiV3o2YkE3Qkd5aFZ5WXgtNFdtZkg2SE5hcVBjV2c5b0hZQUNXU0gtQVNBUHZQbWR3N1lxOW5GRU5RWDQ2d2ZnUHd6ZWpMUENEbTdNYTFKU0l4cHRqa1luUmluUnUtZmVrclNMRU4zQkxZalBJUkd2MkNqeFlSOTdjWVcyamxwanBSLVI4VjZzUlJJaTlremRUVDNVNmNQNzVlZk5BR1MydEppLVdoTTNWQXlyem5IUmJUcXlJWEJINkViVmhnNTI1eGdhRE0wNVAwdnA2OGpSUm00NkxwdHFEX0lLWU9RVjZGUWdhUjk?oc=5"
+        }
+      ],
+      "query": "喉嚨發炎"
+    },
+    {
+      "id": "700047df5197",
+      "title": "鼻病毒來襲多人咳足數週鼻塞現黃綠鼻涕 即看常見症狀及潛伏期 - 香港01",
+      "published": "2026-12-17T00:21:41+00:00",
+      "summary": "鼻病毒來襲多人咳足數週鼻塞現黃綠鼻涕 即看常見症狀及潛伏期&nbsp;&nbsp;香港01",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQV0VpTlY1YTlNNkpGT2p3b01wY3ZmallMTDZTLWRFTjVPdk1TcnVXbmdIamptVXZ3NzA3aktzLW5jV081WjE2bEpjb05TS3VuWTR0MjJONDF6NEVReU82UHZYMVk5aVAxMXJfalRKWG5IdXpublJJcGhQVERvckgtaTVRVEJESnd1dTFVWERITFBUb1VYbWpfNVl6b0R4NGg5RW55QmQyb1h1STh3UGEtaHlsbm9BbEtXOFhIVmdnOThEV2xteC1PcURtU3k0Q1FWX3BJYUEyVjZKUWlVaThyVHl0UkVwWC1RMEs5QkRhX1VOTndESGZTODRaOVdULUxTbElsMUhCMVNoWmRSWEloNmQxd2ZLOVlkbzEtajZ6WUowQm5EckU3V3l4SUwwUC1CYkFodW9hSXppaTI1Y3JFOXFXNUNIUEdUSWs5VjNKMEY3VE1hY0Fob3loMmFvcEFOdzZuVEc5RmlQZ3FVZUFCSW1OanRpbWNUZElBUHhIZkd2SEE2cUdpbFNTbXNteTl5cFJoNzhRTl8wWkdhTkVJQUw5Q3g1ODdyZ2lZcUpJMA?oc=5"
+        }
+      ],
+      "query": "喉嚨發炎"
+    },
+    {
+      "id": "b5fc2413ff3d",
+      "title": "土番鴨嚴重短缺恐害鴨血斷貨！火鍋、薑母鴨店拉警報 缺貨潮估延續至明年春 - 鏡報",
+      "published": "2026-12-15T01:45:00+00:00",
+      "summary": "土番鴨嚴重短缺恐害鴨血斷貨！火鍋、薑母鴨店拉警報 缺貨潮估延續至明年春&nbsp;&nbsp;鏡報",
+      "sources": [
+        {
+          "name": "鏡報",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PUW9IWTMzS2N2OXhrbmVQay1HYWdwek5mbVJCVmRjaFpkSm54VVVkSFJkdExxa1h4VFJ3dGVkOFBldDg4c3c5a3hhLUs2bUVBeVhF?oc=5"
+        }
+      ],
+      "query": "喉嚨發炎"
+    },
+    {
+      "id": "4671c24c1a8b",
+      "title": "聲音沙啞不一定要開刀 醫：先找到原因 語言治療、藥物治療都可能改善 | 生活 | 要聞 - 經濟日報",
+      "published": "2026-12-18T10:04:05+00:00",
+      "summary": "聲音沙啞不一定要開刀 醫：先找到原因 語言治療、藥物治療都可能改善 | 生活 | 要聞&nbsp;&nbsp;經濟日報",
       "sources": [
         {
           "name": "經濟日報",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjZnptaUcwekNESU5tSi13NnVKd2tnZEtGSS1kQ2VJeVJBT2RQZU1UdEtOQWF6ZE5CNDJFYm1HOTdDMF91VGt5MkhWZlZsOE4xUHlnZ3VLaWhVOTVxU2Fyak0yVFh0ZDNLdXVhOXFzT2QwOFBXaFHSAWBBVV95cUxNVjJYY2lNbEV2eURUbVFONWxKMUhZaDFWX2xOM1ZnSWpFRDhBdHVpczVyOWdDZE41YUV0dy1NeF93ek9HVHphNlJXVXpEM054QTN4ZHZtcWdHN3pIMmdQb0I?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RZkJVN1RoczlzTlFEcy10RUtSTy1UNFRQWENrZjIyM2psOXRGbm54MHF5RU1YTkllQXQ2MzF4LWh3X2k5SHp0RjBUYUpaa1RHTFoyck5hTHBqSXlqRURLX3ZQQWVIMkVlMy1jRkl5cEpzR1ZGekZKa1pn?oc=5"
         }
       ],
-      "query": "血小板低下症"
+      "query": "喉炎"
     },
     {
-      "id": "44317e6ebbef",
-      "title": "借力AI精準分析數據！三福生醫與Neuratrial簽合作備忘錄深化腫瘤與免疫療法布局| 唐可欣 | 品味生活 - 風傳媒",
-      "published": "2026-12-15T09:19:00+00:00",
-      "summary": "借力AI精準分析數據！三福生醫與Neuratrial簽合作備忘錄深化腫瘤與免疫療法布局| 唐可欣 | 品味生活&nbsp;&nbsp;風傳媒",
-      "sources": [
-        {
-          "name": "風傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zYUQ0cWFsSXRncHU3N05jZkMwbF9EMXAzNXJiV1h5MHQxdzhqM1hQVDBsZEd6dDNkZnE4UmRvTE5TZ3J6NzRlQS1mWVZSZw?oc=5"
-        }
-      ],
-      "query": "血小板低下症"
-    },
-    {
-      "id": "e4de17f38552",
-      "title": "三福生醫與新加坡 Neuratrial-AI 公司簽MOU 探索AI新藥開發應用 - UDN",
-      "published": "2026-12-15T09:15:27+00:00",
-      "summary": "三福生醫與新加坡 Neuratrial-AI 公司簽MOU 探索AI新藥開發應用&nbsp;&nbsp;UDN",
+      "id": "25499d949a2a",
+      "title": "聲音沙啞不一定要開刀…醫：先找到原因 語言治療、藥物治療都可能改善 - UDN",
+      "published": "2026-12-18T09:56:00+00:00",
+      "summary": "聲音沙啞不一定要開刀…醫：先找到原因 語言治療、藥物治療都可能改善&nbsp;&nbsp;UDN",
       "sources": [
         {
           "name": "UDN",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JQkl5RGxGeE1vdzZJczFPUGtaNjZjcGhkdTYtajZKTm9SeVpjZWdkanppdDdqOXJDNk1lS2IzQmJzVjkyckxWR3kwakh2MC1CdXNYNHVnRjZZcjVwbmxod2RkNzV2YW03N3duczNhOVZ4SWNadmlGSkZlMNIBVkFVX3lxTE5RdmtSbkQtTC1oeXRKWHJQRDctQ20xTWZLQmhEVFBuNGtodWRTVDkxMkZYVVppZzlmUFNUQ1FSYUNkS2llMVpLTEFQRDlMdUVQbkpMdDV3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Nd1hyeWRxN3doWG8zQmR1NDFiUktDREl6YVBvSDl6SGhWVGQtVHRGZFFiXzBFY3pOWEgwRmRkWWt0b3VjRHpFSVJIbFp3LS1w0gFWQVVfeXFMTjVudTJtMTl1R2hzT0JxVHM1M1NTX0xhYVZqMUgwTkRvbEM1ellKbGxLWmFCMGk2bklldzNiWjN3dURyNGJkc25GNE9PcWk4aEE2OXo3cGc?oc=5"
         }
       ],
-      "query": "血小板低下症"
+      "query": "喉炎"
     }
   ]
 }
