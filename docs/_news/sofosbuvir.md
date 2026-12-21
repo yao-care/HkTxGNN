@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Sofosbuvir 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Sofosbuvir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Sofosbuvir 有什麼相關新聞？">
-<strong>Sofosbuvir</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Sofosbuvir</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（21 則）
+
+### [2026 年醫學突破：首款針對轉移性胰腺癌的療法及慢性乙型肝炎功能性治療出現](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzZVp6cXB5N2NYRnQzNFJ4enZ2TW5kZVkyVVhzeVZyeTY5N05KNnNpVkJ1ZXgxdlhoX0NRcEZQV2dTUDFnX3FjYjROWHIyaHdzMU1MX09kNWs4Mll3V0VHajR4NHMzVzlIdnl0SFd3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">慢性乙型肝炎</span>
+
+<span class="news-basis">對應：「慢性乙型肝炎」→ 預測適應症「慢性 B 型肝炎 (chronic hepatitis B virus infection)」（L5）</span>
+
+來源: [TechRitual](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzZVp6cXB5N2NYRnQzNFJ4enZ2TW5kZVkyVVhzeVZyeTY5N05KNnNpVkJ1ZXgxdlhoX0NRcEZQV2dTUDFnX3FjYjROWHIyaHdzMU1MX09kNWs4Mll3V0VHajR4NHMzVzlIdnl0SFd3?oc=5)
+
+---
 
 ### [大香港早晨第3343集 - 漢宣帝權鬥，徐如林疾如風！但感情用事遺禍後世！ / 公屋走廊吸煙口角變打鬥最後武士刀還擊到底喺邊食煙先唔影響人？ / 64歲女子感染大鼠戊型肝炎曾光顧柴灣四間食肆餐廳賴商場污糟惹老鼠/ 台男偷拍女大生，行動兩次均失敗！不自量力理](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBOU1fUnprOWsweEthdm54NWhBSllwZnRyUFdSZmxIOWMzZ3FFSGtTY2ZXMnpheDR6WXltM1B2dW5IRHRQUjhWSHUwZWRGNkhuSEE?oc=5)
 

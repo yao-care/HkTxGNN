@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Vinblastine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Vinblastine 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）；「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
+
+---
 
 ### [柔佛醫藥保健首座癌症卓越中心落腳新山 力拚2030年全馬設15處樞紐](https://news.google.com/rss/articles/CBMidkFVX3lxTE4zVTU3bUcwS1c1d08zUFpKT3BGaHlWRWp1bDVPSjduNUlwYjBQNmlpNFJOWVpyYVFxeTgtcmZKcGVqN0ZncnNSRUp6dE1welNTT19XYWR0TWcxbGZXR3NOVVY1OG5sOHRzeHcyUDFjZWlVODNOZWc?oc=5)
 
@@ -134,6 +144,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [從癌症篩檢到慢性病防治 雲林公私協力建構全齡健康防護網 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZDJHYmxxMnNPR0tmOWZUQUthTTd2bDZBbFp0N0FodmNWNjU0clEwR0w3cHBodFB5Nm01WV9KUXpmZDVEZEpBS011Z3ZwUzRsWHFBMEpRZ3N2ZTVsWXlBUTQ1TVRtTDZHUUJ6bzAyYnA5NFJUa3BIWURXN3VhUnMza09NdTJfaWhZdXZTbF9R?oc=5)
+
+2026-12-18 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZDJHYmxxMnNPR0tmOWZUQUthTTd2bDZBbFp0N0FodmNWNjU0clEwR0w3cHBodFB5Nm01WV9KUXpmZDVEZEpBS011Z3ZwUzRsWHFBMEpRZ3N2ZTVsWXlBUTQ1TVRtTDZHUUJ6bzAyYnA5NFJUa3BIWURXN3VhUnMza09NdTJfaWhZdXZTbF9R?oc=5)
+
+---
+
 ### [名醫看診室》癌症第4期不等於絕症！謝佩穎：仍有治癒個案](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IaEhaMWtDQl9oYWRzZ1FqRU9nNTlGbXhUdG4zdzF1Ty1FSlF1Wm5raVVQSTI1d0pYMmRRS2RiWFhwQjhkb1N0S2ZxRzFUYktuUlZjeTRaMXVVeml0elptUQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">癌症</span>
@@ -141,6 +161,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「癌症」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
 
 來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IaEhaMWtDQl9oYWRzZ1FqRU9nNTlGbXhUdG4zdzF1Ty1FSlF1Wm5raVVQSTI1d0pYMmRRS2RiWFhwQjhkb1N0S2ZxRzFUYktuUlZjeTRaMXVVeml0elptUQ?oc=5)
+
+---
+
+### [🎧｜B肝病毒測不到仍會得肝癌？高階主管2年半沒追蹤　竟長出5公分腫瘤](https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDJtUE8wWC1PMDViZ1JwRUNzUkZ6Q0wwY1RIb3NlOWQ0ZzRwa0V1aldXbXhNa0Z3VVA5SFp3Szlqcjc5cHBqTmk5dmVUeGFwR0NYMHFBRno0aHlLa0FDU2FZZnpkdllMckxOYU5HQ2NuUzNxd1hXZS1yV2huRzVrdzN2YU_SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）；「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDJtUE8wWC1PMDViZ1JwRUNzUkZ6Q0wwY1RIb3NlOWQ0ZzRwa0V1aldXbXhNa0Z3VVA5SFp3Szlqcjc5cHBqTmk5dmVUeGFwR0NYMHFBRno0aHlLa0FDU2FZZnpkdllMckxOYU5HQ2NuUzNxd1hXZS1yV2huRzVrdzN2YU_SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
 
 ---
 
@@ -161,6 +191,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
+
+### [肚痛忍2天竟照出「疑似腫瘤」！微創開刀大翻盤 男體內藏罕見雙重闌尾](https://news.google.com/rss/articles/CBMidkFVX3lxTE5BTFlyQXdWNmZFbWxSSkcyNlBXWG5Od2pkMlB2dF9LeUNoanFZcTJNQmJhUnJmRHJzY24yNkswcXotS1FKQ1dBOGRiWDQ3NVdMd2tMSmhwM0ljamR4SHNPclV3SHBYczdKYjZaeXY4UThJbWhFM0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
+
+來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE5BTFlyQXdWNmZFbWxSSkcyNlBXWG5Od2pkMlB2dF9LeUNoanFZcTJNQmJhUnJmRHJzY24yNkswcXotS1FKQ1dBOGRiWDQ3NVdMd2tMSmhwM0ljamR4SHNPclV3SHBYczdKYjZaeXY4UThJbWhFM0E?oc=5)
 
 ---
 
@@ -424,6 +464,26 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [單側扁桃腺硬又腫！25歲男切片排除癌症 下秒聽「這病」診間秒靜](https://news.google.com/rss/articles/CBMiTEFVX3lxTE56elYxZnRYT0NsY2NzRTJGQ2dFaUNJY2JTUHZ5V2VSd0J3dlBYYmhOeHdOZ0p1VE4xUTZsdGNVMFFFVmtZQ00wUzhPTXE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE56elYxZnRYT0NsY2NzRTJGQ2dFaUNJY2JTUHZ5V2VSd0J3dlBYYmhOeHdOZ0p1VE4xUTZsdGNVMFFFVmtZQ00wUzhPTXE?oc=5)
+
+---
+
+### [近4成癌症與可預防風險因子有關！研究揭吸菸、飲酒是重要危險因素 | EBC 東森新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnlSc2xyeG9hdjlwNVdqaExzM3IyWGtTU2Nod1NHVVAwLUhSUTc0aU0wZHBJZHU0aEM3bG42cEtaN1o4UkNMMW1tRi1iTldyODNCaVloOV8zZHNNMDg5Tld1NFlWbG1lYkZRZmFSdmhTNmtNY1ZvUFFSNDhCSnZBaW96SVg1dTg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnlSc2xyeG9hdjlwNVdqaExzM3IyWGtTU2Nod1NHVVAwLUhSUTc0aU0wZHBJZHU0aEM3bG42cEtaN1o4UkNMMW1tRi1iTldyODNCaVloOV8zZHNNMDg5Tld1NFlWbG1lYkZRZmFSdmhTNmtNY1ZvUFFSNDhCSnZBaW96SVg1dTg?oc=5)
+
+---
+
 ### [【即時新聞】Incyte(INCY)血癌新療法試驗數據亮眼，獲華爾街肯定帶動股價上揚-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUW9RZ1B6UEx5UEtrMnJha2VCWF9ZSm1jRWwzOTVqZnJma3p1RjhfRk5FWnBYd3dEclNxcjJnRjRNS1F0RUJGTVZpcGRGM04wZy1rcHdicmdhci1uSXNVMnhwSnNJdFU2NWFfbVFZazlyamVja2xuYjFsY3pycFFmdWQyVQ?oc=5)
 
 2026-12-14 <span class="news-indication-tag">血癌</span>
@@ -481,66 +541,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「癌症」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYX1dYSWVZMGRJNnB6ejcyeEZXbE5WUVowYjNOLWZ5Y1JQY0kxS2l4V0Jqem04XzdpT1BKY284TDVNdmcyQnlhbk1XSFdwOFFH0gFPQVVfeXFMTWRJRUtpNEkwYUlpMmxUdkE4T005S1BKaHVQOXIweVBJYXNNVW8tZldXVnNyQVpJUkd2Z2VweC03d3NBUTBXajlzT2sxSk9YNA?oc=5)
-
----
-
-### [中年婦摸到硬塊…卻診乳癌！「1作法」維持5個月 2.7公分腫瘤消失了](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FS1czdzZMQVBtM0RfTzZDRWpNVVR5RnpFbWZDOXZ1YzdneGpxNlo2SHhUeXBFeXlyNGlKY1Fhb1dheXpDY3pSMFJJSlE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FS1czdzZMQVBtM0RfTzZDRWpNVVR5RnpFbWZDOXZ1YzdneGpxNlo2SHhUeXBFeXlyNGlKY1Fhb1dheXpDY3pSMFJJSlE?oc=5)
-
----
-
-### [討論牆 | 影／脂肪肝成全民隱憂 AI助攻揪出肝腫瘤 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVDQycWFneF9lb1VybGVHdWFlcEVTRlhXelZKRFBqMFZ6VlZaWWZvSEswSTZlQkUydzlUbE85bTBpU2ttcDQtekdfaV8tM21tWklrNHhmWHpJSmpUN0JLMUxaOHE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">肝腫瘤</span>
-
-<span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVDQycWFneF9lb1VybGVHdWFlcEVTRlhXelZKRFBqMFZ6VlZaWWZvSEswSTZlQkUydzlUbE85bTBpU2ttcDQtekdfaV8tM21tWklrNHhmWHpJSmpUN0JLMUxaOHE?oc=5)
-
----
-
-### [DNA甲基化結合機器學習 新工具數小時分類急性白血病 - PChome Online 新聞](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTZCVEFBbHVMRUgtZjN4M2pkU2lYOFZheldHTzZyNnNnV1VtTGxCWnFxSWdNZFk0WlVkQWh0cm5kYzVlbm5HQWx0MTdOQnBWVFhKTXZjeWhZYkZDYXdDSW1KV2VlNHBEZWxHTWREd2d2MWl6YVJGdXFlSlV6SXAwemMtbEV6S0E?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTZCVEFBbHVMRUgtZjN4M2pkU2lYOFZheldHTzZyNnNnV1VtTGxCWnFxSWdNZFk0WlVkQWh0cm5kYzVlbm5HQWx0MTdOQnBWVFhKTXZjeWhZYkZDYXdDSW1KV2VlNHBEZWxHTWREd2d2MWl6YVJGdXFlSlV6SXAwemMtbEV6S0E?oc=5)
-
----
-
-### [白血病三合一標靶療法報捷 無法化療患者兩年存活率逼近七成 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxQak15dUlLb05kSGVEd1NidHZleHZSRkJhTXRJU3dqUnJWaTdSZk9QRGVCR2Q1Qm14WXY2dkFMdk1DODAzb0FMaG9tb2V5SWtDT1dNdFFiT0stWF8tRktTemVtWmEwSWpwM1pIVlBhbGQ4aVRyUjBmZldkRXhiMTVLMGh1TmF2YnBleVlJZVhfekx6bDJzUm5JZmx2blNISXhDV0tZZDZfMkx6WDFJS0xFQUp5Y2syYzVZUGRGWXE4akVHUlFVeU1lbm1OM2x6LWMwazFIOTk0bmY0aWtEbEpZaVJNSGxUcU8yWjRUdGVmRkx1azBlXzBGRTdPUVE5RjJraUFKMUY5ZlNSbHZjUXdOa0U5ZE5hSml5a19xNVdsMnNYZVA5U1Y3Wno4UEdKRkF5RFpjYnBWblUxSEt3Y3M5VG1SRUV0czZyV3MwRnQxdFEyTEpmUGs1X2VNSGpPdmY0cWRScF9hblkzc3ZxZE9qVWFKUHhDdkloWkI5TkFNSnNmd2o0MmNoSm52RTk?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxQak15dUlLb05kSGVEd1NidHZleHZSRkJhTXRJU3dqUnJWaTdSZk9QRGVCR2Q1Qm14WXY2dkFMdk1DODAzb0FMaG9tb2V5SWtDT1dNdFFiT0stWF8tRktTemVtWmEwSWpwM1pIVlBhbGQ4aVRyUjBmZldkRXhiMTVLMGh1TmF2YnBleVlJZVhfekx6bDJzUm5JZmx2blNISXhDV0tZZDZfMkx6WDFJS0xFQUp5Y2syYzVZUGRGWXE4akVHUlFVeU1lbm1OM2x6LWMwazFIOTk0bmY0aWtEbEpZaVJNSGxUcU8yWjRUdGVmRkx1azBlXzBGRTdPUVE5RjJraUFKMUY5ZlNSbHZjUXdOa0U5ZE5hSml5a19xNVdsMnNYZVA5U1Y3Wno4UEdKRkF5RFpjYnBWblUxSEt3Y3M5VG1SRUV0czZyV3MwRnQxdFEyTEpmUGs1X2VNSGpPdmY0cWRScF9hblkzc3ZxZE9qVWFKUHhDdkloWkI5TkFNSnNmd2o0MmNoSm52RTk?oc=5)
-
----
-
-### [血癌標靶藥併化療 2年無復發存活74%](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TTEgzTXdvc1RZb09TTVdKUXFCdGY2UHNPdTlBQ1VNU1JhLWh6WWI0S0R3QmxrM1RHcS1RWG0zbjBKcDJkLWNfNDVGd3JHV3JNcjNjMw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TTEgzTXdvc1RZb09TTVdKUXFCdGY2UHNPdTlBQ1VNU1JhLWh6WWI0S0R3QmxrM1RHcS1RWG0zbjBKcDJkLWNfNDVGd3JHV3JNcjNjMw?oc=5)
-
----
-
-### [抗癌新發現！「偉哥」成分干擾膽固醇攝取 研究： 有助阻斷腫瘤轉移](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNQWVqXy1hV3d3TVlzOUQzZE45OXUyVVhxeDN0SDUxV1g4dE1FaXVRakJNcXg4Q3Q2VXptWjdfMGZmVTJKU0lXbXphdUs4bUN2d2pGME9OWE8yNmdzdTM3Y1ExaHFNbEVZLXlYY3ZpV1VlbzBXOFhUcVFUWGFuVFM0N0ZVSm5fSUhocUZsX25hU0NlOHJQNGtNaVl0RlNGM0hfbWlFT3o1WXNqbEkxRUxxcE1NR3d3bjZtMmRiZldWMWdaUTNLbVM4UDU5TFIyczAtN3kzbkI3dk1qeURXMnRyWHg2bm45SEZuY0FTeUdrV1N4VWNzZG04VGQ1amRnVXowQ1NGUGZ0MVNIa2c0bTQyakJHcnJONzREa0RyMWs5aHEtU2NuelEtcmR2cFg1TVFLcWRpdlFKZ3dnUEFrNHFQaVZRY0thTjJuaXlhalE2TXBTbkRJVExxMURUQmxCZjFTNDlxeEcxTEJxWEJEU1c0?oc=5)
-
-2026-12-13 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「橫紋肌肉瘤 (rhabdomyosarcoma (disease))」（L4）</span>
-
-來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNQWVqXy1hV3d3TVlzOUQzZE45OXUyVVhxeDN0SDUxV1g4dE1FaXVRakJNcXg4Q3Q2VXptWjdfMGZmVTJKU0lXbXphdUs4bUN2d2pGME9OWE8yNmdzdTM3Y1ExaHFNbEVZLXlYY3ZpV1VlbzBXOFhUcVFUWGFuVFM0N0ZVSm5fSUhocUZsX25hU0NlOHJQNGtNaVl0RlNGM0hfbWlFT3o1WXNqbEkxRUxxcE1NR3d3bjZtMmRiZldWMWdaUTNLbVM4UDU5TFIyczAtN3kzbkI3dk1qeURXMnRyWHg2bm45SEZuY0FTeUdrV1N4VWNzZG04VGQ1amRnVXowQ1NGUGZ0MVNIa2c0bTQyakJHcnJONzREa0RyMWs5aHEtU2NuelEtcmR2cFg1TVFLcWRpdlFKZ3dnUEFrNHFQaVZRY0thTjJuaXlhalE2TXBTbkRJVExxMURUQmxCZjFTNDlxeEcxTEJxWEJEU1c0?oc=5)
 
 ---
 
