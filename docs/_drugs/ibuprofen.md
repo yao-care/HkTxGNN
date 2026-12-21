@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "IBUPROFEN"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 description: "Ibuprofen：預測新適應症為肢端中段發育不良 Hunter-Thompson 型（證據等級 L5）。原適應症：知識圖譜記錄的關聯包括類風濕性關節炎、骨關節炎、頭痛、幼年型特發性關節炎等"
 ---
 
@@ -49,8 +49,8 @@ TxGNN 模型預測它可能對**肢端中段發育不良 Hunter-Thompson 型 (Ac
 | 預測新適應症 | 肢端中段發育不良 Hunter-Thompson 型 |
 | TxGNN 預測分數 | 0.9974 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 97 張／共 100 張） |
-| 許可證數 | 100 張（有效 97 張） |
+| 香港上市 | 上市中（有效許可證 96 張／共 100 張） |
+| 許可證數 | 100 張（有效 96 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -83,7 +83,7 @@ Hunter-Thompson 型肢端中段發育不良是罕見的骨骼發育異常，成�
 
 | 許可證號 | 品名 | 類別 | 持證商 | 狀態 |
 |------|------|------|------|------|
-| HK-55058 | INFACALM IBUPROFEN INFANT DROPS 40MG/ML | 單一成分 | TIANDA PHARMACEUTICALS LIMITED | 有效 |
+| HK-55058 | INFACALM IBUPROFEN INFANT DROPS 40MG/ML | 單一成分 | TIANDA PHARMACEUTICALS LIMITED | 已註銷 |
 | HK-43233 | BUPOGESIC 200 TAB 200MG | 單一成分 | VICKMANS LABORATORIES LTD | 有效 |
 | HK-67025 | WILLIPO IBUPROFEN TABLETS 200MG | 單一成分 | WELLDONE PHARMACEUTICALS LIMITED | 有效 |
 | HK-51501 | NUROFEN GEL 5%W/W | 單一成分 | RECKITT BENCKISER HONG KONG LTD | 有效 |

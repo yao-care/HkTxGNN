@@ -7,8 +7,8 @@ evidence_level: L2
 indication_count: 10
 monitor_inn: "MYCOPHENOLATE MOFETIL"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "bone Paget disease", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "multiple sclerosis", "hemosiderosis", "Heiner syndrome", "African iron overload", "neonatal hemochromatosis"]
-last_modified_at: 2026-11-24
-description: "Mycophenolate Mofetil：預測新適應症為人類免疫缺乏病毒感染 (HIV infectious disease)（證據等級 L2）。香港藥劑製品註冊：22 張（有效 22 張）"
+last_modified_at: 2026-12-21
+description: "Mycophenolate Mofetil：預測新適應症為人類免疫缺乏病毒感染 (HIV infectious disease)（證據等級 L2）。香港藥劑製品註冊：22 張（有效 21 張）"
 ---
 
 # Mycophenolate Mofetil
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**人類免疫缺乏病毒感染 (HIV infectious d
 | 預測新適應症 | 人類免疫缺乏病毒感染 (HIV infectious disease) |
 | TxGNN 預測分數 | 0.9986 |
 | 證據等級 | L2 |
-| 香港上市 | 上市中（有效許可證 22 張／共 22 張） |
-| 許可證數 | 22 張（有效 22 張） |
+| 香港上市 | 上市中（有效許可證 21 張／共 22 張） |
+| 許可證數 | 22 張（有效 21 張） |
 | 建議決策 | Proceed with Guardrails |
 
 ## 為什麼這個預測合理？

@@ -5,10 +5,10 @@ parent: 中證據等級 (L3-L4)
 nav_order: 693
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 monitor_inn: "PHENYLEPHRINE"
 predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia"]
-description: "Phenylephrine：預測新適應症為鼻腔疾病 (nasal cavity disease)（證據等級 L4）。香港藥劑製品註冊：560 張（有效 557 張）"
+description: "Phenylephrine：預測新適應症為鼻腔疾病 (nasal cavity disease)（證據等級 L4）。香港藥劑製品註冊：561 張（有效 558 張）"
 ---
 
 # Phenylephrine
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 | 預測新適應症 | 鼻腔疾病 (nasal cavity disease) |
 | TxGNN 預測分數 | 0.9997 |
 | 證據等級 | L4 |
-| 香港上市 | 上市中（有效許可證 557 張／共 560 張） |
-| 許可證數 | 560 張（有效 557 張） |
+| 香港上市 | 上市中（有效許可證 558 張／共 561 張） |
+| 許可證數 | 561 張（有效 558 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -88,7 +88,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 | HK-55640 | LOYAL COLD SYRUP | 複方 | LOYAL ADVANCE LIMITED | 有效 |
 | HK-68575 | COLTALIN COLD & FLU HOT REMEDY POWDER FOR ORAL SOLUTION | 複方 | FORTUNE PHARMACAL CO LTD | 有效 |
 
-上表列出其中 5 張（共 560 張）。
+上表列出其中 5 張（共 561 張）。
 
 <!-- licenses:end -->
 

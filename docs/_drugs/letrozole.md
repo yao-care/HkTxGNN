@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "LETROZOLE"
 predicted_indications: ["nipple carcinoma", "Ehrlich tumor carcinoma", "breast fibrocystic disease", "benign mammary dysplasia"]
-last_modified_at: 2026-11-24
-description: "Letrozole：預測新適應症為乳頭癌 (nipple carcinoma)（證據等級 L5）。香港藥劑製品註冊：13 張（有效 12 張）"
+last_modified_at: 2026-12-21
+description: "Letrozole：預測新適應症為乳頭癌 (nipple carcinoma)（證據等級 L5）。香港藥劑製品註冊：14 張（有效 13 張）"
 ---
 
 # Letrozole
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**乳頭癌 (Nipple Carcinoma)** 有效，
 | 預測新適應症 | 乳頭癌 (nipple carcinoma) |
 | TxGNN 預測分數 | 0.9976 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 12 張／共 13 張） |
-| 許可證數 | 13 張（有效 12 張） |
+| 香港上市 | 上市中（有效許可證 13 張／共 14 張） |
+| 許可證數 | 14 張（有效 13 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -91,7 +91,7 @@ TxGNN 模型預測它可能對**乳頭癌 (Nipple Carcinoma)** 有效，
 | HK-61004 | LETROZOLE-TEVA TAB 2.5MG | 單一成分 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITE… | 已註銷 |
 | HK-62001 | LETROZOLE STADA TABLETS 2.5MG | 單一成分 | HONG KONG MEDICAL SUPPLIES LTD | 有效 |
 
-上表列出其中 5 張（共 13 張）。
+上表列出其中 5 張（共 14 張）。
 
 <!-- licenses:end -->
 

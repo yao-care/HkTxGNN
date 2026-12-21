@@ -5,10 +5,10 @@ parent: 僅模型預測 (L5)
 nav_order: 221
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 monitor_inn: "CLOTRIMAZOLE"
 predicted_indications: ["acne (disease)", "postmenopausal atrophic vaginitis"]
-description: "Clotrimazole：預測新適應症為痤瘡 (acne (disease))（證據等級 L5）。香港藥劑製品註冊：397 張（有效 396 張）"
+description: "Clotrimazole：預測新適應症為痤瘡 (acne (disease))（證據等級 L5）。香港藥劑製品註冊：397 張（有效 395 張）"
 ---
 
 # Clotrimazole
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**痤瘡 (acne (disease))** 有效，分數為 0.9
 | 預測新適應症 | 痤瘡 (acne (disease)) |
 | TxGNN 預測分數 | 0.9986 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 396 張／共 397 張） |
-| 許可證數 | 397 張（有效 396 張） |
+| 香港上市 | 上市中（有效許可證 395 張／共 397 張） |
+| 許可證數 | 397 張（有效 395 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？

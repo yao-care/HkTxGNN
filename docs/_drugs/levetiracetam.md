@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "LEVETIRACETAM"
 predicted_indications: ["beta-ketothiolase deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 description: "Levetiracetam：預測新適應症為β-酮硫解酶缺乏症（證據等級 L5）。原適應症：局部癲癇"
 ---
 
@@ -49,8 +49,8 @@ TxGNN 模型預測它可能對 **β-酮硫解酶缺乏症（beta-ketothiolase de
 | 預測新適應症 | β-酮硫解酶缺乏症 |
 | TxGNN 預測分數 | 0.9990 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 38 張／共 38 張） |
-| 許可證數 | 38 張（有效 38 張） |
+| 香港上市 | 上市中（有效許可證 39 張／共 39 張） |
+| 許可證數 | 39 張（有效 39 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -89,7 +89,7 @@ TxGNN 模型預測它可能對 **β-酮硫解酶缺乏症（beta-ketothiolase de
 | HK-66922 | ACCORD LEVETIRACETAM 750 TABLETS 750MG | 單一成分 | JACOBSON MARKETING LIMITED | 有效 |
 | HK-65814 | HOSPIRA LEVETIRACETAM CONCENTRATE FOR IV INFUSION 500MG/5ML | 單一成分 | PFIZER CORPORATION HONG KONG LIMITED | 有效 |
 
-上表列出其中 5 張（共 38 張）。
+上表列出其中 5 張（共 39 張）。
 
 <!-- licenses:end -->
 
