@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ifosfamide 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Ifosfamide 相關新聞
@@ -131,6 +131,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTVFBU3lBQ3htQ081R2pGOU5WQTRITEJZQU9FaUlKbkQ2TThLRmtjcWJGSTNrNHRQa0V1bXU0WWIzWENPUzQ3bFVJRXVLaVJOaGVTYnhuSW1lSVZwSDZPV1FzRnptYVZ6LXY3LWx5amNhcVh4XzVBVFI0THR2RzBfelBFUWx3UG5DQzlQRXFIRmdUNVJ2RW9ucmtJWkl6SnItNFRremF6UTZtNnVN0gFMQVVfeXFMUHkwckhFT1g2ajRBMnNJR1IzY25sVkNVMzE5RXVWMEdwTmpoaTIzdHRsOW42UVdaZ2ZIekFsSXdNLUV3dzQ2bXoza243WQ?oc=5)
+
+---
+
+### [血癌｜每周跑48公里仍患癌！31歲運動健將腳痕抓出血誤當敏感確診血癌歷化療抗癌成功圓夢跑東馬- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxNZmhfX0lWbU1vZHNNY1JqbG91MjJnUzl0TzJSV2ctaVc2X0t3ZWc0UjdHcUtNczFwVVphdjlmRE1HQTRQU0IyZXdrU1hXckNDYUdrZ3d2ZGx1WnJRVlpMZU9PNHN4c1JxRmMtNEl6Y2NDdW5HbS1iSldvUDZzUE90VzV1RGF6RVNMLTFzQlppZEZZWVJrSi0zc3VGaEgxQTNlNVA3cmJ6WmhqcUJCdUkzd0tCcEdISU5vSm9zSDU5WDRTR2RzV05JV0V6YnEwS2g5T0xnUGRKeXpndV9ia1ZfUzhVMEpwbHg3dDhHWWFZamF3dXBaaGZjWHdQOWZWcmVDX29TQlFkUGZ4eVdMbFkya3pRUm5zcWN6UHRTWTRlWWJ2UDgwai1QUjZQNTViZWNtVVc1SU1pVHR1VWNTTFNCWEdVTkxIVy1MT1NnZ0pDNnNmeEkxaC1nVVFqTDVJZVpMQkVlZnVNWGE0dEtOTXdOOGE0eHFBRlJqT3k0Zk1XZUxHMDJVOUN6bE1QWkh5WnUxUjNtWTh0UUpYZGxFYWQtdEhac0NVRHpPVVYwQzdFekJGQXVHa1kxWWo2Z3pTWHRhcFQwek9lVGFBQUMzcU1mWjFlVHA0eG1jcDk3cHpHamNCaFNfaHA2bkkwLXVfN3FPa0NuczNxd2ZZLTEwZkZkNXlsdFg5MWVZRE91VEdzNkpHRmt6b1dkQkVuTlBRZEtHZnpOQTF1cTRqZXFxV3Yxb2kxYUVQTUI4Q3dlQ2Q5dDV4TjhGWDJaNjdXYUJqLVFNOS1hMEpLd2FHLXlxc0lWZFNoT1R3djJvWFdfNG0tOEx2aklqbXR6a0xxMFFJR2Y1WDVKRjY5NHAzdm5JbmJhcnNfWU9EMG8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxNZmhfX0lWbU1vZHNNY1JqbG91MjJnUzl0TzJSV2ctaVc2X0t3ZWc0UjdHcUtNczFwVVphdjlmRE1HQTRQU0IyZXdrU1hXckNDYUdrZ3d2ZGx1WnJRVlpMZU9PNHN4c1JxRmMtNEl6Y2NDdW5HbS1iSldvUDZzUE90VzV1RGF6RVNMLTFzQlppZEZZWVJrSi0zc3VGaEgxQTNlNVA3cmJ6WmhqcUJCdUkzd0tCcEdISU5vSm9zSDU5WDRTR2RzV05JV0V6YnEwS2g5T0xnUGRKeXpndV9ia1ZfUzhVMEpwbHg3dDhHWWFZamF3dXBaaGZjWHdQOWZWcmVDX29TQlFkUGZ4eVdMbFkya3pRUm5zcWN6UHRTWTRlWWJ2UDgwai1QUjZQNTViZWNtVVc1SU1pVHR1VWNTTFNCWEdVTkxIVy1MT1NnZ0pDNnNmeEkxaC1nVVFqTDVJZVpMQkVlZnVNWGE0dEtOTXdOOGE0eHFBRlJqT3k0Zk1XZUxHMDJVOUN6bE1QWkh5WnUxUjNtWTh0UUpYZGxFYWQtdEhac0NVRHpPVVYwQzdFekJGQXVHa1kxWWo2Z3pTWHRhcFQwek9lVGFBQUMzcU1mWjFlVHA0eG1jcDk3cHpHamNCaFNfaHA2bkkwLXVfN3FPa0NuczNxd2ZZLTEwZkZkNXlsdFg5MWVZRE91VEdzNkpHRmt6b1dkQkVuTlBRZEtHZnpOQTF1cTRqZXFxV3Yxb2kxYUVQTUI4Q3dlQ2Q5dDV4TjhGWDJaNjdXYUJqLVFNOS1hMEpLd2FHLXlxc0lWZFNoT1R3djJvWFdfNG0tOEx2aklqbXR6a0xxMFFJR2Y1WDVKRjY5NHAzdm5JbmJhcnNfWU9EMG8?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [Now 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMDdWWDJ6V1hYMWVLQ0h1TmZPYWJpbUdjd253MEVuV2w1b0N5U0VpZVN4bUQwS25IdmktS1ppWk10V3dDYnNiRV9EMW9FZ1BCVl9VanJJUmZfcFRteEtiMnRYUQ?oc=5)
-
----
-
-### [美准血癌藥治狼瘡 76.7%病情改善](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GZjduN2hQVDNSZS02QkYyVkllM21PVUY4OGg3cW96dUtDLW1KUVZPczFjUjZaTFRVdGNzTURwc21fQk1EdTNodlBSUUVkdkFDckE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GZjduN2hQVDNSZS02QkYyVkllM21PVUY4OGg3cW96dUtDLW1KUVZPczFjUjZaTFRVdGNzTURwc21fQk1EdTNodlBSUUVkdkFDckE?oc=5)
 
 ---
 

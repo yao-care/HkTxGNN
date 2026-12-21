@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ciclesonide 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/ciclesonide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Ciclesonide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Ciclesonide 有什麼相關新聞？">
-<strong>Ciclesonide</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Ciclesonide</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（20 則）
+
+### [冬季空汙惡化恐加重氣喘 醫界籲高風險群定期追蹤心肺 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQcW5mM0pvUFdaZ1MwZTc2ZU1ZWk9XX3hKU3NGbUF6dmNxTkJlZDAxVzFsQkpTNjlDV21NTTdDN0tmV3NrQ0JoMFF3a1A2SW9Qc19faEwxWDNROV9rN2VzLVM5NEpBcWJyU0Y0R2J0U2h3ZDZuMEI2ZmJfajFXSGhYT0pKUXdkVkRyeTh4SDZtdmU3eC1KSDBHWjlSeDBuU0dHdFRkRVlTLXhYcVlORnlLMk9oUDVFR3J6UXhnQWpuVDdGWFZKUndjNWthN0VTcUtSNkxNODdCZjZSdXpOaVNROFl6eVljNzRYNEc2QzVFX2xESU1QdndBSG9sallvb3ZrRURPT2NVRzRDaDYtRkhpb0pETGNlbHo0TDFjRC02OG8tYXlVODJ1Zk14bWZKcTFnRTZOQ2NDM3Vvc3kyWTFHUE42cFE3dWJkRnNIbmtySDdIV3BKWkRxYlU4MVVpZUxEeTE5ZTdCOXM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQcW5mM0pvUFdaZ1MwZTc2ZU1ZWk9XX3hKU3NGbUF6dmNxTkJlZDAxVzFsQkpTNjlDV21NTTdDN0tmV3NrQ0JoMFF3a1A2SW9Qc19faEwxWDNROV9rN2VzLVM5NEpBcWJyU0Y0R2J0U2h3ZDZuMEI2ZmJfajFXSGhYT0pKUXdkVkRyeTh4SDZtdmU3eC1KSDBHWjlSeDBuU0dHdFRkRVlTLXhYcVlORnlLMk9oUDVFR3J6UXhnQWpuVDdGWFZKUndjNWthN0VTcUtSNkxNODdCZjZSdXpOaVNROFl6eVljNzRYNEc2QzVFX2xESU1QdndBSG9sallvb3ZrRURPT2NVRzRDaDYtRkhpb0pETGNlbHo0TDFjRC02OG8tYXlVODJ1Zk14bWZKcTFnRTZOQ2NDM3Vvc3kyWTFHUE42cFE3dWJkRnNIbmtySDdIV3BKWkRxYlU4MVVpZUxEeTE5ZTdCOXM?oc=5)
+
+---
 
 ### [《新創動態》鼻腔沖洗照護整合升級，人因洗鼻器提升過敏性鼻炎依從性](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeG8zMjkwOXdIaElRVlFXYW9JSEd1RzdfbUJSVXYtOHFlMGZOSEgzQ1ZDeDZOSWY4X0VKMGRrQWVESWhrRE5OZWx3VjhDVFFBYXg0ZkFBMG9NdXFTZjZvb2tfdnctWGpBQ0tDTGI1c0VxRUlGazF2aDhmNTk4NGVKZUVNam81cnR2QUdqa0owR3Z3S2sxeXMzcEc1WUJhbnBxem1ncTFWUHpjQXQ0Q0haWQ?oc=5)
 

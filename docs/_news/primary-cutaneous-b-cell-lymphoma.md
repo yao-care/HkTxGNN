@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞"
+title: "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。11 則新聞、10 個相關藥物。"
+description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。13 則新聞、10 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
-# 淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞
+# 淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="淋巴瘤 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>11 則</strong>相關新聞報導，10 個相關藥物。
+<p class="key-answer" data-question="淋巴癌 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
+<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>13 則</strong>相關新聞報導，10 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「淋巴瘤」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「淋巴癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,23 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（13 則）
+
+### [淋巴癌｜每周跑48公里仍患癌 31歲馬拉松健將小腿痕癢誤當敏感 拖延1年確診「沉默的癌症」 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sVjBaeWFQRVc3ZmIyRlNJZkV5MHZ1aHFSZkV1SFBoWFpfUExGV0F2MklKV0hGZ2QxSnAxcFpfSEF5eEdJVW1QNDdrOA?oc=5)
+
+2026-12-21
+
+來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sVjBaeWFQRVc3ZmIyRlNJZkV5MHZ1aHFSZkV1SFBoWFpfUExGV0F2MklKV0hGZ2QxSnAxcFpfSEF5eEdJVW1QNDdrOA?oc=5)
+
+---
+
+### [每周跑48公里仍患癌！31歲健將小腿痕癢紅點誤當敏感終確診淋巴瘤 附7大不可忽視症狀](https://news.google.com/rss/articles/CBMihgRBVV95cUxQSS05bVRwTXRIdlNwVm1yMXZNNmhSQy1oZzFtN0ZEYkhxS0M2dVZZWDZMVzJnQlRXX0Q0TzVLOGZoZmM2RVo4YUU0dHFUU2RGbG01eDNoS0xJakNpQ3JoaThEalNkRU83NEpZUEtnZ0NCdlRjNmJMeGdlX3lVcEUwTVhuRi1RM05taXo0VThqTGpOZzhmQUtkRHJaNGVPeTNQLTlGdzhpMGxwSUZBYzdTLTh1NlBlVFVYZ285bkFXcF9YQVUteFhYMmo2NTE0OGRudFhVS1VrbTA5T0Rld0k3Q2wyTHV1R0x0cXhXNWRoUExOVFAyWnd5RGNBZzR2bGpvbWlibXJqUE9DZDN6cF9lVk5NMVVCdGNpLVEzRVh1YmI2dEIzdmRoTWhKdHZuX3RjZWVSUFBqMWVCVTNKdXhHVDhpdzhYZ2kzRGlxa3A5NXZJbHVSckhBc1RUQmdoN3pteGN2ekZkblBBam9ZZ1kzSUFiNnhFd1Z1VnEwa2pqT0dpQVlhTjMzNHR2MEVUcWNpakFNclNHNk56MWZmOGhaLW5xeTVQUXhjS0djUGIySE5aLXU0eDFQSXdMTnQzUmZGRE5MUFVwdjg4b01VT1p2bkY5T0tDSDBBSFdfR0JqOFJfN1pRYzNYbExCQW92ZUNCTDV1VXg3WkV2T2RQaUY1NzZYTmNaUQ?oc=5)
+
+2026-12-17
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMihgRBVV95cUxQSS05bVRwTXRIdlNwVm1yMXZNNmhSQy1oZzFtN0ZEYkhxS0M2dVZZWDZMVzJnQlRXX0Q0TzVLOGZoZmM2RVo4YUU0dHFUU2RGbG01eDNoS0xJakNpQ3JoaThEalNkRU83NEpZUEtnZ0NCdlRjNmJMeGdlX3lVcEUwTVhuRi1RM05taXo0VThqTGpOZzhmQUtkRHJaNGVPeTNQLTlGdzhpMGxwSUZBYzdTLTh1NlBlVFVYZ285bkFXcF9YQVUteFhYMmo2NTE0OGRudFhVS1VrbTA5T0Rld0k3Q2wyTHV1R0x0cXhXNWRoUExOVFAyWnd5RGNBZzR2bGpvbWlibXJqUE9DZDN6cF9lVk5NMVVCdGNpLVEzRVh1YmI2dEIzdmRoTWhKdHZuX3RjZWVSUFBqMWVCVTNKdXhHVDhpdzhYZ2kzRGlxa3A5NXZJbHVSckhBc1RUQmdoN3pteGN2ekZkblBBam9ZZ1kzSUFiNnhFd1Z1VnEwa2pqT0dpQVlhTjMzNHR2MEVUcWNpakFNclNHNk56MWZmOGhaLW5xeTVQUXhjS0djUGIySE5aLXU0eDFQSXdMTnQzUmZGRE5MUFVwdjg4b01VT1p2bkY5T0tDSDBBSFdfR0JqOFJfN1pRYzNYbExCQW92ZUNCTDV1VXg3WkV2T2RQaUY1NzZYTmNaUQ?oc=5)
+
+---
 
 ### [亞盛醫藥執行長楊大俊：EED抑制劑在T細胞淋巴瘤中位無惡化存活期達19個月，目標2027年遞交新藥申請 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
 

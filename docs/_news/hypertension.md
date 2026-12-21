@@ -3,9 +3,9 @@ layout: default
 title: "高血壓 (hypertension) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "高血壓 (hypertension) 的相關健康新聞報導。8 則新聞、7 個相關藥物。"
+description: "高血壓 (hypertension) 的相關健康新聞報導。9 則新聞、7 個相關藥物。"
 permalink: /news/hypertension/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # 高血壓 (hypertension) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="高血壓 (hypertension) 有什麼相關新聞？">
-<strong>高血壓 (hypertension)</strong> 目前有 <strong>8 則</strong>相關新聞報導，7 個相關藥物。
+<strong>高血壓 (hypertension)</strong> 目前有 <strong>9 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [非癌症也非老衰 日本逾四成高血壓患者不知罹病淪沉默殺手 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNamRzTDZUaWIya0tPWEZTUmdoTWJ2MVJwODJ2bmxoVFVpMHJ3MjZrRWVXdGRicG5oeld6TGduYXBHc1JpUlNOVjdkamh6V1kxUC0xTDZna191SUxOV2QxT1JVaUgzbFRTdUVuNXVMYmw3SkxBS3ZocDZrVnhJTFkzLVRoNFBFcGFleUY2azY4Z3JPMjJ0d25iTDRIdmZ4YkFoV1pLX3hWVjkwUC1xNzJyX0dGd0lqbHVEbnVVWWpnN3VxTHZhbFNGdng5RFRkMFBHQVhwd29NNjBxN2RjRnlObDZiUk5NdE1WZXVkc2ZXVkdqcFpua29ubWNRdzFRazlyMGhkNTdRaUxtNFBER3g2THZOSUwwWG9IMVdiQk42TU9HbGQxYUZqMURPRGxwRTM0eExlMWpzdUNoUUpxTE5ld2RReDZGQ2FxaUtTbTBSRVFmYXY4d2NQaDZDcGFUZUZQY0gyeDM2YnFLeUJLN1l6ZGt0LW9feXk0N2ZhVmNYQ2o?oc=5)
+
+2026-12-19
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNamRzTDZUaWIya0tPWEZTUmdoTWJ2MVJwODJ2bmxoVFVpMHJ3MjZrRWVXdGRicG5oeld6TGduYXBHc1JpUlNOVjdkamh6V1kxUC0xTDZna191SUxOV2QxT1JVaUgzbFRTdUVuNXVMYmw3SkxBS3ZocDZrVnhJTFkzLVRoNFBFcGFleUY2azY4Z3JPMjJ0d25iTDRIdmZ4YkFoV1pLX3hWVjkwUC1xNzJyX0dGd0lqbHVEbnVVWWpnN3VxTHZhbFNGdng5RFRkMFBHQVhwd29NNjBxN2RjRnlObDZiUk5NdE1WZXVkc2ZXVkdqcFpua29ubWNRdzFRazlyMGhkNTdRaUxtNFBER3g2THZOSUwwWG9IMVdiQk42TU9HbGQxYUZqMURPRGxwRTM0eExlMWpzdUNoUUpxTE5ld2RReDZGQ2FxaUtTbTBSRVFmYXY4d2NQaDZDcGFUZUZQY0gyeDM2YnFLeUJLN1l6ZGt0LW9feXk0N2ZhVmNYQ2o?oc=5)
+
+---
 
 ### [疫苗接種｜高血壓婦人無打流感針染甲流誘發心梗翌日亡 香港心臟專科學院揭疫苗2大謬誤](https://news.google.com/rss/articles/CBMiswRBVV95cUxQVmlRVDNueTRuZGV1Yzk4ZWl2QmdTcmxrcHJMclRla0Q0d1hGeHpIOW9HY2l2VlhnY3hZNXV0bTB5UHdKUVMxLWJsNW8wdGJTZDBHbEVmVTJrX1Uzc0FJRUhGS3gwcW9OLWpTdE02cXdZM0VrN3NXaEo1dXBDT0Nhck9QbU1fOVZwckpjRXBkYlJFcEdvUUZuSVowVUV3ek01TXY2VUtBakZIT3FpSl9WWnJoYThlZmdzaE5fazlDWmI0R2k4Tl9FYzc5bXBuYmVIU0tISmF1V1JQQ1V4Q1J5dV9PUGRNYTdtbEVTbmJHSU0xcnNTVkxGLU1wVklhNHBscmFnVlhUaTN3VGllY1NoZ1p2X3JmQUhsOTQzcFI4T2dqelZYOWZwQm8yWDN2REhEeEpaR25XWlUzVnRKS1RHN1ZiMnZKZU1UcWhTdVZfMzZadnRHWllzMU1sQWN2OERKaHd1QVBYZ0l3ZUJNbnpPNk1IX3lVQXRoUVBtc3lOLVJzeHFtdmN0bGxvNEZPSXpOT2g0MHJnYmltTXVJNEVZZlBwdDgyYkpkclhxbUtaakRvbVBUM3NXZXhvMnV5WlRqakJMVVA4bmNhakRIVjVpRXVsSEp4S3hPTkxwSmtWUE1DaXNMOGpOdkhENEUtZTFnNEVfamJ2TjlyT3RjWkRNVXBWTkRRdGlBM2RfSGZNYXA1N2dJUmYtOUwxaEc1ejdWZDdlaEVJV2RrM3RQLVkzN3o3aw?oc=5)
 

@@ -44,6 +44,16 @@ last_modified_at: 2026-12-21
 
 ## 相關新聞（50 則）
 
+### [淋巴癌｜每周跑48公里仍患癌 31歲馬拉松健將小腿痕癢誤當敏感 拖延1年確診「沉默的癌症」 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sVjBaeWFQRVc3ZmIyRlNJZkV5MHZ1aHFSZkV1SFBoWFpfUExGV0F2MklKV0hGZ2QxSnAxcFpfSEF5eEdJVW1QNDdrOA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）；「淋巴癌」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
+
+來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sVjBaeWFQRVc3ZmIyRlNJZkV5MHZ1aHFSZkV1SFBoWFpfUExGV0F2MklKV0hGZ2QxSnAxcFpfSEF5eEdJVW1QNDdrOA?oc=5)
+
+---
+
 ### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
@@ -144,6 +154,16 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [非癌症也非老衰 日本逾四成高血壓患者不知罹病淪沉默殺手 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNamRzTDZUaWIya0tPWEZTUmdoTWJ2MVJwODJ2bmxoVFVpMHJ3MjZrRWVXdGRicG5oeld6TGduYXBHc1JpUlNOVjdkamh6V1kxUC0xTDZna191SUxOV2QxT1JVaUgzbFRTdUVuNXVMYmw3SkxBS3ZocDZrVnhJTFkzLVRoNFBFcGFleUY2azY4Z3JPMjJ0d25iTDRIdmZ4YkFoV1pLX3hWVjkwUC1xNzJyX0dGd0lqbHVEbnVVWWpnN3VxTHZhbFNGdng5RFRkMFBHQVhwd29NNjBxN2RjRnlObDZiUk5NdE1WZXVkc2ZXVkdqcFpua29ubWNRdzFRazlyMGhkNTdRaUxtNFBER3g2THZOSUwwWG9IMVdiQk42TU9HbGQxYUZqMURPRGxwRTM0eExlMWpzdUNoUUpxTE5ld2RReDZGQ2FxaUtTbTBSRVFmYXY4d2NQaDZDcGFUZUZQY0gyeDM2YnFLeUJLN1l6ZGt0LW9feXk0N2ZhVmNYQ2o?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNamRzTDZUaWIya0tPWEZTUmdoTWJ2MVJwODJ2bmxoVFVpMHJ3MjZrRWVXdGRicG5oeld6TGduYXBHc1JpUlNOVjdkamh6V1kxUC0xTDZna191SUxOV2QxT1JVaUgzbFRTdUVuNXVMYmw3SkxBS3ZocDZrVnhJTFkzLVRoNFBFcGFleUY2azY4Z3JPMjJ0d25iTDRIdmZ4YkFoV1pLX3hWVjkwUC1xNzJyX0dGd0lqbHVEbnVVWWpnN3VxTHZhbFNGdng5RFRkMFBHQVhwd29NNjBxN2RjRnlObDZiUk5NdE1WZXVkc2ZXVkdqcFpua29ubWNRdzFRazlyMGhkNTdRaUxtNFBER3g2THZOSUwwWG9IMVdiQk42TU9HbGQxYUZqMURPRGxwRTM0eExlMWpzdUNoUUpxTE5ld2RReDZGQ2FxaUtTbTBSRVFmYXY4d2NQaDZDcGFUZUZQY0gyeDM2YnFLeUJLN1l6ZGt0LW9feXk0N2ZhVmNYQ2o?oc=5)
+
+---
+
 ### [從癌症篩檢到慢性病防治 雲林公私協力建構全齡健康防護網 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZDJHYmxxMnNPR0tmOWZUQUthTTd2bDZBbFp0N0FodmNWNjU0clEwR0w3cHBodFB5Nm01WV9KUXpmZDVEZEpBS011Z3ZwUzRsWHFBMEpRZ3N2ZTVsWXlBUTQ1TVRtTDZHUUJ6bzAyYnA5NFJUa3BIWURXN3VhUnMza09NdTJfaWhZdXZTbF9R?oc=5)
 
 2026-12-18 <span class="news-indication-tag">癌症</span>
@@ -231,6 +251,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxNLTROSUxTVDRtWGdVdGNZMDA1cEstbnNkOHk4eGszbFYya3hlX0dlSldVdEwxb0g5SS1VemdWckxNUHhkM3k3QWNGVnV3YU5tdlQ4eWV0ZXFLR0NGLUNweXhDeU9HcTlyU21hS252TWsyUlpDVDY0UkplaXRvSnQ0dVJvM1FzcS04UTRhSGhVcUZhQ3lWQ29ERV9TNGVYQXdyZE5haWpTazItRmZFT3o3REd4WlUyM3JHZXp4NHpNNG9OUjVscXlzTEYwS1BLWm5tLXkySEhyblhheWEtcVR6SFo5VTRtWlZqdjBqb1J4cVgyZmJ3WXlDbkhraUFvaFFNdVQzV3hyQURtTG5DanVCMkxxY3NMYUt6dzNHUDlWRU44ZG5oRHhSVlJYWDJyMmM?oc=5)
+
+---
+
+### [每周跑48公里仍患癌！31歲健將小腿痕癢紅點誤當敏感終確診淋巴瘤 附7大不可忽視症狀](https://news.google.com/rss/articles/CBMihgRBVV95cUxQSS05bVRwTXRIdlNwVm1yMXZNNmhSQy1oZzFtN0ZEYkhxS0M2dVZZWDZMVzJnQlRXX0Q0TzVLOGZoZmM2RVo4YUU0dHFUU2RGbG01eDNoS0xJakNpQ3JoaThEalNkRU83NEpZUEtnZ0NCdlRjNmJMeGdlX3lVcEUwTVhuRi1RM05taXo0VThqTGpOZzhmQUtkRHJaNGVPeTNQLTlGdzhpMGxwSUZBYzdTLTh1NlBlVFVYZ285bkFXcF9YQVUteFhYMmo2NTE0OGRudFhVS1VrbTA5T0Rld0k3Q2wyTHV1R0x0cXhXNWRoUExOVFAyWnd5RGNBZzR2bGpvbWlibXJqUE9DZDN6cF9lVk5NMVVCdGNpLVEzRVh1YmI2dEIzdmRoTWhKdHZuX3RjZWVSUFBqMWVCVTNKdXhHVDhpdzhYZ2kzRGlxa3A5NXZJbHVSckhBc1RUQmdoN3pteGN2ekZkblBBam9ZZ1kzSUFiNnhFd1Z1VnEwa2pqT0dpQVlhTjMzNHR2MEVUcWNpakFNclNHNk56MWZmOGhaLW5xeTVQUXhjS0djUGIySE5aLXU0eDFQSXdMTnQzUmZGRE5MUFVwdjg4b01VT1p2bkY5T0tDSDBBSFdfR0JqOFJfN1pRYzNYbExCQW92ZUNCTDV1VXg3WkV2T2RQaUY1NzZYTmNaUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMihgRBVV95cUxQSS05bVRwTXRIdlNwVm1yMXZNNmhSQy1oZzFtN0ZEYkhxS0M2dVZZWDZMVzJnQlRXX0Q0TzVLOGZoZmM2RVo4YUU0dHFUU2RGbG01eDNoS0xJakNpQ3JoaThEalNkRU83NEpZUEtnZ0NCdlRjNmJMeGdlX3lVcEUwTVhuRi1RM05taXo0VThqTGpOZzhmQUtkRHJaNGVPeTNQLTlGdzhpMGxwSUZBYzdTLTh1NlBlVFVYZ285bkFXcF9YQVUteFhYMmo2NTE0OGRudFhVS1VrbTA5T0Rld0k3Q2wyTHV1R0x0cXhXNWRoUExOVFAyWnd5RGNBZzR2bGpvbWlibXJqUE9DZDN6cF9lVk5NMVVCdGNpLVEzRVh1YmI2dEIzdmRoTWhKdHZuX3RjZWVSUFBqMWVCVTNKdXhHVDhpdzhYZ2kzRGlxa3A5NXZJbHVSckhBc1RUQmdoN3pteGN2ekZkblBBam9ZZ1kzSUFiNnhFd1Z1VnEwa2pqT0dpQVlhTjMzNHR2MEVUcWNpakFNclNHNk56MWZmOGhaLW5xeTVQUXhjS0djUGIySE5aLXU0eDFQSXdMTnQzUmZGRE5MUFVwdjg4b01VT1p2bkY5T0tDSDBBSFdfR0JqOFJfN1pRYzNYbExCQW92ZUNCTDV1VXg3WkV2T2RQaUY1NzZYTmNaUQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [TDM](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SY05CU1FyY1dVRzJRaFY2MllUcFlVcjNKZU9pMDNNU2lfVEtFdlctNy1hSEo5Zk9Yd2NKU2F0VnZHVUNNcnlfbDVLbm41aWVCV3VXQ2VwaTRyUQ?oc=5)
-
----
-
-### [喉嚨卡卡像吞不下東西 不一定是腫瘤](https://news.google.com/rss/articles/CBMiigJBVV95cUxQelM0ajNUVmF1SXNjXzlHd2VOMG95U3ZLVlk0dUNXbmVxcmFmVW92RUc1X2FPeVNKS3FIelh0VUwzUzBZOTRQalR3RTc0V0dSMkw4TG9NSGhOTmhVRWlDampiM0NjRmR3TFl0bi1KU240MHdFUUdXWWpDdEZYeHd4bE03TFc2bm84MTloREdlbnBYOHZQR0hhOThkX1I3SkZJWUJWLVp2Y1BLOGNEOU84V3NmY1FSR2RWWGZoRXVPck4tdTJSUXJnN1QtZWM4MC0yaHZJc1V4dVhZX2JWenhOZmdkVTh5SUVIdkxxQVpOV0FuLUVqZVNzSEo4Tm5UNWRfUXRScDJoLTBfUQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiigJBVV95cUxQelM0ajNUVmF1SXNjXzlHd2VOMG95U3ZLVlk0dUNXbmVxcmFmVW92RUc1X2FPeVNKS3FIelh0VUwzUzBZOTRQalR3RTc0V0dSMkw4TG9NSGhOTmhVRWlDampiM0NjRmR3TFl0bi1KU240MHdFUUdXWWpDdEZYeHd4bE03TFc2bm84MTloREdlbnBYOHZQR0hhOThkX1I3SkZJWUJWLVp2Y1BLOGNEOU84V3NmY1FSR2RWWGZoRXVPck4tdTJSUXJnN1QtZWM4MC0yaHZJc1V4dVhZX2JWenhOZmdkVTh5SUVIdkxxQVpOV0FuLUVqZVNzSEo4Tm5UNWRfUXRScDJoLTBfUQ?oc=5)
-
----
-
-### [兩度呼吸衰竭 健保免疫新藥助78歲淋巴癌婦重返居家](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMR0RQa3NyRzJpbEtJMktNVS10VmJtalZybzZ2WXJBdWlmS1JsWjQ5U21iUGIxbEtfNHdVY05NMFA0OTJNem4zeUpYek9Pc0NMU3NwZGJrNmM0TzV2NlFqYUt3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
-
-<span class="news-basis">對應：「淋巴癌」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
-
-來源: [三星傳媒](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMR0RQa3NyRzJpbEtJMktNVS10VmJtalZybzZ2WXJBdWlmS1JsWjQ5U21iUGIxbEtfNHdVY05NMFA0OTJNem4zeUpYek9Pc0NMU3NwZGJrNmM0TzV2NlFqYUt3?oc=5)
-
----
-
-### [PSA僅微幅超標竟藏癌症危機！66歲男接受奈米刀治療保「性」福](https://news.google.com/rss/articles/CBMiSkFVX3lxTE94Y2lqbUtuZVFnSFZGVDJhLTZZbEZRVjBILWR6bVF5dlBKbU93V1NNYU9xaDlvTW81b0dPOGE5NFhkU2tyWVRBYV9n?oc=5)
-
-2026-12-11 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [更生新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTE94Y2lqbUtuZVFnSFZGVDJhLTZZbEZRVjBILWR6bVF5dlBKbU93V1NNYU9xaDlvTW81b0dPOGE5NFhkU2tyWVRBYV9n?oc=5)
 
 ---
 

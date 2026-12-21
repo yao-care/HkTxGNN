@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Amiodarone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Amiodarone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Amiodarone 有什麼相關新聞？">
-<strong>Amiodarone</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Amiodarone</strong> 目前有 <strong>30 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/amiodarone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（30 則）
+
+### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
+
+---
+
+### [髖關節發育不全變關節炎！ 該保髖還是換人工關節？ - LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVhSS1kWmFtVkMzYUpxcUFtbVRpSlF1Zi11UThKV3ZDY2NvTHhGLV9WbV8xS0NXMG9nS2EyZHMwbGNFWU5YeUg0X0RxazVrMXlNdGhUVWN2Y1NKN2VMdnFoYnN6ZFJlamFzVGV4c053ZUF3Vzh6YUhnbEFqcmZJVVlwMA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVhSS1kWmFtVkMzYUpxcUFtbVRpSlF1Zi11UThKV3ZDY2NvTHhGLV9WbV8xS0NXMG9nS2EyZHMwbGNFWU5YeUg0X0RxazVrMXlNdGhUVWN2Y1NKN2VMdnFoYnN6ZFJlamFzVGV4c053ZUF3Vzh6YUhnbEFqcmZJVVlwMA?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hYjlLdzdvbjNPRUdxTlVfUk1qX0JGbWNrcmNjLXRXQ1V1SE9pQjR6VlN6cEVOMWxqU0RGaHVKSXRoUmlURV9ndnZtUWhtZE1YWVRYdm5aSUlOZHBUMURpdWFycy0?oc=5)
+
+---
 
 ### [痛風員工餐︱武漢食肆「福食」好豪華 鮑魚海參大閘蟹任食](https://news.google.com/rss/articles/CBMilwNBVV95cUxPc2Q4MlJKZUJ6bUZnWTBWU3k5XzZsZVF5ZWhCTTF1MUF3b0szWmxtUmltakR5Q3JBTVJNbnZrQmlneUNyY1R2M0NwS0stUjNtVENvRGhrVTc0b0tQMkpsaXJ1ZkFjOWI1UElDWGRtVmV5ZWU4RklNU2JyanBoczllUHN1MFlXdk9LcU1rM2laVWphVlE1M3BkbnUyalpuMXVqYk81bzMwd0JqbnlLSHg4SUNPWGI1eDJZQl9PN0lVOEJ1VFY2WTNZb3NiOG9LZHN2VFl4Vk5FakRpaGtpSzVDZjd3QUFFR19xV3JwUVVrUjF0a1NDSWdFRkpQSUpsSXh1bzY0VnBkaUxRUnRickl3X3JWbml2Qlo2UVVoeUV2dGRlTUVfVVljNkR0c1Ftc3BXXzlON0luMk5EVC1aa0tuQVZHYUFSYVZXSlZWSG9WNUtSTHNYYml1LVU1OUo0VWlJUGEwaUNEdWJOZEFvTjJlQzMxa3c5bV9VNzMwNlNDbGdfNXJfMU5xVHQ4cVJwWnF3Vk1YOC15d9IBjAFBVV95cUxPczZud1pqR2dzdGpFQ3NvTGctcDJIaFI4Z09xcGR0WGVsNW1CZnlZV3hGVkswaW1hZkhTbXV3X1VXU1Q0OUpqSG5CNUhkRTgxSkh2T0wzTE1wbkdESThpMjNTdkNJazVaTHBEQ2JZZC1vVEZwTFQ2dE10bENjczhPUmdIWGxEX1h3c2xJeg?oc=5)
 
@@ -60,6 +80,26 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPZnlSQklIblB4bnNQWGpVUm1hQ2RPREJHTXNQTkgtbnpWUzBMQ2NDakxzWFRkNkFSdWU1ekdNWDB3OXhwSGEzSWN5aXBQWGM0SXB5dEN3eUNCVEUyZXpya1ZPdWVZVUcwZ2UzOWtjSDEzbjFHMFEwY1F1V1pjRDMxcE83ekZ4TjRta0tZT2ZhNTk1Nm1NU0JXRzRqTmN1Uk14d2pUNlVxQ1FFV19qd0ZsQVZHc2xseFRQMVZPdXdYR2I3UTgwZ1N1ZWRPUE9NODRpSW5RdHMtMlJSTlljbW55Qi1SbVFoQ2xvVEVaZ1JJT3hWdC1EOXJsNER4V29NdGk3NGlRQ0J6Ny0ycE9CekFKSGlvbC1XVFBkNVVmNlVHdGFvcXE2bTk1REZ1UThuVzB1Y2VxSDBybXpCOHRzRDZUM2hkQUlkeTlBQVEtMHVCMzF3NW8xc2dMY2JvN2JKQXJubGowNXYweGVrVnJxa2VqMTBZTHdWRGVHUUdDRnY1YkxHcTZpeUFrbGFQZ1JEdGFMY2I0a0U1U1BNQk1EN3UyWXNGczdaalRDaDRxVFh3X1dWVUhUdjNRNmJUTzViZTZ1LUpDTXdHWWJkYnVyb2JSV0JKZTFFU0t1SHJfWHdiWnlTTHEzcGFhdVRmLXVIMWZaMWJYN3VHSlQybHpTSGc?oc=5)
+
+---
+
+### [諾杜姆製藥關節炎止痛乳膏完成產品資訊更新並公開使用規範](https://news.google.com/rss/articles/CBMixgJBVV95cUxOV1hDbnZiQTJUeTZtXzN1WjktM0ZPQ3lKZ2ozNmZuZ1BYQXZnbENUN2FtTHM2OGdobHhnTG5KeGdyUDNoM2NNVVdOUVRMNThQamg0cmczVjktblVaa1k3TXVEaldEZ25QTnR0QjdLZW5VT21INHlBY21WVVI3V2xzTGhzem05WWpIbWtoZkozUENHM1dUZmFMMXlnNkFxYW1fUzh0X3pkVU1tZzBkc21kLWREVGtTZDlkMi11Nmt4LXlrTWdvU3BvV1Y2MGFoa19RTGlZSEI1dXROeDFzRTVaZnk4QTRiOFd2ZzQxaTkwa0Y5RERoZDFDQUNWRlk3bk4zV0p2b0x1b05qUl9Sc1Q1V2JPaHk3c2pGNy1OU2FLeE1yZ3VGZ1lLa0pkeWV1Zks2MnZhMXNNRnhDMVhrSjZmai1lMUNJUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxOV1hDbnZiQTJUeTZtXzN1WjktM0ZPQ3lKZ2ozNmZuZ1BYQXZnbENUN2FtTHM2OGdobHhnTG5KeGdyUDNoM2NNVVdOUVRMNThQamg0cmczVjktblVaa1k3TXVEaldEZ25QTnR0QjdLZW5VT21INHlBY21WVVI3V2xzTGhzem05WWpIbWtoZkozUENHM1dUZmFMMXlnNkFxYW1fUzh0X3pkVU1tZzBkc21kLWREVGtTZDlkMi11Nmt4LXlrTWdvU3BvV1Y2MGFoa19RTGlZSEI1dXROeDFzRTVaZnk4QTRiOFd2ZzQxaTkwa0Y5RERoZDFDQUNWRlk3bk4zV0p2b0x1b05qUl9Sc1Q1V2JPaHk3c2pGNy1OU2FLeE1yZ3VGZ1lLa0pkeWV1Zks2MnZhMXNNRnhDMVhrSjZmai1lMUNJUQ?oc=5)
+
+---
+
+### [走路卡卡、翹腳變難？醫揭髖關節炎3大警訊 居家強化髖關節穩定力](https://news.google.com/rss/articles/CBMinANBVV95cUxPSmVzUEpIdjBEaXRoYzkzdUIwc3ItbFVMc1FSUDhmS1BUbEpyNy14Zzh5TzdPc0pqMExCUGt6SFBkeVUtZVViTVB5TTljLWtvMjhqVklkT0JwMlg3LVk4dHNNa0EtNF9EUHBKb2l6S21MNmJxUWlSY3ZVaHRnLVNRNzJiRUVBcjFybjcxLUFfaS16UUFhLVVnWGgxZmFyR1VOSmQ2YTdjTnZSRXZ5RE9xcjd3bExBUEIyWHBoMTJTckR1dTZsYTNTeU9seThfQ0RzQlVZcDR4ODJhZTVOVjA4dWlrSVBERXBsdlhvY0NiX2U0WjZLanZNY0NPU21ZYjZnbkRrb2lEU3BBbWRNb2NHWkczTzZtVUR6NGYweXBHMjJxNlU2SVRwZm1xOXJUanVtRElRVnFqSWIxVkhsMlp1d2xjZkdlVHM0RG9PTVRPTVBZaTBrYTI4aWNLTm1hMzZjMm9IZU1lQkVVOWhMMzBVajhxYVlqR0I3TFlnUnE2VUxuTk5UdmNwLTliZklnTUZyZ3lwQ3hZT1J5RjMy?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMinANBVV95cUxPSmVzUEpIdjBEaXRoYzkzdUIwc3ItbFVMc1FSUDhmS1BUbEpyNy14Zzh5TzdPc0pqMExCUGt6SFBkeVUtZVViTVB5TTljLWtvMjhqVklkT0JwMlg3LVk4dHNNa0EtNF9EUHBKb2l6S21MNmJxUWlSY3ZVaHRnLVNRNzJiRUVBcjFybjcxLUFfaS16UUFhLVVnWGgxZmFyR1VOSmQ2YTdjTnZSRXZ5RE9xcjd3bExBUEIyWHBoMTJTckR1dTZsYTNTeU9seThfQ0RzQlVZcDR4ODJhZTVOVjA4dWlrSVBERXBsdlhvY0NiX2U0WjZLanZNY0NPU21ZYjZnbkRrb2lEU3BBbWRNb2NHWkczTzZtVUR6NGYweXBHMjJxNlU2SVRwZm1xOXJUanVtRElRVnFqSWIxVkhsMlp1d2xjZkdlVHM0RG9PTVRPTVBZaTBrYTI4aWNLTm1hMzZjMm9IZU1lQkVVOWhMMzBVajhxYVlqR0I3TFlnUnE2VUxuTk5UdmNwLTliZklnTUZyZ3lwQ3hZT1J5RjMy?oc=5)
 
 ---
 

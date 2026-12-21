@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Risankizumab 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/risankizumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Risankizumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Risankizumab 有什麼相關新聞？">
-<strong>Risankizumab</strong> 目前有 <strong>25 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Risankizumab</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/risankizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（25 則）
+## 相關新聞（28 則）
 
 ### [討論牆 | 治療異位性皮膚炎不只要有效、還要快速！醫解析 3 大機轉，精準打破惡性循環 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tMUNhMy1Na1YxMjNoeDd6WHQ1MnlZYjZIa3RKNGdrcGppNmlic3JGQ1NkZmJmbWVURzg3bFJUczdGY2tnX0lvTHczeXVQSGMwTjJ1SzlTdjB4Q2RqVWNrM0tydlo?oc=5)
 
@@ -111,6 +111,36 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「皮膚炎」→ 預測適應症「皮膚炎 (dermatitis)」（L2）</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3YlN5bGxmRDVLMGNfOUZZMFJfbkM0U0Y0eWEzT0EyQzR0QUtaTnhOQnIwQWI1TWtZcmlORk5QTFJqcjlmMDhzdUVLQ2R1dHlZc3NZ?oc=5)
+
+---
+
+### [艾爾生醫(7437)再度取得工研院新藥技術授權專屬授權乾癬植物新藥預定2027年展開澳洲臨床試驗- 生技投資第一站](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oTVBUckdCMExFclFseC1fQ1p2em1NYjdZUXRNaXdkbktmbENVYTkxMjZPMWdCcEtlWlFKQy04UUxQcWtrMFpNdVJ3VndUUm1pcm8yVmsycUM3elNMV1cwcnNyQldLQlBTRGp4M1dB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oTVBUckdCMExFclFseC1fQ1p2em1NYjdZUXRNaXdkbktmbENVYTkxMjZPMWdCcEtlWlFKQy04UUxQcWtrMFpNdVJ3VndUUm1pcm8yVmsycUM3elNMV1cwcnNyQldLQlBTRGp4M1dB?oc=5)
+
+---
+
+### [《產業》艾爾生醫取得工研院授權 乾癬植物新藥明年展開澳洲臨床](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNlVKWjJkZDVHQVZnb3BtMGdlRE9vSXVpenlIclJFUDJ2S1hfM2NleVF0ZDI1cUdCb3NudlMzS082NkRYcHo0dzJ3WHhWWXFNTzFROFkwSHZkWHZDR2V3MVB2X2RCUmdBU25NSHJxMnE2TTZfc1hzU0ZPWWdvSmlnd09kY0VOZWpl?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNlVKWjJkZDVHQVZnb3BtMGdlRE9vSXVpenlIclJFUDJ2S1hfM2NleVF0ZDI1cUdCb3NudlMzS082NkRYcHo0dzJ3WHhWWXFNTzFROFkwSHZkWHZDR2V3MVB2X2RCUmdBU25NSHJxMnE2TTZfc1hzU0ZPWWdvSmlnd09kY0VOZWpl?oc=5)
+
+---
+
+### [艾爾生醫取得工研院乾癬植物新藥技術授權 2027年展開臨床試驗](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qbmJyNnQxMzlTemxOYmlfLUFtTUpBOFZKR1RIU2xZbnozY2tNTTNNU09FQjZMV3VOLTVhaWFJZmFlLUdnMWRUM3F5ZWtyUllBX2RDQlVfajZvZ3VFT0FF0gFkQVVfeXFMT2xFcVlWSFVBWFg4VE5Fdk5uVFpBNVNmSTJkbThlakJ0dGhHRldoZzVad2tEalhTcXNiYjFfYWliVzJJTEc1MEdEUXhvQi10cUNFcUttd2RoeG9HWnZYQWxUUFJIbg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [自由財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qbmJyNnQxMzlTemxOYmlfLUFtTUpBOFZKR1RIU2xZbnozY2tNTTNNU09FQjZMV3VOLTVhaWFJZmFlLUdnMWRUM3F5ZWtyUllBX2RDQlVfajZvZ3VFT0FF0gFkQVVfeXFMT2xFcVlWSFVBWFg4VE5Fdk5uVFpBNVNmSTJkbThlakJ0dGhHRldoZzVad2tEalhTcXNiYjFfYWliVzJJTEc1MEdEUXhvQi10cUNFcUttd2RoeG9HWnZYQWxUUFJIbg?oc=5)
 
 ---
 

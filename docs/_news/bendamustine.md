@@ -44,6 +44,16 @@ last_modified_at: 2026-12-21
 
 ## 相關新聞（50 則）
 
+### [淋巴癌｜每周跑48公里仍患癌 31歲馬拉松健將小腿痕癢誤當敏感 拖延1年確診「沉默的癌症」 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sVjBaeWFQRVc3ZmIyRlNJZkV5MHZ1aHFSZkV1SFBoWFpfUExGV0F2MklKV0hGZ2QxSnAxcFpfSEF5eEdJVW1QNDdrOA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sVjBaeWFQRVc3ZmIyRlNJZkV5MHZ1aHFSZkV1SFBoWFpfUExGV0F2MklKV0hGZ2QxSnAxcFpfSEF5eEdJVW1QNDdrOA?oc=5)
+
+---
+
 ### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
@@ -131,6 +141,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qb3JSa1N3YWt1WnJWLVlNT3ZIUXFrcmFKQ004Z09XTjg4a1NkanFZb1JiVi0yaFNhZFlhenU3dkNXZXd5SUtwYk5ySGU2S1hYc1NV?oc=5)
+
+---
+
+### [非癌症也非老衰 日本逾四成高血壓患者不知罹病淪沉默殺手 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNamRzTDZUaWIya0tPWEZTUmdoTWJ2MVJwODJ2bmxoVFVpMHJ3MjZrRWVXdGRicG5oeld6TGduYXBHc1JpUlNOVjdkamh6V1kxUC0xTDZna191SUxOV2QxT1JVaUgzbFRTdUVuNXVMYmw3SkxBS3ZocDZrVnhJTFkzLVRoNFBFcGFleUY2azY4Z3JPMjJ0d25iTDRIdmZ4YkFoV1pLX3hWVjkwUC1xNzJyX0dGd0lqbHVEbnVVWWpnN3VxTHZhbFNGdng5RFRkMFBHQVhwd29NNjBxN2RjRnlObDZiUk5NdE1WZXVkc2ZXVkdqcFpua29ubWNRdzFRazlyMGhkNTdRaUxtNFBER3g2THZOSUwwWG9IMVdiQk42TU9HbGQxYUZqMURPRGxwRTM0eExlMWpzdUNoUUpxTE5ld2RReDZGQ2FxaUtTbTBSRVFmYXY4d2NQaDZDcGFUZUZQY0gyeDM2YnFLeUJLN1l6ZGt0LW9feXk0N2ZhVmNYQ2o?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNamRzTDZUaWIya0tPWEZTUmdoTWJ2MVJwODJ2bmxoVFVpMHJ3MjZrRWVXdGRicG5oeld6TGduYXBHc1JpUlNOVjdkamh6V1kxUC0xTDZna191SUxOV2QxT1JVaUgzbFRTdUVuNXVMYmw3SkxBS3ZocDZrVnhJTFkzLVRoNFBFcGFleUY2azY4Z3JPMjJ0d25iTDRIdmZ4YkFoV1pLX3hWVjkwUC1xNzJyX0dGd0lqbHVEbnVVWWpnN3VxTHZhbFNGdng5RFRkMFBHQVhwd29NNjBxN2RjRnlObDZiUk5NdE1WZXVkc2ZXVkdqcFpua29ubWNRdzFRazlyMGhkNTdRaUxtNFBER3g2THZOSUwwWG9IMVdiQk42TU9HbGQxYUZqMURPRGxwRTM0eExlMWpzdUNoUUpxTE5ld2RReDZGQ2FxaUtTbTBSRVFmYXY4d2NQaDZDcGFUZUZQY0gyeDM2YnFLeUJLN1l6ZGt0LW9feXk0N2ZhVmNYQ2o?oc=5)
 
 ---
 
@@ -281,6 +301,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
+
+---
+
+### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者| 全球企業動態| 商情](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTERUS0VqZnZNZmU2Z25IZndjUFF0WkZIdGNsMzNWcUh5bi1tODhYbmZDR2ZwVDZkNjZsSWRzRWMtdklIa0lPRXJfOHNWN2JCX2ZMc0F5SVJzSmFZZExCbXo1MHV6S2FPNzR1ZHJtdDBDY0NzX1hwbkdUdHgxcDN2UWxwT2I?oc=5)
+
+2026-12-15 <span class="news-indication-tag">霍奇金淋巴瘤</span>
+
+<span class="news-basis">對應：「霍奇金淋巴瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L5）</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTERUS0VqZnZNZmU2Z25IZndjUFF0WkZIdGNsMzNWcUh5bi1tODhYbmZDR2ZwVDZkNjZsSWRzRWMtdklIa0lPRXJfOHNWN2JCX2ZMc0F5SVJzSmFZZExCbXo1MHV6S2FPNzR1ZHJtdDBDY0NzX1hwbkdUdHgxcDN2UWxwT2I?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMimAFBVV95cUxQb01OMWVGb0RGWTFIZEtkcnE3TmhnWGJlTHE2SzJkbVNOY1dLYmxBTVhkQ1d0OTlhbmhFQnN6U2tEdjJNU1JxV2pYUVRjRHpIT014RXBIZjBsdVpldzBHLUEtbDJLRk9QcG1yaFNrYXZSWlRkWHAxYWFvQ2dzQkxoZTcyWDJzY21aOHViVWFOM0FTVnBLOG5neg?oc=5)
-
----
-
-### [腫瘤在體內越久越有效？癌症免疫治療迎全新生物標記 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNa3FqbFFkWlY0amdGS2xJN0xTQlVJbEhLS01rSlJYdU9vRVlURVgwVk1MZWQyNno3cld3blJ3UXhoM1ZZYkdISl9kVW5EaEhCN2FVZGs2VG02Y0hqYXMxRmFadWlFTnVtUG52MnAtU2k1X1hjWFNockR0c21QeldwSGJubFhLamlKUXNnaDBlMDlmcmhCdVItdTJWcVZTYzE4bUpJM2NON1diQ0s5dDIwX0VKYlJWSjJGWVlaSTVEb1FuVHNUS0l0UnZZOXRzYkZFZ1dUR0gxX2l6aWxJVUJMMllyeERxbll4dFZWdlgxUnBpTnNOSDVlMWxxNzRrWWJMMDdfaWROdjlHVlVjZWZtTUVSdVBhUy1HLXk4MnpjOW4tX2lyOWVjY3RBQm5LTjY5cjFEQnZJM2lra1F1U3BVWVNuMnk0UEhVamt2Vi1mYWFEOFBXWTBRUzcxVDQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNa3FqbFFkWlY0amdGS2xJN0xTQlVJbEhLS01rSlJYdU9vRVlURVgwVk1MZWQyNno3cld3blJ3UXhoM1ZZYkdISl9kVW5EaEhCN2FVZGs2VG02Y0hqYXMxRmFadWlFTnVtUG52MnAtU2k1X1hjWFNockR0c21QeldwSGJubFhLamlKUXNnaDBlMDlmcmhCdVItdTJWcVZTYzE4bUpJM2NON1diQ0s5dDIwX0VKYlJWSjJGWVlaSTVEb1FuVHNUS0l0UnZZOXRzYkZFZ1dUR0gxX2l6aWxJVUJMMllyeERxbll4dFZWdlgxUnBpTnNOSDVlMWxxNzRrWWJMMDdfaWROdjlHVlVjZWZtTUVSdVBhUy1HLXk4MnpjOW4tX2lyOWVjY3RBQm5LTjY5cjFEQnZJM2lra1F1U3BVWVNuMnk0UEhVamt2Vi1mYWFEOFBXWTBRUzcxVDQ?oc=5)
-
----
-
-### [78歲淋巴癌婦兩度呼吸衰竭！健保新藥助腫瘤完全代謝](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Ymw3Z0N4cmlMcWltYlN0T0I4a081TFFVaW9rMnF0NFpqT2NRYUZDVHRxeWdwSWZXeVFtUHNUQk5vWGNKU2pnZFA3WW9DN3pHdkNZ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Ymw3Z0N4cmlMcWltYlN0T0I4a081TFFVaW9rMnF0NFpqT2NRYUZDVHRxeWdwSWZXeVFtUHNUQk5vWGNKU2pnZFA3WW9DN3pHdkNZ?oc=5)
-
----
-
-### [罹患套細胞淋巴瘤能飲酒嗎？醫學專家示警恐加重肝臟負擔 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNMXVYcGRsQUV5MGMyWHI1Z2VJb3d4N2pNY18tZEZFd093dHBHYjcwSVhyTjNCWEdReWJWV3F1dXp4VWlVaDRIbkVoZkhTWDV0Q3FCMzZ3dnJYR2ZHaDZKQlVHdmlqYVNJbkp4TnVKR05nZ05PY0N5S2Vta2s5SldtVmkyTkxYV1ZObU9kNWwwekZnOGM4ZDA3eEZ5Vmh2dVJfb0pjN095NHc2ZjYzRW9YMkFuYzgySUZ0X253bzFoTGRMQVVHc19XczIzVEljZWd4TVZXQmZxRXVucFZqRkVCak1RNFVQc1Y0UTdhTHRwc3BERnlzc0hCTWczdzBHQlNHUDlzVFNjYzJBNnVnellRN2p0V2RuazJZOWxjMENVUHNaT1ROM25wT1EtNWVST3cySFEzVm1NQU9Pa2NodWFFNXU1NlBXenp4MnlCVzgwT0xlZ2ZoTlktcEszQW9wMUtiVFRQY0tMNWs2cFdoV3dnNUlQZ1o?oc=5)
-
-2026-12-11 <span class="news-indication-tag">套細胞淋巴瘤</span>
-
-<span class="news-basis">對應：「套細胞淋巴瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNMXVYcGRsQUV5MGMyWHI1Z2VJb3d4N2pNY18tZEZFd093dHBHYjcwSVhyTjNCWEdReWJWV3F1dXp4VWlVaDRIbkVoZkhTWDV0Q3FCMzZ3dnJYR2ZHaDZKQlVHdmlqYVNJbkp4TnVKR05nZ05PY0N5S2Vta2s5SldtVmkyTkxYV1ZObU9kNWwwekZnOGM4ZDA3eEZ5Vmh2dVJfb0pjN095NHc2ZjYzRW9YMkFuYzgySUZ0X253bzFoTGRMQVVHc19XczIzVEljZWd4TVZXQmZxRXVucFZqRkVCak1RNFVQc1Y0UTdhTHRwc3BERnlzc0hCTWczdzBHQlNHUDlzVFNjYzJBNnVnellRN2p0V2RuazJZOWxjMENVUHNaT1ROM25wT1EtNWVST3cySFEzVm1NQU9Pa2NodWFFNXU1NlBXenp4MnlCVzgwT0xlZ2ZoTlktcEszQW9wMUtiVFRQY0tMNWs2cFdoV3dnNUlQZ1o?oc=5)
 
 ---
 

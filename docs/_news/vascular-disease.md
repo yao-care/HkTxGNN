@@ -3,9 +3,9 @@ layout: default
 title: "血管疾病 (vascular disease) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "血管疾病 (vascular disease) 的相關健康新聞報導。20 則新聞、6 個相關藥物。"
+description: "血管疾病 (vascular disease) 的相關健康新聞報導。21 則新聞、6 個相關藥物。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # 血管疾病 (vascular disease) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="血管疾病 (vascular disease) 有什麼相關新聞？">
-<strong>血管疾病 (vascular disease)</strong> 目前有 <strong>20 則</strong>相關新聞報導，6 個相關藥物。
+<strong>血管疾病 (vascular disease)</strong> 目前有 <strong>21 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（21 則）
+
+### [肺科與心臟科整合評估能有效提升慢性阻塞性肺病患者心血管疾病檢出率](https://news.google.com/rss/articles/CBMixgJBVV95cUxNdXlKYlFscXFmcGRVUDZ4X3p1Q2g2cldJRGRVQkE4a180UUppa0hLZTNhc09CWVpNN3hld0kwcEFMdGYyU1IyYzIwLWRtcEpHWkFpYnltOUhjc1JBd0pyT0RnaGE1WVBPMzBLZUItemhtOUZmUnRCdm1CbGlRYTM4bmdHQ01ZbEFmZjVzY0F4WGxKR19ncXBYV05UbExZNFNrUTd6cmlfbEFHU3JFSnRHenFYbHdZTVViUUI5eVhMdm1wQzBpWkEtNGNlY3dwb0ZfSDFOZS1nX3RfTHlTMmZwWlcwUmVIdks3YXhBcWJ1QndrYkxHMWlwMHdjUHFqSzExNVF4d0ZwOTlDLVFMQUZGbXEzYURxTHA3TXBzVEMyU0pPMUdha2lfYkIyS3pwS2pRME82dlk4a3pjTk1jT3c1OXFVNVlFUQ?oc=5)
+
+2026-12-21
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxNdXlKYlFscXFmcGRVUDZ4X3p1Q2g2cldJRGRVQkE4a180UUppa0hLZTNhc09CWVpNN3hld0kwcEFMdGYyU1IyYzIwLWRtcEpHWkFpYnltOUhjc1JBd0pyT0RnaGE1WVBPMzBLZUItemhtOUZmUnRCdm1CbGlRYTM4bmdHQ01ZbEFmZjVzY0F4WGxKR19ncXBYV05UbExZNFNrUTd6cmlfbEFHU3JFSnRHenFYbHdZTVViUUI5eVhMdm1wQzBpWkEtNGNlY3dwb0ZfSDFOZS1nX3RfTHlTMmZwWlcwUmVIdks3YXhBcWJ1QndrYkxHMWlwMHdjUHFqSzExNVF4d0ZwOTlDLVFMQUZGbXEzYURxTHA3TXBzVEMyU0pPMUdha2lfYkIyS3pwS2pRME82dlk4a3pjTk1jT3c1OXFVNVlFUQ?oc=5)
+
+---
 
 ### [調查發現心血管疾病患者疫苗接種率偏低 香港心臟專科學院促市民盡快接種](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNSzVZd2swc2hEUHBmaVV4eTV6NDVqVVdzYmFoS3lhY183Q094MXlmc0lqNU4yZnFBSkhCbkxGQ2xMaDBOUzR1YmFSRUZjZEVGSXVRZ2NnQklxTktIdmZmSmFvZ2RLdHRRY0dMTjZHUjd1QXdLX2RnQUsyeXc0azgxQjVvSlZXZk0yeUh3UnNucVh3VjBjR2R3eWlLcjNnZTFNU0RDNVZ2WTNfS1Y2SUFRV0ZSbUpLM0s2dVJXd3lrLVBoS2tRaGFxdE0zblFWREJtSnloZ2F5MUlRMDdmQzhESFZleUNNbWJVZExfM2JZSXA5YVJDNmRQSW9yX0JndUhXX1N4ekRiNlNHcmZxdUZ4Zkw5V3NjblNPdU5RQ3UzWDNNR0lKdXZhMFR6bENsLWx3U2dNaGN5VkYyVkJxdEQyUDA4NHJVaFhBcFh1QXh0QklnRlJEMmt0QVZpemVraFBZVlJxNXNDalZQZmVfcTBN?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Methotrexate 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Methotrexate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Methotrexate 有什麼相關新聞？">
-<strong>Methotrexate</strong> 目前有 <strong>42 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Methotrexate</strong> 目前有 <strong>48 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（42 則）
+## 相關新聞（48 則）
+
+### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
+
+---
+
+### [髖關節發育不全變關節炎！ 該保髖還是換人工關節？ - LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVhSS1kWmFtVkMzYUpxcUFtbVRpSlF1Zi11UThKV3ZDY2NvTHhGLV9WbV8xS0NXMG9nS2EyZHMwbGNFWU5YeUg0X0RxazVrMXlNdGhUVWN2Y1NKN2VMdnFoYnN6ZFJlamFzVGV4c053ZUF3Vzh6YUhnbEFqcmZJVVlwMA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVhSS1kWmFtVkMzYUpxcUFtbVRpSlF1Zi11UThKV3ZDY2NvTHhGLV9WbV8xS0NXMG9nS2EyZHMwbGNFWU5YeUg0X0RxazVrMXlNdGhUVWN2Y1NKN2VMdnFoYnN6ZFJlamFzVGV4c053ZUF3Vzh6YUhnbEFqcmZJVVlwMA?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hYjlLdzdvbjNPRUdxTlVfUk1qX0JGbWNrcmNjLXRXQ1V1SE9pQjR6VlN6cEVOMWxqU0RGaHVKSXRoUmlURV9ndnZtUWhtZE1YWVRYdm5aSUlOZHBUMURpdWFycy0?oc=5)
+
+---
+
+### [諾杜姆製藥關節炎止痛乳膏完成產品資訊更新並公開使用規範](https://news.google.com/rss/articles/CBMixgJBVV95cUxOV1hDbnZiQTJUeTZtXzN1WjktM0ZPQ3lKZ2ozNmZuZ1BYQXZnbENUN2FtTHM2OGdobHhnTG5KeGdyUDNoM2NNVVdOUVRMNThQamg0cmczVjktblVaa1k3TXVEaldEZ25QTnR0QjdLZW5VT21INHlBY21WVVI3V2xzTGhzem05WWpIbWtoZkozUENHM1dUZmFMMXlnNkFxYW1fUzh0X3pkVU1tZzBkc21kLWREVGtTZDlkMi11Nmt4LXlrTWdvU3BvV1Y2MGFoa19RTGlZSEI1dXROeDFzRTVaZnk4QTRiOFd2ZzQxaTkwa0Y5RERoZDFDQUNWRlk3bk4zV0p2b0x1b05qUl9Sc1Q1V2JPaHk3c2pGNy1OU2FLeE1yZ3VGZ1lLa0pkeWV1Zks2MnZhMXNNRnhDMVhrSjZmai1lMUNJUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxOV1hDbnZiQTJUeTZtXzN1WjktM0ZPQ3lKZ2ozNmZuZ1BYQXZnbENUN2FtTHM2OGdobHhnTG5KeGdyUDNoM2NNVVdOUVRMNThQamg0cmczVjktblVaa1k3TXVEaldEZ25QTnR0QjdLZW5VT21INHlBY21WVVI3V2xzTGhzem05WWpIbWtoZkozUENHM1dUZmFMMXlnNkFxYW1fUzh0X3pkVU1tZzBkc21kLWREVGtTZDlkMi11Nmt4LXlrTWdvU3BvV1Y2MGFoa19RTGlZSEI1dXROeDFzRTVaZnk4QTRiOFd2ZzQxaTkwa0Y5RERoZDFDQUNWRlk3bk4zV0p2b0x1b05qUl9Sc1Q1V2JPaHk3c2pGNy1OU2FLeE1yZ3VGZ1lLa0pkeWV1Zks2MnZhMXNNRnhDMVhrSjZmai1lMUNJUQ?oc=5)
+
+---
+
+### [走路卡卡、翹腳變難？醫揭髖關節炎3大警訊 居家強化髖關節穩定力](https://news.google.com/rss/articles/CBMinANBVV95cUxPSmVzUEpIdjBEaXRoYzkzdUIwc3ItbFVMc1FSUDhmS1BUbEpyNy14Zzh5TzdPc0pqMExCUGt6SFBkeVUtZVViTVB5TTljLWtvMjhqVklkT0JwMlg3LVk4dHNNa0EtNF9EUHBKb2l6S21MNmJxUWlSY3ZVaHRnLVNRNzJiRUVBcjFybjcxLUFfaS16UUFhLVVnWGgxZmFyR1VOSmQ2YTdjTnZSRXZ5RE9xcjd3bExBUEIyWHBoMTJTckR1dTZsYTNTeU9seThfQ0RzQlVZcDR4ODJhZTVOVjA4dWlrSVBERXBsdlhvY0NiX2U0WjZLanZNY0NPU21ZYjZnbkRrb2lEU3BBbWRNb2NHWkczTzZtVUR6NGYweXBHMjJxNlU2SVRwZm1xOXJUanVtRElRVnFqSWIxVkhsMlp1d2xjZkdlVHM0RG9PTVRPTVBZaTBrYTI4aWNLTm1hMzZjMm9IZU1lQkVVOWhMMzBVajhxYVlqR0I3TFlnUnE2VUxuTk5UdmNwLTliZklnTUZyZ3lwQ3hZT1J5RjMy?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMinANBVV95cUxPSmVzUEpIdjBEaXRoYzkzdUIwc3ItbFVMc1FSUDhmS1BUbEpyNy14Zzh5TzdPc0pqMExCUGt6SFBkeVUtZVViTVB5TTljLWtvMjhqVklkT0JwMlg3LVk4dHNNa0EtNF9EUHBKb2l6S21MNmJxUWlSY3ZVaHRnLVNRNzJiRUVBcjFybjcxLUFfaS16UUFhLVVnWGgxZmFyR1VOSmQ2YTdjTnZSRXZ5RE9xcjd3bExBUEIyWHBoMTJTckR1dTZsYTNTeU9seThfQ0RzQlVZcDR4ODJhZTVOVjA4dWlrSVBERXBsdlhvY0NiX2U0WjZLanZNY0NPU21ZYjZnbkRrb2lEU3BBbWRNb2NHWkczTzZtVUR6NGYweXBHMjJxNlU2SVRwZm1xOXJUanVtRElRVnFqSWIxVkhsMlp1d2xjZkdlVHM0RG9PTVRPTVBZaTBrYTI4aWNLTm1hMzZjMm9IZU1lQkVVOWhMMzBVajhxYVlqR0I3TFlnUnE2VUxuTk5UdmNwLTliZklnTUZyZ3lwQ3hZT1J5RjMy?oc=5)
+
+---
 
 ### [中大研究 | 慢性髓性白血病一線藥物的血管毒性，與一種膽固醇調節蛋白有關](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMNVVBUjZDT0JnekowWm5aanc5ZDA1UC1BcGY1Yk9LTUdDT3oxNlhJV0p0YmZOTkZMSWpIaEFRamg5TzJFLUdRa3FFUmo1RjQ?oc=5)
 
@@ -101,6 +141,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [血癌｜每周跑48公里仍患癌！31歲運動健將腳痕抓出血誤當敏感確診血癌歷化療抗癌成功圓夢跑東馬- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxNZmhfX0lWbU1vZHNNY1JqbG91MjJnUzl0TzJSV2ctaVc2X0t3ZWc0UjdHcUtNczFwVVphdjlmRE1HQTRQU0IyZXdrU1hXckNDYUdrZ3d2ZGx1WnJRVlpMZU9PNHN4c1JxRmMtNEl6Y2NDdW5HbS1iSldvUDZzUE90VzV1RGF6RVNMLTFzQlppZEZZWVJrSi0zc3VGaEgxQTNlNVA3cmJ6WmhqcUJCdUkzd0tCcEdISU5vSm9zSDU5WDRTR2RzV05JV0V6YnEwS2g5T0xnUGRKeXpndV9ia1ZfUzhVMEpwbHg3dDhHWWFZamF3dXBaaGZjWHdQOWZWcmVDX29TQlFkUGZ4eVdMbFkya3pRUm5zcWN6UHRTWTRlWWJ2UDgwai1QUjZQNTViZWNtVVc1SU1pVHR1VWNTTFNCWEdVTkxIVy1MT1NnZ0pDNnNmeEkxaC1nVVFqTDVJZVpMQkVlZnVNWGE0dEtOTXdOOGE0eHFBRlJqT3k0Zk1XZUxHMDJVOUN6bE1QWkh5WnUxUjNtWTh0UUpYZGxFYWQtdEhac0NVRHpPVVYwQzdFekJGQXVHa1kxWWo2Z3pTWHRhcFQwek9lVGFBQUMzcU1mWjFlVHA0eG1jcDk3cHpHamNCaFNfaHA2bkkwLXVfN3FPa0NuczNxd2ZZLTEwZkZkNXlsdFg5MWVZRE91VEdzNkpHRmt6b1dkQkVuTlBRZEtHZnpOQTF1cTRqZXFxV3Yxb2kxYUVQTUI4Q3dlQ2Q5dDV4TjhGWDJaNjdXYUJqLVFNOS1hMEpLd2FHLXlxc0lWZFNoT1R3djJvWFdfNG0tOEx2aklqbXR6a0xxMFFJR2Y1WDVKRjY5NHAzdm5JbmJhcnNfWU9EMG8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxNZmhfX0lWbU1vZHNNY1JqbG91MjJnUzl0TzJSV2ctaVc2X0t3ZWc0UjdHcUtNczFwVVphdjlmRE1HQTRQU0IyZXdrU1hXckNDYUdrZ3d2ZGx1WnJRVlpMZU9PNHN4c1JxRmMtNEl6Y2NDdW5HbS1iSldvUDZzUE90VzV1RGF6RVNMLTFzQlppZEZZWVJrSi0zc3VGaEgxQTNlNVA3cmJ6WmhqcUJCdUkzd0tCcEdISU5vSm9zSDU5WDRTR2RzV05JV0V6YnEwS2g5T0xnUGRKeXpndV9ia1ZfUzhVMEpwbHg3dDhHWWFZamF3dXBaaGZjWHdQOWZWcmVDX29TQlFkUGZ4eVdMbFkya3pRUm5zcWN6UHRTWTRlWWJ2UDgwai1QUjZQNTViZWNtVVc1SU1pVHR1VWNTTFNCWEdVTkxIVy1MT1NnZ0pDNnNmeEkxaC1nVVFqTDVJZVpMQkVlZnVNWGE0dEtOTXdOOGE0eHFBRlJqT3k0Zk1XZUxHMDJVOUN6bE1QWkh5WnUxUjNtWTh0UUpYZGxFYWQtdEhac0NVRHpPVVYwQzdFekJGQXVHa1kxWWo2Z3pTWHRhcFQwek9lVGFBQUMzcU1mWjFlVHA0eG1jcDk3cHpHamNCaFNfaHA2bkkwLXVfN3FPa0NuczNxd2ZZLTEwZkZkNXlsdFg5MWVZRE91VEdzNkpHRmt6b1dkQkVuTlBRZEtHZnpOQTF1cTRqZXFxV3Yxb2kxYUVQTUI4Q3dlQ2Q5dDV4TjhGWDJaNjdXYUJqLVFNOS1hMEpLd2FHLXlxc0lWZFNoT1R3djJvWFdfNG0tOEx2aklqbXR6a0xxMFFJR2Y1WDVKRjY5NHAzdm5JbmJhcnNfWU9EMG8?oc=5)
+
+---
+
 ### [白血病標靶組合療法告捷 七年無惡化存活率衝破九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPeS15UnhWcFFmNHlOZGdlcHY1U21rcXhKTVRuSDVXZGJHNXlxcDdQSG9JeFh5ZjF1X195UWpKQjBtN09WZUJDcG4yUk4wdTg3S1NiWDJtLVVGY01WLWc3dUlLbzJhRmFYbENsemZHcEZMaFlrYTdlUFpVa1V6ZzA0YTNuWUFPd0xUekh3b0dZUDhuSkF3VzhQYWJITDRKaHdCX3ZjWjl5eDU1Y0RsUWNqcXh6b1BBNmFaYTMtTUFBdTNvN0h3RzhxZ2N0V3VqUTkzeTZDMHVVd2xjRFFreWJJaU1GamhKa3NkN2RYQjVZUlhXdmMyM3Z1d1QtdEVWYXVfZWt2Y2RLQjQyOHJiT1VKUXd6LWhkLURqcm9ESlBDSEw4My05ZXp2NnN0cmNrYjdfVVM2cllVRXJuYzZqUndZMVJsOE1DRDk2WGtLejVueWF2M09YeWczaVA1VjY?oc=5)
 
 2026-12-16 <span class="news-indication-tag">白血病</span>
@@ -138,6 +188,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「白血病」→ 原適應症</span>
 
 來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ckZDem80TVVKMnFnZkNON3hSMnNVVVlOblNZejRuam41Z2tWLWtwT2Z5NmxjaExwWkRicFljRm5pV25Ic2xOTWZyaXlCbHJVVGNFc01WTTd6MzJCLUR4Q3hfN09kblI1NlBLTEJR?oc=5)
+
+---
+
+### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者| 全球企業動態| 商情](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTERUS0VqZnZNZmU2Z25IZndjUFF0WkZIdGNsMzNWcUh5bi1tODhYbmZDR2ZwVDZkNjZsSWRzRWMtdklIa0lPRXJfOHNWN2JCX2ZMc0F5SVJzSmFZZExCbXo1MHV6S2FPNzR1ZHJtdDBDY0NzX1hwbkdUdHgxcDN2UWxwT2I?oc=5)
+
+2026-12-15 <span class="news-indication-tag">霍奇金淋巴瘤</span>
+
+<span class="news-basis">對應：「霍奇金淋巴瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L5）</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTERUS0VqZnZNZmU2Z25IZndjUFF0WkZIdGNsMzNWcUh5bi1tODhYbmZDR2ZwVDZkNjZsSWRzRWMtdklIa0lPRXJfOHNWN2JCX2ZMc0F5SVJzSmFZZExCbXo1MHV6S2FPNzR1ZHJtdDBDY0NzX1hwbkdUdHgxcDN2UWxwT2I?oc=5)
 
 ---
 

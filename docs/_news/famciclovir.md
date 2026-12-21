@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Famciclovir 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Famciclovir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Famciclovir 有什麼相關新聞？">
-<strong>Famciclovir</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Famciclovir</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [日本數百萬人受長新冠所苦 專家示警過度勉強恐加重病情 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNaVo0MkVFc2IzOS1IckxwTGR0dmZyM3hRTHVqT1AwWTBrYU90MTBaNkxRYy1FZGw1czdsMDE1NVNfeHdoaVRGekIxLVVsaFVzRTBLMEJNX2J3TVRFRlBUWFNEYzU4SUxBM00tNXJwOHB0bUk4VjNLbG1ocVYydHlfR3RSTVVmd0hPSXAxdzBOZUF0andWdFVmQmtGTFVWNGdjei1wRW1KTzlLWEFUT1NicDBGdGVwWld2WXhBOGhlWW9NMExkSmVLUW1MdGItRFVic3lEQzR3RkZUUHdoZlZjSnpXUjlkMlM1UElfbnZrWFpjTG1RYkxDSFE5dk9OTmVvYUlzenAzckVRcjFwaGtLRUI2X05KY2V6X2hBSnlZSk5uM19ua01qaW1Ka2JLZGRCOEEyQ3JmeEsyVnJUN3FTWU5rR3RQTTN4VXU0YVJBVzJiNmpPb1JpQmlkRUM4SHpDVG9nRXc0d2dINFBkUjZlaExtMHk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">長新冠</span>
+
+<span class="news-basis">對應：「長新冠」→ 預測適應症「sequela of COVID-19」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNaVo0MkVFc2IzOS1IckxwTGR0dmZyM3hRTHVqT1AwWTBrYU90MTBaNkxRYy1FZGw1czdsMDE1NVNfeHdoaVRGekIxLVVsaFVzRTBLMEJNX2J3TVRFRlBUWFNEYzU4SUxBM00tNXJwOHB0bUk4VjNLbG1ocVYydHlfR3RSTVVmd0hPSXAxdzBOZUF0andWdFVmQmtGTFVWNGdjei1wRW1KTzlLWEFUT1NicDBGdGVwWld2WXhBOGhlWW9NMExkSmVLUW1MdGItRFVic3lEQzR3RkZUUHdoZlZjSnpXUjlkMlM1UElfbnZrWFpjTG1RYkxDSFE5dk9OTmVvYUlzenAzckVRcjFwaGtLRUI2X05KY2V6X2hBSnlZSk5uM19ua01qaW1Ka2JLZGRCOEEyQ3JmeEsyVnJUN3FTWU5rR3RQTTN4VXU0YVJBVzJiNmpPb1JpQmlkRUM4SHpDVG9nRXc0d2dINFBkUjZlaExtMHk?oc=5)
+
+---
 
 ### [日本數百萬人受長新冠所苦 專家示警過度勉強恐加重病情 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMGhNSzktcTFocE1jSHdfUE9XZTA1aHdhNUMxc3dvcHZUdWRFX3ZTazhsc00xWUI3OEVUZmdsTklYU19YSE1GSUFjcmU4X1dPX3I2VGNZb0U5R0s3ejhMbWJMSnA3VTdZNGduZEtJaTdxWTB1VnlpNGVRbEs4NmlBMm82cXNkYmJGdUFRTkxvYnBWNVRuNFpwVlZvNkF3amJLZml2VlNYcWYtTVp3dzdmYWpJdVFEOWV4RnJPeVdacF9na1RxWHo1Y20wUXlicWVmX1dka3BYR1UxdGZ6a3NNcWFmY1VJVW0zY1BYVWx3aHZRckluT3RNYzZRVjJHZWFVZW52dnlOS3MzbWdfZ1BBN0FONlJ2MGc1b3lUNkhUM0ExVGZXVEtoSWdRUGpPRUd1SGdOSnJka0M?oc=5)
 

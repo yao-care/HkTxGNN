@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Travoprost 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Travoprost 有什麼相關新聞？">
-<strong>Travoprost</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Travoprost</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（29 則）
+
+### [醫療室｜青光眼難逆轉 早期篩查避風險](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHlqaXI0VGd3S0xQNUpmTl9rREZ2czJ3a1JpS0dZLTU1VVZZSENKeUpZZGVzc2hnRVdBSE9Kd1NYdWd5NVJ4NUV1WmxOT0RGZjNBdnVzaloybXMzRzFxZW9XUnlHUS11dTFlS2VqeWlOaE5fdHpIcEtPS082QzJib09zakJuOWl1b0h6T2JxVUtNdTd4Um5OeDhSZWpKa211YWJpU0I3UEpQejFIYXdMZk14WlpUMDhJcHFfd01PTFFGRVZ3aUUzNGtwN1JGLWVTcmNaekxsSHhKOUhXcXpla1UtZ2FHN0YwSjNuU1pUenM2UksyOUhwSjU1WWFGcW11aElhMzlYSQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [TVB](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHlqaXI0VGd3S0xQNUpmTl9rREZ2czJ3a1JpS0dZLTU1VVZZSENKeUpZZGVzc2hnRVdBSE9Kd1NYdWd5NVJ4NUV1WmxOT0RGZjNBdnVzaloybXMzRzFxZW9XUnlHUS11dTFlS2VqeWlOaE5fdHpIcEtPS082QzJib09zakJuOWl1b0h6T2JxVUtNdTd4Um5OeDhSZWpKa211YWJpU0I3UEpQejFIYXdMZk14WlpUMDhJcHFfd01PTFFGRVZ3aUUzNGtwN1JGLWVTcmNaekxsSHhKOUhXcXpla1UtZ2FHN0YwSjNuU1pUenM2UksyOUhwSjU1WWFGcW11aElhMzlYSQ?oc=5)
+
+---
+
+### [肺科與心臟科整合評估能有效提升慢性阻塞性肺病患者心血管疾病檢出率](https://news.google.com/rss/articles/CBMixgJBVV95cUxNdXlKYlFscXFmcGRVUDZ4X3p1Q2g2cldJRGRVQkE4a180UUppa0hLZTNhc09CWVpNN3hld0kwcEFMdGYyU1IyYzIwLWRtcEpHWkFpYnltOUhjc1JBd0pyT0RnaGE1WVBPMzBLZUItemhtOUZmUnRCdm1CbGlRYTM4bmdHQ01ZbEFmZjVzY0F4WGxKR19ncXBYV05UbExZNFNrUTd6cmlfbEFHU3JFSnRHenFYbHdZTVViUUI5eVhMdm1wQzBpWkEtNGNlY3dwb0ZfSDFOZS1nX3RfTHlTMmZwWlcwUmVIdks3YXhBcWJ1QndrYkxHMWlwMHdjUHFqSzExNVF4d0ZwOTlDLVFMQUZGbXEzYURxTHA3TXBzVEMyU0pPMUdha2lfYkIyS3pwS2pRME82dlk4a3pjTk1jT3c1OXFVNVlFUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">血管疾病</span> <span class="news-indication-tag">阻塞性肺病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxNdXlKYlFscXFmcGRVUDZ4X3p1Q2g2cldJRGRVQkE4a180UUppa0hLZTNhc09CWVpNN3hld0kwcEFMdGYyU1IyYzIwLWRtcEpHWkFpYnltOUhjc1JBd0pyT0RnaGE1WVBPMzBLZUItemhtOUZmUnRCdm1CbGlRYTM4bmdHQ01ZbEFmZjVzY0F4WGxKR19ncXBYV05UbExZNFNrUTd6cmlfbEFHU3JFSnRHenFYbHdZTVViUUI5eVhMdm1wQzBpWkEtNGNlY3dwb0ZfSDFOZS1nX3RfTHlTMmZwWlcwUmVIdks3YXhBcWJ1QndrYkxHMWlwMHdjUHFqSzExNVF4d0ZwOTlDLVFMQUZGbXEzYURxTHA3TXBzVEMyU0pPMUdha2lfYkIyS3pwS2pRME82dlk4a3pjTk1jT3c1OXFVNVlFUQ?oc=5)
+
+---
 
 ### [調查發現心血管疾病患者疫苗接種率偏低 香港心臟專科學院促市民盡快接種](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNSzVZd2swc2hEUHBmaVV4eTV6NDVqVVdzYmFoS3lhY183Q094MXlmc0lqNU4yZnFBSkhCbkxGQ2xMaDBOUzR1YmFSRUZjZEVGSXVRZ2NnQklxTktIdmZmSmFvZ2RLdHRRY0dMTjZHUjd1QXdLX2RnQUsyeXc0azgxQjVvSlZXZk0yeUh3UnNucVh3VjBjR2R3eWlLcjNnZTFNU0RDNVZ2WTNfS1Y2SUFRV0ZSbUpLM0s2dVJXd3lrLVBoS2tRaGFxdE0zblFWREJtSnloZ2F5MUlRMDdmQzhESFZleUNNbWJVZExfM2JZSXA5YVJDNmRQSW9yX0JndUhXX1N4ekRiNlNHcmZxdUZ4Zkw5V3NjblNPdU5RQ3UzWDNNR0lKdXZhMFR6bENsLWx3U2dNaGN5VkYyVkJxdEQyUDA4NHJVaFhBcFh1QXh0QklnRlJEMmt0QVZpemVraFBZVlJxNXNDalZQZmVfcTBN?oc=5)
 
@@ -64,6 +84,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [頭痛只是太累、眼壓正常就沒事？青光眼不只找上老人，這些警訊別忽略 - Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiakFVX3lxTE5neXYtMHZCV19vcGRoREZsUTVkNEs3Tkk0OWI4bHZiakdqOWtTOEM2ZDdFMzJSRzhFaEgtcU02X19oNk9Sc3RybF81R0pBWHNUdlJCaWk2VEpySVBFeXdqbnFvSzBRTy1qdmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiakFVX3lxTE5neXYtMHZCV19vcGRoREZsUTVkNEs3Tkk0OWI4bHZiakdqOWtTOEM2ZDdFMzJSRzhFaEgtcU02X19oNk9Sc3RybF81R0pBWHNUdlJCaWk2VEpySVBFeXdqbnFvSzBRTy1qdmc?oc=5)
+
+---
+
 ### [天冷手指發白、發紫又麻木！留意雷諾氏現象走路腳痛也可能是血管疾病警訊- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUVBWEhFMGxTc3pyTWRIN2RDRk1qcWJsTEptaTY5LUoxZjlPNVl2NDhXWUNwRUc0Vy11d01NYnNPdG9ka1pBaUpiTXhoam9mSndZREFFeWN0NExqOVlCM2FfM2dhOWxTZU1BUjNCaXhVZzZMZ01kNHdxdDhHOENlV0tWOG9NYUc2?oc=5)
 
 2026-12-16 <span class="news-indication-tag">血管疾病</span>
@@ -71,6 +101,36 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUVBWEhFMGxTc3pyTWRIN2RDRk1qcWJsTEptaTY5LUoxZjlPNVl2NDhXWUNwRUc0Vy11d01NYnNPdG9ka1pBaUpiTXhoam9mSndZREFFeWN0NExqOVlCM2FfM2dhOWxTZU1BUjNCaXhVZzZMZ01kNHdxdDhHOENlV0tWOG9NYUc2?oc=5)
+
+---
+
+### [討論牆 | 起床喝一杯水傷健康？青光眼患者眼壓增5倍 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnQjdUYlNzTHJrZ3N6eUh4Z2ZfaEdlQktnOVdaMXcwNGtCTTU1dEpraUZRQjI5Ml9GekJ0dTNEYlhfRExrazQ1Ti13eGZENkJraU95Z1N1Wm5vUlRibVJ0dGVCc0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnQjdUYlNzTHJrZ3N6eUh4Z2ZfaEdlQktnOVdaMXcwNGtCTTU1dEpraUZRQjI5Ml9GekJ0dTNEYlhfRExrazQ1Ti13eGZENkJraU95Z1N1Wm5vUlRibVJ0dGVCc0E?oc=5)
+
+---
+
+### [起床喝一杯水傷健康？青光眼患者眼壓增5倍](https://news.google.com/rss/articles/CBMiowJBVV95cUxQRGJqOU42bDBXRkNfSlJxN2toOEg1bFUtX01HY0FsaVRYSUx2V2ZTUXNXQTlBVnJEWlQ5YUhCZUYzdFdBZU94VklnSERvdU5WaThTaUg2cnZTaVVNX1hHZUZ4c01tLXFvZUlSZS1Wd2wzeUVuTEI5LUxaYjRQcFFkRk0xaU5McldJU0lYdlJBMmhWM3dMdUJvT3FGMWlpLVRQSXRXYzVzT0ZyYW5wMUR2TVhVWFhzVTlwNy1ZRXR0ZWpfcXRpZ0tOcE5YQzkxS2Vlc3h1Yi00al96LThQN09VemZTMU5WUFM5bnBET2lVWVBjNjhiWnlSM3Nra0YzRmtFNW5tZmZWeFR4X3VFTnBZb2lhb3BEUzJLdU9kR0Y3RFFsUWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiowJBVV95cUxQRGJqOU42bDBXRkNfSlJxN2toOEg1bFUtX01HY0FsaVRYSUx2V2ZTUXNXQTlBVnJEWlQ5YUhCZUYzdFdBZU94VklnSERvdU5WaThTaUg2cnZTaVVNX1hHZUZ4c01tLXFvZUlSZS1Wd2wzeUVuTEI5LUxaYjRQcFFkRk0xaU5McldJU0lYdlJBMmhWM3dMdUJvT3FGMWlpLVRQSXRXYzVzT0ZyYW5wMUR2TVhVWFhzVTlwNy1ZRXR0ZWpfcXRpZ0tOcE5YQzkxS2Vlc3h1Yi00al96LThQN09VemZTMU5WUFM5bnBET2lVWVBjNjhiWnlSM3Nra0YzRmtFNW5tZmZWeFR4X3VFTnBZb2lhb3BEUzJLdU9kR0Y3RFFsUWc?oc=5)
+
+---
+
+### [小時候近視中年才來討債？研究揭開高度近視與青光眼3大迷思 - udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZcVZIb09vSVlDeXRjeURwUlNFZlB3REk3c1ZNRjJwaDVTMEtKcHJrYWNsbTZtaG4tRHR2a0pQTnZ0RThYdTVWT1JIb2MyOVdseUVQQ2xpcC1FY0p40gFiQVVfeXFMUHMzOThtZVY5Z0RRcDZ4dkNEQTJodHdZanhqVldmcVJBbVRyRVVJMWZ6Q25wMFRUZ1lNNVNMYUxZZzBuT2tSVEJuSDFMbU9RZEM2TmJmOU1UY3AtYkFMLUtzcVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZcVZIb09vSVlDeXRjeURwUlNFZlB3REk3c1ZNRjJwaDVTMEtKcHJrYWNsbTZtaG4tRHR2a0pQTnZ0RThYdTVWT1JIb2MyOVdseUVQQ2xpcC1FY0p40gFiQVVfeXFMUHMzOThtZVY5Z0RRcDZ4dkNEQTJodHdZanhqVldmcVJBbVRyRVVJMWZ6Q25wMFRUZ1lNNVNMYUxZZzBuT2tSVEJuSDFMbU9RZEM2TmJmOU1UY3AtYkFMLUtzcVE?oc=5)
 
 ---
 

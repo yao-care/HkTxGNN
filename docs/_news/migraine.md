@@ -3,9 +3,9 @@ layout: default
 title: "頭痛 (migraine) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "頭痛 (migraine) 的相關健康新聞報導。7 則新聞、4 個相關藥物。"
+description: "頭痛 (migraine) 的相關健康新聞報導。8 則新聞、4 個相關藥物。"
 permalink: /news/migraine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 頭痛 (migraine) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="頭痛 (migraine) 有什麼相關新聞？">
-<strong>頭痛 (migraine)</strong> 目前有 <strong>7 則</strong>相關新聞報導，4 個相關藥物。
+<strong>頭痛 (migraine)</strong> 目前有 <strong>8 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,21 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
 
 ### [你也會「氣象性頭痛」嗎？5大高危族群注意，專家教3招拉耳舒緩不適](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NbHlMZ3ZYaEVrcGxiQVIwOXMtWUZ1bW9uaU9FYWlKWjVjVDZ5d1MwR2FrZjBEWjN3Q0Q4WUhxN2FCT2dRMnE2bjJvdGdoN1U?oc=5)
 
 2026-12-17
 
 來源: [女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NbHlMZ3ZYaEVrcGxiQVIwOXMtWUZ1bW9uaU9FYWlKWjVjVDZ5d1MwR2FrZjBEWjN3Q0Q4WUhxN2FCT2dRMnE2bjJvdGdoN1U?oc=5)
+
+---
+
+### [頭痛只是太累、眼壓正常就沒事？青光眼不只找上老人，這些警訊別忽略 - Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiakFVX3lxTE5neXYtMHZCV19vcGRoREZsUTVkNEs3Tkk0OWI4bHZiakdqOWtTOEM2ZDdFMzJSRzhFaEgtcU02X19oNk9Sc3RybF81R0pBWHNUdlJCaWk2VEpySVBFeXdqbnFvSzBRTy1qdmc?oc=5)
+
+2026-12-16
+
+來源: [Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiakFVX3lxTE5neXYtMHZCV19vcGRoREZsUTVkNEs3Tkk0OWI4bHZiakdqOWtTOEM2ZDdFMzJSRzhFaEgtcU02X19oNk9Sc3RybF81R0pBWHNUdlJCaWk2VEpySVBFeXdqbnFvSzBRTy1qdmc?oc=5)
 
 ---
 

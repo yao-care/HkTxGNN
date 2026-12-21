@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Phenol 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/phenol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Phenol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Phenol 有什麼相關新聞？">
-<strong>Phenol</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Phenol</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
 
 ### [討論牆 | 治療異位性皮膚炎不只要有效、還要快速！醫解析 3 大機轉，精準打破惡性循環 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tMUNhMy1Na1YxMjNoeDd6WHQ1MnlZYjZIa3RKNGdrcGppNmlic3JGQ1NkZmJmbWVURzg3bFJUczdGY2tnX0lvTHczeXVQSGMwTjJ1SzlTdjB4Q2RqVWNrM0tydlo?oc=5)
 
@@ -79,6 +79,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOTVpcTBscGt3cmJxYUtObTZybGlQdGE4ZnlBcnF2MnNXdngwRmpUWXE0cmppRnlVbTF2TjExVWNsQTZSNDZHR0MyOXU0YnNDMEpHOTUxYVdzaEM2Q1RDSm1hREJRWVhGZFN3RG1iMmtYZGpaelhCcGhXcThzc3gzVVVxWldMOGRBWGtZ?oc=5)
+
+---
+
+### [乾眼症只是眼睛乾澀？從2026年跨國研究揭開眼睛健康3大迷思](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZVVzeUtIUWRkMDFtV1RvRFJ4b2lGa1JQMmtfdS0wOWtLdjdsUU1CakVmcWVWUW1aRS0tWVVnZFVNazd5TFU0UkJNT21kTkJSV0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「乾眼症 (dry eye syndrome)」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZVVzeUtIUWRkMDFtV1RvRFJ4b2lGa1JQMmtfdS0wOWtLdjdsUU1CakVmcWVWUW1aRS0tWVVnZFVNazd5TFU0UkJNT21kTkJSV0E?oc=5)
 
 ---
 

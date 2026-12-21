@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Roxadustat 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/roxadustat/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Roxadustat 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Roxadustat 有什麼相關新聞？">
-<strong>Roxadustat</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Roxadustat</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/roxadustat/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
 
 ### [皮膚鱗狀細胞癌](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iTFpvTm8xWFJkYklSaGVieTBYU24weXNmWDJIUG1BQkxTdlM1anNnZEMzMk1NQ2cyQUw4NlNYaFljWUNER3lDVmROdVp6eUU?oc=5)
 
@@ -45,6 +45,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「鱗狀細胞癌」→ 預測適應症「鱗狀細胞癌 (squamous cell carcinoma)」（L5）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iTFpvTm8xWFJkYklSaGVieTBYU24weXNmWDJIUG1BQkxTdlM1anNnZEMzMk1NQ2cyQUw4NlNYaFljWUNER3lDVmROdVp6eUU?oc=5)
+
+---
+
+### [乾眼症只是眼睛乾澀？從2026年跨國研究揭開眼睛健康3大迷思](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZVVzeUtIUWRkMDFtV1RvRFJ4b2lGa1JQMmtfdS0wOWtLdjdsUU1CakVmcWVWUW1aRS0tWVVnZFVNazd5TFU0UkJNT21kTkJSV0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「乾眼症 (dry eye syndrome)」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZVVzeUtIUWRkMDFtV1RvRFJ4b2lGa1JQMmtfdS0wOWtLdjdsUU1CakVmcWVWUW1aRS0tWVVnZFVNazd5TFU0UkJNT21kTkJSV0E?oc=5)
 
 ---
 

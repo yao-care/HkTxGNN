@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Theophylline 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/theophylline/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Theophylline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Theophylline 有什麼相關新聞？">
-<strong>Theophylline</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Theophylline</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [冬季空汙惡化恐加重氣喘 醫界籲高風險群定期追蹤心肺 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQcW5mM0pvUFdaZ1MwZTc2ZU1ZWk9XX3hKU3NGbUF6dmNxTkJlZDAxVzFsQkpTNjlDV21NTTdDN0tmV3NrQ0JoMFF3a1A2SW9Qc19faEwxWDNROV9rN2VzLVM5NEpBcWJyU0Y0R2J0U2h3ZDZuMEI2ZmJfajFXSGhYT0pKUXdkVkRyeTh4SDZtdmU3eC1KSDBHWjlSeDBuU0dHdFRkRVlTLXhYcVlORnlLMk9oUDVFR3J6UXhnQWpuVDdGWFZKUndjNWthN0VTcUtSNkxNODdCZjZSdXpOaVNROFl6eVljNzRYNEc2QzVFX2xESU1QdndBSG9sallvb3ZrRURPT2NVRzRDaDYtRkhpb0pETGNlbHo0TDFjRC02OG8tYXlVODJ1Zk14bWZKcTFnRTZOQ2NDM3Vvc3kyWTFHUE42cFE3dWJkRnNIbmtySDdIV3BKWkRxYlU4MVVpZUxEeTE5ZTdCOXM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQcW5mM0pvUFdaZ1MwZTc2ZU1ZWk9XX3hKU3NGbUF6dmNxTkJlZDAxVzFsQkpTNjlDV21NTTdDN0tmV3NrQ0JoMFF3a1A2SW9Qc19faEwxWDNROV9rN2VzLVM5NEpBcWJyU0Y0R2J0U2h3ZDZuMEI2ZmJfajFXSGhYT0pKUXdkVkRyeTh4SDZtdmU3eC1KSDBHWjlSeDBuU0dHdFRkRVlTLXhYcVlORnlLMk9oUDVFR3J6UXhnQWpuVDdGWFZKUndjNWthN0VTcUtSNkxNODdCZjZSdXpOaVNROFl6eVljNzRYNEc2QzVFX2xESU1QdndBSG9sallvb3ZrRURPT2NVRzRDaDYtRkhpb0pETGNlbHo0TDFjRC02OG8tYXlVODJ1Zk14bWZKcTFnRTZOQ2NDM3Vvc3kyWTFHUE42cFE3dWJkRnNIbmtySDdIV3BKWkRxYlU4MVVpZUxEeTE5ZTdCOXM?oc=5)
+
+---
 
 ### [冬至調體質把握三九貼！鼻過敏、氣喘族適用 敷貼時間、禁忌一次看](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
 

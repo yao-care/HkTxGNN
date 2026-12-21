@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cabergoline 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-21
 ---
 
 # Cabergoline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Cabergoline 有什麼相關新聞？">
-<strong>Cabergoline</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Cabergoline</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,57 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（8 則）
+
+### [醫療室｜青光眼難逆轉 早期篩查避風險](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHlqaXI0VGd3S0xQNUpmTl9rREZ2czJ3a1JpS0dZLTU1VVZZSENKeUpZZGVzc2hnRVdBSE9Kd1NYdWd5NVJ4NUV1WmxOT0RGZjNBdnVzaloybXMzRzFxZW9XUnlHUS11dTFlS2VqeWlOaE5fdHpIcEtPS082QzJib09zakJuOWl1b0h6T2JxVUtNdTd4Um5OeDhSZWpKa211YWJpU0I3UEpQejFIYXdMZk14WlpUMDhJcHFfd01PTFFGRVZ3aUUzNGtwN1JGLWVTcmNaekxsSHhKOUhXcXpla1UtZ2FHN0YwSjNuU1pUenM2UksyOUhwSjU1WWFGcW11aElhMzlYSQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 預測適應症「青光眼 (glaucoma)」（L5）</span>
+
+來源: [TVB](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHlqaXI0VGd3S0xQNUpmTl9rREZ2czJ3a1JpS0dZLTU1VVZZSENKeUpZZGVzc2hnRVdBSE9Kd1NYdWd5NVJ4NUV1WmxOT0RGZjNBdnVzaloybXMzRzFxZW9XUnlHUS11dTFlS2VqeWlOaE5fdHpIcEtPS082QzJib09zakJuOWl1b0h6T2JxVUtNdTd4Um5OeDhSZWpKa211YWJpU0I3UEpQejFIYXdMZk14WlpUMDhJcHFfd01PTFFGRVZ3aUUzNGtwN1JGLWVTcmNaekxsSHhKOUhXcXpla1UtZ2FHN0YwSjNuU1pUenM2UksyOUhwSjU1WWFGcW11aElhMzlYSQ?oc=5)
+
+---
+
+### [頭痛只是太累、眼壓正常就沒事？青光眼不只找上老人，這些警訊別忽略 - Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiakFVX3lxTE5neXYtMHZCV19vcGRoREZsUTVkNEs3Tkk0OWI4bHZiakdqOWtTOEM2ZDdFMzJSRzhFaEgtcU02X19oNk9Sc3RybF81R0pBWHNUdlJCaWk2VEpySVBFeXdqbnFvSzBRTy1qdmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 預測適應症「青光眼 (glaucoma)」（L5）</span>
+
+來源: [Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiakFVX3lxTE5neXYtMHZCV19vcGRoREZsUTVkNEs3Tkk0OWI4bHZiakdqOWtTOEM2ZDdFMzJSRzhFaEgtcU02X19oNk9Sc3RybF81R0pBWHNUdlJCaWk2VEpySVBFeXdqbnFvSzBRTy1qdmc?oc=5)
+
+---
+
+### [討論牆 | 起床喝一杯水傷健康？青光眼患者眼壓增5倍 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnQjdUYlNzTHJrZ3N6eUh4Z2ZfaEdlQktnOVdaMXcwNGtCTTU1dEpraUZRQjI5Ml9GekJ0dTNEYlhfRExrazQ1Ti13eGZENkJraU95Z1N1Wm5vUlRibVJ0dGVCc0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 預測適應症「青光眼 (glaucoma)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnQjdUYlNzTHJrZ3N6eUh4Z2ZfaEdlQktnOVdaMXcwNGtCTTU1dEpraUZRQjI5Ml9GekJ0dTNEYlhfRExrazQ1Ti13eGZENkJraU95Z1N1Wm5vUlRibVJ0dGVCc0E?oc=5)
+
+---
+
+### [起床喝一杯水傷健康？青光眼患者眼壓增5倍](https://news.google.com/rss/articles/CBMiowJBVV95cUxQRGJqOU42bDBXRkNfSlJxN2toOEg1bFUtX01HY0FsaVRYSUx2V2ZTUXNXQTlBVnJEWlQ5YUhCZUYzdFdBZU94VklnSERvdU5WaThTaUg2cnZTaVVNX1hHZUZ4c01tLXFvZUlSZS1Wd2wzeUVuTEI5LUxaYjRQcFFkRk0xaU5McldJU0lYdlJBMmhWM3dMdUJvT3FGMWlpLVRQSXRXYzVzT0ZyYW5wMUR2TVhVWFhzVTlwNy1ZRXR0ZWpfcXRpZ0tOcE5YQzkxS2Vlc3h1Yi00al96LThQN09VemZTMU5WUFM5bnBET2lVWVBjNjhiWnlSM3Nra0YzRmtFNW5tZmZWeFR4X3VFTnBZb2lhb3BEUzJLdU9kR0Y3RFFsUWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 預測適應症「青光眼 (glaucoma)」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiowJBVV95cUxQRGJqOU42bDBXRkNfSlJxN2toOEg1bFUtX01HY0FsaVRYSUx2V2ZTUXNXQTlBVnJEWlQ5YUhCZUYzdFdBZU94VklnSERvdU5WaThTaUg2cnZTaVVNX1hHZUZ4c01tLXFvZUlSZS1Wd2wzeUVuTEI5LUxaYjRQcFFkRk0xaU5McldJU0lYdlJBMmhWM3dMdUJvT3FGMWlpLVRQSXRXYzVzT0ZyYW5wMUR2TVhVWFhzVTlwNy1ZRXR0ZWpfcXRpZ0tOcE5YQzkxS2Vlc3h1Yi00al96LThQN09VemZTMU5WUFM5bnBET2lVWVBjNjhiWnlSM3Nra0YzRmtFNW5tZmZWeFR4X3VFTnBZb2lhb3BEUzJLdU9kR0Y3RFFsUWc?oc=5)
+
+---
+
+### [小時候近視中年才來討債？研究揭開高度近視與青光眼3大迷思 - udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZcVZIb09vSVlDeXRjeURwUlNFZlB3REk3c1ZNRjJwaDVTMEtKcHJrYWNsbTZtaG4tRHR2a0pQTnZ0RThYdTVWT1JIb2MyOVdseUVQQ2xpcC1FY0p40gFiQVVfeXFMUHMzOThtZVY5Z0RRcDZ4dkNEQTJodHdZanhqVldmcVJBbVRyRVVJMWZ6Q25wMFRUZ1lNNVNMYUxZZzBuT2tSVEJuSDFMbU9RZEM2TmJmOU1UY3AtYkFMLUtzcVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 預測適應症「青光眼 (glaucoma)」（L5）</span>
+
+來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZcVZIb09vSVlDeXRjeURwUlNFZlB3REk3c1ZNRjJwaDVTMEtKcHJrYWNsbTZtaG4tRHR2a0pQTnZ0RThYdTVWT1JIb2MyOVdseUVQQ2xpcC1FY0p40gFiQVVfeXFMUHMzOThtZVY5Z0RRcDZ4dkNEQTJodHdZanhqVldmcVJBbVRyRVVJMWZ6Q25wMFRUZ1lNNVNMYUxZZzBuT2tSVEJuSDFMbU9RZEM2TmJmOU1UY3AtYkFMLUtzcVE?oc=5)
+
+---
 
 ### [【下班經濟學】失明旺季就是現在？糖尿病患更要小心！眼科權威揭青光眼3大警訊、5招日常護眼秘訣](https://news.google.com/rss/articles/CBMirwRBVV95cUxPX2JiVXQyMERqcW9zUzZ3NEp5d04yRVdZYTNiZE4zZFVhcnJzeEc0Q0pmTGdXbUMtOXdSWXRQU1dEQURtcldTTHRfek9nLWszdDluZC1jaER4bzlfNlVzX2xtV0I3X1Z5MkVpTnJjeFVYeEV2MGlqa1dFUS1ieDdRcTF1MGRSMEpFWTd0SnRhZXBqbG5LRHU0anFvX180ZVZ3bjdZckdkaXprMEhIQVlodnNDWXpkQnJ5c01LbVdRa2stbEFodHlvWnpxSFF4Q3VQbkE5a2RhcVpzc2pWRndPY2d3UnFkb3k4RlpBUjR1YU5YbUxOTFhJbTZwLWwtOHlHMWp1V3RfZGVYTWpYdHl0SXF0Q0IyMndiTzl3RnhYbW5HcE1aLU5PMy14VUNfT0VGZ1FlV1UySmQ4QU1yWERHQng3VU4zZzY2UlJveDZ2NDRzempBX0lkVERyYUh1VEtUREhldmRrS2cyWGU4bGVGT29LdUN5cDlVOWtkcVlBV0ZWMDVtS1ZyWkJ0amdrdFdpdE9Wd3hsWWlLcXhGeVM1clhmTFNuX1ZPVXZ6NzFzXzNpRzJYNTVqM2NoaVJOeEx4bWg5X3FoQXU4ekFjci11RmI5b2UzNXlyYkIzUnloVnRCbU01amNVOTZsTk5aYTdZYmpyN0ZUcFhhU2N2bVNiTW5FRElYMnhaOWxFTlhmUEdBdEYxdFJFcE9UaWU1dHRDc1E3NVhrLXhzMlVvSmFv?oc=5)
 
