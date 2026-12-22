@@ -1,0 +1,111 @@
+---
+layout: default
+title: Trimebutine Maleate
+parent: 高證據等級 (L1-L2)
+nav_order: 1077
+evidence_level: L2
+indication_count: 2
+drugbank_id: DB09089
+monitor_inn: "Trimebutine"
+predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
+last_modified_at: 2026-12-22
+description: "Trimebutine Maleate：預測新適應症為偏頭痛 (migraine disorder)（證據等級 L2）。香港藥劑製品註冊：3 張（有效 3 張）"
+---
+
+# Trimebutine Maleate
+{: .fs-9 }
+
+證據等級: **L2** | 預測適應症: **2** 個
+{: .fs-6 .fw-300 }
+
+---
+
+## 目錄
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 藥師評估報告
+
+</div>
+
+## Trimebutine Maleate: 偏頭痛 (migraine disorder)
+{: .text-alpha }
+
+## 一句話總結
+
+Trimebutine Maleate 是一種作用於腸道的促動力與內臟敏感度調節藥物。
+TxGNN 模型預測它可能對**偏頭痛 (migraine disorder)** 有效，
+目前有 **0 個臨床試驗**登記，但有 **3 篇文獻**，其中 1 篇為直接以偏頭痛為對象的隨機對照試驗。
+
+## 快速總覽
+
+| 項目 | 內容 |
+|------|------|
+| 原適應症 | 本地許可證資料未記載適應症 |
+| 預測新適應症 | 偏頭痛 (migraine disorder) |
+| TxGNN 預測分數 | 0.9964 |
+| 證據等級 | L2 |
+| 香港上市 | 上市中（有效許可證 3 張／共 3 張） |
+| 建議決策 | Hold |
+
+## 為什麼這個預測合理？
+
+目前缺乏詳細的作用機轉資料（藥物資料庫中的作用機轉欄位為空白）。以下說明依據的是一般藥理學知識，而非經過整理的藥物資料。
+
+Trimebutine 為腦啡肽類（enkephalinergic）促效劑，作用於周邊的 mu、delta 與 kappa 類鴉片受體，可調節胃腸動力與內臟敏感度，並影響 L 型鈣離子通道、鉀離子通道及腸道肽類釋放。
+
+與偏頭痛的可能連結有兩方面：第一，偏頭痛發作時常見胃輕癱，會延遲口服曲普坦類藥物的吸收，改善胃排空理論上可加快藥效；第二，腸腦軸訊號及內臟、三叉神經血管的疼痛路徑，可能受到調節。此外，一篇綜述指出促動力藥物對消化道以外的疾病（如中樞神經系統疾病）也可能有效。需注意，0.9964 的分數僅為計算模型的預測結果，並非臨床證據。
+
+## 臨床試驗證據
+
+目前無相關臨床試驗登記。
+
+## 文獻證據
+
+| PMID | 年份 | 類型 | 期刊 | 主要發現 |
+|------|-----|------|------|---------|
+| [16776704](https://pubmed.ncbi.nlm.nih.gov/16776704/) | 2006 | RCT | Cephalalgia | 雙盲、隨機、交叉、安慰劑對照研究，比較 rizatriptan 單用與 rizatriptan 加 trimebutine 治療偏頭痛急性發作；假設是以促腸胃動力藥搭配曲普坦，可改善療效與反應一致性 |
+| [19220673](https://pubmed.ncbi.nlm.nih.gov/19220673/) | 2009 | Review | Journal of Gastroenterology and Hepatology | 回顧促動力藥物對消化道以外疾病（含中樞神經系統等）的效果 |
+| [16245431](https://pubmed.ncbi.nlm.nih.gov/16245431/) | 2005 | Case report | Polski Merkuriusz Lekarski | 一名 9 歲女童的腹型偏頭痛病例，曾使用 trimebutine 等常用藥物但未改善，與本預測方向不一致 |
+
+## 香港上市資訊
+
+<!-- licenses:begin -->
+
+| 許可證號 | 品名 | 類別 | 持證商 | 狀態 |
+|------|------|------|------|------|
+| HK-54719 | SCD TRIMEBUTINE TAB 100MG | 單一成分 | LAFARGE CO., LIMITED | 有效 |
+| HK-61307 | POBUTIN TAB 150MG | 單一成分 | WAI LUN TRADING CO | 有效 |
+| HK-61960 | TRITIN TABLET 100MG | 單一成分 | LSB (HK) LIMITED | 有效 |
+
+<!-- licenses:end -->
+
+## 安全性考量
+
+安全性資訊請參考原廠仿單。
+
+## 結論與下一步
+
+**決策：Hold**
+
+**理由：**
+目前僅有 1 篇以偏頭痛為對象的 RCT（作為曲普坦的輔助用藥），且無臨床試驗登記，作用機轉與安全性資料也不完整。證據不足以直接推進，宜作為研究問題持續追蹤。
+
+**若要推進需要：**
+- 取得 rizatriptan 加 trimebutine 該 RCT 的全文，評估設計、樣本數與療效指標
+- 補齊 Trimebutine 的作用機轉資料
+- 下載並整理香港衛生署核准仿單的警語與禁忌症
+- 釐清其角色（單獨使用或作為曲普坦輔助用藥），並規劃前瞻性臨床試驗
+## 免責聲明
+
+本內容僅供研究參考，不構成醫療建議。
+所有老藥新用預測結果需經過臨床驗證才能應用。
+
+---
+

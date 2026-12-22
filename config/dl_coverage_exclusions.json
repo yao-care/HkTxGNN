@@ -1,0 +1,18 @@
+{
+  "note": "2026-12-20：check_dl_coverage.py 改成「沒有頁面的證據包也檢查」之後，這些證據包的 resolve_dl_drug 對到的不是同一個藥，不補預測、不產頁面。每筆附理由。",
+  "exclusions": {
+    "ethyl_lactate": "DL 對到 Ethyl chloride；乳酸乙酯與氯乙烷是兩個分子（同一類錯誤 2026-11-25 第五輪在本站證據包排除表也記過）",
+    "amantadine_hydrochloride": "同一 DrugBank ID（DB00915）在本批已開 amantadine_sulfate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "antazoline_hydrochloride": "同一 DrugBank ID（DB08799）在本批已開 antazoline_phosphate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "berberine_hydrochloride": "同一 DrugBank ID（DB04115）在本批已開 berberine_chloride 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "betamethasone_dipropionate": "同一 DrugBank ID（DB00443）在本批已開 betamethasone_valerate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "diclofenac_potassium": "同一 DrugBank ID（DB00586）在本批已開 diclofenac_sodium 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "ephedrine_hydrochloride": "同一 DrugBank ID（DB01364）在本批已開 ephedrine_sulfate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "lignocaine_hydrochloride": "同一 DrugBank ID（DB00281）在本批已開 lignocaine 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "pseudoephedrine_hydrochloride": "同一 DrugBank ID（DB00852）在本批已開 pseudoephedrine_sulfate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "vitamin_a_acetate": "同一 DrugBank ID（DB00162）在本批已開 retinol 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "sodium_acetate_trihydrate": "同一 DrugBank ID（DB09395）在本批已開 sodium_lactate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "sodium_gluconate": "同一 DrugBank ID（DB09395）在本批已開 sodium_lactate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "thiamine_hydrochloride": "同一 DrugBank ID（DB00152）在本批已開 thiamine_nitrate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21"
+  }
+}

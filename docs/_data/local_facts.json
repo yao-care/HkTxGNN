@@ -1,32 +1,32 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 924,
+ "drugs_total": 1101,
  "level_counts": {
-  "L1": 8,
-  "L2": 39,
-  "L3": 35,
-  "L4": 57,
-  "L5": 738
+  "L1": 10,
+  "L2": 41,
+  "L3": 40,
+  "L4": 60,
+  "L5": 894
  },
- "level_na": 47,
- "public_pages": 924,
+ "level_na": 56,
+ "public_pages": 1101,
  "licence_snapshot": "hk_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 922,
-  "drugs_with_current": 916,
+  "drugs_with_data": 1099,
+  "drugs_with_current": 1093,
   "drugs_none_current": 6,
   "drugs_without_data": 2,
   "drugs_partial": 0,
-  "items_total": 15655,
-  "items_current": 15368
+  "items_total": 21933,
+  "items_current": 21520
  },
  "reviews": {
-  "records": 1423,
-  "pages": 865,
-  "public_pages_with_records": 847,
+  "records": 1682,
+  "pages": 997,
+  "public_pages_with_records": 979,
   "by_action": {
    "correct": 666,
-   "mechanism": 757
+   "mechanism": 1016
   }
  },
  "fhir": {
@@ -44,6 +44,15 @@
    "i": ""
   },
   {
+   "t": "Paracetamol",
+   "u": "/drugs/paracetamol/",
+   "l": "N/A",
+   "lt": 711,
+   "lv": 695,
+   "r": 0,
+   "i": ""
+  },
+  {
    "t": "Phenylephrine",
    "u": "/drugs/phenylephrine/",
    "l": "L4",
@@ -53,8 +62,26 @@
    "i": "鼻腔疾病"
   },
   {
+   "t": "Phenylephrine Hydrochloride",
+   "u": "/drugs/phenylephrine-hydrochloride/",
+   "l": "L5",
+   "lt": 560,
+   "lv": 557,
+   "r": 2,
+   "i": "鼻腔疾病"
+  },
+  {
    "t": "Caffeine",
    "u": "/drugs/caffeine/",
+   "l": "L5",
+   "lt": 417,
+   "lv": 408,
+   "r": 2,
+   "i": "鼻腔疾病"
+  },
+  {
+   "t": "Caffeine Citrate",
+   "u": "/drugs/caffeine-citrate/",
    "l": "L5",
    "lt": 417,
    "lv": 408,
@@ -71,40 +98,13 @@
    "i": "鼻腔疾病"
   },
   {
-   "t": "Clotrimazole",
-   "u": "/drugs/clotrimazole/",
+   "t": "Ephedrine Sulfate",
+   "u": "/drugs/ephedrine-sulfate/",
    "l": "L5",
-   "lt": 397,
-   "lv": 396,
-   "r": 2,
-   "i": "痤瘡"
-  },
-  {
-   "t": "Codeine",
-   "u": "/drugs/codeine/",
-   "l": "L5",
-   "lt": 345,
-   "lv": 331,
+   "lt": 416,
+   "lv": 402,
    "r": 2,
    "i": "鼻腔疾病"
-  },
-  {
-   "t": "Clobetasol Propionate",
-   "u": "/drugs/clobetasol-propionate/",
-   "l": "L5",
-   "lt": 281,
-   "lv": 279,
-   "r": 2,
-   "i": "外陰倒置性毛囊角化症"
-  },
-  {
-   "t": "Diphenhydramine",
-   "u": "/drugs/diphenhydramine/",
-   "l": "L5",
-   "lt": 281,
-   "lv": 277,
-   "r": 2,
-   "i": "酒糟性結膜炎"
   }
  ],
  "no_current": [
@@ -166,58 +166,58 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
-   "t": "Ethyl Chloride",
-   "u": "/drugs/ethyl-chloride/",
+   "t": "Articaine Hydrochloride",
+   "u": "/drugs/articaine-hydrochloride/",
    "l": "L5",
-   "lt": 0,
-   "lv": 0,
+   "lt": 5,
+   "lv": 5,
    "r": 4,
-   "i": "未成熟白內障"
+   "i": "痛風"
   },
   {
-   "t": "Valproic Acid",
-   "u": "/drugs/valproic-acid/",
+   "t": "Carbinoxamine Maleate",
+   "u": "/drugs/carbinoxamine-maleate/",
    "l": "L5",
-   "lt": 3,
-   "lv": 3,
+   "lt": 12,
+   "lv": 11,
    "r": 4,
-   "i": "三叉神經腫瘤"
+   "i": "鼻腔疾病"
   },
   {
-   "t": "Allopurinol",
-   "u": "/drugs/allopurinol/",
+   "t": "Chlortetracycline Hydrochloride",
+   "u": "/drugs/chlortetracycline-hydrochloride/",
    "l": "L5",
-   "lt": 30,
-   "lv": 30,
-   "r": 3,
-   "i": "hepatic porphyria"
+   "lt": 1,
+   "lv": 1,
+   "r": 4,
+   "i": "感染後血管炎"
   },
   {
-   "t": "Amlodipine",
-   "u": "/drugs/amlodipine/",
+   "t": "Clomifene Citrate",
+   "u": "/drugs/clomifene-citrate/",
    "l": "L5",
-   "lt": 146,
-   "lv": 141,
-   "r": 3,
-   "i": "腦幹梗塞"
+   "lt": 6,
+   "lv": 6,
+   "r": 4,
+   "i": "46,XY disorder of sex development due to testicular steroidogenesis defect"
   },
   {
-   "t": "Aprepitant",
-   "u": "/drugs/aprepitant/",
+   "t": "Dihydrocodeine Tartrate",
+   "u": "/drugs/dihydrocodeine-tartrate/",
    "l": "L5",
-   "lt": 7,
-   "lv": 7,
-   "r": 3,
-   "i": "腎因性抗利尿不適當症候群"
+   "lt": 11,
+   "lv": 11,
+   "r": 4,
+   "i": "鼻腔疾病"
   },
   {
-   "t": "Atenolol",
-   "u": "/drugs/atenolol/",
+   "t": "Docusate Sodium",
+   "u": "/drugs/docusate-sodium/",
    "l": "L5",
-   "lt": 42,
-   "lv": 40,
-   "r": 3,
-   "i": "malignant hypertensive renal disease"
+   "lt": 10,
+   "lv": 10,
+   "r": 4,
+   "i": "普卜二氏症候群"
   }
  ],
  "example": {
@@ -426,29 +426,29 @@
   }
  ],
  "files": {
-  "search_index": 924,
-  "drugs_json": 924
+  "search_index": 1101,
+  "drugs_json": 1101
  },
  "by_level": {
   "L1": {
-   "n": 8,
-   "current": 7
+   "n": 10,
+   "current": 9
   },
   "L2": {
-   "n": 39,
-   "current": 39
+   "n": 41,
+   "current": 41
   },
   "L3": {
-   "n": 35,
-   "current": 35
+   "n": 40,
+   "current": 40
   },
   "L4": {
-   "n": 57,
-   "current": 57
+   "n": 60,
+   "current": 60
   },
   "L5": {
-   "n": 738,
-   "current": 734
+   "n": 894,
+   "current": 890
   }
  },
  "cross": {

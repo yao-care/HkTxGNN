@@ -3,7 +3,7 @@ layout: default
 title: 高證據等級 (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "本站（香港）證據等級 L1–L2 的 47 個藥品，例如 Bendamustine, Clofarabine, Doxorubicin；逐藥列出主要預測新適應症、本地香港註冊號張數與查核紀錄。"
+description: "本站（香港）證據等級 L1–L2 的 51 個藥品，例如 Bendamustine, Bendamustine Hydrochloride, Clofarabine；逐藥列出主要預測新適應症、本地香港註冊號張數與查核紀錄。"
 ---
 
 # 高證據等級 (L1-L2)

@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-22",
   "synonyms": {
     "2-hydroxyethyl methacrylate sensitization": {
       "terms": [
@@ -283,19 +283,23 @@
     "alopecia mucinosa": {
       "terms": [
         "黏液性禿髮",
-        "黏蛋白性禿髮"
+        "黏蛋白性禿髮",
+        "黏液性落髮"
       ],
       "sources": {
         "黏液性禿髮": "page",
-        "黏蛋白性禿髮": "page"
+        "黏蛋白性禿髮": "page",
+        "黏液性落髮": "page"
       }
     },
     "ambras type hypertrichosis universalis congenita": {
       "terms": [
-        "安布拉斯型全身性先天多毛症"
+        "安布拉斯型全身性先天多毛症",
+        "安布拉斯型全身性多毛症"
       ],
       "sources": {
-        "安布拉斯型全身性先天多毛症": "page"
+        "安布拉斯型全身性先天多毛症": "page",
+        "安布拉斯型全身性多毛症": "page"
       }
     },
     "amebic dysentery": {
@@ -558,6 +562,14 @@
         "非典型主動脈縮窄": "page"
       }
     },
+    "autoimmune disease of peripheral nervous system": {
+      "terms": [
+        "週邊神經系統自體免疫疾病"
+      ],
+      "sources": {
+        "週邊神經系統自體免疫疾病": "page"
+      }
+    },
     "autoimmune oophoritis": {
       "terms": [
         "自體免疫性卵巢炎",
@@ -789,13 +801,15 @@
         "骨Paget氏病",
         "柏哲德氏骨病",
         "佩吉特氏骨病",
-        "變形性骨炎"
+        "變形性骨炎",
+        "骨佩吉特氏病"
       ],
       "sources": {
         "骨Paget氏病": "page",
         "柏哲德氏骨病": "llm",
         "佩吉特氏骨病": "llm",
-        "變形性骨炎": "llm"
+        "變形性骨炎": "llm",
+        "骨佩吉特氏病": "page"
       }
     },
     "borderline epithelial tumor of ovary": {
@@ -1376,12 +1390,14 @@
       "terms": [
         "僵人症候群",
         "僵人綜合症",
-        "僵人症"
+        "僵人症",
+        "典型僵人症候群"
       ],
       "sources": {
         "僵人症候群": "page",
         "僵人綜合症": "llm",
-        "僵人症": "llm"
+        "僵人症": "llm",
+        "典型僵人症候群": "page"
       }
     },
     "clear cell renal carcinoma": {
@@ -1808,6 +1824,14 @@
         "子宮闊韌帶疾病": "page"
       }
     },
+    "distal myopathy, tateyama type": {
+      "terms": [
+        "舘山型遠端肌病變"
+      ],
+      "sources": {
+        "舘山型遠端肌病變": "page"
+      }
+    },
     "drug-induced liver injury": {
       "terms": [
         "藥物性肝損傷",
@@ -1882,12 +1906,14 @@
       "terms": [
         "輕鬱症",
         "持續性抑鬱症",
-        "心境惡劣障礙"
+        "心境惡劣障礙",
+        "輕度慢性憂鬱症"
       ],
       "sources": {
         "輕鬱症": "page",
         "持續性抑鬱症": "llm",
-        "心境惡劣障礙": "llm"
+        "心境惡劣障礙": "llm",
+        "輕度慢性憂鬱症": "page"
       }
     },
     "echinococcus granulosus infectious disease": {
@@ -2144,10 +2170,12 @@
     },
     "faciodigitogenital syndrome": {
       "terms": [
-        "顏面指趾生殖器症候群"
+        "顏面指趾生殖器症候群",
+        "顏指趾生殖器症候群"
       ],
       "sources": {
-        "顏面指趾生殖器症候群": "page"
+        "顏面指趾生殖器症候群": "page",
+        "顏指趾生殖器症候群": "page"
       }
     },
     "familial periodic paralysis": {
@@ -2626,10 +2654,12 @@
     },
     "heparin cofactor 2 deficiency": {
       "terms": [
-        "肝素輔因子2缺乏症"
+        "肝素輔因子2缺乏症",
+        "肝素輔因子II缺乏症"
       ],
       "sources": {
-        "肝素輔因子2缺乏症": "page"
+        "肝素輔因子2缺乏症": "page",
+        "肝素輔因子II缺乏症": "page"
       }
     },
     "hepatic infarction": {
@@ -2756,14 +2786,30 @@
         "血管性血友病": "llm"
       }
     },
+    "histrionic personality disorder": {
+      "terms": [
+        "戲劇型人格障礙",
+        "表演型人格障礙",
+        "戲劇性人格障礙",
+        "做作型人格障礙"
+      ],
+      "sources": {
+        "戲劇型人格障礙": "page",
+        "表演型人格障礙": "llm",
+        "戲劇性人格障礙": "llm",
+        "做作型人格障礙": "llm"
+      }
+    },
     "hiv infectious disease": {
       "terms": [
         "愛滋病病毒感染",
-        "人類免疫力缺乏病毒感染"
+        "人類免疫力缺乏病毒感染",
+        "愛滋病毒感染"
       ],
       "sources": {
         "愛滋病病毒感染": "llm",
-        "人類免疫力缺乏病毒感染": "llm"
+        "人類免疫力缺乏病毒感染": "llm",
+        "愛滋病毒感染": "page"
       }
     },
     "hodgkins lymphoma": {
@@ -2950,10 +2996,12 @@
     },
     "hypotrichosis simplex of the scalp": {
       "terms": [
-        "頭皮單純性毛髮稀疏"
+        "頭皮單純性毛髮稀疏",
+        "頭皮單純性毛髮稀少症"
       ],
       "sources": {
-        "頭皮單純性毛髮稀疏": "page"
+        "頭皮單純性毛髮稀疏": "page",
+        "頭皮單純性毛髮稀少症": "page"
       }
     },
     "hypouricemia, renal": {
@@ -3616,10 +3664,14 @@
     },
     "malignant hypertensive renal disease": {
       "terms": [
-        "惡性高血壓腎病"
+        "惡性高血壓腎病",
+        "惡性高血壓腎病變",
+        "惡性高血壓性腎病"
       ],
       "sources": {
-        "惡性高血壓腎病": "page"
+        "惡性高血壓腎病": "page",
+        "惡性高血壓腎病變": "page",
+        "惡性高血壓性腎病": "page"
       }
     },
     "malignant hyperthermia of anesthesia": {
@@ -3685,11 +3737,13 @@
     "manic bipolar affective disorder": {
       "terms": [
         "躁症",
-        "躁狂症"
+        "躁狂症",
+        "躁型雙相情感疾患"
       ],
       "sources": {
         "躁症": "page",
-        "躁狂症": "llm"
+        "躁狂症": "llm",
+        "躁型雙相情感疾患": "page"
       }
     },
     "mantle cell lymphoma": {
@@ -3772,12 +3826,14 @@
       "terms": [
         "高鐵血紅素血症",
         "變性血紅蛋白血症",
-        "高鐵血紅蛋白血症"
+        "高鐵血紅蛋白血症",
+        "甲基血紅素血症"
       ],
       "sources": {
         "高鐵血紅素血症": "page",
         "變性血紅蛋白血症": "llm",
-        "高鐵血紅蛋白血症": "llm"
+        "高鐵血紅蛋白血症": "llm",
+        "甲基血紅素血症": "page"
       }
     },
     "microvillus inclusion disease": {
@@ -4291,11 +4347,13 @@
     "obsolete bundle branch block": {
       "terms": [
         "已廢棄的束支傳導阻滯",
-        "束支傳導阻滯"
+        "束支傳導阻滯",
+        "束支阻滯"
       ],
       "sources": {
         "已廢棄的束支傳導阻滯": "page",
-        "束支傳導阻滯": "llm"
+        "束支傳導阻滯": "llm",
+        "束支阻滯": "page"
       }
     },
     "obsolete familial combined hyperlipidemia": {
@@ -4330,10 +4388,12 @@
     },
     "obstructive lung disease": {
       "terms": [
-        "阻塞性肺病"
+        "阻塞性肺病",
+        "阻塞性肺疾病"
       ],
       "sources": {
-        "阻塞性肺病": "page"
+        "阻塞性肺病": "page",
+        "阻塞性肺疾病": "page"
       }
     },
     "occupational dermatitis": {
@@ -4657,11 +4717,13 @@
     "pericoronitis": {
       "terms": [
         "冠周炎",
-        "智慧齒發炎"
+        "智慧齒發炎",
+        "牙冠周炎"
       ],
       "sources": {
         "冠周炎": "page",
-        "智慧齒發炎": "llm"
+        "智慧齒發炎": "llm",
+        "牙冠周炎": "page"
       }
     },
     "perinatal disease": {
@@ -4856,6 +4918,14 @@
         "胸膜間皮細胞瘤": "llm"
       }
     },
+    "plummer-vinson syndrome": {
+      "terms": [
+        "普卜二氏症候群"
+      ],
+      "sources": {
+        "普卜二氏症候群": "page"
+      }
+    },
     "pneumocystosis": {
       "terms": [
         "肺囊蟲病",
@@ -4988,10 +5058,12 @@
     },
     "postinfectious vasculitis": {
       "terms": [
-        "感染後血管炎"
+        "感染後血管炎",
+        "創傷後血管炎"
       ],
       "sources": {
-        "感染後血管炎": "page"
+        "感染後血管炎": "page",
+        "創傷後血管炎": "page"
       }
     },
     "postmenopausal atrophic vaginitis": {
@@ -5146,10 +5218,12 @@
     },
     "primary release disorder of platelets": {
       "terms": [
-        "血小板釋放障礙"
+        "血小板釋放障礙",
+        "血小板原發性釋放障礙"
       ],
       "sources": {
-        "血小板釋放障礙": "page"
+        "血小板釋放障礙": "page",
+        "血小板原發性釋放障礙": "page"
       }
     },
     "prinzmetal angina": {
@@ -5281,11 +5355,13 @@
     "psychogenic movement disorders": {
       "terms": [
         "心因性運動障礙",
-        "功能性運動障礙"
+        "功能性運動障礙",
+        "心因性動作障礙"
       ],
       "sources": {
         "心因性運動障礙": "page",
-        "功能性運動障礙": "llm"
+        "功能性運動障礙": "llm",
+        "心因性動作障礙": "page"
       }
     },
     "psychotic disorder": {
@@ -5300,11 +5376,9 @@
     },
     "pulmonary arterial hypertension": {
       "terms": [
-        "肺動脈高壓",
         "肺動脈高血壓"
       ],
       "sources": {
-        "肺動脈高壓": "llm",
         "肺動脈高血壓": "llm"
       }
     },
@@ -5358,6 +5432,14 @@
         "缺氧性肺高壓": "llm"
       }
     },
+    "pulmonary hypertension with unclear multifactorial mechanism": {
+      "terms": [
+        "原因不明的多因素肺高壓"
+      ],
+      "sources": {
+        "原因不明的多因素肺高壓": "page"
+      }
+    },
     "pulmonary sulcus neoplasm": {
       "terms": [
         "肺上溝瘤",
@@ -5378,10 +5460,12 @@
     },
     "punctate epithelial keratoconjunctivitis": {
       "terms": [
-        "點狀上皮角結膜炎"
+        "點狀上皮角結膜炎",
+        "點狀上皮角膜結膜炎"
       ],
       "sources": {
-        "點狀上皮角結膜炎": "page"
+        "點狀上皮角結膜炎": "page",
+        "點狀上皮角膜結膜炎": "page"
       }
     },
     "pyelitis": {
@@ -5606,10 +5690,12 @@
     },
     "retinal dystrophy with or without extraocular anomalies": {
       "terms": [
-        "視網膜失養症"
+        "視網膜失養症",
+        "遺傳性視網膜失養症"
       ],
       "sources": {
-        "視網膜失養症": "page"
+        "視網膜失養症": "page",
+        "遺傳性視網膜失養症": "page"
       }
     },
     "retinitis": {
@@ -5889,11 +5975,13 @@
     "severe pre-eclampsia": {
       "terms": [
         "嚴重子癇前症",
-        "嚴重妊娠毒血症"
+        "嚴重妊娠毒血症",
+        "重度子癇前症"
       ],
       "sources": {
         "嚴重子癇前症": "page",
-        "嚴重妊娠毒血症": "llm"
+        "嚴重妊娠毒血症": "llm",
+        "重度子癇前症": "page"
       }
     },
     "sezary syndrome": {
@@ -6058,6 +6146,14 @@
       ],
       "sources": {
         "鏈球菌肺炎": "page"
+      }
+    },
+    "stroke disorder": {
+      "terms": [
+        "中風疾病"
+      ],
+      "sources": {
+        "中風疾病": "page"
       }
     },
     "strongyloidiasis": {
@@ -6232,12 +6328,14 @@
       "terms": [
         "妥瑞症",
         "圖雷特綜合症",
-        "抽動綜合症"
+        "抽動綜合症",
+        "妥瑞氏症"
       ],
       "sources": {
         "妥瑞症": "page",
         "圖雷特綜合症": "llm",
-        "抽動綜合症": "llm"
+        "抽動綜合症": "llm",
+        "妥瑞氏症": "page"
       }
     },
     "tracheal calcification": {
@@ -6548,10 +6646,12 @@
     },
     "variably protease-sensitive prionopathy": {
       "terms": [
-        "朊病毒相關疾病"
+        "朊病毒相關疾病",
+        "變異性蛋白酶敏感型普里昂病"
       ],
       "sources": {
-        "朊病毒相關疾病": "page"
+        "朊病毒相關疾病": "page",
+        "變異性蛋白酶敏感型普里昂病": "page"
       }
     },
     "varicose disease": {
@@ -6768,10 +6868,14 @@
     },
     "acromesomelic dysplasia, hunter-thompson type": {
       "Hunter-Thompson型肢中發育不良": "長度不在 2～15",
-      "肢端中段發育不良，亨特-湯普森型": "長度不在 2～15；含標點或空白（不是單一說法）"
+      "肢端中段發育不良，亨特-湯普森型": "長度不在 2～15；含標點或空白（不是單一說法）",
+      "肢端肢中發育不良Hunter-Thompson型": "長度不在 2～15"
     },
     "acute contagious conjunctivitis": {
       "紅眼症": "同一個詞指到 2 個預測病名（['acute contagious conjunctivitis', 'conjunctivitis']）"
+    },
+    "ambras type hypertrichosis universalis congenita": {
+      "Ambras型全身性先天性多毛症": "長度不在 2～15"
     },
     "angle-closure glaucoma": {
       "閉角型青光眼": "同一個詞指到 2 個預測病名（['angle-closure glaucoma', 'closed-angle glaucoma']）"
@@ -6786,6 +6890,9 @@
       "異位性皮膚炎": "同一個詞指到 2 個預測病名（['atopic eczema', 'dermatitis, atopic']）；人工同義詞表已把這個詞給「eczema」",
       "異位性濕疹": "同一個詞指到 2 個預測病名（['atopic eczema', 'dermatitis, atopic']）",
       "特應性皮炎": "同一個詞指到 2 個預測病名（['atopic eczema', 'dermatitis, atopic']）"
+    },
+    "attention deficit hyperactivity disorder, inattentive type": {
+      "注意力不足過動症，注意力不足型": "含標點或空白（不是單一說法）"
     },
     "autoimmune thrombocytopenic": {
       "免疫性血小板減少症": "同一個詞指到 2 個預測病名（['autoimmune thrombocytopenic', 'thrombocytopenia due to immune destruction']）"
@@ -6937,7 +7044,9 @@
       "Plummer-Vinson綜合症": "長度不在 2～15"
     },
     "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis": {
-      "外側裂周圍多小腦迴畸形，伴小腦發育不全與關節攣縮": "長度不在 2～15；含標點或空白（不是單一說法）"
+      "外側裂周圍多小腦迴畸形，伴小腦發育不全與關節攣縮": "長度不在 2～15；含標點或空白（不是單一說法）",
+      "腦室周圍多小腦回伴小腦發育不全及關節攣縮": "長度不在 2～15",
+      "伴小腦發育不全及關節攣縮的周邊外側裂多小腦回畸形": "長度不在 2～15"
     },
     "postural orthostatic tachycardia syndrome": {
       "POTS": "不是本站語言的文字"
@@ -6963,17 +7072,31 @@
       "原發性皮膚T細胞淋巴瘤": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）",
       "皮膚T細胞淋巴瘤": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）"
     },
+    "pulmonary arterial hypertension": {
+      "肺動脈高壓": "同一個詞指到 2 個預測病名（['pulmonary arterial hypertension', 'pulmonary hypertension']）"
+    },
     "pulmonary hypertension": {
-      "肺高壓": "同一個詞指到 2 個預測病名（['pulmonary hypertension', 'pulmonary hypertension with unclear multifactorial mechanism']）"
+      "肺高壓": "同一個詞指到 3 個預測病名（['pulmonary hypertension', 'pulmonary hypertension owing to lung disease and/or hypoxia', 'pulmonary hypertension with unclear multifactorial mechanism']）",
+      "肺動脈高壓": "同一個詞指到 2 個預測病名（['pulmonary arterial hypertension', 'pulmonary hypertension']）"
+    },
+    "pulmonary hypertension owing to lung disease and/or hypoxia": {
+      "肺高壓": "同一個詞指到 3 個預測病名（['pulmonary hypertension', 'pulmonary hypertension owing to lung disease and/or hypoxia', 'pulmonary hypertension with unclear multifactorial mechanism']）"
     },
     "pulmonary hypertension with unclear multifactorial mechanism": {
-      "肺高壓": "同一個詞指到 2 個預測病名（['pulmonary hypertension', 'pulmonary hypertension with unclear multifactorial mechanism']）"
+      "肺高壓": "同一個詞指到 3 個預測病名（['pulmonary hypertension', 'pulmonary hypertension owing to lung disease and/or hypoxia', 'pulmonary hypertension with unclear multifactorial mechanism']）"
     },
     "renal carcinoma": {
       "腎癌": "人工同義詞表已把這個詞給「clear cell renal carcinoma」"
     },
     "renal cell carcinoma": {
       "腎細胞癌": "人工同義詞表已把這個詞給「clear cell renal carcinoma」"
+    },
+    "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta": {
+      "甲狀腺素受體β突變所致甲狀腺素抵抗": "長度不在 2～15"
+    },
+    "retinal dystrophy with or without extraocular anomalies": {
+      "視網膜失養症，合併或不合併眼外異常": "長度不在 2～15；含標點或空白（不是單一說法）",
+      "視網膜失養症，伴或不伴眼外異常": "含標點或空白（不是單一說法）"
     },
     "sick sinus syndrome 2, autosomal dominant": {
       "體染色體顯性病態竇房結症候群第2型": "長度不在 2～15"
@@ -6996,13 +7119,18 @@
       "免疫性血小板減少症": "同一個詞指到 2 個預測病名（['autoimmune thrombocytopenic', 'thrombocytopenia due to immune destruction']）"
     },
     "thrombophilia due to protein c deficiency, autosomal recessive": {
-      "體染色體隱性蛋白C缺乏所致血栓傾向症": "長度不在 2～15"
+      "體染色體隱性蛋白C缺乏所致血栓傾向症": "長度不在 2～15",
+      "隱性遺傳蛋白質C缺乏所致血栓形成傾向": "長度不在 2～15",
+      "因蛋白質C缺乏所致之血栓傾向，體染色體隱性": "長度不在 2～15；含標點或空白（不是單一說法）"
     },
     "toxemia of pregnancy": {
       "妊娠毒血症": "同一個詞指到 3 個預測病名（['preeclampsia', 'preeclampsia/eclampsia', 'toxemia of pregnancy']）"
     },
     "urinary bladder carcinoma": {
       "膀胱癌": "人工同義詞表已把這個詞給「urinary bladder cancer」"
+    },
+    "vertebral anomalies and variable endocrine and t-cell dysfunction": {
+      "脊椎異常合併多變性內分泌及T細胞功能障礙": "長度不在 2～15"
     },
     "vitamin b12- and folate-independent constitutional megaloblastic anemia": {
       "不依賴維生素B12與葉酸的先天性巨母紅血球性貧血": "長度不在 2～15",
@@ -8197,6 +8325,7 @@
     "x chromosome number anomaly": "2026-12-02",
     "x-linked severe congenital neutropenia": "2026-12-02",
     "xanthogranulomatous pyelonephritis": "2026-12-02",
-    "zinc, elevated plasma": "2026-12-02"
+    "zinc, elevated plasma": "2026-12-02",
+    "histrionic personality disorder": "2026-12-22"
   }
 }

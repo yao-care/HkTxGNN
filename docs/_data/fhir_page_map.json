@@ -1,5 +1,5 @@
 {
-  "_note": "FHIR MedicationKnowledge（DrugBank ID）→ 本站藥物頁的對照，只收本站沒有該 ID 的轉址頁或 front matter drugbank_id、靠其他站的 dbXXXXX 轉址頁／drugbank_id 指到同一網址 slug 才對到的資源（sources＝提供依據的站）。由母目錄 .claude/sync_fhir_levels.py 產生，scripts/check_seo_docs.py 用它檢查 FHIR 等級＝藥物頁頁首。",
+  "_note": "FHIR MedicationKnowledge（DrugBank ID）→ 本站藥物頁的對照，只收本站沒有該 ID 的轉址頁或 front matter drugbank_id、靠其他站的 dbXXXXX 轉址頁／drugbank_id 指到同一網址 slug 才對到的資源（sources＝提供依據的站），以及靠本站 front matter drugbank_id／去分隔符號同名／鹽類寫法才對到的資源（how＝對法）。由母目錄 .claude/sync_fhir_levels.py 產生，scripts/check_seo_docs.py 用它檢查 FHIR 等級＝藥物頁頁首。",
   "map": {
     "db00091": {
       "page": "cyclosporine",
@@ -15,6 +15,7 @@
         "ITTxGNN",
         "JpTxGNN",
         "KrTxGNN",
+        "MyTxGNN",
         "NOTxGNN",
         "NZTxGNN",
         "SATxGNN",
@@ -53,14 +54,26 @@
     "db00275": {
       "page": "olmesartan",
       "sources": [
+        "ARTxGNN",
         "AuTxGNN",
+        "BrTxGNN",
+        "CHTxGNN",
+        "COTxGNN",
         "CaTxGNN",
-        "UkTxGNN"
+        "ITTxGNN",
+        "SATxGNN",
+        "UkTxGNN",
+        "UsTxGNN"
       ]
+    },
+    "db00325": {
+      "page": "nitroprusside",
+      "how": "drugbank_id"
     },
     "db00465": {
       "page": "ketorolac",
       "sources": [
+        "BrTxGNN",
         "CHTxGNN",
         "CaTxGNN",
         "DETxGNN",
@@ -68,7 +81,8 @@
         "ITTxGNN",
         "InTxGNN",
         "NOTxGNN",
-        "SATxGNN"
+        "SATxGNN",
+        "UsTxGNN"
       ]
     },
     "db00623": {
@@ -83,7 +97,12 @@
     "db00727": {
       "page": "nitroglycerin",
       "sources": [
+        "ARTxGNN",
+        "BrTxGNN",
+        "COTxGNN",
         "CaTxGNN",
+        "ESTxGNN",
+        "ITTxGNN",
         "SgTxGNN"
       ]
     },
@@ -91,6 +110,7 @@
       "page": "acyclovir",
       "sources": [
         "ARTxGNN",
+        "BrTxGNN",
         "CHTxGNN",
         "COTxGNN",
         "CaTxGNN",
@@ -100,6 +120,7 @@
         "InTxGNN",
         "JpTxGNN",
         "KrTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -116,6 +137,8 @@
         "ESTxGNN",
         "ITTxGNN",
         "NZTxGNN",
+        "SgTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -136,7 +159,6 @@
         "CaTxGNN",
         "DETxGNN",
         "FITxGNN",
-        "MyTxGNN",
         "NOTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -153,6 +175,7 @@
         "ESTxGNN",
         "FITxGNN",
         "NOTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -160,7 +183,10 @@
       "page": "periciazine",
       "sources": [
         "AuTxGNN",
-        "CaTxGNN"
+        "BrTxGNN",
+        "CaTxGNN",
+        "ESTxGNN",
+        "ITTxGNN"
       ]
     },
     "db01624": {
@@ -170,6 +196,7 @@
         "CaTxGNN",
         "FRTxGNN",
         "InTxGNN",
+        "MyTxGNN",
         "NZTxGNN",
         "SATxGNN"
       ]

@@ -3,7 +3,7 @@ layout: default
 title: 中證據等級 (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "本站（香港）證據等級 L3–L4 的 92 個藥品，例如 Abatacept, Acitretin, Alprazolam；逐藥列出主要預測新適應症、本地香港註冊號張數與查核紀錄。"
+description: "本站（香港）證據等級 L3–L4 的 100 個藥品，例如 Abatacept, Acitretin, Alprazolam；逐藥列出主要預測新適應症、本地香港註冊號張數與查核紀錄。"
 ---
 
 # 中證據等級 (L3-L4)

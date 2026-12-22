@@ -3,7 +3,7 @@ layout: default
 title: 僅模型預測 (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "本站（香港）證據等級 L5 的 738 個藥品，例如 Caffeine, Clotrimazole, Codeine；逐藥列出主要預測新適應症、本地香港註冊號張數與查核紀錄。"
+description: "本站（香港）證據等級 L5 的 894 個藥品，例如 Phenylephrine Hydrochloride, Caffeine, Caffeine Citrate；逐藥列出主要預測新適應症、本地香港註冊號張數與查核紀錄。"
 ---
 
 # 僅模型預測 (L5)
