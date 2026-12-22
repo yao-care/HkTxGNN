@@ -6136,6 +6136,13 @@
       "from": "\"Prucalopride：預測新適應症為低 α 脂蛋白血症 (hypoalphalipoproteinemia)（證據等級 L5）。原適應症：本地許可證資料未記載適應症\"",
       "to": "\"Prucalopride：預測新適應症為低 α 脂蛋白血症 (hypoalphalipoproteinemia)（證據等級 L5）。香港藥劑製品註冊：1 張（有效 1 張）\"",
       "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/prucalopride.md",
+      "date": "2026-12-22",
+      "from": "\"Prucalopride：預測新適應症為低 α 脂蛋白血症 (hypoalphalipoproteinemia)（證據等級 L5）。原適應症：本地許可證資料未記載適應症\"",
+      "to": "\"Prucalopride：預測新適應症為低 α 脂蛋白血症 (hypoalphalipoproteinemia)（證據等級 L5）。香港藥劑製品註冊：1 張（有效 1 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
 }
