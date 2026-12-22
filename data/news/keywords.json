@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-26",
-  "drug_count": 935,
+  "drug_count": 934,
   "drugs": [
     {
       "slug": "abacavir",
@@ -3928,17 +3928,6 @@
         "zh": []
       },
       "url": "/drugs/ferrous-gluconate/"
-    },
-    {
-      "slug": "ferrous-sulfate",
-      "name": "Ferrous Sulfate",
-      "keywords": {
-        "en": [
-          "ferrous sulfate"
-        ],
-        "zh": []
-      },
-      "url": "/drugs/ferrous-sulfate/"
     },
     {
       "slug": "ferrous-sulfate-anhydrous",
@@ -34466,7 +34455,6 @@
         "carbenoxolone",
         "ferrous-fumarate",
         "ferrous-gluconate",
-        "ferrous-sulfate",
         "ferrous-sulfate-anhydrous",
         "hyaluronidase",
         "imidacloprid",
@@ -34499,12 +34487,6 @@
         "ferrous-gluconate": [
           {
             "name": "非症候群性食道畸形 (non-syndromic esophageal malformation)",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
-          {
-            "name": "non-syndromic esophageal malformation",
             "level": "L5"
           }
         ],
@@ -34740,7 +34722,6 @@
         "carbenoxolone",
         "cyanocobalamin",
         "ferrous-gluconate",
-        "ferrous-sulfate",
         "ferrous-sulfate-anhydrous",
         "folic-acid",
         "iron",
@@ -34770,12 +34751,6 @@
         "ferrous-gluconate": [
           {
             "name": "生物素代謝疾病 (biotin metabolic disease)",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
-          {
-            "name": "biotin metabolic disease",
             "level": "L5"
           }
         ],
@@ -54872,19 +54847,12 @@
         "普卜二氏症候群"
       ],
       "related_drugs": [
-        "docusate",
-        "ferrous-sulfate"
+        "docusate"
       ],
       "related_basis": {
         "docusate": [
           {
             "name": "Plummer-Vinson 症候群 (Plummer-Vinson syndrome)",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
-          {
-            "name": "Plummer-Vinson syndrome",
             "level": "L5"
           }
         ]
@@ -54902,7 +54870,6 @@
       "related_drugs": [
         "docusate",
         "ferrous-gluconate",
-        "ferrous-sulfate",
         "ferrous-sulfate-anhydrous",
         "iron"
       ],
@@ -54916,12 +54883,6 @@
         "ferrous-gluconate": [
           {
             "name": "維生素 B12 與葉酸非依賴型體質性巨母細胞貧血 (vitamin B12- and folate-independent constitutional megaloblastic anemia)",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
-          {
-            "name": "Vitamin B12- and folate-independent constitutional megaloblastic anemia",
             "level": "L5"
           }
         ],
