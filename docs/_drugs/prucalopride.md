@@ -39,9 +39,9 @@ description: "Prucalopride：預測新適應症為低 α 脂蛋白血症 (hypoal
 
 ## 一句話總結
 
-Prucalopride 是一種選擇性 5-HT4 受體促效劑，作用於腸胃道促動力路徑。
-TxGNN 模型預測它可能對**低 α 脂蛋白血症 (hypoalphalipoproteinemia)** 有效，
-但目前**沒有任何臨床試驗或文獻**支持這個方向，僅屬模型預測。
+Prucalopride 是一種促腸道動力藥，在香港已有上市許可證。
+TxGNN 模型預測它可能對**低 α 脂蛋白血症 (hypoalphalipoproteinemia)** 有效（預測分數 0.9982），
+但目前**沒有任何臨床試驗或文獻**支持這個方向，僅屬模型的計算預測。
 
 ## 快速總覽
 
@@ -57,9 +57,9 @@ TxGNN 模型預測它可能對**低 α 脂蛋白血症 (hypoalphalipoproteinemia
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Prucalopride 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Prucalopride 為一種選擇性血清素第 4 型（5-HT 4 ）受體促效劑，屬胃腸道（GI）促動力藥，可刺激結腸蠕動（高振幅推進性收縮 [HAPCs]），從而增加腸道蠕動。在體外試驗中，於濃度超過 5-HT 4 受體親和力 150 倍或以上時，prucalopride 並未產生經由 5-HT 2A、5-HT 2B、5-HT 3、胃動素（motilin）或 CCK-A 受體所介導的作用。」英文原文："Prucalopride, a selective serotonin type 4 (5-HT 4 ) receptor agonist, is a gastrointestinal (GI) prokinetic agent that stimulates colonic peristalsis (high-amplitude propagating contractions [HAPCs]), which increases bowel motility. Prucalopride was devoid of effects mediated via 5-HT 2A, 5-HT 2B, 5-HT 3, motilin or CCK-A receptors in vitro at concentrations exceeding 5-HT 4 receptor affinity by 150-fold or greater."（[DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b)，版本日期 2025-07-17；查閱日期 2026-11-19）。根據已知資訊，Prucalopride 是選擇性 5-HT4 受體促效劑，作用於腸胃道促動力路徑。
+根據美國 FDA 核准的 Prucalopride 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Prucalopride 為一種選擇性血清素第 4 型（5-HT 4 ）受體促效劑，屬胃腸道（GI）促動力藥，可刺激結腸蠕動（高振幅推進性收縮 [HAPCs]），從而增加腸道蠕動。在體外試驗中，於濃度超過 5-HT 4 受體親和力 150 倍或以上時，prucalopride 並未產生經由 5-HT 2A、5-HT 2B、5-HT 3、胃動素（motilin）或 CCK-A 受體所介導的作用。」英文原文："Prucalopride, a selective serotonin type 4 (5-HT 4 ) receptor agonist, is a gastrointestinal (GI) prokinetic agent that stimulates colonic peristalsis (high-amplitude propagating contractions [HAPCs]), which increases bowel motility. Prucalopride was devoid of effects mediated via 5-HT 2A, 5-HT 2B, 5-HT 3, motilin or CCK-A receptors in vitro at concentrations exceeding 5-HT 4 receptor affinity by 150-fold or greater."（[DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b)，版本日期 2025-07-17；查閱日期 2026-11-19）。已知 Prucalopride 屬於選擇性 5-HT4 受體促效劑，主要作用是促進腸道蠕動。
 
-就現有資料評估，5-HT4 促效作用與 HDL 代謝之間**沒有已知的機轉關聯**。這個高分預測看起來是以網絡關係為基礎的推論，缺乏臨床或文獻佐證，因此不宜視為有合理依據的新適應症假說。
+從現有資料看，5-HT4 促效作用與高密度脂蛋白（HDL）代謝之間，並無已建立的機轉關聯。這個預測目前只是模型的計算結果，缺乏生物學上的支持，不應僅憑高分就推進開發。
 
 ## 臨床試驗證據
 
@@ -81,24 +81,23 @@ TxGNN 模型預測它可能對**低 α 脂蛋白血症 (hypoalphalipoproteinemia
 
 ## 安全性考量
 
-- **藥物交互作用**：已查得 98 項交互作用，以下為部分範例：
+- **藥物交互作用**：本次彙整的資料共記錄 98 項交互作用，主要例子如下：
   - 中度：Aclidinium、Levonorgestrel、Norethisterone、Hyoscyamine、Ethinylestradiol、Atropine、Benzatropine、Biperiden、Glycopyrronium、Clidinium
   - 輕度：Nifedipine、Afatinib、Alpelisib、Amiodarone、Cobicistat、Captopril、Diltiazem、Spironolactone、Carvedilol、Conivaptan
 
-其他警語與禁忌資訊請參考原廠仿單。
+其餘警語與禁忌症資料請參考原廠仿單。
 
 ## 結論與下一步
 
 **決策：Hold**
 
 **理由：**
-- 這項預測沒有任何臨床試驗或文獻支持，機轉上也找不到 5-HT4 促效與 HDL 代謝的關聯，目前僅是模型輸出。
+- 這項預測只有模型分數，沒有臨床試驗或文獻，且 5-HT4 促效作用與 HDL 代謝之間沒有已知的機轉連結，證據等級為 L5。
 
 **若要推進需要：**
-- 找到可信的機轉假說，說明 5-HT4 路徑如何影響 HDL 代謝
-- 先進行前臨床或回溯性資料分析，確認是否有任何訊號
-- 取得原廠仿單的警語與禁忌資料，完成基本安全性評估
-- 補齊作用機轉資料
+- 補充 Prucalopride 完整的作用機轉資料，釐清是否可能影響脂質代謝
+- 進行系統性文獻檢索與前臨床研究，驗證與低 α 脂蛋白血症的關聯
+- 取得香港原廠仿單的警語與禁忌症資料，供安全性評估使用
 
 <!-- review:begin log -->
 
