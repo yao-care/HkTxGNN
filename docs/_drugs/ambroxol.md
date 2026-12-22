@@ -3,6 +3,7 @@ layout: default
 title: Ambroxol
 parent: 僅模型預測 (L5)
 nav_order: 48
+drugbank_id: DB06742
 evidence_level: L5
 indication_count: 4
 last_modified_at: 2026-11-24

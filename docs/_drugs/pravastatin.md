@@ -3,6 +3,7 @@ layout: default
 title: Pravastatin
 parent: 高證據等級 (L1-L2)
 nav_order: 725
+drugbank_id: DB00175
 evidence_level: L2
 indication_count: 6
 last_modified_at: 2026-11-24

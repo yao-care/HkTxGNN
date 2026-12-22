@@ -3,6 +3,7 @@ layout: default
 title: Vernakalant
 parent: 僅模型預測 (L5)
 nav_order: 932
+drugbank_id: DB06217
 evidence_level: L5
 indication_count: 5
 last_modified_at: 2026-11-24

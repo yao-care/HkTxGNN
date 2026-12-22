@@ -3,6 +3,7 @@ layout: default
 title: Flavoxate
 parent: 僅模型預測 (L5)
 nav_order: 378
+drugbank_id: DB01148
 evidence_level: L5
 indication_count: 8
 last_modified_at: 2026-11-24

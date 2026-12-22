@@ -3,6 +3,7 @@ layout: default
 title: Arginine
 parent: 中證據等級 (L3-L4)
 nav_order: 70
+drugbank_id: DB00125
 evidence_level: L4
 indication_count: 1
 last_modified_at: 2026-12-01

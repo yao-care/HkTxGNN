@@ -8,6 +8,7 @@ monitor_inn: "NORETHISTERONE"
 description: "Norethisterone: 香港已知用途與上市狀態；目前無新的候選適應症"
 predicted_indications: []
 indication_count: 0
+drugbank_id: DB00717
 evidence_level: N/A
 ---
 

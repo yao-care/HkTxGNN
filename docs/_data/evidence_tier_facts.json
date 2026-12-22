@@ -1,15 +1,15 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 51,
+  "count": 47,
   "by_level": {
-   "L1": 10,
-   "L2": 41
+   "L1": 8,
+   "L2": 39
   },
-  "with_current": 50,
+  "with_current": 46,
   "none_current": 1,
   "without_data": 0,
-  "with_reviews": 49,
+  "with_reviews": 46,
   "rows": [
    {
     "t": "Bendamustine",
@@ -21,17 +21,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Bendamustine Hydrochloride",
-    "u": "/drugs/bendamustine-hydrochloride/",
-    "l": "L1",
-    "i": "被套細胞淋巴瘤",
-    "lt": 9,
-    "lv": 9,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Clofarabine",
@@ -54,17 +43,6 @@
     "r": 2,
     "rs": "「共 7 張有效…全數有效、無已註銷」→ 上表未列品項＋皆單一成分",
     "x": 0
-   },
-   {
-    "t": "Doxorubicin Hydrochloride",
-    "u": "/drugs/doxorubicin-hydrochloride/",
-    "l": "L1",
-    "i": "尤文氏肉瘤",
-    "lt": 7,
-    "lv": 7,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Ketorolac",
@@ -164,17 +142,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Bupropion Hydrochloride",
-    "u": "/drugs/bupropion-hydrochloride/",
-    "l": "L2",
-    "i": "注意力不足過動症",
-    "lt": 6,
-    "lv": 6,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Citalopram",
@@ -551,17 +518,6 @@
     "x": 0
    },
    {
-    "t": "Trimebutine Maleate",
-    "u": "/drugs/trimebutine-maleate/",
-    "l": "L2",
-    "i": "偏頭痛",
-    "lt": 3,
-    "lv": 3,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Ustekinumab",
     "u": "/drugs/ustekinumab/",
     "l": "L2",
@@ -589,15 +545,15 @@
   }
  },
  "medium": {
-  "count": 99,
+  "count": 91,
   "by_level": {
-   "L3": 40,
-   "L4": 59
+   "L3": 35,
+   "L4": 56
   },
-  "with_current": 99,
+  "with_current": 91,
   "none_current": 0,
   "without_data": 0,
-  "with_reviews": 93,
+  "with_reviews": 87,
   "rows": [
    {
     "t": "Abatacept",
@@ -686,17 +642,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Clomipramine Hydrochloride",
-    "u": "/drugs/clomipramine-hydrochloride/",
-    "l": "L3",
-    "i": "焦慮症",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Clonazepam",
@@ -853,17 +798,6 @@
     "x": 0
    },
    {
-    "t": "Milnacipran Hydrochloride",
-    "u": "/drugs/milnacipran-hydrochloride/",
-    "l": "L3",
-    "i": "偏頭痛",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Moclobemide",
     "u": "/drugs/moclobemide/",
     "l": "L3",
@@ -952,17 +886,6 @@
     "x": 0
    },
    {
-    "t": "Ropivacaine Hydrochloride",
-    "u": "/drugs/ropivacaine-hydrochloride/",
-    "l": "L3",
-    "i": "偏頭痛",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Sodium Tetradecyl Sulfate",
     "u": "/drugs/sodium-tetradecyl-sulfate/",
     "l": "L3",
@@ -972,17 +895,6 @@
     "r": 0,
     "rs": "",
     "x": 0
-   },
-   {
-    "t": "Trazodone Hydrochloride",
-    "u": "/drugs/trazodone-hydrochloride/",
-    "l": "L3",
-    "i": "強迫症",
-    "lt": 11,
-    "lv": 11,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Trimebutine",
@@ -1005,17 +917,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Vinblastine Sulfate",
-    "u": "/drugs/vinblastine-sulfate/",
-    "l": "L3",
-    "i": "橫紋肌肉瘤",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Vinorelbine",
@@ -1304,17 +1205,6 @@
     "x": 0
    },
    {
-    "t": "Imipramine Hydrochloride",
-    "u": "/drugs/imipramine-hydrochloride/",
-    "l": "L4",
-    "i": "注意力不足過動症",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Ketoconazole",
     "u": "/drugs/ketoconazole/",
     "l": "L4",
@@ -1368,17 +1258,6 @@
     "r": 2,
     "rs": "「目前資料顯示香港共有 20 張有效的單一成分許可證，且清單可能不完整。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」",
     "x": 0
-   },
-   {
-    "t": "Miconazole Nitrate",
-    "u": "/drugs/miconazole-nitrate/",
-    "l": "L4",
-    "i": "痤瘡",
-    "lt": 86,
-    "lv": 85,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
    },
    {
     "t": "Minoxidil",
@@ -1656,17 +1535,6 @@
     "x": 0
    },
    {
-    "t": "Xylometazoline Hydrochloride",
-    "u": "/drugs/xylometazoline-hydrochloride/",
-    "l": "L4",
-    "i": "鼻腔疾病",
-    "lt": 16,
-    "lv": 16,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Yohimbine",
     "u": "/drugs/yohimbine/",
     "l": "L4",
@@ -1700,26 +1568,15 @@
   }
  },
  "low": {
-  "count": 895,
+  "count": 748,
   "by_level": {
-   "L5": 895
+   "L5": 748
   },
-  "with_current": 891,
+  "with_current": 744,
   "none_current": 3,
   "without_data": 1,
-  "with_reviews": 828,
+  "with_reviews": 710,
   "rows": [
-   {
-    "t": "Phenylephrine Hydrochloride",
-    "u": "/drugs/phenylephrine-hydrochloride/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 561,
-    "lv": 558,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
    {
     "t": "Caffeine",
     "u": "/drugs/caffeine/",
@@ -1730,28 +1587,6 @@
     "r": 2,
     "rs": "「本地資料共列出 20 張有效許可證，此清單可能不完整，上表僅列出其中 5 張。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」",
     "x": 0
-   },
-   {
-    "t": "Caffeine Citrate",
-    "u": "/drugs/caffeine-citrate/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 417,
-    "lv": 408,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
-    "t": "Ephedrine Sulfate",
-    "u": "/drugs/ephedrine-sulfate/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 416,
-    "lv": 402,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Clotrimazole",
@@ -1776,17 +1611,6 @@
     "x": 0
    },
    {
-    "t": "Codeine Phosphate",
-    "u": "/drugs/codeine-phosphate/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 345,
-    "lv": 331,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Clobetasol Propionate",
     "u": "/drugs/clobetasol-propionate/",
     "l": "L5",
@@ -1809,28 +1633,6 @@
     "x": 0
    },
    {
-    "t": "Diphenhydramine Hydrochloride",
-    "u": "/drugs/diphenhydramine-hydrochloride/",
-    "l": "L5",
-    "i": "酒糟性結膜炎",
-    "lt": 281,
-    "lv": 277,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
-    "t": "Betamethasone Valerate",
-    "u": "/drugs/betamethasone-valerate/",
-    "l": "L5",
-    "i": "黏蛋白性禿髮",
-    "lt": 241,
-    "lv": 238,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Pentoxyverine",
     "u": "/drugs/pentoxyverine/",
     "l": "L5",
@@ -1842,17 +1644,6 @@
     "x": 0
    },
    {
-    "t": "Pentoxyverine Citrate",
-    "u": "/drugs/pentoxyverine-citrate/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 233,
-    "lv": 231,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Diclofenac",
     "u": "/drugs/diclofenac/",
     "l": "L5",
@@ -1862,17 +1653,6 @@
     "r": 2,
     "rs": "「香港共有 20 張有效許可證，皆為單一成分製劑，無已註銷者。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」",
     "x": 0
-   },
-   {
-    "t": "Diclofenac Sodium",
-    "u": "/drugs/diclofenac-sodium/",
-    "l": "L5",
-    "i": "頭皮單純性毛髮稀少症",
-    "lt": 204,
-    "lv": 190,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Ammonium Chloride",
@@ -1952,17 +1732,6 @@
     "x": 0
    },
    {
-    "t": "Dextromethorphan Hydrobromide",
-    "u": "/drugs/dextromethorphan-hydrobromide/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 129,
-    "lv": 128,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Acyclovir",
     "u": "/drugs/acyclovir/",
     "l": "L5",
@@ -2007,17 +1776,6 @@
     "x": 0
    },
    {
-    "t": "Metformin Hydrochloride",
-    "u": "/drugs/metformin-hydrochloride/",
-    "l": "L5",
-    "i": "典型僵人症候群",
-    "lt": 116,
-    "lv": 114,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Thiamine",
     "u": "/drugs/thiamine/",
     "l": "L5",
@@ -2027,17 +1785,6 @@
     "r": 1,
     "rs": "「本次資料列出 20 張單一成分許可證（至少 20 張，清單可能不完整），皆為有效」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」",
     "x": 0
-   },
-   {
-    "t": "Thiamine Nitrate",
-    "u": "/drugs/thiamine-nitrate/",
-    "l": "L5",
-    "i": "甲狀腺素受體 β 突變所致甲狀腺素抵抗",
-    "lt": 118,
-    "lv": 114,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Dexchlorpheniramine Maleate",
@@ -2073,17 +1820,6 @@
     "x": 0
    },
    {
-    "t": "Dexamethasone Phosphate",
-    "u": "/drugs/dexamethasone-phosphate/",
-    "l": "L5",
-    "i": "黏液性落髮",
-    "lt": 101,
-    "lv": 100,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Salicylic Acid",
     "u": "/drugs/salicylic-acid/",
     "l": "L5",
@@ -2117,17 +1853,6 @@
     "x": 0
    },
    {
-    "t": "Pseudoephedrine Sulfate",
-    "u": "/drugs/pseudoephedrine-sulfate/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 91,
-    "lv": 84,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Cimetidine",
     "u": "/drugs/cimetidine/",
     "l": "L5",
@@ -2148,17 +1873,6 @@
     "r": 2,
     "rs": "「本資料可能不完整（部分記錄）。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」",
     "x": 0
-   },
-   {
-    "t": "Clindamycin Phosphate",
-    "u": "/drugs/clindamycin-phosphate/",
-    "l": "L5",
-    "i": "點狀上皮角膜結膜炎",
-    "lt": 82,
-    "lv": 81,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Famotidine",
@@ -2203,17 +1917,6 @@
     "r": 2,
     "rs": "「目前香港有 Cetirizine 單方製劑登記，以下為部分許可證（資料可能不完整」→「目前香港有 Cetirizine 單方製劑登記，以下為部分許」",
     "x": 0
-   },
-   {
-    "t": "Cetirizine Hydrochloride",
-    "u": "/drugs/cetirizine-hydrochloride/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 80,
-    "lv": 77,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Cyanocobalamin",
@@ -2326,17 +2029,6 @@
     "x": 0
    },
    {
-    "t": "Loperamide Hydrochloride",
-    "u": "/drugs/loperamide-hydrochloride/",
-    "l": "L5",
-    "i": "急性傳染性結膜炎",
-    "lt": 57,
-    "lv": 57,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Pregabalin",
     "u": "/drugs/pregabalin/",
     "l": "L5",
@@ -2401,17 +2093,6 @@
     "r": 2,
     "rs": "「以下為已列出的主要許可證（總數至少 20 張，清單可能不完整；資料中未提供核准適」→「以下為已列出的主要許可證（含本藥成分的許可證包括單一成分與複」",
     "x": 0
-   },
-   {
-    "t": "Losartan Potassium",
-    "u": "/drugs/losartan-potassium/",
-    "l": "L5",
-    "i": "惡性高血壓腎病變",
-    "lt": 53,
-    "lv": 52,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Piroxicam",
@@ -2491,17 +2172,6 @@
     "x": 0
    },
    {
-    "t": "Ambroxol Hydrochloride",
-    "u": "/drugs/ambroxol-hydrochloride/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 45,
-    "lv": 45,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Magnesium Trisilicate",
     "u": "/drugs/magnesium-trisilicate/",
     "l": "L5",
@@ -2533,17 +2203,6 @@
     "r": 2,
     "rs": "「香港共有 20 張有效的單一成分許可證，皆為已上市狀態。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」",
     "x": 0
-   },
-   {
-    "t": "Tramadol Hydrochloride",
-    "u": "/drugs/tramadol-hydrochloride/",
-    "l": "L5",
-    "i": "肢端肢中發育不良 Hunter-Thompson 型",
-    "lt": 45,
-    "lv": 44,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Azithromycin",
@@ -2634,17 +2293,6 @@
     "x": 0
    },
    {
-    "t": "Fexofenadine Hydrochloride",
-    "u": "/drugs/fexofenadine-hydrochloride/",
-    "l": "L5",
-    "i": "酒糟性結膜炎",
-    "lt": 39,
-    "lv": 39,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Isoleucine",
     "u": "/drugs/isoleucine/",
     "l": "L5",
@@ -2722,17 +2370,6 @@
     "x": 0
    },
    {
-    "t": "Triprolidine Hydrochloride",
-    "u": "/drugs/triprolidine-hydrochloride/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 39,
-    "lv": 37,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Tryptophan",
     "u": "/drugs/tryptophan/",
     "l": "L5",
@@ -2742,17 +2379,6 @@
     "r": 1,
     "rs": "「以下為目前列出的部分許可證（總數至少 20 張，清單可能不完整）。」→「以下為目前列出的部分許可證（含本藥成分的許可證皆為複方；張數」",
     "x": 0
-   },
-   {
-    "t": "Arginine Hydrochloride",
-    "u": "/drugs/arginine-hydrochloride/",
-    "l": "L5",
-    "i": "胃輕癱",
-    "lt": 36,
-    "lv": 36,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Dimenhydrinate",
@@ -2799,17 +2425,6 @@
     "x": 0
    },
    {
-    "t": "Naphazoline Hydrochloride",
-    "u": "/drugs/naphazoline-hydrochloride/",
-    "l": "L5",
-    "i": "頭皮單純性毛髮稀少症",
-    "lt": 37,
-    "lv": 36,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Benzoic Acid",
     "u": "/drugs/benzoic-acid/",
     "l": "L5",
@@ -2832,17 +2447,6 @@
     "x": 0
    },
    {
-    "t": "Phenylpropanolamine Hydrochloride",
-    "u": "/drugs/phenylpropanolamine-hydrochloride/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 34,
-    "lv": 34,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Sodium Citrate",
     "u": "/drugs/sodium-citrate/",
     "l": "L5",
@@ -2854,17 +2458,6 @@
     "x": 0
    },
    {
-    "t": "Sodium Citrate Dihydrate",
-    "u": "/drugs/sodium-citrate-dihydrate/",
-    "l": "L5",
-    "i": "乳突狀結膜炎",
-    "lt": 35,
-    "lv": 34,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Histidine",
     "u": "/drugs/histidine/",
     "l": "L5",
@@ -2874,17 +2467,6 @@
     "r": 1,
     "rs": "「共 20 張有效單一成分許可證，此處僅列出前 5 張。」→「香港含本藥成分的許可證皆為複方，張數與有效張數見」",
     "x": 0
-   },
-   {
-    "t": "Histidine Hydrochloride",
-    "u": "/drugs/histidine-hydrochloride/",
-    "l": "L5",
-    "i": "胃輕癱",
-    "lt": 33,
-    "lv": 33,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ketoprofen",
@@ -2920,28 +2502,6 @@
     "x": 0
    },
    {
-    "t": "Metoprolol Tartrate",
-    "u": "/drugs/metoprolol-tartrate/",
-    "l": "L5",
-    "i": "惡性高血壓腎病",
-    "lt": 35,
-    "lv": 33,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
-    "t": "Papaverine Hydrochloride",
-    "u": "/drugs/papaverine-hydrochloride/",
-    "l": "L5",
-    "i": "缺血性疾病",
-    "lt": 37,
-    "lv": 33,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Rivaroxaban",
     "u": "/drugs/rivaroxaban/",
     "l": "L5",
@@ -2975,17 +2535,6 @@
     "x": 0
    },
    {
-    "t": "Ampicillin Trihydrate",
-    "u": "/drugs/ampicillin-trihydrate/",
-    "l": "L5",
-    "i": "喉炎",
-    "lt": 32,
-    "lv": 31,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Chloramphenicol",
     "u": "/drugs/chloramphenicol/",
     "l": "L5",
@@ -3006,17 +2555,6 @@
     "r": 2,
     "rs": "「香港共有 20 張有效單一成分許可證，無已註銷者。」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」",
     "x": 0
-   },
-   {
-    "t": "Donepezil Hydrochloride",
-    "u": "/drugs/donepezil-hydrochloride/",
-    "l": "L5",
-    "i": "心因性動作障礙",
-    "lt": 31,
-    "lv": 31,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Telmisartan",
@@ -3063,17 +2601,6 @@
     "x": 0
    },
    {
-    "t": "Levocetirizine Hydrochloride",
-    "u": "/drugs/levocetirizine-hydrochloride/",
-    "l": "L5",
-    "i": "類風濕性關節炎",
-    "lt": 29,
-    "lv": 29,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Methylphenidate",
     "u": "/drugs/methylphenidate/",
     "l": "L5",
@@ -3083,17 +2610,6 @@
     "r": 2,
     "rs": "「共 20 張有效許可證（皆為單方，無已註銷）。」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」",
     "x": 0
-   },
-   {
-    "t": "Methylphenidate Hydrochloride",
-    "u": "/drugs/methylphenidate-hydrochloride/",
-    "l": "L5",
-    "i": "顏指趾生殖器症候群",
-    "lt": 29,
-    "lv": 29,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Paliperidone",
@@ -3162,17 +2678,6 @@
     "x": 0
    },
    {
-    "t": "Polymyxin B Sulfate",
-    "u": "/drugs/polymyxin-b-sulfate/",
-    "l": "L5",
-    "i": "支氣管炎",
-    "lt": 28,
-    "lv": 28,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Heparin",
     "u": "/drugs/heparin/",
     "l": "L5",
@@ -3182,17 +2687,6 @@
     "r": 2,
     "rs": "「香港共有 20 張有效的單一成分許可證，」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」",
     "x": 0
-   },
-   {
-    "t": "Heparin Sodium",
-    "u": "/drugs/heparin-sodium/",
-    "l": "L5",
-    "i": "體染色體隱性",
-    "lt": 28,
-    "lv": 27,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Meloxicam",
@@ -3261,17 +2755,6 @@
     "x": 0
    },
    {
-    "t": "Tenofovir Disoproxil Fumarate",
-    "u": "/drugs/tenofovir-disoproxil-fumarate/",
-    "l": "L5",
-    "i": "貓後天免疫缺乏症候群",
-    "lt": 26,
-    "lv": 26,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Capecitabine",
     "u": "/drugs/capecitabine/",
     "l": "L5",
@@ -3314,17 +2797,6 @@
     "r": 1,
     "rs": "「香港共有 20 張有效許可證，均為單一成分，皆為乳膏（Cream）製劑。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」",
     "x": 0
-   },
-   {
-    "t": "Mepyramine Maleate",
-    "u": "/drugs/mepyramine-maleate/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 25,
-    "lv": 25,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ofloxacin",
@@ -3437,17 +2909,6 @@
     "x": 0
    },
    {
-    "t": "Benzydamine Hydrochloride",
-    "u": "/drugs/benzydamine-hydrochloride/",
-    "l": "L5",
-    "i": "benign prostatic hyperplasia (disease)",
-    "lt": 22,
-    "lv": 22,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Carvedilol",
     "u": "/drugs/carvedilol/",
     "l": "L5",
@@ -3490,17 +2951,6 @@
     "r": 2,
     "rs": "「香港共有 20 張有效許可證（皆為單方），以下列出 5 張。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」",
     "x": 0
-   },
-   {
-    "t": "Orphenadrine Citrate",
-    "u": "/drugs/orphenadrine-citrate/",
-    "l": "L5",
-    "i": "伴或不伴眼外異常",
-    "lt": 22,
-    "lv": 22,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Vildagliptin",
@@ -3602,17 +3052,6 @@
     "x": 0
    },
    {
-    "t": "Naproxen Sodium",
-    "u": "/drugs/naproxen-sodium/",
-    "l": "L5",
-    "i": "短指併指症候群",
-    "lt": 21,
-    "lv": 20,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Terazosin",
     "u": "/drugs/terazosin/",
     "l": "L5",
@@ -3644,17 +3083,6 @@
     "r": 1,
     "rs": "「香港共有 19 張有效單方製劑許可證（無已註銷者），以下列出 5 張主要許可證。」→「香港含本藥成分的許可證皆為複方（張數與有效張數見」",
     "x": 0
-   },
-   {
-    "t": "Cinchocaine Hydrochloride",
-    "u": "/drugs/cinchocaine-hydrochloride/",
-    "l": "L5",
-    "i": "支氣管炎",
-    "lt": 19,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Erythromycin",
@@ -3734,17 +3162,6 @@
     "x": 0
    },
    {
-    "t": "Terbutaline Sulfate",
-    "u": "/drugs/terbutaline-sulfate/",
-    "l": "L5",
-    "i": "呼吸道畸形",
-    "lt": 19,
-    "lv": 19,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Zolpidem",
     "u": "/drugs/zolpidem/",
     "l": "L5",
@@ -3765,17 +3182,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Bisoprolol Fumarate",
-    "u": "/drugs/bisoprolol-fumarate/",
-    "l": "L5",
-    "i": "惡性高血壓性腎病",
-    "lt": 18,
-    "lv": 18,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Diosmin",
@@ -3910,17 +3316,6 @@
     "x": 0
    },
    {
-    "t": "Cyproheptadine Hydrochloride",
-    "u": "/drugs/cyproheptadine-hydrochloride/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 17,
-    "lv": 17,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Darunavir",
     "u": "/drugs/darunavir/",
     "l": "L5",
@@ -3965,17 +3360,6 @@
     "x": 0
    },
    {
-    "t": "Metoclopramide Hydrochloride",
-    "u": "/drugs/metoclopramide-hydrochloride/",
-    "l": "L5",
-    "i": "胃十二指腸炎",
-    "lt": 19,
-    "lv": 17,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Pemetrexed",
     "u": "/drugs/pemetrexed/",
     "l": "L5",
@@ -3996,17 +3380,6 @@
     "r": 2,
     "rs": "「（共 17 張有效…列 5 張）」→ 刪除",
     "x": 0
-   },
-   {
-    "t": "Propranolol Hydrochloride",
-    "u": "/drugs/propranolol-hydrochloride/",
-    "l": "L5",
-    "i": "舘山型遠端肌病變",
-    "lt": 17,
-    "lv": 17,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Temozolomide",
@@ -4051,17 +3424,6 @@
     "r": 3,
     "rs": "「（部分品名顯示為含其他成分的組合名稱，但」→「（部分為含其他成分的複方）」",
     "x": 0
-   },
-   {
-    "t": "Econazole Nitrate",
-    "u": "/drugs/econazole-nitrate/",
-    "l": "L5",
-    "i": "毛髮外生型感染",
-    "lt": 16,
-    "lv": 16,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Empagliflozin",
@@ -4119,17 +3481,6 @@
     "x": 0
    },
    {
-    "t": "Formoterol Fumarate",
-    "u": "/drugs/formoterol-fumarate/",
-    "l": "L5",
-    "i": "呼吸道畸形",
-    "lt": 16,
-    "lv": 16,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Irinotecan",
     "u": "/drugs/irinotecan/",
     "l": "L5",
@@ -4139,17 +3490,6 @@
     "r": 2,
     "rs": "「16 張有效，皆單方注射濃縮液」→「皆為單方注射濃縮液」＋指向表",
     "x": 0
-   },
-   {
-    "t": "Irinotecan Hydrochloride",
-    "u": "/drugs/irinotecan-hydrochloride/",
-    "l": "L5",
-    "i": "女性乳癌",
-    "lt": 16,
-    "lv": 16,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Perindopril",
@@ -4207,17 +3547,6 @@
     "x": 0
    },
    {
-    "t": "Levothyroxine Sodium",
-    "u": "/drugs/levothyroxine-sodium/",
-    "l": "L5",
-    "i": "腎發育不全／無發育",
-    "lt": 15,
-    "lv": 15,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Morphine",
     "u": "/drugs/morphine/",
     "l": "L5",
@@ -4227,17 +3556,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Morphine Sulfate",
-    "u": "/drugs/morphine-sulfate/",
-    "l": "L5",
-    "i": "肌筋膜疼痛症候群",
-    "lt": 15,
-    "lv": 15,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Salmeterol",
@@ -4306,17 +3624,6 @@
     "x": 0
    },
    {
-    "t": "Desmopressin Acetate",
-    "u": "/drugs/desmopressin-acetate/",
-    "l": "L5",
-    "i": "先天性凝血酶原缺乏症",
-    "lt": 14,
-    "lv": 14,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Insulin Aspart",
     "u": "/drugs/insulin-aspart/",
     "l": "L5",
@@ -4372,17 +3679,6 @@
     "x": 0
    },
    {
-    "t": "Pramipexole Hydrochloride",
-    "u": "/drugs/pramipexole-hydrochloride/",
-    "l": "L5",
-    "i": "注意力不足過動症",
-    "lt": 14,
-    "lv": 14,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Tamoxifen",
     "u": "/drugs/tamoxifen/",
     "l": "L5",
@@ -4403,17 +3699,6 @@
     "r": 2,
     "rs": "「14 張有效…均有效、無註銷」→ 複方說明保留＋指向表",
     "x": 0
-   },
-   {
-    "t": "Tamsulosin Hydrochloride",
-    "u": "/drugs/tamsulosin-hydrochloride/",
-    "l": "L5",
-    "i": "Ambras 型全身性先天性多毛症",
-    "lt": 14,
-    "lv": 14,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Cholecalciferol",
@@ -4482,17 +3767,6 @@
     "x": 0
    },
    {
-    "t": "Oxymetazoline Hydrochloride",
-    "u": "/drugs/oxymetazoline-hydrochloride/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 13,
-    "lv": 13,
-    "r": 4,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Prilocaine",
     "u": "/drugs/prilocaine/",
     "l": "L5",
@@ -4513,17 +3787,6 @@
     "r": 2,
     "rs": "「本品共有 12 張有效單方許可證，上表僅列出其中 5 張。」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」",
     "x": 0
-   },
-   {
-    "t": "Prochlorperazine Maleate",
-    "u": "/drugs/prochlorperazine-maleate/",
-    "l": "L5",
-    "i": "遺傳性視網膜失養症",
-    "lt": 13,
-    "lv": 13,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
    },
    {
     "t": "Trastuzumab",
@@ -4579,17 +3842,6 @@
     "r": 2,
     "rs": "「本藥在香港共有 10 張有效許可證」→「本藥在香港有含本藥成分的有效許可證（張數見本頁快速總覽與「香」",
     "x": 0
-   },
-   {
-    "t": "Atropine Sulfate",
-    "u": "/drugs/atropine-sulfate/",
-    "l": "L5",
-    "i": "偏頭痛",
-    "lt": 12,
-    "lv": 12,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Baclofen",
@@ -4658,17 +3910,6 @@
     "x": 0
    },
    {
-    "t": "Phenazopyridine Hydrochloride",
-    "u": "/drugs/phenazopyridine-hydrochloride/",
-    "l": "L5",
-    "i": "支氣管炎",
-    "lt": 12,
-    "lv": 12,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Tretinoin",
     "u": "/drugs/tretinoin/",
     "l": "L5",
@@ -4702,17 +3943,6 @@
     "x": 0
    },
    {
-    "t": "Carbinoxamine Maleate",
-    "u": "/drugs/carbinoxamine-maleate/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 12,
-    "lv": 11,
-    "r": 4,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Cisatracurium",
     "u": "/drugs/cisatracurium/",
     "l": "L5",
@@ -4733,17 +3963,6 @@
     "r": 2,
     "rs": "「共 11 張有效單方許可證（上表僅列 5 張），無已註銷者。」→「香港含本藥成分的許可證包括單一成分與複方製劑，上表僅列部分；」",
     "x": 0
-   },
-   {
-    "t": "Dihydrocodeine Tartrate",
-    "u": "/drugs/dihydrocodeine-tartrate/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 11,
-    "lv": 11,
-    "r": 4,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
    },
    {
     "t": "Dutasteride",
@@ -4801,17 +4020,6 @@
     "x": 0
    },
    {
-    "t": "Hydroxyzine Hydrochloride",
-    "u": "/drugs/hydroxyzine-hydrochloride/",
-    "l": "L5",
-    "i": "酒糟性結膜炎",
-    "lt": 11,
-    "lv": 11,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Phentermine",
     "u": "/drugs/phentermine/",
     "l": "L5",
@@ -4821,17 +4029,6 @@
     "r": 2,
     "rs": "「11 張有效單一成分（無已註銷）」→「皆為單一成分」＋指向表",
     "x": 0
-   },
-   {
-    "t": "Phentermine Hydrochloride",
-    "u": "/drugs/phentermine-hydrochloride/",
-    "l": "L5",
-    "i": "高維生素症",
-    "lt": 11,
-    "lv": 11,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Sennosides",
@@ -4966,17 +4163,6 @@
     "x": 0
    },
    {
-    "t": "Docusate Sodium",
-    "u": "/drugs/docusate-sodium/",
-    "l": "L5",
-    "i": "普卜二氏症候群",
-    "lt": 10,
-    "lv": 10,
-    "r": 4,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Dorzolamide",
     "u": "/drugs/dorzolamide/",
     "l": "L5",
@@ -5008,17 +4194,6 @@
     "r": 2,
     "rs": "「10 張皆有效、已上市」→ 指向快速總覽與表",
     "x": 0
-   },
-   {
-    "t": "Epirubicin Hydrochloride",
-    "u": "/drugs/epirubicin-hydrochloride/",
-    "l": "L5",
-    "i": "原發性肺淋巴瘤",
-    "lt": 10,
-    "lv": 10,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Etanercept",
@@ -5065,17 +4240,6 @@
     "x": 0
    },
    {
-    "t": "Naftifine Hydrochloride",
-    "u": "/drugs/naftifine-hydrochloride/",
-    "l": "L5",
-    "i": "外毛癬菌型感染症",
-    "lt": 10,
-    "lv": 10,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Potassium Acetate",
     "u": "/drugs/potassium-acetate/",
     "l": "L5",
@@ -5118,17 +4282,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Bupivacaine Hydrochloride",
-    "u": "/drugs/bupivacaine-hydrochloride/",
-    "l": "L5",
-    "i": "慢性萎縮性肢端皮膚炎",
-    "lt": 9,
-    "lv": 9,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Esculin",
@@ -5428,17 +4581,6 @@
     "x": 0
    },
    {
-    "t": "Memantine Hydrochloride",
-    "u": "/drugs/memantine-hydrochloride/",
-    "l": "L5",
-    "i": "肺動脈高壓",
-    "lt": 8,
-    "lv": 8,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Methylprednisolone",
     "u": "/drugs/methylprednisolone/",
     "l": "L5",
@@ -5448,17 +4590,6 @@
     "r": 2,
     "rs": "「本藥在香港共有 8 張有效的單方許可證，此處僅列出 5 張。」→「本藥在香港的許可證包括單一成分與複方製劑（張數與有效張數見本」",
     "x": 0
-   },
-   {
-    "t": "Methylprednisolone Acetate",
-    "u": "/drugs/methylprednisolone-acetate/",
-    "l": "L5",
-    "i": "黏蛋白性禿髮",
-    "lt": 8,
-    "lv": 8,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Noradrenaline",
@@ -5527,17 +4658,6 @@
     "x": 0
    },
    {
-    "t": "Tetracycline Hydrochloride",
-    "u": "/drugs/tetracycline-hydrochloride/",
-    "l": "L5",
-    "i": "點狀上皮角膜結膜炎",
-    "lt": 9,
-    "lv": 8,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Theophylline",
     "u": "/drugs/theophylline/",
     "l": "L5",
@@ -5582,17 +4702,6 @@
     "x": 0
    },
    {
-    "t": "Alfuzosin Hydrochloride",
-    "u": "/drugs/alfuzosin-hydrochloride/",
-    "l": "L5",
-    "i": "安布拉斯型全身性多毛症",
-    "lt": 7,
-    "lv": 7,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Amikacin",
     "u": "/drugs/amikacin/",
     "l": "L5",
@@ -5613,17 +4722,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Amiodarone Hydrochloride",
-    "u": "/drugs/amiodarone-hydrochloride/",
-    "l": "L5",
-    "i": "兒茶酚胺敏感性多形性心室頻脈",
-    "lt": 7,
-    "lv": 7,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Aprepitant",
@@ -5681,17 +4779,6 @@
     "x": 0
    },
    {
-    "t": "Ipratropium Bromide",
-    "u": "/drugs/ipratropium-bromide/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 7,
-    "lv": 7,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Labetalol",
     "u": "/drugs/labetalol/",
     "l": "L5",
@@ -5701,17 +4788,6 @@
     "r": 2,
     "rs": "「7 張有效、均單一成分」→「均為單一成分」；表外品項保留",
     "x": 0
-   },
-   {
-    "t": "Labetalol Hydrochloride",
-    "u": "/drugs/labetalol-hydrochloride/",
-    "l": "L5",
-    "i": "惡性高血壓腎病變",
-    "lt": 7,
-    "lv": 7,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Lactic Acid",
@@ -5780,17 +4856,6 @@
     "x": 0
    },
    {
-    "t": "Verapamil Hydrochloride",
-    "u": "/drugs/verapamil-hydrochloride/",
-    "l": "L5",
-    "i": "束支阻滯",
-    "lt": 8,
-    "lv": 7,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Zinc Sulfate",
     "u": "/drugs/zinc-sulfate/",
     "l": "L5",
@@ -5844,17 +4909,6 @@
     "r": 2,
     "rs": "「另有 HK-35034，共 6 張有效單方」→「上表未列的另有 HK-35034，同為單方」",
     "x": 0
-   },
-   {
-    "t": "Clomifene Citrate",
-    "u": "/drugs/clomifene-citrate/",
-    "l": "L5",
-    "i": "46,XY disorder of sex development due to testicular steroidogenesis defect",
-    "lt": 6,
-    "lv": 6,
-    "r": 4,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Conjugated Estrogens",
@@ -5921,17 +4975,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Flecainide Acetate",
-    "u": "/drugs/flecainide-acetate/",
-    "l": "L5",
-    "i": "中風",
-    "lt": 6,
-    "lv": 6,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Fluticasone Furoate",
@@ -6033,28 +5076,6 @@
     "x": 0
    },
    {
-    "t": "Oxybutynin Hydrochloride",
-    "u": "/drugs/oxybutynin-hydrochloride/",
-    "l": "L5",
-    "i": "不寧腿症候群",
-    "lt": 6,
-    "lv": 6,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
-    "t": "Pravastatin Sodium",
-    "u": "/drugs/pravastatin-sodium/",
-    "l": "L5",
-    "i": "愛滋病毒感染",
-    "lt": 8,
-    "lv": 6,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Pyridostigmine",
     "u": "/drugs/pyridostigmine/",
     "l": "L5",
@@ -6064,17 +5085,6 @@
     "r": 2,
     "rs": "「另有 HK-58081，共 6 張有效單方」→「上表未列的另有 HK-58081」",
     "x": 0
-   },
-   {
-    "t": "Pyridostigmine Bromide",
-    "u": "/drugs/pyridostigmine-bromide/",
-    "l": "L5",
-    "i": "週邊神經系統自體免疫疾病",
-    "lt": 6,
-    "lv": 6,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Ramipril",
@@ -6099,17 +5109,6 @@
     "x": 0
    },
    {
-    "t": "Rocuronium Bromide",
-    "u": "/drugs/rocuronium-bromide/",
-    "l": "L5",
-    "i": "偏頭痛",
-    "lt": 6,
-    "lv": 6,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Sulpiride",
     "u": "/drugs/sulpiride/",
     "l": "L5",
@@ -6132,17 +5131,6 @@
     "x": 0
    },
    {
-    "t": "Terlipressin Acetate",
-    "u": "/drugs/terlipressin-acetate/",
-    "l": "L5",
-    "i": "開角型青光眼",
-    "lt": 6,
-    "lv": 6,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Tetryzoline",
     "u": "/drugs/tetryzoline/",
     "l": "L5",
@@ -6152,17 +5140,6 @@
     "r": 1,
     "rs": "「香港共有 6 張有效的單方許可證，上表列出其中 5 張。」→「香港含本藥成分的許可證包括單一成分與複方製劑，上表列出其中部」",
     "x": 0
-   },
-   {
-    "t": "Tetryzoline Hydrochloride",
-    "u": "/drugs/tetryzoline-hydrochloride/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 6,
-    "lv": 6,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Vancomycin",
@@ -6187,17 +5164,6 @@
     "x": 0
    },
    {
-    "t": "Alverine Citrate",
-    "u": "/drugs/alverine-citrate/",
-    "l": "L5",
-    "i": "輕度慢性憂鬱症",
-    "lt": 5,
-    "lv": 5,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Amantadine",
     "u": "/drugs/amantadine/",
     "l": "L5",
@@ -6207,17 +5173,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Amantadine Sulfate",
-    "u": "/drugs/amantadine-sulfate/",
-    "l": "L5",
-    "i": "Rasmussen 亞急性腦炎",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Amiloride",
@@ -6231,17 +5186,6 @@
     "x": 0
    },
    {
-    "t": "Amiloride Hydrochloride",
-    "u": "/drugs/amiloride-hydrochloride/",
-    "l": "L5",
-    "i": "惡性高血壓性腎病",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Articaine",
     "u": "/drugs/articaine/",
     "l": "L5",
@@ -6251,17 +5195,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
     "x": 0
-   },
-   {
-    "t": "Articaine Hydrochloride",
-    "u": "/drugs/articaine-hydrochloride/",
-    "l": "L5",
-    "i": "痛風",
-    "lt": 5,
-    "lv": 5,
-    "r": 4,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
    },
    {
     "t": "Benzocaine",
@@ -6374,17 +5307,6 @@
     "x": 0
    },
    {
-    "t": "Fluorometholone Acetate",
-    "u": "/drugs/fluorometholone-acetate/",
-    "l": "L5",
-    "i": "感染後血管炎",
-    "lt": 6,
-    "lv": 5,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Guselkumab",
     "u": "/drugs/guselkumab/",
     "l": "L5",
@@ -6451,17 +5373,6 @@
     "x": 0
    },
    {
-    "t": "Lactose Monohydrate",
-    "u": "/drugs/lactose-monohydrate/",
-    "l": "L5",
-    "i": "食道靜脈曲張出血",
-    "lt": 5,
-    "lv": 5,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Lopinavir",
     "u": "/drugs/lopinavir/",
     "l": "L5",
@@ -6517,17 +5428,6 @@
     "x": 0
    },
    {
-    "t": "Pheniramine Maleate",
-    "u": "/drugs/pheniramine-maleate/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 5,
-    "lv": 5,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Phenytoin",
     "u": "/drugs/phenytoin/",
     "l": "L5",
@@ -6537,17 +5437,6 @@
     "r": 2,
     "rs": "「5 張均單一成分、有效」→「上表所列均為單一成分」",
     "x": 0
-   },
-   {
-    "t": "Phenytoin Sodium",
-    "u": "/drugs/phenytoin-sodium/",
-    "l": "L5",
-    "i": "三叉神經腫瘤",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Povidone",
@@ -6570,17 +5459,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Propafenone Hydrochloride",
-    "u": "/drugs/propafenone-hydrochloride/",
-    "l": "L5",
-    "i": "躁型雙相情感疾患",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Roxithromycin",
@@ -6614,17 +5492,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Sodium Sulfate Anhydrous",
-    "u": "/drugs/sodium-sulfate-anhydrous/",
-    "l": "L5",
-    "i": "消化不良",
-    "lt": 5,
-    "lv": 5,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Sulfasalazine",
@@ -6768,17 +5635,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Chlordiazepoxide Hydrochloride",
-    "u": "/drugs/chlordiazepoxide-hydrochloride/",
-    "l": "L5",
-    "i": "失眠",
-    "lt": 4,
-    "lv": 4,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Chlorthalidone",
@@ -6935,17 +5791,6 @@
     "x": 0
    },
    {
-    "t": "Ethambutol Hydrochloride",
-    "u": "/drugs/ethambutol-hydrochloride/",
-    "l": "L5",
-    "i": "會厭炎",
-    "lt": 4,
-    "lv": 4,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Etoposide",
     "u": "/drugs/etoposide/",
     "l": "L5",
@@ -6966,17 +5811,6 @@
     "r": 2,
     "rs": "「4 張皆有效、均單一成分」→「上表所列均為單一成分」",
     "x": 0
-   },
-   {
-    "t": "Fluvoxamine Maleate",
-    "u": "/drugs/fluvoxamine-maleate/",
-    "l": "L5",
-    "i": "戲劇型人格障礙",
-    "lt": 4,
-    "lv": 4,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Gimeracil",
@@ -7089,17 +5923,6 @@
     "x": 0
    },
    {
-    "t": "Mianserin Hydrochloride",
-    "u": "/drugs/mianserin-hydrochloride/",
-    "l": "L5",
-    "i": "嬰兒良性陣發性斜頸",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Mitomycin",
     "u": "/drugs/mitomycin/",
     "l": "L5",
@@ -7155,17 +5978,6 @@
     "x": 0
    },
    {
-    "t": "Oteracil Potassium",
-    "u": "/drugs/oteracil-potassium/",
-    "l": "L5",
-    "i": "盲腸絨毛狀腺瘤",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Pegfilgrastim",
     "u": "/drugs/pegfilgrastim/",
     "l": "L5",
@@ -7186,17 +5998,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Phenobarbital Sodium",
-    "u": "/drugs/phenobarbital-sodium/",
-    "l": "L5",
-    "i": "三叉神經腫瘤",
-    "lt": 4,
-    "lv": 4,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Posaconazole",
@@ -7309,17 +6110,6 @@
     "x": 0
    },
    {
-    "t": "Warfarin Sodium",
-    "u": "/drugs/warfarin-sodium/",
-    "l": "L5",
-    "i": "肝素輔因子 II 缺乏症",
-    "lt": 4,
-    "lv": 4,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Zinc Acetate",
     "u": "/drugs/zinc-acetate/",
     "l": "L5",
@@ -7329,17 +6119,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Zinc Acetate Dihydrate",
-    "u": "/drugs/zinc-acetate-dihydrate/",
-    "l": "L5",
-    "i": "嚴重非增殖性糖尿病視網膜病變",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Acetazolamide",
@@ -7408,17 +6187,6 @@
     "x": 0
    },
    {
-    "t": "Apomorphine Hydrochloride",
-    "u": "/drugs/apomorphine-hydrochloride/",
-    "l": "L5",
-    "i": "伴小腦發育不全及關節攣縮的周邊外側裂多小腦回畸形",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Belimumab",
     "u": "/drugs/belimumab/",
     "l": "L5",
@@ -7439,17 +6207,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Benazepril Hydrochloride",
-    "u": "/drugs/benazepril-hydrochloride/",
-    "l": "L5",
-    "i": "惡性高血壓腎病",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Benzatropine",
@@ -7483,17 +6240,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Benzylpenicillin Sodium",
-    "u": "/drugs/benzylpenicillin-sodium/",
-    "l": "L5",
-    "i": "牙冠周炎",
-    "lt": 3,
-    "lv": 3,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Brigatinib",
@@ -7560,17 +6306,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Chlorpromazine Hydrochloride",
-    "u": "/drugs/chlorpromazine-hydrochloride/",
-    "l": "L5",
-    "i": "伴或不伴眼外異常",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Ciclesonide",
@@ -7683,17 +6418,6 @@
     "x": 0
    },
    {
-    "t": "Fludarabine Phosphate",
-    "u": "/drugs/fludarabine-phosphate/",
-    "l": "L5",
-    "i": "漿細胞骨髓瘤",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Flunitrazepam",
     "u": "/drugs/flunitrazepam/",
     "l": "L5",
@@ -7714,17 +6438,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Fluorescein Sodium",
-    "u": "/drugs/fluorescein-sodium/",
-    "l": "L5",
-    "i": "變異型心絞痛",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Fluorouracil",
@@ -7859,17 +6572,6 @@
     "x": 0
    },
    {
-    "t": "Lurasidone Hydrochloride",
-    "u": "/drugs/lurasidone-hydrochloride/",
-    "l": "L5",
-    "i": "含或不含眼外異常",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Mannitol",
     "u": "/drugs/mannitol/",
     "l": "L5",
@@ -7890,17 +6592,6 @@
     "r": 2,
     "rs": "「三張皆單方、有效」→「上表所列皆為單方」",
     "x": 0
-   },
-   {
-    "t": "Midodrine Hydrochloride",
-    "u": "/drugs/midodrine-hydrochloride/",
-    "l": "L5",
-    "i": "變異性蛋白酶敏感型普里昂病",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Milrinone",
@@ -7980,17 +6671,6 @@
     "x": 0
    },
    {
-    "t": "Oxytetracycline Hydrochloride",
-    "u": "/drugs/oxytetracycline-hydrochloride/",
-    "l": "L5",
-    "i": "慢性鼻竇炎",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Palbociclib",
     "u": "/drugs/palbociclib/",
     "l": "L5",
@@ -8068,17 +6748,6 @@
     "x": 0
    },
    {
-    "t": "Raloxifene Hydrochloride",
-    "u": "/drugs/raloxifene-hydrochloride/",
-    "l": "L5",
-    "i": "duodenal ulcer (disease)",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Ranibizumab",
     "u": "/drugs/ranibizumab/",
     "l": "L5",
@@ -8132,17 +6801,6 @@
     "r": 2,
     "rs": "「三張均單方，狀態皆有效」→「上表所列均為單方」",
     "x": 0
-   },
-   {
-    "t": "Selegiline Hydrochloride",
-    "u": "/drugs/selegiline-hydrochloride/",
-    "l": "L5",
-    "i": "腦室周圍多小腦回伴小腦發育不全及關節攣縮",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Sirolimus",
@@ -8244,17 +6902,6 @@
     "x": 0
    },
    {
-    "t": "Vincristine Sulfate",
-    "u": "/drugs/vincristine-sulfate/",
-    "l": "L5",
-    "i": "脊椎異常合併多變性內分泌及 T 細胞功能障礙",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Vortioxetine",
     "u": "/drugs/vortioxetine/",
     "l": "L5",
@@ -8319,17 +6966,6 @@
     "r": 2,
     "rs": "「兩張許可證目前皆為有效狀態，均為單一成分製劑。」→「上表許可證皆為複方製劑（antazoline 與 tetry」",
     "x": 0
-   },
-   {
-    "t": "Antazoline Phosphate",
-    "u": "/drugs/antazoline-phosphate/",
-    "l": "L5",
-    "i": "頑固性異位性皮膚炎",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
    },
    {
     "t": "Atazanavir",
@@ -8418,17 +7054,6 @@
     "r": 1,
     "rs": "「Berberine（小檗鹼，黃連素）在香港已有 3 張單方許可證，但本次整理的資」→「Berberine（小檗鹼，黃連素）在香港已有含本藥成分的許」",
     "x": 0
-   },
-   {
-    "t": "Berberine Chloride",
-    "u": "/drugs/berberine-chloride/",
-    "l": "L5",
-    "i": "重度子癇前症",
-    "lt": 3,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Brolucizumab",
@@ -8563,17 +7188,6 @@
     "x": 0
    },
    {
-    "t": "Colistin Sulfate",
-    "u": "/drugs/colistin-sulfate/",
-    "l": "L5",
-    "i": "創傷後血管炎",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Corifollitropin Alfa",
     "u": "/drugs/corifollitropin-alfa/",
     "l": "L5",
@@ -8605,17 +7219,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Cyclopentolate Hydrochloride",
-    "u": "/drugs/cyclopentolate-hydrochloride/",
-    "l": "L5",
-    "i": "馬尾症候群",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Danazol",
@@ -8684,17 +7287,6 @@
     "x": 0
    },
    {
-    "t": "Doxylamine Succinate",
-    "u": "/drugs/doxylamine-succinate/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Durvalumab",
     "u": "/drugs/durvalumab/",
     "l": "L5",
@@ -8726,17 +7318,6 @@
     "r": 2,
     "rs": "「兩張許可證皆由 Sanofi Hong Kong Lim…」→「上表所列許可證皆由 Sanofi Hong Kong L…」",
     "x": 0
-   },
-   {
-    "t": "Enoxaparin Sodium",
-    "u": "/drugs/enoxaparin-sodium/",
-    "l": "L5",
-    "i": "隱性遺傳蛋白質 C 缺乏所致血栓形成傾向",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Estradiol Valerate",
@@ -8794,17 +7375,6 @@
     "x": 0
    },
    {
-    "t": "Flavoxate Hydrochloride",
-    "u": "/drugs/flavoxate-hydrochloride/",
-    "l": "L5",
-    "i": "注意力不足型",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Fludrocortisone",
     "u": "/drugs/fludrocortisone/",
     "l": "L5",
@@ -8814,17 +7384,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Fludrocortisone Acetate",
-    "u": "/drugs/fludrocortisone-acetate/",
-    "l": "L5",
-    "i": "原發性皮膚 T 細胞淋巴瘤",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Fluphenazine",
@@ -8860,17 +7419,6 @@
     "x": 0
    },
    {
-    "t": "Halometasone Monohydrate",
-    "u": "/drugs/halometasone-monohydrate/",
-    "l": "L5",
-    "i": "原發性皮膚 T 細胞淋巴瘤",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Hydroquinone",
     "u": "/drugs/hydroquinone/",
     "l": "L5",
@@ -8891,17 +7439,6 @@
     "r": 2,
     "rs": "「兩張…狀態有效」→「上表所列均為單一成分」",
     "x": 0
-   },
-   {
-    "t": "Imidapril Hydrochloride",
-    "u": "/drugs/imidapril-hydrochloride/",
-    "l": "L5",
-    "i": "原因不明的多因素肺高壓",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
    },
    {
     "t": "Imiquimod",
@@ -9023,28 +7560,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Mepivacaine Hydrochloride",
-    "u": "/drugs/mepivacaine-hydrochloride/",
-    "l": "L5",
-    "i": "胃十二指腸炎",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
-    "t": "Methadone Hydrochloride",
-    "u": "/drugs/methadone-hydrochloride/",
-    "l": "L5",
-    "i": "妥瑞氏症",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Methoxsalen",
@@ -9333,17 +7848,6 @@
     "x": 0
    },
    {
-    "t": "Sertaconazole Nitrate",
-    "u": "/drugs/sertaconazole-nitrate/",
-    "l": "L5",
-    "i": "毛髮外生型感染",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Silodosin",
     "u": "/drugs/silodosin/",
     "l": "L5",
@@ -9377,17 +7881,6 @@
     "x": 0
    },
    {
-    "t": "Silver Nitrate",
-    "u": "/drugs/silver-nitrate/",
-    "l": "L5",
-    "i": "骨佩吉特氏病",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Sotalol",
     "u": "/drugs/sotalol/",
     "l": "L5",
@@ -9397,17 +7890,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Sotalol Hydrochloride",
-    "u": "/drugs/sotalol-hydrochloride/",
-    "l": "L5",
-    "i": "sick sinus syndrome 2, autosomal dominant",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Stavudine",
@@ -9463,17 +7945,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Tetracaine Hydrochloride",
-    "u": "/drugs/tetracaine-hydrochloride/",
-    "l": "L5",
-    "i": "慢性萎縮性肢端皮膚炎",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Tiletamine",
@@ -9828,17 +8299,6 @@
     "x": 0
    },
    {
-    "t": "Carbenoxolone Sodium",
-    "u": "/drugs/carbenoxolone-sodium/",
-    "l": "L5",
-    "i": "非症候群性食道畸形",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Carbetocin",
     "u": "/drugs/carbetocin/",
     "l": "L5",
@@ -9938,17 +8398,6 @@
     "x": 0
    },
    {
-    "t": "Chlortetracycline Hydrochloride",
-    "u": "/drugs/chlortetracycline-hydrochloride/",
-    "l": "L5",
-    "i": "感染後血管炎",
-    "lt": 1,
-    "lv": 1,
-    "r": 4,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Cidofovir",
     "u": "/drugs/cidofovir/",
     "l": "L5",
@@ -9982,17 +8431,6 @@
     "x": 0
    },
    {
-    "t": "Clidinium Bromide",
-    "u": "/drugs/clidinium-bromide/",
-    "l": "L5",
-    "i": "馬尾症候群",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Clofedanol",
     "u": "/drugs/clofedanol/",
     "l": "L5",
@@ -10004,17 +8442,6 @@
     "x": 0
    },
    {
-    "t": "Clofedanol Hydrochloride",
-    "u": "/drugs/clofedanol-hydrochloride/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Cocaine",
     "u": "/drugs/cocaine/",
     "l": "L5",
@@ -10024,17 +8451,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Cocaine Hydrochloride",
-    "u": "/drugs/cocaine-hydrochloride/",
-    "l": "L5",
-    "i": "馬尾症候群",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Cycloserine",
@@ -10059,17 +8475,6 @@
     "x": 0
    },
    {
-    "t": "Daunorubicin Hydrochloride",
-    "u": "/drugs/daunorubicin-hydrochloride/",
-    "l": "L5",
-    "i": "何杰金氏淋巴瘤",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Delamanid",
     "u": "/drugs/delamanid/",
     "l": "L5",
@@ -10090,17 +8495,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
     "x": 0
-   },
-   {
-    "t": "Demeclocycline Hydrochloride",
-    "u": "/drugs/demeclocycline-hydrochloride/",
-    "l": "L5",
-    "i": "慢性篩竇炎",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Deoxycholic Acid",
@@ -10147,17 +8541,6 @@
     "x": 0
    },
    {
-    "t": "Diphenylpyraline Hydrochloride",
-    "u": "/drugs/diphenylpyraline-hydrochloride/",
-    "l": "L5",
-    "i": "鼻腔疾病",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Distigmine",
     "u": "/drugs/distigmine/",
     "l": "L5",
@@ -10167,17 +8550,6 @@
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
     "x": 0
-   },
-   {
-    "t": "Distigmine Bromide",
-    "u": "/drugs/distigmine-bromide/",
-    "l": "L5",
-    "i": "週邊神經系統自體免疫疾病",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
    },
    {
     "t": "Eculizumab",
@@ -10222,17 +8594,6 @@
     "r": 1,
     "rs": "「Ergometrine 是麥角鹼類子宮收縮藥物，香港已有 1 張單方注射劑許可證」→「Ergometrine 是麥角鹼類子宮收縮藥物，香港已有含本」",
     "x": 0
-   },
-   {
-    "t": "Ergometrine Maleate",
-    "u": "/drugs/ergometrine-maleate/",
-    "l": "L5",
-    "i": "多毛症",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Esketamine",
@@ -10378,17 +8739,6 @@
     "x": 0
    },
    {
-    "t": "Framycetin Sulfate",
-    "u": "/drugs/framycetin-sulfate/",
-    "l": "L5",
-    "i": "硬化性膽管炎",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Fremanezumab",
     "u": "/drugs/fremanezumab/",
     "l": "L5",
@@ -10519,17 +8869,6 @@
     "r": 1,
     "rs": "「唯一許可證（有效）…目前上市的劑型」→「狀態見上表…品名所示劑型」",
     "x": 0
-   },
-   {
-    "t": "Homatropine Hydrobromide",
-    "u": "/drugs/homatropine-hydrobromide/",
-    "l": "L5",
-    "i": "馬尾症候群",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Homatropine Methylbromide",
@@ -10796,17 +9135,6 @@
     "x": 0
    },
    {
-    "t": "Nicardipine Hydrochloride",
-    "u": "/drugs/nicardipine-hydrochloride/",
-    "l": "L5",
-    "i": "肺高壓（因肺部疾病和/或缺氧所致）",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
-   },
-   {
     "t": "Ocrelizumab",
     "u": "/drugs/ocrelizumab/",
     "l": "L5",
@@ -10873,17 +9201,6 @@
     "x": 0
    },
    {
-    "t": "Pentobarbital Sodium",
-    "u": "/drugs/pentobarbital-sodium/",
-    "l": "L5",
-    "i": "肥胖症",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Pentosan Polysulfate",
     "u": "/drugs/pentosan-polysulfate/",
     "l": "L5",
@@ -10893,17 +9210,6 @@
     "r": 2,
     "rs": "「此許可證為單方、有效狀態，」→「此許可證為複方、有效狀態，」",
     "x": 0
-   },
-   {
-    "t": "Pentosan Polysulfate Sodium",
-    "u": "/drugs/pentosan-polysulfate-sodium/",
-    "l": "L5",
-    "i": "血小板原發性釋放障礙",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄",
-    "x": null
    },
    {
     "t": "Phenoxymethylpenicillin",
@@ -10961,17 +9267,6 @@
     "x": 1
    },
    {
-    "t": "Pipenzolate Bromide",
-    "u": "/drugs/pipenzolate-bromide/",
-    "l": "L5",
-    "i": "失眠",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Polysorbate 80",
     "u": "/drugs/polysorbate-80/",
     "l": "L5",
@@ -11014,17 +9309,6 @@
     "r": 2,
     "rs": "「此許可證為單一成分製劑，品名」→「此許可證為複方製劑，品名」",
     "x": 0
-   },
-   {
-    "t": "Procaine Hydrochloride",
-    "u": "/drugs/procaine-hydrochloride/",
-    "l": "L5",
-    "i": "甲基血紅素血症",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
    },
    {
     "t": "Prucalopride",
@@ -11324,17 +9608,6 @@
     "x": 0
    },
    {
-    "t": "Tolperisone Hydrochloride",
-    "u": "/drugs/tolperisone-hydrochloride/",
-    "l": "L5",
-    "i": "Laubry-Pezzi 症候群",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Trabectedin",
     "u": "/drugs/trabectedin/",
     "l": "L5",
@@ -11423,17 +9696,6 @@
     "x": 0
    },
    {
-    "t": "Vernakalant Hydrochloride",
-    "u": "/drugs/vernakalant-hydrochloride/",
-    "l": "L5",
-    "i": "中風疾病",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
-    "x": null
-   },
-   {
     "t": "Verteporfin",
     "u": "/drugs/verteporfin/",
     "l": "L5",
@@ -11465,17 +9727,6 @@
     "r": 0,
     "rs": "",
     "x": 0
-   },
-   {
-    "t": "Yohimbine Hydrochloride",
-    "u": "/drugs/yohimbine-hydrochloride/",
-    "l": "L5",
-    "i": "偏頭痛",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Zanamivir",

@@ -3,6 +3,7 @@ layout: default
 title: Naphazoline
 parent: 僅模型預測 (L5)
 nav_order: 607
+drugbank_id: DB06711
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-24

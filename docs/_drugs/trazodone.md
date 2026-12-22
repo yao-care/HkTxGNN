@@ -3,6 +3,7 @@ layout: default
 title: Trazodone
 parent: 高證據等級 (L1-L2)
 nav_order: 900
+drugbank_id: DB00656
 evidence_level: L2
 indication_count: 9
 last_modified_at: 2026-11-24

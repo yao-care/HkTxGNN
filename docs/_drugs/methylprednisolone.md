@@ -3,6 +3,7 @@ layout: default
 title: Methylprednisolone
 parent: 僅模型預測 (L5)
 nav_order: 576
+drugbank_id: DB00959
 evidence_level: L5
 indication_count: 8
 monitor_inn: "METHYLPREDNISOLONE"

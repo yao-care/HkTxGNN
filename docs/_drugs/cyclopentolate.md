@@ -3,6 +3,7 @@ layout: default
 title: Cyclopentolate
 parent: 僅模型預測 (L5)
 nav_order: 233
+drugbank_id: DB00979
 evidence_level: L5
 indication_count: 3
 last_modified_at: 2026-11-24

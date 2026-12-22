@@ -3,6 +3,7 @@ layout: default
 title: Yohimbine
 parent: 中證據等級 (L3-L4)
 nav_order: 947
+drugbank_id: DB01392
 evidence_level: L4
 indication_count: 9
 last_modified_at: 2026-11-24

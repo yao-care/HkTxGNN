@@ -3,6 +3,7 @@ layout: default
 title: Chlordiazepoxide
 parent: 僅模型預測 (L5)
 nav_order: 186
+drugbank_id: DB00475
 evidence_level: L5
 indication_count: 10
 monitor_inn: "CHLORDIAZEPOXIDE"

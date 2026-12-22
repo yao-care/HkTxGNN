@@ -3,6 +3,7 @@ layout: default
 title: Bisoprolol
 parent: 僅模型預測 (L5)
 nav_order: 124
+drugbank_id: DB00612
 evidence_level: L5
 indication_count: 4
 monitor_inn: "Bisoprolol"

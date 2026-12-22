@@ -3,6 +3,7 @@ layout: default
 title: Halometasone
 parent: 僅模型預測 (L5)
 nav_order: 432
+drugbank_id: DB13728
 evidence_level: L5
 indication_count: 10
 monitor_inn: "HALOMETASONE"

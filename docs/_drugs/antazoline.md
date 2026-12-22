@@ -3,6 +3,7 @@ layout: default
 title: Antazoline
 parent: 僅模型預測 (L5)
 nav_order: 66
+drugbank_id: DB08799
 evidence_level: L5
 indication_count: 3
 monitor_inn: "Antazoline"

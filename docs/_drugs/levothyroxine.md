@@ -3,6 +3,7 @@ layout: default
 title: Levothyroxine
 parent: 僅模型預測 (L5)
 nav_order: 529
+drugbank_id: DB00451
 evidence_level: L5
 indication_count: 4
 monitor_inn: "Levothyroxine"

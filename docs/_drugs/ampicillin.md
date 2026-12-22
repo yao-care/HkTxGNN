@@ -3,6 +3,7 @@ layout: default
 title: Ampicillin
 parent: 僅模型預測 (L5)
 nav_order: 59
+drugbank_id: DB00415
 evidence_level: L5
 indication_count: 9
 monitor_inn: "AMPICILLIN"

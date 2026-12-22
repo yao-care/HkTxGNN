@@ -3,6 +3,7 @@ layout: default
 title: Metformin
 parent: 僅模型預測 (L5)
 nav_order: 568
+drugbank_id: DB00331
 evidence_level: L5
 indication_count: 5
 last_modified_at: 2026-12-15

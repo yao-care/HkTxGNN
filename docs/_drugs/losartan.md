@@ -3,6 +3,7 @@ layout: default
 title: Losartan
 parent: 中證據等級 (L3-L4)
 nav_order: 541
+drugbank_id: DB00678
 evidence_level: L4
 indication_count: 7
 last_modified_at: 2026-12-15

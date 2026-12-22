@@ -3,6 +3,7 @@ layout: default
 title: Lurasidone
 parent: 僅模型預測 (L5)
 nav_order: 545
+drugbank_id: DB08815
 evidence_level: L5
 indication_count: 9
 last_modified_at: 2026-11-24

@@ -3,6 +3,7 @@ layout: default
 title: Bupivacaine
 parent: 僅模型預測 (L5)
 nav_order: 137
+drugbank_id: DB00297
 evidence_level: L5
 indication_count: 4
 monitor_inn: "Bupivacaine"

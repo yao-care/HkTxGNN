@@ -3,6 +3,7 @@ layout: default
 title: Chlortetracycline
 parent: 僅模型預測 (L5)
 nav_order: 189
+drugbank_id: DB09093
 evidence_level: L5
 indication_count: 8
 monitor_inn: "Chlortetracycline"

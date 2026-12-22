@@ -3,6 +3,7 @@ layout: default
 title: Cetirizine
 parent: 僅模型預測 (L5)
 nav_order: 180
+drugbank_id: DB00341
 evidence_level: L5
 indication_count: 3
 monitor_inn: "Cetirizine"

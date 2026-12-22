@@ -3,6 +3,7 @@ layout: default
 title: Brompheniramine
 parent: 僅已知用途（無新預測）
 nav_order: 135
+drugbank_id: DB00835
 evidence_level: N/A
 indication_count: 0
 last_modified_at: 2026-11-24

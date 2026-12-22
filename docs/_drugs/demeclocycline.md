@@ -3,6 +3,7 @@ layout: default
 title: Demeclocycline
 parent: 僅模型預測 (L5)
 nav_order: 255
+drugbank_id: DB00618
 evidence_level: L5
 indication_count: 3
 last_modified_at: 2026-11-24

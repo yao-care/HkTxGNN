@@ -3,6 +3,7 @@ layout: default
 title: Betaxolol
 parent: 僅已知用途（無新預測）
 nav_order: 116
+drugbank_id: DB00195
 evidence_level: N/A
 indication_count: 0
 last_modified_at: 2026-11-24

@@ -3,6 +3,7 @@ layout: default
 title: Fluorometholone
 parent: 僅模型預測 (L5)
 nav_order: 389
+drugbank_id: DB00324
 evidence_level: L5
 indication_count: 9
 monitor_inn: "FLUOROMETHOLONE"

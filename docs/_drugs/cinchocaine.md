@@ -3,6 +3,7 @@ layout: default
 title: Cinchocaine
 parent: 僅模型預測 (L5)
 nav_order: 199
+drugbank_id: DB00527
 evidence_level: L5
 indication_count: 7
 last_modified_at: 2026-11-24

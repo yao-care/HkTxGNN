@@ -3,6 +3,7 @@ layout: default
 title: Enoxaparin
 parent: 僅模型預測 (L5)
 nav_order: 320
+drugbank_id: DB01225
 evidence_level: L5
 indication_count: 1
 last_modified_at: 2026-11-24

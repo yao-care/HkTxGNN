@@ -3,6 +3,7 @@ layout: default
 title: Carbinoxamine
 parent: 僅模型預測 (L5)
 nav_order: 161
+drugbank_id: DB00748
 evidence_level: L5
 indication_count: 5
 monitor_inn: "Carbinoxamine"

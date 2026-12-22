@@ -3,6 +3,7 @@ layout: default
 title: Tenofovir Disoproxil
 parent: 僅模型預測 (L5)
 nav_order: 859
+drugbank_id: DB00300
 evidence_level: L5
 indication_count: 4
 monitor_inn: "TENOFOVIR DISOPROXIL"

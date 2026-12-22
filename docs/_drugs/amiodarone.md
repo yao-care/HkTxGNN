@@ -3,6 +3,7 @@ layout: default
 title: Amiodarone
 parent: 僅模型預測 (L5)
 nav_order: 54
+drugbank_id: DB01118
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Amiodarone"

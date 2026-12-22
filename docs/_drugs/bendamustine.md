@@ -3,6 +3,7 @@ layout: default
 title: Bendamustine
 parent: 高證據等級 (L1-L2)
 nav_order: 102
+drugbank_id: DB06769
 evidence_level: L1
 indication_count: 10
 monitor_inn: "Bendamustine"

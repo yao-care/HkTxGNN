@@ -3,6 +3,7 @@ layout: default
 title: Milnacipran
 parent: 中證據等級 (L3-L4)
 nav_order: 587
+drugbank_id: DB04896
 evidence_level: L3
 indication_count: 9
 last_modified_at: 2026-11-24

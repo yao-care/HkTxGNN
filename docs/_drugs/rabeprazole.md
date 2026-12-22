@@ -3,6 +3,7 @@ layout: default
 title: Rabeprazole
 parent: 僅已知用途（無新預測）
 nav_order: 750
+drugbank_id: DB01129
 evidence_level: N/A
 indication_count: 0
 last_modified_at: 2026-11-24

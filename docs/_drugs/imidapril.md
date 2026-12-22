@@ -3,6 +3,7 @@ layout: default
 title: Imidapril
 parent: 僅模型預測 (L5)
 nav_order: 461
+drugbank_id: DB11783
 evidence_level: L5
 indication_count: 4
 last_modified_at: 2026-11-24
