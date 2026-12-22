@@ -221,6 +221,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者 - Macau Business](https://news.google.com/rss/articles/CBMiywJBVV95cUxQMFdVYjlnZF9rbjA3MjZyLTVaelFWTUpyVGd2Nm9HU0tSLWNyaXZ1VVl0YnIxRE5FWVpRaHhGTlpPVjVsbHJnb21QU1oxSVZPdkhjZTNzdTlXalVtN1hpd2Z4XzNqbFJ3b2NCSklnZ0toUWVQTzFrbDRxT084UHhtdGZuVE9BelJpVUdoX0l5SV9JZjEtRV9BQlczTDFESFlUR2xXVy1ONjZXa2U3cW9HS0lHbHhzeWtGT09zMkVvUEdrcWtjcXhFUG9LRlJIenRmN2FQR1U5Z2tZZ1VxdUlMWW9HeEg3MEE3Qjctal9kWm5aRGxET1NPck1JMm9fSFRoOERSVUppeUUtLTc4LUxTaGtBZWotVTM3dzNNamZxRnM3eUM5NU05eU1HaEVPMFZyVEpzZzJqV0NFNnp6TzN3LUNpUmV0OXFkY2dB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">霍奇金淋巴瘤</span>
+
+<span class="news-basis">對應：「霍奇金淋巴瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L5）</span>
+
+來源: [Macau Business](https://news.google.com/rss/articles/CBMiywJBVV95cUxQMFdVYjlnZF9rbjA3MjZyLTVaelFWTUpyVGd2Nm9HU0tSLWNyaXZ1VVl0YnIxRE5FWVpRaHhGTlpPVjVsbHJnb21QU1oxSVZPdkhjZTNzdTlXalVtN1hpd2Z4XzNqbFJ3b2NCSklnZ0toUWVQTzFrbDRxT084UHhtdGZuVE9BelJpVUdoX0l5SV9JZjEtRV9BQlczTDFESFlUR2xXVy1ONjZXa2U3cW9HS0lHbHhzeWtGT09zMkVvUEdrcWtjcXhFUG9LRlJIenRmN2FQR1U5Z2tZZ1VxdUlMWW9HeEg3MEE3Qjctal9kWm5aRGxET1NPck1JMm9fSFRoOERSVUppeUUtLTc4LUxTaGtBZWotVTM3dzNNamZxRnM3eUM5NU05eU1HaEVPMFZyVEpzZzJqV0NFNnp6TzN3LUNpUmV0OXFkY2dB?oc=5)
+
+---
+
 ### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者| 全球企業動態| 商情](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTERUS0VqZnZNZmU2Z25IZndjUFF0WkZIdGNsMzNWcUh5bi1tODhYbmZDR2ZwVDZkNjZsSWRzRWMtdklIa0lPRXJfOHNWN2JCX2ZMc0F5SVJzSmFZZExCbXo1MHV6S2FPNzR1ZHJtdDBDY0NzX1hwbkdUdHgxcDN2UWxwT2I?oc=5)
 
 2026-12-15 <span class="news-indication-tag">霍奇金淋巴瘤</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「急性淋巴細胞白血病」→ 原適應症</span>
 
 來源: [巴士的報](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNdERpbWZZSk16WnB4R1BDMUxEWjNDZkpwdTA5VnBXc0tvTDM5WDZVTFpyRlo5QUxSVGduMXplMkktRDJoejFIOC1VandDTnlULWJRVWtKZjV6T2xnYU5IMFIta1liZDNndnlBcFJBMmxmbUNYTEdINVRlQ2huTVdLMWlFcUQ2UFRJdkxNYVZCYmNfbGNPYms5MW9vdlRNTklBOW5IekVraUlWSWZ2WVFWeXBwZXBtX3hIYlAzSGlXb19sdFc3SGUydG5hM0RQZjc5R1lfY2xoQTZoQkh2RXhqVFZLVVZZVmZhS1A2SEVOcUh0ekdiVTlNMndZbWdpQlBscFNMYU0yUmxJSGZvcWhRR3dqNmg1dlhsS1hlVGZZLThoeUgyVkJENFJROTQ4TExMc1VKcm80ZVhtLWRIR2hrVkJrb2hUWVJPb21iUTRTU1M4eEl1OVNkM1hNVWxfN3Q0V0cw?oc=5)
-
----
-
-### [7自體免疫疾病今起擴大給付 僵直性脊椎炎、類風濕性關節炎入列](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">僵直性脊椎炎</span>
-
-<span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
-
-來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
 
 ---
 

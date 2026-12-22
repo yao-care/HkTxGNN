@@ -3,9 +3,9 @@ layout: default
 title: "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。13 則新聞、10 個相關藥物。"
+description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。14 則新聞、13 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="淋巴癌 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>13 則</strong>相關新聞報導，10 個相關藥物。
+<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>14 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（14 則）
+
+### [淋巴癌｜每周跑48公里仍患癌 31歲馬拉松健將小腿痕癢誤當敏感 拖延1年確診「沉默的癌症」 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMi-wNBVV95cUxNNTNNWmVCZTE2d0hvNUItUmx2Y1NtOG42NW9NVllaZVVYdkF5SlF1dWl4RnlGdTlxeEpKMVBoOE5kQl8tWWFoLVV2ajltU1J6czVBVk1mTVFoQktTZU1zcEI1MDh2NmR4QklqRG1xRGhkSHIyWkh6VElWOVpxQ0VFblQtMjEyekRSTVotdzFEXzNqR204U0hWemNTT3JfWUZzem9Vek5DcjVwQU05QTF2VTZTeFlMeDlpQjBiYlVzd2V1RHEtb1JEOFQ2REdqLTNBYk91T09xU1UzTEJLc2RFUkxPb2FOTmFJWmU2emJLb253Wmp3Y0l1UktzQWh1YUZOeEJQNDZPeDFrVTlJQzVtWjhhNzJDakpZNU9BWXpCRFljZHlpeG9KLUhLcUxZblBnbjZEa2NKN1BNQmk5V2ZUUmRXcXdLSDRHd2wzMVhJbjdUY1ZBY2ZjczlPS1VLYjRUdVljVlVudmp1SmV2Z3JucXJMTnZPMlF5endPVGxUN1JGUm9rZ0FXSldBN19SSlp3MFVTZk4yOV9Sb1Nxbkw0OGlMSUNMYXR5RGJjOWg4SERpZmNPektUdlFMekYtY0FxakN3UXJNRU52bUl3U3BibEp4VGpDVFFwQXFKRURPbjJGZEtPMG5scEc1eXA2aExCcGU0Z0Q1TnZHdlk?oc=5)
+
+2026-12-21
+
+來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMi-wNBVV95cUxNNTNNWmVCZTE2d0hvNUItUmx2Y1NtOG42NW9NVllaZVVYdkF5SlF1dWl4RnlGdTlxeEpKMVBoOE5kQl8tWWFoLVV2ajltU1J6czVBVk1mTVFoQktTZU1zcEI1MDh2NmR4QklqRG1xRGhkSHIyWkh6VElWOVpxQ0VFblQtMjEyekRSTVotdzFEXzNqR204U0hWemNTT3JfWUZzem9Vek5DcjVwQU05QTF2VTZTeFlMeDlpQjBiYlVzd2V1RHEtb1JEOFQ2REdqLTNBYk91T09xU1UzTEJLc2RFUkxPb2FOTmFJWmU2emJLb253Wmp3Y0l1UktzQWh1YUZOeEJQNDZPeDFrVTlJQzVtWjhhNzJDakpZNU9BWXpCRFljZHlpeG9KLUhLcUxZblBnbjZEa2NKN1BNQmk5V2ZUUmRXcXdLSDRHd2wzMVhJbjdUY1ZBY2ZjczlPS1VLYjRUdVljVlVudmp1SmV2Z3JucXJMTnZPMlF5endPVGxUN1JGUm9rZ0FXSldBN19SSlp3MFVTZk4yOV9Sb1Nxbkw0OGlMSUNMYXR5RGJjOWg4SERpZmNPektUdlFMekYtY0FxakN3UXJNRU52bUl3U3BibEp4VGpDVFFwQXFKRURPbjJGZEtPMG5scEc1eXA2aExCcGU0Z0Q1TnZHdlk?oc=5)
+
+---
 
 ### [淋巴癌｜每周跑48公里仍患癌 31歲馬拉松健將小腿痕癢誤當敏感 拖延1年確診「沉默的癌症」 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sVjBaeWFQRVc3ZmIyRlNJZkV5MHZ1aHFSZkV1SFBoWFpfUExGV0F2MklKV0hGZ2QxSnAxcFpfSEF5eEdJVW1QNDdrOA?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "中耳炎 (infectious otitis media) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "中耳炎 (infectious otitis media) 的相關健康新聞報導。3 則新聞、7 個相關藥物。"
+description: "中耳炎 (infectious otitis media) 的相關健康新聞報導。3 則新聞、8 個相關藥物。"
 permalink: /news/infectious-otitis-media/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 ---
 
 # 中耳炎 (infectious otitis media) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="中耳炎 (infectious otitis media) 有什麼相關新聞？">
-<strong>中耳炎 (infectious otitis media)</strong> 目前有 <strong>3 則</strong>相關新聞報導，7 個相關藥物。
+<strong>中耳炎 (infectious otitis media)</strong> 目前有 <strong>3 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">

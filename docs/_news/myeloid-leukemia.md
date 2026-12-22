@@ -3,7 +3,7 @@ layout: default
 title: "白血病 (myeloid leukemia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "白血病 (myeloid leukemia) 的相關健康新聞報導。34 則新聞、24 個相關藥物。"
+description: "白血病 (myeloid leukemia) 的相關健康新聞報導。34 則新聞、28 個相關藥物。"
 permalink: /news/myeloid-leukemia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="白血病 (myeloid leukemia) 有什麼相關新聞？">
-<strong>白血病 (myeloid leukemia)</strong> 目前有 <strong>34 則</strong>相關新聞報導，24 個相關藥物。
+<strong>白血病 (myeloid leukemia)</strong> 目前有 <strong>34 則</strong>相關新聞報導，28 個相關藥物。
 </p>
 
 <div class="key-takeaway">

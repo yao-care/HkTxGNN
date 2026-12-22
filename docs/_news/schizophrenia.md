@@ -3,9 +3,9 @@ layout: default
 title: "思覺失調 (schizophrenia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "思覺失調 (schizophrenia) 的相關健康新聞報導。12 則新聞、12 個相關藥物。"
+description: "思覺失調 (schizophrenia) 的相關健康新聞報導。12 則新聞、16 個相關藥物。"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # 思覺失調 (schizophrenia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="思覺失調 (schizophrenia) 有什麼相關新聞？">
-<strong>思覺失調 (schizophrenia)</strong> 目前有 <strong>12 則</strong>相關新聞報導，12 個相關藥物。
+<strong>思覺失調 (schizophrenia)</strong> 目前有 <strong>12 則</strong>相關新聞報導，16 個相關藥物。
 </p>
 
 <div class="key-takeaway">

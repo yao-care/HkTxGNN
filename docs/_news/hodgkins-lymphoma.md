@@ -3,9 +3,9 @@ layout: default
 title: "霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "霍奇金淋巴瘤 (hodgkins lymphoma) 的相關健康新聞報導。3 則新聞、8 個相關藥物。"
+description: "霍奇金淋巴瘤 (hodgkins lymphoma) 的相關健康新聞報導。4 則新聞、10 個相關藥物。"
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="霍奇金淋巴瘤 (hodgkins lymphoma) 有什麼相關新聞？">
-<strong>霍奇金淋巴瘤 (hodgkins lymphoma)</strong> 目前有 <strong>3 則</strong>相關新聞報導，8 個相關藥物。
+<strong>霍奇金淋巴瘤 (hodgkins lymphoma)</strong> 目前有 <strong>4 則</strong>相關新聞報導，10 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者 - Macau Business](https://news.google.com/rss/articles/CBMiywJBVV95cUxQMFdVYjlnZF9rbjA3MjZyLTVaelFWTUpyVGd2Nm9HU0tSLWNyaXZ1VVl0YnIxRE5FWVpRaHhGTlpPVjVsbHJnb21QU1oxSVZPdkhjZTNzdTlXalVtN1hpd2Z4XzNqbFJ3b2NCSklnZ0toUWVQTzFrbDRxT084UHhtdGZuVE9BelJpVUdoX0l5SV9JZjEtRV9BQlczTDFESFlUR2xXVy1ONjZXa2U3cW9HS0lHbHhzeWtGT09zMkVvUEdrcWtjcXhFUG9LRlJIenRmN2FQR1U5Z2tZZ1VxdUlMWW9HeEg3MEE3Qjctal9kWm5aRGxET1NPck1JMm9fSFRoOERSVUppeUUtLTc4LUxTaGtBZWotVTM3dzNNamZxRnM3eUM5NU05eU1HaEVPMFZyVEpzZzJqV0NFNnp6TzN3LUNpUmV0OXFkY2dB?oc=5)
+
+2026-12-15
+
+來源: [Macau Business](https://news.google.com/rss/articles/CBMiywJBVV95cUxQMFdVYjlnZF9rbjA3MjZyLTVaelFWTUpyVGd2Nm9HU0tSLWNyaXZ1VVl0YnIxRE5FWVpRaHhGTlpPVjVsbHJnb21QU1oxSVZPdkhjZTNzdTlXalVtN1hpd2Z4XzNqbFJ3b2NCSklnZ0toUWVQTzFrbDRxT084UHhtdGZuVE9BelJpVUdoX0l5SV9JZjEtRV9BQlczTDFESFlUR2xXVy1ONjZXa2U3cW9HS0lHbHhzeWtGT09zMkVvUEdrcWtjcXhFUG9LRlJIenRmN2FQR1U5Z2tZZ1VxdUlMWW9HeEg3MEE3Qjctal9kWm5aRGxET1NPck1JMm9fSFRoOERSVUppeUUtLTc4LUxTaGtBZWotVTM3dzNNamZxRnM3eUM5NU05eU1HaEVPMFZyVEpzZzJqV0NFNnp6TzN3LUNpUmV0OXFkY2dB?oc=5)
+
+---
 
 ### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者| 全球企業動態| 商情](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTERUS0VqZnZNZmU2Z25IZndjUFF0WkZIdGNsMzNWcUh5bi1tODhYbmZDR2ZwVDZkNjZsSWRzRWMtdklIa0lPRXJfOHNWN2JCX2ZMc0F5SVJzSmFZZExCbXo1MHV6S2FPNzR1ZHJtdDBDY0NzX1hwbkdUdHgxcDN2UWxwT2I?oc=5)
 

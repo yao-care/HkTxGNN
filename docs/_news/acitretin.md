@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Acitretin 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/acitretin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Acitretin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Acitretin 有什麼相關新聞？">
-<strong>Acitretin</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Acitretin</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/acitretin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [極端高溫危機！ 24歲女眼角膜「長青春痘」險瞎](https://news.google.com/rss/articles/CBMifEFVX3lxTE1lUjVrQVd4anRBaS1YZXRaQmFhUEVHc1JZZXpqWHhQTHdGeHFhYlVlcm5WSE9mMkFkRlBMbmRpa3JwVGp2b1ZJZGhPYzZsRlJfLS1yam01eDNidXZwdjUtRnVOQTdMX3lRaDlGWjhzdlVNRVdRM2lMSXNhSXU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">青春痘</span>
+
+<span class="news-basis">對應：「青春痘」→ 預測適應症「痤瘡 (acne (disease))」（L3）</span>
+
+來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE1lUjVrQVd4anRBaS1YZXRaQmFhUEVHc1JZZXpqWHhQTHdGeHFhYlVlcm5WSE9mMkFkRlBMbmRpa3JwVGp2b1ZJZGhPYzZsRlJfLS1yam01eDNidXZwdjUtRnVOQTdMX3lRaDlGWjhzdlVNRVdRM2lMSXNhSXU?oc=5)
+
+---
 
 ### [Alumier Labs痤瘡潔膚凝膠更新產品資訊與臨床使用指南](https://news.google.com/rss/articles/CBMisgJBVV95cUxQeTgza1VNbmlJUTRQZmRFM0prMHhUUVpEWVNIdFZCOFFBNnJPQXAxS0JhbFNwb09KT2VBQ2J5NWZ0ZlBKRW1iUDdSXzdsMHBONVNqZTdoVFJsOUVpS0R3dmFBS3IxZlp2S3VhdGhEcVR1czl6QUJyNmF2MjZGQ3dCeG5Gb3VDeUhkem1MSU4wZEQtbE01X185NHBSM1NRMC1VcUlid3BvV3FHQWF4RUhLODNuRF9SRUg5c0k1SUlZSEsxbG1ZZlJIYjNwN2xjY3FNZlR5MzZkQjJBWXhZaGtDbi1SRnNWck1qOU9lZ1ZOWEdmMDlkeElvQzN2b01XSldzRDAtWGFfNDVjbldoT3g2dl8zeTl0dmpJLVhMYXBILTJOMnNHZUIyeFNpcW9PcXVOcnc?oc=5)
 

@@ -41,6 +41,16 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
+### [全球肺癌治療迎突破 臨床試驗死亡風險降幅近六成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPRFZiWlFUNzJ5S0hGLUNhNXJKZjdtdlNNWXJLMGtndmFfbjJBcEVJVnVaOVdIcGhsQ3h6anU5OGNsVFlidE9TekNHcXFtX0dMNXl3MHA1UmtXak9COUdQSVI5MXpVRm1VREd4ZzM1cDZmNVFCVE1tVEkxNE0xbVN2QV95Z3ZYc1Q5dFJaZzNGR21lM2lpejItQXdSYlhEcXRjdE90YjdvZkZwYlBCbk5tLVd5M05JZlFNOU01OFJ2bTZQSUdQLW1sQ1ZOMFZIMWdKNHotRUdtb3FYWHZtalZ5TXQ3N0F3MDdTRlNoTHBFN0ZkRUUxMmh2eUhUQ1NVblpVY01kZjJVVnJPU2Y3N1pFMHR1UHM3VHFwUWZmblNoMGgtLWZBYzNwZUZwT1BZZnJkeEZCSFlLUGJPellScTd0SkNabnNETTRiQ04wQzN2aWQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPRFZiWlFUNzJ5S0hGLUNhNXJKZjdtdlNNWXJLMGtndmFfbjJBcEVJVnVaOVdIcGhsQ3h6anU5OGNsVFlidE9TekNHcXFtX0dMNXl3MHA1UmtXak9COUdQSVI5MXpVRm1VREd4ZzM1cDZmNVFCVE1tVEkxNE0xbVN2QV95Z3ZYc1Q5dFJaZzNGR21lM2lpejItQXdSYlhEcXRjdE90YjdvZkZwYlBCbk5tLVd5M05JZlFNOU01OFJ2bTZQSUdQLW1sQ1ZOMFZIMWdKNHotRUdtb3FYWHZtalZ5TXQ3N0F3MDdTRlNoTHBFN0ZkRUUxMmh2eUhUQ1NVblpVY01kZjJVVnJPU2Y3N1pFMHR1UHM3VHFwUWZmblNoMGgtLWZBYzNwZUZwT1BZZnJkeEZCSFlLUGJPellScTd0SkNabnNETTRiQ04wQzN2aWQ?oc=5)
+
+---
+
 ### [仁新(6696)LBS-007急性白血病一/二期臨床試驗設計變更案，獲TFDA核准執行](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yS3lickVIRUN3VmFyOVhkTHF5OUY2TjBqbkNZVVFGWHdUNW1zdXkxcWxLVkppS3hETURkTTN6MFd2UnctMlJvZnk5ZEZzVGYxQ0ZpVkx1WGQ5VUVTbENUYmZwbElNMWM?oc=5)
 
 2026-12-21 <span class="news-indication-tag">白血病</span>
@@ -58,6 +68,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuaHhQNlBUZkt4ZTFFUmhkZnVlSWZoZUtGLTNGZXc5YmI4Tll5d2RLZ0hiZjNRY0p1SjJCSkFBZnFlRm9iR2paSUVwaGpabGNFYWs3a0pUbWVxd0tmR29adnRGd09JNGY2cnc?oc=5)
+
+---
+
+### [肺癌精準免疫治療新突破 美研究鎖定特定基因缺陷助攻藥效 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOTWRCVUNMWjVmT3RLQ2NCZVI0OXl3VUt3MXVSWUYweVRjN1I2QXpFSVdzRTlqY0xteVVEbjVMaERIRkJBY0pJVTRWSDA0VXVpdGNialM2ZjcyUHNheDZ1RENTbjJEY25ubVJCMzc0QTFLQzdOUzRrbm5yZGVKemkyckJ0bGNwMnBrVEZKOU1wdjlIYVlnVWx0LTQ2TUE4akVER0FDME5nQUhESFlQbDhkRUs1RFZoVWlKY2lSTjdycWY0RG9rOVRiQ2xadVdPRUF6VHJUcXE0QWU3MThjcXdZVGx4NHhJQjc2NDU1a05IZ3d4a3NDM0o5bmpxYjRlc2tRNHROSW02THBOaloyN1ktVTJ0dTdmOGNCaE9GTDZWbHpuUlBfYkhTNElOUDVNUmNuOG1OUDBtdzhJbEh2RnRFbV9mZWVfa2ZsSmR5T25USVNxNkRqaV8tNzVyeWdmS0p0eGdKc193c19KRFhoTkI0eUtHdDRTNXVoc19wRkZoM0c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOTWRCVUNMWjVmT3RLQ2NCZVI0OXl3VUt3MXVSWUYweVRjN1I2QXpFSVdzRTlqY0xteVVEbjVMaERIRkJBY0pJVTRWSDA0VXVpdGNialM2ZjcyUHNheDZ1RENTbjJEY25ubVJCMzc0QTFLQzdOUzRrbm5yZGVKemkyckJ0bGNwMnBrVEZKOU1wdjlIYVlnVWx0LTQ2TUE4akVER0FDME5nQUhESFlQbDhkRUs1RFZoVWlKY2lSTjdycWY0RG9rOVRiQ2xadVdPRUF6VHJUcXE0QWU3MThjcXdZVGx4NHhJQjc2NDU1a05IZ3d4a3NDM0o5bmpxYjRlc2tRNHROSW02THBOaloyN1ktVTJ0dTdmOGNCaE9GTDZWbHpuUlBfYkhTNElOUDVNUmNuOG1OUDBtdzhJbEh2RnRFbV9mZWVfa2ZsSmR5T25USVNxNkRqaV8tNzVyeWdmS0p0eGdKc193c19KRFhoTkI0eUtHdDRTNXVoc19wRkZoM0c?oc=5)
 
 ---
 
@@ -81,6 +101,22 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [am730. . 【從基因檢查出發，認識肺腺癌「雙標靶」個人化治療】
+
+肺腺癌是十分常見的肺癌類型，不少個案都與EGFR基因突變有關。臨床腫瘤科專科謝慧珊醫生分享，確診後進行基因檢查，有助掌握腫瘤特性，為患者尋找更合適的治療方案。近年醫學界亦發展出雙標靶療法，為患者帶來穩控病情的新選擇。
+
+點擊片段，了解雙標靶療法如何內外夾擊癌細胞！
+
+#非小細胞肺癌 #肺腺癌 #基因突變 #EGFR基因突變 #雙標靶療法 #臨床腫瘤科專科 #謝慧珊醫生](https://news.google.com/rss/articles/CBMi9AdBVV95cUxOYU8xVzdpUkl2dWVEVmJudUNEM0M0SnQweFdVSXRKLVFXc2xfUDFKanREN2pfR0gtM0tkM0oyN2p5NC1pQXZqbFM0cUptb1JiTkxocjF1dFliQ19GMWlaSGVLZUZkSFNRM1pMZm9VNjBjZ3prc294NFVWMHg3MXRmTWpELVlraUVwMU56RUFsSGU5ZVYzNGxleXhaZGpmUmFtVnFicVhWUEVucHBmOFVkY2FJZTNHTTExbmNVZWdsTVN1d2RNQ2drcjdocVU1VFV3Q1dXbC1NNXZGalYyZHhCZ0hmb0ZHZnZ4NWZhbW1TMnFGNHItbG96Rm1vUHNFU1RwdS1jU0E5VEFPTElNeXEza2dadmtDM0hMaGotcUhTaWNZX1JCRXgtekZsZkJrSkVYVGx6eENSTjhwUkl6dUozekJjZmNSeXRCc1huQUo3ak1fVlRReG9OeUpaTWRfOTBGSTlLdk1kYWZIcUtMbnBnX1ZEQ3FlNjZsVWtlYVRybEhYd2ZnSnVWZ2RPWlBQWTA1RVhvOFNKRHRFSko5cjEyQ0dOSnZOWGZibjFNRGlrZlVXVEVhLWczUlBlM1U2R1ladDZLMGlQUk52akNHTFZWOXRqZW5tQi1lQ3VJUFRBWTQ1djZLUHJkbGlzSEJ3SjJ0eHk4eXNtNHNrVmUwcVBwMVFBVFNIaFNTbWFndlVrYU1lakVQMUhybFFMbERlMTl6VHhvbDRzZl96bG9KZUViY2dyVG42LU41UnVZVzM1NnF6Qm1uVV9MczFDWkktd0Z0b0NGTklEd0pneFN1VHAxT1I0MXhzYmMyYlN4YmkxbElpSlpIdm9FU3JqLVpNR1Npdi1jZ3k2dWdWVHR5SWJoc0lfQTNWOFFsRWFBZXJEV0tWUUJrNFVZRlpsLVdfWHc3cHIzUjFpZU5LWUp3eFRmU2thZlpmVWV1TVlsOTBiZ1FtYVlhbU9VblA4NUZFd2FvS3h6dTFWSlVwdWVkNk1VWnJEZlc1bTRHYk5jWlcwNWgxR3pYclU3c1Z5QTVQcEQycUx2amE4SnJtblhya205aEhtUnlEVnpRRTI3c1dTaEVBdkNtVjlsMGtCNzBfdFljLXpYNlFBNXp3dE1OUFhrNXRnQzB4dnoweFNxZ3BZbnNqT1REdm56LXJ3eERGTHRyT19VbnN0SUszZm96UzYzZHhjRWxDa0xEMmRmOVdEcUc5cDdYbjVISm5YUGtOSWQxM3dtOFZ1Smw2ZHMwT28zdmxxM0F5RTE5SlBXNmpzVGZSeV9ReGw3QkpQTHBHbDFvRnBKX0dBc1BRcFRZOFhNU0F1OEdOSWpVQmx4MlNBTUR2dGlt?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">非小細胞肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）；「非小細胞肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMi9AdBVV95cUxOYU8xVzdpUkl2dWVEVmJudUNEM0M0SnQweFdVSXRKLVFXc2xfUDFKanREN2pfR0gtM0tkM0oyN2p5NC1pQXZqbFM0cUptb1JiTkxocjF1dFliQ19GMWlaSGVLZUZkSFNRM1pMZm9VNjBjZ3prc294NFVWMHg3MXRmTWpELVlraUVwMU56RUFsSGU5ZVYzNGxleXhaZGpmUmFtVnFicVhWUEVucHBmOFVkY2FJZTNHTTExbmNVZWdsTVN1d2RNQ2drcjdocVU1VFV3Q1dXbC1NNXZGalYyZHhCZ0hmb0ZHZnZ4NWZhbW1TMnFGNHItbG96Rm1vUHNFU1RwdS1jU0E5VEFPTElNeXEza2dadmtDM0hMaGotcUhTaWNZX1JCRXgtekZsZkJrSkVYVGx6eENSTjhwUkl6dUozekJjZmNSeXRCc1huQUo3ak1fVlRReG9OeUpaTWRfOTBGSTlLdk1kYWZIcUtMbnBnX1ZEQ3FlNjZsVWtlYVRybEhYd2ZnSnVWZ2RPWlBQWTA1RVhvOFNKRHRFSko5cjEyQ0dOSnZOWGZibjFNRGlrZlVXVEVhLWczUlBlM1U2R1ladDZLMGlQUk52akNHTFZWOXRqZW5tQi1lQ3VJUFRBWTQ1djZLUHJkbGlzSEJ3SjJ0eHk4eXNtNHNrVmUwcVBwMVFBVFNIaFNTbWFndlVrYU1lakVQMUhybFFMbERlMTl6VHhvbDRzZl96bG9KZUViY2dyVG42LU41UnVZVzM1NnF6Qm1uVV9MczFDWkktd0Z0b0NGTklEd0pneFN1VHAxT1I0MXhzYmMyYlN4YmkxbElpSlpIdm9FU3JqLVpNR1Npdi1jZ3k2dWdWVHR5SWJoc0lfQTNWOFFsRWFBZXJEV0tWUUJrNFVZRlpsLVdfWHc3cHIzUjFpZU5LWUp3eFRmU2thZlpmVWV1TVlsOTBiZ1FtYVlhbU9VblA4NUZFd2FvS3h6dTFWSlVwdWVkNk1VWnJEZlc1bTRHYk5jWlcwNWgxR3pYclU3c1Z5QTVQcEQycUx2amE4SnJtblhya205aEhtUnlEVnpRRTI3c1dTaEVBdkNtVjlsMGtCNzBfdFljLXpYNlFBNXp3dE1OUFhrNXRnQzB4dnoweFNxZ3BZbnNqT1REdm56LXJ3eERGTHRyT19VbnN0SUszZm96UzYzZHhjRWxDa0xEMmRmOVdEcUc5cDdYbjVISm5YUGtOSWQxM3dtOFZ1Smw2ZHMwT28zdmxxM0F5RTE5SlBXNmpzVGZSeV9ReGw3QkpQTHBHbDFvRnBKX0dBc1BRcFRZOFhNU0F1OEdOSWpVQmx4MlNBTUR2dGlt?oc=5)
+
+---
+
 ### [「1+」機制再多七款新藥獲批註冊 包括治療心肌病、晚期肺癌等](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOQm5oZmhrbzdIRHh4M0hISTlqV0JmVG9tUm95SjJZQzJ2cUNUemtMSFh2NGhLTDdnb2NzMmxOTjJZNm5wYVBqYVNMQlpQTVJOd2RkOVhPMjVzQmtDZ2RRUTZ6dG1EUXFydnYxajN5c3FfbWk4eTlOMlZMcDVWa293d1lhbzFBbnZPUE1wQkt1U2IzR0dCQjJRaU85dk5OaUZ2cndUbFBKMWR0R3FLeWE3Mkk4X2loVjMxQURDdlByeWZXdU1ETTVqOHNWbFo4cXE0UzlwTHg1ckwtWlZLNkZGa05aelZuWTdjOUx1eW14RHlLbmt0UEpaNF9vbWRYUXp4SENrS0JXblh0UWhURVBSeEQ1Wm5JOGF1bWFOdWRWNzBycW1wd1BucXVhOFVncVZYVU0zbVBpZ0V4NThoN1JaSzFtRTdmdEFJeWZDZkoxa0FvSVdZTDZUWFlLNVpEdUk?oc=5)
 
 2026-12-18 <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">心肌病</span>
@@ -91,6 +127,36 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [早期肺癌開刀就沒事？醫師揭術後復發風險 標靶納健保成抗癌助力 - LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxNRHJGYlZoMTU3S2hlMmN5aWFpam9SVlBERVdJYnFMZjBqRlhyMHV0TnY1b2V0VmtpYnRyYXJJTlYzUVU0bDluSU4wUnlRRDlVeTJYWmFNQUFwdXBHZGtRQWFQdzh6ZkRuSzU1aEE4cW9NS25PNnlYZ1o4dUk1bmQzWmVVaWNHdWJ5STEtUHgzeW1iaU5zNTNGUFRzQVN4NlVYQ0hONlUzZzRpeEFyV2p5a20tQl9HMExHMjRXcVpKRWRLWHc3ZkVveU5sV0UxbURHZWtpdVVQMU5HRnRzMk5lZ3IzR0ZCalF2TWF4amhqSFYzYWdxS2M5N0JmOWNYdE5tVHhGMVk1U3N4Yi0zeEZTVDh6NkNGdHgyT1hlZDg0QUs3UGNLelVoWHhIVnEzTmR5YjhXb1ZrUEhXSTJOZ3M4XzRjT3o2N1pxOVFrWTk5OV9Iekp1MXhnY25SLVVDbHpRREQySXBFcjRCSjdKRDExZG45OHJYOFI5bE1JRUVSVm9TLVhGQmo1UnFTZlRYLXdpNVJaQ19keDRpdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxNRHJGYlZoMTU3S2hlMmN5aWFpam9SVlBERVdJYnFMZjBqRlhyMHV0TnY1b2V0VmtpYnRyYXJJTlYzUVU0bDluSU4wUnlRRDlVeTJYWmFNQUFwdXBHZGtRQWFQdzh6ZkRuSzU1aEE4cW9NS25PNnlYZ1o4dUk1bmQzWmVVaWNHdWJ5STEtUHgzeW1iaU5zNTNGUFRzQVN4NlVYQ0hONlUzZzRpeEFyV2p5a20tQl9HMExHMjRXcVpKRWRLWHc3ZkVveU5sV0UxbURHZWtpdVVQMU5HRnRzMk5lZ3IzR0ZCalF2TWF4amhqSFYzYWdxS2M5N0JmOWNYdE5tVHhGMVk1U3N4Yi0zeEZTVDh6NkNGdHgyT1hlZDg0QUs3UGNLelVoWHhIVnEzTmR5YjhXb1ZrUEhXSTJOZ3M4XzRjT3o2N1pxOVFrWTk5OV9Iekp1MXhnY25SLVVDbHpRREQySXBFcjRCSjdKRDExZG45OHJYOFI5bE1JRUVSVm9TLVhGQmo1UnFTZlRYLXdpNVJaQ19keDRpdw?oc=5)
+
+---
+
+### [年省百萬！早期肺癌術後標靶納給付，降近８成復發風險](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QeG1NbC1OTGpNOGdFcE9HYWFxQWZkNUU3OV9aZFBCVVp1aTVmcnd6QmR6MkJ0ZnFRM1V1Ry1DN1VaRnZLXzJvdzU4Q09CUlFkY1Z4Y2cyNA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
+
+來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QeG1NbC1OTGpNOGdFcE9HYWFxQWZkNUU3OV9aZFBCVVp1aTVmcnd6QmR6MkJ0ZnFRM1V1Ry1DN1VaRnZLXzJvdzU4Q09CUlFkY1Z4Y2cyNA?oc=5)
+
+---
+
+### [癌症新藥健保給付攻健康台灣接軌國際從晚期到早期完善肺癌精準治療拼圖| 特別企劃](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwSVVicC1FNGkxaGxSVWxPdGJiYzJWVFd4aW9wSkdNOGZjTXNQMTVhTm53VG5EazFtWC16MnZVYlU4VlMybDBFRw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
+
+來源: [Newtalk新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwSVVicC1FNGkxaGxSVWxPdGJiYzJWVFd4aW9wSkdNOGZjTXNQMTVhTm53VG5EazFtWC16MnZVYlU4VlMybDBFRw?oc=5)
+
+---
+
 ### [穿戴裝置追蹤血癌患者步數 美學會發表居家連續監測成果 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQUG5DajJxMVJJMHNJQUJpNUpBMTV5MU5BTUpEdzZRbTkxTHRlY1lvVm9tSlNFeVlLdF9wZ3M1WE1PWVZnYnVJbGpxVUc3R3RTR0lLVF9jRXJwOHp2Vzc3RHhWV0Q1OTNBcHhsRE5BSjNHa0cxV3RFMW5EdWVmRHVHWUJFNVN3MU5ZREd5NjVFeXFqQ3k3aGRDcDZzbmNUWW5Yc0o4TFI3UDlYRC1oRkN1OE43RmRSQUFEU0ZUaF9qOFpnNUxOTlVia0c1bTVhUUY2R0dzZ05jUUljTGJqT19pMFV0Q0J4YVlOeXNrcE0yVXh4bVYwOEdnMUFyb1ZXSkxDaExGbWhvUG1Ha3NnZTRybVRwbjBfMmxhSURaYmpDbFVSMEJtT2lXSHJ1UFlBdWhDdmFuc2FKOVI0MnNJODBPX21QeG5IRDNxcTNRWDlhQWJhV0dVSGR3RWw0Y1JxUG10bTF5S2VaMHpzMTJzanRsTmJGQTY?oc=5)
 
 2026-12-17 <span class="news-indication-tag">血癌</span>
@@ -98,6 +164,36 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQUG5DajJxMVJJMHNJQUJpNUpBMTV5MU5BTUpEdzZRbTkxTHRlY1lvVm9tSlNFeVlLdF9wZ3M1WE1PWVZnYnVJbGpxVUc3R3RTR0lLVF9jRXJwOHp2Vzc3RHhWV0Q1OTNBcHhsRE5BSjNHa0cxV3RFMW5EdWVmRHVHWUJFNVN3MU5ZREd5NjVFeXFqQ3k3aGRDcDZzbmNUWW5Yc0o4TFI3UDlYRC1oRkN1OE43RmRSQUFEU0ZUaF9qOFpnNUxOTlVia0c1bTVhUUY2R0dzZ05jUUljTGJqT19pMFV0Q0J4YVlOeXNrcE0yVXh4bVYwOEdnMUFyb1ZXSkxDaExGbWhvUG1Ha3NnZTRybVRwbjBfMmxhSURaYmpDbFVSMEJtT2lXSHJ1UFlBdWhDdmFuc2FKOVI0MnNJODBPX21QeG5IRDNxcTNRWDlhQWJhV0dVSGR3RWw0Y1JxUG10bTF5S2VaMHpzMTJzanRsTmJGQTY?oc=5)
+
+---
+
+### [早期EGFR肺癌術後標靶輔助治療12月起納健保 估3,500人受惠](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPOFNLVXVkMUlhWnFFVVlzeXhXQVBqU2tCVTBySnpUSUtTRUlINENkVFBmOC10R2ZhNWVtMkUteGtwYl93dGdWVTVvM3pDV3dUbFBaX3RR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPOFNLVXVkMUlhWnFFVVlzeXhXQVBqU2tCVTBySnpUSUtTRUlINENkVFBmOC10R2ZhNWVtMkUteGtwYl93dGdWVTVvM3pDV3dUbFBaX3RR?oc=5)
+
+---
+
+### [早期肺癌術後恐復發 健保12月起給付標靶輔助治療](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTMDlTV0Qwd0lEaWJNYm5aTmtwMG43VXVzTG5XSEt3enpDN050RV9jVWJQZTR6Um1mYXVhVjR5SVktcWN1Yk9GOTlSN2RUekNZ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
+
+來源: [https://bravo-idea.com.tw/](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTMDlTV0Qwd0lEaWJNYm5aTmtwMG43VXVzTG5XSEt3enpDN050RV9jVWJQZTR6Um1mYXVhVjR5SVktcWN1Yk9GOTlSN2RUekNZ?oc=5)
+
+---
+
+### [早期肺癌術後也有復發風險！健保12月起納入標靶輔助治療，符合條件每年省115萬元 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTNwLUVEUGZMamZ6TjJFUG50Y1ZUcUhrMDhmb3NUamFkcHlUU1hUd3R0QW5weGVWVWpCN2ZpXzlzeXlwTFNNR3cxYXJHRThvOGZRZnJMM29UR0xUZXlOQ3dPbDRzRkpVTVlLcUxuQ2U1enFBOFBFaTQwTVFOTlpBSlBXbjFyZ29YbEpIR1JzRndsZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTNwLUVEUGZMamZ6TjJFUG50Y1ZUcUhrMDhmb3NUamFkcHlUU1hUd3R0QW5weGVWVWpCN2ZpXzlzeXlwTFNNR3cxYXJHRThvOGZRZnJMM29UR0xUZXlOQ3dPbDRzRkpVTVlLcUxuQ2U1enFBOFBFaTQwTVFOTlpBSlBXbjFyZ29YbEpIR1JzRndsZw?oc=5)
 
 ---
 
@@ -448,96 +544,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1nSFBOQjh0VEFJaEgwY2hlMVRqTl81TnFfR3BfY2ZjaEEyWThyTjFFRTBBcE53MUJRbmtMczRfT3Q5SkFjTlczN2QyZjZnSjV3WWlfUUE3SzlHeFZoNHFrWWpxeFZNX0oxeENKcmttWFY?oc=5)
-
----
-
-### [全身痠痛數月跑遍多家醫院未改善 員榮醫院檢查揪出婦人肺癌骨轉移](https://news.google.com/rss/articles/CBMivANBVV95cUxPT3ZhT1d5X194bGdWYm5BZk5KMGlpQkRtbUtEU292N0J0T0p2UzlyMEtaWUF2X2hhNTg2VXZUdTNfSXdHc0tfaVJHdU9QQy0ySlpLNHotNGxCbkV4ZTJGTkFmY0pxRnhpZGlmZzBqbUFoUkp0dDVMQmlsbFRHUS01WHNIMS1pZTR3a3RmbUVYTTdBT1dyM0toR2Z3WDhxNHMyc2ZsVWk1T05YMjlIZjgxZjhqZ0FDSjR1YlNVd25kSjlLQzlWWnJJa3BHUmFTdjFnVERrcERZUWpDTVpfYUlsX3lldkd5SExjM2kxdkVTSkxLNXdDTEJvcWtneGFGeUt3cDJfbnBBWi1tTmtScUk4SldKT3JucVdSbWFnSkVWYjRBYjFTWHBBVVZFOHpKQnB3WDBWdlp4UGRqcXlqOW16OHAyNE1ULUJSOEZvNnRLd2NQRW1GSEJXcUg5a3p3R3hvck9sNFI1a05wZk4wbmhmMmpuc1hqdnRfN3V6NjN4eUFjbVJaa1ZiYXFUV3dTOVJ3VjhZRkFkcHlobFVuRjhDQ19DX2FtYkUwMjJ6bDBEN3l3dXRISy12bVBJNXQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivANBVV95cUxPT3ZhT1d5X194bGdWYm5BZk5KMGlpQkRtbUtEU292N0J0T0p2UzlyMEtaWUF2X2hhNTg2VXZUdTNfSXdHc0tfaVJHdU9QQy0ySlpLNHotNGxCbkV4ZTJGTkFmY0pxRnhpZGlmZzBqbUFoUkp0dDVMQmlsbFRHUS01WHNIMS1pZTR3a3RmbUVYTTdBT1dyM0toR2Z3WDhxNHMyc2ZsVWk1T05YMjlIZjgxZjhqZ0FDSjR1YlNVd25kSjlLQzlWWnJJa3BHUmFTdjFnVERrcERZUWpDTVpfYUlsX3lldkd5SExjM2kxdkVTSkxLNXdDTEJvcWtneGFGeUt3cDJfbnBBWi1tTmtScUk4SldKT3JucVdSbWFnSkVWYjRBYjFTWHBBVVZFOHpKQnB3WDBWdlp4UGRqcXlqOW16OHAyNE1ULUJSOEZvNnRLd2NQRW1GSEJXcUg5a3p3R3hvck9sNFI1a05wZk4wbmhmMmpuc1hqdnRfN3V6NjN4eUFjbVJaa1ZiYXFUV3dTOVJ3VjhZRkFkcHlobFVuRjhDQ19DX2FtYkUwMjJ6bDBEN3l3dXRISy12bVBJNXQ?oc=5)
-
----
-
-### [全身肢痠痛 七旬婦就醫揪出肺癌骨骼轉移作祟](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1obEZhcmNfUlVvZWs1OVliRHpfdmZEUUlkX1lWR2tjUjU1bDFnZklmSnAwem41SVRvQl9nM21IVUdCNFAtWW9Wa0ZoUnI3dw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
-
-來源: [記者爆料網](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1obEZhcmNfUlVvZWs1OVliRHpfdmZEUUlkX1lWR2tjUjU1bDFnZklmSnAwem41SVRvQl9nM21IVUdCNFAtWW9Wa0ZoUnI3dw?oc=5)
-
----
-
-### [破解血癌抗藥性密碼 歐洲研究委員會挹注 200 萬歐元探討細胞記憶 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNb2dXUmRoSVlZa0ppWEJtMV9UU1lpeDEtNDFIVkZHWlN6QjdTOXROcEFIZjEtQWduZGFwZG5KVmNiZDdJdEEtX2wzY2dpMWxQYTNzcVFmVWJzMkcxNjBWU1dXLVBVUE52MDdJRmw4ekI4eHVVU2M4UFBzSTVaWHRYeTJ4bFZ2ZDcydFZsR0dyaHBIMnNueE1ZZnFBRFczM2tldm5SQTM2bmRJZklBSy1jWXhEeWkweGFMWVlnRUUtZGNGT2FZMHZNcWR2SlVITzJOWWVMZ2FMaGlzbzVGUGZuN042V3FScmJTZ1pVT1RSUDd3Z2xJZlV0bFAtU1gtZ2JkVXZqemlJVTVTWTExbTh1VWFSSGtMYkdMbkFyLXMtakl3cUdyRVBuenZ4N3I4TlZNUHBiT2liVkk3T0pvek9CN2lCZ0VzZlpYNEdOSVl4UVhXSnRmU3N1NlYtcm40N3lrUC0xZGZROEprVGtLV2xF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNb2dXUmRoSVlZa0ppWEJtMV9UU1lpeDEtNDFIVkZHWlN6QjdTOXROcEFIZjEtQWduZGFwZG5KVmNiZDdJdEEtX2wzY2dpMWxQYTNzcVFmVWJzMkcxNjBWU1dXLVBVUE52MDdJRmw4ekI4eHVVU2M4UFBzSTVaWHRYeTJ4bFZ2ZDcydFZsR0dyaHBIMnNueE1ZZnFBRFczM2tldm5SQTM2bmRJZklBSy1jWXhEeWkweGFMWVlnRUUtZGNGT2FZMHZNcWR2SlVITzJOWWVMZ2FMaGlzbzVGUGZuN042V3FScmJTZ1pVT1RSUDd3Z2xJZlV0bFAtU1gtZ2JkVXZqemlJVTVTWTExbTh1VWFSSGtMYkdMbkFyLXMtakl3cUdyRVBuenZ4N3I4TlZNUHBiT2liVkk3T0pvek9CN2lCZ0VzZlpYNEdOSVl4UVhXSnRmU3N1NlYtcm40N3lrUC0xZGZROEprVGtLV2xF?oc=5)
-
----
-
-### [才23歲就走了！越南美妝網紅血癌病逝 生前揭2大壞習慣](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX1lPc0lzdGxQV29ERDR5NGQ5VHFuS3Q3cDM0SktsTEZIaGlad0g5aUZNZy0tR1BBSlQybXhiME1OSzZ2cGlFZ2kyNFNXRnU3WGxGNnM1X1BxemxvNXF1a2NrRzdIc2dzdU01b29RdTQ0aHJyLWgtYUgtWm5nQUJ5aXJhUmN4MG9qcUE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX1lPc0lzdGxQV29ERDR5NGQ5VHFuS3Q3cDM0SktsTEZIaGlad0g5aUZNZy0tR1BBSlQybXhiME1OSzZ2cGlFZ2kyNFNXRnU3WGxGNnM1X1BxemxvNXF1a2NrRzdIc2dzdU01b29RdTQ0aHJyLWgtYUgtWm5nQUJ5aXJhUmN4MG9qcUE?oc=5)
-
----
-
-### [23歲美妝網紅血癌病逝！生前曾揭「2壞習慣」 1700萬粉絲不捨慟別](https://news.google.com/rss/articles/CBMiSkFVX3lxTE03TnpuYi1XNU5HcEVZWTlBUG9IM01WakRHRzBpNVFuSUVoLTExM1VyWXJHVHYzVnpkYkhpTUpsUmxBalBlSHhhRmJR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE03TnpuYi1XNU5HcEVZWTlBUG9IM01WakRHRzBpNVFuSUVoLTExM1VyWXJHVHYzVnpkYkhpTUpsUmxBalBlSHhhRmJR?oc=5)
-
----
-
-### [23歲千萬美妝網紅血癌病逝！生前曾曝「2大壞習慣」 抗癌7個月仍不敵病魔](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pR3pTOXNxNlhDVzlWZjd5RmswMkdpWEExVWhjSXhUOFRTSUJETXpvczl3dERlb2VDWGZHUks5Y3JEbFNWaUlaQWp2TW81TUVYc3JmOXp5TXJEYXMy0gFiQVVfeXFMTUFDVFRtS2tybjR1TVlEbHhQSjNoZ3FOU2t5YkJBeHRUd1JINVZRT0FPaWxES0dnN3czNmw4LWxpR2JoOXRFczVPQUFkdHItTmx4Mzl5dW82WXhLZXRRcFN4cFE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pR3pTOXNxNlhDVzlWZjd5RmswMkdpWEExVWhjSXhUOFRTSUJETXpvczl3dERlb2VDWGZHUks5Y3JEbFNWaUlaQWp2TW81TUVYc3JmOXp5TXJEYXMy0gFiQVVfeXFMTUFDVFRtS2tybjR1TVlEbHhQSjNoZ3FOU2t5YkJBeHRUd1JINVZRT0FPaWxES0dnN3czNmw4LWxpR2JoOXRFczVPQUFkdHItTmx4Mzl5dW82WXhLZXRRcFN4cFE?oc=5) · [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lWkU4TVhRRzVhOGZYVjYzQW5ZQkVfZ3BJa1BtNldyQmowbm9zWF9OcDZPbThXTmRvODVON3ZuVVJGMkNZZ3VKMVVtOGdCRnVrMEpXNVRmd21tZw?oc=5)
-
----
-
-### [美國必治妥施貴寶18億美元現金收購Halia Therapeutics，押注血癌新藥 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1sSW1yR054WC0tUnllNnRZV2h0MWE3Ym16UlhDTVdxczQydWljR0RLSnlPdjlWdWtQb0N5bzQyQVl0NVVtY0xQeDQ1X2JtSHhvMVFHNng3YjU4M2c1Q21HTmVMN1p0NkFTQjY2TmNnTUxQbVdYT2tMb1BR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1sSW1yR054WC0tUnllNnRZV2h0MWE3Ym16UlhDTVdxczQydWljR0RLSnlPdjlWdWtQb0N5bzQyQVl0NVVtY0xQeDQ1X2JtSHhvMVFHNng3YjU4M2c1Q21HTmVMN1p0NkFTQjY2TmNnTUxQbVdYT2tMb1BR?oc=5)
-
----
-
-### [討論牆| 戰勝血癌強勢回歸！「巧克力歐巴」車炫承抗癌成功，合體宣美重現Waterbomb 經典名場面 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rc3ljSTlRWkpBU3dyY0w2ZjFMRy1Md3FxcWx4Z19HVmZHTDZBMGdCOVJJYk9weEpldl9aWlo3dzJRMHRQQ2luaW1ySURDSG00Wi0yTzBONWVXN2RNMjVVVGJhZ2Q?oc=5)
-
-2026-12-10 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rc3ljSTlRWkpBU3dyY0w2ZjFMRy1Md3FxcWx4Z19HVmZHTDZBMGdCOVJJYk9weEpldl9aWlo3dzJRMHRQQ2luaW1ySURDSG00Wi0yTzBONWVXN2RNMjVVVGJhZ2Q?oc=5)
-
----
-
-### [【即時新聞】傳必治妥施貴寶(BMY)擬斥資20億美元，併購血癌生技公司！](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZnBMZVRlcndJQUpBZ0ctajVRanRtcGpybDdObl81a3YzeVVhbTNHdEtuc0F6OVV1cVAzSU5WQ3U5ejNleUF4U3FZUktzQUdubnE0SGlicl9lUmQyY1N2S1d0Z04yTzVXdWUxczdRbXNRUllzWlN6V3Q2LTh5MjMtMFJKaTV6U0hybnkxU29PcUs?oc=5)
-
-2026-12-10 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZnBMZVRlcndJQUpBZ0ctajVRanRtcGpybDdObl81a3YzeVVhbTNHdEtuc0F6OVV1cVAzSU5WQ3U5ejNleUF4U3FZUktzQUdubnE0SGlicl9lUmQyY1N2S1d0Z04yTzVXdWUxczdRbXNRUllzWlN6V3Q2LTh5MjMtMFJKaTV6U0hybnkxU29PcUs?oc=5)
 
 ---
 

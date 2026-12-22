@@ -38,16 +38,6 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（10 則）
 
-### [醫療室｜青光眼難逆轉 早期篩查避風險](https://news.google.com/rss/articles/CBMihwJBVV95cUxPV2RRdDdWdTZXYWxUX2dTNF91WngzdEFTd1YxQTFGbjJ4aTZJLWdVc3VFa1hpQ0pMaGJhbEZES1RROVJlSGhEMzJCTE04MXVmWFplcUE4LXV0QV90Z2dSRllPNE1SYmxIMDJKbVdjalRrc2N3dEZsaExTeVFMcUhxTFRzMktJWExWTWRqVXpPVzdJZTQtSDB3SHdyeGhwU3l5Ty1QQVZadWZRQVZ1S1J6MUs3QUxlMHRDeXRNNm1sQ3dUZlI1MWNWRHRucFZpeklaYmM5VGl0VUlZMDNrdTNKOHRsbzlaSmJVMk9OdnNURzFDUUtQNTd3dV94bTZWd3hZem14M2dhNA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">青光眼</span>
-
-<span class="news-basis">對應：「青光眼」→ 預測適應症「青光眼 (glaucoma)」（L5）</span>
-
-來源: [TVB](https://news.google.com/rss/articles/CBMihwJBVV95cUxPV2RRdDdWdTZXYWxUX2dTNF91WngzdEFTd1YxQTFGbjJ4aTZJLWdVc3VFa1hpQ0pMaGJhbEZES1RROVJlSGhEMzJCTE04MXVmWFplcUE4LXV0QV90Z2dSRllPNE1SYmxIMDJKbVdjalRrc2N3dEZsaExTeVFMcUhxTFRzMktJWExWTWRqVXpPVzdJZTQtSDB3SHdyeGhwU3l5Ty1QQVZadWZRQVZ1S1J6MUs3QUxlMHRDeXRNNm1sQ3dUZlI1MWNWRHRucFZpeklaYmM5VGl0VUlZMDNrdTNKOHRsbzlaSmJVMk9OdnNURzFDUUtQNTd3dV94bTZWd3hZem14M2dhNA?oc=5)
-
----
-
 ### [醫療室｜青光眼難逆轉 早期篩查避風險](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHlqaXI0VGd3S0xQNUpmTl9rREZ2czJ3a1JpS0dZLTU1VVZZSENKeUpZZGVzc2hnRVdBSE9Kd1NYdWd5NVJ4NUV1WmxOT0RGZjNBdnVzaloybXMzRzFxZW9XUnlHUS11dTFlS2VqeWlOaE5fdHpIcEtPS082QzJib09zakJuOWl1b0h6T2JxVUtNdTd4Um5OeDhSZWpKa211YWJpU0I3UEpQejFIYXdMZk14WlpUMDhJcHFfd01PTFFGRVZ3aUUzNGtwN1JGLWVTcmNaekxsSHhKOUhXcXpla1UtZ2FHN0YwSjNuU1pUenM2UksyOUhwSjU1WWFGcW11aElhMzlYSQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">青光眼</span>
@@ -55,6 +45,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「青光眼」→ 預測適應症「青光眼 (glaucoma)」（L5）</span>
 
 來源: [TVB](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHlqaXI0VGd3S0xQNUpmTl9rREZ2czJ3a1JpS0dZLTU1VVZZSENKeUpZZGVzc2hnRVdBSE9Kd1NYdWd5NVJ4NUV1WmxOT0RGZjNBdnVzaloybXMzRzFxZW9XUnlHUS11dTFlS2VqeWlOaE5fdHpIcEtPS082QzJib09zakJuOWl1b0h6T2JxVUtNdTd4Um5OeDhSZWpKa211YWJpU0I3UEpQejFIYXdMZk14WlpUMDhJcHFfd01PTFFGRVZ3aUUzNGtwN1JGLWVTcmNaekxsSHhKOUhXcXpla1UtZ2FHN0YwSjNuU1pUenM2UksyOUhwSjU1WWFGcW11aElhMzlYSQ?oc=5)
+
+---
+
+### [醫療室｜青光眼難逆轉 早期篩查避風險](https://news.google.com/rss/articles/CBMihwJBVV95cUxPV2RRdDdWdTZXYWxUX2dTNF91WngzdEFTd1YxQTFGbjJ4aTZJLWdVc3VFa1hpQ0pMaGJhbEZES1RROVJlSGhEMzJCTE04MXVmWFplcUE4LXV0QV90Z2dSRllPNE1SYmxIMDJKbVdjalRrc2N3dEZsaExTeVFMcUhxTFRzMktJWExWTWRqVXpPVzdJZTQtSDB3SHdyeGhwU3l5Ty1QQVZadWZRQVZ1S1J6MUs3QUxlMHRDeXRNNm1sQ3dUZlI1MWNWRHRucFZpeklaYmM5VGl0VUlZMDNrdTNKOHRsbzlaSmJVMk9OdnNURzFDUUtQNTd3dV94bTZWd3hZem14M2dhNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 預測適應症「青光眼 (glaucoma)」（L5）</span>
+
+來源: [TVB](https://news.google.com/rss/articles/CBMihwJBVV95cUxPV2RRdDdWdTZXYWxUX2dTNF91WngzdEFTd1YxQTFGbjJ4aTZJLWdVc3VFa1hpQ0pMaGJhbEZES1RROVJlSGhEMzJCTE04MXVmWFplcUE4LXV0QV90Z2dSRllPNE1SYmxIMDJKbVdjalRrc2N3dEZsaExTeVFMcUhxTFRzMktJWExWTWRqVXpPVzdJZTQtSDB3SHdyeGhwU3l5Ty1QQVZadWZRQVZ1S1J6MUs3QUxlMHRDeXRNNm1sQ3dUZlI1MWNWRHRucFZpeklaYmM5VGl0VUlZMDNrdTNKOHRsbzlaSmJVMk9OdnNURzFDUUtQNTd3dV94bTZWd3hZem14M2dhNA?oc=5)
 
 ---
 

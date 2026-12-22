@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Tadalafil 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/tadalafil/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Tadalafil 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Tadalafil 有什麼相關新聞？">
-<strong>Tadalafil</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Tadalafil</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/tadalafil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（11 則）
 
 ### [2376 技嘉 - 早說了！柳下惠陽痿機率比技嘉高1萬倍....... - 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uSEpyZFVLVmtacGxrd3B2SEFfSDc3V01Ld095RnJnY1RwcllfRmNiRldZcmJHN2lBS3ZmQl9QSXN1YUNyVnp0QkV4NHppbFMzM0tCaHZvekU?oc=5)
 
@@ -149,16 +149,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「勃起功能障礙」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pUk51M1B5ZFhvSVFvUXlWQWt2SmJxd1lLd09pai1WRnQ1SDk0U2N6X2pOeExCbWU1NG0taFlhTDBfUTFTNW1Td3ZnQ05aT2VqeUloWVU1b05LMFBBWS1Hcnp30gFnQVVfeXFMTnpCVkRpeUtIMUNXbzJCYzVEbHRZR0hLUXRUcVhrcFh3TTBxd3h3LVVPeDR3TUVIVzhFUDl5aXRKQ21rRDU5cl9sUUxwcHlxaC04b2dJdW5ZcF93UUY3bmQ2cTRmWDREMA?oc=5)
-
----
-
-### [肺動脈高壓新藥ALG-801獲歐盟孤兒藥資格認定](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdGxOdFFvc29DUUhnTFh4T2QyaDNFZ0tvU0RWYW1Yclc5djduZjRsdlllekFfdGVGVUlNUkZuZ1IwMjdJZVd2NHBTejN3NzF1alJTWjdmOHZsRWpsLUdoRg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">肺動脈高壓</span>
-
-<span class="news-basis">對應：「肺動脈高壓」→ 原適應症</span>
-
-來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdGxOdFFvc29DUUhnTFh4T2QyaDNFZ0tvU0RWYW1Yclc5djduZjRsdlllekFfdGVGVUlNUkZuZ1IwMjdJZVd2NHBTejN3NzF1alJTWjdmOHZsRWpsLUdoRg?oc=5)
 
 ---
 

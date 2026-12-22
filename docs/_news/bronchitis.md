@@ -3,9 +3,9 @@ layout: default
 title: "支氣管炎 (bronchitis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "支氣管炎 (bronchitis) 的相關健康新聞報導。1 則新聞、32 個相關藥物。"
+description: "支氣管炎 (bronchitis) 的相關健康新聞報導。1 則新聞、37 個相關藥物。"
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 ---
 
 # 支氣管炎 (bronchitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="支氣管炎 (bronchitis) 有什麼相關新聞？">
-<strong>支氣管炎 (bronchitis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，32 個相關藥物。
+<strong>支氣管炎 (bronchitis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，37 個相關藥物。
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "不寧腿症候群 (restless legs syndrome) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "不寧腿症候群 (restless legs syndrome) 的相關健康新聞報導。2 則新聞、10 個相關藥物。"
+description: "不寧腿症候群 (restless legs syndrome) 的相關健康新聞報導。2 則新聞、12 個相關藥物。"
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-22
 ---
 
 # 不寧腿症候群 (restless legs syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="不寧腿症候群 (restless legs syndrome) 有什麼相關新聞？">
-<strong>不寧腿症候群 (restless legs syndrome)</strong> 目前有 <strong>2 則</strong>相關新聞報導，10 個相關藥物。
+<strong>不寧腿症候群 (restless legs syndrome)</strong> 目前有 <strong>2 則</strong>相關新聞報導，12 個相關藥物。
 </p>
 
 <div class="key-takeaway">

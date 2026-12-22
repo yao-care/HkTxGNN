@@ -3,9 +3,9 @@ layout: default
 title: "牙齦萎縮 (gingival recession) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "牙齦萎縮 (gingival recession) 的相關健康新聞報導。1 則新聞、1 個相關藥物。"
+description: "牙齦萎縮 (gingival recession) 的相關健康新聞報導。1 則新聞、2 個相關藥物。"
 permalink: /news/gingival-recession/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 牙齦萎縮 (gingival recession) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="牙齦萎縮 (gingival recession) 有什麼相關新聞？">
-<strong>牙齦萎縮 (gingival recession)</strong> 目前有 <strong>1 則</strong>相關新聞報導，1 個相關藥物。
+<strong>牙齦萎縮 (gingival recession)</strong> 目前有 <strong>1 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">

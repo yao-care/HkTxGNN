@@ -61,12 +61,12 @@
     {
       "url": "/news/acitretin/",
       "title": "Acitretin 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/acyclovir/": [
@@ -85,12 +85,24 @@
     {
       "url": "/news/adapalene/",
       "title": "Adapalene 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
+    }
+  ],
+  "/drugs/adrenaline/": [
+    {
+      "url": "/news/adrenaline/",
+      "title": "Adrenaline 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/obstructive-lung-disease/",
+      "title": "阻塞性肺病 (obstructive lung disease) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/aflibercept/": [
@@ -463,7 +475,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -518,12 +530,12 @@
     {
       "url": "/news/bexarotene/",
       "title": "Bexarotene 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/bicalutamide/": [
@@ -922,17 +934,17 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Chlorambucil 相關新聞",
-      "count": 39
+      "count": 48
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 38
+      "count": 47
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "非小細胞肺癌 (non-small cell lung carcinoma) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/chlordiazepoxide/": [
@@ -1043,12 +1055,12 @@
     {
       "url": "/news/cimetidine/",
       "title": "Cimetidine 相關新聞",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     },
     {
       "url": "/news/peptic-ulcer-perforation/",
@@ -1152,19 +1164,19 @@
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/clobetasone/": [
     {
       "url": "/news/clobetasone/",
       "title": "Clobetasone 相關新聞",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/nephrotic-syndrome/",
@@ -1268,12 +1280,12 @@
     {
       "url": "/news/clotrimazole/",
       "title": "Clotrimazole 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/clozapine/": [
@@ -1379,7 +1391,7 @@
     {
       "url": "/news/cycloserine/",
       "title": "Cycloserine 相關新聞",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/insomnia/",
@@ -1388,8 +1400,8 @@
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     },
     {
       "url": "/news/conjunctivitis/",
@@ -1450,12 +1462,12 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 38
+      "count": 47
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "非小細胞肺癌 (non-small cell lung carcinoma) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/daptomycin/": [
@@ -1506,17 +1518,17 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 38
+      "count": 47
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "非小細胞肺癌 (non-small cell lung carcinoma) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/decitabine/": [
@@ -1564,24 +1576,24 @@
     {
       "url": "/news/desogestrel/",
       "title": "Desogestrel 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/desoximetasone/": [
     {
       "url": "/news/desoximetasone/",
       "title": "Desoximetasone 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia-areata/",
@@ -1703,6 +1715,18 @@
       "count": 1
     }
   ],
+  "/drugs/dl-methionine/": [
+    {
+      "url": "/news/dl-methionine/",
+      "title": "Dl-Methionine 相關新聞",
+      "count": 4
+    },
+    {
+      "url": "/news/acne/",
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
+    }
+  ],
   "/drugs/dobutamine/": [
     {
       "url": "/news/dobutamine/",
@@ -1789,7 +1813,7 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline 相關新聞",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/pneumonia/",
@@ -1798,8 +1822,8 @@
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
@@ -1973,7 +1997,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 38
+      "count": 47
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1983,7 +2007,7 @@
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "非小細胞肺癌 (non-small cell lung carcinoma) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/erdafitinib/": [
@@ -2019,7 +2043,12 @@
     {
       "url": "/news/etelcalcetide/",
       "title": "Etelcalcetide 相關新聞",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/varicose-disease/",
+      "title": "靜脈曲張 (varicose disease) 相關新聞",
+      "count": 3
     },
     {
       "url": "/news/hyperphosphatemia/",
@@ -2160,12 +2189,12 @@
     {
       "url": "/news/famotidine/",
       "title": "Famotidine 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/felodipine/": [
@@ -2291,12 +2320,12 @@
     {
       "url": "/news/fludrocortisone/",
       "title": "Fludrocortisone 相關新聞",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/eye-disease/",
@@ -2445,7 +2474,7 @@
     {
       "url": "/news/fulvestrant/",
       "title": "Fulvestrant 相關新聞",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2454,25 +2483,25 @@
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/gefitinib/": [
     {
       "url": "/news/gefitinib/",
       "title": "Gefitinib 相關新聞",
-      "count": 39
+      "count": 48
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 38
+      "count": 47
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "非小細胞肺癌 (non-small cell lung carcinoma) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/gemcitabine/": [
@@ -2520,12 +2549,12 @@
     {
       "url": "/news/ginseng/",
       "title": "Ginseng 相關新聞",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -2634,12 +2663,12 @@
     {
       "url": "/news/halometasone/",
       "title": "Halometasone 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/hemin/": [
@@ -3036,12 +3065,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Ketoconazole 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/ketoprofen/": [
@@ -3088,6 +3117,18 @@
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "強迫症 (obsessive-compulsive disorder) 相關新聞",
       "count": 2
+    }
+  ],
+  "/drugs/lactose/": [
+    {
+      "url": "/news/lactose/",
+      "title": "Lactose 相關新聞",
+      "count": 3
+    },
+    {
+      "url": "/news/varicose-disease/",
+      "title": "靜脈曲張 (varicose disease) 相關新聞",
+      "count": 3
     }
   ],
   "/drugs/lactulose/": [
@@ -3300,18 +3341,30 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Levonorgestrel 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/lidocaine/": [
     {
       "url": "/news/lidocaine/",
       "title": "Lidocaine 相關新聞",
+      "count": 3
+    },
+    {
+      "url": "/news/nephrotic-syndrome/",
+      "title": "腎病綜合症 (nephrotic syndrome) 相關新聞",
+      "count": 3
+    }
+  ],
+  "/drugs/lignocaine/": [
+    {
+      "url": "/news/lignocaine/",
+      "title": "Lignocaine 相關新聞",
       "count": 3
     },
     {
@@ -3372,17 +3425,17 @@
     {
       "url": "/news/lorlatinib/",
       "title": "Lorlatinib 相關新聞",
-      "count": 39
+      "count": 48
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 38
+      "count": 47
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "非小細胞肺癌 (non-small cell lung carcinoma) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/loxapine/": [
@@ -3428,12 +3481,12 @@
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     },
     {
       "url": "/news/her2-positive-breast-carcinoma/",
@@ -3445,12 +3498,12 @@
     {
       "url": "/news/mebendazole/",
       "title": "Mebendazole 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/meloxicam/": [
@@ -3540,7 +3593,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 38
+      "count": 47
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -3550,12 +3603,12 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "非小細胞肺癌 (non-small cell lung carcinoma) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/meropenem/": [
@@ -3620,12 +3673,12 @@
     {
       "url": "/news/methionine/",
       "title": "Methionine 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/methotrexate/": [
@@ -3647,7 +3700,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acute-lymphoblasticlymphocytic-leukemia/",
@@ -3659,17 +3712,17 @@
     {
       "url": "/news/methoxsalen/",
       "title": "Methoxsalen 相關新聞",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/metoclopramide/": [
@@ -3700,12 +3753,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Miconazole 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/midazolam/": [
@@ -3744,18 +3797,6 @@
       "count": 24
     }
   ],
-  "/drugs/minoxidil/": [
-    {
-      "url": "/news/minoxidil/",
-      "title": "Minoxidil 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/pulmonary-arterial-hypertension/",
-      "title": "肺動脈高壓 (pulmonary arterial hypertension) 相關新聞",
-      "count": 1
-    }
-  ],
   "/drugs/mitoxantrone/": [
     {
       "url": "/news/mitoxantrone/",
@@ -3765,7 +3806,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 38
+      "count": 47
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -3773,13 +3814,13 @@
       "count": 34
     },
     {
-      "url": "/news/head-and-neck-cancer/",
-      "title": "頭頸癌 (head and neck cancer) 相關新聞",
-      "count": 1
-    },
-    {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "非小細胞肺癌 (non-small cell lung carcinoma) 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/head-and-neck-cancer/",
+      "title": "頭頸癌 (head and neck cancer) 相關新聞",
       "count": 1
     }
   ],
@@ -3933,6 +3974,18 @@
       "url": "/news/anaphylaxis/",
       "title": "過敏性休克 (anaphylaxis) 相關新聞",
       "count": 4
+    }
+  ],
+  "/drugs/noradrenaline/": [
+    {
+      "url": "/news/noradrenaline/",
+      "title": "Noradrenaline 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/obstructive-lung-disease/",
+      "title": "阻塞性肺病 (obstructive lung disease) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/norepinephrine/": [
@@ -4210,12 +4263,12 @@
     {
       "url": "/news/pegaspargase/",
       "title": "Pegaspargase 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/pegfilgrastim/": [
@@ -4234,12 +4287,12 @@
     {
       "url": "/news/pembrolizumab/",
       "title": "Pembrolizumab 相關新聞",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 38
+      "count": 47
     },
     {
       "url": "/news/skin-cancer/",
@@ -4249,7 +4302,7 @@
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
       "title": "非小細胞肺癌 (non-small cell lung carcinoma) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/pemigatinib/": [
@@ -4828,7 +4881,7 @@
     {
       "url": "/news/resorcinol/",
       "title": "Resorcinol 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/dermatitis/",
@@ -4837,8 +4890,8 @@
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/revefenacin/": [
@@ -4908,7 +4961,7 @@
     {
       "url": "/news/rifampicin/",
       "title": "Rifampicin 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4917,8 +4970,8 @@
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     },
     {
       "url": "/news/conjunctivitis/",
@@ -4976,12 +5029,12 @@
     {
       "url": "/news/risdiplam/",
       "title": "Risdiplam 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -5386,17 +5439,12 @@
     {
       "url": "/news/tadalafil/",
       "title": "Tadalafil 相關新聞",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/erectile-dysfunction/",
       "title": "陽痿 (erectile dysfunction) 相關新聞",
       "count": 11
-    },
-    {
-      "url": "/news/pulmonary-arterial-hypertension/",
-      "title": "肺動脈高壓 (pulmonary arterial hypertension) 相關新聞",
-      "count": 1
     }
   ],
   "/drugs/tagraxofusp/": [
@@ -5489,6 +5537,18 @@
       "url": "/news/alopecia/",
       "title": "脫髮 (alopecia) 相關新聞",
       "count": 24
+    }
+  ],
+  "/drugs/teprotumumab/": [
+    {
+      "url": "/news/teprotumumab/",
+      "title": "Teprotumumab 相關新聞",
+      "count": 3
+    },
+    {
+      "url": "/news/varicose-disease/",
+      "title": "靜脈曲張 (varicose disease) 相關新聞",
+      "count": 3
     }
   ],
   "/drugs/terazosin/": [
@@ -5780,7 +5840,7 @@
     {
       "url": "/news/tretinoin/",
       "title": "Tretinoin 相關新聞",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -5794,8 +5854,8 @@
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/triamterene/": [
@@ -5814,12 +5874,12 @@
     {
       "url": "/news/trifarotene/",
       "title": "Trifarotene 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "痤瘡 (acne) 相關新聞",
-      "count": 3
+      "title": "青春痘 (acne) 相關新聞",
+      "count": 4
     }
   ],
   "/drugs/tropicamide/": [
@@ -5959,12 +6019,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Venetoclax 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/vernakalant/": [
@@ -6126,7 +6186,7 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Zanubrutinib 相關新聞",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -6136,7 +6196,7 @@
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
       "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/mantle-cell-lymphoma/",

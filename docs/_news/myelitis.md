@@ -3,9 +3,9 @@ layout: default
 title: "脊髓炎 (myelitis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "脊髓炎 (myelitis) 的相關健康新聞報導。2 則新聞、4 個相關藥物。"
+description: "脊髓炎 (myelitis) 的相關健康新聞報導。2 則新聞、5 個相關藥物。"
 permalink: /news/myelitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # 脊髓炎 (myelitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="脊髓炎 (myelitis) 有什麼相關新聞？">
-<strong>脊髓炎 (myelitis)</strong> 目前有 <strong>2 則</strong>相關新聞報導，4 個相關藥物。
+<strong>脊髓炎 (myelitis)</strong> 目前有 <strong>2 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "強迫症 (obsessive-compulsive disorder) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "強迫症 (obsessive-compulsive disorder) 的相關健康新聞報導。2 則新聞、6 個相關藥物。"
+description: "強迫症 (obsessive-compulsive disorder) 的相關健康新聞報導。2 則新聞、8 個相關藥物。"
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # 強迫症 (obsessive-compulsive disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="強迫症 (obsessive-compulsive disorder) 有什麼相關新聞？">
-<strong>強迫症 (obsessive-compulsive disorder)</strong> 目前有 <strong>2 則</strong>相關新聞報導，6 個相關藥物。
+<strong>強迫症 (obsessive-compulsive disorder)</strong> 目前有 <strong>2 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">

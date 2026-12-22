@@ -3,9 +3,9 @@ layout: default
 title: "痛風 (gout) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "痛風 (gout) 的相關健康新聞報導。17 則新聞、11 個相關藥物。"
+description: "痛風 (gout) 的相關健康新聞報導。17 則新聞、13 個相關藥物。"
 permalink: /news/gout/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 痛風 (gout) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="痛風 (gout) 有什麼相關新聞？">
-<strong>痛風 (gout)</strong> 目前有 <strong>17 則</strong>相關新聞報導，11 個相關藥物。
+<strong>痛風 (gout)</strong> 目前有 <strong>17 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">

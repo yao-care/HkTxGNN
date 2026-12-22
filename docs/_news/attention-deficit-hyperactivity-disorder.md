@@ -3,9 +3,9 @@ layout: default
 title: "過度活躍症 (attention deficit-hyperactivity disorder) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "過度活躍症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。1 則新聞、19 個相關藥物。"
+description: "過度活躍症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。1 則新聞、26 個相關藥物。"
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 ---
 
 # 過度活躍症 (attention deficit-hyperactivity disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="過度活躍症 (attention deficit-hyperactivity disorder) 有什麼相關新聞？">
-<strong>過度活躍症 (attention deficit-hyperactivity disorder)</strong> 目前有 <strong>1 則</strong>相關新聞報導，19 個相關藥物。
+<strong>過度活躍症 (attention deficit-hyperactivity disorder)</strong> 目前有 <strong>1 則</strong>相關新聞報導，26 個相關藥物。
 </p>
 
 <div class="key-takeaway">

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Telmisartan 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Telmisartan 相關新聞
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-21
 
 ### [肺科與心臟科整合評估能有效提升慢性阻塞性肺病患者心血管疾病檢出率](https://news.google.com/rss/articles/CBMixgJBVV95cUxNdXlKYlFscXFmcGRVUDZ4X3p1Q2g2cldJRGRVQkE4a180UUppa0hLZTNhc09CWVpNN3hld0kwcEFMdGYyU1IyYzIwLWRtcEpHWkFpYnltOUhjc1JBd0pyT0RnaGE1WVBPMzBLZUItemhtOUZmUnRCdm1CbGlRYTM4bmdHQ01ZbEFmZjVzY0F4WGxKR19ncXBYV05UbExZNFNrUTd6cmlfbEFHU3JFSnRHenFYbHdZTVViUUI5eVhMdm1wQzBpWkEtNGNlY3dwb0ZfSDFOZS1nX3RfTHlTMmZwWlcwUmVIdks3YXhBcWJ1QndrYkxHMWlwMHdjUHFqSzExNVF4d0ZwOTlDLVFMQUZGbXEzYURxTHA3TXBzVEMyU0pPMUdha2lfYkIyS3pwS2pRME82dlk4a3pjTk1jT3c1OXFVNVlFUQ?oc=5)
 
-2026-12-21 <span class="news-indication-tag">血管疾病</span> <span class="news-indication-tag">阻塞性肺病</span>
+2026-12-21 <span class="news-indication-tag">阻塞性肺病</span> <span class="news-indication-tag">血管疾病</span>
 
 <span class="news-basis">對應：「血管疾病」→ 原適應症</span>
 

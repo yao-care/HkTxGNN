@@ -3,9 +3,9 @@ layout: default
 title: "睡眠障礙 (insomnia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "睡眠障礙 (insomnia) 的相關健康新聞報導。16 則新聞、19 個相關藥物。"
+description: "睡眠障礙 (insomnia) 的相關健康新聞報導。16 則新聞、21 個相關藥物。"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 睡眠障礙 (insomnia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="睡眠障礙 (insomnia) 有什麼相關新聞？">
-<strong>睡眠障礙 (insomnia)</strong> 目前有 <strong>16 則</strong>相關新聞報導，19 個相關藥物。
+<strong>睡眠障礙 (insomnia)</strong> 目前有 <strong>16 則</strong>相關新聞報導，21 個相關藥物。
 </p>
 
 <div class="key-takeaway">

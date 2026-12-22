@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Resorcinol 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/resorcinol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Resorcinol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Resorcinol 有什麼相關新聞？">
-<strong>Resorcinol</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Resorcinol</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/resorcinol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（14 則）
+
+### [極端高溫危機！ 24歲女眼角膜「長青春痘」險瞎](https://news.google.com/rss/articles/CBMifEFVX3lxTE1lUjVrQVd4anRBaS1YZXRaQmFhUEVHc1JZZXpqWHhQTHdGeHFhYlVlcm5WSE9mMkFkRlBMbmRpa3JwVGp2b1ZJZGhPYzZsRlJfLS1yam01eDNidXZwdjUtRnVOQTdMX3lRaDlGWjhzdlVNRVdRM2lMSXNhSXU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">青春痘</span>
+
+<span class="news-basis">對應：「青春痘」→ 原適應症</span>
+
+來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE1lUjVrQVd4anRBaS1YZXRaQmFhUEVHc1JZZXpqWHhQTHdGeHFhYlVlcm5WSE9mMkFkRlBMbmRpa3JwVGp2b1ZJZGhPYzZsRlJfLS1yam01eDNidXZwdjUtRnVOQTdMX3lRaDlGWjhzdlVNRVdRM2lMSXNhSXU?oc=5)
+
+---
 
 ### [討論牆 | 治療異位性皮膚炎不只要有效、還要快速！醫解析 3 大機轉，精準打破惡性循環 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tMUNhMy1Na1YxMjNoeDd6WHQ1MnlZYjZIa3RKNGdrcGppNmlic3JGQ1NkZmJmbWVURzg3bFJUczdGY2tnX0lvTHczeXVQSGMwTjJ1SzlTdjB4Q2RqVWNrM0tydlo?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "痤瘡 (acne) 相關新聞"
+title: "青春痘 (acne) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "痤瘡 (acne) 的相關健康新聞報導。3 則新聞、24 個相關藥物。"
+description: "青春痘 (acne) 的相關健康新聞報導。4 則新聞、26 個相關藥物。"
 permalink: /news/acne/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
-# 痤瘡 (acne) 相關新聞
+# 青春痘 (acne) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="痤瘡 (acne) 有什麼相關新聞？">
-<strong>痤瘡 (acne)</strong> 目前有 <strong>3 則</strong>相關新聞報導，24 個相關藥物。
+<p class="key-answer" data-question="青春痘 (acne) 有什麼相關新聞？">
+<strong>青春痘 (acne)</strong> 目前有 <strong>4 則</strong>相關新聞報導，26 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「痤瘡」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「青春痘」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,7 @@ last_modified_at: 2026-12-20
 <li><a href="{{ '/drugs/clotrimazole/' | relative_url }}">Clotrimazole</a></li>
 <li><a href="{{ '/drugs/cycloserine/' | relative_url }}">Cycloserine</a></li>
 <li><a href="{{ '/drugs/desogestrel/' | relative_url }}">Desogestrel</a></li>
+<li><a href="{{ '/drugs/dl-methionine/' | relative_url }}">Dl-Methionine</a></li>
 <li><a href="{{ '/drugs/famotidine/' | relative_url }}">Famotidine</a></li>
 <li><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Fulvestrant</a></li>
 <li><a href="{{ '/drugs/ginseng/' | relative_url }}">Ginseng</a></li>
@@ -57,7 +58,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [極端高溫危機！ 24歲女眼角膜「長青春痘」險瞎](https://news.google.com/rss/articles/CBMifEFVX3lxTE1lUjVrQVd4anRBaS1YZXRaQmFhUEVHc1JZZXpqWHhQTHdGeHFhYlVlcm5WSE9mMkFkRlBMbmRpa3JwVGp2b1ZJZGhPYzZsRlJfLS1yam01eDNidXZwdjUtRnVOQTdMX3lRaDlGWjhzdlVNRVdRM2lMSXNhSXU?oc=5)
+
+2026-12-21
+
+來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE1lUjVrQVd4anRBaS1YZXRaQmFhUEVHc1JZZXpqWHhQTHdGeHFhYlVlcm5WSE9mMkFkRlBMbmRpa3JwVGp2b1ZJZGhPYzZsRlJfLS1yam01eDNidXZwdjUtRnVOQTdMX3lRaDlGWjhzdlVNRVdRM2lMSXNhSXU?oc=5)
+
+---
 
 ### [Alumier Labs痤瘡潔膚凝膠更新產品資訊與臨床使用指南](https://news.google.com/rss/articles/CBMisgJBVV95cUxQeTgza1VNbmlJUTRQZmRFM0prMHhUUVpEWVNIdFZCOFFBNnJPQXAxS0JhbFNwb09KT2VBQ2J5NWZ0ZlBKRW1iUDdSXzdsMHBONVNqZTdoVFJsOUVpS0R3dmFBS3IxZlp2S3VhdGhEcVR1czl6QUJyNmF2MjZGQ3dCeG5Gb3VDeUhkem1MSU4wZEQtbE01X185NHBSM1NRMC1VcUlid3BvV3FHQWF4RUhLODNuRF9SRUg5c0k1SUlZSEsxbG1ZZlJIYjNwN2xjY3FNZlR5MzZkQjJBWXhZaGtDbi1SRnNWck1qOU9lZ1ZOWEdmMDlkeElvQzN2b01XSldzRDAtWGFfNDVjbldoT3g2dl8zeTl0dmpJLVhMYXBILTJOMnNHZUIyeFNpcW9PcXVOcnc?oc=5)
 

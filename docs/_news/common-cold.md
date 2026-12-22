@@ -3,7 +3,7 @@ layout: default
 title: "感冒 (common cold) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、11 個相關藥物。"
+description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、13 個相關藥物。"
 permalink: /news/common-cold/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="感冒 (common cold) 有什麼相關新聞？">
-<strong>感冒 (common cold)</strong> 目前有 <strong>50 則</strong>相關新聞報導，11 個相關藥物。
+<strong>感冒 (common cold)</strong> 目前有 <strong>50 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">

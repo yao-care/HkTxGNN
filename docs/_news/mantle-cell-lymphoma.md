@@ -3,9 +3,9 @@ layout: default
 title: "套細胞淋巴瘤 (mantle cell lymphoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "套細胞淋巴瘤 (mantle cell lymphoma) 的相關健康新聞報導。1 則新聞、4 個相關藥物。"
+description: "套細胞淋巴瘤 (mantle cell lymphoma) 的相關健康新聞報導。1 則新聞、5 個相關藥物。"
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # 套細胞淋巴瘤 (mantle cell lymphoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="套細胞淋巴瘤 (mantle cell lymphoma) 有什麼相關新聞？">
-<strong>套細胞淋巴瘤 (mantle cell lymphoma)</strong> 目前有 <strong>1 則</strong>相關新聞報導，4 個相關藥物。
+<strong>套細胞淋巴瘤 (mantle cell lymphoma)</strong> 目前有 <strong>1 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">

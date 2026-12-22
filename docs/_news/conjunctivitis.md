@@ -3,9 +3,9 @@ layout: default
 title: "結膜炎 (conjunctivitis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "結膜炎 (conjunctivitis) 的相關健康新聞報導。1 則新聞、20 個相關藥物。"
+description: "結膜炎 (conjunctivitis) 的相關健康新聞報導。1 則新聞、22 個相關藥物。"
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # 結膜炎 (conjunctivitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="結膜炎 (conjunctivitis) 有什麼相關新聞？">
-<strong>結膜炎 (conjunctivitis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，20 個相關藥物。
+<strong>結膜炎 (conjunctivitis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，22 個相關藥物。
 </p>
 
 <div class="key-takeaway">

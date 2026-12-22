@@ -3,9 +3,9 @@ layout: default
 title: "脫髮 (alopecia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "脫髮 (alopecia) 的相關健康新聞報導。24 則新聞、17 個相關藥物。"
+description: "脫髮 (alopecia) 的相關健康新聞報導。24 則新聞、19 個相關藥物。"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # 脫髮 (alopecia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="脫髮 (alopecia) 有什麼相關新聞？">
-<strong>脫髮 (alopecia)</strong> 目前有 <strong>24 則</strong>相關新聞報導，17 個相關藥物。
+<strong>脫髮 (alopecia)</strong> 目前有 <strong>24 則</strong>相關新聞報導，19 個相關藥物。
 </p>
 
 <div class="key-takeaway">

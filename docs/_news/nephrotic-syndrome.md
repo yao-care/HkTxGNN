@@ -3,9 +3,9 @@ layout: default
 title: "腎病綜合症 (nephrotic syndrome) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "腎病綜合症 (nephrotic syndrome) 的相關健康新聞報導。3 則新聞、2 個相關藥物。"
+description: "腎病綜合症 (nephrotic syndrome) 的相關健康新聞報導。3 則新聞、4 個相關藥物。"
 permalink: /news/nephrotic-syndrome/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # 腎病綜合症 (nephrotic syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="腎病綜合症 (nephrotic syndrome) 有什麼相關新聞？">
-<strong>腎病綜合症 (nephrotic syndrome)</strong> 目前有 <strong>3 則</strong>相關新聞報導，2 個相關藥物。
+<strong>腎病綜合症 (nephrotic syndrome)</strong> 目前有 <strong>3 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ last_modified_at: 2026-12-12
 <ul>
 <li><a href="{{ '/drugs/clobetasone/' | relative_url }}">Clobetasone</a></li>
 <li><a href="{{ '/drugs/lidocaine/' | relative_url }}">Lidocaine</a></li>
+<li><a href="{{ '/drugs/lignocaine/' | relative_url }}">Lignocaine</a></li>
 </ul>
 </div>
 

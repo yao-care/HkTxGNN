@@ -3,9 +3,9 @@ layout: default
 title: "胃輕癱 (gastroparesis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "胃輕癱 (gastroparesis) 的相關健康新聞報導。1 則新聞、10 個相關藥物。"
+description: "胃輕癱 (gastroparesis) 的相關健康新聞報導。1 則新聞、12 個相關藥物。"
 permalink: /news/gastroparesis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # 胃輕癱 (gastroparesis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="胃輕癱 (gastroparesis) 有什麼相關新聞？">
-<strong>胃輕癱 (gastroparesis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，10 個相關藥物。
+<strong>胃輕癱 (gastroparesis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，12 個相關藥物。
 </p>
 
 <div class="key-takeaway">

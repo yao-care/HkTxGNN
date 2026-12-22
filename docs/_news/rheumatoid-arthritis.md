@@ -3,9 +3,9 @@ layout: default
 title: "關節炎 (rheumatoid arthritis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "關節炎 (rheumatoid arthritis) 的相關健康新聞報導。13 則新聞、47 個相關藥物。"
+description: "關節炎 (rheumatoid arthritis) 的相關健康新聞報導。13 則新聞、51 個相關藥物。"
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 關節炎 (rheumatoid arthritis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="關節炎 (rheumatoid arthritis) 有什麼相關新聞？">
-<strong>關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>13 則</strong>相關新聞報導，47 個相關藥物。
+<strong>關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>13 則</strong>相關新聞報導，51 個相關藥物。
 </p>
 
 <div class="key-takeaway">

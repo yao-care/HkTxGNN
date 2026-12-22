@@ -3,9 +3,9 @@ layout: default
 title: "乳房癌 (female breast carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "乳房癌 (female breast carcinoma) 的相關健康新聞報導。42 則新聞、12 個相關藥物。"
+description: "乳房癌 (female breast carcinoma) 的相關健康新聞報導。42 則新聞、13 個相關藥物。"
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 乳房癌 (female breast carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="乳房癌 (female breast carcinoma) 有什麼相關新聞？">
-<strong>乳房癌 (female breast carcinoma)</strong> 目前有 <strong>42 則</strong>相關新聞報導，12 個相關藥物。
+<strong>乳房癌 (female breast carcinoma)</strong> 目前有 <strong>42 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">

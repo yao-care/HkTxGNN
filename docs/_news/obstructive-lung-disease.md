@@ -3,9 +3,9 @@ layout: default
 title: "阻塞性肺病 (obstructive lung disease) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "阻塞性肺病 (obstructive lung disease) 的相關健康新聞報導。1 則新聞、2 個相關藥物。"
+description: "阻塞性肺病 (obstructive lung disease) 的相關健康新聞報導。1 則新聞、4 個相關藥物。"
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 阻塞性肺病 (obstructive lung disease) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="阻塞性肺病 (obstructive lung disease) 有什麼相關新聞？">
-<strong>阻塞性肺病 (obstructive lung disease)</strong> 目前有 <strong>1 則</strong>相關新聞報導，2 個相關藥物。
+<strong>阻塞性肺病 (obstructive lung disease)</strong> 目前有 <strong>1 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,9 @@ last_modified_at: 2026-12-21
 <strong>預測適應症與此疾病相關的藥物</strong>
 <p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
 <ul>
+<li><a href="{{ '/drugs/adrenaline/' | relative_url }}">Adrenaline</a></li>
 <li><a href="{{ '/drugs/epinephrine/' | relative_url }}">Epinephrine</a></li>
+<li><a href="{{ '/drugs/noradrenaline/' | relative_url }}">Noradrenaline</a></li>
 <li><a href="{{ '/drugs/norepinephrine/' | relative_url }}">Norepinephrine</a></li>
 </ul>
 </div>
