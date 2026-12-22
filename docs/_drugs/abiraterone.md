@@ -53,7 +53,7 @@ evidence_level: N/A
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
-| 2026-11-24 | 「共 16 張有效許可證（皆為單方），上表僅列出 5 張主要許可證。劑型欄位依品名」→「含本藥成分的許可證包括單一成分與複方製劑（AKEEGA 為本」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-11-24 | 「共 16 張有效許可證（皆為單方），上表僅列出 5 張主要許可證。劑型欄位依品名」→「含本藥成分的許可證包括單一成分與複方製劑（AKEEGA 為本」 | 報告重新產生後已無此錯誤（2026-12-22：報告 2026-12-22 重產，原句已不在頁面。；原為更正） | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 
 <!-- review:end log -->
 

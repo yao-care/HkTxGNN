@@ -5,8 +5,8 @@
     "L1": 10,
     "L2": 41,
     "L3": 40,
-    "L4": 60,
-    "L5": 894
+    "L4": 59,
+    "L5": 895
   },
   "all_drugs": [
     {
@@ -6576,7 +6576,7 @@
     {
       "name": "Zinc Oxide",
       "slug": "zinc_oxide",
-      "level": "L4",
+      "level": "L5",
       "indication_count": 5
     },
     {

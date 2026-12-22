@@ -12479,7 +12479,6 @@
       "related_drugs": [],
       "related_basis": {},
       "original_drugs": [
-        "ibuprofen",
         "phenobarbital",
         "rimegepant",
         "salicylamide"
@@ -14857,7 +14856,6 @@
       },
       "original_drugs": [
         "etofenamate",
-        "ibuprofen",
         "indomethacin",
         "ketoprofen",
         "meloxicam",
@@ -14912,7 +14910,6 @@
       "original_drugs": [
         "ethosuximide",
         "lamotrigine",
-        "levetiracetam",
         "perampanel",
         "phenobarbital",
         "phenytoin",
@@ -43901,7 +43898,6 @@
       },
       "original_drugs": [
         "etofenamate",
-        "ibuprofen",
         "ketoprofen",
         "meloxicam",
         "piroxicam",
@@ -61113,9 +61109,7 @@
           }
         ]
       },
-      "original_drugs": [
-        "ibuprofen"
-      ]
+      "original_drugs": []
     },
     {
       "name": "isolated growth hormone deficiency",
