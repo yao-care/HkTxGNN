@@ -17,8 +17,8 @@
   "drugs_none_current": 6,
   "drugs_without_data": 2,
   "drugs_partial": 0,
-  "items_total": 21933,
-  "items_current": 21520
+  "items_total": 21938,
+  "items_current": 21522
  },
  "reviews": {
   "records": 1682,
@@ -56,8 +56,8 @@
    "t": "Phenylephrine",
    "u": "/drugs/phenylephrine/",
    "l": "L4",
-   "lt": 560,
-   "lv": 557,
+   "lt": 561,
+   "lv": 558,
    "r": 2,
    "i": "鼻腔疾病"
   },
@@ -65,8 +65,8 @@
    "t": "Phenylephrine Hydrochloride",
    "u": "/drugs/phenylephrine-hydrochloride/",
    "l": "L5",
-   "lt": 560,
-   "lv": 557,
+   "lt": 561,
+   "lv": 558,
    "r": 2,
    "i": "鼻腔疾病"
   },

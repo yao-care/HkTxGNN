@@ -52,6 +52,7 @@ TxGNN 模型預測它可能對**注意力不足過動症 (attention deficit-hype
 | TxGNN 預測分數 | 0.9999 |
 | 證據等級 | L2 |
 | 香港上市 | 上市中（有效許可證 6 張／共 6 張） |
+| 許可證數 | 6 張（有效 6 張） |
 | 建議決策 | Proceed with Guardrails |
 
 ## 為什麼這個預測合理？

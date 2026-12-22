@@ -8,7 +8,7 @@ indication_count: 2
 last_modified_at: 2026-12-21
 monitor_inn: "PHENYLEPHRINE"
 predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia"]
-description: "Phenylephrine：預測新適應症為鼻腔疾病 (nasal cavity disease)（證據等級 L4）。香港藥劑製品註冊：560 張（有效 557 張）"
+description: "Phenylephrine：預測新適應症為鼻腔疾病 (nasal cavity disease)（證據等級 L4）。香港藥劑製品註冊：561 張（有效 558 張）"
 ---
 
 # Phenylephrine
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 | 預測新適應症 | 鼻腔疾病 (nasal cavity disease) |
 | TxGNN 預測分數 | 0.9997 |
 | 證據等級 | L4 |
-| 香港上市 | 上市中（有效許可證 557 張／共 560 張） |
-| 許可證數 | 560 張（有效 557 張） |
+| 香港上市 | 上市中（有效許可證 558 張／共 561 張） |
+| 許可證數 | 561 張（有效 558 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？

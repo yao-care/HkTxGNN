@@ -52,6 +52,7 @@ TxGNN 模型預測它可能對**被套細胞淋巴瘤 (mantle cell lymphoma)** �
 | TxGNN 預測分數 | 0.9963 |
 | 證據等級 | L1 |
 | 香港上市 | 上市中（有效許可證 9 張／共 9 張） |
+| 許可證數 | 9 張（有效 9 張） |
 | 建議決策 | Proceed with Guardrails |
 
 ## 為什麼這個預測合理？

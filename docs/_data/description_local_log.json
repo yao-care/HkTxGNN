@@ -597,7 +597,7 @@
       "date": "2026-11-19"
     },
     "clotrimazole": {
-      "tail": "香港藥劑製品註冊：397 張（有效 396 張）",
+      "tail": "香港藥劑製品註冊：397 張（有效 395 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
       "date": "2026-12-22"
     },
@@ -1357,7 +1357,7 @@
       "date": "2026-11-19"
     },
     "letrozole": {
-      "tail": "香港藥劑製品註冊：13 張（有效 12 張）",
+      "tail": "香港藥劑製品註冊：14 張（有效 13 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
       "date": "2026-12-22"
     },
@@ -1562,7 +1562,7 @@
       "date": "2026-11-19"
     },
     "mycophenolate_mofetil": {
-      "tail": "香港藥劑製品註冊：22 張（有效 22 張）",
+      "tail": "香港藥劑製品註冊：22 張（有效 21 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
       "date": "2026-12-22"
     },
@@ -1777,7 +1777,7 @@
       "date": "2026-11-19"
     },
     "phenylephrine": {
-      "tail": "香港藥劑製品註冊：560 張（有效 557 張）",
+      "tail": "香港藥劑製品註冊：561 張（有效 558 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
       "date": "2026-12-22"
     },
@@ -2277,7 +2277,7 @@
       "date": "2026-11-19"
     },
     "zinc_oxide": {
-      "tail": "香港藥劑製品註冊：74 張（有效 71 張）",
+      "tail": "香港藥劑製品註冊：75 張（有效 72 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
       "date": "2026-12-22"
     },
@@ -5885,6 +5885,41 @@
       "date": "2026-12-22",
       "from": "\"Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據等級 L4）。香港藥劑製品註冊：75 張（有效 72 張）\"",
       "to": "\"Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據等級 L4）。香港藥劑製品註冊：74 張（有效 71 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clotrimazole.md",
+      "date": "2026-12-22",
+      "from": "\"Clotrimazole：預測新適應症為痤瘡 (acne (disease))（證據等級 L5）。香港藥劑製品註冊：397 張（有效 396 張）\"",
+      "to": "\"Clotrimazole：預測新適應症為痤瘡 (acne (disease))（證據等級 L5）。香港藥劑製品註冊：397 張（有效 395 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/letrozole.md",
+      "date": "2026-12-22",
+      "from": "\"Letrozole：預測新適應症為乳頭癌 (nipple carcinoma)（證據等級 L5）。香港藥劑製品註冊：13 張（有效 12 張）\"",
+      "to": "\"Letrozole：預測新適應症為乳頭癌 (nipple carcinoma)（證據等級 L5）。香港藥劑製品註冊：14 張（有效 13 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/mycophenolate_mofetil.md",
+      "date": "2026-12-22",
+      "from": "\"Mycophenolate Mofetil：預測新適應症為人類免疫缺乏病毒感染 (HIV infectious disease)（證據等級 L2）。香港藥劑製品註冊：22 張（有效 22 張）\"",
+      "to": "\"Mycophenolate Mofetil：預測新適應症為人類免疫缺乏病毒感染 (HIV infectious disease)（證據等級 L2）。香港藥劑製品註冊：22 張（有效 21 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenylephrine.md",
+      "date": "2026-12-22",
+      "from": "\"Phenylephrine：預測新適應症為鼻腔疾病 (nasal cavity disease)（證據等級 L4）。香港藥劑製品註冊：560 張（有效 557 張）\"",
+      "to": "\"Phenylephrine：預測新適應症為鼻腔疾病 (nasal cavity disease)（證據等級 L4）。香港藥劑製品註冊：561 張（有效 558 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/zinc_oxide.md",
+      "date": "2026-12-22",
+      "from": "\"Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據等級 L4）。香港藥劑製品註冊：74 張（有效 71 張）\"",
+      "to": "\"Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據等級 L4）。香港藥劑製品註冊：75 張（有效 72 張）\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
