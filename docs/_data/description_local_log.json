@@ -866,6 +866,11 @@
       "original": "原適應症：本地許可證資料未記載適應症",
       "date": "2026-11-19"
     },
+    "econazole_nitrate": {
+      "tail": "香港藥劑製品註冊：16 張（有效 16 張）",
+      "original": "原適應症：本地許可證資料未記載適應症",
+      "date": "2026-12-22"
+    },
     "eculizumab": {
       "tail": "香港藥劑製品註冊：1 張（有效 1 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
@@ -1811,6 +1816,11 @@
       "original": "原適應症：本地許可證資料未記載適應症",
       "date": "2026-11-19"
     },
+    "pheniramine_maleate": {
+      "tail": "香港藥劑製品註冊：5 張（有效 5 張）",
+      "original": "原適應症：本地許可證資料未記載適應症",
+      "date": "2026-12-22"
+    },
     "phenoxymethylpenicillin": {
       "tail": "香港藥劑製品註冊：1 張（有效 1 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
@@ -1934,7 +1944,7 @@
     "prucalopride": {
       "tail": "香港藥劑製品註冊：1 張（有效 1 張）",
       "original": "原適應症：本地許可證資料未記載適應症",
-      "date": "2026-11-19"
+      "date": "2026-12-22"
     },
     "pseudoephedrine": {
       "tail": "香港藥劑製品註冊：91 張（有效 84 張）",
@@ -6097,6 +6107,27 @@
       "date": "2026-12-22",
       "from": "\"Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據等級 L5）。原適應症：本地許可證資料未記載適應症\"",
       "to": "\"Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據等級 L5）。香港藥劑製品註冊：75 張（有效 72 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/econazole_nitrate.md",
+      "date": "2026-12-22",
+      "from": "\"Econazole Nitrate：預測新適應症為毛髮外生型感染 (ectothrix infectious disease)（證據等級 L5）。原適應症：本地許可證資料未記載適應症\"",
+      "to": "\"Econazole Nitrate：預測新適應症為毛髮外生型感染 (ectothrix infectious disease)（證據等級 L5）。香港藥劑製品註冊：16 張（有效 16 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pheniramine_maleate.md",
+      "date": "2026-12-22",
+      "from": "\"Pheniramine Maleate：預測新適應症為鼻腔疾病 (nasal cavity disease)（證據等級 L5）。原適應症：本地許可證資料未記載適應症\"",
+      "to": "\"Pheniramine Maleate：預測新適應症為鼻腔疾病 (nasal cavity disease)（證據等級 L5）。香港藥劑製品註冊：5 張（有效 5 張）\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/prucalopride.md",
+      "date": "2026-12-22",
+      "from": "\"Prucalopride：預測新適應症為低 α 脂蛋白血症 (hypoalphalipoproteinemia)（證據等級 L5）。原適應症：本地許可證資料未記載適應症\"",
+      "to": "\"Prucalopride：預測新適應症為低 α 脂蛋白血症 (hypoalphalipoproteinemia)（證據等級 L5）。香港藥劑製品註冊：1 張（有效 1 張）\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
