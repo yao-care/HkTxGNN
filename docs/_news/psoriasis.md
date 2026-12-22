@@ -3,9 +3,9 @@ layout: default
 title: "乾癬 (psoriasis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "乾癬 (psoriasis) 的相關健康新聞報導。14 則新聞、3 個相關藥物。"
+description: "乾癬 (psoriasis) 的相關健康新聞報導。18 則新聞、3 個相關藥物。"
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # 乾癬 (psoriasis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="乾癬 (psoriasis) 有什麼相關新聞？">
-<strong>乾癬 (psoriasis)</strong> 目前有 <strong>14 則</strong>相關新聞報導，3 個相關藥物。
+<strong>乾癬 (psoriasis)</strong> 目前有 <strong>18 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,45 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（18 則）
 
 ### [健保12月1日放寬7類疾病用藥給付，克隆氏症、乾癬誰適用？](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5)
 
 2026-12-17
 
 來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5)
+
+---
+
+### [陳科恩工業更新DERMAD牛皮癬治療乳膏產品說明文件](https://news.google.com/rss/articles/CBMitgJBVV95cUxQX3EzX3Yyb1FnVUgzV3dwdGdPbC05YTNMQlh2STV6bE5vNHQ1R09uNGFndk5kaW8yZHhrcG9kM2lJa0FxcHptYTZBRWYxbUt6VTVScTc1M0JLMXhwcU5TNmZpaWU2Mm1mM19NUGR4ZTFSRWpTcjVqbUg0dVBCVEt4dlJXdDRQMVNpQkRBakhMTV8wc2E4aWZlUVJtb2dJRmFrbDdUaHdFWVN1Uy12M2NGMWdWaTJsRUZsWGNPTUFYejdSWG1DR01ZLTNhdk5wOFBDdU0waGJIT3hieDNUTDNHRkNVOFR1SHh5RUh4dzc5LU1va2FvaXMzdmVTcDdnZkZOazNTSzhvVjhRYm80Y0t0d3pETkdNRmhyRVNjdGJTMl9JaUNDR2JLSkVaWW5pZTVzNFZ3Qmln?oc=5)
+
+2026-12-17
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMitgJBVV95cUxQX3EzX3Yyb1FnVUgzV3dwdGdPbC05YTNMQlh2STV6bE5vNHQ1R09uNGFndk5kaW8yZHhrcG9kM2lJa0FxcHptYTZBRWYxbUt6VTVScTc1M0JLMXhwcU5TNmZpaWU2Mm1mM19NUGR4ZTFSRWpTcjVqbUg0dVBCVEt4dlJXdDRQMVNpQkRBakhMTV8wc2E4aWZlUVJtb2dJRmFrbDdUaHdFWVN1Uy12M2NGMWdWaTJsRUZsWGNPTUFYejdSWG1DR01ZLTNhdk5wOFBDdU0waGJIT3hieDNUTDNHRkNVOFR1SHh5RUh4dzc5LU1va2FvaXMzdmVTcDdnZkZOazNTSzhvVjhRYm80Y0t0d3pETkdNRmhyRVNjdGJTMl9JaUNDR2JLSkVaWW5pZTVzNFZ3Qmln?oc=5)
+
+---
+
+### [艾爾生醫(7437)再度取得工研院新藥技術授權專屬授權乾癬植物新藥預定2027年展開澳洲臨床試驗- 生技投資第一站](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oTVBUckdCMExFclFseC1fQ1p2em1NYjdZUXRNaXdkbktmbENVYTkxMjZPMWdCcEtlWlFKQy04UUxQcWtrMFpNdVJ3VndUUm1pcm8yVmsycUM3elNMV1cwcnNyQldLQlBTRGp4M1dB?oc=5)
+
+2026-12-15
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oTVBUckdCMExFclFseC1fQ1p2em1NYjdZUXRNaXdkbktmbENVYTkxMjZPMWdCcEtlWlFKQy04UUxQcWtrMFpNdVJ3VndUUm1pcm8yVmsycUM3elNMV1cwcnNyQldLQlBTRGp4M1dB?oc=5)
+
+---
+
+### [《產業》艾爾生醫取得工研院授權 乾癬植物新藥明年展開澳洲臨床](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNlVKWjJkZDVHQVZnb3BtMGdlRE9vSXVpenlIclJFUDJ2S1hfM2NleVF0ZDI1cUdCb3NudlMzS082NkRYcHo0dzJ3WHhWWXFNTzFROFkwSHZkWHZDR2V3MVB2X2RCUmdBU25NSHJxMnE2TTZfc1hzU0ZPWWdvSmlnd09kY0VOZWpl?oc=5)
+
+2026-12-15
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNlVKWjJkZDVHQVZnb3BtMGdlRE9vSXVpenlIclJFUDJ2S1hfM2NleVF0ZDI1cUdCb3NudlMzS082NkRYcHo0dzJ3WHhWWXFNTzFROFkwSHZkWHZDR2V3MVB2X2RCUmdBU25NSHJxMnE2TTZfc1hzU0ZPWWdvSmlnd09kY0VOZWpl?oc=5)
+
+---
+
+### [艾爾生醫取得工研院乾癬植物新藥技術授權 2027年展開臨床試驗](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qbmJyNnQxMzlTemxOYmlfLUFtTUpBOFZKR1RIU2xZbnozY2tNTTNNU09FQjZMV3VOLTVhaWFJZmFlLUdnMWRUM3F5ZWtyUllBX2RDQlVfajZvZ3VFT0FF0gFkQVVfeXFMT2xFcVlWSFVBWFg4VE5Fdk5uVFpBNVNmSTJkbThlakJ0dGhHRldoZzVad2tEalhTcXNiYjFfYWliVzJJTEc1MEdEUXhvQi10cUNFcUttd2RoeG9HWnZYQWxUUFJIbg?oc=5)
+
+2026-12-15
+
+來源: [自由財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qbmJyNnQxMzlTemxOYmlfLUFtTUpBOFZKR1RIU2xZbnozY2tNTTNNU09FQjZMV3VOLTVhaWFJZmFlLUdnMWRUM3F5ZWtyUllBX2RDQlVfajZvZ3VFT0FF0gFkQVVfeXFMT2xFcVlWSFVBWFg4VE5Fdk5uVFpBNVNmSTJkbThlakJ0dGhHRldoZzVad2tEalhTcXNiYjFfYWliVzJJTEc1MEdEUXhvQi10cUNFcUttd2RoeG9HWnZYQWxUUFJIbg?oc=5)
 
 ---
 

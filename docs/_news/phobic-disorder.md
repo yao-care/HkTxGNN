@@ -3,9 +3,9 @@ layout: default
 title: "恐懼症 (phobic disorder) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "恐懼症 (phobic disorder) 的相關健康新聞報導。10 則新聞、2 個相關藥物。"
+description: "恐懼症 (phobic disorder) 的相關健康新聞報導。12 則新聞、2 個相關藥物。"
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 ---
 
 # 恐懼症 (phobic disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="恐懼症 (phobic disorder) 有什麼相關新聞？">
-<strong>恐懼症 (phobic disorder)</strong> 目前有 <strong>10 則</strong>相關新聞報導，2 個相關藥物。
+<strong>恐懼症 (phobic disorder)</strong> 目前有 <strong>12 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（12 則）
+
+### [【梅花專論】陸委會持續打壓雙城論壇是統戰恐懼症 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxQdjlkVHRmbXp4Q0ZzNTBtN1M4YmxwdzVnanprSWhiU3RIeDh4bXRJTGFZTWFaMGxkZUFFcG5XSUdkN2sySUVQU1hJaDF6cUdwY2dfZkZ6bUc1ZTdFaDZWdjBUeFN0V1ZyLTVUbHJWdml2ZldZM19CdmVRWDdQNENTNUVwTzd6STBGOF9DbUZTSmFsWXc0b0Y0YmNFNHRVMklLOE5iSERzVkQwLWZycVg4dTJrRV9mN21pRGtmR0RHSHl1WDlBR1E1bDNPOVROTml4elFKM09ESDFpZi1FS3NfM3NxZjllWnp4M0lXWmgtSk1DQTBqeWFHUDhyLVhqQ0VoZG5pS3hjNG1HZ2s5Nk1BLW5XeEJod2VSd3dicmpDQWItd2kwZ3ZacWJvZFpNTjdHQWtVU1dKenUyTWtqMTRHaUlwSlY?oc=5)
+
+2026-12-21
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxQdjlkVHRmbXp4Q0ZzNTBtN1M4YmxwdzVnanprSWhiU3RIeDh4bXRJTGFZTWFaMGxkZUFFcG5XSUdkN2sySUVQU1hJaDF6cUdwY2dfZkZ6bUc1ZTdFaDZWdjBUeFN0V1ZyLTVUbHJWdml2ZldZM19CdmVRWDdQNENTNUVwTzd6STBGOF9DbUZTSmFsWXc0b0Y0YmNFNHRVMklLOE5iSERzVkQwLWZycVg4dTJrRV9mN21pRGtmR0RHSHl1WDlBR1E1bDNPOVROTml4elFKM09ESDFpZi1FS3NfM3NxZjllWnp4M0lXWmgtSk1DQTBqeWFHUDhyLVhqQ0VoZG5pS3hjNG1HZ2s5Nk1BLW5XeEJod2VSd3dicmpDQWItd2kwZ3ZacWJvZFpNTjdHQWtVU1dKenUyTWtqMTRHaUlwSlY?oc=5)
+
+---
+
+### [有人在旁邊就尿不出來？ 研究證實：「排尿恐懼症」經練習有望改善 - udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE56eHlkU09nZThFNmxaR0ZrMDdGZ3FMZWdpLWprUlU5Y0ZUNVRQM0FEM2dqRGstMVgxQkVzNFcteG9ydmdiRmJkN2dTTm83T0RpRDlDZFhxanM2RGZfejliNTVn0gFiQVVfeXFMTnp4eWRTT2dlOEU2bFpHRmswN0ZncUxlZ2ktamtSVTljRlQ1VFAzQUQzZ2pEay0xWDFCRXM0Vy14b3J2Z2JGYmQ3Z1NObzdPRGlEOUNkWHFqczZEZl96OWI1NWc?oc=5)
+
+2026-12-19
+
+來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE56eHlkU09nZThFNmxaR0ZrMDdGZ3FMZWdpLWprUlU5Y0ZUNVRQM0FEM2dqRGstMVgxQkVzNFcteG9ydmdiRmJkN2dTTm83T0RpRDlDZFhxanM2RGZfejliNTVn0gFiQVVfeXFMTnp4eWRTT2dlOEU2bFpHRmswN0ZncUxlZ2ktamtSVTljRlQ1VFAzQUQzZ2pEay0xWDFCRXM0Vy14b3J2Z2JGYmQ3Z1NObzdPRGlEOUNkWHFqczZEZl96OWI1NWc?oc=5)
+
+---
 
 ### [聚餐被肉噎到險窒息！男大生罹罕見「吞嚥恐懼症」3月瘦5公斤](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iM2xkaGNwWXBLS3BMUTB3S1E5YUFmV2JpM0dmQWJBY21scHBrdW1adTRTa3JEZHEySm5PdE5uVU94LTFJUVozbkFEQ2FaVkx1RnNVTG5QcGdhLVNabnFaNDVhcXBJVWdkZ1o3bm13?oc=5)
 

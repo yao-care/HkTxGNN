@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cinchocaine 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/cinchocaine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Cinchocaine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Cinchocaine 有什麼相關新聞？">
-<strong>Cinchocaine</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cinchocaine</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,57 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/cinchocaine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（11 則）
+
+### [討論牆 | 治療異位性皮膚炎不只要有效、還要快速！醫解析 3 大機轉，精準打破惡性循環 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tMUNhMy1Na1YxMjNoeDd6WHQ1MnlZYjZIa3RKNGdrcGppNmlic3JGQ1NkZmJmbWVURzg3bFJUczdGY2tnX0lvTHczeXVQSGMwTjJ1SzlTdjB4Q2RqVWNrM0tydlo?oc=5)
+
+2026-12-20 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tMUNhMy1Na1YxMjNoeDd6WHQ1MnlZYjZIa3RKNGdrcGppNmlic3JGQ1NkZmJmbWVURzg3bFJUczdGY2tnX0lvTHczeXVQSGMwTjJ1SzlTdjB4Q2RqVWNrM0tydlo?oc=5)
+
+---
+
+### [異位性皮膚炎治療別只求「有改善」！醫揭快速止癢與精準控病關鍵](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wVGxlMnBHbDZKNVNWWGg3YmoxWjFPRHl4Q295WmpzZ1hJNG9wNGN3YmF5WlBqUEVxWkdydVRBOHFFendCMjNDdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [台灣民眾電子報](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wVGxlMnBHbDZKNVNWWGg3YmoxWjFPRHl4Q295WmpzZ1hJNG9wNGN3YmF5WlBqUEVxWkdydVRBOHFFendCMjNDdw?oc=5)
+
+---
+
+### [消委會足部護理霜評測︱1款含游離甲醛或致過敏性皮膚炎 4款保濕效果激增突出！ - UHK 港生活](https://news.google.com/rss/articles/CBMijgRBVV95cUxOVUwwZUJ5aFVhanBZcUI1S25zQlBjN0tHTDFDNURvQjhNRzd5SmljMUNydl9WalVZMXVWQUViYldDVG5RRjJvM3JNMzlGX1BsZzlEMU5QMFIxb1NIZjJUM3I5WVhKcWdsbnpocmZTZ2F4cmlVbkNfSmhjUVBJSUlvWnhUUzBvczQwcVotemJZTzRmdmI1cDhSTEgydkNIVlltcTV1azhoZERiQTA5TWpOeTJIZ2g4a3ZEazNCZy1MYTNfZi1ERndiaGxwOFdLemhPRTcyWjI3aEsxSXhtbzN5aVprNzhIZERWM1pYdi1Id0xTN3IxcDdHUVNnRXVVX1JUNEQ2UW1mZUh5QkVLd09KejFnbF9POFoxNUhTcHNVemQtcDh2b1pENDB1MTFoUWk2T01JNk9Qdm9kMF9ZeDJrbV9zcWtralRVUnZCT2ZKN2VTOE0wZWNoRkRJemdiaDJIUlhIdXEyaE94bVUzX0Fjak9LVDBIUkVmRWxfcERTMWlfVi1nNDJpTGp3enZINVFyYXRVR1g4UzBXUUtXeTV0NV9lblhsUW5BcDlKR2tUa21JaU1JZTJ3REE0dzU0bWdDeFQzaUJxYk9VNU1WV2N2X2Mtd3VBQVhBSTFFdUlBMUthRjhnb3VHc25udFo0WWlxbGFpYUpJM0RxRWJIaG9rV0I4S0dzTjhMWWxWZW1R?oc=5)
+
+2026-12-17 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMijgRBVV95cUxOVUwwZUJ5aFVhanBZcUI1S25zQlBjN0tHTDFDNURvQjhNRzd5SmljMUNydl9WalVZMXVWQUViYldDVG5RRjJvM3JNMzlGX1BsZzlEMU5QMFIxb1NIZjJUM3I5WVhKcWdsbnpocmZTZ2F4cmlVbkNfSmhjUVBJSUlvWnhUUzBvczQwcVotemJZTzRmdmI1cDhSTEgydkNIVlltcTV1azhoZERiQTA5TWpOeTJIZ2g4a3ZEazNCZy1MYTNfZi1ERndiaGxwOFdLemhPRTcyWjI3aEsxSXhtbzN5aVprNzhIZERWM1pYdi1Id0xTN3IxcDdHUVNnRXVVX1JUNEQ2UW1mZUh5QkVLd09KejFnbF9POFoxNUhTcHNVemQtcDh2b1pENDB1MTFoUWk2T01JNk9Qdm9kMF9ZeDJrbV9zcWtralRVUnZCT2ZKN2VTOE0wZWNoRkRJemdiaDJIUlhIdXEyaE94bVUzX0Fjak9LVDBIUkVmRWxfcERTMWlfVi1nNDJpTGp3enZINVFyYXRVR1g4UzBXUUtXeTV0NV9lblhsUW5BcDlKR2tUa21JaU1JZTJ3REE0dzU0bWdDeFQzaUJxYk9VNU1WV2N2X2Mtd3VBQVhBSTFFdUlBMUthRjhnb3VHc25udFo0WWlxbGFpYUpJM0RxRWJIaG9rV0I4S0dzTjhMWWxWZW1R?oc=5)
+
+---
+
+### [治療異位性皮膚炎不只要有效、還要快速！醫解析 3 大機轉，精準打破惡性循環 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOTVpcTBscGt3cmJxYUtObTZybGlQdGE4ZnlBcnF2MnNXdngwRmpUWXE0cmppRnlVbTF2TjExVWNsQTZSNDZHR0MyOXU0YnNDMEpHOTUxYVdzaEM2Q1RDSm1hREJRWVhGZFN3RG1iMmtYZGpaelhCcGhXcThzc3gzVVVxWldMOGRBWGtZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOTVpcTBscGt3cmJxYUtObTZybGlQdGE4ZnlBcnF2MnNXdngwRmpUWXE0cmppRnlVbTF2TjExVWNsQTZSNDZHR0MyOXU0YnNDMEpHOTUxYVdzaEM2Q1RDSm1hREJRWVhGZFN3RG1iMmtYZGpaelhCcGhXcThzc3gzVVVxWldMOGRBWGtZ?oc=5)
+
+---
+
+### [異位性皮膚炎發作！37歲女癢到只睡1、2小時 醫揭越抓越癢3原因 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3YlN5bGxmRDVLMGNfOUZZMFJfbkM0U0Y0eWEzT0EyQzR0QUtaTnhOQnIwQWI1TWtZcmlORk5QTFJqcjlmMDhzdUVLQ2R1dHlZc3NZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3YlN5bGxmRDVLMGNfOUZZMFJfbkM0U0Y0eWEzT0EyQzR0QUtaTnhOQnIwQWI1TWtZcmlORk5QTFJqcjlmMDhzdUVLQ2R1dHlZc3NZ?oc=5)
+
+---
 
 ### [白安杭州開唱陪伴20年愛貓離世！強忍悲傷獻唱 支氣管炎沙啞自嘲「好想當伍佰老師」 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOTkdfenVZajBrbEE4NnV3M2xoLTVpMHhXM2s0Mmt1OFdjRE1sN2VTMVlvZzkta0xrbGxiY0tsTW5Gd085OG9nZWRPVV9UcnJlaFQyRUUzVXJGRUFNbGlONG4xUXZaZzNXcFdPZWUybXhBVE9neVB1ckdDQU9qQlMxakdJS3R6Mm9jZXJWSnFIYUNRdjNmN1lhZFhsd0ZzbTdiMFlOWFNlaTNWSHEyWW14VkNaaGR5WFBKV1ZJbGJYTzVoeTJKOWtBSUpvelYyUUtBQkI4dm5yZ3c5c1c1YnNXeU95UGlYdkJYTUtLR3o3dERtamNONDlRQUJLeUZ4dE9QWnBEbGhVai10eDU0VWxBa0ZuUEVfeEJ3Rk9hbWtEbmZmZFN6dUYwMnpuUnA0VTVuemE1UmpoMTFUX25qbExITFFPN3hFd052c3E4NU5oOG5IaDlER2M5N0pnLVlvZnE3UTZYeFJhcC1Sa05JakxFY3BkTmFzOUVoVWxPWEpzT2o0Smh1?oc=5)
 

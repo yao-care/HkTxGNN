@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cefpodoxime 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/cefpodoxime/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Cefpodoxime 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Cefpodoxime 有什麼相關新聞？">
-<strong>Cefpodoxime</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Cefpodoxime</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,67 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/cefpodoxime/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（18 則）
+
+### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
+
+---
+
+### [髖關節發育不全變關節炎！ 該保髖還是換人工關節？ - LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVhSS1kWmFtVkMzYUpxcUFtbVRpSlF1Zi11UThKV3ZDY2NvTHhGLV9WbV8xS0NXMG9nS2EyZHMwbGNFWU5YeUg0X0RxazVrMXlNdGhUVWN2Y1NKN2VMdnFoYnN6ZFJlamFzVGV4c053ZUF3Vzh6YUhnbEFqcmZJVVlwMA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVhSS1kWmFtVkMzYUpxcUFtbVRpSlF1Zi11UThKV3ZDY2NvTHhGLV9WbV8xS0NXMG9nS2EyZHMwbGNFWU5YeUg0X0RxazVrMXlNdGhUVWN2Y1NKN2VMdnFoYnN6ZFJlamFzVGV4c053ZUF3Vzh6YUhnbEFqcmZJVVlwMA?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hYjlLdzdvbjNPRUdxTlVfUk1qX0JGbWNrcmNjLXRXQ1V1SE9pQjR6VlN6cEVOMWxqU0RGaHVKSXRoUmlURV9ndnZtUWhtZE1YWVRYdm5aSUlOZHBUMURpdWFycy0?oc=5)
+
+---
+
+### [諾杜姆製藥關節炎止痛乳膏完成產品資訊更新並公開使用規範](https://news.google.com/rss/articles/CBMixgJBVV95cUxOV1hDbnZiQTJUeTZtXzN1WjktM0ZPQ3lKZ2ozNmZuZ1BYQXZnbENUN2FtTHM2OGdobHhnTG5KeGdyUDNoM2NNVVdOUVRMNThQamg0cmczVjktblVaa1k3TXVEaldEZ25QTnR0QjdLZW5VT21INHlBY21WVVI3V2xzTGhzem05WWpIbWtoZkozUENHM1dUZmFMMXlnNkFxYW1fUzh0X3pkVU1tZzBkc21kLWREVGtTZDlkMi11Nmt4LXlrTWdvU3BvV1Y2MGFoa19RTGlZSEI1dXROeDFzRTVaZnk4QTRiOFd2ZzQxaTkwa0Y5RERoZDFDQUNWRlk3bk4zV0p2b0x1b05qUl9Sc1Q1V2JPaHk3c2pGNy1OU2FLeE1yZ3VGZ1lLa0pkeWV1Zks2MnZhMXNNRnhDMVhrSjZmai1lMUNJUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxOV1hDbnZiQTJUeTZtXzN1WjktM0ZPQ3lKZ2ozNmZuZ1BYQXZnbENUN2FtTHM2OGdobHhnTG5KeGdyUDNoM2NNVVdOUVRMNThQamg0cmczVjktblVaa1k3TXVEaldEZ25QTnR0QjdLZW5VT21INHlBY21WVVI3V2xzTGhzem05WWpIbWtoZkozUENHM1dUZmFMMXlnNkFxYW1fUzh0X3pkVU1tZzBkc21kLWREVGtTZDlkMi11Nmt4LXlrTWdvU3BvV1Y2MGFoa19RTGlZSEI1dXROeDFzRTVaZnk4QTRiOFd2ZzQxaTkwa0Y5RERoZDFDQUNWRlk3bk4zV0p2b0x1b05qUl9Sc1Q1V2JPaHk3c2pGNy1OU2FLeE1yZ3VGZ1lLa0pkeWV1Zks2MnZhMXNNRnhDMVhrSjZmai1lMUNJUQ?oc=5)
+
+---
+
+### [走路卡卡、翹腳變難？醫揭髖關節炎3大警訊 居家強化髖關節穩定力](https://news.google.com/rss/articles/CBMinANBVV95cUxPSmVzUEpIdjBEaXRoYzkzdUIwc3ItbFVMc1FSUDhmS1BUbEpyNy14Zzh5TzdPc0pqMExCUGt6SFBkeVUtZVViTVB5TTljLWtvMjhqVklkT0JwMlg3LVk4dHNNa0EtNF9EUHBKb2l6S21MNmJxUWlSY3ZVaHRnLVNRNzJiRUVBcjFybjcxLUFfaS16UUFhLVVnWGgxZmFyR1VOSmQ2YTdjTnZSRXZ5RE9xcjd3bExBUEIyWHBoMTJTckR1dTZsYTNTeU9seThfQ0RzQlVZcDR4ODJhZTVOVjA4dWlrSVBERXBsdlhvY0NiX2U0WjZLanZNY0NPU21ZYjZnbkRrb2lEU3BBbWRNb2NHWkczTzZtVUR6NGYweXBHMjJxNlU2SVRwZm1xOXJUanVtRElRVnFqSWIxVkhsMlp1d2xjZkdlVHM0RG9PTVRPTVBZaTBrYTI4aWNLTm1hMzZjMm9IZU1lQkVVOWhMMzBVajhxYVlqR0I3TFlnUnE2VUxuTk5UdmNwLTliZklnTUZyZ3lwQ3hZT1J5RjMy?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMinANBVV95cUxPSmVzUEpIdjBEaXRoYzkzdUIwc3ItbFVMc1FSUDhmS1BUbEpyNy14Zzh5TzdPc0pqMExCUGt6SFBkeVUtZVViTVB5TTljLWtvMjhqVklkT0JwMlg3LVk4dHNNa0EtNF9EUHBKb2l6S21MNmJxUWlSY3ZVaHRnLVNRNzJiRUVBcjFybjcxLUFfaS16UUFhLVVnWGgxZmFyR1VOSmQ2YTdjTnZSRXZ5RE9xcjd3bExBUEIyWHBoMTJTckR1dTZsYTNTeU9seThfQ0RzQlVZcDR4ODJhZTVOVjA4dWlrSVBERXBsdlhvY0NiX2U0WjZLanZNY0NPU21ZYjZnbkRrb2lEU3BBbWRNb2NHWkczTzZtVUR6NGYweXBHMjJxNlU2SVRwZm1xOXJUanVtRElRVnFqSWIxVkhsMlp1d2xjZkdlVHM0RG9PTVRPTVBZaTBrYTI4aWNLTm1hMzZjMm9IZU1lQkVVOWhMMzBVajhxYVlqR0I3TFlnUnE2VUxuTk5UdmNwLTliZklnTUZyZ3lwQ3hZT1J5RjMy?oc=5)
+
+---
+
+### [每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+---
+
+### [《新創動態》AI量測膝關節間隙 臺中榮總KneeNet讓骨關節炎診斷更精準透明](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdER5WjMzclhzNjVjLWw1T1J0d3RXRGZDX0tKWEVQVEZud2swMktVakc5YVJ2UzlQdXpXeU1raGxYMERobGt2OUg3a09mbVk2ZC1qNlZIVHFDQlUzRGYyMWNiSlUwWUhMSDZfQThnX0tJamJNcEtNSnhWa09PbXQtbFhsUzY2dEtEN2dMZC16YXVzTTFBNWQya3h6Q3psV1QxOU8xeHp1bC13NWMydGVCYg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
+
+來源: [國家新創獎](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdER5WjMzclhzNjVjLWw1T1J0d3RXRGZDX0tKWEVQVEZud2swMktVakc5YVJ2UzlQdXpXeU1raGxYMERobGt2OUg3a09mbVk2ZC1qNlZIVHFDQlUzRGYyMWNiSlUwWUhMSDZfQThnX0tJamJNcEtNSnhWa09PbXQtbFhsUzY2dEtEN2dMZC16YXVzTTFBNWQya3h6Q3psV1QxOU8xeHp1bC13NWMydGVCYg?oc=5)
+
+---
 
 ### [聯邦制藥(03933)：UBT251注射液(肥胖合併膝骨關節炎) 獲中國新藥臨牀試驗默示許可作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5)
 

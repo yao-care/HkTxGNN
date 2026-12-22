@@ -3,9 +3,9 @@ layout: default
 title: "多發性骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。9 則新聞、2 個相關藥物。"
+description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。11 則新聞、2 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # 多發性骨髓瘤 (plasma cell myeloma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="多發性骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>9 則</strong>相關新聞報導，2 個相關藥物。
+<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>11 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（11 則）
+
+### [《骨髓瘤》嬌生三特異性抗體於多發性骨髓瘤二期試驗達成 100% 總緩解率 (ORR)](https://news.google.com/rss/articles/CBMibkFVX3lxTE1IdDRjQ3JmR2YxLV84dDNBbTkzMTg0M1RCa3VjaW9HZm8xbU9uVW9IMWtFVzNkQVdTMFJwbkljRi1DX1E4b3hEQVZlbU1YMHFSM09VR1JuQVBrSkNpcUtDMkpYTndsMFlXeDJvMjd3?oc=5)
+
+2026-12-18
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTE1IdDRjQ3JmR2YxLV84dDNBbTkzMTg0M1RCa3VjaW9HZm8xbU9uVW9IMWtFVzNkQVdTMFJwbkljRi1DX1E4b3hEQVZlbU1YMHFSM09VR1JuQVBrSkNpcUtDMkpYTndsMFlXeDJvMjd3?oc=5)
+
+---
 
 ### [《骨髓瘤》 免疫療法藥物 elranatamab 顯著延長多發性骨髓瘤患者無惡化存活期，三期臨床試驗成果發表於《新英格蘭醫學雜誌》](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UR3FhM3c0TTRlX0JRdUM0U05JcE1NSnN1NHFfaEJlUmJCQlpQNTlBaXJtVnExR25jSXVzZ3pZdjRCVXJxWmMxMGlkQ24zSUtkekJNcGN4cEZQQlpBNHZvWUxTTWtpbUVMaE5lMUN3?oc=5)
 
@@ -61,6 +69,14 @@ last_modified_at: 2026-12-17
 2026-12-16
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxQeHNPU3NDV0oyUnk4TWM5MFlNamU4VFo4NWhBRnRZT084MHZSa252LWktVkJrc3ZrZzBLdGN5TkwxMXpDN0JVWi13emxhU25ZOC14aDRaODdqUG5CR2gzaldZOGdIcjB4ODRGcmFhd2JZN3lyblpKMERIUlhvU2hZWlgtY1I2blpKZ2xZZkpBNG0zZmljWXBaaW1ERnNrX1RHT29XQzZqREdZN19hU0JqLXhkdzJDaFFmeXlIMnJRWU5NWVdjOEdBbW1KZTRpcnJ3U3FsdkhBSkhXM3FoMFlrUV9OdTY2MHpiUkdSY01MU0ljYnh3RWliSFBGdGlIUGw2ZF9GSW5ibDdBNUNMbTZROFduenVaenZ0N2dRaXdaY0trZ250aEphVGxhcUctaDJoQTU4VGpvbGEyQzZCdzh5SDZnOGF4NjZhX3RTY0F0SV9uQkxXTUJTcEZaOWV1YUFNTGZ2dlJtUmNDUS1GaVpoYXB1dWZiZ3QxT1YwSEpJRzk4RjQ?oc=5)
+
+---
+
+### [億騰嘉和(06998.HK)EDP004多發性骨髓瘤I/II期臨床試驗IND獲國家藥監局批准財經新聞Financial News](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LOVJybG51aUUxS1hLdGRoQVpYbTNJLVpzcEJPd2RxdXl3cjB4S0RHQS0zTVpSZE1qMkM5Zk91X1NaTUJXMmp1c0d3YUFEZmt5MkluSnV5SGpVR2tfMnZmX2syX0szRlE?oc=5)
+
+2026-12-16
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LOVJybG51aUUxS1hLdGRoQVpYbTNJLVpzcEJPd2RxdXl3cjB4S0RHQS0zTVpSZE1qMkM5Zk91X1NaTUJXMmp1c0d3YUFEZmt5MkluSnV5SGpVR2tfMnZmX2syX0szRlE?oc=5) · [AAstocks](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNkl0dFFsV2I4d2J4YVBWWWRWMHpxWE9jRlJaSHFPV1pRSWZqLW1DendZdjJBeWZsOHVmdm03UGN1SG81YXRzQTJHSGFQcTl3S0FzWENsQ1NMWnpYWGRCakVRa1BFclRvdDFURTZ1TDRjTktteC1XX0hlWWx6RXRVXzhId0ZZU1lGd2ptZ3ZRNzNnUEFoLUhfUmdrSQ?oc=5) · [AAstocks](https://news.google.com/rss/articles/CBMihAFBVV95cUxNV25Wa3hnM1NXNGFjT2xRbVZRRzlFY0FHUkRqTzMzRXRlT0hOOWdWZzFFZ0pLTWNZb3lwbXo4VGlhWEZjT1RncXFvU0NiZHdhekw3QWw1T3BDODRCeUtMSWdBNy02bmpucVhMWldkbDZLZ1Vyei0tR0Fyb0RTWC1YaHZ0WGE?oc=5)
 
 ---
 

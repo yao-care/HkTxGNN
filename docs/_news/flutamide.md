@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Flutamide 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/flutamide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Flutamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Flutamide 有什麼相關新聞？">
-<strong>Flutamide</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Flutamide</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/flutamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
 
 ### [6旬男罹早期攝護腺癌 奈米刀治療保「性」福](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeENKY1ZXZ1ZkTDItR1dkMzlYN05vTmlPeFY2dXY4aXFwRi1BYmpPSVkwUFN0T29leU5aVURDX2tyc1V4Xzk3dGllbUhkX0xWbEl5bDdCMFFkd0JSQ0prcDlHSXFlam4xOE5zR2VBLW5JRENPMUJpNjhXR2RCX3R5cXJlVml6WHdGQ3l4ZVc3LTNjYTg4WTQ5V0VWd3hVVHdqclJjRUpYbkRzU2dkTUp4d0dYV1I4TWVlSTQ2NDJfTHRDVVlLdE1paG1ISk9RdlF0R3I5YUU1UFM2U21pZ2tZ?oc=5)
 
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「攝護腺癌」→ 原適應症</span>
 
 來源: [臺灣時報](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeENKY1ZXZ1ZkTDItR1dkMzlYN05vTmlPeFY2dXY4aXFwRi1BYmpPSVkwUFN0T29leU5aVURDX2tyc1V4Xzk3dGllbUhkX0xWbEl5bDdCMFFkd0JSQ0prcDlHSXFlam4xOE5zR2VBLW5JRENPMUJpNjhXR2RCX3R5cXJlVml6WHdGQ3l4ZVc3LTNjYTg4WTQ5V0VWd3hVVHdqclJjRUpYbkRzU2dkTUp4d0dYV1I4TWVlSTQ2NDJfTHRDVVlLdE1paG1ISk9RdlF0R3I5YUU1UFM2U21pZ2tZ?oc=5)
+
+---
+
+### [男無症狀確診攝護腺癌4期　醫揭危機：骨頭痛已是晚期](https://news.google.com/rss/articles/CBMiUEFVX3lxTE85SUNpaDJWSHpuc3JJcnZrRHNYR2JPTExTaHBUM1NkSmFFTi1UcDNEZlJIa194ZUFLUWhsNnlNZm9Tam9JU1dFaC1tbjQxZ3Rl0gFPQVVfeXFMUDdHNVFXVDh2cXhya3VuMUotRjFNZVJhbTctTUZHYXdKQVZmbnhwQTMxV0xDWU56d0E5UFFYQkhhdzBoX1pybm01d09IM0RxNA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「攝護腺癌」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE85SUNpaDJWSHpuc3JJcnZrRHNYR2JPTExTaHBUM1NkSmFFTi1UcDNEZlJIa194ZUFLUWhsNnlNZm9Tam9JU1dFaC1tbjQxZ3Rl0gFPQVVfeXFMUDdHNVFXVDh2cXhya3VuMUotRjFNZVJhbTctTUZHYXdKQVZmbnhwQTMxV0xDWU56d0E5UFFYQkhhdzBoX1pybm01d09IM0RxNA?oc=5)
 
 ---
 

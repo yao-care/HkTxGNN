@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Propafenone 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/propafenone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Propafenone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Propafenone 有什麼相關新聞？">
-<strong>Propafenone</strong> 目前有 <strong>38 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Propafenone</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,57 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（38 則）
+## 相關新聞（44 則）
+
+### [心臟病發｜12歲男童現2症狀憂患心臟病遭醫生「一笑置之」當肩膀扭傷3日後突暈倒猝逝母憶愛兒最後遺言極心酸【附心肌梗塞7大症狀】](https://news.google.com/rss/articles/CBMiqAZBVV95cUxPenotMmN4c2VoYkhEU2R6WGRwY1JDbmcyQVlkSFA3Wm5wSGk3X2xUYk16dmhqT3BDb3l2SnFJS2tiVW1sZmF0ODFGT2JyTU9KWFNLZVg3RnZDeG9hSS1SY0VjaFZjZWlIeDl3UXc5WHNZcmxJOTdKNHpDNm1HbWszdEtUTHZPTTR3STlDUHVYWGpOVWZyaW96bjdiV0hYZFNRSFU5al9qdHRjaUZTLU5vcE5GYTdlYkF0YVFvT1dZdWxKbE9paWRBRFozRWtCVVBvb1dIYk50LUNOMzhReTZQcHU4Q1FMaDAzalNKZU5ZVFVaYV95N2k5SFQtb29hUkR4Ym5PMndmQ1hDOXlDWjR1TkxkcWJzSWxkMzhRd25QeUVvVFY4VUx4cE1DNEE3MmF6c0prQ1RXd24xaW10eXJJMEd3V2luNW1HcXJFLWVIaHpaSHlJemh6NXJHNldYRjk1dUEwTkFFV1ByOUpSOWVlUzRSMG5DcWNYeWFSUnQtNENScTBhTFp2Um5ZLWFOeDVzdWZEamcxOVVBNy12S0RpbVZpU2JmaGxuWHJYNGxqRU9RVjh3SGRfQkFscGRNUlRfUXNrMjdpMGxYd0h2OFhRdy1XaE1WeWt1RHlzb1lWOEpkZ2JWQnRPOTdkNThwTXFheFM0ckZ4NUxmZUhNZmF3XzA5REdzXzBfVGh1bXNVN3VrN1ZMMWJDc2tjN1JvU1hFandQc09sY0JYMDNXNkdDUkJJTHAtQ2ppTU82d2RjM1JmZS1DUkVRLTd5NWx0NXhxeEM1anUtRFNhVTRabldGSTZIR0swTlljeU5UamZOcXBkaFpTcWpfTWRIVjlxdTBzcjNNa1doOVM3Q2pXSmU0QnNWSDZzV3VjdnRjQ2JqcEVkXzFsLUJTNUtZSmFOdnZPelZzTVp5N3pFaU92OVJzbk42SW10ZlNNUzFQLTBRUnVqQ01vYU9sQklNQ3l3eTU5cV9xM0RmakRtbmxwdHBDcW5ELW5MUkVjaEVMTC11cHY2MnJXUE1IZGVVZzdGei14Wm9fR29aY1o2V2U5WXVackI4VUlJREE0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiqAZBVV95cUxPenotMmN4c2VoYkhEU2R6WGRwY1JDbmcyQVlkSFA3Wm5wSGk3X2xUYk16dmhqT3BDb3l2SnFJS2tiVW1sZmF0ODFGT2JyTU9KWFNLZVg3RnZDeG9hSS1SY0VjaFZjZWlIeDl3UXc5WHNZcmxJOTdKNHpDNm1HbWszdEtUTHZPTTR3STlDUHVYWGpOVWZyaW96bjdiV0hYZFNRSFU5al9qdHRjaUZTLU5vcE5GYTdlYkF0YVFvT1dZdWxKbE9paWRBRFozRWtCVVBvb1dIYk50LUNOMzhReTZQcHU4Q1FMaDAzalNKZU5ZVFVaYV95N2k5SFQtb29hUkR4Ym5PMndmQ1hDOXlDWjR1TkxkcWJzSWxkMzhRd25QeUVvVFY4VUx4cE1DNEE3MmF6c0prQ1RXd24xaW10eXJJMEd3V2luNW1HcXJFLWVIaHpaSHlJemh6NXJHNldYRjk1dUEwTkFFV1ByOUpSOWVlUzRSMG5DcWNYeWFSUnQtNENScTBhTFp2Um5ZLWFOeDVzdWZEamcxOVVBNy12S0RpbVZpU2JmaGxuWHJYNGxqRU9RVjh3SGRfQkFscGRNUlRfUXNrMjdpMGxYd0h2OFhRdy1XaE1WeWt1RHlzb1lWOEpkZ2JWQnRPOTdkNThwTXFheFM0ckZ4NUxmZUhNZmF3XzA5REdzXzBfVGh1bXNVN3VrN1ZMMWJDc2tjN1JvU1hFandQc09sY0JYMDNXNkdDUkJJTHAtQ2ppTU82d2RjM1JmZS1DUkVRLTd5NWx0NXhxeEM1anUtRFNhVTRabldGSTZIR0swTlljeU5UamZOcXBkaFpTcWpfTWRIVjlxdTBzcjNNa1doOVM3Q2pXSmU0QnNWSDZzV3VjdnRjQ2JqcEVkXzFsLUJTNUtZSmFOdnZPelZzTVp5N3pFaU92OVJzbk42SW10ZlNNUzFQLTBRUnVqQ01vYU9sQklNQ3l3eTU5cV9xM0RmakRtbmxwdHBDcW5ELW5MUkVjaEVMTC11cHY2MnJXUE1IZGVVZzdGei14Wm9fR29aY1o2V2U5WXVackI4VUlJREE0?oc=5)
+
+---
+
+### [規律運動難全免心臟病 心臟科醫師示警遺傳與睡眠等風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNSUo1SFN3TFdmSFJPZlpndGZ3ajhzOEJxdzdJUWJHNm5IY1dLRTJyVGppeWszQjRvQjBiYVkyWkpfZG1YS3RfOGZzaWU4VDlMckVNbnlXY2pnRFE5Uk0wWkZadExNbS1tMzV1NUlJRmJHbzVnVURKOGp4amxuWEJBUkFjZjU5QWhPTnNOZ0dnRW0wdWhrOHhPZjVpZWZzOEQzY1R6a2stdS0tN3V5NldGV3BMNXFoWFhsTTViRjFHUlBtTE95TmtqalJvTGI3SFhxWlFJaDJzMHJwY0RQWVZrSGNvN3lIUDQ1eFMtOGpRWHFzbTBXQ3B1emtuM0RjbVJSTm9DQmZya1BIakVXRjl6RHJJS1pXTE9XaGxLOTV3VGRyVU5WQ3F0SmU2a24wd3dLWXdjRjZqak5mUGpuaWhWeTRKVjRETExzR1ZxelhRRXh1NnhUY09kZUJwZlF3VXF4OHN2YTRDMmF0SkhXSnktQmUxcEE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNSUo1SFN3TFdmSFJPZlpndGZ3ajhzOEJxdzdJUWJHNm5IY1dLRTJyVGppeWszQjRvQjBiYVkyWkpfZG1YS3RfOGZzaWU4VDlMckVNbnlXY2pnRFE5Uk0wWkZadExNbS1tMzV1NUlJRmJHbzVnVURKOGp4amxuWEJBUkFjZjU5QWhPTnNOZ0dnRW0wdWhrOHhPZjVpZWZzOEQzY1R6a2stdS0tN3V5NldGV3BMNXFoWFhsTTViRjFHUlBtTE95TmtqalJvTGI3SFhxWlFJaDJzMHJwY0RQWVZrSGNvN3lIUDQ1eFMtOGpRWHFzbTBXQ3B1emtuM0RjbVJSTm9DQmZya1BIakVXRjl6RHJJS1pXTE9XaGxLOTV3VGRyVU5WQ3F0SmU2a24wd3dLWXdjRjZqak5mUGpuaWhWeTRKVjRETExzR1ZxelhRRXh1NnhUY09kZUJwZlF3VXF4OHN2YTRDMmF0SkhXSnktQmUxcEE?oc=5)
+
+---
+
+### [智慧戒指 Oura 攜手美政府 開發心臟衰竭預測 AI](https://news.google.com/rss/articles/CBMiREFVX3lxTE9hN2htOEFac3h3Ym93WVVtSUhnVmR6bl82Tl83YTQ4THd3Nm5odTBBTVhlSUpUa0ZGQmlhQy1BaHY2VVNE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">心臟衰竭</span>
+
+<span class="news-basis">對應：「心臟衰竭」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
+
+來源: [民生電子報](https://news.google.com/rss/articles/CBMiREFVX3lxTE9hN2htOEFac3h3Ym93WVVtSUhnVmR6bl82Tl83YTQ4THd3Nm5odTBBTVhlSUpUa0ZGQmlhQy1BaHY2VVNE?oc=5)
+
+---
+
+### [孩子胸好痛 多數非心臟疾病](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQWkhXMU1WNUJfRUc1Tks5ZjJJY0tsNDY3bVZ4XzdjeXk0TmE3V0d5T2QyUWpOSHhxRWREWXpxaHoySWFvUG0tTjdKdFlTZ2s4TlRhbVJCcnhNdU02X0dGXzJn0gFnQVVfeXFMUHVoQ1pNQUZzdWZjLUFHU1ZWdTl3YUYzMVpmSmEwTmlTQ2RKTFRrd1pDYlVkc2I2WVNYVkJuREx2R0V3WW5oWFkzWm1Ma093dTRTckdsRmNzdDYxV08yMDM4eVkySmRXNA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">心臟疾病</span>
+
+<span class="news-basis">對應：「心臟疾病」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQWkhXMU1WNUJfRUc1Tks5ZjJJY0tsNDY3bVZ4XzdjeXk0TmE3V0d5T2QyUWpOSHhxRWREWXpxaHoySWFvUG0tTjdKdFlTZ2s4TlRhbVJCcnhNdU02X0dGXzJn0gFnQVVfeXFMUHVoQ1pNQUZzdWZjLUFHU1ZWdTl3YUYzMVpmSmEwTmlTQ2RKTFRrd1pDYlVkc2I2WVNYVkJuREx2R0V3WW5oWFkzWm1Ma093dTRTckdsRmNzdDYxV08yMDM4eVkySmRXNA?oc=5)
+
+---
+
+### [「聖誕心臟病」確有其事 心臟科醫生教你假期護心](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVEx0aHdwYnpabDJnVC16T2lNRGtoQks5NWlFaDdLd0llbDZVdWJFcEpQckt2ZHFub3JESnpJZFRJOEZiTUdBWmRWZjdKUVFXdHRpQmtQZ2NQMEtHTlFyOHdvTi1hRGI2VzBacENlVUZ2X1EzOWEtV1JseGxqenlLeldwSGpxa0FESnhKdE1jeVpWUnVwVC1xTlh5cGo2VlIzSnlKQ09ndUU1MmN5MnE0dHE2NFBPaFJWYWhFX25jbXhwTjhmdmYtWFl1VEx1MGx1bFRjTEx3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
+
+來源: [Singtaousa](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVEx0aHdwYnpabDJnVC16T2lNRGtoQks5NWlFaDdLd0llbDZVdWJFcEpQckt2ZHFub3JESnpJZFRJOEZiTUdBWmRWZjdKUVFXdHRpQmtQZ2NQMEtHTlFyOHdvTi1hRGI2VzBacENlVUZ2X1EzOWEtV1JseGxqenlLeldwSGpxa0FESnhKdE1jeVpWUnVwVC1xTlh5cGo2VlIzSnlKQ09ndUU1MmN5MnE0dHE2NFBPaFJWYWhFX25jbXhwTjhmdmYtWFl1VEx1MGx1bFRjTEx3?oc=5)
+
+---
 
 ### [專家提醒慎防聖誕心臟病 節日期間應注意保護心臟健康](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOVVdiR2FfRld2T0hLb0NENGRYWTNGbjVoMTFFaUdpdXljQWhnRUY3d0NFRnF3NVlEN1dPZ1JBWjhzVDl3RXhFdlp3bE12cDUtYmg5SVdTZnR6YlhsOWlnQk9ycmRLUUF1cDZodVN1bWU1d2dBTVpFZW1yLVpucUdhanRpSlpadEJGQ2VPZXpGZERiQUlGblN1OFRUYnBnZE1YZHVKWEhGQmkzSFZCS3c4X25PLUJMcnhXNXhGRE9ob0dJbkR3UmJvMEZFMGcxVUcweGtJWmVLRC1YTlZHd0ZOMzFoWmYyZ194SFRhX2pQZms0YmJNRFd3Uk5XQmlVZVB5M21NZnhCSzdpQWlBRVBqRFFnUDhzU2x3WHZaNzlFR1ZnbTBORzFkSjJhMWp1NE53X0h6TDVvU1plX29mYzhPUHJWQjM2aVZMS3Q2eXpWSFVUVnJfckk1MG44S3BDZnZ0ZUpjZlVid2hlWW5jMXlB?oc=5)
 
@@ -80,13 +130,13 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [女性心臟病不只症狀不同！研究揭治療反應、用藥策略也有差異 性別醫學成精準照護關鍵](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UFJ5TmRLVHQzS3B5MWpIVDFBR2p4X1lINDMxUHVqNnZZVGlXODRCZm9SZzVxdUpDMWlGRmJmV0QyR3hOUU8xemo4QlFiaE4yWVdTV1FCekxBdw?oc=5)
+### [討論牆| 女性心臟病不只症狀不同！研究揭治療反應、用藥策略也有差異性別醫學成精準照護關鍵 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ib3lvYTRBYTM1elRNN20tTmlJT0NZS092VklKZFF4WmE2U19UT2VqU2lITTlGUVNJUHpaVjhqemNHVW9Hd0F4c01ob3V6bklXSzh5RW1HRlloQURZRVNPU2NBTDY?oc=5)
 
 2026-12-19 <span class="news-indication-tag">心臟病</span>
 
 <span class="news-basis">對應：「心臟病」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
 
-來源: [信傳媒](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UFJ5TmRLVHQzS3B5MWpIVDFBR2p4X1lINDMxUHVqNnZZVGlXODRCZm9SZzVxdUpDMWlGRmJmV0QyR3hOUU8xemo4QlFiaE4yWVdTV1FCekxBdw?oc=5)
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ib3lvYTRBYTM1elRNN20tTmlJT0NZS092VklKZFF4WmE2U19UT2VqU2lITTlGUVNJUHpaVjhqemNHVW9Hd0F4c01ob3V6bklXSzh5RW1HRlloQURZRVNPU2NBTDY?oc=5) · [信傳媒](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UFJ5TmRLVHQzS3B5MWpIVDFBR2p4X1lINDMxUHVqNnZZVGlXODRCZm9SZzVxdUpDMWlGRmJmV0QyR3hOUU8xemo4QlFiaE4yWVdTV1FCekxBdw?oc=5)
 
 ---
 
@@ -197,6 +247,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「心臟衰竭」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NdkpLWFAtb3NkaFZKNzN6V3ZTYlo3dk03SC1fdzBmYVRSNkRUYVNfaG5kcDJsWTV4X2JjM1FBdmw1c3o1aE05UWxkYXpyVVdUNjFTSQ?oc=5)
+
+---
+
+### [心臟病成美國女性頭號死因 半數患者不自知面臨隱形風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWEZLZGpkUERTc1Y2M2ZXMHI1dy1OVUdvcm1sUFhmdl9zNFRxem1GbFV6VGxBRV9Fay1OcUl0ek95c1oxVGt6Tl80eEZiNG16Z1czay14NXJDdktNRDFWVWJNR3czVkR2MFRRckxzdEphUFY1UG1JYTR0UXpCVlk3ZS1mNGthRHZGTnF3aHFVaGJDeTRHOW4yWGQ2ZlNrMl9uaHRkZUtTanNwT1NLVUxNWnVMTG1nallDN2djTXFSMm9la2l2UERCVkJCLVpnZVMzTXNWTkpNdTdiaFFzS1FTb2NsTk1KZGlNM28wM0J0Wld4SHMxc0JPbWszNGlPRFVxTEJZOGtTa29rNy1yN0ltRk1fSFNsS3VDVHJ6UFdOWm9jTENybm5FRW1JQXF3UUtfNGhrX3dxX1VOOThrTGJkeVFLeXdmemgyMVY3M2ZlN1NqMGF0OHZadzJQTHFpeDZSNnZObUlITmZpMUE2NFJPLWptX04?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWEZLZGpkUERTc1Y2M2ZXMHI1dy1OVUdvcm1sUFhmdl9zNFRxem1GbFV6VGxBRV9Fay1OcUl0ek95c1oxVGt6Tl80eEZiNG16Z1czay14NXJDdktNRDFWVWJNR3czVkR2MFRRckxzdEphUFY1UG1JYTR0UXpCVlk3ZS1mNGthRHZGTnF3aHFVaGJDeTRHOW4yWGQ2ZlNrMl9uaHRkZUtTanNwT1NLVUxNWnVMTG1nallDN2djTXFSMm9la2l2UERCVkJCLVpnZVMzTXNWTkpNdTdiaFFzS1FTb2NsTk1KZGlNM28wM0J0Wld4SHMxc0JPbWszNGlPRFVxTEJZOGtTa29rNy1yN0ltRk1fSFNsS3VDVHJ6UFdOWm9jTENybm5FRW1JQXF3UUtfNGhrX3dxX1VOOThrTGJkeVFLeXdmemgyMVY3M2ZlN1NqMGF0OHZadzJQTHFpeDZSNnZObUlITmZpMUE2NFJPLWptX04?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Tryptophan 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/tryptophan/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Tryptophan 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Tryptophan 有什麼相關新聞？">
-<strong>Tryptophan</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Tryptophan</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/tryptophan/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（17 則）
+
+### [Alkermes睡眠障礙藥減輕日間嗜睡，股價大漲](https://news.google.com/rss/articles/CBMieEFVX3lxTE5zaWtOa2JBWnd1Q0stZXJUcERzNHpqMS00Q3JReExxdW52RUljSnZMRXNPWGlkRlB5R2dIdkI4eXRzYWZ3bEtZUzd3YlloMk9QNGZ4c0swLXRqa0RtZUppaG1icGc5Qm5aYUQ4N1FsT19CZXZWbEVrMQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障礙</span>
+
+<span class="news-basis">對應：「睡眠障礙」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE5zaWtOa2JBWnd1Q0stZXJUcERzNHpqMS00Q3JReExxdW52RUljSnZMRXNPWGlkRlB5R2dIdkI4eXRzYWZ3bEtZUzd3YlloMk9QNGZ4c0swLXRqa0RtZUppaG1icGc5Qm5aYUQ4N1FsT19CZXZWbEVrMQ?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VUm5aaXYtTmVoU0NRVklvdFBJU0sxbDVOOWZrN0xwTkFVTWJBM19Gck5iUDhSX1VncVpUbnJnX01MNl8wejFOc2RXNUFLUzh3TUlVWlo2bXFibFZVNlRFbTNVal8xeGxMbVhXQVgxNFpxLWxWSGZn?oc=5)
+
+---
 
 ### [小水滴還在崩潰！選後失眠怒喊「絕交」 醫師一句話暖救援 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoRXVJenkzQXRsYjhoU0F5bjlwTmRlNlhLZGMybGt1RVFzQ0VKSmNIWnpMblVBZU03UHdCMDR2NW8ybmgxX2J4bjRhYWt2TEtoS3hwaXRHSmVpdkZua3lWTFNqNXc?oc=5)
 

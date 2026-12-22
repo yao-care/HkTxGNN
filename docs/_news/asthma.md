@@ -3,9 +3,9 @@ layout: default
 title: "氣喘 (asthma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "氣喘 (asthma) 的相關健康新聞報導。9 則新聞、4 個相關藥物。"
+description: "氣喘 (asthma) 的相關健康新聞報導。11 則新聞、4 個相關藥物。"
 permalink: /news/asthma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # 氣喘 (asthma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="氣喘 (asthma) 有什麼相關新聞？">
-<strong>氣喘 (asthma)</strong> 目前有 <strong>9 則</strong>相關新聞報導，4 個相關藥物。
+<strong>氣喘 (asthma)</strong> 目前有 <strong>11 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,29 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（11 則）
+
+### [冬季空汙惡化恐加重氣喘 醫界籲高風險群定期追蹤心肺 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQcW5mM0pvUFdaZ1MwZTc2ZU1ZWk9XX3hKU3NGbUF6dmNxTkJlZDAxVzFsQkpTNjlDV21NTTdDN0tmV3NrQ0JoMFF3a1A2SW9Qc19faEwxWDNROV9rN2VzLVM5NEpBcWJyU0Y0R2J0U2h3ZDZuMEI2ZmJfajFXSGhYT0pKUXdkVkRyeTh4SDZtdmU3eC1KSDBHWjlSeDBuU0dHdFRkRVlTLXhYcVlORnlLMk9oUDVFR3J6UXhnQWpuVDdGWFZKUndjNWthN0VTcUtSNkxNODdCZjZSdXpOaVNROFl6eVljNzRYNEc2QzVFX2xESU1QdndBSG9sallvb3ZrRURPT2NVRzRDaDYtRkhpb0pETGNlbHo0TDFjRC02OG8tYXlVODJ1Zk14bWZKcTFnRTZOQ2NDM3Vvc3kyWTFHUE42cFE3dWJkRnNIbmtySDdIV3BKWkRxYlU4MVVpZUxEeTE5ZTdCOXM?oc=5)
+
+2026-12-19
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQcW5mM0pvUFdaZ1MwZTc2ZU1ZWk9XX3hKU3NGbUF6dmNxTkJlZDAxVzFsQkpTNjlDV21NTTdDN0tmV3NrQ0JoMFF3a1A2SW9Qc19faEwxWDNROV9rN2VzLVM5NEpBcWJyU0Y0R2J0U2h3ZDZuMEI2ZmJfajFXSGhYT0pKUXdkVkRyeTh4SDZtdmU3eC1KSDBHWjlSeDBuU0dHdFRkRVlTLXhYcVlORnlLMk9oUDVFR3J6UXhnQWpuVDdGWFZKUndjNWthN0VTcUtSNkxNODdCZjZSdXpOaVNROFl6eVljNzRYNEc2QzVFX2xESU1QdndBSG9sallvb3ZrRURPT2NVRzRDaDYtRkhpb0pETGNlbHo0TDFjRC02OG8tYXlVODJ1Zk14bWZKcTFnRTZOQ2NDM3Vvc3kyWTFHUE42cFE3dWJkRnNIbmtySDdIV3BKWkRxYlU4MVVpZUxEeTE5ZTdCOXM?oc=5)
+
+---
 
 ### [冬至調體質把握三九貼！鼻過敏、氣喘族適用 敷貼時間、禁忌一次看](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
 
 2026-12-17
 
 來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
+
+---
+
+### [冬至後進入三九貼時節 中醫師：不能取代氣喘用藥 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdV9FMVN5em1FVFVkeExqaTMxdUs3Zmx6Zl8wMVY0Sm9PbENtMkhSX1ZhN3Bkak1aU0FSOUYxeU9lWFEwZUhVc3o2R1dBYmpXaWZ0NW5ubUJ0eFlZaGNvTjVNMkVleHJBWHBSLV9oNDJDeWhKeXpQYlFIa2NCNXJiV1JTM1JsU3hSSzZFMnk3dVNwbWtGTXpWNElfSWQ0SmdjX3o2bmRPYzFLSFNSX3EwRDM2cWp2dkVtWHZkOWpvNWZIRno3SHJBbEFyQ295b2ROOTN4MV9hU2MtOTdwYkZKb05Vekx1QXY1Z0hWSzFjTlltb2VIcGVYeWZITlpFdEpJSlRhRlFmTk5sSjhMRE5OUkVwYktDTmNlelNCM1RGUThwanp4SC1lMnI0NW52SGhtXzJMRUI2cmdxcXN2RUpXMGc0ZHdKN25rSXB1Y045WmtSYjludWE2U1AzTEN0NXBTb0lCR3pQNA?oc=5)
+
+2026-12-16
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdV9FMVN5em1FVFVkeExqaTMxdUs3Zmx6Zl8wMVY0Sm9PbENtMkhSX1ZhN3Bkak1aU0FSOUYxeU9lWFEwZUhVc3o2R1dBYmpXaWZ0NW5ubUJ0eFlZaGNvTjVNMkVleHJBWHBSLV9oNDJDeWhKeXpQYlFIa2NCNXJiV1JTM1JsU3hSSzZFMnk3dVNwbWtGTXpWNElfSWQ0SmdjX3o2bmRPYzFLSFNSX3EwRDM2cWp2dkVtWHZkOWpvNWZIRno3SHJBbEFyQ295b2ROOTN4MV9hU2MtOTdwYkZKb05Vekx1QXY1Z0hWSzFjTlltb2VIcGVYeWZITlpFdEpJSlRhRlFmTk5sSjhMRE5OUkVwYktDTmNlelNCM1RGUThwanp4SC1lMnI0NW52SGhtXzJMRUI2cmdxcXN2RUpXMGc0ZHdKN25rSXB1Y045WmtSYjludWE2U1AzTEN0NXBTb0lCR3pQNA?oc=5)
 
 ---
 

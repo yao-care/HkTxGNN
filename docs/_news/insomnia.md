@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "失眠 (insomnia) 相關新聞"
+title: "睡眠障礙 (insomnia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia) 的相關健康新聞報導。15 則新聞、19 個相關藥物。"
+description: "睡眠障礙 (insomnia) 的相關健康新聞報導。16 則新聞、19 個相關藥物。"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
-# 失眠 (insomnia) 相關新聞
+# 睡眠障礙 (insomnia) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="失眠 (insomnia) 有什麼相關新聞？">
-<strong>失眠 (insomnia)</strong> 目前有 <strong>15 則</strong>相關新聞報導，19 個相關藥物。
+<p class="key-answer" data-question="睡眠障礙 (insomnia) 有什麼相關新聞？">
+<strong>睡眠障礙 (insomnia)</strong> 目前有 <strong>16 則</strong>相關新聞報導，19 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「失眠」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「睡眠障礙」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -55,7 +55,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
+
+### [Alkermes睡眠障礙藥減輕日間嗜睡，股價大漲](https://news.google.com/rss/articles/CBMieEFVX3lxTE5zaWtOa2JBWnd1Q0stZXJUcERzNHpqMS00Q3JReExxdW52RUljSnZMRXNPWGlkRlB5R2dIdkI4eXRzYWZ3bEtZUzd3YlloMk9QNGZ4c0swLXRqa0RtZUppaG1icGc5Qm5aYUQ4N1FsT19CZXZWbEVrMQ?oc=5)
+
+2026-12-16
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE5zaWtOa2JBWnd1Q0stZXJUcERzNHpqMS00Q3JReExxdW52RUljSnZMRXNPWGlkRlB5R2dIdkI4eXRzYWZ3bEtZUzd3YlloMk9QNGZ4c0swLXRqa0RtZUppaG1icGc5Qm5aYUQ4N1FsT19CZXZWbEVrMQ?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VUm5aaXYtTmVoU0NRVklvdFBJU0sxbDVOOWZrN0xwTkFVTWJBM19Gck5iUDhSX1VncVpUbnJnX01MNl8wejFOc2RXNUFLUzh3TUlVWlo2bXFibFZVNlRFbTNVal8xeGxMbVhXQVgxNFpxLWxWSGZn?oc=5)
+
+---
 
 ### [小水滴還在崩潰！選後失眠怒喊「絕交」 醫師一句話暖救援 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoRXVJenkzQXRsYjhoU0F5bjlwTmRlNlhLZGMybGt1RVFzQ0VKSmNIWnpMblVBZU03UHdCMDR2NW8ybmgxX2J4bjRhYWt2TEtoS3hwaXRHSmVpdkZua3lWTFNqNXc?oc=5)
 

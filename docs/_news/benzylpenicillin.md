@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Benzylpenicillin 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # Benzylpenicillin 相關新聞
@@ -47,7 +47,7 @@ last_modified_at: 2026-12-16
 
 <span class="news-basis">對應：「牙齦萎縮」→ 預測適應症「gingival recession」（L5）</span>
 
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOOG5pX2lYUjJ6RFR2cl9XdXdlQVpNeUlQQUJRRkRXQ3BOWUZEU1BhdHZTWjJTdU1ETnRlR2d1aUZvdjQ4RHlIeUNramRSVVUwQl9HUzRJd2p3djhvY19rTlBaVS1tbHdQNlE4emRVc2MwR3VzdkFwRVdXY0pnRzJReDFicFlDX0FtOTNudk82a19ZT0RXNjB0MjRnWFV0RGh0NVJtMGx0OVJ3TTFpR0EydzVhcno1OVVzOWNNcGRfWlVrXzJNdElSWDlfZjdpLVpxd1R4VzRub2FJaEVhTDVzLS1XU09mQ3JQSmdrSEpQTGwyampIVGoyMmNLSkdiTnBUVE5CVTVTSUZoQXU3T0NNUlYtUU1MeGt5d2xBRHRqWHlXR2h4d0Z0T3lGWlVQM3R0OHVQS014LWdBRTNxUE9DcVZNRzBPa1poOU4wNnBEWGZOd2dsU01RU19rQUNlWmNCdUppaUowMmtobjA?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uRmdOaDhsUHhfbE1sSUdtenFhT3JaR2xqM1VlVS1zTFNwalIzQWc3UVVueFQ4a3dPdlM3ejFBU2FZV2RyOHhJZUc4YlRSTDBmX3c?oc=5)
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOOG5pX2lYUjJ6RFR2cl9XdXdlQVpNeUlQQUJRRkRXQ3BOWUZEU1BhdHZTWjJTdU1ETnRlR2d1aUZvdjQ4RHlIeUNramRSVVUwQl9HUzRJd2p3djhvY19rTlBaVS1tbHdQNlE4emRVc2MwR3VzdkFwRVdXY0pnRzJReDFicFlDX0FtOTNudk82a19ZT0RXNjB0MjRnWFV0RGh0NVJtMGx0OVJ3TTFpR0EydzVhcno1OVVzOWNNcGRfWlVrXzJNdElSWDlfZjdpLVpxd1R4VzRub2FJaEVhTDVzLS1XU09mQ3JQSmdrSEpQTGwyampIVGoyMmNLSkdiTnBUVE5CVTVTSUZoQXU3T0NNUlYtUU1MeGt5d2xBRHRqWHlXR2h4d0Z0T3lGWlVQM3R0OHVQS014LWdBRTNxUE9DcVZNRzBPa1poOU4wNnBEWGZOd2dsU01RU19rQUNlWmNCdUppaUowMmtobjA?oc=5)
 
 ---
 

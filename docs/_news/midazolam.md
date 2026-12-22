@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Midazolam 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/midazolam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # Midazolam 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Midazolam 有什麼相關新聞？">
-<strong>Midazolam</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Midazolam</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（23 則）
+
+### [Alkermes睡眠障礙藥減輕日間嗜睡，股價大漲](https://news.google.com/rss/articles/CBMieEFVX3lxTE5zaWtOa2JBWnd1Q0stZXJUcERzNHpqMS00Q3JReExxdW52RUljSnZMRXNPWGlkRlB5R2dIdkI4eXRzYWZ3bEtZUzd3YlloMk9QNGZ4c0swLXRqa0RtZUppaG1icGc5Qm5aYUQ4N1FsT19CZXZWbEVrMQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障礙</span>
+
+<span class="news-basis">對應：「睡眠障礙」→ 預測適應症「失眠 (insomnia (disease))」（L2）</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE5zaWtOa2JBWnd1Q0stZXJUcERzNHpqMS00Q3JReExxdW52RUljSnZMRXNPWGlkRlB5R2dIdkI4eXRzYWZ3bEtZUzd3YlloMk9QNGZ4c0swLXRqa0RtZUppaG1icGc5Qm5aYUQ4N1FsT19CZXZWbEVrMQ?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VUm5aaXYtTmVoU0NRVklvdFBJU0sxbDVOOWZrN0xwTkFVTWJBM19Gck5iUDhSX1VncVpUbnJnX01MNl8wejFOc2RXNUFLUzh3TUlVWlo2bXFibFZVNlRFbTNVal8xeGxMbVhXQVgxNFpxLWxWSGZn?oc=5)
+
+---
 
 ### [剛出道就全員死會！主唱只有國中畢業 罹焦慮症上台前發作](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fckdIVk9BZmZveWFWbWN5czlnaUotMnFkNndZeFAtTEl0UWVhRG1fNDRReEhqb2dScXFtLTdLcUowSFdfRURGUXlaUlhaemgyTlFaR3RGaUdOaTctQTFiaTdR?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Orlistat 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/orlistat/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Orlistat 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Orlistat 有什麼相關新聞？">
-<strong>Orlistat</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Orlistat</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（7 則）
+
+### [郭珮文自爆中學曾因身形肥胖遭欺凌 入行被公開問價：1Q幾多？](https://news.google.com/rss/articles/CBMipwNBVV95cUxPcXh4OGhqci1BYkE5LTY0RVRLdkpfVFljZkxfeFcxLVZEUXVHbklYYk5XQ0VkdDEtaEYtVllRWGNndTY4cy1PLXo5OXR3clZUU1V3MzI0SzhtQWFLZ2FvN0lrNFJVVUhhdW5VYXhnVjJ5QnlPZEhjWW55Q2ItLXZrQjh3M241NXdDZkF5ZzdYc2wtZWtXU0pVcUlzQ3hWYWcwcFNVSTJrTjJ3c0tyQUpibzdjelQ5N2NnWGNQQUU2dFhBRHVzWmNZbEhrOHU3dXh0a3VpeUxlakRTaERWX0FKVTBkS3dSNThVWVVHNWtQTXI5WjRRME9RV1NnbjVOdi1ENmV4UkFoUi1OOG5KY2NnZG45X1FzVVRZNlBSQ0huOVVyR05mazJNRHlOMGlZZ0N1MW1sRzA3bzdzREY5bVYwN1prVndfdGxLMEVvT3NQUjA1VzJDWnljSlp5aHJDTFVyQUxyMDdabllFVWkxWWh4bDRlU19menBDUmtCb3hhSGQyRlFqQWNqeWlFVEtORG0tNFItZXkzbGFtTFdzRnl6Yy1UZnJJYU0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">肥胖</span>
+
+<span class="news-basis">對應：「肥胖」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMipwNBVV95cUxPcXh4OGhqci1BYkE5LTY0RVRLdkpfVFljZkxfeFcxLVZEUXVHbklYYk5XQ0VkdDEtaEYtVllRWGNndTY4cy1PLXo5OXR3clZUU1V3MzI0SzhtQWFLZ2FvN0lrNFJVVUhhdW5VYXhnVjJ5QnlPZEhjWW55Q2ItLXZrQjh3M241NXdDZkF5ZzdYc2wtZWtXU0pVcUlzQ3hWYWcwcFNVSTJrTjJ3c0tyQUpibzdjelQ5N2NnWGNQQUU2dFhBRHVzWmNZbEhrOHU3dXh0a3VpeUxlakRTaERWX0FKVTBkS3dSNThVWVVHNWtQTXI5WjRRME9RV1NnbjVOdi1ENmV4UkFoUi1OOG5KY2NnZG45X1FzVVRZNlBSQ0huOVVyR05mazJNRHlOMGlZZ0N1MW1sRzA3bzdzREY5bVYwN1prVndfdGxLMEVvT3NQUjA1VzJDWnljSlp5aHJDTFVyQUxyMDdabllFVWkxWWh4bDRlU19menBDUmtCb3hhSGQyRlFqQWNqeWlFVEtORG0tNFItZXkzbGFtTFdzRnl6Yy1UZnJJYU0?oc=5)
+
+---
+
+### [醫揭肥胖、三高連鎖風險 小心腎功能悄悄下降](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KbW5yUUhfMTF3bnVHcTBlZ2pZd2d5aURKaDRNNjVtZ2JTSTd3RlpQemZoLXRUTTAtdEU3MEdNOHhTY29tdlZKSXVWbWVwSWw1TFFnVVFzT0JvaFAydWxIbg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">肥胖</span>
+
+<span class="news-basis">對應：「肥胖」→ 原適應症</span>
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KbW5yUUhfMTF3bnVHcTBlZ2pZd2d5aURKaDRNNjVtZ2JTSTd3RlpQemZoLXRUTTAtdEU3MEdNOHhTY29tdlZKSXVWbWVwSWw1TFFnVVFzT0JvaFAydWxIbg?oc=5)
+
+---
 
 ### [聯邦制藥(03933)：UBT251注射液(肥胖合併膝骨關節炎) 獲中國新藥臨牀試驗默示許可作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5)
 

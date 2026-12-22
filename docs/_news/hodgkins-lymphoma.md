@@ -3,9 +3,9 @@ layout: default
 title: "霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "霍奇金淋巴瘤 (hodgkins lymphoma) 的相關健康新聞報導。2 則新聞、8 個相關藥物。"
+description: "霍奇金淋巴瘤 (hodgkins lymphoma) 的相關健康新聞報導。3 則新聞、8 個相關藥物。"
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # 霍奇金淋巴瘤 (hodgkins lymphoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="霍奇金淋巴瘤 (hodgkins lymphoma) 有什麼相關新聞？">
-<strong>霍奇金淋巴瘤 (hodgkins lymphoma)</strong> 目前有 <strong>2 則</strong>相關新聞報導，8 個相關藥物。
+<strong>霍奇金淋巴瘤 (hodgkins lymphoma)</strong> 目前有 <strong>3 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者| 全球企業動態| 商情](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTERUS0VqZnZNZmU2Z25IZndjUFF0WkZIdGNsMzNWcUh5bi1tODhYbmZDR2ZwVDZkNjZsSWRzRWMtdklIa0lPRXJfOHNWN2JCX2ZMc0F5SVJzSmFZZExCbXo1MHV6S2FPNzR1ZHJtdDBDY0NzX1hwbkdUdHgxcDN2UWxwT2I?oc=5)
+
+2026-12-15
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTERUS0VqZnZNZmU2Z25IZndjUFF0WkZIdGNsMzNWcUh5bi1tODhYbmZDR2ZwVDZkNjZsSWRzRWMtdklIa0lPRXJfOHNWN2JCX2ZMc0F5SVJzSmFZZExCbXo1MHV6S2FPNzR1ZHJtdDBDY0NzX1hwbkdUdHgxcDN2UWxwT2I?oc=5)
+
+---
 
 ### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NTk9aQ0tpek1uemJuSXZpLU5uWGEzT1FlZnlsejdYN1ctc2g0U1QyN19BMDdXZERUeEdhM2ZJX3AzaGo2aUhfdmRDQQ?oc=5)
 

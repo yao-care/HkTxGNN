@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Lacosamide 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Lacosamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Lacosamide 有什麼相關新聞？">
-<strong>Lacosamide</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Lacosamide</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
 
 ### [美國企業輕忽強迫症 醫療與隱形成本每年虛耗 510 億美元 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNSDdxNGJOV3pYMlRQZUhiblI2cF9MOHhkQlVZaHA1UlVKVXhFekRKbEZBenJwd3V5dF91akgycDJOSVl0Uk5BQmZ0MHhySDhpbHZyUUp0cmF3a0U2RFZEcnBYQ3k1SWRsNThlQlcyUnhEdUNNb1NkSGlCRnlnQ1J1VzdJQWhxYW5NUVItdHJ3R09aQ1BVRGQtN2ZBU3hXQV90NENLZ2FsVzFPZnZvUzYzRTNjX3Z0V2xEWU9vcnRQOHpETmpxQlRpOFVpeGZTNFdqNDc0b1gtWkNTRmVuQmNpdlJlZGdRQkNNZW01OXBNYzRBUE1qelN3cC03WF9xMVdnS2FhdHF5LWlHM1NCVG0wckFPR1UycFFCWmYxSEdteUs4aW1PTE12NG1IYXQzWXU2Y3l4MVZGLUZVWG5rMFRZNUxrSHQ4b08zZC11TElqazdzVUZUWUVYOUJkaE5jZ0FFTVFv?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「強迫症」→ 預測適應症「強迫症 (obsessive-compulsive disorder)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNSDdxNGJOV3pYMlRQZUhiblI2cF9MOHhkQlVZaHA1UlVKVXhFekRKbEZBenJwd3V5dF91akgycDJOSVl0Uk5BQmZ0MHhySDhpbHZyUUp0cmF3a0U2RFZEcnBYQ3k1SWRsNThlQlcyUnhEdUNNb1NkSGlCRnlnQ1J1VzdJQWhxYW5NUVItdHJ3R09aQ1BVRGQtN2ZBU3hXQV90NENLZ2FsVzFPZnZvUzYzRTNjX3Z0V2xEWU9vcnRQOHpETmpxQlRpOFVpeGZTNFdqNDc0b1gtWkNTRmVuQmNpdlJlZGdRQkNNZW01OXBNYzRBUE1qelN3cC03WF9xMVdnS2FhdHF5LWlHM1NCVG0wckFPR1UycFFCWmYxSEdteUs4aW1PTE12NG1IYXQzWXU2Y3l4MVZGLUZVWG5rMFRZNUxrSHQ4b08zZC11TElqazdzVUZUWUVYOUJkaE5jZ0FFTVFv?oc=5)
+
+---
+
+### [Alkermes睡眠障礙藥減輕日間嗜睡，股價大漲](https://news.google.com/rss/articles/CBMieEFVX3lxTE5zaWtOa2JBWnd1Q0stZXJUcERzNHpqMS00Q3JReExxdW52RUljSnZMRXNPWGlkRlB5R2dIdkI4eXRzYWZ3bEtZUzd3YlloMk9QNGZ4c0swLXRqa0RtZUppaG1icGc5Qm5aYUQ4N1FsT19CZXZWbEVrMQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">睡眠障礙</span>
+
+<span class="news-basis">對應：「睡眠障礙」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE5zaWtOa2JBWnd1Q0stZXJUcERzNHpqMS00Q3JReExxdW52RUljSnZMRXNPWGlkRlB5R2dIdkI4eXRzYWZ3bEtZUzd3YlloMk9QNGZ4c0swLXRqa0RtZUppaG1icGc5Qm5aYUQ4N1FsT19CZXZWbEVrMQ?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VUm5aaXYtTmVoU0NRVklvdFBJU0sxbDVOOWZrN0xwTkFVTWJBM19Gck5iUDhSX1VncVpUbnJnX01MNl8wejFOc2RXNUFLUzh3TUlVWlo2bXFibFZVNlRFbTNVal8xeGxMbVhXQVgxNFpxLWxWSGZn?oc=5)
 
 ---
 
