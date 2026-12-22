@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00836
 monitor_inn: "Loperamide"
 predicted_indications: ["acute contagious conjunctivitis", "amebic dysentery", "conjunctivitis", "gastroduodenitis", "pseudomembranous conjunctivitis", "serous conjunctivitis except viral", "parasitic conjunctivitis", "chronic follicular conjunctivitis", "conjunctival folliculosis", "Angelucci syndrome"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Loperamide Hydrochloride：預測新適應症為急性傳染性結膜炎 (acute contagious conjunctivitis)（證據等級 L5）。香港藥劑製品註冊：57 張（有效 57 張）"
 ---
 
@@ -39,9 +39,8 @@ description: "Loperamide Hydrochloride：預測新適應症為急性傳染性結
 
 ## 一句話總結
 
-Loperamide Hydrochloride 是一種作用於腸道的周邊 μ-類鴉片受體促效劑。
-TxGNN 模型預測它可能對**急性傳染性結膜炎 (acute contagious conjunctivitis)** 有效，
-但目前**沒有任何臨床試驗或文獻**支持這個方向，僅屬模型預測。
+Loperamide Hydrochloride 是一種作用於腸道的止瀉藥。
+TxGNN 模型預測它可能對**急性傳染性結膜炎 (acute contagious conjunctivitis)** 有效，但目前**沒有任何臨床試驗或文獻**支持這個方向，這只是模型的預測結果。
 
 ## 快速總覽
 
@@ -57,11 +56,9 @@ TxGNN 模型預測它可能對**急性傳染性結膜炎 (acute contagious conju
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Loperamide Hydrochloride 處方資料（Prescribing Information）「Clinical Pharmacology」段（非官方翻譯）：「體外及動物研究顯示，loperamide hydrochloride透過減慢腸道蠕動以及影響水分和電解質在腸道中的移動而發揮作用。Loperamide與腸壁中的阿片受體結合。」英文原文："In vitro and animal studies show that loperamide hydrochloride acts by slowing intestinal motility and by affecting water and electrolyte movement through the bowel. Loperamide binds to the opiate receptor in the gut wall."（[DailyMed: loperamide hydrochloride prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1be585e2-ef49-4210-8a2d-22a326e4cc1b)，版本日期 2026-11-13；查閱日期 2026-12-22）。就已知資訊，Loperamide 是周邊 μ-類鴉片受體促效劑，作用於腸道，可減緩腸蠕動。
+根據美國 FDA 核准的 Loperamide Hydrochloride 處方資料（Prescribing Information）「Clinical Pharmacology」段（非官方翻譯）：「體外及動物研究顯示，loperamide hydrochloride透過減慢腸道蠕動以及影響水分和電解質在腸道中的移動而發揮作用。Loperamide與腸壁中的阿片受體結合。」英文原文："In vitro and animal studies show that loperamide hydrochloride acts by slowing intestinal motility and by affecting water and electrolyte movement through the bowel. Loperamide binds to the opiate receptor in the gut wall."（[DailyMed: loperamide hydrochloride prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1be585e2-ef49-4210-8a2d-22a326e4cc1b)，版本日期 2026-11-13；查閱日期 2026-12-22）。就已知的藥理特性而言，Loperamide 是週邊 μ-鴉片受體促效劑，作用於腸道肌間神經叢，以減緩腸蠕動並減少分泌。
 
-急性傳染性結膜炎是眼表的感染性發炎疾病。Loperamide 在眼部沒有已確立的抗微生物或抗發炎機轉，與此疾病之間找不到合理的生物學關聯。
-
-因此，這個高分預測較可能反映模型的關聯性推演假象，而非真實的生物學依據。在取得任何實證資料之前，不宜視為有前景的再利用方向。
+這個作用機轉與感染性結膜炎沒有明顯關聯：Loperamide 並無抗微生物或抗發炎作用，也沒有已知的眼部藥理學依據。因此，雖然模型分數很高（0.9997），但我們判斷它較可能是模型預測上的假象，缺乏臨床或文獻支持，不宜視為可靠的再利用訊號。
 
 ## 臨床試驗證據
 
@@ -72,6 +69,8 @@ TxGNN 模型預測它可能對**急性傳染性結膜炎 (acute contagious conju
 目前無相關文獻。
 
 ## 香港上市資訊
+
+香港已有多張含 Loperamide 單方成分的有效許可證，市場狀態為已上市。以下為其中 5 張代表性許可證（資料中未記錄劑型與核准適應症文字）：
 
 <!-- licenses:begin -->
 
@@ -87,8 +86,6 @@ TxGNN 模型預測它可能對**急性傳染性結膜炎 (acute contagious conju
 
 <!-- licenses:end -->
 
-香港目前有多張含 Loperamide 單一成分的有效許可證，市場狀態為已上市，其中 57 張皆為有效的單方許可證，無已註銷或未上市者。劑型與核准適應症文字在本地資料中均未記載，故不列出明細表。
-
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。
@@ -98,12 +95,12 @@ TxGNN 模型預測它可能對**急性傳染性結膜炎 (acute contagious conju
 **決策：Hold**
 
 **理由：**
-- 此預測沒有任何臨床試驗或文獻支持，機轉上也缺乏合理關聯，證據等級為 L5，不建議推進。
+- 此預測沒有任何臨床試驗或文獻支持，機轉上也找不到合理的關聯，僅屬模型預測（證據等級 L5）。
 
 **若要推進需要：**
-- 先找出 Loperamide 在眼部的任何可能作用機轉，包括體外或前臨床證據
-- 補齊 Loperamide 的作用機轉資料與香港仿單的警語及禁忌資料
-- 若有前臨床訊號，再規劃針對急性傳染性結膜炎的研究；在此之前不建議進入臨床開發
+- 補充 Loperamide 的作用機轉資料，並評估其與結膜炎病理之間是否存在任何可信的連結
+- 取得香港衛生署仿單的警語與禁忌症資料
+- 在投入任何研究前，先進行文獻與前臨床證據的系統性搜尋，確認是否有支持此用途的依據
 
 <!-- review:begin log -->
 

@@ -8,8 +8,8 @@ indication_count: 8
 drugbank_id: DB09154
 monitor_inn: "Sodium citrate"
 predicted_indications: ["papillary conjunctivitis", "nasal cavity disease", "stomach disease", "postgastrectomy syndrome", "gastroduodenitis", "familial visceral myopathy", "rosacea conjunctivitis", "allergic urticaria"]
-last_modified_at: 2026-12-22
-description: "Sodium Citrate Dihydrate：預測新適應症為乳頭狀結膜炎 (papillary conjunctivitis)（證據等級 L5）。香港藥劑製品註冊：35 張（有效 34 張）"
+last_modified_at: 2026-12-23
+description: "Sodium Citrate Dihydrate：預測新適應症為乳突狀結膜炎 (papillary conjunctivitis)（證據等級 L5）。香港藥劑製品註冊：35 張（有效 34 張）"
 ---
 
 # Sodium Citrate Dihydrate
@@ -34,21 +34,21 @@ description: "Sodium Citrate Dihydrate：預測新適應症為乳頭狀結膜炎
 
 </div>
 
-## Sodium Citrate Dihydrate: 乳頭狀結膜炎 (papillary conjunctivitis)
+## Sodium Citrate Dihydrate: 乳突狀結膜炎 (papillary conjunctivitis)
 {: .text-alpha }
 
 ## 一句話總結
 
-Sodium Citrate Dihydrate（檸檬酸鈉）是一種常見的緩衝與抗凝成分，用於多種溶液與複方製劑。
-TxGNN 模型預測它可能對**乳頭狀結膜炎 (papillary conjunctivitis)** 有效，
-但目前**沒有任何臨床試驗或文獻**支持這個方向，僅屬模型預測。
+Sodium Citrate Dihydrate（檸檬酸鈉）是一種常用於緩衝、抗凝及電解質補充的成分。
+TxGNN 模型預測它可能對**乳突狀結膜炎 (papillary conjunctivitis)** 有效，
+但目前**沒有任何臨床試驗或文獻**支持這個方向，僅屬模型的計算預測。
 
 ## 快速總覽
 
 | 項目 | 內容 |
 |------|------|
 | 原適應症 | 本地許可證資料未記載適應症 |
-| 預測新適應症 | 乳頭狀結膜炎 (papillary conjunctivitis) |
+| 預測新適應症 | 乳突狀結膜炎 (papillary conjunctivitis) |
 | TxGNN 預測分數 | 0.9995 |
 | 證據等級 | L5 |
 | 香港上市 | 上市中（有效許可證 34 張／共 35 張） |
@@ -57,12 +57,9 @@ TxGNN 模型預測它可能對**乳頭狀結膜炎 (papillary conjunctivitis)** 
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，檸檬酸鈉主要作為緩衝劑與抗凝劑使用，
-並出現在多種複方製劑中，例如血液過濾液、口服補液鹽與眼用沖洗液。
+目前缺乏詳細的作用機轉資料。檸檬酸鈉在多種製劑中作為緩衝劑、抗凝劑或電解質來源，但現有資料中沒有它具備眼部抗發炎作用的依據。
 
-乳頭狀結膜炎是與機械刺激或過敏相關的眼表疾病。就現有資料而言，
-無法建立檸檬酸鈉與此疾病之間合理的作用路徑。0.9995 的預測分數只代表模型的輸出，
-並不是實際療效的證據。
+TxGNN 對此預測給出很高的分數（0.9995），但這純粹是計算結果。原藥的作用機轉資料缺漏，也沒有任何研究直接探討它與結膜炎的關係，因此目前無法建立有根據的機轉推論。
 
 ## 臨床試驗證據
 
@@ -74,8 +71,7 @@ TxGNN 模型預測它可能對**乳頭狀結膜炎 (papillary conjunctivitis)** 
 
 ## 香港上市資訊
 
-本藥在香港有登記的製劑，其中單一成分製劑目前有效者 1 張；其餘多為複方製劑。
-以下僅列出單一成分的主要許可證：
+香港共有 35 張許可證，其中單方 1 張有效、複方 33 張有效、1 張已註銷。以下列出主要單方許可證：
 
 <!-- licenses:begin -->
 
@@ -87,7 +83,7 @@ TxGNN 模型預測它可能對**乳頭狀結膜炎 (papillary conjunctivitis)** 
 
 <!-- licenses:end -->
 
-複方製劑的許可證不能用來說明單一成分檸檬酸鈉本身的核准或上市情形，故不在此列出。
+其餘多為含檸檬酸鈉的複方產品（如口服補液鹽、止咳祛痰糖漿、血液濾過液、眼科灌洗液等），其許可證不代表單方檸檬酸鈉的核准狀況，故不在此列出。
 
 ## 安全性考量
 
@@ -98,14 +94,14 @@ TxGNN 模型預測它可能對**乳頭狀結膜炎 (papillary conjunctivitis)** 
 **決策：Hold**
 
 **理由：**
-本預測只有模型分數，沒有臨床試驗與文獻支持，也缺乏作用機轉資料，
-證據等級為 L5。目前沒有任何依據可以推進到臨床驗證。
+- 僅有模型預測分數，沒有臨床試驗或文獻直接研究乳突狀結膜炎，證據等級為 L5。
+- 作用機轉資料缺漏，且檸檬酸鈉無已知的眼部抗發炎機制，無法建立合理的機轉假設。
 
 **若要推進需要：**
-- 補充檸檬酸鈉的作用機轉資料，並評估與乳頭狀結膜炎的生物學關聯
-- 進行針對乳頭狀結膜炎的文獻回顧與前臨床研究
-- 確認眼用劑型與給藥途徑的可行性
-- 取得香港仿單的警語與禁忌資料，完成安全性初步評估
+- 補充檸檬酸鈉的作用機轉資料（如 DrugBank）。
+- 取得香港衛生署仿單的警語與禁忌資料。
+- 進行文獻回顧或前臨床研究，確認檸檬酸鈉與乳突狀結膜炎之間是否有生物學關聯。
+- 評估給藥途徑（如眼用製劑）的可行性與安全性。
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

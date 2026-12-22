@@ -8,8 +8,8 @@ indication_count: 9
 drugbank_id: DB08815
 monitor_inn: "Lurasidone"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia X-linked", "syndromic myopia", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
-last_modified_at: 2026-12-22
-description: "Lurasidone Hydrochloride：預測新適應症為視網膜失養症，合併或不合併眼外異常 (retinal dystrophy with or without extraocular anomalies)（證據等級 L5）。香港藥劑製品註冊：3 張（有效 3 張）"
+last_modified_at: 2026-12-23
+description: "Lurasidone Hydrochloride：預測新適應症為視網膜失養症，含或不含眼外異常 (retinal dystrophy with or without extraocular anomalies)（證據等級 L5）。香港藥劑製品註冊：3 張（有效 3 張）"
 ---
 
 # Lurasidone Hydrochloride
@@ -34,21 +34,21 @@ description: "Lurasidone Hydrochloride：預測新適應症為視網膜失養症
 
 </div>
 
-## Lurasidone Hydrochloride: 視網膜失養症，合併或不合併眼外異常 (retinal dystrophy with or without extraocular anomalies)
+## Lurasidone Hydrochloride: 視網膜失養症，含或不含眼外異常 (retinal dystrophy with or without extraocular anomalies)
 {: .text-alpha }
 
 ## 一句話總結
 
-Lurasidone Hydrochloride 是一種非典型抗精神病藥，已在香港上市。
-TxGNN 模型預測它可能對**視網膜失養症，合併或不合併眼外異常 (retinal dystrophy with or without extraocular anomalies)** 有效。
-目前**沒有臨床試驗和文獻**支持這個方向，這是純模型推測。
+Lurasidone Hydrochloride 是一種非典型抗精神病藥，在香港已有上市許可證。
+TxGNN 模型預測它可能對**視網膜失養症，含或不含眼外異常 (retinal dystrophy with or without extraocular anomalies)** 有效。
+目前**沒有任何臨床試驗或文獻**支持這個方向，僅有模型預測。
 
 ## 快速總覽
 
 | 項目 | 內容 |
 |------|------|
 | 原適應症 | 本地許可證資料未記載適應症 |
-| 預測新適應症 | 視網膜失養症，合併或不合併眼外異常 (retinal dystrophy with or without extraocular anomalies) |
+| 預測新適應症 | 視網膜失養症，含或不含眼外異常 (retinal dystrophy with or without extraocular anomalies) |
 | TxGNN 預測分數 | 0.9995 |
 | 證據等級 | L5 |
 | 香港上市 | 上市中（有效許可證 3 張／共 3 張） |
@@ -57,13 +57,9 @@ TxGNN 模型預測它可能對**視網膜失養症，合併或不合併眼外異
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Lurasidone Hydrochloride 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Lurasidone治療思覺失調症及雙極性憂鬱症的作用機轉尚不明確。然而，其對思覺失調症及雙極性憂鬱症的療效可能是經由中樞dopamine D 2及serotonin第2型（5HT 2A）受體拮抗作用的組合所介導。」英文原文："The mechanism of action of lurasidone in the treatment of schizophrenia and bipolar depression is unclear. However, its efficacy in schizophrenia and bipolar depression could be mediated through a combination of central dopamine D 2 and serotonin Type 2 (5HT 2A ) receptor antagonism."（[DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8)，版本日期 2025-01-31；查閱日期 2026-12-22）。Lurasidone 屬於非典型抗精神病藥，藥理上一般認為是 D2 與 5-HT2A 受體拮抗劑，同時拮抗 5-HT7 受體，並對 5-HT1A 受體有部分促效作用。
+根據美國 FDA 核准的 Lurasidone Hydrochloride 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Lurasidone治療思覺失調症及雙極性憂鬱症的作用機轉尚不明確。然而，其對思覺失調症及雙極性憂鬱症的療效可能是經由中樞dopamine D 2及serotonin第2型（5HT 2A）受體拮抗作用的組合所介導。」英文原文："The mechanism of action of lurasidone in the treatment of schizophrenia and bipolar depression is unclear. However, its efficacy in schizophrenia and bipolar depression could be mediated through a combination of central dopamine D 2 and serotonin Type 2 (5HT 2A ) receptor antagonism."（[DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8)，版本日期 2025-01-31；查閱日期 2026-12-22）。依一般藥理知識，Lurasidone 屬於非典型抗精神病藥，作用包括 5-HT2A/D2 拮抗，以及 5-HT7、5-HT1A 相關活性。
 
-這些受體作用與遺傳性視網膜退化之間，目前沒有明確的作用路徑。現有資料不支持任何機轉上的關聯，TxGNN 分數（0.9995）僅是模型的計算結果。
-
-視網膜多巴胺訊號在眼睛生長的研究中偶有討論，但那是間接且推測性的連結。這個預測的疾病是遺傳性視網膜失養症，由基因缺陷驅動。症狀層面的受體調節，不太可能改變其根本病因。
-
-因此，本報告將此預測視為待驗證的假說，而非有依據的再利用機會。
+目前沒有已知的作用路徑可將這類藥物與遺傳性視網膜退化連結起來。此預測僅來自 TxGNN 圖模型的輸出，並無機轉、臨床或文獻上的佐證，因此現階段無法說明其合理性，只能視為待驗證的假說。
 
 ## 臨床試驗證據
 
@@ -85,8 +81,6 @@ TxGNN 模型預測它可能對**視網膜失養症，合併或不合併眼外異
 
 <!-- licenses:end -->
 
-本藥在香港目前為已上市狀態，本地資料中的 3 張許可證均為有效的單一成分許可證，且沒有已註銷或未上市的紀錄。許可證明細表由系統另行產生。
-
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。
@@ -96,14 +90,13 @@ TxGNN 模型預測它可能對**視網膜失養症，合併或不合併眼外異
 **決策：Hold**
 
 **理由：**
-- 目前只有模型預測，沒有任何臨床試驗或文獻直接研究這個疾病，證據等級為 L5。
-- 作用機轉資料缺漏，現有藥理資訊也找不到通往視網膜失養症的合理路徑，暫時不建議投入資源。
+此預測目前僅有 TxGNN 模型分數，沒有臨床試驗、文獻或機轉證據，證據等級為 L5。Lurasidone 的藥理作用與遺傳性視網膜退化之間也找不到合理的連結，不建議推進。
 
 **若要推進需要：**
-- 補齊作用機轉資料，並釐清其與視網膜失養症病理之間是否有可驗證的生物學連結。
-- 進行系統性文獻回顧與前臨床研究（細胞或動物模型），確認藥物對視網膜退化有無影響。
-- 取得原廠仿單的警語與禁忌資料，評估在眼科族群的安全性，特別是長期使用的風險。
-- 若前臨床結果呈陽性，再評估是否值得設計早期臨床研究。
+- 補齊 Lurasidone 的作用機轉資料，並檢視其與視網膜失養症病理之間是否存在可驗證的連結
+- 進行前臨床（如視網膜退化模型）研究，確認是否有任何生物學效應
+- 取得香港原廠仿單的警語與禁忌資料，完成基本安全性評估
+- 在上述證據出現之前，不建議投入臨床開發資源
 
 <!-- review:begin log -->
 
@@ -113,6 +106,8 @@ TxGNN 模型預測它可能對**視網膜失養症，合併或不合併眼外異
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
+| 2026-12-22 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8) |
+| 2026-12-22 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8) |
 | 2026-12-22 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8) |
 | 2026-12-22 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8) |
 

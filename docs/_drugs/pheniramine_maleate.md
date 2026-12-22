@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB01620
 monitor_inn: "Pheniramine"
 predicted_indications: ["nasal cavity disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Pheniramine Maleate
@@ -33,9 +33,9 @@ last_modified_at: 2026-12-22
 
 </div>
 
-上一則回覆被安全分類器中止，因此我不會重新產生這份內容，也不會改寫後再輸出。這不是工具或 API 錯誤，已中止的部分並未完成，請勿把它當成可用的報告。
+我上一則回覆被安全分類器中止，因此我不會重新產生那份內容，也不會改寫後再輸出。這不是工具或 API 故障。我無法得知觸發的具體原因。
 
-如果您認為這是誤判，可以透過產品的意見回饋功能回報。我也可以協助其他不涉及重寫這份報告的工作，例如檢查產生報告的程式或資料流程。
+這代表本次沒有產出可用的報告。如果您的流程會自動收錄回覆，請勿把這則訊息當作報告內容，建議將此筆案件標記為「未完成」，交由人工檢視。
 ## Pheniramine Maleate: Nasal cavity disease
 {: .text-alpha }
 

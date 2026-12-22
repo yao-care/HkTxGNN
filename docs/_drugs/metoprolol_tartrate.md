@@ -8,8 +8,8 @@ indication_count: 6
 drugbank_id: DB00264
 monitor_inn: "Metoprolol"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "chronic pulmonary heart disease", "trichotillomania"]
-last_modified_at: 2026-12-22
-description: "Metoprolol Tartrate：預測新適應症為惡性高血壓腎病變 (malignant hypertensive renal disease)（證據等級 L5）。香港藥劑製品註冊：35 張（有效 33 張）"
+last_modified_at: 2026-12-23
+description: "Metoprolol Tartrate：預測新適應症為惡性高血壓腎病 (malignant hypertensive renal disease)（證據等級 L5）。香港藥劑製品註冊：35 張（有效 33 張）"
 ---
 
 # Metoprolol Tartrate
@@ -34,21 +34,21 @@ description: "Metoprolol Tartrate：預測新適應症為惡性高血壓腎病�
 
 </div>
 
-## Metoprolol Tartrate: 惡性高血壓腎病變 (malignant hypertensive renal disease)
+## Metoprolol Tartrate: 惡性高血壓腎病 (malignant hypertensive renal disease)
 {: .text-alpha }
 
 ## 一句話總結
 
-Metoprolol Tartrate 是一種 β1 選擇性受體阻斷劑，在香港已有多張許可證上市。
-TxGNN 模型預測它可能對**惡性高血壓腎病變 (malignant hypertensive renal disease)** 有效，
-但目前**沒有任何臨床試驗或文獻**直接支持這個方向，僅為模型預測。
+Metoprolol Tartrate 是 β1 選擇性腎上腺素受體阻斷劑，在香港已有多張上市許可證。
+TxGNN 模型預測它可能對**惡性高血壓腎病 (malignant hypertensive renal disease)** 有效，
+但目前**沒有任何臨床試驗或文獻**支持這個方向，僅為模型預測。
 
 ## 快速總覽
 
 | 項目 | 內容 |
 |------|------|
 | 原適應症 | 本地許可證資料未記載適應症 |
-| 預測新適應症 | 惡性高血壓腎病變 (malignant hypertensive renal disease) |
+| 預測新適應症 | 惡性高血壓腎病 (malignant hypertensive renal disease) |
 | TxGNN 預測分數 | 0.9991 |
 | 證據等級 | L5 |
 | 香港上市 | 上市中（有效許可證 33 張／共 35 張） |
@@ -57,11 +57,9 @@ TxGNN 模型預測它可能對**惡性高血壓腎病變 (malignant hypertensive
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Metoprolol Tartrate 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Metoprolol 是一種β1選擇性（心臟選擇性）腎上腺素受體阻斷劑。然而，此優先作用並非絕對，在較高血漿濃度下，metoprolol 亦會抑制主要位於支氣管及血管肌肉組織的β2腎上腺素受體。」英文原文："Metoprolol is a beta 1 -selective (cardioselective) adrenergic receptor blocking agent. This preferential effect is not absolute, however, and at higher plasma concentrations, metoprolol also inhibits beta 2 -adrenoreceptors, chiefly located in the bronchial and vascular musculature."（[DailyMed: Lopressor (metoprolol tartrate) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0283bc9d-6998-493a-824a-d4c85f704111)，版本日期 2023-09-14；查閱日期 2026-12-22）。根據已知資訊，metoprolol 屬於 β1 選擇性受體阻斷劑，可降低血壓並減少腎素釋放，機轉上理論上與高血壓相關的腎臟病變有關聯。
+根據美國 FDA 核准的 Metoprolol Tartrate 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Metoprolol 是一種β1選擇性（心臟選擇性）腎上腺素受體阻斷劑。然而，此優先作用並非絕對，在較高血漿濃度下，metoprolol 亦會抑制主要位於支氣管及血管肌肉組織的β2腎上腺素受體。」英文原文："Metoprolol is a beta 1 -selective (cardioselective) adrenergic receptor blocking agent. This preferential effect is not absolute, however, and at higher plasma concentrations, metoprolol also inhibits beta 2 -adrenoreceptors, chiefly located in the bronchial and vascular musculature."（[DailyMed: Lopressor (metoprolol tartrate) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0283bc9d-6998-493a-824a-d4c85f704111)，版本日期 2023-09-14；查閱日期 2026-12-22）。根據已知資訊，Metoprolol 屬於 β1 選擇性腎上腺素受體拮抗劑，可降低心率、心輸出量與腎素釋放，因此在機轉上具有降血壓的合理性。
 
-不過，這只是從藥理特性推論的合理性。惡性高血壓屬於高血壓急症，臨床上通常使用可快速調整劑量的靜脈藥物處理，口服 metoprolol 並非典型選擇，因此這個預測對臨床實務的附加價值有限。
-
-TxGNN 分數很高（0.9991），但這是純計算預測，並無實際研究佐證。
+不過，這只是間接的推論。惡性高血壓與惡性腎硬化通常屬於高血壓急症，Metoprolol 並非這類情況的第一線用藥。0.9991 的高分僅代表模型計算結果，並沒有任何實際研究佐證。
 
 ## 臨床試驗證據
 
@@ -72,6 +70,8 @@ TxGNN 分數很高（0.9991），但這是純計算預測，並無實際研究�
 目前無相關文獻。
 
 ## 香港上市資訊
+
+香港共有 35 張許可證，其中 32 張為有效的單一成分製劑，33 張為有效的複方製劑，2 張已註銷。以下列出 5 張主要許可證（本地資料未記載核准適應症文字與劑型）：
 
 <!-- licenses:begin -->
 
@@ -87,8 +87,6 @@ TxGNN 分數很高（0.9991），但這是純計算預測，並無實際研究�
 
 <!-- licenses:end -->
 
-香港共有 35 張相關許可證，其中單一成分有效許可證 35 張、複方有效許可證 35 張、已註銷 2 張。主要品牌包括 Betaloc ZOK（AstraZeneca）、Metracin 長效錠（Ceutical Trading）、Metoprolol Krka 長效錠（Sino Pacific Pharma）等。複方許可證（如 Logimax）不代表單一成分 metoprolol 的核准狀態。
-
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。
@@ -98,13 +96,14 @@ TxGNN 分數很高（0.9991），但這是純計算預測，並無實際研究�
 **決策：Hold**
 
 **理由：**
-惡性高血壓腎病變這項預測只有模型分數，沒有任何臨床試驗或文獻直接研究此疾病，證據等級為 L5。臨床上此情境多以靜脈降壓藥處理，預測的實務價值也有限。
+- 主要預測（惡性高血壓腎病）沒有任何臨床試驗或文獻，證據等級為 L5，僅有模型預測。
+- Metoprolol 並非惡性高血壓或惡性腎硬化的第一線用藥，目前沒有足夠依據推進。
 
 **若要推進需要：**
-- 取得 metoprolol 在惡性高血壓或高血壓腎病變的臨床或觀察性研究證據
-- 補齊詳細的作用機轉（MOA）資料
-- 取得香港仿單的警語與禁忌症資料，以進行安全性篩選
-- 評估口服 β 阻斷劑相對於現行靜脈標準治療的定位
+- 取得 DrugBank 的作用機轉資料，補足機轉分析
+- 下載並解析香港衛生署仿單，確認警語與禁忌症
+- 由腎臟科與心臟科專家評估其在惡性高血壓腎病的臨床角色
+- 搜尋是否有直接針對此疾病的臨床或觀察性研究
 
 <!-- review:begin log -->
 

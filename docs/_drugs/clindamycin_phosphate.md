@@ -8,7 +8,7 @@ indication_count: 6
 drugbank_id: DB01190
 monitor_inn: "Clindamycin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "non-human animal disease", "neurotrophic keratopathy", "epidemic keratoconjunctivitis", "postmenopausal atrophic vaginitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Clindamycin Phosphate：預測新適應症為點狀上皮角膜結膜炎 (punctate epithelial keratoconjunctivitis)（證據等級 L5）。香港藥劑製品註冊：82 張（有效 81 張）"
 ---
 
@@ -39,9 +39,9 @@ description: "Clindamycin Phosphate：預測新適應症為點狀上皮角膜結
 
 ## 一句話總結
 
-Clindamycin Phosphate 是林可黴素類 (lincosamide) 抗菌藥，已在香港上市多種外用與注射、口服製劑。
+Clindamycin Phosphate 是一種林可醯胺類抗生素，在香港有外用及注射、口服等多種劑型上市。
 TxGNN 模型預測它可能對**點狀上皮角膜結膜炎 (punctate epithelial keratoconjunctivitis)** 有效，
-但目前**沒有任何臨床試驗或文獻**直接研究這個疾病，證據僅止於模型預測。
+但目前針對這個疾病**沒有任何臨床試驗或文獻**支持，屬於純模型預測。
 
 ## 快速總覽
 
@@ -57,11 +57,9 @@ TxGNN 模型預測它可能對**點狀上皮角膜結膜炎 (punctate epithelial
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Clindamycin Phosphate 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Clindamycin 經由與核糖體 50S 次單元的 23S RNA 結合而抑制細菌蛋白質合成。Clindamycin 具抑菌作用。」英文原文："Clindamycin inhibits bacterial protein synthesis by binding to the 23S RNA of the 50S subunit of the ribosome. Clindamycin is bacteriostatic."（[DailyMed: Cleocin Phosphate (clindamycin phosphate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05a75685-0af5-407c-ac57-e380c882b49d)，版本日期 2026-07-29；查閱日期 2026-12-22）。依一般藥理知識，Clindamycin 是林可黴素類抗菌藥，透過結合細菌 50S 核糖體次單位來抑制蛋白質合成。
+根據美國 FDA 核准的 Clindamycin Phosphate 處方資料（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Clindamycin 經由與核糖體 50S 次單元的 23S RNA 結合而抑制細菌蛋白質合成。Clindamycin 具抑菌作用。」英文原文："Clindamycin inhibits bacterial protein synthesis by binding to the 23S RNA of the 50S subunit of the ribosome. Clindamycin is bacteriostatic."（[DailyMed: Cleocin Phosphate (clindamycin phosphate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05a75685-0af5-407c-ac57-e380c882b49d)，版本日期 2026-07-29；查閱日期 2026-12-22）。根據已知資訊，Clindamycin Phosphate 是抗菌藥物，已有多種外用、注射與口服製劑在香港上市。其抗菌特性在機轉上可能適用於部分眼表感染性疾病，但這僅是推論。
 
-點狀上皮角膜結膜炎常與病毒感染、乾眼、藥物毒性或免疫因素相關。這些成因並非抗菌活性所能處理，因此從機轉上看，兩者的連結偏弱。
-
-換言之，這項預測的分數雖高，但目前沒有可支持的機轉或實證依據，僅能視為待驗證的假說。若眼部確實合併細菌感染，抗菌藥才可能有間接作用，但這不等同於對該疾病本身有效。
+點狀上皮角膜結膜炎屬於眼表疾病，成因可能涉及感染或發炎。目前沒有資料顯示 clindamycin 與此疾病的直接關聯，也沒有眼用劑型的上市資料，因此這個預測仍需要實際研究來驗證。
 
 ## 臨床試驗證據
 
@@ -71,9 +69,11 @@ TxGNN 模型預測它可能對**點狀上皮角膜結膜炎 (punctate epithelial
 
 目前無相關文獻。
 
+（資料中僅有針對其他疾病的文獻，例如動物的艱難梭菌研究，與本預測疾病無直接關聯，故不列入。）
+
 ## 香港上市資訊
 
-香港共有 82 張相關許可證，其中 79 張為單一成分有效許可證、82 張為複方有效許可證、1 張已註銷。以下列出 5 張主要單一成分許可證，劑型涵蓋外用凝膠、外用溶液、注射液與膠囊：
+主要單方製劑如下（核准適應症文字在本地資料中未記錄）：
 
 <!-- licenses:begin -->
 
@@ -98,14 +98,13 @@ TxGNN 模型預測它可能對**點狀上皮角膜結膜炎 (punctate epithelial
 **決策：Hold**
 
 **理由：**
-- 沒有任何臨床試驗或文獻直接研究 Clindamycin 用於點狀上皮角膜結膜炎，證據等級為 L5。
-- 此疾病的常見成因（病毒、乾眼、毒性、免疫）與抗菌藥作用方向不符，機轉連結薄弱。
+TxGNN 分數雖高（0.9997），但針對點狀上皮角膜結膜炎沒有任何臨床試驗或文獻，目前只有模型預測，證據等級為 L5。此外，也缺乏作用機轉與安全性資料，現階段不宜推進。
 
 **若要推進需要：**
-- 補充 Clindamycin 的作用機轉資料，並釐清是否有任何可能的非抗菌作用。
-- 檢索是否有直接針對該疾病的臨床或前臨床研究。
-- 取得香港衛生署仿單的警語與禁忌資料，以完成安全性篩選。
-- 評估眼用劑型與給藥途徑的可行性（目前香港許可證以外用皮膚製劑、注射與口服為主，並無眼用製劑）。
+- 補充作用機轉資料，並分析其與點狀上皮角膜結膜炎病理的關聯
+- 搜尋並評估針對此疾病的臨床前或臨床研究
+- 取得原廠仿單的警語與禁忌資訊，完成安全性評估
+- 評估給藥途徑的可行性，因為目前沒有眼用劑型的上市資料
 
 <!-- review:begin log -->
 

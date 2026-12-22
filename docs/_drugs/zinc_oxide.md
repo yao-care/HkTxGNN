@@ -1,20 +1,21 @@
 ---
 layout: default
 title: Zinc Oxide
-parent: 中證據等級 (L3-L4)
-nav_order: 954
-evidence_level: L4
+parent: 僅模型預測 (L5)
+nav_order: 1131
+evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-12-21
+drugbank_id: DB09321
 monitor_inn: "ZINC OXIDE"
 predicted_indications: ["acne (disease)", "anorectal stricture", "anal polyp", "papillary conjunctivitis", "postinfectious vasculitis"]
-description: "Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據等級 L4）。香港藥劑製品註冊：75 張（有效 72 張）"
+last_modified_at: 2026-12-23
+description: "Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據等級 L5）。香港藥劑製品註冊：75 張（有效 72 張）"
 ---
 
 # Zinc Oxide
 {: .fs-9 }
 
-證據等級: **L4** | 預測適應症: **5** 個
+證據等級: **L5** | 預測適應症: **5** 個
 {: .fs-6 .fw-300 }
 
 ---
@@ -38,9 +39,9 @@ description: "Zinc Oxide：預測新適應症為痤瘡 (acne (disease))（證據
 
 ## 一句話總結
 
-氧化鋅是外用的皮膚保護劑，原本用於皮膚炎、尿布疹、足癬等皮膚真菌感染、痔瘡及燒傷等。
-TxGNN 模型預測它可能對**痤瘡 (Acne)** 有效，
-目前**沒有臨床試驗**，只有 **3 篇文獻**間接涉及這個方向，且多為綜述或前臨床研究。
+氧化鋅是廣泛用於皮膚外用製劑的成分，在香港已有多張許可證。
+TxGNN 模型預測它可能對**痤瘡 (acne (disease))** 有效，
+目前**無臨床試驗**登記，僅有 **3 篇**間接相關文獻，證據仍屬初步。
 
 ## 快速總覽
 
@@ -49,18 +50,18 @@ TxGNN 模型預測它可能對**痤瘡 (Acne)** 有效，
 | 原適應症 | 本地許可證資料未記載適應症 |
 | 預測新適應症 | 痤瘡 (acne (disease)) |
 | TxGNN 預測分數 | 0.9986 |
-| 證據等級 | L4 |
+| 證據等級 | L5 |
 | 香港上市 | 上市中（有效許可證 72 張／共 75 張） |
 | 許可證數 | 75 張（有效 72 張） |
-| 建議決策 | Hold（列為研究問題） |
+| 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
 
-ChEMBL（EMBL-EBI）收錄的 Zinc Oxide 作用機轉（非官方翻譯）：「防曬劑／皮膚保護劑」。英文原文："Sunscreen/skin protectant"（[ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，氧化鋅是外用保護劑與收斂劑，已用於多種皮膚疾病，包括皮膚炎、皮疹與皮膚感染。
+ChEMBL（EMBL-EBI）收錄的 Zinc Oxide 作用機轉（非官方翻譯）：「防曬劑／皮膚保護劑」。英文原文："Sunscreen/skin protectant"（[ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900)，CC BY-SA 3.0；查閱日期 2026-12-01）。氧化鋅是皮膚外用製劑中常見的成分，常以單方軟膏、乳膏或與其他成分組成複方使用，機轉上可能與皮膚保護及抗菌、抗發炎特性有關，但這部分僅為推論，並無本次資料直接證實。
 
-鋅與氧化鋅奈米粒子已知具有抗菌與抗發炎特性，理論上可能作用於痤瘡的致病菌（Cutibacterium acnes）與發炎病灶。這與氧化鋅現有的皮膚科用途一致。
+文獻方面，一篇 2011 年的綜述討論氧化鋅等奈米材料在護膚產品中的應用，並提到奈米製劑正被研究用於痤瘡等皮膚病。2023 年的研究則是以鋅卟啉為基礎的金屬有機框架奈米顆粒，結合超音波與微針貼片，用於細菌感染型痤瘡，但它並非氧化鋅本身。另有一篇 2004 年關於經期痤瘡的分臉評估，其摘要未涉及氧化鋅。
 
-需注意，0.9986 的 TxGNN 分數僅是計算模型的預測，並非臨床證據。
+整體而言，這些文獻都沒有直接檢驗氧化鋅治療痤瘡，因此只能視為間接背景，不足以支持更高的證據等級。
 
 ## 臨床試驗證據
 
@@ -70,21 +71,13 @@ ChEMBL（EMBL-EBI）收錄的 Zinc Oxide 作用機轉（非官方翻譯）：「
 
 | PMID | 年份 | 類型 | 期刊 | 主要發現 |
 |------|-----|------|------|---------|
-| [21342155](https://pubmed.ncbi.nlm.nih.gov/21342155/) | 2011 | Review | International Journal of Dermatology | 氧化鋅等奈米材料具獨特物理特性，奈米製劑正被研究用於痤瘡、異位性皮膚炎等 |
-| [15536660](https://pubmed.ncbi.nlm.nih.gov/15536660/) | 2004 | 臨床研究（小型分臉試驗） | Skin Research and Technology | 評估輕度發炎性經期痤瘡的處置；摘要未顯示與氧化鋅直接相關 |
-| [36888703](https://pubmed.ncbi.nlm.nih.gov/36888703/) | 2023 | 前臨床／材料研究 | Science Advances | 超音波觸發的微針貼片，經皮遞送鋅卟啉類奈米粒子治療細菌感染性痤瘡（動物／模型階段） |
-
-這些文獻多為間接證據，沒有一篇是氧化鋅用於人體痤瘡的對照試驗。
+| [21342155](https://pubmed.ncbi.nlm.nih.gov/21342155/) | 2011 | 綜述 | International Journal of Dermatology | 討論氧化鋅與二氧化鈦等奈米材料的特性及護膚應用，並提到奈米製劑正被研究用於痤瘡等皮膚病 |
+| [36888703](https://pubmed.ncbi.nlm.nih.gov/36888703/) | 2023 | 前臨床研究 | Science Advances | 以超音波觸發的鋅卟啉奈米顆粒微針貼片治療細菌感染型痤瘡，並非氧化鋅本身 |
+| [15536660](https://pubmed.ncbi.nlm.nih.gov/15536660/) | 2004 | 臨床評估 | Skin Research and Technology | 輕度發炎性經期痤瘡的分臉評估，摘要未提及氧化鋅 |
 
 ## 香港上市資訊
 
-下表為其中 5 張許可證，香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表。許可證資料未載明劑型與核准適應症。
-
-<!-- review:begin hk-lic-20261117-zinc_oxide-1 -->
-
-> **查核更正（2026-11-24）**：原文為「共 20 張，皆為有效的單一成分製劑。」。已更正：HK-47833 已不列於衞生署藥物辦公室的註冊藥劑製品名單，網上藥物資料庫也查不到，已不是現行註冊（2026-11-17 核對）。 已更正：本頁資料原本只收錄部分註冊（最多 20 張），2026-11-17 依本站原本的收錄規則（成分對 DrugBank ID，單方、複方都收）對衞生署藥物辦公室註冊名單補齊本藥全部註冊；含本藥成分的許可證包括單一成分與複方製劑，張數見本頁快速總覽與許可證表（2026-11-17 核對）。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html)。
-
-<!-- review:end hk-lic-20261117-zinc_oxide-1 -->
+本藥在香港共有多張許可證，其中單方製劑部分如下（完整清單由系統另行提供）：
 
 <!-- licenses:begin -->
 
@@ -96,33 +89,26 @@ ChEMBL（EMBL-EBI）收錄的 Zinc Oxide 作用機轉（非官方翻譯）：「
 | HK-47119 | ZINC CREAM | 單一成分 | EUROPHARM LAB CO LTD | 有效 |
 | HK-50724 | PROFESSOR SAMSON'S HEMORRHOID OINTMENT | 複方 | DRAGON LINK (INT'L) TRADING CO LTD | 有效 |
 
-上表列出其中 5 張（共 74 張）。
+上表列出其中 5 張（共 75 張）。
 
 <!-- licenses:end -->
 
-從品名可看出用途包括燒傷、尿布疹與痔瘡，但這只是品名推測，並非核准適應症。
-
 ## 安全性考量
 
-- **知識圖譜標示的禁忌相關疾病**（來自模型知識圖譜，並非仿單內容，僅供參考）：高血壓、良性前列腺增生、鐮狀細胞貧血、原發性高草酸尿症、遺傳性血色素沉著症、含鐵血黃素沉著症、威爾森氏症、冠狀動脈疾病、心臟傳導疾病、甲狀腺機能亢進（含葛瑞夫茲氏症）、焦慮症等。
-- 藥物交互作用查詢未找到相關資料。
-
-其餘警語與禁忌請參考原廠仿單。
+安全性資訊請參考原廠仿單。
 
 ## 結論與下一步
 
-**決策：Hold（列為研究問題）**
+**決策：Hold**
 
 **理由：**
-- 痤瘡這個預測目前只有模型分數與間接文獻（綜述與前臨床研究），沒有臨床試驗，證據等級為 L4。
-- 作用機轉資料與仿單安全性資料也都缺失，尚不足以進入安全性篩選。
-- 排名第 2 至第 5 的預測（肛門直腸狹窄、肛門息肉、乳突狀結膜炎、感染後血管炎）僅有模型分數，且機轉上缺乏合理性，同樣建議暫緩。
+目前沒有任何直接研究氧化鋅治療痤瘡的臨床試驗或文獻，僅有模型預測與間接相關的背景資料，證據等級為 L5。作用機轉與仿單安全性資料亦有缺口，尚不足以推進。
 
 **若要推進需要：**
-- 補齊氧化鋅的作用機轉資料（如 DrugBank）。
-- 取得香港衛生署的仿單，確認警語、禁忌與核准適應症。
-- 進行外用氧化鋅（含奈米製劑）治療痤瘡的文獻系統性回顧，並評估是否設計小型對照試驗。
-- 確認各許可證製劑的劑型與濃度，評估是否適合痤瘡使用。
+- 取得氧化鋅的作用機轉資料，分析與痤瘡病理的關聯
+- 蒐集直接以氧化鋅（單方外用製劑）治療痤瘡的臨床或前臨床研究
+- 下載並解析香港衛生署的仿單，補齊警語、禁忌與適應症資訊
+- 評估外用氧化鋅製劑用於痤瘡的劑型、濃度與安全性
 
 <!-- review:begin log -->
 

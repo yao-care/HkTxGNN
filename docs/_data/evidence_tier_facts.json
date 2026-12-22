@@ -589,15 +589,15 @@
   }
  },
  "medium": {
-  "count": 100,
+  "count": 99,
   "by_level": {
    "L3": 40,
-   "L4": 60
+   "L4": 59
   },
-  "with_current": 100,
+  "with_current": 99,
   "none_current": 0,
   "without_data": 0,
-  "with_reviews": 94,
+  "with_reviews": 93,
   "rows": [
    {
     "t": "Abatacept",
@@ -1687,17 +1687,6 @@
     "r": 2,
     "rs": "「（共 8 張有效許可證，皆為單一成分，此處僅列出 5 張。」→「（含本藥成分的許可證包括單一成分與複方製劑（含與 lamiv」",
     "x": 0
-   },
-   {
-    "t": "Zinc Oxide",
-    "u": "/drugs/zinc-oxide/",
-    "l": "L4",
-    "i": "痤瘡",
-    "lt": 75,
-    "lv": 72,
-    "r": 2,
-    "rs": "「共 20 張，皆為有效的單一成分製劑。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」",
-    "x": 0
    }
   ],
   "none_current_list": [],
@@ -1711,14 +1700,14 @@
   }
  },
  "low": {
-  "count": 894,
+  "count": 895,
   "by_level": {
-   "L5": 894
+   "L5": 895
   },
-  "with_current": 890,
+  "with_current": 891,
   "none_current": 3,
   "without_data": 1,
-  "with_reviews": 827,
+  "with_reviews": 828,
   "rows": [
    {
     "t": "Phenylephrine Hydrochloride",
@@ -2109,7 +2098,7 @@
     "t": "Ibuprofen",
     "u": "/drugs/ibuprofen/",
     "l": "L5",
-    "i": "acromesomelic dysplasia, Hunter-Thompson type",
+    "i": "肢端中段發育不良漢特-湯普森型",
     "lt": 100,
     "lv": 96,
     "r": 2,
@@ -2247,6 +2236,17 @@
     "r": 2,
     "rs": "「資料顯示至少有 20 張單一成分的有效許可證（清單可能不完整），以下列出 5 張」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」",
     "x": 0
+   },
+   {
+    "t": "Zinc Oxide",
+    "u": "/drugs/zinc-oxide/",
+    "l": "L5",
+    "i": "痤瘡",
+    "lt": 75,
+    "lv": 72,
+    "r": 2,
+    "rs": "「共 20 張，皆為有效的單一成分製劑。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」",
+    "x": null
    },
    {
     "t": "Simvastatin",
@@ -2659,7 +2659,7 @@
     "t": "Levetiracetam",
     "u": "/drugs/levetiracetam/",
     "l": "L5",
-    "i": "beta-ketothiolase deficiency",
+    "i": "β-酮硫解酶缺乏症",
     "lt": 39,
     "lv": 39,
     "r": 2,
@@ -2857,7 +2857,7 @@
     "t": "Sodium Citrate Dihydrate",
     "u": "/drugs/sodium-citrate-dihydrate/",
     "l": "L5",
-    "i": "乳頭狀結膜炎",
+    "i": "乳突狀結膜炎",
     "lt": 35,
     "lv": 34,
     "r": 0,
@@ -2923,7 +2923,7 @@
     "t": "Metoprolol Tartrate",
     "u": "/drugs/metoprolol-tartrate/",
     "l": "L5",
-    "i": "惡性高血壓腎病變",
+    "i": "惡性高血壓腎病",
     "lt": 35,
     "lv": 33,
     "r": 2,
@@ -5068,7 +5068,7 @@
     "t": "Naftifine Hydrochloride",
     "u": "/drugs/naftifine-hydrochloride/",
     "l": "L5",
-    "i": "ectothrix infectious disease",
+    "i": "外毛癬菌型感染症",
     "lt": 10,
     "lv": 10,
     "r": 0,
@@ -6619,7 +6619,7 @@
     "t": "Sodium Sulfate Anhydrous",
     "u": "/drugs/sodium-sulfate-anhydrous/",
     "l": "L5",
-    "i": "dyspepsia",
+    "i": "消化不良",
     "lt": 5,
     "lv": 5,
     "r": 0,
@@ -7862,7 +7862,7 @@
     "t": "Lurasidone Hydrochloride",
     "u": "/drugs/lurasidone-hydrochloride/",
     "l": "L5",
-    "i": "合併或不合併眼外異常",
+    "i": "含或不含眼外異常",
     "lt": 3,
     "lv": 3,
     "r": 2,
@@ -9336,7 +9336,7 @@
     "t": "Sertaconazole Nitrate",
     "u": "/drugs/sertaconazole-nitrate/",
     "l": "L5",
-    "i": "ectothrix infectious disease",
+    "i": "毛髮外生型感染",
     "lt": 2,
     "lv": 2,
     "r": 0,

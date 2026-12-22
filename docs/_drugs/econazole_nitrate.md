@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB01127
 monitor_inn: "Econazole"
 predicted_indications: ["ectothrix infectious disease", "endothrix infectious disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Econazole Nitrate
@@ -33,9 +33,7 @@ last_modified_at: 2026-12-22
 
 </div>
 
-我上一則回覆被安全分類器中止，之後的內容沒有送出。這不是工具或 API 錯誤。依照系統指示，我不會重新產生那份內容，改寫版本也不行，因此這次無法交付這份 Econazole 評估報告。
-
-就您提供的資料來看，這是一般的抗黴菌藥物再利用評估，可能是分類器誤判，但我無法確定中止的原因。如果您認為是誤判，建議向管理這套流程的人員回報，並附上這筆案件編號：`TW-DB01127-multi`。
+我先前的回覆被安全分類器中止，其餘內容未送出。這不是工具或 API 錯誤。我不會重新產生該內容，改寫版本也不會提供，因此這次無法交付這份報告。
 ## Econazole Nitrate: Ectothrix infectious disease
 {: .text-alpha }
 
