@@ -153,6 +153,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
+
+2026-12-18 <span class="news-indication-tag">注意力不足過動症</span>
+
+<span class="news-basis">對應：「注意力不足過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5) · [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kR1VKV3QwOUNKWjBBSTI5aUhBRmJYeVJUUU1ERTBKUWZ5VlBvOEdBRTFWZzBUSm41ZzlNQ0k0NVFDVDk4dGpOUk0xZ2tVeGxKNGF0UkhlY2FjTGo2amlLb21EMXhTNG90bTk0Mm1rSFMyQ2JpTmd3?oc=5)
+
+---
+
 ### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
 
 2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">感冒</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QQ1g4NGdEWW5kY0F5aHk4OW5NR04wOU1MRDFqcWtsN2MxcC0xb3M2WWpDLXNtNTIycUwzbUxjcUNoTWNidDZuSlpuYnM3RFp30gFWQVVfeXFMUGhBX3JrVEc1Tlhya1NnTFFpWWV6Z3lTTEY1NVRUQ2IwZGREMDZzU3VVYmRVNGpTNzViMk1RUUxmZ1ByUWY5c3BkYWtRd3g3eE1EUlJnQ0E?oc=5)
-
----
-
-### [越南境外移入麻疹！男子被當腸胃型感冒 三度就醫才確診](https://news.google.com/rss/articles/CBMi9gJBVV95cUxOVHFYY0h5T1dnTFRkMVNSakNfanpsb2oyZ3IxWC0xaDZacnNfVDU2MlhSU3BiUnVvRkRUQjNQNkpXdEVob3hrdWkxenBiTGVDTVFsRDl5ckdocnVrLTlScXUwU1pRRE9FeGFYYkFvWUVmSzdyV3N6dEttUlY2YmZnNm9ueVM0RWdOdXlseUdwNURGMmRwX2JmTVVaU21rbGF5T1FfTGpCM1lBVm1hZDQxcXFtWUM1bnBkZ0NlME9IR3ZvU09lOENKRF9scy1fVzdXV3VYbEdEeVpnYmZFSS1JOExuWkhFMnF2U1NLTFF0RlpXalplcnBsZ2MxR3FYNWl2QVhEZXJqaXZWOWJ3cDltSnU4Rk5TaUhfTVBkNmRXU19DM2hqS2ZmUTdNa3M2R1lyYlRfczNTRnBzajh4QkdmakJ4RVI1OXE0TXFhUmtmVnhidm44cXVkSkMzdGI4YVQ3VjllSnFXT2dlMjQzRXhCbTIxUFZmUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi9gJBVV95cUxOVHFYY0h5T1dnTFRkMVNSakNfanpsb2oyZ3IxWC0xaDZacnNfVDU2MlhSU3BiUnVvRkRUQjNQNkpXdEVob3hrdWkxenBiTGVDTVFsRDl5ckdocnVrLTlScXUwU1pRRE9FeGFYYkFvWUVmSzdyV3N6dEttUlY2YmZnNm9ueVM0RWdOdXlseUdwNURGMmRwX2JmTVVaU21rbGF5T1FfTGpCM1lBVm1hZDQxcXFtWUM1bnBkZ0NlME9IR3ZvU09lOENKRF9scy1fVzdXV3VYbEdEeVpnYmZFSS1JOExuWkhFMnF2U1NLTFF0RlpXalplcnBsZ2MxR3FYNWl2QVhEZXJqaXZWOWJ3cDltSnU4Rk5TaUhfTVBkNmRXU19DM2hqS2ZmUTdNa3M2R1lyYlRfczNTRnBzajh4QkdmakJ4RVI1OXE0TXFhUmtmVnhidm44cXVkSkMzdGI4YVQ3VjllSnFXT2dlMjQzRXhCbTIxUFZmUQ?oc=5)
 
 ---
 

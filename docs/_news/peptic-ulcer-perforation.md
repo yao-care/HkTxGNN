@@ -3,7 +3,7 @@ layout: default
 title: "胃穿孔 (peptic ulcer perforation) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "胃穿孔 (peptic ulcer perforation) 的相關健康新聞報導。1 則新聞、5 個相關藥物。"
+description: "胃穿孔 (peptic ulcer perforation) 的相關健康新聞報導。1 則新聞、4 個相關藥物。"
 permalink: /news/peptic-ulcer-perforation/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="胃穿孔 (peptic ulcer perforation) 有什麼相關新聞？">
-<strong>胃穿孔 (peptic ulcer perforation)</strong> 目前有 <strong>1 則</strong>相關新聞報導，5 個相關藥物。
+<strong>胃穿孔 (peptic ulcer perforation)</strong> 目前有 <strong>1 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">

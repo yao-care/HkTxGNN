@@ -3,7 +3,7 @@ layout: default
 title: "非小細胞肺癌 (non-small cell lung carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "非小細胞肺癌 (non-small cell lung carcinoma) 的相關健康新聞報導。2 則新聞、11 個相關藥物。"
+description: "非小細胞肺癌 (non-small cell lung carcinoma) 的相關健康新聞報導。2 則新聞、9 個相關藥物。"
 permalink: /news/non-small-cell-lung-carcinoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="非小細胞肺癌 (non-small cell lung carcinoma) 有什麼相關新聞？">
-<strong>非小細胞肺癌 (non-small cell lung carcinoma)</strong> 目前有 <strong>2 則</strong>相關新聞報導，11 個相關藥物。
+<strong>非小細胞肺癌 (non-small cell lung carcinoma)</strong> 目前有 <strong>2 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">

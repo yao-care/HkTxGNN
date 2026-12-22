@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ropinirole 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Ropinirole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Ropinirole 有什麼相關新聞？">
-<strong>Ropinirole</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ropinirole</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（17 則）
+
+### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
+
+2026-12-18 <span class="news-indication-tag">注意力不足過動症</span>
+
+<span class="news-basis">對應：「注意力不足過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L3）</span>
+
+來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5) · [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kR1VKV3QwOUNKWjBBSTI5aUhBRmJYeVJUUU1ERTBKUWZ5VlBvOEdBRTFWZzBUSm41ZzlNQ0k0NVFDVDk4dGpOUk0xZ2tVeGxKNGF0UkhlY2FjTGo2amlLb21EMXhTNG90bTk0Mm1rSFMyQ2JpTmd3?oc=5)
+
+---
 
 ### [綠葉製藥思覺失調新劑型獲FDA核准 打一針管六週擴大給藥彈性](https://news.google.com/rss/articles/CBMiREFVX3lxTE42NU1lWGwwd2Q4SDU1b0EzUlV5c2ppeVdDS2JjdUZPY1ZPODZIeV9SWmd6YXhxS1p0ZGczcEdXc3BVMXB5?oc=5)
 

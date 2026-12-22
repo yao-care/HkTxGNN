@@ -3,7 +3,7 @@ layout: default
 title: "恐懼症 (phobic disorder) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "恐懼症 (phobic disorder) 的相關健康新聞報導。12 則新聞、3 個相關藥物。"
+description: "恐懼症 (phobic disorder) 的相關健康新聞報導。12 則新聞、2 個相關藥物。"
 permalink: /news/phobic-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="恐懼症 (phobic disorder) 有什麼相關新聞？">
-<strong>恐懼症 (phobic disorder)</strong> 目前有 <strong>12 則</strong>相關新聞報導，3 個相關藥物。
+<strong>恐懼症 (phobic disorder)</strong> 目前有 <strong>12 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">

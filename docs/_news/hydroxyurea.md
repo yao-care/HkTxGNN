@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Hydroxyurea 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Hydroxyurea 相關新聞
@@ -39,6 +39,26 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [華上生醫拚明年1月下旬上櫃　乳癌藥帶動營收年增逾10倍](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fd09iWlpyQTR2clJUcVBzRVNFNC05cTROempxdmhMNE9RUEJ0bXJCbUxTR3cxekdzN2k0RTlnaUVDWFYxTTVZZFZxVHB2QWprbVHSAVBBVV95cUxOdjFsZkRlY044S3J4d1JhWFl6c29qSzJFcWY1ZDYtVTBMdnUzWExaX29OZjhoUFl3b0NqN0V0a2w0d0pfOHpFQUpLM1YyMGJJTQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [ETtoday財經雲](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fd09iWlpyQTR2clJUcVBzRVNFNC05cTROempxdmhMNE9RUEJ0bXJCbUxTR3cxekdzN2k0RTlnaUVDWFYxTTVZZFZxVHB2QWprbVHSAVBBVV95cUxOdjFsZkRlY044S3J4d1JhWFl6c29qSzJFcWY1ZDYtVTBMdnUzWExaX29OZjhoUFl3b0NqN0V0a2w0d0pfOHpFQUpLM1YyMGJJTQ?oc=5)
+
+---
+
+### [華上生醫以藥養藥 明年1月下旬轉上櫃 乳癌新藥調漲明年營收翻3倍 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xaEZGOEdWcVB6ek1BUDRFcUJkTXV1WEM0N0RWcmktUW85UE9nNWxVWGt2RWktZUVwUHFHZ3ZGVFVIVmw4VUpWWl8yTnBqOUZIU21TSnBpRGJvRC1YS2FLZ0VrM0U?oc=5)
+
+2026-12-22 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xaEZGOEdWcVB6ek1BUDRFcUJkTXV1WEM0N0RWcmktUW85UE9nNWxVWGt2RWktZUVwUHFHZ3ZGVFVIVmw4VUpWWl8yTnBqOUZIU21TSnBpRGJvRC1YS2FLZ0VrM0U?oc=5)
+
+---
 
 ### [腸套疊才解又血便暴瘦 6旬婦揪出腸癌](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSQ0N1ZXd5LTl3TWVzSGVhX05vaVdmaVlmQko1eG1meHI4VC1iM3FfMWhZdHhFd1hvUWhzTnluUW1QZ19kVFBzOG1ZLWhwYjl5QjRaWVYyT0lQeW8?oc=5)
 
@@ -517,26 +537,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [Now 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMDdWWDJ6V1hYMWVLQ0h1TmZPYWJpbUdjd253MEVuV2w1b0N5U0VpZVN4bUQwS25IdmktS1ppWk10V3dDYnNiRV9EMW9FZ1BCVl9VanJJUmZfcFRteEtiMnRYUQ?oc=5)
-
----
-
-### [達文西大腸癌手術 新竹中醫藥：最快術後2至4天出院](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtazBBb0FaTHI1Ul90OUQ0Mi1sSzBsaEZ5WVlLMXRiTmJQWVhNbXR5LURpdlR5b2djV1BoaTB1eDF0Wk96TWltaUxCX241NmZ10gFWQVVfeXFMT2xLSlpXTjJsZmN0TnZEbHg5eDlFMnhDS3N1MW1iMGQwYU9vRHZVNlBIQmZHb0RlbEFnQ2xHZlZ2MHZLZnJqdEVKSUladl82Vjc3TVg2X0E?oc=5)
-
-2026-12-07 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtazBBb0FaTHI1Ul90OUQ0Mi1sSzBsaEZ5WVlLMXRiTmJQWVhNbXR5LURpdlR5b2djV1BoaTB1eDF0Wk96TWltaUxCX241NmZ10gFWQVVfeXFMT2xLSlpXTjJsZmN0TnZEbHg5eDlFMnhDS3N1MW1iMGQwYU9vRHZVNlBIQmZHb0RlbEFnQ2xHZlZ2MHZLZnJqdEVKSUladl82Vjc3TVg2X0E?oc=5) · [台灣好新聞](https://news.google.com/rss/articles/CBMigwNBVV95cUxQdmwtbHlESG5YREJvZVBDWi1ReDVpaHpBaXhGLVpwa1JKSE9RSlNEUXM4T2haLXg4c2RyY0RzQk5XQXIxblZwaUJ2cnhUT2lCUEtkX19nQXl2cVU4ZWNRVV9BVy1WZUFoUW5leFFmcGJNSFAwb3pJRXVpV08zTE54QUpQa0tLWGpZdkxoVWVDSS1VMGhXWDVhcTZmbUlOc2xxVUhrVnJCQ01yT2J6aXFmM0p0OXBuNE5odjVjT3ozSW1VQlZ1MjMzdVVTd1ZWMG1ON2lQcFBQZUpZVUNXQ3dKenNLNnhzQmdsUWJIU0RnSGg1NGZxOS1MaU9YQkNlRVBna3B0b2ZfRTY3c0hKUkQ5cE1kTDFoTEdDQm1MT1FyeEx6R0k4eEZRZTZOU1JZTjVzczR6OVJ0TERPTzI4N0pDRDBSeW5MOTBrR2tXNUREcDNjZ1BUN0NQZzhXd0ZDSXJ3X3hIY0ZaSXJyRnpSa1pEYmNqNTdUUDBHY3Ewa1ZHNlR5ZGs?oc=5)
-
----
-
-### [達文西大腸癌手術無刀口 醫:最快術後2天可出院](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16RUVTWkVKdGlQa2VHQ2NXSW9lMF9SSFVmWEVvckY0WEN2SWlzWmFfWVE0WGEzOFJ6QWxRMnAxTThDaUMzLVZGelJ6clRfcFN0VWVfRTBqOHlucW9hckMwZFF4TXdYMXfSAWdBVV95cUxNekVFU1pFSnRpUGtlR0NjV0lvZTBfUkhVZlhFb3JGNFhDdklpc1phX1lRNFhhMzhSekFsUTJwMU04Q2lDMy1WRnpSenJUX3BTdFVlX0Uwajh5bnFvYXJDMGRReE13WDF3?oc=5)
-
-2026-12-07 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
-
-來源: [鏡新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16RUVTWkVKdGlQa2VHQ2NXSW9lMF9SSFVmWEVvckY0WEN2SWlzWmFfWVE0WGEzOFJ6QWxRMnAxTThDaUMzLVZGelJ6clRfcFN0VWVfRTBqOHlucW9hckMwZFF4TXdYMXfSAWdBVV95cUxNekVFU1pFSnRpUGtlR0NjV0lvZTBfUkhVZlhFb3JGNFhDdklpc1phX1lRNFhhMzhSekFsUTJwMU04Q2lDMy1WRnpSenJUX3BTdFVlX0Uwajh5bnFvYXJDMGRReE13WDF3?oc=5)
 
 ---
 

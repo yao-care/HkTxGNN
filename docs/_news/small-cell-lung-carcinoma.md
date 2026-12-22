@@ -3,7 +3,7 @@ layout: default
 title: "肺癌 (small cell lung carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。47 則新聞、11 個相關藥物。"
+description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。47 則新聞、9 個相關藥物。"
 permalink: /news/small-cell-lung-carcinoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="肺癌 (small cell lung carcinoma) 有什麼相關新聞？">
-<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>47 則</strong>相關新聞報導，11 個相關藥物。
+<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>47 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">

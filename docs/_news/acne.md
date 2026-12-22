@@ -3,7 +3,7 @@ layout: default
 title: "青春痘 (acne) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "青春痘 (acne) 的相關健康新聞報導。4 則新聞、26 個相關藥物。"
+description: "青春痘 (acne) 的相關健康新聞報導。4 則新聞、25 個相關藥物。"
 permalink: /news/acne/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="青春痘 (acne) 有什麼相關新聞？">
-<strong>青春痘 (acne)</strong> 目前有 <strong>4 則</strong>相關新聞報導，26 個相關藥物。
+<strong>青春痘 (acne)</strong> 目前有 <strong>4 則</strong>相關新聞報導，25 個相關藥物。
 </p>
 
 <div class="key-takeaway">

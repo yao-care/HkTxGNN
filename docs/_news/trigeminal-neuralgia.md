@@ -3,7 +3,7 @@ layout: default
 title: "三叉神經痛 (trigeminal neuralgia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "三叉神經痛 (trigeminal neuralgia) 的相關健康新聞報導。5 則新聞、6 個相關藥物。"
+description: "三叉神經痛 (trigeminal neuralgia) 的相關健康新聞報導。5 則新聞、4 個相關藥物。"
 permalink: /news/trigeminal-neuralgia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="三叉神經痛 (trigeminal neuralgia) 有什麼相關新聞？">
-<strong>三叉神經痛 (trigeminal neuralgia)</strong> 目前有 <strong>5 則</strong>相關新聞報導，6 個相關藥物。
+<strong>三叉神經痛 (trigeminal neuralgia)</strong> 目前有 <strong>5 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">

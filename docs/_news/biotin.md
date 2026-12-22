@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Biotin 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/biotin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Biotin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Biotin 有什麼相關新聞？">
-<strong>Biotin</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Biotin</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（4 則）
+
+### [大谷翔平稱2026是「消化不良的一年」 7月3日後未再登板 2027年續拚二刀流](https://news.google.com/rss/articles/CBMigwNBVV95cUxOcDhXUFRSYzU4TzhzUC1DanBtRzlfWTZRNVZ3d3l3UmtKelpQZmoxdlN5VWlqenRBbGFVWm91R2JEVVVDX3lGTUhuUERYNEkwd18xVUZ4el9iV2ctUFN5TWNYcXJwcDh1Y3dxWjlsdE9aV0tYOWtaZ0s1SWxteWx4NlRWaFMxOWxaVUN5NUttbDhIck9XOUxiQWdqMzhYRzRpcjZBNzJQY2M1d1VFMmdPSUpKYlhJMG1GX2FUaTJnUG4yZUhnUVZBMnVXVE1SRHVYWkFreGFvQW1xQ1p0NHJScTB2TlBvdndkNzNTRnJQWDg5bVlacl9kbVg0d0N5YzlJemx2T2laZVZ4S2xHX1JYVUxQOFNSSmJvVUVUQXo5MnFOeWktaTZYblMtbW9qSU96SE1ELXV4T19mU29VQlBCYlN4Ti03UlVfWTNwTHNKU1hONDY5UlJNLVRSaUR1M0ladU1hSm5VS2ZHQURSQXlxUnhnQ29JZ2tkRjktbFl5Q0lYa3M?oc=5)
+
+2026-12-22 <span class="news-indication-tag">消化不良</span>
+
+<span class="news-basis">對應：「消化不良」→ 預測適應症「消化不良 (dyspepsia)」（L5）</span>
+
+來源: [行銷人](https://news.google.com/rss/articles/CBMigwNBVV95cUxOcDhXUFRSYzU4TzhzUC1DanBtRzlfWTZRNVZ3d3l3UmtKelpQZmoxdlN5VWlqenRBbGFVWm91R2JEVVVDX3lGTUhuUERYNEkwd18xVUZ4el9iV2ctUFN5TWNYcXJwcDh1Y3dxWjlsdE9aV0tYOWtaZ0s1SWxteWx4NlRWaFMxOWxaVUN5NUttbDhIck9XOUxiQWdqMzhYRzRpcjZBNzJQY2M1d1VFMmdPSUpKYlhJMG1GX2FUaTJnUG4yZUhnUVZBMnVXVE1SRHVYWkFreGFvQW1xQ1p0NHJScTB2TlBvdndkNzNTRnJQWDg5bVlacl9kbVg0d0N5YzlJemx2T2laZVZ4S2xHX1JYVUxQOFNSSmJvVUVUQXo5MnFOeWktaTZYblMtbW9qSU96SE1ELXV4T19mU29VQlBCYlN4Ti03UlVfWTNwTHNKU1hONDY5UlJNLVRSaUR1M0ladU1hSm5VS2ZHQURSQXlxUnhnQ29JZ2tkRjktbFl5Q0lYa3M?oc=5)
+
+---
+
+### [白雲山旗下王老吉藥業保濟口服液獲准新增兒童消化不良臨床試驗 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1aVDBQRlQyOWE1WUZyc3I5TmR0ZF9GVWpDTDFYRm9DbnhuUWl3UFJLbFdwNFdpOElMc2pDczBsdkJCR2FVMHcxYXkzMlFNQmhQZE9tQ3pSZmQyT1VtTEN2bDVvRThVdE5NYTZlTkh6MmpvdUVXTklGcWhB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">消化不良</span>
+
+<span class="news-basis">對應：「消化不良」→ 預測適應症「消化不良 (dyspepsia)」（L5）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1aVDBQRlQyOWE1WUZyc3I5TmR0ZF9GVWpDTDFYRm9DbnhuUWl3UFJLbFdwNFdpOElMc2pDczBsdkJCR2FVMHcxYXkzMlFNQmhQZE9tQ3pSZmQyT1VtTEN2bDVvRThVdE5NYTZlTkh6MmpvdUVXTklGcWhB?oc=5)
+
+---
+
+### [白雲山子公司保濟口服液獲兒童消化不良臨牀試驗批准](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zamk4RUdpNXU5U3hIeERJaF8ySXEzNlQtbXFkcE9FM2dXWXJoTkhCVGF1TmtzeDhMemM2MThuSDlhWV9GV0hneGwyc0FhQU9tNTAtelEzb2lUc2NwSG4zV005aDE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">消化不良</span>
+
+<span class="news-basis">對應：「消化不良」→ 預測適應症「消化不良 (dyspepsia)」（L5）</span>
+
+來源: [觀點網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zamk4RUdpNXU5U3hIeERJaF8ySXEzNlQtbXFkcE9FM2dXWXJoTkhCVGF1TmtzeDhMemM2MThuSDlhWV9GV0hneGwyc0FhQU9tNTAtelEzb2lUc2NwSG4zV005aDE?oc=5)
+
+---
 
 ### [胰臟癌術後胃輕癱怎麼辦？北榮雷射加傳統針灸 助83歲婦拔除鼻胃管恢復經口進食](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPcURnX2VjckhJZWJhMEtqM2RJaUllSkowbmQtVWFCSU5yNzNvbE45a21JMU4yMTVxNXhLU256Q0FNTzVNNnJuUWhsVEJpaDdsWTdXa09oU3lPdG55dEQ0TUR6YnJzaGQ5RUtaamRxMXRPUmJETG9pcC1OR2Q5eTU1UXBnb0JTNUZFWGlULTVPNG1MUXVsZzRnLUstTUhhSHVUYUFiR0diRXdtV2R1a1dGYktQbTFQdVlNMHdvNnNQZVRUWG9Lall2UG45MEt0QjhJMnF4X0x5c1gza1N5YVN5ZDNDcnVjRXFZTnZjSnZ0bFR0M3lSbU1tYzhoVmFGSktTVWtJb1lmSXF5VE5PczZqelpMaE5wSWdJUjVxRHFDNjVDOVVzZWlZajh1SC1QQTVlak5ic0QxaHhTaUdlb19wWDNJbVRmb3BVUXVxRDFNMXVqTTR5Rzk4eHMtb2Rfd3U3UlNSOUhBaVJ3LU1LTUp6elQ2WURRdWx6ajhoOGU2ZmJja3d2d3hCbldqQjlOb09ReGQ3TXB0emtWSHpXLVo4T0piREZ3VHZKLV81UDEzMmhmUjVhekJnWklkRWlfcUh6ZTVkc2V3ajhNRHluVG5WNlZiN3pzRTR4S1hqdzB1SmxrcDIzVDhWc0RRQmg1RDVW?oc=5)
 

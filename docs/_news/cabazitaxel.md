@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cabazitaxel 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Cabazitaxel 相關新聞
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 相關新聞（50 則）
+
+### [華上生醫拚明年1月下旬上櫃　乳癌藥帶動營收年增逾10倍](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fd09iWlpyQTR2clJUcVBzRVNFNC05cTROempxdmhMNE9RUEJ0bXJCbUxTR3cxekdzN2k0RTlnaUVDWFYxTTVZZFZxVHB2QWprbVHSAVBBVV95cUxOdjFsZkRlY044S3J4d1JhWFl6c29qSzJFcWY1ZDYtVTBMdnUzWExaX29OZjhoUFl3b0NqN0V0a2w0d0pfOHpFQUpLM1YyMGJJTQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [ETtoday財經雲](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fd09iWlpyQTR2clJUcVBzRVNFNC05cTROempxdmhMNE9RUEJ0bXJCbUxTR3cxekdzN2k0RTlnaUVDWFYxTTVZZFZxVHB2QWprbVHSAVBBVV95cUxOdjFsZkRlY044S3J4d1JhWFl6c29qSzJFcWY1ZDYtVTBMdnUzWExaX29OZjhoUFl3b0NqN0V0a2w0d0pfOHpFQUpLM1YyMGJJTQ?oc=5)
+
+---
+
+### [華上生醫以藥養藥 明年1月下旬轉上櫃 乳癌新藥調漲明年營收翻3倍 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xaEZGOEdWcVB6ek1BUDRFcUJkTXV1WEM0N0RWcmktUW85UE9nNWxVWGt2RWktZUVwUHFHZ3ZGVFVIVmw4VUpWWl8yTnBqOUZIU21TSnBpRGJvRC1YS2FLZ0VrM0U?oc=5)
+
+2026-12-22 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xaEZGOEdWcVB6ek1BUDRFcUJkTXV1WEM0N0RWcmktUW85UE9nNWxVWGt2RWktZUVwUHFHZ3ZGVFVIVmw4VUpWWl8yTnBqOUZIU21TSnBpRGJvRC1YS2FLZ0VrM0U?oc=5)
+
+---
 
 ### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dnhmMUMtMjB4Q0FaaUpFRjltdGVyQi1DV3E1MkF1YnlhcjRuY0ZDUE9qbWZVaXdjX3REZWpFR01NNGFxbjZRclc5Wi1SZnNtVEE?oc=5)
-
----
-
-### [分級醫療暨轉銜照護管理中心- 風濕免疫相關檢驗判讀及轉介](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
-
-來源: [台灣大學醫學院附設醫院](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
-
----
-
-### [異動股丨藥捷安康飆37% 推進乳腺癌藥III期試驗](https://news.google.com/rss/articles/CBMiygJBVV95cUxOTHBYdjdxSmhvWm9Gd21aOEZJeWozMTZzamViYVFwWXNFRjVrbVRXYmVKQmhzWkhWXzhETkZDTnBablhXTFpqV3VPUHRXT1V3bFZuWUtMWXJsaVZCRmREU2t3T0FMZ2QyYmNLWU9oZVZNMG1ZdTVIQXBmZlpNekRPX1Nnb1hFa3ZKdDRYWmgxTURVcGZWdlBuMDhYTWJieFI4UF9TX1J0TVoxVzNoUVhSN0ZnWDRWSWRoOTU2b0NreUlBa0JxRWJPVnp2eW5EWkJiOWhVNUhqSXFURTZSb1c1SFRYZU41LTJvWlphU1I0SlNDMnlBRk8tUlRyaHF1M3NVU1VHWFlEV3hxVjhDdEFSNzdlalBlT3gwLUVMLVZhdEVoYzJObG9TVFBYYlowRndsRHFGd3RndEsyWE1wRlZmeXZOZHF6QkttRnc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [信報網站](https://news.google.com/rss/articles/CBMiygJBVV95cUxOTHBYdjdxSmhvWm9Gd21aOEZJeWozMTZzamViYVFwWXNFRjVrbVRXYmVKQmhzWkhWXzhETkZDTnBablhXTFpqV3VPUHRXT1V3bFZuWUtMWXJsaVZCRmREU2t3T0FMZ2QyYmNLWU9oZVZNMG1ZdTVIQXBmZlpNekRPX1Nnb1hFa3ZKdDRYWmgxTURVcGZWdlBuMDhYTWJieFI4UF9TX1J0TVoxVzNoUVhSN0ZnWDRWSWRoOTU2b0NreUlBa0JxRWJPVnp2eW5EWkJiOWhVNUhqSXFURTZSb1c1SFRYZU41LTJvWlphU1I0SlNDMnlBRk8tUlRyaHF1M3NVU1VHWFlEV3hxVjhDdEFSNzdlalBlT3gwLUVMLVZhdEVoYzJObG9TVFBYYlowRndsRHFGd3RndEsyWE1wRlZmeXZOZHF6QkttRnc?oc=5)
 
 ---
 

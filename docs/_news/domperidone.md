@@ -1,16 +1,112 @@
 ---
-layout: id_redirect
-permalink: /news/domperidone/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Domperidone 相關新聞"
+parent: 健康新聞
 nav_exclude: true
+description: "Domperidone 的相關健康新聞報導。預測適應症 1 個。"
+permalink: /news/domperidone/
+last_modified_at: 2026-12-22
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/domperidone/">
-<meta http-equiv="refresh" content="0; url=/drugs/domperidone/">
-<script>location="/drugs/domperidone/"</script>
-<a href="/drugs/domperidone/">/drugs/domperidone/</a>
-</html>
+
+# Domperidone 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Domperidone 有什麼相關新聞？">
+<strong>Domperidone</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 1 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Domperidone 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（1 個）</strong>:<ul>
+<li>腎因性抗利尿不適當症候群 (nephrogenic syndrome of inappropriate antidiuresis)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/domperidone/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（3 則）
+
+### [大谷翔平稱2026是「消化不良的一年」 7月3日後未再登板 2027年續拚二刀流](https://news.google.com/rss/articles/CBMigwNBVV95cUxOcDhXUFRSYzU4TzhzUC1DanBtRzlfWTZRNVZ3d3l3UmtKelpQZmoxdlN5VWlqenRBbGFVWm91R2JEVVVDX3lGTUhuUERYNEkwd18xVUZ4el9iV2ctUFN5TWNYcXJwcDh1Y3dxWjlsdE9aV0tYOWtaZ0s1SWxteWx4NlRWaFMxOWxaVUN5NUttbDhIck9XOUxiQWdqMzhYRzRpcjZBNzJQY2M1d1VFMmdPSUpKYlhJMG1GX2FUaTJnUG4yZUhnUVZBMnVXVE1SRHVYWkFreGFvQW1xQ1p0NHJScTB2TlBvdndkNzNTRnJQWDg5bVlacl9kbVg0d0N5YzlJemx2T2laZVZ4S2xHX1JYVUxQOFNSSmJvVUVUQXo5MnFOeWktaTZYblMtbW9qSU96SE1ELXV4T19mU29VQlBCYlN4Ti03UlVfWTNwTHNKU1hONDY5UlJNLVRSaUR1M0ladU1hSm5VS2ZHQURSQXlxUnhnQ29JZ2tkRjktbFl5Q0lYa3M?oc=5)
+
+2026-12-22 <span class="news-indication-tag">消化不良</span>
+
+<span class="news-basis">對應：「消化不良」→ 原適應症</span>
+
+來源: [行銷人](https://news.google.com/rss/articles/CBMigwNBVV95cUxOcDhXUFRSYzU4TzhzUC1DanBtRzlfWTZRNVZ3d3l3UmtKelpQZmoxdlN5VWlqenRBbGFVWm91R2JEVVVDX3lGTUhuUERYNEkwd18xVUZ4el9iV2ctUFN5TWNYcXJwcDh1Y3dxWjlsdE9aV0tYOWtaZ0s1SWxteWx4NlRWaFMxOWxaVUN5NUttbDhIck9XOUxiQWdqMzhYRzRpcjZBNzJQY2M1d1VFMmdPSUpKYlhJMG1GX2FUaTJnUG4yZUhnUVZBMnVXVE1SRHVYWkFreGFvQW1xQ1p0NHJScTB2TlBvdndkNzNTRnJQWDg5bVlacl9kbVg0d0N5YzlJemx2T2laZVZ4S2xHX1JYVUxQOFNSSmJvVUVUQXo5MnFOeWktaTZYblMtbW9qSU96SE1ELXV4T19mU29VQlBCYlN4Ti03UlVfWTNwTHNKU1hONDY5UlJNLVRSaUR1M0ladU1hSm5VS2ZHQURSQXlxUnhnQ29JZ2tkRjktbFl5Q0lYa3M?oc=5)
+
+---
+
+### [白雲山旗下王老吉藥業保濟口服液獲准新增兒童消化不良臨床試驗 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1aVDBQRlQyOWE1WUZyc3I5TmR0ZF9GVWpDTDFYRm9DbnhuUWl3UFJLbFdwNFdpOElMc2pDczBsdkJCR2FVMHcxYXkzMlFNQmhQZE9tQ3pSZmQyT1VtTEN2bDVvRThVdE5NYTZlTkh6MmpvdUVXTklGcWhB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">消化不良</span>
+
+<span class="news-basis">對應：「消化不良」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1aVDBQRlQyOWE1WUZyc3I5TmR0ZF9GVWpDTDFYRm9DbnhuUWl3UFJLbFdwNFdpOElMc2pDczBsdkJCR2FVMHcxYXkzMlFNQmhQZE9tQ3pSZmQyT1VtTEN2bDVvRThVdE5NYTZlTkh6MmpvdUVXTklGcWhB?oc=5)
+
+---
+
+### [白雲山子公司保濟口服液獲兒童消化不良臨牀試驗批准](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zamk4RUdpNXU5U3hIeERJaF8ySXEzNlQtbXFkcE9FM2dXWXJoTkhCVGF1TmtzeDhMemM2MThuSDlhWV9GV0hneGwyc0FhQU9tNTAtelEzb2lUc2NwSG4zV005aDE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">消化不良</span>
+
+<span class="news-basis">對應：「消化不良」→ 原適應症</span>
+
+來源: [觀點網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zamk4RUdpNXU5U3hIeERJaF8ySXEzNlQtbXFkcE9FM2dXWXJoTkhCVGF1TmtzeDhMemM2MThuSDlhWV9GV0hneGwyc0FhQU9tNTAtelEzb2lUc2NwSG4zV005aDE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

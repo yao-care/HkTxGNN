@@ -3,9 +3,9 @@ layout: default
 title: "癲癇 (epilepsy) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "癲癇 (epilepsy) 的相關健康新聞報導。1 則新聞、7 個相關藥物。"
+description: "癲癇 (epilepsy) 的相關健康新聞報導。1 則新聞、6 個相關藥物。"
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # 癲癇 (epilepsy) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="癲癇 (epilepsy) 有什麼相關新聞？">
-<strong>癲癇 (epilepsy)</strong> 目前有 <strong>1 則</strong>相關新聞報導，7 個相關藥物。
+<strong>癲癇 (epilepsy)</strong> 目前有 <strong>1 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,6 @@ last_modified_at: 2026-12-16
 <ul>
 <li><a href="{{ '/drugs/ethosuximide/' | relative_url }}">Ethosuximide</a></li>
 <li><a href="{{ '/drugs/lamotrigine/' | relative_url }}">Lamotrigine</a></li>
-<li><a href="{{ '/drugs/levetiracetam/' | relative_url }}">Levetiracetam</a></li>
 <li><a href="{{ '/drugs/perampanel/' | relative_url }}">Perampanel</a></li>
 <li><a href="{{ '/drugs/phenobarbital/' | relative_url }}">Phenobarbital</a></li>
 <li><a href="{{ '/drugs/phenytoin/' | relative_url }}">Phenytoin</a></li>

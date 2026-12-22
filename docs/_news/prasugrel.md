@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Prasugrel 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Prasugrel 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Prasugrel 有什麼相關新聞？">
-<strong>Prasugrel</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Prasugrel</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
 
 ### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
 
@@ -70,6 +70,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxOV1hDbnZiQTJUeTZtXzN1WjktM0ZPQ3lKZ2ozNmZuZ1BYQXZnbENUN2FtTHM2OGdobHhnTG5KeGdyUDNoM2NNVVdOUVRMNThQamg0cmczVjktblVaa1k3TXVEaldEZ25QTnR0QjdLZW5VT21INHlBY21WVVI3V2xzTGhzem05WWpIbWtoZkozUENHM1dUZmFMMXlnNkFxYW1fUzh0X3pkVU1tZzBkc21kLWREVGtTZDlkMi11Nmt4LXlrTWdvU3BvV1Y2MGFoa19RTGlZSEI1dXROeDFzRTVaZnk4QTRiOFd2ZzQxaTkwa0Y5RERoZDFDQUNWRlk3bk4zV0p2b0x1b05qUl9Sc1Q1V2JPaHk3c2pGNy1OU2FLeE1yZ3VGZ1lLa0pkeWV1Zks2MnZhMXNNRnhDMVhrSjZmai1lMUNJUQ?oc=5)
+
+---
+
+### [討論牆 | 諾華九度藥物捐贈樂生醫院 以永續行動共創沒有漢生病的世界 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nUVdGcldzMEl3NlZwdGp3VnRWVzNlMkU3YVhLWm4wSXluS3VFVDA0YmZ5TVpyTDlrRkhNU0RaN0R5TmdYM0N3c2R5V1owYzFBVUNfLVpBb3h0TERraWJPZEg0MF8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">漢生病</span>
+
+<span class="news-basis">對應：「漢生病」→ 預測適應症「痲瘋病 (leprosy)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nUVdGcldzMEl3NlZwdGp3VnRWVzNlMkU3YVhLWm4wSXluS3VFVDA0YmZ5TVpyTDlrRkhNU0RaN0R5TmdYM0N3c2R5V1owYzFBVUNfLVpBb3h0TERraWJPZEg0MF8?oc=5)
 
 ---
 

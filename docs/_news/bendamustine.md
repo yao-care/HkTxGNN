@@ -144,6 +144,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [美國喬治亞州擴大癌症臨床試驗 偏鄉病患就近參與新療法](https://news.google.com/rss/articles/CBMicEFVX3lxTE5nOUtETmtWM3k1TTl4ZWVkeFh0OXBHY2JGckxraTNDSEJaaThkWlU5eEtGbzV4dXd6RzBGN3VDYWFWM2RwRDRQMWFuV3JqcXBHSW16Undyb1JwWlJqV2ZFRkNXRm16M3B2X0xYTzdjY1o?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [理財週刊](https://news.google.com/rss/articles/CBMicEFVX3lxTE5nOUtETmtWM3k1TTl4ZWVkeFh0OXBHY2JGckxraTNDSEJaaThkWlU5eEtGbzV4dXd6RzBGN3VDYWFWM2RwRDRQMWFuV3JqcXBHSW16Undyb1JwWlJqV2ZFRkNXRm16M3B2X0xYTzdjY1o?oc=5)
+
+---
+
 ### [討論牆 | 選手癌症復發！熊仔親揭抗癌故事 《大嘻哈時代3》暖心安排曝光 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fbERyeXo2LVozczhQdE1aM2xJVXRKWGJxZFREYnVvWGVsZ3hCRHJGNTBzOF9mem90VHNMcURvd3plcGl4SFhOeVBVUlExa2F3S2VyemYtMHVTZWp1ZHZKbzRzZWE?oc=5)
 
 2026-12-19 <span class="news-indication-tag">癌症</span>
@@ -181,6 +191,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNamRzTDZUaWIya0tPWEZTUmdoTWJ2MVJwODJ2bmxoVFVpMHJ3MjZrRWVXdGRicG5oeld6TGduYXBHc1JpUlNOVjdkamh6V1kxUC0xTDZna191SUxOV2QxT1JVaUgzbFRTdUVuNXVMYmw3SkxBS3ZocDZrVnhJTFkzLVRoNFBFcGFleUY2azY4Z3JPMjJ0d25iTDRIdmZ4YkFoV1pLX3hWVjkwUC1xNzJyX0dGd0lqbHVEbnVVWWpnN3VxTHZhbFNGdng5RFRkMFBHQVhwd29NNjBxN2RjRnlObDZiUk5NdE1WZXVkc2ZXVkdqcFpua29ubWNRdzFRazlyMGhkNTdRaUxtNFBER3g2THZOSUwwWG9IMVdiQk42TU9HbGQxYUZqMURPRGxwRTM0eExlMWpzdUNoUUpxTE5ld2RReDZGQ2FxaUtTbTBSRVFmYXY4d2NQaDZDcGFUZUZQY0gyeDM2YnFLeUJLN1l6ZGt0LW9feXk0N2ZhVmNYQ2o?oc=5)
+
+---
+
+### [中外製藥癌症免疫藥獲准擴大適用 首度納入膀胱癌術後輔助治療 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxOTUxqUFFHTGZCR1FCNkdVR3JXOF9scnFUZkZJQVVTT2xveU9xd1BBenBiSW1jR3NRMUJ5UF80YkVVOTEtQUxQQWgwUWVzWnRrU3JiSDFRZngyMWhyMlF6R2QxZjJJUWlibnRLOVE3SlBfc284bXJtejBrQkRqSlNFejVyNDhhOXluSkQ0Zy1sNVVVWWJHZWIxYUFwdDd4blNjd0ZJMTN5cUlhQmdQQzhfeGtwcTllRlplQjI4U2hXM3p1bVZ4eUI2TWl1bW9XWDY5ZkNEOVlxMFJRWjB0a1gwNEdOWHVyX1VQU0ZCYjg5alBFSUJqRVF0RHFVSW1LMUhpZlFraUVZblFVcTg2SzZpTFNlcGcxUEVpenNEZ3V4RmRIanI4anFtekpZREMtWVlSWThsN2F1a1EzUFRXcUdGQzQ1M2I2YnF6dDh2UTVUZDdwZ0ZFRkNKdTZvT0xicVduUVNMaDRWc1RsWUs0S1IxWkpjSjZOQ2c2bWRLM0NTcEJTRXpCWHYwVXdjY01sMExfTDNwOUdqTFM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxOTUxqUFFHTGZCR1FCNkdVR3JXOF9scnFUZkZJQVVTT2xveU9xd1BBenBiSW1jR3NRMUJ5UF80YkVVOTEtQUxQQWgwUWVzWnRrU3JiSDFRZngyMWhyMlF6R2QxZjJJUWlibnRLOVE3SlBfc284bXJtejBrQkRqSlNFejVyNDhhOXluSkQ0Zy1sNVVVWWJHZWIxYUFwdDd4blNjd0ZJMTN5cUlhQmdQQzhfeGtwcTllRlplQjI4U2hXM3p1bVZ4eUI2TWl1bW9XWDY5ZkNEOVlxMFJRWjB0a1gwNEdOWHVyX1VQU0ZCYjg5alBFSUJqRVF0RHFVSW1LMUhpZlFraUVZblFVcTg2SzZpTFNlcGcxUEVpenNEZ3V4RmRIanI4anFtekpZREMtWVlSWThsN2F1a1EzUFRXcUdGQzQ1M2I2YnF6dDh2UTVUZDdwZ0ZFRkNKdTZvT0xicVduUVNMaDRWc1RsWUs0S1IxWkpjSjZOQ2c2bWRLM0NTcEJTRXpCWHYwVXdjY01sMExfTDNwOUdqTFM?oc=5)
 
 ---
 
@@ -290,6 +310,26 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [美股異動｜mRNA癌症疫苗再傳捷報，Moderna飆升超21%，年內已累升超800%](https://news.google.com/rss/articles/CBMia0FVX3lxTFB5MUV5TVl1dXhLenE4S3UwM2dMSXJVSHZJYy1kX05QSk1nMzgyVlgtaVZLWFdCZVZPZjZ4cERFMWFUbHk5WXhQUGlGNXl0SE5JQXJVZ1JrWUotOEUwYktlZU9FLWYyZXRyOVU0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB5MUV5TVl1dXhLenE4S3UwM2dMSXJVSHZJYy1kX05QSk1nMzgyVlgtaVZLWFdCZVZPZjZ4cERFMWFUbHk5WXhQUGlGNXl0SE5JQXJVZ1JrWUotOEUwYktlZU9FLWYyZXRyOVU0?oc=5)
+
+---
+
+### [Moderna及默克癌症疫苗於試驗中達到中期療效目標財經新聞Financial News](https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXNmaHotRHcxUkJHbGdsYl9UUFk5MEJLVHNxdEh3Y0h1QXRQVnpfNmN2WXAzZDF6VThOZTFkM0xGMklERU1YbFNwVzlTd2swZnM4Wl9YWHJNVkZjX016ajYxUkh0TkJuRlJPNk13bDZkc0pUSEdZN0ttamxiSzB5WG93dE8tZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXNmaHotRHcxUkJHbGdsYl9UUFk5MEJLVHNxdEh3Y0h1QXRQVnpfNmN2WXAzZDF6VThOZTFkM0xGMklERU1YbFNwVzlTd2swZnM4Wl9YWHJNVkZjX016ajYxUkh0TkJuRlJPNk13bDZkc0pUSEdZN0ttamxiSzB5WG93dE8tZw?oc=5) · [AAstocks](https://news.google.com/rss/articles/CBMib0FVX3lxTE54N3p5RTFNSXdlZ0FISWN0dFRPNnoxOVhVUmFyOXk4Q1A3UU9FRk51MUoxTXJ6OXVDOWhLTldyX210UTVnWi1TcFFKVDN2RWF1T3RyVjFpMHhBczJKMVVXbk1jdXNJcHhQZ1VneG1yMA?oc=5)
+
+---
+
 ### [膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
 
 2026-12-17 <span class="news-indication-tag">癌症</span>
@@ -347,6 +387,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPWjN4QzRtdEx6ZUpUTXlHOWRJbjN0Q2laQVp5ZndsdGgwc0o3RlpFT0tWV0czVEJTcVFLMWluNWJfVUViNl83V1FmVDdsNS1QdldfT1pXMEFZTmR0dlBoQzZNYzR3Rm91TnN0NXE1ZXo1WlRLUk1TQ3YzVV9vam9WcENkME1odEU2R244c09vUk1VOEFERW5iamtKSlJKNVlTc1VraUdKN1FUOGh1NE9HcVVKOTBQT0FmWXVCT1NIaS1NdnhjM2NhcjdhX0N3SE9rcmY4QnRVN0YzR1dwLVNELWl1aGZaUjRXY2p4UjNoNlF1ellRRVVjN0RiUGtET1c3U3pqb1Q5VnZ0ZmthMEFhREtDVVh5bkw5bk9QXzg0aGRMNVN6ZWZOMGloa2pYcXNweG5EUHRPR3N0cHJaa3ZVLVBOUUFJM0Q5dUpXdEtTQlBidTIySVlhZGthVE5ST0hFU2RINjFDaUlIMWFmbHVzek5Za0NPSVB0c19NQ1lwcDFkOEw2V2hNRE9KN181aWJxbGZyeG0xMlRFQjhXQTFKUjNxUGU?oc=5)
+
+---
+
+### [高風險被套細胞淋巴瘤新療法 雙特異性抗體組合療法客觀緩解率達九成 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNeGJsX3hVUnkxVlFiaWZ3N2RsbzFDY1NrZDR6Tm5MVWMzaWZVZ3RVNTJuYlI3eU5YblVWTk1KQlhUalB4V295ZURYTXk1SmFBb0RFQnA1enJMVmRDVU1tUWxGbFRtSmtuckJISDlzWGo2WEFLMEpHVVhzbUp2Wk1Lcnp5Rms0WWdXMkY4dDVULWRpSkVxZGV5UmNTMjBHaEFodE5scUxYWU9TUWl5bVFjTDAxQXVsVGdQWnB5ekFLdjRUeF90ZmIwbmE3MVpsdkRkM001VXM1N2hFN081Q0hQeE0tMVU2ZUktZVk1bDBLWnUzYkRlcVZKNjlHZGdqMVIyNElMMHgxYk5TT3laSTM0dmxqdVp4MXhENnJ6RjM4Y001M2lnQThtYVZYYU1ZVU9nTVVwOVduZkppTHFWcWdUQ3A3MU9QUTlDYmdpN2lVc1FlLUJ5S0hvYQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">被套細胞淋巴瘤</span>
+
+<span class="news-basis">對應：「被套細胞淋巴瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNeGJsX3hVUnkxVlFiaWZ3N2RsbzFDY1NrZDR6Tm5MVWMzaWZVZ3RVNTJuYlI3eU5YblVWTk1KQlhUalB4V295ZURYTXk1SmFBb0RFQnA1enJMVmRDVU1tUWxGbFRtSmtuckJISDlzWGo2WEFLMEpHVVhzbUp2Wk1Lcnp5Rms0WWdXMkY4dDVULWRpSkVxZGV5UmNTMjBHaEFodE5scUxYWU9TUWl5bVFjTDAxQXVsVGdQWnB5ekFLdjRUeF90ZmIwbmE3MVpsdkRkM001VXM1N2hFN081Q0hQeE0tMVU2ZUktZVk1bDBLWnUzYkRlcVZKNjlHZGdqMVIyNElMMHgxYk5TT3laSTM0dmxqdVp4MXhENnJ6RjM4Y001M2lnQThtYVZYYU1ZVU9nTVVwOVduZkppTHFWcWdUQ3A3MU9QUTlDYmdpN2lVc1FlLUJ5S0hvYQ?oc=5)
 
 ---
 
@@ -497,56 +547,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FS1czdzZMQVBtM0RfTzZDRWpNVVR5RnpFbWZDOXZ1YzdneGpxNlo2SHhUeXBFeXlyNGlKY1Fhb1dheXpDY3pSMFJJSlE?oc=5)
-
----
-
-### [抗癌新發現！「偉哥」成分干擾膽固醇攝取 研究： 有助阻斷腫瘤轉移](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNQWVqXy1hV3d3TVlzOUQzZE45OXUyVVhxeDN0SDUxV1g4dE1FaXVRakJNcXg4Q3Q2VXptWjdfMGZmVTJKU0lXbXphdUs4bUN2d2pGME9OWE8yNmdzdTM3Y1ExaHFNbEVZLXlYY3ZpV1VlbzBXOFhUcVFUWGFuVFM0N0ZVSm5fSUhocUZsX25hU0NlOHJQNGtNaVl0RlNGM0hfbWlFT3o1WXNqbEkxRUxxcE1NR3d3bjZtMmRiZldWMWdaUTNLbVM4UDU5TFIyczAtN3kzbkI3dk1qeURXMnRyWHg2bm45SEZuY0FTeUdrV1N4VWNzZG04VGQ1amRnVXowQ1NGUGZ0MVNIa2c0bTQyakJHcnJONzREa0RyMWs5aHEtU2NuelEtcmR2cFg1TVFLcWRpdlFKZ3dnUEFrNHFQaVZRY0thTjJuaXlhalE2TXBTbkRJVExxMURUQmxCZjFTNDlxeEcxTEJxWEJEU1c0?oc=5)
-
-2026-12-13 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNQWVqXy1hV3d3TVlzOUQzZE45OXUyVVhxeDN0SDUxV1g4dE1FaXVRakJNcXg4Q3Q2VXptWjdfMGZmVTJKU0lXbXphdUs4bUN2d2pGME9OWE8yNmdzdTM3Y1ExaHFNbEVZLXlYY3ZpV1VlbzBXOFhUcVFUWGFuVFM0N0ZVSm5fSUhocUZsX25hU0NlOHJQNGtNaVl0RlNGM0hfbWlFT3o1WXNqbEkxRUxxcE1NR3d3bjZtMmRiZldWMWdaUTNLbVM4UDU5TFIyczAtN3kzbkI3dk1qeURXMnRyWHg2bm45SEZuY0FTeUdrV1N4VWNzZG04VGQ1amRnVXowQ1NGUGZ0MVNIa2c0bTQyakJHcnJONzREa0RyMWs5aHEtU2NuelEtcmR2cFg1TVFLcWRpdlFKZ3dnUEFrNHFQaVZRY0thTjJuaXlhalE2TXBTbkRJVExxMURUQmxCZjFTNDlxeEcxTEJxWEJEU1c0?oc=5)
-
----
-
-### [6旬翁排尿不順「PSA值略高」誤認攝護腺腫大！就醫檢查竟是癌症](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PZDZkNTNEX1g5SnpDNHdQbEtGT2NxSDRxRDdlZENJM29vU0Z6WXlxMVgyQjJoUTg1UFB6aGZuN29XNEpZT0xDNlB0aTM?oc=5)
-
-2026-12-12 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PZDZkNTNEX1g5SnpDNHdQbEtGT2NxSDRxRDdlZENJM29vU0Z6WXlxMVgyQjJoUTg1UFB6aGZuN29XNEpZT0xDNlB0aTM?oc=5)
-
----
-
-### [英國癌症臨床試驗傳捷報 新型注射療法讓末期腫瘤完全消失 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOWjVLN1dHT0JUNEtVcF9rR1RyZjc3M21Dd2VIX0pIa2t0eVdvbGd2U2RwT29fQ1BFb21TQXpXeUVHdjZueGUwS1hHTlNGSWpfX2k1SVpmT1RzRlJmUTZpRkF6eGcxcmE2dF81VlZRaDJhYXl2X2FLX1o0M3FKaU1lcFlDZTI3QUxERzdYUGVDc0JuTWZPcDB0QUVITHBycTFtNWJVTkJKZER5cmcxUG04djdScEdMVXZHYlZuSmp3SE9rQTNoQW9kNHN3OU9kc1VtMV9TOGNZU1d3YUlCODVUeWVuOGp2SGkxSDlCNnRVTmpvcEtIb04xSkpXUm5sWC16b04wZm16SjRKRHh3T1hWNDJLREI3SEtnOUhlX2lNSHdzMk92UDRrZ1pMTGt6aEFHNTFyd0dFcngzcWlGQlFqT1V1c3hwcHBsSExVT0NHS3BTSG5OWXFYTDZMOE5qcmU5emVDcFR5SnFPMHJJOUs3U0FLaHVneTRGUGFFMU9NVi0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOWjVLN1dHT0JUNEtVcF9rR1RyZjc3M21Dd2VIX0pIa2t0eVdvbGd2U2RwT29fQ1BFb21TQXpXeUVHdjZueGUwS1hHTlNGSWpfX2k1SVpmT1RzRlJmUTZpRkF6eGcxcmE2dF81VlZRaDJhYXl2X2FLX1o0M3FKaU1lcFlDZTI3QUxERzdYUGVDc0JuTWZPcDB0QUVITHBycTFtNWJVTkJKZER5cmcxUG04djdScEdMVXZHYlZuSmp3SE9rQTNoQW9kNHN3OU9kc1VtMV9TOGNZU1d3YUlCODVUeWVuOGp2SGkxSDlCNnRVTmpvcEtIb04xSkpXUm5sWC16b04wZm16SjRKRHh3T1hWNDJLREI3SEtnOUhlX2lNSHdzMk92UDRrZ1pMTGt6aEFHNTFyd0dFcngzcWlGQlFqT1V1c3hwcHBsSExVT0NHS3BTSG5OWXFYTDZMOE5qcmU5emVDcFR5SnFPMHJJOUs3U0FLaHVneTRGUGFFMU9NVi0?oc=5)
-
----
-
-### [英國核准新型肺癌標靶藥 初治患者腫瘤縮小率達九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
-
----
-
-### [淋巴癌婦兩度呼吸衰竭 「健保免疫新藥」助消滅腫瘤活性](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
 
 ---
 

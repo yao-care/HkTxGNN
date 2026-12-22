@@ -3,7 +3,7 @@ layout: default
 title: "鼻竇炎 (sinusitis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "鼻竇炎 (sinusitis) 的相關健康新聞報導。7 則新聞、5 個相關藥物。"
+description: "鼻竇炎 (sinusitis) 的相關健康新聞報導。7 則新聞、4 個相關藥物。"
 permalink: /news/sinusitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="鼻竇炎 (sinusitis) 有什麼相關新聞？">
-<strong>鼻竇炎 (sinusitis)</strong> 目前有 <strong>7 則</strong>相關新聞報導，5 個相關藥物。
+<strong>鼻竇炎 (sinusitis)</strong> 目前有 <strong>7 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">

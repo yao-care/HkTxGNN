@@ -3,7 +3,7 @@ layout: default
 title: "過敏性休克 (anaphylaxis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "過敏性休克 (anaphylaxis) 的相關健康新聞報導。4 則新聞、11 個相關藥物。"
+description: "過敏性休克 (anaphylaxis) 的相關健康新聞報導。4 則新聞、8 個相關藥物。"
 permalink: /news/anaphylaxis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="過敏性休克 (anaphylaxis) 有什麼相關新聞？">
-<strong>過敏性休克 (anaphylaxis)</strong> 目前有 <strong>4 則</strong>相關新聞報導，11 個相關藥物。
+<strong>過敏性休克 (anaphylaxis)</strong> 目前有 <strong>4 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">

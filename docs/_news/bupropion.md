@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Bupropion 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/bupropion/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 ---
 
 # Bupropion 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Bupropion 有什麼相關新聞？">
-<strong>Bupropion</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Bupropion</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
+
+2026-12-18 <span class="news-indication-tag">注意力不足過動症</span>
+
+<span class="news-basis">對應：「注意力不足過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L2）</span>
+
+來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5) · [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kR1VKV3QwOUNKWjBBSTI5aUhBRmJYeVJUUU1ERTBKUWZ5VlBvOEdBRTFWZzBUSm41ZzlNQ0k0NVFDVDk4dGpOUk0xZ2tVeGxKNGF0UkhlY2FjTGo2amlLb21EMXhTNG90bTk0Mm1rSFMyQ2JpTmd3?oc=5)
+
+---
 
 ### [屯門過度活躍症男童行為不當遭趕離家 51歲父親涉虐兒被捕](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEVvbDNycmdqNXJqZ21HSkNpdjhmRWZ1U1pCZC1lMkdUMGl2b1VJQVNVeVBhcS1Hc2xQZ3p0MWN4VFhuTVlKYkx4TERBVWtuTlNfYWhQQ2VkbkRBczBJeUtKYkhlM0Z3R0lpZks2bU5OVmFEbkZ6WGJzZUVlRHl6cjhacVFQelJJWmpV?oc=5)
 

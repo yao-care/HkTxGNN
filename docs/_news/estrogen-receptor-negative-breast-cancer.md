@@ -3,7 +3,7 @@ layout: default
 title: "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "三陰性乳癌 (estrogen-receptor negative breast cancer) 的相關健康新聞報導。3 則新聞、13 個相關藥物。"
+description: "三陰性乳癌 (estrogen-receptor negative breast cancer) 的相關健康新聞報導。3 則新聞、12 個相關藥物。"
 permalink: /news/estrogen-receptor-negative-breast-cancer/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="三陰性乳癌 (estrogen-receptor negative breast cancer) 有什麼相關新聞？">
-<strong>三陰性乳癌 (estrogen-receptor negative breast cancer)</strong> 目前有 <strong>3 則</strong>相關新聞報導，13 個相關藥物。
+<strong>三陰性乳癌 (estrogen-receptor negative breast cancer)</strong> 目前有 <strong>3 則</strong>相關新聞報導，12 個相關藥物。
 </p>
 
 <div class="key-takeaway">

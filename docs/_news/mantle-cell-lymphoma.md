@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "套細胞淋巴瘤 (mantle cell lymphoma) 相關新聞"
+title: "被套細胞淋巴瘤 (mantle cell lymphoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "套細胞淋巴瘤 (mantle cell lymphoma) 的相關健康新聞報導。1 則新聞、5 個相關藥物。"
+description: "被套細胞淋巴瘤 (mantle cell lymphoma) 的相關健康新聞報導。2 則新聞、4 個相關藥物。"
 permalink: /news/mantle-cell-lymphoma/
 last_modified_at: 2026-12-22
 ---
 
-# 套細胞淋巴瘤 (mantle cell lymphoma) 相關新聞
+# 被套細胞淋巴瘤 (mantle cell lymphoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="套細胞淋巴瘤 (mantle cell lymphoma) 有什麼相關新聞？">
-<strong>套細胞淋巴瘤 (mantle cell lymphoma)</strong> 目前有 <strong>1 則</strong>相關新聞報導，5 個相關藥物。
+<p class="key-answer" data-question="被套細胞淋巴瘤 (mantle cell lymphoma) 有什麼相關新聞？">
+<strong>被套細胞淋巴瘤 (mantle cell lymphoma)</strong> 目前有 <strong>2 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「套細胞淋巴瘤」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「被套細胞淋巴瘤」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [高風險被套細胞淋巴瘤新療法 雙特異性抗體組合療法客觀緩解率達九成 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNeGJsX3hVUnkxVlFiaWZ3N2RsbzFDY1NrZDR6Tm5MVWMzaWZVZ3RVNTJuYlI3eU5YblVWTk1KQlhUalB4V295ZURYTXk1SmFBb0RFQnA1enJMVmRDVU1tUWxGbFRtSmtuckJISDlzWGo2WEFLMEpHVVhzbUp2Wk1Lcnp5Rms0WWdXMkY4dDVULWRpSkVxZGV5UmNTMjBHaEFodE5scUxYWU9TUWl5bVFjTDAxQXVsVGdQWnB5ekFLdjRUeF90ZmIwbmE3MVpsdkRkM001VXM1N2hFN081Q0hQeE0tMVU2ZUktZVk1bDBLWnUzYkRlcVZKNjlHZGdqMVIyNElMMHgxYk5TT3laSTM0dmxqdVp4MXhENnJ6RjM4Y001M2lnQThtYVZYYU1ZVU9nTVVwOVduZkppTHFWcWdUQ3A3MU9QUTlDYmdpN2lVc1FlLUJ5S0hvYQ?oc=5)
+
+2026-12-16
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNeGJsX3hVUnkxVlFiaWZ3N2RsbzFDY1NrZDR6Tm5MVWMzaWZVZ3RVNTJuYlI3eU5YblVWTk1KQlhUalB4V295ZURYTXk1SmFBb0RFQnA1enJMVmRDVU1tUWxGbFRtSmtuckJISDlzWGo2WEFLMEpHVVhzbUp2Wk1Lcnp5Rms0WWdXMkY4dDVULWRpSkVxZGV5UmNTMjBHaEFodE5scUxYWU9TUWl5bVFjTDAxQXVsVGdQWnB5ekFLdjRUeF90ZmIwbmE3MVpsdkRkM001VXM1N2hFN081Q0hQeE0tMVU2ZUktZVk1bDBLWnUzYkRlcVZKNjlHZGdqMVIyNElMMHgxYk5TT3laSTM0dmxqdVp4MXhENnJ6RjM4Y001M2lnQThtYVZYYU1ZVU9nTVVwOVduZkppTHFWcWdUQ3A3MU9QUTlDYmdpN2lVc1FlLUJ5S0hvYQ?oc=5)
+
+---
 
 ### [罹患套細胞淋巴瘤能飲酒嗎？醫學專家示警恐加重肝臟負擔 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNMXVYcGRsQUV5MGMyWHI1Z2VJb3d4N2pNY18tZEZFd093dHBHYjcwSVhyTjNCWEdReWJWV3F1dXp4VWlVaDRIbkVoZkhTWDV0Q3FCMzZ3dnJYR2ZHaDZKQlVHdmlqYVNJbkp4TnVKR05nZ05PY0N5S2Vta2s5SldtVmkyTkxYV1ZObU9kNWwwekZnOGM4ZDA3eEZ5Vmh2dVJfb0pjN095NHc2ZjYzRW9YMkFuYzgySUZ0X253bzFoTGRMQVVHc19XczIzVEljZWd4TVZXQmZxRXVucFZqRkVCak1RNFVQc1Y0UTdhTHRwc3BERnlzc0hCTWczdzBHQlNHUDlzVFNjYzJBNnVnellRN2p0V2RuazJZOWxjMENVUHNaT1ROM25wT1EtNWVST3cySFEzVm1NQU9Pa2NodWFFNXU1NlBXenp4MnlCVzgwT0xlZ2ZoTlktcEszQW9wMUtiVFRQY0tMNWs2cFdoV3dnNUlQZ1o?oc=5)
 

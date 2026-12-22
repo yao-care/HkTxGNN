@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Rifabutin 有什麼相關新聞？">
-<strong>Rifabutin</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Rifabutin</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [討論牆 | 諾華九度藥物捐贈樂生醫院 以永續行動共創沒有漢生病的世界 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nUVdGcldzMEl3NlZwdGp3VnRWVzNlMkU3YVhLWm4wSXluS3VFVDA0YmZ5TVpyTDlrRkhNU0RaN0R5TmdYM0N3c2R5V1owYzFBVUNfLVpBb3h0TERraWJPZEg0MF8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">漢生病</span>
+
+<span class="news-basis">對應：「漢生病」→ 預測適應症「痲瘋病 (leprosy)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nUVdGcldzMEl3NlZwdGp3VnRWVzNlMkU3YVhLWm4wSXluS3VFVDA0YmZ5TVpyTDlrRkhNU0RaN0R5TmdYM0N3c2R5V1owYzFBVUNfLVpBb3h0TERraWJPZEg0MF8?oc=5)
+
+---
 
 ### [83歲翁心內膜炎 免開刀導管除菌塊](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YNUQ3cFNwclVWdXZIRk9uRm9YUXZWUG82Q1ZwTHJXYVZjMVZTZUFKYmN1WHRYOENaNUo1djhhUWw5RkJ0RDdvTndpZWhDX0NCQ1E?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "關節炎 (rheumatoid arthritis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "關節炎 (rheumatoid arthritis) 的相關健康新聞報導。13 則新聞、51 個相關藥物。"
+description: "關節炎 (rheumatoid arthritis) 的相關健康新聞報導。13 則新聞、46 個相關藥物。"
 permalink: /news/rheumatoid-arthritis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="關節炎 (rheumatoid arthritis) 有什麼相關新聞？">
-<strong>關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>13 則</strong>相關新聞報導，51 個相關藥物。
+<strong>關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>13 則</strong>相關新聞報導，46 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -68,7 +68,6 @@ last_modified_at: 2026-12-22
 <p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
 <ul>
 <li><a href="{{ '/drugs/etofenamate/' | relative_url }}">Etofenamate</a></li>
-<li><a href="{{ '/drugs/ibuprofen/' | relative_url }}">Ibuprofen</a></li>
 <li><a href="{{ '/drugs/indomethacin/' | relative_url }}">Indomethacin</a></li>
 <li><a href="{{ '/drugs/ketoprofen/' | relative_url }}">Ketoprofen</a></li>
 <li><a href="{{ '/drugs/meloxicam/' | relative_url }}">Meloxicam</a></li>

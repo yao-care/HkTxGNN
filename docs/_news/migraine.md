@@ -3,9 +3,9 @@ layout: default
 title: "頭痛 (migraine) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "頭痛 (migraine) 的相關健康新聞報導。8 則新聞、4 個相關藥物。"
+description: "頭痛 (migraine) 的相關健康新聞報導。8 則新聞、3 個相關藥物。"
 permalink: /news/migraine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 頭痛 (migraine) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="頭痛 (migraine) 有什麼相關新聞？">
-<strong>頭痛 (migraine)</strong> 目前有 <strong>8 則</strong>相關新聞報導，4 個相關藥物。
+<strong>頭痛 (migraine)</strong> 目前有 <strong>8 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,6 @@ last_modified_at: 2026-12-21
 <strong>原適應症提及此疾病的藥物</strong>
 <p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
 <ul>
-<li><a href="{{ '/drugs/ibuprofen/' | relative_url }}">Ibuprofen</a></li>
 <li><a href="{{ '/drugs/phenobarbital/' | relative_url }}">Phenobarbital</a></li>
 <li><a href="{{ '/drugs/rimegepant/' | relative_url }}">Rimegepant</a></li>
 <li><a href="{{ '/drugs/salicylamide/' | relative_url }}">Salicylamide</a></li>

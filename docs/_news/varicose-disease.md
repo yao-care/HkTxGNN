@@ -3,7 +3,7 @@ layout: default
 title: "靜脈曲張 (varicose disease) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "靜脈曲張 (varicose disease) 的相關健康新聞報導。3 則新聞、5 個相關藥物。"
+description: "靜脈曲張 (varicose disease) 的相關健康新聞報導。3 則新聞、4 個相關藥物。"
 permalink: /news/varicose-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="靜脈曲張 (varicose disease) 有什麼相關新聞？">
-<strong>靜脈曲張 (varicose disease)</strong> 目前有 <strong>3 則</strong>相關新聞報導，5 個相關藥物。
+<strong>靜脈曲張 (varicose disease)</strong> 目前有 <strong>3 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">

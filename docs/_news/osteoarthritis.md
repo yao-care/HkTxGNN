@@ -3,9 +3,9 @@ layout: default
 title: "骨關節炎 (osteoarthritis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "骨關節炎 (osteoarthritis) 的相關健康新聞報導。5 則新聞、17 個相關藥物。"
+description: "骨關節炎 (osteoarthritis) 的相關健康新聞報導。5 則新聞、16 個相關藥物。"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 骨關節炎 (osteoarthritis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="骨關節炎 (osteoarthritis) 有什麼相關新聞？">
-<strong>骨關節炎 (osteoarthritis)</strong> 目前有 <strong>5 則</strong>相關新聞報導，17 個相關藥物。
+<strong>骨關節炎 (osteoarthritis)</strong> 目前有 <strong>5 則</strong>相關新聞報導，16 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,6 @@ last_modified_at: 2026-12-20
 <p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
 <ul>
 <li><a href="{{ '/drugs/etofenamate/' | relative_url }}">Etofenamate</a></li>
-<li><a href="{{ '/drugs/ibuprofen/' | relative_url }}">Ibuprofen</a></li>
 <li><a href="{{ '/drugs/ketoprofen/' | relative_url }}">Ketoprofen</a></li>
 <li><a href="{{ '/drugs/meloxicam/' | relative_url }}">Meloxicam</a></li>
 <li><a href="{{ '/drugs/piroxicam/' | relative_url }}">Piroxicam</a></li>

@@ -1,16 +1,98 @@
 ---
-layout: id_redirect
-permalink: /news/dexpanthenol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Dexpanthenol 相關新聞"
+parent: 健康新聞
 nav_exclude: true
+description: "Dexpanthenol 的相關健康新聞報導。預測適應症 7 個。"
+permalink: /news/dexpanthenol/
+last_modified_at: 2026-12-22
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/dexpanthenol/">
-<meta http-equiv="refresh" content="0; url=/drugs/dexpanthenol/">
-<script>location="/drugs/dexpanthenol/"</script>
-<a href="/drugs/dexpanthenol/">/drugs/dexpanthenol/</a>
-</html>
+
+# Dexpanthenol 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Dexpanthenol 有什麼相關新聞？">
+<strong>Dexpanthenol</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 7 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Dexpanthenol 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（7 個）</strong>:<ul>
+<li>肛門直腸狹窄 (anorectal stricture)</li>
+<li class="indication-matched">imperforate anus<span class="indication-tag">📰 無肛症</span></li>
+<li>anal polyp</li>
+<li>外陰倒置性毛囊角化症 (vulvar inverted follicular keratosis)</li>
+<li>proctitis</li>
+<li>exanthem (disease)</li>
+<li>點狀上皮角結膜炎 (punctate epithelial keratoconjunctivitis)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/dexpanthenol/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（1 則）
+
+### [討論牆 | 台灣醫療突破國界 北醫附醫助奈及利亞無肛症女童重生 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IdHhYd3NJZ2l1V2RxUVl2NUdyTDl5RDBiXzVzRlpEOVljVWhtZkdUMU9NZ0tDUFV0RXRjd3hlaVBwM1FXT0VPN0ZyNzRLOVdrU1V4dHZWX0tkcXctNmZsNkRobmg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">無肛症</span>
+
+<span class="news-basis">對應：「無肛症」→ 預測適應症「imperforate anus」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IdHhYd3NJZ2l1V2RxUVl2NUdyTDl5RDBiXzVzRlpEOVljVWhtZkdUMU9NZ0tDUFV0RXRjd3hlaVBwM1FXT0VPN0ZyNzRLOVdrU1V4dHZWX0tkcXctNmZsNkRobmg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

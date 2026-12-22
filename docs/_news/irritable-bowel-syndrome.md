@@ -3,7 +3,7 @@ layout: default
 title: "腸躁症 (irritable bowel syndrome) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "腸躁症 (irritable bowel syndrome) 的相關健康新聞報導。1 則新聞、17 個相關藥物。"
+description: "腸躁症 (irritable bowel syndrome) 的相關健康新聞報導。1 則新聞、12 個相關藥物。"
 permalink: /news/irritable-bowel-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="腸躁症 (irritable bowel syndrome) 有什麼相關新聞？">
-<strong>腸躁症 (irritable bowel syndrome)</strong> 目前有 <strong>1 則</strong>相關新聞報導，17 個相關藥物。
+<strong>腸躁症 (irritable bowel syndrome)</strong> 目前有 <strong>1 則</strong>相關新聞報導，12 個相關藥物。
 </p>
 
 <div class="key-takeaway">

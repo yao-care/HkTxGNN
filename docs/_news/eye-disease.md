@@ -3,7 +3,7 @@ layout: default
 title: "眼病 (eye disease) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "眼病 (eye disease) 的相關健康新聞報導。1 則新聞、5 個相關藥物。"
+description: "眼病 (eye disease) 的相關健康新聞報導。1 則新聞、4 個相關藥物。"
 permalink: /news/eye-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="眼病 (eye disease) 有什麼相關新聞？">
-<strong>眼病 (eye disease)</strong> 目前有 <strong>1 則</strong>相關新聞報導，5 個相關藥物。
+<strong>眼病 (eye disease)</strong> 目前有 <strong>1 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
