@@ -1,24 +1,24 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 935,
+ "drugs_total": 934,
  "level_counts": {
   "L1": 8,
   "L2": 39,
   "L3": 35,
   "L4": 56,
-  "L5": 748
+  "L5": 747
  },
  "level_na": 49,
- "public_pages": 935,
+ "public_pages": 934,
  "licence_snapshot": "hk_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 933,
-  "drugs_with_current": 927,
+  "drugs_with_data": 932,
+  "drugs_with_current": 926,
   "drugs_none_current": 6,
   "drugs_without_data": 2,
   "drugs_partial": 0,
-  "items_total": 16761,
-  "items_current": 16453
+  "items_total": 16758,
+  "items_current": 16450
  },
  "reviews": {
   "records": 1682,
@@ -31,7 +31,7 @@
  },
  "fhir": {
   "medication_knowledge": 924,
-  "clinical_use_definition": 5087
+  "clinical_use_definition": 5086
  },
  "top_licensed": [
   {
@@ -426,8 +426,8 @@
   }
  ],
  "files": {
-  "search_index": 935,
-  "drugs_json": 935
+  "search_index": 934,
+  "drugs_json": 934
  },
  "by_level": {
   "L1": {
@@ -447,8 +447,8 @@
    "current": 56
   },
   "L5": {
-   "n": 748,
-   "current": 744
+   "n": 747,
+   "current": 743
   }
  },
  "cross": {

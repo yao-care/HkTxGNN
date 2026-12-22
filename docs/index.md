@@ -1,7 +1,7 @@
 ---
 layout: home
 title: HkTxGNN - 香港老藥新用預測系統
-description: "TxGNN 老藥新用報告：衛生署藥物辦公室藥劑製品清單中 935 個藥品，附臨床試驗與文獻證據的 L1–L5 證據等級。"
+description: "TxGNN 老藥新用報告：衛生署藥物辦公室藥劑製品清單中 934 個藥品，附臨床試驗與文獻證據的 L1–L5 證據等級。"
 ---
 
 # HkTxGNN - 香港老藥新用預測系統

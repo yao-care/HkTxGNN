@@ -14,7 +14,7 @@ HkTxGNN 是藥提醒科技有限公司（yao.care）維護的香港藥物老藥�
 ## 本站資料
 
 - 藥品資料集：衛生署藥物辦公室 藥劑製品清單（DrugList.xml）— https://www.drugoffice.gov.hk/eps/psi/DrugList.xml
-- 935 份藥物報告的證據等級分布：L1 8 · L2 39 · L3 35 · L4 56 · L5 748 · N/A 49（N/A＝僅已知用途（無新預測））
+- 934 份藥物報告的證據等級分布：L1 8 · L2 39 · L3 35 · L4 56 · L5 747 · N/A 49（N/A＝僅已知用途（無新預測））
 <!-- site-data:end -->
 
 ## 主要內容
@@ -24,7 +24,7 @@ HkTxGNN 是藥提醒科技有限公司（yao.care）維護的香港藥物老藥�
 - `/evidence-high/` 高證據等級 (L1-L2) — 本站（香港）證據等級 L1–L2 的 47 個藥品，例如 Bendamustine, Clofarabine, Doxorubicin；逐藥列出主要預測新適應症、本地香港註冊號張數與查核紀錄。
 - `/clinical-trial-evidence/` 香港藥物：新適應症已有臨床試驗證據的藥物 — 香港註冊藥劑製品中，TxGNN 預測新適應症已有臨床試驗證據（L1–L2）的藥物：預測適應症、證據等級與已註冊試驗數。
 - `/evidence-medium/` 中證據等級 (L3-L4) — 本站（香港）證據等級 L3–L4 的 91 個藥品，例如 Abatacept, Acitretin, Alprazolam；逐藥列出主要預測新適應症、本地香港註冊號張數與查核紀錄。
-- `/evidence-low/` 僅模型預測 (L5) — 本站（香港）證據等級 L5 的 748 個藥品，例如 Caffeine, Clotrimazole, Codeine；逐藥列出主要預測新適應症、本地香港註冊號張數與查核紀錄。
+- `/evidence-low/` 僅模型預測 (L5) — 本站（香港）證據等級 L5 的 747 個藥品，例如 Caffeine, Clotrimazole, Codeine；逐藥列出主要預測新適應症、本地香港註冊號張數與查核紀錄。
 - `/methodology/` 方法論 — HkTxGNN 的預測與證據驗證方法：TxGNN 深度學習預測、證據收集、L1-L5 證據分級與決策建議。
 - `/guide/` 使用指南 — HkTxGNN 使用指南：如何查詢藥物、解讀證據等級與決策建議。
 - `/sources/` 資料來源 — HkTxGNN 的資料來源清單：衛生署藥物辦公室藥劑製品清單（DrugList.xml）、TxGNN、ClinicalTrials.gov、PubMed、DrugBank。

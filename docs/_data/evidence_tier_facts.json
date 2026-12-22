@@ -1568,11 +1568,11 @@
   }
  },
  "low": {
-  "count": 748,
+  "count": 747,
   "by_level": {
-   "L5": 748
+   "L5": 747
   },
-  "with_current": 744,
+  "with_current": 743,
   "none_current": 3,
   "without_data": 1,
   "with_reviews": 710,
@@ -6383,17 +6383,6 @@
     "r": 0,
     "rs": "",
     "x": 0
-   },
-   {
-    "t": "Ferrous Sulfate",
-    "u": "/drugs/ferrous-sulfate/",
-    "l": "L5",
-    "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
-    "lt": 3,
-    "lv": 3,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ferrous Sulfate Anhydrous",
