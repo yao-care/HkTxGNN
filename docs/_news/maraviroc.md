@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Maraviroc 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Maraviroc 相關新聞
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
+
+---
+
+### [國人平均壽命81.27歲 排除惡性腫瘤可增3.7歲【最新快訊】](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YSkdBemxfWEpxYlY1RUpXTlB2UnpkblZfdGllT09nQVdubU9rT2s5ZjhqaHFJZ2dESzE1dUJXU0t0aTNHWUUxb1F3MUdacE1HUmZZU3FfZGduYm5nWUpieGFZa05FMExMZWVIMWk5N2ZiS3ZYSEp4LVdwZi0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">惡性腫瘤</span>
+
+<span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YSkdBemxfWEpxYlY1RUpXTlB2UnpkblZfdGllT09nQVdubU9rT2s5ZjhqaHFJZ2dESzE1dUJXU0t0aTNHWUUxb1F3MUdacE1HUmZZU3FfZGduYm5nWUpieGFZa05FMExMZWVIMWk5N2ZiS3ZYSEp4LVdwZi0?oc=5)
 
 ---
 
@@ -214,16 +224,6 @@ last_modified_at: 2026-12-21
 
 ---
 
-### [肚痛忍2天竟照出「疑似腫瘤」！微創開刀大翻盤 男體內藏罕見雙重闌尾](https://news.google.com/rss/articles/CBMidkFVX3lxTE5BTFlyQXdWNmZFbWxSSkcyNlBXWG5Od2pkMlB2dF9LeUNoanFZcTJNQmJhUnJmRHJzY24yNkswcXotS1FKQ1dBOGRiWDQ3NVdMd2tMSmhwM0ljamR4SHNPclV3SHBYczdKYjZaeXY4UThJbWhFM0E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE5BTFlyQXdWNmZFbWxSSkcyNlBXWG5Od2pkMlB2dF9LeUNoanFZcTJNQmJhUnJmRHJzY24yNkswcXotS1FKQ1dBOGRiWDQ3NVdMd2tMSmhwM0ljamR4SHNPclV3SHBYczdKYjZaeXY4UThJbWhFM0E?oc=5)
-
----
-
 ### [省下百萬自費！晚期肝癌「雙免疫療法」納健保 讓腫瘤縮小爭取開刀機會](https://news.google.com/rss/articles/CBMiX0FVX3lxTE41OXZtZ1R2R1d2SjJMX1NvVmJjbXJCa2NVdFZDSkpwbllya2Vfcm5tejdQenZDWUdaOFkzYVRqSnB0Sk1qWXM4bHZ6empvdWp3MEJWd3BXWjFKanY4QVdR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
@@ -251,6 +251,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxNLTROSUxTVDRtWGdVdGNZMDA1cEstbnNkOHk4eGszbFYya3hlX0dlSldVdEwxb0g5SS1VemdWckxNUHhkM3k3QWNGVnV3YU5tdlQ4eWV0ZXFLR0NGLUNweXhDeU9HcTlyU21hS252TWsyUlpDVDY0UkplaXRvSnQ0dVJvM1FzcS04UTRhSGhVcUZhQ3lWQ29ERV9TNGVYQXdyZE5haWpTazItRmZFT3o3REd4WlUyM3JHZXp4NHpNNG9OUjVscXlzTEYwS1BLWm5tLXkySEhyblhheWEtcVR6SFo5VTRtWlZqdjBqb1J4cVgyZmJ3WXlDbkhraUFvaFFNdVQzV3hyQURtTG5DanVCMkxxY3NMYUt6dzNHUDlWRU44ZG5oRHhSVlJYWDJyMmM?oc=5)
+
+---
+
+### [肚痛忍2天竟照出「疑似腫瘤」！微創開刀大翻盤 男體內藏罕見雙重闌尾](https://news.google.com/rss/articles/CBMidkFVX3lxTE5BTFlyQXdWNmZFbWxSSkcyNlBXWG5Od2pkMlB2dF9LeUNoanFZcTJNQmJhUnJmRHJzY24yNkswcXotS1FKQ1dBOGRiWDQ3NVdMd2tMSmhwM0ljamR4SHNPclV3SHBYczdKYjZaeXY4UThJbWhFM0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE5BTFlyQXdWNmZFbWxSSkcyNlBXWG5Od2pkMlB2dF9LeUNoanFZcTJNQmJhUnJmRHJzY24yNkswcXotS1FKQ1dBOGRiWDQ3NVdMd2tMSmhwM0ljamR4SHNPclV3SHBYczdKYjZaeXY4UThJbWhFM0E?oc=5) · [記者爆料網](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HZ252ZGVnQ2hiQXF6MW1yT052WE1IeFQ0bXZ5S2lNdUluaG9Nem5jSkhiUUYxdVZFbXBaZzJkMHlHdmtVU184SE5yc2k2QQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「淋巴癌」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
 
 來源: [焦點時報](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ST21WblBlWHM0REdVM3htTjNrQ25XTTVTT1A0d3pFNzFDSWdZLTB1SjItTzNRaUUzRElMR09JOU1fRWFITi03SkNkcm5JMGNlOVotc1pTcw?oc=5)
-
----
-
-### [中國整合腫瘤學大會澳門峰會開幕](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SY05CU1FyY1dVRzJRaFY2MllUcFlVcjNKZU9pMDNNU2lfVEtFdlctNy1hSEo5Zk9Yd2NKU2F0VnZHVUNNcnlfbDVLbm41aWVCV3VXQ2VwaTRyUQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [TDM](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SY05CU1FyY1dVRzJRaFY2MllUcFlVcjNKZU9pMDNNU2lfVEtFdlctNy1hSEo5Zk9Yd2NKU2F0VnZHVUNNcnlfbDVLbm41aWVCV3VXQ2VwaTRyUQ?oc=5)
 
 ---
 

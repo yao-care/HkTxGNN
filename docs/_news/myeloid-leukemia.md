@@ -3,9 +3,9 @@ layout: default
 title: "白血病 (myeloid leukemia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "白血病 (myeloid leukemia) 的相關健康新聞報導。31 則新聞、24 個相關藥物。"
+description: "白血病 (myeloid leukemia) 的相關健康新聞報導。34 則新聞、24 個相關藥物。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 白血病 (myeloid leukemia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="白血病 (myeloid leukemia) 有什麼相關新聞？">
-<strong>白血病 (myeloid leukemia)</strong> 目前有 <strong>31 則</strong>相關新聞報導，24 個相關藥物。
+<strong>白血病 (myeloid leukemia)</strong> 目前有 <strong>34 則</strong>相關新聞報導，24 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -58,7 +58,23 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 相關新聞（31 則）
+## 相關新聞（34 則）
+
+### [仁新(6696)LBS-007急性白血病一/二期臨床試驗設計變更案，獲TFDA核准執行](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yS3lickVIRUN3VmFyOVhkTHF5OUY2TjBqbkNZVVFGWHdUNW1zdXkxcWxLVkppS3hETURkTTN6MFd2UnctMlJvZnk5ZEZzVGYxQ0ZpVkx1WGQ5VUVTbENUYmZwbElNMWM?oc=5)
+
+2026-12-21
+
+來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yS3lickVIRUN3VmFyOVhkTHF5OUY2TjBqbkNZVVFGWHdUNW1zdXkxcWxLVkppS3hETURkTTN6MFd2UnctMlJvZnk5ZEZzVGYxQ0ZpVkx1WGQ5VUVTbENUYmZwbElNMWM?oc=5)
+
+---
+
+### [上個月還好好的，突然確診白血病！莫名瘀青、突然很累別輕忽...醫揭血癌4大類型與治療差異](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuaHhQNlBUZkt4ZTFFUmhkZnVlSWZoZUtGLTNGZXc5YmI4Tll5d2RLZ0hiZjNRY0p1SjJCSkFBZnFlRm9iR2paSUVwaGpabGNFYWs3a0pUbWVxd0tmR29adnRGd09JNGY2cnc?oc=5)
+
+2026-12-21
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuaHhQNlBUZkt4ZTFFUmhkZnVlSWZoZUtGLTNGZXc5YmI4Tll5d2RLZ0hiZjNRY0p1SjJCSkFBZnFlRm9iR2paSUVwaGpabGNFYWs3a0pUbWVxd0tmR29adnRGd09JNGY2cnc?oc=5)
+
+---
 
 ### [中大研究 | 慢性髓性白血病一線藥物的血管毒性，與一種膽固醇調節蛋白有關](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMNVVBUjZDT0JnekowWm5aanc5ZDA1UC1BcGY1Yk9LTUdDT3oxNlhJV0p0YmZOTkZMSWpIaEFRamg5TzJFLUdRa3FFUmo1RjQ?oc=5)
 
@@ -137,6 +153,14 @@ last_modified_at: 2026-12-21
 2026-12-15
 
 來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ckZDem80TVVKMnFnZkNON3hSMnNVVVlOblNZejRuam41Z2tWLWtwT2Z5NmxjaExwWkRicFljRm5pV25Ic2xOTWZyaXlCbHJVVGNFc01WTTd6MzJCLUR4Q3hfN09kblI1NlBLTEJR?oc=5)
+
+---
+
+### [興櫃：仁新*LBS-007急性白血病之第一/二期臨床試驗設計變更，獲中國核准執行](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUZ3VTZqRXF1bURWc3RTeUY0U1hJNjlmaUtQc0xKNGtkVk9TalB1QWZsVUJVU0ZCODY5SUlOakJvb2RZTHpLOHA4eFg3SjdQS3lOWlNJSnNDS1cyeVlyXzBYT0R4NlJtODNQOGtkaWNmSGlrZXJRSFJOaHM1ejRRMUJ0UkhRNTVa?oc=5)
+
+2026-12-15
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUZ3VTZqRXF1bURWc3RTeUY0U1hJNjlmaUtQc0xKNGtkVk9TalB1QWZsVUJVU0ZCODY5SUlOakJvb2RZTHpLOHA4eFg3SjdQS3lOWlNJSnNDS1cyeVlyXzBYT0R4NlJtODNQOGtkaWNmSGlrZXJRSFJOaHM1ejRRMUJ0UkhRNTVa?oc=5)
 
 ---
 

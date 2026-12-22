@@ -3,9 +3,9 @@ layout: default
 title: "青光眼 (glaucoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "青光眼 (glaucoma) 的相關健康新聞報導。8 則新聞、6 個相關藥物。"
+description: "青光眼 (glaucoma) 的相關健康新聞報導。10 則新聞、6 個相關藥物。"
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 青光眼 (glaucoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="青光眼 (glaucoma) 有什麼相關新聞？">
-<strong>青光眼 (glaucoma)</strong> 目前有 <strong>8 則</strong>相關新聞報導，6 個相關藥物。
+<strong>青光眼 (glaucoma)</strong> 目前有 <strong>10 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（10 則）
+
+### [醫療室｜青光眼難逆轉 早期篩查避風險](https://news.google.com/rss/articles/CBMihwJBVV95cUxPV2RRdDdWdTZXYWxUX2dTNF91WngzdEFTd1YxQTFGbjJ4aTZJLWdVc3VFa1hpQ0pMaGJhbEZES1RROVJlSGhEMzJCTE04MXVmWFplcUE4LXV0QV90Z2dSRllPNE1SYmxIMDJKbVdjalRrc2N3dEZsaExTeVFMcUhxTFRzMktJWExWTWRqVXpPVzdJZTQtSDB3SHdyeGhwU3l5Ty1QQVZadWZRQVZ1S1J6MUs3QUxlMHRDeXRNNm1sQ3dUZlI1MWNWRHRucFZpeklaYmM5VGl0VUlZMDNrdTNKOHRsbzlaSmJVMk9OdnNURzFDUUtQNTd3dV94bTZWd3hZem14M2dhNA?oc=5)
+
+2026-12-21
+
+來源: [TVB](https://news.google.com/rss/articles/CBMihwJBVV95cUxPV2RRdDdWdTZXYWxUX2dTNF91WngzdEFTd1YxQTFGbjJ4aTZJLWdVc3VFa1hpQ0pMaGJhbEZES1RROVJlSGhEMzJCTE04MXVmWFplcUE4LXV0QV90Z2dSRllPNE1SYmxIMDJKbVdjalRrc2N3dEZsaExTeVFMcUhxTFRzMktJWExWTWRqVXpPVzdJZTQtSDB3SHdyeGhwU3l5Ty1QQVZadWZRQVZ1S1J6MUs3QUxlMHRDeXRNNm1sQ3dUZlI1MWNWRHRucFZpeklaYmM5VGl0VUlZMDNrdTNKOHRsbzlaSmJVMk9OdnNURzFDUUtQNTd3dV94bTZWd3hZem14M2dhNA?oc=5)
+
+---
 
 ### [醫療室｜青光眼難逆轉 早期篩查避風險](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHlqaXI0VGd3S0xQNUpmTl9rREZ2czJ3a1JpS0dZLTU1VVZZSENKeUpZZGVzc2hnRVdBSE9Kd1NYdWd5NVJ4NUV1WmxOT0RGZjNBdnVzaloybXMzRzFxZW9XUnlHUS11dTFlS2VqeWlOaE5fdHpIcEtPS082QzJib09zakJuOWl1b0h6T2JxVUtNdTd4Um5OeDhSZWpKa211YWJpU0I3UEpQejFIYXdMZk14WlpUMDhJcHFfd01PTFFGRVZ3aUUzNGtwN1JGLWVTcmNaekxsSHhKOUhXcXpla1UtZ2FHN0YwSjNuU1pUenM2UksyOUhwSjU1WWFGcW11aElhMzlYSQ?oc=5)
 
@@ -80,6 +88,14 @@ last_modified_at: 2026-12-21
 2026-12-16
 
 來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZcVZIb09vSVlDeXRjeURwUlNFZlB3REk3c1ZNRjJwaDVTMEtKcHJrYWNsbTZtaG4tRHR2a0pQTnZ0RThYdTVWT1JIb2MyOVdseUVQQ2xpcC1FY0p40gFiQVVfeXFMUHMzOThtZVY5Z0RRcDZ4dkNEQTJodHdZanhqVldmcVJBbVRyRVVJMWZ6Q25wMFRUZ1lNNVNMYUxZZzBuT2tSVEJuSDFMbU9RZEM2TmJmOU1UY3AtYkFMLUtzcVE?oc=5)
+
+---
+
+### [起床灌水通腸卻傷眼 呂大文：青光眼患者超NG](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DN1lVSWZoT2Q0TjJkMWVzZ1FuWTZVNXNwNENPMDVhcW8xdU1pSWtrOWJscXpUek50M3FMUlUwc3lrenN5ZnZUX05CSGQ3VndLdE5tSVpiTXNBR3FvWkFwMXBvVHMwN2xjVS13VWh3?oc=5)
+
+2026-12-15
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DN1lVSWZoT2Q0TjJkMWVzZ1FuWTZVNXNwNENPMDVhcW8xdU1pSWtrOWJscXpUek50M3FMUlUwc3lrenN5ZnZUX05CSGQ3VndLdE5tSVpiTXNBR3FvWkFwMXBvVHMwN2xjVS13VWh3?oc=5)
 
 ---
 

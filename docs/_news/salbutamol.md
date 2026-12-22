@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Salbutamol 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Salbutamol 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 相關新聞（50 則）
+
+### [保健》抗憂鬱藥混感冒藥 「血清素症候群」上門](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BYlFIY3QxWnpYWVpWRGJsYTJ2NzRyMkZPYkpSMng0cE9VWjNUcmoza2N3eDg1cUg3c0w1T093Y0s0UVZocXR1RE5SQmg2ZE5uNmc4ZWJ5NlljMUJINzhEOHVlaUc3SF9oREFn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BYlFIY3QxWnpYWVpWRGJsYTJ2NzRyMkZPYkpSMng0cE9VWjNUcmoza2N3eDg1cUg3c0w1T093Y0s0UVZocXR1RE5SQmg2ZE5uNmc4ZWJ5NlljMUJINzhEOHVlaUc3SF9oREFn?oc=5)
+
+---
 
 ### [「藥後駕車」要命不只感冒藥 止痛藥、肌肉鬆弛劑也藏陷阱](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPeUhpMFZZejRSVFRpOUxKdEFtME9STXNqWjZUUVJzZkxBSWptSUtqQjhqc1B4MklPbmZPN2NtelpRUEtFVUFtWWpISGtfZ1A4dFE?oc=5)
 
@@ -208,7 +218,7 @@ last_modified_at: 2026-12-21
 
 <span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
 
-來源: [uschinews.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdURXRmdkbEhFallqSXJCOE95ay15LXg3emZQeHlMaUotZHRtYkdLREF2Wll6QWRKek8wdnpwZ2lEYWFNTGZKZmRPT05sQkktX3JqVmZTQXl4bGRHSUkxZGxuSkZzX1hzMGVRRjZxaUZJbGtWcm1sOG5mQzVpVnlDSWdENGg2d1ZJSDduSVJ3?oc=5)
+來源: [美中報導](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdURXRmdkbEhFallqSXJCOE95ay15LXg3emZQeHlMaUotZHRtYkdLREF2Wll6QWRKek8wdnpwZ2lEYWFNTGZKZmRPT05sQkktX3JqVmZTQXl4bGRHSUkxZGxuSkZzX1hzMGVRRjZxaUZJbGtWcm1sOG5mQzVpVnlDSWdENGg2d1ZJSDduSVJ3?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVkxtQm5tTFNnZUx1MW92NHExTTl0VnNIbEFHUHVVMm9hS3VudmxKZXJhMm9MV19oa1I4akpMcHVGemZZUDIwcUU3R29FT1J4c0tjYmZVSHFqSS1fVWN6TTBDWUh3REg1SE01UERMTFQ5enMwT0ZPTUxiZi11Z3ljVGZHc054UVhCdHNfS3Q3X1ZlMktJc3djeGxsR0NSdExQYWpCVDhYUEpWMFVBUnFZUzFSSjNNZXk4UV9FNkV4RUtNYWd5TlltV19UcVExcUxHdG1Bd3B6b0otZV9YTFQ0bjMxUFdkbDN2d1hQODhva0FEbWt1cnA2MURDdjYtTlcyY0xnMnFGUmtqQnZiN1JPS1RWd0xpb2kyMGVRbW5SS0hTSWpDaEpkSEIyS0Z1bmJaYmd0N3JISFhKYUpXOHVaRkU4U3ktcllNVzI2N0RqQTUyWDlaNHZxSNIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
-
----
-
-### [天氣劇烈變化 感冒後咳不停要小心 醫：恐誘發支氣管過敏、氣喘發作](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rTHdkTkkxNFpFcmo0bG9LMXBmOUVMc1JlTko3LXVyTGZUdUVmdUJzTjFZNjhDZ1lFdzhRV1NwTTBBYi1SdEk1bDlKZXpndEtv0gFWQVVfeXFMTXpCUHRwUjJCTS0zbVBLTEUzMGppN2plU0VJNDc4R1F1Ty1wVFM1dXFwWTBZUWpRTENZMEpnTGNscWx0OXpkeVBUYWVMMGhxYUJfVzREOGc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症；「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rTHdkTkkxNFpFcmo0bG9LMXBmOUVMc1JlTko3LXVyTGZUdUVmdUJzTjFZNjhDZ1lFdzhRV1NwTTBBYi1SdEk1bDlKZXpndEtv0gFWQVVfeXFMTXpCUHRwUjJCTS0zbVBLTEUzMGppN2plU0VJNDc4R1F1Ty1wVFM1dXFwWTBZUWpRTENZMEpnTGNscWx0OXpkeVBUYWVMMGhxYUJfVzREOGc?oc=5)
 
 ---
 

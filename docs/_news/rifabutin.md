@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Rifabutin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Rifabutin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Rifabutin 有什麼相關新聞？">
-<strong>Rifabutin</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Rifabutin</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
 
 ### [83歲翁心內膜炎 免開刀導管除菌塊](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YNUQ3cFNwclVWdXZIRk9uRm9YUXZWUG82Q1ZwTHJXYVZjMVZTZUFKYmN1WHRYOENaNUo1djhhUWw5RkJ0RDdvTndpZWhDX0NCQ1E?oc=5)
 
@@ -60,7 +60,7 @@ last_modified_at: 2026-12-19
 
 <span class="news-basis">對應：「心內膜炎」→ 預測適應症「endocarditis」（L5）</span>
 
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rR3pPa0p3MHREUUdSMGJpdlljdV9SYkY4b1hkVW4zamdRdGkwTndrVkc0cmt6OUgzNERHYTlsSS1nRkUxcVZ1SldPNE5IOFRBRXBDYU43dkR0OXh0bWlVSVpNZ0Y?oc=5)
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rR3pPa0p3MHREUUdSMGJpdlljdV9SYkY4b1hkVW4zamdRdGkwTndrVkc0cmt6OUgzNERHYTlsSS1nRkUxcVZ1SldPNE5IOFRBRXBDYU43dkR0OXh0bWlVSVpNZ0Y?oc=5) · [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GTlZjX3pQZXVxX1VJMUN0cWk3ai1OTFdtLWVlSTI0d0twX09HYllfNUJBSmtHdHozVk9qMkRhTGswd2xsRmVUMHFiX0diSTZMVTR3UFZHaw?oc=5)
 
 ---
 
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「心內膜炎」→ 預測適應症「endocarditis」（L5）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlducjZfaHNuc0ZqR1RrbUdIQ01qMlhXbDVHSjQ5TkRJNk9iMFJoZS0wYko0V1BNQWs0TElSNDd0SHlUSG9GVFhKZmd4TkoxODNkZHJTUVFiTE85Zk1aSTgwTWVDSXdvNmYySm1ueGpFTlRnSk5vS0tqU2RWbEhpTUdVSVc3UG9JMHFaRVhURmZXTENV?oc=5)
+
+---
+
+### [83歲老翁感染性心內膜炎，細菌擴散至腰椎，這種治療方式，免開胸改善心臟瓣膜問題](https://news.google.com/rss/articles/CBMi8gNBVV95cUxQTUxHd04wMldLSS1KUzljdVVlQmltNmMtV2YyeFg4WXVKMm9vZDdfeGFZeXdIQjQ1S25KdWRTYlVaXzM2SGg1X3dkMGRoZmlFRllQUElyX2dKaVdTNDZTYU81N3ZmZHhvOXYzNGoyQTZtMVJSQ3p4dTNheEVzQnlVaUk1azNMX3FyakV5bnU4SG5xSWE2SThSQ2xQdnV2ajFqTHRyakg4WHdoQ0V3QlJlMnpTeTFDQnY1V2xhd25RVkVJY2k0N1ZlWUtGSE1FZFYxZmstSmQ4TThiQ0JVZ3BuLWVVRGxXVms5UmR2RndyTGRpMHJfaGZLQVVEYXJvc0w3MVA2eVpnM0F0ZWhTQml2Wlh4UGU2bm1ERENSRDlhTzlzTXRCVUt1eFlMejJ5ZmlDZVVnT25vV0xNVk91MzBxTlgzbXJXRUN5OXVLZVBzTkktNFZQTHNIWE1wZHRZVGt1a0NrbzdqNWlqeFZNU2p4NWt0aG1VRmdOTGpsRjJvaEd2bUNIaElISkJOSHd2S3BONWsyUE5PbVNfUWhYNndUZXVWa01LUzdBU2FBODNSS0tJYjRPVUc5ZFA4VVY4bzVOYkNEMXA0VmlSdEs4R1M1Y2Q3S0xnYW16TFlMMDhiWnNzRnluaVlTNXZYYV9fU2hVT2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心內膜炎</span>
+
+<span class="news-basis">對應：「心內膜炎」→ 預測適應症「endocarditis」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi8gNBVV95cUxQTUxHd04wMldLSS1KUzljdVVlQmltNmMtV2YyeFg4WXVKMm9vZDdfeGFZeXdIQjQ1S25KdWRTYlVaXzM2SGg1X3dkMGRoZmlFRllQUElyX2dKaVdTNDZTYU81N3ZmZHhvOXYzNGoyQTZtMVJSQ3p4dTNheEVzQnlVaUk1azNMX3FyakV5bnU4SG5xSWE2SThSQ2xQdnV2ajFqTHRyakg4WHdoQ0V3QlJlMnpTeTFDQnY1V2xhd25RVkVJY2k0N1ZlWUtGSE1FZFYxZmstSmQ4TThiQ0JVZ3BuLWVVRGxXVms5UmR2RndyTGRpMHJfaGZLQVVEYXJvc0w3MVA2eVpnM0F0ZWhTQml2Wlh4UGU2bm1ERENSRDlhTzlzTXRCVUt1eFlMejJ5ZmlDZVVnT25vV0xNVk91MzBxTlgzbXJXRUN5OXVLZVBzTkktNFZQTHNIWE1wZHRZVGt1a0NrbzdqNWlqeFZNU2p4NWt0aG1VRmdOTGpsRjJvaEd2bUNIaElISkJOSHd2S3BONWsyUE5PbVNfUWhYNndUZXVWa01LUzdBU2FBODNSS0tJYjRPVUc5ZFA4VVY4bzVOYkNEMXA0VmlSdEs4R1M1Y2Q3S0xnYW16TFlMMDhiWnNzRnluaVlTNXZYYV9fU2hVT2c?oc=5)
 
 ---
 

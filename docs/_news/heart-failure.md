@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心衰竭 (heart failure) 相關新聞"
+title: "心臟衰竭 (heart failure) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心衰竭 (heart failure) 的相關健康新聞報導。13 則新聞、2 個相關藥物。"
+description: "心臟衰竭 (heart failure) 的相關健康新聞報導。14 則新聞、2 個相關藥物。"
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
-# 心衰竭 (heart failure) 相關新聞
+# 心臟衰竭 (heart failure) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心衰竭 (heart failure) 有什麼相關新聞？">
-<strong>心衰竭 (heart failure)</strong> 目前有 <strong>13 則</strong>相關新聞報導，2 個相關藥物。
+<p class="key-answer" data-question="心臟衰竭 (heart failure) 有什麼相關新聞？">
+<strong>心臟衰竭 (heart failure)</strong> 目前有 <strong>14 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心衰竭」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心臟衰竭」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（14 則）
+
+### [智慧戒指 Oura 攜手美政府 開發心臟衰竭預測 AI](https://news.google.com/rss/articles/CBMiREFVX3lxTE9hN2htOEFac3h3Ym93WVVtSUhnVmR6bl82Tl83YTQ4THd3Nm5odTBBTVhlSUpUa0ZGQmlhQy1BaHY2VVNE?oc=5)
+
+2026-12-20
+
+來源: [民生電子報](https://news.google.com/rss/articles/CBMiREFVX3lxTE9hN2htOEFac3h3Ym93WVVtSUhnVmR6bl82Tl83YTQ4THd3Nm5odTBBTVhlSUpUa0ZGQmlhQy1BaHY2VVNE?oc=5)
+
+---
 
 ### [心衰竭有望在家追蹤！手機如何讀取關鍵指標？答案藏在這個設計](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sWkFQUTdTNkhid1I5SGxPUGhfRllqaVBjVVlBd2xIVkdNN0E5OHRCeFNLWHl1WHRTM0RsR2VfaWRzY1E1dlhDTHhQVnkyQUpUd0toZHJoZ2JzNTRNaTBlVjdOZzA?oc=5)
 

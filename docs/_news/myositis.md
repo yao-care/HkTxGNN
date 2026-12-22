@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "肌炎 (myositis) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
 permalink: /news/myositis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # 肌炎 (myositis) 相關新聞
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-19
 
 2026-12-17
 
-來源: [uschinews.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdURXRmdkbEhFallqSXJCOE95ay15LXg3emZQeHlMaUotZHRtYkdLREF2Wll6QWRKek8wdnpwZ2lEYWFNTGZKZmRPT05sQkktX3JqVmZTQXl4bGRHSUkxZGxuSkZzX1hzMGVRRjZxaUZJbGtWcm1sOG5mQzVpVnlDSWdENGg2d1ZJSDduSVJ3?oc=5)
+來源: [美中報導](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdURXRmdkbEhFallqSXJCOE95ay15LXg3emZQeHlMaUotZHRtYkdLREF2Wll6QWRKek8wdnpwZ2lEYWFNTGZKZmRPT05sQkktX3JqVmZTQXl4bGRHSUkxZGxuSkZzX1hzMGVRRjZxaUZJbGtWcm1sOG5mQzVpVnlDSWdENGg2d1ZJSDduSVJ3?oc=5)
 
 ---
 
