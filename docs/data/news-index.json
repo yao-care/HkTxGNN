@@ -1,7 +1,1876 @@
 {
-  "generated": "2026-12-22T23:27:26.015785+00:00",
-  "count": 990,
+  "generated": "2026-12-23T06:25:06.833815+00:00",
+  "count": 1006,
   "news": [
+    {
+      "id": "8064111875f4",
+      "title": "腸癌｜遭當腸躁症延醫5年！39歲女揭末期腸癌擴散全身確診2個月離世年輕人腸癌更致命兩大症狀最常見- 東張+ - myTV SUPER",
+      "published": "2026-12-23T02:15:00+00:00",
+      "sources": [
+        {
+          "name": "myTV SUPER",
+          "link": "https://news.google.com/rss/articles/CBMisAVBVV95cUxQMzEzVkgxSkJUc01RcVNKX2U2YllFT0drT0c0enhDU0xsSWdoUXdKN1V5andjU2h0Um1CcEowRFpsUEZuMmhGY3RqazJtSlFxcjdvQmNFYXdrb1J6cVZVWFNqaEsyWnhTNFdhRlNQeWlJZEZFNUdWSVZ1UElCLW5CSEkzeGtOTUhWVlhpUHVUZndpYmVDSXpaYW5uYnh6bVpEZHBkZWZ0bXdGWi1WTThZWDRxaHdOcFJnZFZ4OU1vWmZSbW92bml0UXpMYmhqOC1zN3FnWFRqOGtQeTNaOWVmZzFSTHNadENKVWcyUkVaWUZqWjUtR0ZxQUZyallJNHlTX252bDJ0RndTZDd5b1phcmxBRl9TT3FDeU1jNHJMd1ZTd1IzZDJHVzRDWUJQYVpySWhYM2RxZGVCcWgxNFlFU0pPZlJMekhPQ253dzdzblpZeUw4MVQ2S3ZUcTAtWkZxTmxnbHNSSmpjMHRTUTh3aFhzbWp4eVY3WkhrNURnMGJkQVVGYU1Md1VQVXExMnk0MnZ6OC03TEVqS19OWklnYWM1c0gzWkdpV283Q211eUNHOUYzc29KOGxGUWZURlBnaXdxNkFNV3RscGlMTm8xNW1EU3I3WDNuZllCMEZCUU9BbFpWTFVmcGJiSnR0MVQ2X3llODJPbkU1bF9DTHllQ1JFTk0yY054UG8xbUJKamVPYXRuZU9CcHhfZ2czb3dRRmJjeU9NbUFEb1ZYMjR5WGRzNTNvekc2WWVzcVVFNHRtQzRzVVRjakVYT0hscExmOHF2c2lyanhDcVVnNWt3UTUwWnN0LWhfS3YxcTVfLWxWNERTR0JWQ3JmUlZ3OWd4Tm9DN3BhdHhKZDFqV3B0dFhNVnJQMGM2XzRKOExvX3NFVkhiT2xkRmduYlNEMUs5?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "腸癌",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "腸躁症",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "Cisatracurium",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "cyclopentolate",
+              "name": "Cyclopentolate",
+              "url": "/drugs/cyclopentolate/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "imidacloprid",
+              "name": "Imidacloprid",
+              "url": "/drugs/imidacloprid/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "tetracaine",
+              "name": "Tetracaine",
+              "url": "/drugs/tetracaine/"
+            },
+            {
+              "slug": "tropicamide",
+              "name": "Tropicamide",
+              "url": "/drugs/tropicamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0f5fc01aca8",
+      "title": "NCCN更新癌症指引 擴大淋巴瘤與胰臟癌ctDNA微量殘留病灶檢測 - LIFE 生活網",
+      "published": "2026-12-23T00:27:05+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNTmFHY0FVVU5OdmRUN3BWcFJ0R3lyZGZKVWt3UEVVakRtUnFNTkcyazhDQldKajF1eGxNUGlUbFF1anZXUEp5enJzLVBMRmdBRzJtaHhva2NoeVV2eDQzNF9odnBOSk9KTjNic3RUdlFYbE9LVDlEQ0d5aXBpZ0hNWDZva3pMbU4zeUtlQmVlVU9Cd3dFNDBjTXEyeXQ1WEstb1gyZ2lQVGxDUjVjRHNfUExpanM0VDZNZ2JXaUwzS2hlTVBVQ2RFbXJYY3RGTmdEaVlqaXRMTThOVTc5dEhPSjU2aUhLd3R4aWdZcE9SVzFjSGxTNFZGOTdkSTZwakx4N3k5bFpydmZkXzg3bG13Nk1xMzNjMkVyRm1pUFowcHJXU0dVaEJmN2Q1X21CQ2M1TlJPZTVuZG55M1BMSVBMZVRkcGI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "crizotinib",
+              "name": "Crizotinib",
+              "url": "/drugs/crizotinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "primary cutaneous B-cell lymphoma",
+          "keyword": "淋巴瘤",
+          "related_drugs": [
+            {
+              "slug": "bexarotene",
+              "name": "Bexarotene",
+              "url": "/drugs/bexarotene/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clobetasone",
+              "name": "Clobetasone",
+              "url": "/drugs/clobetasone/"
+            },
+            {
+              "slug": "desoximetasone",
+              "name": "Desoximetasone",
+              "url": "/drugs/desoximetasone/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            },
+            {
+              "slug": "halometasone",
+              "name": "Halometasone",
+              "url": "/drugs/halometasone/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "700197ec793b",
+      "title": "吉利德競品血癌療法獲批，傳奇生物大跌",
+      "published": "2026-12-22T15:43:36+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MVFFEdnF4VmJwRFVKdkg0Yld5WHJLT2VCeVpMZkJaclY0cXFpbTV5d2Y4bzVodkNNTGUxZmJLOHBXY0xxem0wb3BaX01XcUI0aUd4V3ZNa21ON05NcVFWT0FOZWp2X2lYMjBfSm1aaGF2YjE0cllr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "血癌",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8ed38a7b39b",
+      "title": "吉利德獲美批新血癌療法後上漲",
+      "published": "2026-12-22T15:41:37+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wM1plWDFWejlRZUlsN3NSVWFRLVhsZVlISzNTSG5saFZEVmNTc180Rm9Ud2pxOWdkUXdQUVBrbFdIb0dXa2w1bFIxSUpqbEtWRTFSTW9rWGxtRzdVVDJMZTBGY29wLXllX0tPZW5vTlc5bjNBZU9R?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqUjNlOHFRSG5MTDhKaFlrYWFNMFowSVhaa18wQy1EaWZHbi0yb1hBbl9yQl9tMWlYNnc0Z1M5RHV2OWlMNWJXLTJxUkZTVUJfYml5Y0tkQUpnVnYyS2V1TlQwZzFrQ0ZwZnRrN1lDR3NfLUtMdmlTSw?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaREktNkZiTVFpYUZMZWRkOUJtZThMa25ZYWRmdm5QRVZuMEdnNW53bDRadlRkR1dvQnlFZGEyT3ZYT0hEX1owM3J1ZFNvNWo3ZmJ3Y0E2bjl5c1RNZzlaaDhuazZaZmY1aXc5VDZDbFdkTXRwdXNJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "血癌",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28bdb035c9a1",
+      "title": "吉利德科學美股盤前漲超5%，此前該公司的新血癌藥物獲得美國批准。",
+      "published": "2026-12-22T12:31:00+00:00",
+      "sources": [
+        {
+          "name": "富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa25ZN1lvNE5nRlBfdkhkZ3Q2Y19aN2oyQ2QtdEROMml3bkNCNHFEbFVNX0NHRFAxNG5iMUxfWXpueXZHZmNwZE54ekF1bzlwSmU1R1kxYzNXQmhqd19NR0R6SmVhS24yeWpwUEVtNURmWG5MRzZwbmRfSlZXMzZra096ZXBtN1l6djZTLVZJTy05UmdS?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "血癌",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9d5a91fd2bd1",
+      "title": "吉利德新血癌藥獲美國批準後上漲",
+      "published": "2026-12-22T12:16:26+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DVVYwV2RpUmR4NXYza2Z0YUZadnI3SHJFNk92ME9NV0lScnlSU1ctX2ZYUmtMcFVUM0wxWXl4ZWdaZUhlSUFweFNyenVodUl6cFZXM2ZuYUJpbjRqZm9fU1k2ZGdTUUNBSFBhSFZLaVd4TXJPVXpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "血癌",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2d27a54ec86",
+      "title": "美國FDA批準吉利德血癌細胞療法",
+      "published": "2026-12-22T12:03:09+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NVWhOVmpDWGszLWE5N0VtZ1M0dEZrRHA2SlRDVGctUzBIUEF1R3QtSlkydXNiaXFrNlBsdS1kZHFGaTBBNDdPMkMxYmc1UkFXTXZua29SWHNBNXc4NW94dk5FQ0lGMFpkeVZxa0FwRDQ2blhFdzBYaw?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43Nm9XRU1vVXlscVI3LWRYRDJVRExadV9kRnNLdGRPYmNDSHJkcms2N2Z5LWJVcjloRHE4UnRqVEd0Y0drb19hbHM4MjFPRUZNbUlHTUgzb3o1R0FBU3FORENBVTZvRngtY0lsc3dDWG93N2J4b3NF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "血癌",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "Hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "ifosfamide",
+              "name": "Ifosfamide",
+              "url": "/drugs/ifosfamide/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "256b4070f374",
+      "title": "被嫌棄的身材＝保命符！「這處脂肪」比例高 降40%心血管疾病風險",
+      "published": "2026-12-22T04:51:53+00:00",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPT01DNVZrUEtJUURmVWlfY3lWRDRPaHBibVZGeUFmajYyNkNRRjAzdEJyUXdUU3BqMkR4X01UdzZPY0hoZHVlbWp2M290NlMxajJEbHlGeUpkVGwzeUxRLWJaV3hzbVNkVFI0VTlGbU5PTGJfWk5seldFcV9QejBPVTl6NDRmRzVzQVBfd3ZhRFVjR0lRRUUwU2tpeERuSS1pei1VMzludWFhcW9NZkZpLXItcWp1djFobUI5ekd3SWRIbURlb1FwMFhuU2NnRGJWYkRJaVFSNDlKWGd0MGtRMTU3RXBObEt3ZjFQRGR3ZEZOdWgwUnpRREpMamFFWFBENUU4bG9GYTZURTk1b0lnUjg3Vi1JZ1cxelVHUmxYX2FGWElRU3Fz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "血管疾病",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ab31b2b6e4f",
+      "title": "三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管",
+      "published": "2026-12-21T23:20:25+00:00",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQNHBKc00tdTZ4OTdvTzQxNWtzcktzTUJYRGpPeVIwYXVfdjUzV3hrNnE1MVFSenFKMXUzUlgwVXpyRVM1elJWT0lVRk9xQ3R5dUhhV1lUOWJXdC1GOHZwNVFUR2dDNjJHQkJtWW9pek1FcWFYdXdScmRJbzYwLXVxUlhhUVU1ZzBjS29JNm1OM2R5ZEl0WUFWaFNEVGVkMXlYMTZ0dUpXMlNBd1JFQWZxVGhBc0tTWklkaHVNeVpQemNHTnFPeXppdXlpQnpZcmZDZG9LU2pTczZsbjlTZ3hPR1poalJlekNwWkJKZHhBWDhVZkZCUzdTX1BiTjZaX09KUDItZE4ydTlwSTd6TXk3VXVDd1IweC0xaXNucXRPb1Bfa3h4cy0xWURCcjU0VHV1RXc5MWNVMXRaTUlmS2JQVWFWcDdiY1JhdnkzeFhuV2tBSjJjSkRHa0RxbzZ0S3BoaVctNUpLUXdvYUJDTUxwbHNiNVpLNThaQldKUng1Y1dPVDlSNm5qWjFJUmlRbFFkYzRULVhDbmFoNnp0REtGMHdsOU1NX2ptbWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "高血壓",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "89754705badc",
+      "title": "肺科與心臟科整合評估能有效提升慢性阻塞性肺病患者心血管疾病檢出率",
+      "published": "2026-12-21T06:47:44+00:00",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNdXlKYlFscXFmcGRVUDZ4X3p1Q2g2cldJRGRVQkE4a180UUppa0hLZTNhc09CWVpNN3hld0kwcEFMdGYyU1IyYzIwLWRtcEpHWkFpYnltOUhjc1JBd0pyT0RnaGE1WVBPMzBLZUItemhtOUZmUnRCdm1CbGlRYTM4bmdHQ01ZbEFmZjVzY0F4WGxKR19ncXBYV05UbExZNFNrUTd6cmlfbEFHU3JFSnRHenFYbHdZTVViUUI5eVhMdm1wQzBpWkEtNGNlY3dwb0ZfSDFOZS1nX3RfTHlTMmZwWlcwUmVIdks3YXhBcWJ1QndrYkxHMWlwMHdjUHFqSzExNVF4d0ZwOTlDLVFMQUZGbXEzYURxTHA3TXBzVEMyU0pPMUdha2lfYkIyS3pwS2pRME82dlk4a3pjTk1jT3c1OXFVNVlFUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "阻塞性肺病",
+          "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "noradrenaline",
+              "name": "Noradrenaline",
+              "url": "/drugs/noradrenaline/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "血管疾病",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07b890325349",
+      "title": "美時(1795) - Alvogen US合併綜效較預期低、關注腸躁症藥Rifaximin的後續展望｜豐雲學堂2026 年 12 月",
+      "published": "2026-12-21T01:41:20+00:00",
+      "sources": [
+        {
+          "name": "永豐金證券",
+          "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNeWN5WGxNbVExajd4RUFJQUxfT0F2VFQ4eXB2MGxpTmlERXBKV3hzLW84TjFLdUJNeVFiVDF5V0k2V05tdmNUWG9HY3VKQVJ0NWpUdlV4UG9PVEtIRjBuUE4zSldoTE9VNy1hT201VG1GUVAxVGtmZF8zVjg3X1g2UGZfU0t2bzVNcmtBOTNka1MtU18zaU5wZDBBbTAxeExReG5Ca0QwWEVpRWxOVlFTcUhSTVkyTUpPU1hySXNwTHB1eWk4Rk9SYTR0WHNKLXh5aVVxQmhBSFplblpTTWxUN0xvc0NXVG5Wb2hHQnM1T1I2UXk4cW5DNzZENTExemdvNmgyRHJFWkdjNUhUR25xR2RVcjZQN0lhVnROWThFajR2WGJSZW5CdEVKcFVtMUxsVDF5UElLMGtHNVZ2ckktYjRsUEJUcE1QUE1yU2R6R3NiYU4zM1BCM2NFdXJuYjlsZDRXSW95YnRVUHd5eVk1aWlmN3RFUy1uVVc3R0RWTTVCY3VJMVJSUkptMnJLbjJUd1Nfa3lyQlFneDQxUU1jUktRaHcwUU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "rifaximin",
+          "name": "Rifaximin",
+          "slug": "rifaximin",
+          "url": "/drugs/rifaximin/"
+        },
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "腸躁症",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "Cisatracurium",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "cyclopentolate",
+              "name": "Cyclopentolate",
+              "url": "/drugs/cyclopentolate/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "imidacloprid",
+              "name": "Imidacloprid",
+              "url": "/drugs/imidacloprid/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "tetracaine",
+              "name": "Tetracaine",
+              "url": "/drugs/tetracaine/"
+            },
+            {
+              "slug": "tropicamide",
+              "name": "Tropicamide",
+              "url": "/drugs/tropicamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3dd46542248a",
+      "title": "冬天起床猛彈起隨時出事？防心梗中風必看「朝早5不急」",
+      "published": "2026-12-21T00:25:12+00:00",
+      "sources": [
+        {
+          "name": "dotdotnews",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TZ1lPc0hwUm1sN19yblZVY0F2d0F5UU43b1JTWEZsM0ZwNkh0dHdRbml6SVRmVGVqakt6cDhxajlaUExCNWRtNzVOaUVBN0NreHc0X25PREVZN0psVTAxcGUtSWkyUWtqZUxiZGN4WHFEd3NkTlYzRF9B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心梗",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0ee6fb72e9b",
+      "title": "髖關節發育不全變關節炎！ 該保髖還是換人工關節？ - LINE TODAY",
+      "published": "2026-12-20T16:21:52+00:00",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVhSS1kWmFtVkMzYUpxcUFtbVRpSlF1Zi11UThKV3ZDY2NvTHhGLV9WbV8xS0NXMG9nS2EyZHMwbGNFWU5YeUg0X0RxazVrMXlNdGhUVWN2Y1NKN2VMdnFoYnN6ZFJlamFzVGV4c053ZUF3Vzh6YUhnbEFqcmZJVVlwMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "關節炎",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "cabotegravir",
+              "name": "Cabotegravir",
+              "url": "/drugs/cabotegravir/"
+            },
+            {
+              "slug": "capmatinib",
+              "name": "Capmatinib",
+              "url": "/drugs/capmatinib/"
+            },
+            {
+              "slug": "cefditoren",
+              "name": "Cefditoren",
+              "url": "/drugs/cefditoren/"
+            },
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "cidofovir",
+              "name": "Cidofovir",
+              "url": "/drugs/cidofovir/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "fluorescein",
+              "name": "Fluorescein",
+              "url": "/drugs/fluorescein/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "levocetirizine",
+              "name": "Levocetirizine",
+              "url": "/drugs/levocetirizine/"
+            },
+            {
+              "slug": "lurbinectedin",
+              "name": "Lurbinectedin",
+              "url": "/drugs/lurbinectedin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "Warfarin",
+              "url": "/drugs/warfarin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d53520ea4ea2",
+      "title": "天氣 | 梁榮武：冷空氣有「先頭部隊」 大風加劇風寒效應心血管病患者需慎防中風",
+      "published": "2026-12-20T09:00:29+00:00",
+      "sources": [
+        {
+          "name": "巴士的報",
+          "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPc0g4MkVYTHVQQU9WMGJfWFR0aTFWSGJ1NkVBdEpRTDlOMFgydWYwVGx2WHpHWUtmTVduUUZRbnMxLTh6dFVUQTYtNDJHZDh6bTlhQzByd1hhSzN4TjNRLXB5T0htVjdSS2E2YUJNT0lfV2I1ZUo4UXR4bWVXR1dKZktWTGZhQXFKbG50RWZWd2Exa3VDX1Fyd2ZySHJReWd4b01ST3A1UFlMRnNtZnJ0T2g4Wk5RbVVkT0p0Q0E3NWxyTzk3RXl6dkZWNFVSaVpWYlNVdENNTTg5c0t0Q09oSk1xem9hajlYSG8xVU9WbklfSVVZXzRRekRCc3d6OUpVMnM1cTU0SjFvb1kwRFp2THd6NFhEWTZqRVdYVVd1NFA0WTBJTVFjYy13cmg5U3ViNUduVnczY2dyS29ZYVF0eW1JX0RCbXpUR3JhWEMxMC11VU9OdVhXMWFYOXhneWx6bm9GMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            },
+            {
+              "slug": "naftidrofuryl",
+              "name": "Naftidrofuryl",
+              "url": "/drugs/naftidrofuryl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d1e42e6ad60",
+      "title": "抽血真能早期揪出癌症？腫瘤科醫師剖析篩檢新技術侷限 - LIFE 生活網",
+      "published": "2026-12-19T03:36:44+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNYjNYQzlUcHNkQkVOMkpGSXhia0xBbTJZYTJVR2N4TTVNQ0hXTXA4LXBSaG5mM09sQzRDQk4wSFhxTFNwVS1QelBaNHlpNzl6SzRqYm5yQlA0NmROQXhHalJFV2FDT21IVnpiRUpScWVfZmVRSXlKRzJEN25zVVVqeXk5Z01peTBURDhRNEFScnBZYXdOelV2R3hIUnJ6Mlk3aVI3dDhmLVlyT3kzYWg2NS1URE0xaXNIRWE5c1M2WWxrSmwyWXgwOXAwNVZxZkFJc0JHOWhzTjkweTJZcHUwMXp0UEFscVBlNjNkRVdNM0VyZFBYWVhQOXI2OUFSVGsxTEZoOTdkRzdzM0M3Y053cUdUTVFMZDVsQmd6Q19ucHJjcC1YNC1NRXBtQ3lXck05a1p4dnVEQU5DSlNKWVpnRk05UTJ4OWg2WWFsTjVYc0hQTjVfTVZKYUZmalg3N2d1SVJmNWZTbHk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "crizotinib",
+              "name": "Crizotinib",
+              "url": "/drugs/crizotinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecab266ed6ee",
+      "title": "更年期胸悶是熱潮紅？心臟病？醫指３觀察，發現警訊速撥119",
+      "published": "2026-12-18T05:49:01+00:00",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96NGEwTGRBRUpTTW82Y3ZoUG95ZkZ3a0hFVS1fUGl5MUNKTW4yeGNyLWM2ZXVqY0pmcU1lR01SR1lqUTd4V2dCRVBWNHJXQm50cEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病",
+          "related_drugs": [
+            {
+              "slug": "enrofloxacin",
+              "name": "Enrofloxacin",
+              "url": "/drugs/enrofloxacin/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a75347c89e20",
+      "title": "破解轉移與抗藥性 MSK公布2026年十大癌症研究關鍵突破 - LIFE 生活網",
+      "published": "2026-12-18T05:37:32+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQMGxEU2x2WjhETEF6YjF1WHZJT0lQVEpsakJnblNKSWZmdlloNDdOTmNvT0JvV3Qyb2FEVFI1R25mY1FKM1ZhZG50QjZudkJHMTd6NnZ5YUNhaWhmdmdhM1c3N192bzZLaG4zU1NMeDRKR2NuRzlFVXByR3FBY08xYXNyZUNpdWpxYXhaektVT1p1WU1xbW5JdTc5Vi1SNWhLYWpLOXJET1VsVFRUU3ZxSTZJWVV4dDdiX3lQa19QYTdpMmpfekNNODJSTnJyU3N6S0NVRkdVRXVDOUNLZ0NxeEo1dGc1WHhtejZGam1oejFueUVBeUlMcDRHdXp0NlVPQmJKNzF0anpuRG9zVTUxQ3FpMjVwZHl5eklCZGZCNXFJcFp0Y2VaeWxveDJNcVllVGxvVkhmMXRWcHdBNjFLTm5ybTZ3T0VQYnVCZ3d3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "crizotinib",
+              "name": "Crizotinib",
+              "url": "/drugs/crizotinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70f9c6938eab",
+      "title": "肥胖如何引發慢性發炎？研究揭調節性T細胞竟「黑化」倒戈 - LIFE 生活網",
+      "published": "2026-12-18T03:07:15+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQM2JTeXBJamRpaEktNk9aMENwckJhTjVoZU9NMEtjNktoUXJlWVk5Ti1XTXFlWG5oSXpGNk9XTEhSS1pNaDVSSHVIUFdFb2ZFdnVmdU9ncVE2MmNyX1BOVUc5dmVxeW9WSHJCRGtQTXFYWDhxNlJqd3lfMkx1Nm8xNnVHZGttLW9nbEN4NksxbXp2aG5qZ3UzVHdadlkxd1hxMDN1ajZ5MlhoX19zamwta2tyZlczNk9JbEVfWVRRNzRzc0lPOFoxa25GaVVFTnhBLTgxTjZpVno3b0xocHBpU3B0R2xnRFRGUFVHRWR2MHZfelNIQVhrcW5BU1hmOTUyVEVCbHZNZkFmcV91RjRtVVZxSkcycXJtWlphbzlPVkF1NFVEUDNkMTdRREpYclo0T1oxUGlESG5zVE96MWRNeERTZGdoZ1NRd3ZSMmZOenhFYUJVdjdfZ1BSOW5UeTRJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "肥胖",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e511612b0f10",
+      "title": "調查發現心血管病患疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗",
+      "published": "2026-12-18T01:05:26+00:00",
+      "sources": [
+        {
+          "name": "healthyD",
+          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "肺炎",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "884beb7ab112",
+      "title": "《新創動態》AI量測膝關節間隙 臺中榮總KneeNet讓骨關節炎診斷更精準透明",
+      "published": "2026-12-17T17:09:55+00:00",
+      "sources": [
+        {
+          "name": "國家新創獎",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdER5WjMzclhzNjVjLWw1T1J0d3RXRGZDX0tKWEVQVEZud2swMktVakc5YVJ2UzlQdXpXeU1raGxYMERobGt2OUg3a09mbVk2ZC1qNlZIVHFDQlUzRGYyMWNiSlUwWUhMSDZfQThnX0tJamJNcEtNSnhWa09PbXQtbFhsUzY2dEtEN2dMZC16YXVzTTFBNWQya3h6Q3psV1QxOU8xeHp1bC13NWMydGVCYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "骨關節炎",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e22a41c2bb14",
+      "title": "疫苗接種｜高血壓婦人無打流感針染甲流誘發心梗翌日亡 香港心臟專科學院揭疫苗2大謬誤",
+      "published": "2026-12-17T09:55:38+00:00",
+      "sources": [
+        {
+          "name": "香港經濟日報HKET",
+          "link": "https://news.google.com/rss/articles/CBMiswRBVV95cUxQVmlRVDNueTRuZGV1Yzk4ZWl2QmdTcmxrcHJMclRla0Q0d1hGeHpIOW9HY2l2VlhnY3hZNXV0bTB5UHdKUVMxLWJsNW8wdGJTZDBHbEVmVTJrX1Uzc0FJRUhGS3gwcW9OLWpTdE02cXdZM0VrN3NXaEo1dXBDT0Nhck9QbU1fOVZwckpjRXBkYlJFcEdvUUZuSVowVUV3ek01TXY2VUtBakZIT3FpSl9WWnJoYThlZmdzaE5fazlDWmI0R2k4Tl9FYzc5bXBuYmVIU0tISmF1V1JQQ1V4Q1J5dV9PUGRNYTdtbEVTbmJHSU0xcnNTVkxGLU1wVklhNHBscmFnVlhUaTN3VGllY1NoZ1p2X3JmQUhsOTQzcFI4T2dqelZYOWZwQm8yWDN2REhEeEpaR25XWlUzVnRKS1RHN1ZiMnZKZU1UcWhTdVZfMzZadnRHWllzMU1sQWN2OERKaHd1QVBYZ0l3ZUJNbnpPNk1IX3lVQXRoUVBtc3lOLVJzeHFtdmN0bGxvNEZPSXpOT2g0MHJnYmltTXVJNEVZZlBwdDgyYkpkclhxbUtaakRvbVBUM3NXZXhvMnV5WlRqakJMVVA4bmNhakRIVjVpRXVsSEp4S3hPTkxwSmtWUE1DaXNMOGpOdkhENEUtZTFnNEVfamJ2TjlyT3RjWkRNVXBWTkRRdGlBM2RfSGZNYXA1N2dJUmYtOUwxaEc1ejdWZDdlaEVJV2RrM3RQLVkzN3o3aw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "高血壓",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心梗",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "097af88f56de",
+      "title": "日本營養師推薦5種長壽水果！蘋果1吃法降大腸癌風險50％ - TVBS 健康2.0",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "TVBS 健康2.0",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEVDJJNHJtS01aYk1qV3BtZW0zcVZJSjcwZmp0RWVnLXZEUC1yaGRqTGJQOU5HbEg5NWFiLXFZUEM0RVhoYkIzaUUwU09XZkVMem8xUEJR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸癌",
+          "related_drugs": [
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "melphalan",
+              "name": "Melphalan",
+              "url": "/drugs/melphalan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "429d43c48c05",
+      "title": "嬌生血液癌新藥二期臨床報捷 九成患者腫瘤完全消失 - LIFE 生活網",
+      "published": "2026-12-16T22:46:20+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPZEhWQUxPXzdyYkVvaEprT2h2UHVGMDJhUUlPYWVLdU5nT3ZMRXZFRlJIRzVESEZqbUlSUG5JUU1pRjJLRzJUZERzbjdHWFI2OENhczY0MnpqNEpnd2E3LXhNdmpsdE0wSTlYSl9RZ2NxN3YzZkFoazQ4aG90VU1mZzA0ODRxYWVlNUV6c0FUVkJDdjhpZUo5YW9VdGpnQXJQVllNM19VQ3lVaFhGZXEyeG9tNkNLTlRrcVhVNUNCRTFpSVVqWUdDeTJZNXRrZnJSMXR1VXZPRkg3RVBOZ1pXTEFHLUtaWUtGeTVodll4VXZzMnIza21rMmZLUzI2M29LeUg1MHVMeElyVDNybGE4LW91T3plQm1qZWNQNVQ5LWVzeGsxSk1ZVXhkdk1sN2hQNENveFB2bDM3Z1ozc3Rnc09wMEt5Y0dvYWdTTF92dk15TEJkTzFRTGtiWGU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "腫瘤",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "crizotinib",
+              "name": "Crizotinib",
+              "url": "/drugs/crizotinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f417f3c789a0",
+      "title": "運動完別急灌冰茶！醫揭「背後真相」 大口猛喝恐引心律不整",
+      "published": "2026-12-16T14:45:00+00:00",
+      "sources": [
+        {
+          "name": "TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pbDN4aEdEY0diZ3hKZlBsTEctZ194OTdYMGdXQnZXS2FMRFBaOG10SGtNczFSQnZVLTc4LXBUeVpFcHNXTXd1U2lDdDBFX2lx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atrial fibrillation",
+          "keyword": "心律不整",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "101ea6a48cab",
       "title": "《CAR-T》FDA加速核准吉立亞(Gilead)治療多發性骨髓瘤自體CAR-T療法ZENDDMYA 公司股價開盤大漲4% 競爭對手南京傳奇生物大跌15%",
@@ -2648,63 +4517,6 @@
       ]
     },
     {
-      "id": "89754705badc",
-      "title": "肺科與心臟科整合評估能有效提升慢性阻塞性肺病患者心血管疾病檢出率",
-      "published": "2026-12-21T06:47:44+00:00",
-      "sources": [
-        {
-          "name": "GeneOnline",
-          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNdXlKYlFscXFmcGRVUDZ4X3p1Q2g2cldJRGRVQkE4a180UUppa0hLZTNhc09CWVpNN3hld0kwcEFMdGYyU1IyYzIwLWRtcEpHWkFpYnltOUhjc1JBd0pyT0RnaGE1WVBPMzBLZUItemhtOUZmUnRCdm1CbGlRYTM4bmdHQ01ZbEFmZjVzY0F4WGxKR19ncXBYV05UbExZNFNrUTd6cmlfbEFHU3JFSnRHenFYbHdZTVViUUI5eVhMdm1wQzBpWkEtNGNlY3dwb0ZfSDFOZS1nX3RfTHlTMmZwWlcwUmVIdks3YXhBcWJ1QndrYkxHMWlwMHdjUHFqSzExNVF4d0ZwOTlDLVFMQUZGbXEzYURxTHA3TXBzVEMyU0pPMUdha2lfYkIyS3pwS2pRME82dlk4a3pjTk1jT3c1OXFVNVlFUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "阻塞性肺病",
-          "related_drugs": [
-            {
-              "slug": "adrenaline",
-              "name": "Adrenaline",
-              "url": "/drugs/adrenaline/"
-            },
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "noradrenaline",
-              "name": "Noradrenaline",
-              "url": "/drugs/noradrenaline/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "vascular disease",
-          "keyword": "血管疾病",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a0848de182b2",
       "title": "腳腫、冒青筋別泡熱水！靜脈曲張壓力襪睡覺穿沒用 醫曝適合穿著時機 - TVBS 健康2.0",
       "published": "2026-12-21T03:30:02+00:00",
@@ -4643,47 +6455,6 @@
       ]
     },
     {
-      "id": "3dd46542248a",
-      "title": "冬天起床猛彈起隨時出事？防心梗中風必看「朝早5不急」",
-      "published": "2026-12-21T00:25:12+00:00",
-      "sources": [
-        {
-          "name": "dotdotnews",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TZ1lPc0hwUm1sN19yblZVY0F2d0F5UU43b1JTWEZsM0ZwNkh0dHdRbml6SVRmVGVqakt6cDhxajlaUExCNWRtNzVOaUVBN0NreHc0X25PREVZN0psVTAxcGUtSWkyUWtqZUxiZGN4WHFEd3NkTlYzRF9B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "心梗",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c1fccd9bffe1",
       "title": "感冒藥別亂吃！34歲女服抗憂鬱藥又吃止咳藥 竟引發血清素症候群",
       "published": "2026-12-20T23:34:12+00:00",
@@ -4768,41 +6539,6 @@
           "name": "myocardial infarction",
           "keyword": "心肌梗塞",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "d53520ea4ea2",
-      "title": "天氣 | 梁榮武：冷空氣有「先頭部隊」 大風加劇風寒效應心血管病患者需慎防中風",
-      "published": "2026-12-20T09:00:29+00:00",
-      "sources": [
-        {
-          "name": "巴士的報",
-          "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPc0g4MkVYTHVQQU9WMGJfWFR0aTFWSGJ1NkVBdEpRTDlOMFgydWYwVGx2WHpHWUtmTVduUUZRbnMxLTh6dFVUQTYtNDJHZDh6bTlhQzByd1hhSzN4TjNRLXB5T0htVjdSS2E2YUJNT0lfV2I1ZUo4UXR4bWVXR1dKZktWTGZhQXFKbG50RWZWd2Exa3VDX1Fyd2ZySHJReWd4b01ST3A1UFlMRnNtZnJ0T2g4Wk5RbVVkT0p0Q0E3NWxyTzk3RXl6dkZWNFVSaVpWYlNVdENNTTg5c0t0Q09oSk1xem9hajlYSG8xVU9WbklfSVVZXzRRekRCc3d6OUpVMnM1cTU0SjFvb1kwRFp2THd6NFhEWTZqRVdYVVd1NFA0WTBJTVFjYy13cmg5U3ViNUduVnczY2dyS29ZYVF0eW1JX0RCbXpUR3JhWEMxMC11VU9OdVhXMWFYOXhneWx6bm9GMg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            },
-            {
-              "slug": "naftidrofuryl",
-              "name": "Naftidrofuryl",
-              "url": "/drugs/naftidrofuryl/"
-            }
-          ]
         }
       ]
     },
@@ -5447,31 +7183,6 @@
               "url": "/drugs/yohimbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "e511612b0f10",
-      "title": "調查發現心血管病患疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗",
-      "published": "2026-12-18T01:05:26+00:00",
-      "sources": [
-        {
-          "name": "healthyD",
-          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "肺炎",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感",
-          "related_drugs": []
         }
       ]
     },
@@ -6136,200 +7847,6 @@
               "slug": "maraviroc",
               "name": "Maraviroc",
               "url": "/drugs/maraviroc/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b0ee6fb72e9b",
-      "title": "髖關節發育不全變關節炎！ 該保髖還是換人工關節？ - LINE TODAY",
-      "published": "2026-12-20T10:19:21+00:00",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVhSS1kWmFtVkMzYUpxcUFtbVRpSlF1Zi11UThKV3ZDY2NvTHhGLV9WbV8xS0NXMG9nS2EyZHMwbGNFWU5YeUg0X0RxazVrMXlNdGhUVWN2Y1NKN2VMdnFoYnN6ZFJlamFzVGV4c053ZUF3Vzh6YUhnbEFqcmZJVVlwMA?oc=5"
-        },
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hYjlLdzdvbjNPRUdxTlVfUk1qX0JGbWNrcmNjLXRXQ1V1SE9pQjR6VlN6cEVOMWxqU0RGaHVKSXRoUmlURV9ndnZtUWhtZE1YWVRYdm5aSUlOZHBUMURpdWFycy0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "rheumatoid arthritis",
-          "keyword": "關節炎",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "bosentan",
-              "name": "Bosentan",
-              "url": "/drugs/bosentan/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "Cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "cabotegravir",
-              "name": "Cabotegravir",
-              "url": "/drugs/cabotegravir/"
-            },
-            {
-              "slug": "capmatinib",
-              "name": "Capmatinib",
-              "url": "/drugs/capmatinib/"
-            },
-            {
-              "slug": "cefditoren",
-              "name": "Cefditoren",
-              "url": "/drugs/cefditoren/"
-            },
-            {
-              "slug": "cefoperazone",
-              "name": "Cefoperazone",
-              "url": "/drugs/cefoperazone/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cidofovir",
-              "name": "Cidofovir",
-              "url": "/drugs/cidofovir/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "daptomycin",
-              "name": "Daptomycin",
-              "url": "/drugs/daptomycin/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "erdafitinib",
-              "name": "Erdafitinib",
-              "url": "/drugs/erdafitinib/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "fluorescein",
-              "name": "Fluorescein",
-              "url": "/drugs/fluorescein/"
-            },
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "gemfibrozil",
-              "name": "Gemfibrozil",
-              "url": "/drugs/gemfibrozil/"
-            },
-            {
-              "slug": "iodixanol",
-              "name": "Iodixanol",
-              "url": "/drugs/iodixanol/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "levocarnitine",
-              "name": "Levocarnitine",
-              "url": "/drugs/levocarnitine/"
-            },
-            {
-              "slug": "levocetirizine",
-              "name": "Levocetirizine",
-              "url": "/drugs/levocetirizine/"
-            },
-            {
-              "slug": "lurbinectedin",
-              "name": "Lurbinectedin",
-              "url": "/drugs/lurbinectedin/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "palbociclib",
-              "name": "Palbociclib",
-              "url": "/drugs/palbociclib/"
-            },
-            {
-              "slug": "piperacillin",
-              "name": "Piperacillin",
-              "url": "/drugs/piperacillin/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            },
-            {
-              "slug": "sacubitril",
-              "name": "Sacubitril",
-              "url": "/drugs/sacubitril/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "warfarin",
-              "name": "Warfarin",
-              "url": "/drugs/warfarin/"
             }
           ]
         }
@@ -8865,76 +10382,6 @@
               "slug": "prilocaine",
               "name": "Prilocaine",
               "url": "/drugs/prilocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "884beb7ab112",
-      "title": "《新創動態》AI量測膝關節間隙 臺中榮總KneeNet讓骨關節炎診斷更精準透明",
-      "published": "2026-12-17T17:09:55+00:00",
-      "sources": [
-        {
-          "name": "國家新創獎",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdER5WjMzclhzNjVjLWw1T1J0d3RXRGZDX0tKWEVQVEZud2swMktVakc5YVJ2UzlQdXpXeU1raGxYMERobGt2OUg3a09mbVk2ZC1qNlZIVHFDQlUzRGYyMWNiSlUwWUhMSDZfQThnX0tJamJNcEtNSnhWa09PbXQtbFhsUzY2dEtEN2dMZC16YXVzTTFBNWQya3h6Q3psV1QxOU8xeHp1bC13NWMydGVCYg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "骨關節炎",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "daptomycin",
-              "name": "Daptomycin",
-              "url": "/drugs/daptomycin/"
-            },
-            {
-              "slug": "iodixanol",
-              "name": "Iodixanol",
-              "url": "/drugs/iodixanol/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
-            },
-            {
-              "slug": "sulfasalazine",
-              "name": "Sulfasalazine",
-              "url": "/drugs/sulfasalazine/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
             }
           ]
         }
@@ -16483,37 +17930,6 @@
       ]
     },
     {
-      "id": "e22a41c2bb14",
-      "title": "疫苗接種｜高血壓婦人無打流感針染甲流誘發心梗翌日亡 香港心臟專科學院揭疫苗2大謬誤",
-      "published": "2026-12-17T09:55:38+00:00",
-      "sources": [
-        {
-          "name": "香港經濟日報HKET",
-          "link": "https://news.google.com/rss/articles/CBMiswRBVV95cUxQVmlRVDNueTRuZGV1Yzk4ZWl2QmdTcmxrcHJMclRla0Q0d1hGeHpIOW9HY2l2VlhnY3hZNXV0bTB5UHdKUVMxLWJsNW8wdGJTZDBHbEVmVTJrX1Uzc0FJRUhGS3gwcW9OLWpTdE02cXdZM0VrN3NXaEo1dXBDT0Nhck9QbU1fOVZwckpjRXBkYlJFcEdvUUZuSVowVUV3ek01TXY2VUtBakZIT3FpSl9WWnJoYThlZmdzaE5fazlDWmI0R2k4Tl9FYzc5bXBuYmVIU0tISmF1V1JQQ1V4Q1J5dV9PUGRNYTdtbEVTbmJHSU0xcnNTVkxGLU1wVklhNHBscmFnVlhUaTN3VGllY1NoZ1p2X3JmQUhsOTQzcFI4T2dqelZYOWZwQm8yWDN2REhEeEpaR25XWlUzVnRKS1RHN1ZiMnZKZU1UcWhTdVZfMzZadnRHWllzMU1sQWN2OERKaHd1QVBYZ0l3ZUJNbnpPNk1IX3lVQXRoUVBtc3lOLVJzeHFtdmN0bGxvNEZPSXpOT2g0MHJnYmltTXVJNEVZZlBwdDgyYkpkclhxbUtaakRvbVBUM3NXZXhvMnV5WlRqakJMVVA4bmNhakRIVjVpRXVsSEp4S3hPTkxwSmtWUE1DaXNMOGpOdkhENEUtZTFnNEVfamJ2TjlyT3RjWkRNVXBWTkRRdGlBM2RfSGZNYXA1N2dJUmYtOUwxaEc1ejdWZDdlaEVJV2RrM3RQLVkzN3o3aw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "高血壓",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "心梗",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "0a349725eeb5",
       "title": "討論牆 | 冷氣團快來了！重症醫曝「這時間」害心梗、猝死：不是戶外 - LINE TODAY",
       "published": "2026-12-17T05:55:31+00:00",
@@ -19513,25 +20929,6 @@
               "url": "/drugs/melphalan/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f417f3c789a0",
-      "title": "運動完別急灌冰茶！醫揭「背後真相」 大口猛喝恐引心律不整",
-      "published": "2026-12-16T14:45:00+00:00",
-      "sources": [
-        {
-          "name": "TVBS新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pbDN4aEdEY0diZ3hKZlBsTEctZ194OTdYMGdXQnZXS2FMRFBaOG10SGtNczFSQnZVLTc4LXBUeVpFcHNXTXd1U2lDdDBFX2lx?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "atrial fibrillation",
-          "keyword": "心律不整",
-          "related_drugs": []
         }
       ]
     },

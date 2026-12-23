@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Travoprost 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Travoprost 有什麼相關新聞？">
-<strong>Travoprost</strong> 目前有 <strong>31 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Travoprost</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（31 則）
+## 相關新聞（32 則）
+
+### [被嫌棄的身材＝保命符！「這處脂肪」比例高 降40%心血管疾病風險](https://news.google.com/rss/articles/CBMipwJBVV95cUxPT01DNVZrUEtJUURmVWlfY3lWRDRPaHBibVZGeUFmajYyNkNRRjAzdEJyUXdUU3BqMkR4X01UdzZPY0hoZHVlbWp2M290NlMxajJEbHlGeUpkVGwzeUxRLWJaV3hzbVNkVFI0VTlGbU5PTGJfWk5seldFcV9QejBPVTl6NDRmRzVzQVBfd3ZhRFVjR0lRRUUwU2tpeERuSS1pei1VMzludWFhcW9NZkZpLXItcWp1djFobUI5ekd3SWRIbURlb1FwMFhuU2NnRGJWYkRJaVFSNDlKWGd0MGtRMTU3RXBObEt3ZjFQRGR3ZEZOdWgwUnpRREpMamFFWFBENUU4bG9GYTZURTk1b0lnUjg3Vi1JZ1cxelVHUmxYX2FGWElRU3Fz?oc=5)
+
+2026-12-22 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMipwJBVV95cUxPT01DNVZrUEtJUURmVWlfY3lWRDRPaHBibVZGeUFmajYyNkNRRjAzdEJyUXdUU3BqMkR4X01UdzZPY0hoZHVlbWp2M290NlMxajJEbHlGeUpkVGwzeUxRLWJaV3hzbVNkVFI0VTlGbU5PTGJfWk5seldFcV9QejBPVTl6NDRmRzVzQVBfd3ZhRFVjR0lRRUUwU2tpeERuSS1pei1VMzludWFhcW9NZkZpLXItcWp1djFobUI5ekd3SWRIbURlb1FwMFhuU2NnRGJWYkRJaVFSNDlKWGd0MGtRMTU3RXBObEt3ZjFQRGR3ZEZOdWgwUnpRREpMamFFWFBENUU4bG9GYTZURTk1b0lnUjg3Vi1JZ1cxelVHUmxYX2FGWElRU3Fz?oc=5)
+
+---
 
 ### [醫療室｜青光眼難逆轉 早期篩查避風險](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHlqaXI0VGd3S0xQNUpmTl9rREZ2czJ3a1JpS0dZLTU1VVZZSENKeUpZZGVzc2hnRVdBSE9Kd1NYdWd5NVJ4NUV1WmxOT0RGZjNBdnVzaloybXMzRzFxZW9XUnlHUS11dTFlS2VqeWlOaE5fdHpIcEtPS082QzJib09zakJuOWl1b0h6T2JxVUtNdTd4Um5OeDhSZWpKa211YWJpU0I3UEpQejFIYXdMZk14WlpUMDhJcHFfd01PTFFGRVZ3aUUzNGtwN1JGLWVTcmNaekxsSHhKOUhXcXpla1UtZ2FHN0YwSjNuU1pUenM2UksyOUhwSjU1WWFGcW11aElhMzlYSQ?oc=5)
 

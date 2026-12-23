@@ -3,9 +3,9 @@ layout: default
 title: "高血壓 (hypertension) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "高血壓 (hypertension) 的相關健康新聞報導。9 則新聞、7 個相關藥物。"
+description: "高血壓 (hypertension) 的相關健康新聞報導。10 則新聞、7 個相關藥物。"
 permalink: /news/hypertension/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # 高血壓 (hypertension) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="高血壓 (hypertension) 有什麼相關新聞？">
-<strong>高血壓 (hypertension)</strong> 目前有 <strong>9 則</strong>相關新聞報導，7 個相關藥物。
+<strong>高血壓 (hypertension)</strong> 目前有 <strong>10 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管](https://news.google.com/rss/articles/CBMiqgNBVV95cUxQNHBKc00tdTZ4OTdvTzQxNWtzcktzTUJYRGpPeVIwYXVfdjUzV3hrNnE1MVFSenFKMXUzUlgwVXpyRVM1elJWT0lVRk9xQ3R5dUhhV1lUOWJXdC1GOHZwNVFUR2dDNjJHQkJtWW9pek1FcWFYdXdScmRJbzYwLXVxUlhhUVU1ZzBjS29JNm1OM2R5ZEl0WUFWaFNEVGVkMXlYMTZ0dUpXMlNBd1JFQWZxVGhBc0tTWklkaHVNeVpQemNHTnFPeXppdXlpQnpZcmZDZG9LU2pTczZsbjlTZ3hPR1poalJlekNwWkJKZHhBWDhVZkZCUzdTX1BiTjZaX09KUDItZE4ydTlwSTd6TXk3VXVDd1IweC0xaXNucXRPb1Bfa3h4cy0xWURCcjU0VHV1RXc5MWNVMXRaTUlmS2JQVWFWcDdiY1JhdnkzeFhuV2tBSjJjSkRHa0RxbzZ0S3BoaVctNUpLUXdvYUJDTUxwbHNiNVpLNThaQldKUng1Y1dPVDlSNm5qWjFJUmlRbFFkYzRULVhDbmFoNnp0REtGMHdsOU1NX2ptbWc?oc=5)
+
+2026-12-21
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiqgNBVV95cUxQNHBKc00tdTZ4OTdvTzQxNWtzcktzTUJYRGpPeVIwYXVfdjUzV3hrNnE1MVFSenFKMXUzUlgwVXpyRVM1elJWT0lVRk9xQ3R5dUhhV1lUOWJXdC1GOHZwNVFUR2dDNjJHQkJtWW9pek1FcWFYdXdScmRJbzYwLXVxUlhhUVU1ZzBjS29JNm1OM2R5ZEl0WUFWaFNEVGVkMXlYMTZ0dUpXMlNBd1JFQWZxVGhBc0tTWklkaHVNeVpQemNHTnFPeXppdXlpQnpZcmZDZG9LU2pTczZsbjlTZ3hPR1poalJlekNwWkJKZHhBWDhVZkZCUzdTX1BiTjZaX09KUDItZE4ydTlwSTd6TXk3VXVDd1IweC0xaXNucXRPb1Bfa3h4cy0xWURCcjU0VHV1RXc5MWNVMXRaTUlmS2JQVWFWcDdiY1JhdnkzeFhuV2tBSjJjSkRHa0RxbzZ0S3BoaVctNUpLUXdvYUJDTUxwbHNiNVpLNThaQldKUng1Y1dPVDlSNm5qWjFJUmlRbFFkYzRULVhDbmFoNnp0REtGMHdsOU1NX2ptbWc?oc=5)
+
+---
 
 ### [非癌症也非老衰 日本逾四成高血壓患者不知罹病淪沉默殺手 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNamRzTDZUaWIya0tPWEZTUmdoTWJ2MVJwODJ2bmxoVFVpMHJ3MjZrRWVXdGRicG5oeld6TGduYXBHc1JpUlNOVjdkamh6V1kxUC0xTDZna191SUxOV2QxT1JVaUgzbFRTdUVuNXVMYmw3SkxBS3ZocDZrVnhJTFkzLVRoNFBFcGFleUY2azY4Z3JPMjJ0d25iTDRIdmZ4YkFoV1pLX3hWVjkwUC1xNzJyX0dGd0lqbHVEbnVVWWpnN3VxTHZhbFNGdng5RFRkMFBHQVhwd29NNjBxN2RjRnlObDZiUk5NdE1WZXVkc2ZXVkdqcFpua29ubWNRdzFRazlyMGhkNTdRaUxtNFBER3g2THZOSUwwWG9IMVdiQk42TU9HbGQxYUZqMURPRGxwRTM0eExlMWpzdUNoUUpxTE5ld2RReDZGQ2FxaUtTbTBSRVFmYXY4d2NQaDZDcGFUZUZQY0gyeDM2YnFLeUJLN1l6ZGt0LW9feXk0N2ZhVmNYQ2o?oc=5)
 
