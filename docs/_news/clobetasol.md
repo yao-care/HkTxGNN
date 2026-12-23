@@ -45,6 +45,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [癌症治療｜晚期癌不再是無藥可醫？標靶、免疫治療點分？邊種腫瘤最易復發＋多久無復發算痊癒？ - etnet 經濟通](https://news.google.com/rss/articles/CBMipwVBVV95cUxNc0tqTXNnTmgxT0VIeDdGNVFUOXlpT1BNcUdqNGtmeUJ4TU5jTDJQa1NtRXp3VFZvbFgtTWRMZVlhUGlRSUh0TDdMdkIxeWlQYTNIcVhiRk54X0xaVGNIV09QWUtFOFI2WURZcDc2TUlYUDNybUVFTzEyaDFudy0zS2U0bS1yRFNHbXVUYzV6OHh6X041aHBRektWM3MzUzVrQU5GNFBabWktTnR6RUgxVndOWVhOMnpuX3dOVnJKZTI2RjdSV3ZHYlRJMFNYYmJCRTR5SnJUN1BlcGxMRkVoU25CaWVma05QVGc2cnQxTUZrQnlLcWlMeTF3bGItc1dGZlp6UTZOcmFlTUprNm0zMGVOLWwzMlRGbTFjX1RiQXc3NWYzZUpHdjZzalQ2YjNjVktsbS12ZTdoOFFBbjc4bGFTLS1faXdiU0VXNXppMS1DQkNqUmVPY3Nrdi1QS0RZMWdxNVRxczVXOUx4SHRVQUJzUzkzV01TTm9VMXBGdlB6d0xrSE9Kbm0yWjl0dUtFWEhydjZHbGVESG1JUkFYRWpzWmptNmtPN0hkY29NSjI3UlhnbTUwejdPU242bE0tQ3lVQl92MFJSNmM4UGhlVFdUYjhGZjFVYnJXbDducjRxb0QwcFY2bkw3OTRJeHo0V1diRlVXZDQ3czVnUEZJR0dyT2ZPTVR3VDhyRVVnMWxsajZUeVpMMmNQYnExdUdEVC1Cc0tMX1lGX2xBSU0yT3A1bjRNLW1XX0gzcWE4OHdpWGtDblFQQ0lEOXJfQmdnZDFodHVBMFp3cW40Q2JxOXRueXB6VW80MFVJaHVfRndlRUNVTG5zNmpNQlpVTzd4cFZRTzhYZFlhUUlNeWFiOVhCZlNMVmxRZlVRcEc5bFlVcldiSmhr?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
+
+來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMipwVBVV95cUxNc0tqTXNnTmgxT0VIeDdGNVFUOXlpT1BNcUdqNGtmeUJ4TU5jTDJQa1NtRXp3VFZvbFgtTWRMZVlhUGlRSUh0TDdMdkIxeWlQYTNIcVhiRk54X0xaVGNIV09QWUtFOFI2WURZcDc2TUlYUDNybUVFTzEyaDFudy0zS2U0bS1yRFNHbXVUYzV6OHh6X041aHBRektWM3MzUzVrQU5GNFBabWktTnR6RUgxVndOWVhOMnpuX3dOVnJKZTI2RjdSV3ZHYlRJMFNYYmJCRTR5SnJUN1BlcGxMRkVoU25CaWVma05QVGc2cnQxTUZrQnlLcWlMeTF3bGItc1dGZlp6UTZOcmFlTUprNm0zMGVOLWwzMlRGbTFjX1RiQXc3NWYzZUpHdjZzalQ2YjNjVktsbS12ZTdoOFFBbjc4bGFTLS1faXdiU0VXNXppMS1DQkNqUmVPY3Nrdi1QS0RZMWdxNVRxczVXOUx4SHRVQUJzUzkzV01TTm9VMXBGdlB6d0xrSE9Kbm0yWjl0dUtFWEhydjZHbGVESG1JUkFYRWpzWmptNmtPN0hkY29NSjI3UlhnbTUwejdPU242bE0tQ3lVQl92MFJSNmM4UGhlVFdUYjhGZjFVYnJXbDducjRxb0QwcFY2bkw3OTRJeHo0V1diRlVXZDQ3czVnUEZJR0dyT2ZPTVR3VDhyRVVnMWxsajZUeVpMMmNQYnExdUdEVC1Cc0tMX1lGX2xBSU0yT3A1bjRNLW1XX0gzcWE4OHdpWGtDblFQQ0lEOXJfQmdnZDFodHVBMFp3cW40Q2JxOXRueXB6VW80MFVJaHVfRndlRUNVTG5zNmpNQlpVTzd4cFZRTzhYZFlhUUlNeWFiOVhCZlNMVmxRZlVRcEc5bFlVcldiSmhr?oc=5)
+
+---
+
 ### [癌症原來真係有樣睇！醫生搭𨋢察覺同事面色異常暗沉勸做腸鏡驚揭患大腸癌3大典型癌症面相公開 - UHK 港生活](https://news.google.com/rss/articles/CBMi4ARBVV95cUxONkdSQW1ERGhmdU5LVTd0UlFScnBMMkxNaElPREd4MDZra255dDVrM2dFdTNYTEI0MHVVMTJwNlY2QW1ISmFKaWgtTHNNNlEyNHhCVXhsaFVjTDNzVldSOHFST250aFNRcElBVWNCQ2lsdzBnclc4ei1wZWZ4eEJGXzlmMnZYZ2puWlZ0bWV1cnN6OFVvWmVYYnU3Q2JZWVBRdV95cEdwLWR5dGE4TVJGamZfWnBKZUxRY2loQlFkc0g3N2RSUkFnclI5MGROQ2MyS21YLW9WQVc5WVVKWjNXeUJEYjBhWjJQaXhrc3ltUm1xcFZVMHBKZ1B0bm1jTVJ2bW9IY2FOVnhDMjVlZ3ZVQnFQTnBPOUM1Z2xmMmVMRjV6Q2ZrZnYteHJ3STdra2NYdnlaTE5UQVBMUEVNRFNEbDZwbk1DUF9vR0loT3FmRVE3TmlNTU1xc1M0SnQtQkQ4b09WaFZMUU1xSnptN3czczFIM1FQT08tQ3Q1UWJfaDRYbTVCb1BHcnRVXzFXWnRnYzU1UloxcmIyMHB2aXUtUm5GRmQyWFAxWnpNN29EOTlwdEVLdTJJVlppcjdIMEk4RmRsZ3Q0RlZlWGRVcUg5ZzFvYWZpRDQ4cUNtQmg0UEE3Vl9WRFJpaDVNeXZ0R3ZsaFAwQnk5TGZBclhUVTFVUFVObWpYRXBOVHFnTjFlQWl5UFo2RXZCWTBpejg2Z0kxS0ktWXU1ZU5QSWJuYjFvaXYwRDZ3bTQwdkNhS2NiQUhyemVzNW44Z3dIUzYxVWZhQTVheFpXWXRtSVcwSVZmVw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
@@ -315,6 +325,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [演員Kim Jung-nan愛貓兩度手術近況曝光腦後有小腫瘤| STARNEWS](https://news.google.com/rss/articles/CBMifkFVX3lxTE45RDAwUHZXS291cjZxak5VY0V2RDdfMktYTzFEbkREZU9adE5HbEhlT0RtZEJlWjQ2YU5janZCV01TeTZiZ2I4U0pRejNjOTJESFhfSEZDZ0x3dWIzMU5ZcGMyZjY1eE82aEV6Mm9rNGZESGF6UE8tb2FTdkxVQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
+
+來源: [스타뉴스](https://news.google.com/rss/articles/CBMifkFVX3lxTE45RDAwUHZXS291cjZxak5VY0V2RDdfMktYTzFEbkREZU9adE5HbEhlT0RtZEJlWjQ2YU5janZCV01TeTZiZ2I4U0pRejNjOTJESFhfSEZDZ0x3dWIzMU5ZcGMyZjY1eE82aEV6Mm9rNGZESGF6UE8tb2FTdkxVQQ?oc=5)
+
+---
+
 ### [🎧｜B肝病毒測不到仍會得肝癌？高階主管2年半沒追蹤　竟長出5公分腫瘤](https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDJtUE8wWC1PMDViZ1JwRUNzUkZ6Q0wwY1RIb3NlOWQ0ZzRwa0V1aldXbXhNa0Z3VVA5SFp3Szlqcjc5cHBqTmk5dmVUeGFwR0NYMHFBRno0aHlLa0FDU2FZZnpkdllMckxOYU5HQ2NuUzNxd1hXZS1yV2huRzVrdzN2YU_SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
 
 2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
@@ -358,6 +378,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
+
+### [省下百萬自費！晚期肝癌「雙免疫療法」納健保，讓腫瘤縮小爭取開刀機會](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
+
+來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
 
 ---
 
@@ -481,13 +511,13 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [省下百萬自費！晚期肝癌「雙免疫療法」納健保，讓腫瘤縮小爭取開刀機會](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
+### [省下百萬自費！晚期肝癌「雙免疫療法」納健保 讓腫瘤縮小爭取開刀機會 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2RvS2Jzb2pyRk80V2JXTVhJU0FxV0RTVFhqcDFNaW9pd25IZWhnRVVPTnlfQmJzMW5vUGdkZGVwQ0NtcEZmU0dzOEpYYmx3cmpna0N6T0Ric1hYQWlEQzlyTVRGV3NVemZsN3hpeVMxNk9VZ3hqSU1aSm1ncGtCMVk4SGxfZHQ0YzRkLVE1M20?oc=5)
 
 2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
 
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
 
-來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2RvS2Jzb2pyRk80V2JXTVhJU0FxV0RTVFhqcDFNaW9pd25IZWhnRVVPTnlfQmJzMW5vUGdkZGVwQ0NtcEZmU0dzOEpYYmx3cmpna0N6T0Ric1hYQWlEQzlyTVRGV3NVemZsN3hpeVMxNk9VZ3hqSU1aSm1ncGtCMVk4SGxfZHQ0YzRkLVE1M20?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPZEhWQUxPXzdyYkVvaEprT2h2UHVGMDJhUUlPYWVLdU5nT3ZMRXZFRlJIRzVESEZqbUlSUG5JUU1pRjJLRzJUZERzbjdHWFI2OENhczY0MnpqNEpnd2E3LXhNdmpsdE0wSTlYSl9RZ2NxN3YzZkFoazQ4aG90VU1mZzA0ODRxYWVlNUV6c0FUVkJDdjhpZUo5YW9VdGpnQXJQVllNM19VQ3lVaFhGZXEyeG9tNkNLTlRrcVhVNUNCRTFpSVVqWUdDeTJZNXRrZnJSMXR1VXZPRkg3RVBOZ1pXTEFHLUtaWUtGeTVodll4VXZzMnIza21rMmZLUzI2M29LeUg1MHVMeElyVDNybGE4LW91T3plQm1qZWNQNVQ5LWVzeGsxSk1ZVXhkdk1sN2hQNENveFB2bDM3Z1ozc3Rnc09wMEt5Y0dvYWdTTF92dk15TEJkTzFRTGtiWGU?oc=5)
-
----
-
-### [大腸直腸癌一線標靶新試驗 11名患者腫瘤全縮小 - LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">直腸癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
-
----
-
-### [ABBV 艾伯維藥品- AbbVie 淋巴癌雙抗搶二線，羅氏去年在美國碰壁- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
-
-2026-12-16 <span class="news-indication-tag">淋巴癌</span>
-
-<span class="news-basis">對應：「淋巴癌」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
-
----
-
-### [亞盛醫藥執行長楊大俊：EED抑制劑在T細胞淋巴瘤中位無惡化存活期達19個月，目標2027年遞交新藥申請 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
-
-2026-12-15 <span class="news-indication-tag">淋巴瘤</span>
-
-<span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
 
 ---
 

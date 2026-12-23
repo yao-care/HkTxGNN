@@ -54,6 +54,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [癌症治療｜晚期癌不再是無藥可醫？標靶、免疫治療點分？邊種腫瘤最易復發＋多久無復發算痊癒？ - etnet 經濟通](https://news.google.com/rss/articles/CBMipwVBVV95cUxNc0tqTXNnTmgxT0VIeDdGNVFUOXlpT1BNcUdqNGtmeUJ4TU5jTDJQa1NtRXp3VFZvbFgtTWRMZVlhUGlRSUh0TDdMdkIxeWlQYTNIcVhiRk54X0xaVGNIV09QWUtFOFI2WURZcDc2TUlYUDNybUVFTzEyaDFudy0zS2U0bS1yRFNHbXVUYzV6OHh6X041aHBRektWM3MzUzVrQU5GNFBabWktTnR6RUgxVndOWVhOMnpuX3dOVnJKZTI2RjdSV3ZHYlRJMFNYYmJCRTR5SnJUN1BlcGxMRkVoU25CaWVma05QVGc2cnQxTUZrQnlLcWlMeTF3bGItc1dGZlp6UTZOcmFlTUprNm0zMGVOLWwzMlRGbTFjX1RiQXc3NWYzZUpHdjZzalQ2YjNjVktsbS12ZTdoOFFBbjc4bGFTLS1faXdiU0VXNXppMS1DQkNqUmVPY3Nrdi1QS0RZMWdxNVRxczVXOUx4SHRVQUJzUzkzV01TTm9VMXBGdlB6d0xrSE9Kbm0yWjl0dUtFWEhydjZHbGVESG1JUkFYRWpzWmptNmtPN0hkY29NSjI3UlhnbTUwejdPU242bE0tQ3lVQl92MFJSNmM4UGhlVFdUYjhGZjFVYnJXbDducjRxb0QwcFY2bkw3OTRJeHo0V1diRlVXZDQ3czVnUEZJR0dyT2ZPTVR3VDhyRVVnMWxsajZUeVpMMmNQYnExdUdEVC1Cc0tMX1lGX2xBSU0yT3A1bjRNLW1XX0gzcWE4OHdpWGtDblFQQ0lEOXJfQmdnZDFodHVBMFp3cW40Q2JxOXRueXB6VW80MFVJaHVfRndlRUNVTG5zNmpNQlpVTzd4cFZRTzhYZFlhUUlNeWFiOVhCZlNMVmxRZlVRcEc5bFlVcldiSmhr?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMipwVBVV95cUxNc0tqTXNnTmgxT0VIeDdGNVFUOXlpT1BNcUdqNGtmeUJ4TU5jTDJQa1NtRXp3VFZvbFgtTWRMZVlhUGlRSUh0TDdMdkIxeWlQYTNIcVhiRk54X0xaVGNIV09QWUtFOFI2WURZcDc2TUlYUDNybUVFTzEyaDFudy0zS2U0bS1yRFNHbXVUYzV6OHh6X041aHBRektWM3MzUzVrQU5GNFBabWktTnR6RUgxVndOWVhOMnpuX3dOVnJKZTI2RjdSV3ZHYlRJMFNYYmJCRTR5SnJUN1BlcGxMRkVoU25CaWVma05QVGc2cnQxTUZrQnlLcWlMeTF3bGItc1dGZlp6UTZOcmFlTUprNm0zMGVOLWwzMlRGbTFjX1RiQXc3NWYzZUpHdjZzalQ2YjNjVktsbS12ZTdoOFFBbjc4bGFTLS1faXdiU0VXNXppMS1DQkNqUmVPY3Nrdi1QS0RZMWdxNVRxczVXOUx4SHRVQUJzUzkzV01TTm9VMXBGdlB6d0xrSE9Kbm0yWjl0dUtFWEhydjZHbGVESG1JUkFYRWpzWmptNmtPN0hkY29NSjI3UlhnbTUwejdPU242bE0tQ3lVQl92MFJSNmM4UGhlVFdUYjhGZjFVYnJXbDducjRxb0QwcFY2bkw3OTRJeHo0V1diRlVXZDQ3czVnUEZJR0dyT2ZPTVR3VDhyRVVnMWxsajZUeVpMMmNQYnExdUdEVC1Cc0tMX1lGX2xBSU0yT3A1bjRNLW1XX0gzcWE4OHdpWGtDblFQQ0lEOXJfQmdnZDFodHVBMFp3cW40Q2JxOXRueXB6VW80MFVJaHVfRndlRUNVTG5zNmpNQlpVTzd4cFZRTzhYZFlhUUlNeWFiOVhCZlNMVmxRZlVRcEc5bFlVcldiSmhr?oc=5)
+
+---
+
 ### [癌症原來真係有樣睇！醫生搭𨋢察覺同事面色異常暗沉勸做腸鏡驚揭患大腸癌3大典型癌症面相公開 - UHK 港生活](https://news.google.com/rss/articles/CBMi4ARBVV95cUxONkdSQW1ERGhmdU5LVTd0UlFScnBMMkxNaElPREd4MDZra255dDVrM2dFdTNYTEI0MHVVMTJwNlY2QW1ISmFKaWgtTHNNNlEyNHhCVXhsaFVjTDNzVldSOHFST250aFNRcElBVWNCQ2lsdzBnclc4ei1wZWZ4eEJGXzlmMnZYZ2puWlZ0bWV1cnN6OFVvWmVYYnU3Q2JZWVBRdV95cEdwLWR5dGE4TVJGamZfWnBKZUxRY2loQlFkc0g3N2RSUkFnclI5MGROQ2MyS21YLW9WQVc5WVVKWjNXeUJEYjBhWjJQaXhrc3ltUm1xcFZVMHBKZ1B0bm1jTVJ2bW9IY2FOVnhDMjVlZ3ZVQnFQTnBPOUM1Z2xmMmVMRjV6Q2ZrZnYteHJ3STdra2NYdnlaTE5UQVBMUEVNRFNEbDZwbk1DUF9vR0loT3FmRVE3TmlNTU1xc1M0SnQtQkQ4b09WaFZMUU1xSnptN3czczFIM1FQT08tQ3Q1UWJfaDRYbTVCb1BHcnRVXzFXWnRnYzU1UloxcmIyMHB2aXUtUm5GRmQyWFAxWnpNN29EOTlwdEVLdTJJVlppcjdIMEk4RmRsZ3Q0RlZlWGRVcUg5ZzFvYWZpRDQ4cUNtQmg0UEE3Vl9WRFJpaDVNeXZ0R3ZsaFAwQnk5TGZBclhUVTFVUFVObWpYRXBOVHFnTjFlQWl5UFo2RXZCWTBpejg2Z0kxS0ktWXU1ZU5QSWJuYjFvaXYwRDZ3bTQwdkNhS2NiQUhyemVzNW44Z3dIUzYxVWZhQTVheFpXWXRtSVcwSVZmVw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
@@ -304,6 +314,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [演員Kim Jung-nan愛貓兩度手術近況曝光腦後有小腫瘤| STARNEWS](https://news.google.com/rss/articles/CBMifkFVX3lxTE45RDAwUHZXS291cjZxak5VY0V2RDdfMktYTzFEbkREZU9adE5HbEhlT0RtZEJlWjQ2YU5janZCV01TeTZiZ2I4U0pRejNjOTJESFhfSEZDZ0x3dWIzMU5ZcGMyZjY1eE82aEV6Mm9rNGZESGF6UE8tb2FTdkxVQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [스타뉴스](https://news.google.com/rss/articles/CBMifkFVX3lxTE45RDAwUHZXS291cjZxak5VY0V2RDdfMktYTzFEbkREZU9adE5HbEhlT0RtZEJlWjQ2YU5janZCV01TeTZiZ2I4U0pRejNjOTJESFhfSEZDZ0x3dWIzMU5ZcGMyZjY1eE82aEV6Mm9rNGZESGF6UE8tb2FTdkxVQQ?oc=5)
+
+---
+
 ### [🎧｜B肝病毒測不到仍會得肝癌？高階主管2年半沒追蹤　竟長出5公分腫瘤](https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDJtUE8wWC1PMDViZ1JwRUNzUkZ6Q0wwY1RIb3NlOWQ0ZzRwa0V1aldXbXhNa0Z3VVA5SFp3Szlqcjc5cHBqTmk5dmVUeGFwR0NYMHFBRno0aHlLa0FDU2FZZnpkdllMckxOYU5HQ2NuUzNxd1hXZS1yV2huRzVrdzN2YU_SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
 
 2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
@@ -347,6 +367,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
+
+### [省下百萬自費！晚期肝癌「雙免疫療法」納健保，讓腫瘤縮小爭取開刀機會](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
 
 ---
 
@@ -460,13 +490,13 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [省下百萬自費！晚期肝癌「雙免疫療法」納健保，讓腫瘤縮小爭取開刀機會](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
+### [省下百萬自費！晚期肝癌「雙免疫療法」納健保 讓腫瘤縮小爭取開刀機會 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2RvS2Jzb2pyRk80V2JXTVhJU0FxV0RTVFhqcDFNaW9pd25IZWhnRVVPTnlfQmJzMW5vUGdkZGVwQ0NtcEZmU0dzOEpYYmx3cmpna0N6T0Ric1hYQWlEQzlyTVRGV3NVemZsN3hpeVMxNk9VZ3hqSU1aSm1ncGtCMVk4SGxfZHQ0YzRkLVE1M20?oc=5)
 
 2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
 
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
-來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2RvS2Jzb2pyRk80V2JXTVhJU0FxV0RTVFhqcDFNaW9pd25IZWhnRVVPTnlfQmJzMW5vUGdkZGVwQ0NtcEZmU0dzOEpYYmx3cmpna0N6T0Ric1hYQWlEQzlyTVRGV3NVemZsN3hpeVMxNk9VZ3hqSU1aSm1ncGtCMVk4SGxfZHQ0YzRkLVE1M20?oc=5)
 
 ---
 
@@ -517,36 +547,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「霍奇金淋巴瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L5）</span>
 
 來源: [Macau Business](https://news.google.com/rss/articles/CBMiywJBVV95cUxQMFdVYjlnZF9rbjA3MjZyLTVaelFWTUpyVGd2Nm9HU0tSLWNyaXZ1VVl0YnIxRE5FWVpRaHhGTlpPVjVsbHJnb21QU1oxSVZPdkhjZTNzdTlXalVtN1hpd2Z4XzNqbFJ3b2NCSklnZ0toUWVQTzFrbDRxT084UHhtdGZuVE9BelJpVUdoX0l5SV9JZjEtRV9BQlczTDFESFlUR2xXVy1ONjZXa2U3cW9HS0lHbHhzeWtGT09zMkVvUEdrcWtjcXhFUG9LRlJIenRmN2FQR1U5Z2tZZ1VxdUlMWW9HeEg3MEE3Qjctal9kWm5aRGxET1NPck1JMm9fSFRoOERSVUppeUUtLTc4LUxTaGtBZWotVTM3dzNNamZxRnM3eUM5NU05eU1HaEVPMFZyVEpzZzJqV0NFNnp6TzN3LUNpUmV0OXFkY2dB?oc=5)
-
----
-
-### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者| 全球企業動態| 商情](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTERUS0VqZnZNZmU2Z25IZndjUFF0WkZIdGNsMzNWcUh5bi1tODhYbmZDR2ZwVDZkNjZsSWRzRWMtdklIa0lPRXJfOHNWN2JCX2ZMc0F5SVJzSmFZZExCbXo1MHV6S2FPNzR1ZHJtdDBDY0NzX1hwbkdUdHgxcDN2UWxwT2I?oc=5)
-
-2026-12-15 <span class="news-indication-tag">霍奇金淋巴瘤</span>
-
-<span class="news-basis">對應：「霍奇金淋巴瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L5）</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTERUS0VqZnZNZmU2Z25IZndjUFF0WkZIdGNsMzNWcUh5bi1tODhYbmZDR2ZwVDZkNjZsSWRzRWMtdklIa0lPRXJfOHNWN2JCX2ZMc0F5SVJzSmFZZExCbXo1MHV6S2FPNzR1ZHJtdDBDY0NzX1hwbkdUdHgxcDN2UWxwT2I?oc=5)
-
----
-
-### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NTk9aQ0tpek1uemJuSXZpLU5uWGEzT1FlZnlsejdYN1ctc2g0U1QyN19BMDdXZERUeEdhM2ZJX3AzaGo2aUhfdmRDQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">霍奇金淋巴瘤</span>
-
-<span class="news-basis">對應：「霍奇金淋巴瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L5）</span>
-
-來源: [樂聯網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NTk9aQ0tpek1uemJuSXZpLU5uWGEzT1FlZnlsejdYN1ctc2g0U1QyN19BMDdXZERUeEdhM2ZJX3AzaGo2aUhfdmRDQQ?oc=5)
-
----
-
-### [PFAS︱60歲男患雙重癌症、女患甲狀腺亢進揭體內PFAS毒素嚴重超標元兇竟是家中常見物教6招排毒自救 - U Food](https://news.google.com/rss/articles/CBMivARBVV95cUxQeXhiQ2k1SFdNSTRWaDQ1Vnd4S3NZYUNLdmVwRWxoNkY0S2g4N1hRNTRpcTQzYmRmZ0Y5NGMxdTZrYXRZb2NNeC0zclZGVU5xRnJvc2E4RUctZXFkaWJxaG5VQzUtR1NTSDdqcm94TXZ5WTJFWGNWZ0UycFVBZmFMY3Bjd1BpY2dhNnhVX2RkYmM2TXk5M1dCVktrNDVzRWlnSmpNWVZ0S25PYnJmMDIyS2MxNmJjbHEzcEI2Nk5rWXBlT0trcFJxOE1NN1VfVFZXY0IzNHN2azVVSUlpU1hJTWQxaVg4Qjc1VVFLdzg3V0tkYm05aV9xQ1ZaZVgtSHBvVUlKaXg1dGs2Y21QRDZIZW53U1dsWDB6V1ZYa2VDV2tuaFExWmlnUTZWUC1Pa3BXcnJCeFRFQ1pEM3lNeFJTU0oxN1RLV2FjZTBBQzVFUE4xbkpNR0hONWtraUl5VlpjaC1lQ3d3MWdWQU1uQ1BURk5EWVBIZ3ZKWU0yS1RjelowLTZWTzdlUUlVaC1FV2ZXb1ktSkFpN2Rqblo2Wl96SE5LcHgtYVprSEZIN0VuNTg2RXJnRHlHNTljcDVzZ0h0MGgzQS1WdjBTYUxZRE43ZTNSZFVsOHJaQUt1RE1JMV96VmV2bFA4VWxCRjJXc2E5QUh0Ri1OejJMMTlsUVE3bjcyYUVHcHlKNDRBeHZkajdvcjc1NGFnLVhVekNJdXBZZExQTWRwNDhvaXZUdzExclJXQnhSd05fSGs5eg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [U Food](https://news.google.com/rss/articles/CBMivARBVV95cUxQeXhiQ2k1SFdNSTRWaDQ1Vnd4S3NZYUNLdmVwRWxoNkY0S2g4N1hRNTRpcTQzYmRmZ0Y5NGMxdTZrYXRZb2NNeC0zclZGVU5xRnJvc2E4RUctZXFkaWJxaG5VQzUtR1NTSDdqcm94TXZ5WTJFWGNWZ0UycFVBZmFMY3Bjd1BpY2dhNnhVX2RkYmM2TXk5M1dCVktrNDVzRWlnSmpNWVZ0S25PYnJmMDIyS2MxNmJjbHEzcEI2Nk5rWXBlT0trcFJxOE1NN1VfVFZXY0IzNHN2azVVSUlpU1hJTWQxaVg4Qjc1VVFLdzg3V0tkYm05aV9xQ1ZaZVgtSHBvVUlKaXg1dGs2Y21QRDZIZW53U1dsWDB6V1ZYa2VDV2tuaFExWmlnUTZWUC1Pa3BXcnJCeFRFQ1pEM3lNeFJTU0oxN1RLV2FjZTBBQzVFUE4xbkpNR0hONWtraUl5VlpjaC1lQ3d3MWdWQU1uQ1BURk5EWVBIZ3ZKWU0yS1RjelowLTZWTzdlUUlVaC1FV2ZXb1ktSkFpN2Rqblo2Wl96SE5LcHgtYVprSEZIN0VuNTg2RXJnRHlHNTljcDVzZ0h0MGgzQS1WdjBTYUxZRE43ZTNSZFVsOHJaQUt1RE1JMV96VmV2bFA4VWxCRjJXc2E5QUh0Ri1OejJMMTlsUVE3bjcyYUVHcHlKNDRBeHZkajdvcjc1NGFnLVhVekNJdXBZZExQTWRwNDhvaXZUdzExclJXQnhSd05fSGs5eg?oc=5)
 
 ---
 

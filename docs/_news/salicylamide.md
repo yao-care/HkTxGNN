@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Salicylamide 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Salicylamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Salicylamide 有什麼相關新聞？">
-<strong>Salicylamide</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Salicylamide</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [全台200萬人有偏頭痛困擾！光吃止痛藥不治療　醫：恐每月痛超過15天](https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFNCRGdCVjJGUmtQVVNGeFg1UVhwSXQzQnFkNkczTkc4RmRsZVAwTkxJa1R3S3J0TlZ2cFY3VllxalotanVIOVdrYk1rNmF0SHVydmR5OWN6M0NFVGtXWDVkSVFXQU9fSHpucjQ1UTBOb0ZHa0F1ckpVNndFb1lnM3F1SkJCNWhkUVIzQy1oZDY0WUtWVjdYOXFUNHhjNDFVUjNoOFhrVGtrdGJabnVwMEdSeUhpQdIBTEFVX3lxTE9hY2ROMkR4b0MwLVhMaVFGeTl4a25lNFlVR25pLVM0VERPVVNmM2NEUjhPRzRKYmhDNnp6QW92SmhhaF9Kd0p3OTdMVTM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">偏頭痛</span>
+
+<span class="news-basis">對應：「偏頭痛」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFNCRGdCVjJGUmtQVVNGeFg1UVhwSXQzQnFkNkczTkc4RmRsZVAwTkxJa1R3S3J0TlZ2cFY3VllxalotanVIOVdrYk1rNmF0SHVydmR5OWN6M0NFVGtXWDVkSVFXQU9fSHpucjQ1UTBOb0ZHa0F1ckpVNndFb1lnM3F1SkJCNWhkUVIzQy1oZDY0WUtWVjdYOXFUNHhjNDFVUjNoOFhrVGtrdGJabnVwMEdSeUhpQdIBTEFVX3lxTE9hY2ROMkR4b0MwLVhMaVFGeTl4a25lNFlVR25pLVM0VERPVVNmM2NEUjhPRzRKYmhDNnp6QW92SmhhaF9Kd0p3OTdMVTM?oc=5)
+
+---
 
 ### [你也會「氣象性頭痛」嗎？5大高危族群注意，專家教3招拉耳舒緩不適](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NbHlMZ3ZYaEVrcGxiQVIwOXMtWUZ1bW9uaU9FYWlKWjVjVDZ5d1MwR2FrZjBEWjN3Q0Q4WUhxN2FCT2dRMnE2bjJvdGdoN1U?oc=5)
 

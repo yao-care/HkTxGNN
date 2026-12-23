@@ -3,9 +3,9 @@ layout: default
 title: "肺癌 (small cell lung carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。47 則新聞、9 個相關藥物。"
+description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。50 則新聞、9 個相關藥物。"
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 肺癌 (small cell lung carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="肺癌 (small cell lung carcinoma) 有什麼相關新聞？">
-<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>47 則</strong>相關新聞報導，9 個相關藥物。
+<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>50 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,47 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（47 則）
+## 相關新聞（50 則）
+
+### [肩痛就醫查出肺癌 新技術精準確認病灶](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YaG1OTkRCSTRrY21sQVhZWVNZTWVYSm1odk5kMVRqV1M2MFpUeU14dlhsR2JFTFN3cXZVSXBwSkpIZXYtS3lVWFY3aGZ6dUFpZTY1eXpUcEYwLTQ?oc=5)
+
+2026-12-23
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YaG1OTkRCSTRrY21sQVhZWVNZTWVYSm1odk5kMVRqV1M2MFpUeU14dlhsR2JFTFN3cXZVSXBwSkpIZXYtS3lVWFY3aGZ6dUFpZTY1eXpUcEYwLTQ?oc=5)
+
+---
+
+### [三總3D導航 精準採檢肺癌組織](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT01qdE5DS0szMmVRYXh2WHJlbGdCRzRjNGNoOXNHbGdpSmRjRnY0VkpCSGdqclhJMGVKWFdIU3lEdVJXa2MzZ05lcklCQjRfYUpSZFkwTnFlVHB0aGt3SnFzWjdCY0xqX2xqZTRTWUxyRkpzdktlOW1MYnMyZzRxODJYejdGUjhOc0lhZlRlajZkbVhHTVEtbmNJUzNzaFlkYjJHSXRLbk9uLURXbHJ6M1BfazdQZHRzU0ZQRG1NZkdRMEpGaldTRFpWS2xKb1lTQTIwelA4NnJuaWhUU1ZKckRyejRFenc?oc=5)
+
+2026-12-23
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT01qdE5DS0szMmVRYXh2WHJlbGdCRzRjNGNoOXNHbGdpSmRjRnY0VkpCSGdqclhJMGVKWFdIU3lEdVJXa2MzZ05lcklCQjRfYUpSZFkwTnFlVHB0aGt3SnFzWjdCY0xqX2xqZTRTWUxyRkpzdktlOW1MYnMyZzRxODJYejdGUjhOc0lhZlRlajZkbVhHTVEtbmNJUzNzaFlkYjJHSXRLbk9uLURXbHJ6M1BfazdQZHRzU0ZQRG1NZkdRMEpGaldTRFpWS2xKb1lTQTIwelA4NnJuaWhUU1ZKckRyejRFenc?oc=5) · [udn](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuQjNJMmh1WjgzVlMta28wSDFFY0xQMGN0RjU5SWpJOVY5blBDOVBkaWdWNy1FNjZDR0s4ODdsY29ZZGw1MEZXRDI1S0lLRWJFQkxIMXNB0gFWQVVfeXFMUG5CM0kyaHVaODNWUy1rbzBIMUVjTFAwY3RGNTlJakk5VjluUEM5UGRpZ1Y3LUU2NkNHSzg4N2xjb1lkbDUwRldEMjVLSUtFYkVCTEgxc0E?oc=5)
+
+---
+
+### [52歲男「左肩發痛」就診 竟被查出「肺癌擴散」！](https://news.google.com/rss/articles/CBMimwJBVV95cUxPd1FzWmxBdTMyR3R2VmRZTWZaWktxZ2RaRmRYMUpFRzJCT2VIaUJtay04dkUzTFZBLWRxRTUzNEs2dFFhN3NCbnotR3ZCTVZ0dUFScjdOdnB1enFWMldYRmZHY1N3NTIxNlU2THlBakxOTGNkd0NqNHg1eFVOVEEzZWprWktOMEhLS3lqNmFpTk50MmRFdkRSeHJRS0RYNm9aLU4yb2M3Y3JmRjhsZHVaUzVpQndYc2lCVFQzazZUTUVXSEQ2blBObzF4Q1d5OW1yNndlNE1VUUp3YXFfdXB5ZDFKdVFkWC1UMWFtV0NERFYwelVtNFl6MnY3dFhiRkpBbk15SjJLbWdiYjZqeDBiMTl3cjdNaHROQm5R?oc=5)
+
+2026-12-23
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimwJBVV95cUxPd1FzWmxBdTMyR3R2VmRZTWZaWktxZ2RaRmRYMUpFRzJCT2VIaUJtay04dkUzTFZBLWRxRTUzNEs2dFFhN3NCbnotR3ZCTVZ0dUFScjdOdnB1enFWMldYRmZHY1N3NTIxNlU2THlBakxOTGNkd0NqNHg1eFVOVEEzZWprWktOMEhLS3lqNmFpTk50MmRFdkRSeHJRS0RYNm9aLU4yb2M3Y3JmRjhsZHVaUzVpQndYc2lCVFQzazZUTUVXSEQ2blBObzF4Q1d5OW1yNndlNE1VUUp3YXFfdXB5ZDFKdVFkWC1UMWFtV0NERFYwelVtNFl6MnY3dFhiRkpBbk15SjJLbWdiYjZqeDBiMTl3cjdNaHROQm5R?oc=5) · [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JUjFUelc0THZJcEs4b0dtd1VQRGxUR3FZQUNFVTh3TEN0aG92dlZyUGJkTTNvbVl2MFJ6UGY1X0gySU1sWlRDUUZ4VV9PM19zMmQ0VmpLbDk4OV90RDF6Mg?oc=5)
+
+---
+
+### [福岡人氣餐廳爆食安疑雲！疑「工業用矽砂烤魚」 網憂：恐致肺癌](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IRU1ZMHdRRHRGeUxsNVdkRXlGbXFvWlNtMkFXVjNuOUIwM0xEOWM4cDhTQmhqYTd5R05jcXE4MFNaaDQ5YXB4cy1vaGdFSTg?oc=5)
+
+2026-12-23
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IRU1ZMHdRRHRGeUxsNVdkRXlGbXFvWlNtMkFXVjNuOUIwM0xEOWM4cDhTQmhqYTd5R05jcXE4MFNaaDQ5YXB4cy1vaGdFSTg?oc=5)
+
+---
+
+### [52歲男左肩痛、胸痛掛急診！竟是肺癌轉移 三總靠「3D導航」揪病灶](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqTGUxNnhDVFZNb01tdDRnWllGZEhiMklSSXZHRnRhN0Q3cTViWllONW1JWTJaX0I1T0Z3NEhCZHUwRGJ5WE51UnkzU0hXWXhlX1FuMUJRMDM5YVlzNEpIcXBCNkJkYllHbWpMc0F3TQ?oc=5)
+
+2026-12-23
+
+來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqTGUxNnhDVFZNb01tdDRnWllGZEhiMklSSXZHRnRhN0Q3cTViWllONW1JWTJaX0I1T0Z3NEhCZHUwRGJ5WE51UnkzU0hXWXhlX1FuMUJRMDM5YVlzNEpIcXBCNkJkYllHbWpMc0F3TQ?oc=5)
+
+---
 
 ### [全球肺癌治療迎突破 臨床試驗死亡風險降幅近六成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPRFZiWlFUNzJ5S0hGLUNhNXJKZjdtdlNNWXJLMGtndmFfbjJBcEVJVnVaOVdIcGhsQ3h6anU5OGNsVFlidE9TekNHcXFtX0dMNXl3MHA1UmtXak9COUdQSVI5MXpVRm1VREd4ZzM1cDZmNVFCVE1tVEkxNE0xbVN2QV95Z3ZYc1Q5dFJaZzNGR21lM2lpejItQXdSYlhEcXRjdE90YjdvZkZwYlBCbk5tLVd5M05JZlFNOU01OFJ2bTZQSUdQLW1sQ1ZOMFZIMWdKNHotRUdtb3FYWHZtalZ5TXQ3N0F3MDdTRlNoTHBFN0ZkRUUxMmh2eUhUQ1NVblpVY01kZjJVVnJPU2Y3N1pFMHR1UHM3VHFwUWZmblNoMGgtLWZBYzNwZUZwT1BZZnJkeEZCSFlLUGJPellScTd0SkNabnNETTRiQ04wQzN2aWQ?oc=5)
 
@@ -410,22 +450,6 @@ last_modified_at: 2026-12-22
 2026-12-03
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dnhmMUMtMjB4Q0FaaUpFRjltdGVyQi1DV3E1MkF1YnlhcjRuY0ZDUE9qbWZVaXdjX3REZWpFR01NNGFxbjZRclc5Wi1SZnNtVEE?oc=5)
-
----
-
-### [TVBS《健康2.0》推護肺攻略策展！肺癌地圖、名醫影音、18招護肺攻略一次看 | 健康元氣 | 商情](https://news.google.com/rss/articles/CBMifkFVX3lxTE5RaGx1Vy1JRUtPWnRhTnU2NE1EZF9sVU13eFBaWkpabV82NDROSGR0akVLUW43LXhxYWhhT19wY2NidnF4ZkZxdWg1dUFVNDBEMFB5dzFOaDlDcndWVlFCdjlucHN0UGs5eDlCRzNxXy1xQ3R2RjA2UXNzSjJhZw?oc=5)
-
-2026-12-03
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMifkFVX3lxTE5RaGx1Vy1JRUtPWnRhTnU2NE1EZF9sVU13eFBaWkpabV82NDROSGR0akVLUW43LXhxYWhhT19wY2NidnF4ZkZxdWg1dUFVNDBEMFB5dzFOaDlDcndWVlFCdjlucHN0UGs5eDlCRzNxXy1xQ3R2RjA2UXNzSjJhZw?oc=5) · [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XZExHZTB0MjJiUjl0UzhQREFtR193VHdOR2ZWWW16Y3EtN2NDVWxZckxyT0QtVHVsYkFVRE5QQm9nOVJhdzREbjdPbnA1eEU3?oc=5)
-
----
-
-### [肺癌1B期術後治療怎麼選？基因變異影響標靶用藥策略 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPUlBzMDBCLXhJTHlzWE5xeEZVYkk2aDRlaWNtTlVWaC1PU05JRnVNUG10RmxrTWFiZVpzSHBZY3ZPMHowQ1VYT2hwUkVwWlBzSVNjNTU4SUlzNE95eTZSOUhhcG1nQzdJbF80U2cxc0duaTJJdHhVNmNkWkxqZWhwVFNFSzlGR0t6a2xZUDgzZkJFTkdQNkNhZEVGTFlDRWFEMHVoRGRqWWR2SlRpUE4xN1p2NmE0T3NWNGQwcHkwbnVPczk5X0hCUVFQdDRWNW5mNXNfd0c0UXF6bHNIYm9fWFF3NmFjLUJFWmFpUXZvYXdJRERuYTFSTUxTMml1and4NjdNeHZoXzBiMnhGeTlMQ0hjdWN5V0NTSmN4U1NjSDhHTHpVb2NVc2diVVI5TVIxZV90Qmo3Mm9GaFpuU2NFbzlMSGpmeUFQSllPN3ZWR0dPNDA?oc=5)
-
-2026-12-01
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPUlBzMDBCLXhJTHlzWE5xeEZVYkk2aDRlaWNtTlVWaC1PU05JRnVNUG10RmxrTWFiZVpzSHBZY3ZPMHowQ1VYT2hwUkVwWlBzSVNjNTU4SUlzNE95eTZSOUhhcG1nQzdJbF80U2cxc0duaTJJdHhVNmNkWkxqZWhwVFNFSzlGR0t6a2xZUDgzZkJFTkdQNkNhZEVGTFlDRWFEMHVoRGRqWWR2SlRpUE4xN1p2NmE0T3NWNGQwcHkwbnVPczk5X0hCUVFQdDRWNW5mNXNfd0c0UXF6bHNIYm9fWFF3NmFjLUJFWmFpUXZvYXdJRERuYTFSTUxTMml1and4NjdNeHZoXzBiMnhGeTlMQ0hjdWN5V0NTSmN4U1NjSDhHTHpVb2NVc2diVVI5TVIxZV90Qmo3Mm9GaFpuU2NFbzlMSGpmeUFQSllPN3ZWR0dPNDA?oc=5)
 
 ---
 

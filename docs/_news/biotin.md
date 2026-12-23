@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Biotin 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/biotin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Biotin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Biotin 有什麼相關新聞？">
-<strong>Biotin</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Biotin</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
 
 ### [大谷翔平稱2026是「消化不良的一年」 7月3日後未再登板 2027年續拚二刀流](https://news.google.com/rss/articles/CBMigwNBVV95cUxOcDhXUFRSYzU4TzhzUC1DanBtRzlfWTZRNVZ3d3l3UmtKelpQZmoxdlN5VWlqenRBbGFVWm91R2JEVVVDX3lGTUhuUERYNEkwd18xVUZ4el9iV2ctUFN5TWNYcXJwcDh1Y3dxWjlsdE9aV0tYOWtaZ0s1SWxteWx4NlRWaFMxOWxaVUN5NUttbDhIck9XOUxiQWdqMzhYRzRpcjZBNzJQY2M1d1VFMmdPSUpKYlhJMG1GX2FUaTJnUG4yZUhnUVZBMnVXVE1SRHVYWkFreGFvQW1xQ1p0NHJScTB2TlBvdndkNzNTRnJQWDg5bVlacl9kbVg0d0N5YzlJemx2T2laZVZ4S2xHX1JYVUxQOFNSSmJvVUVUQXo5MnFOeWktaTZYblMtbW9qSU96SE1ELXV4T19mU29VQlBCYlN4Ti03UlVfWTNwTHNKU1hONDY5UlJNLVRSaUR1M0ladU1hSm5VS2ZHQURSQXlxUnhnQ29JZ2tkRjktbFl5Q0lYa3M?oc=5)
 
@@ -63,6 +63,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「消化不良」→ 預測適應症「消化不良 (dyspepsia)」（L5）</span>
 
 來源: [觀點網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zamk4RUdpNXU5U3hIeERJaF8ySXEzNlQtbXFkcE9FM2dXWXJoTkhCVGF1TmtzeDhMemM2MThuSDlhWV9GV0hneGwyc0FhQU9tNTAtelEzb2lUc2NwSG4zV005aDE?oc=5)
+
+---
+
+### [討論牆 | 北榮以雷射搭傳統針灸 改善患者胃輕癱（1）(圖) - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KUTA4alpZRmExZk9CbU1jaUs0OThybnF1Nk50anhKbHFKWDBXRVF0SThUQ2pTOGZHSHhkNktFS3V3dFBxUUxNNXpOUGJSWFprYUdFMGQtTVc2b2RwdHQxeGt4Z28?oc=5)
+
+2026-12-18 <span class="news-indication-tag">胃輕癱</span>
+
+<span class="news-basis">對應：「胃輕癱」→ 預測適應症「胃輕癱 (Gastroparesis) (gastroparesis (disease))」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KUTA4alpZRmExZk9CbU1jaUs0OThybnF1Nk50anhKbHFKWDBXRVF0SThUQ2pTOGZHSHhkNktFS3V3dFBxUUxNNXpOUGJSWFprYUdFMGQtTVc2b2RwdHQxeGt4Z28?oc=5)
 
 ---
 
