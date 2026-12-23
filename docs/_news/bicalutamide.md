@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Bicalutamide 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Bicalutamide 相關新聞
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xaEZGOEdWcVB6ek1BUDRFcUJkTXV1WEM0N0RWcmktUW85UE9nNWxVWGt2RWktZUVwUHFHZ3ZGVFVIVmw4VUpWWl8yTnBqOUZIU21TSnBpRGJvRC1YS2FLZ0VrM0U?oc=5)
+
+---
+
+### [跨越千里送礼物陪吃圣诞餐 沙巴青年义工送爱多毛症养女 - 暖势力 - 最新文章 - Sin Chew](https://news.google.com/rss/articles/CBMid0FVX3lxTFAya0M0bkJ2ejFRY0s5Y09wa1FjVGprdFlxOFNSTldFR0xKanNHczlSakVjeDZnZV8zQkRCTnZYb3NrV3lRM2hGV0JUeTNlcXpIWTE1dEhuZUpYbEdkZ1llMElNVnVVOTlpLWpDNjBBWjRsQ2FVdktV?oc=5)
+
+2026-12-20 <span class="news-indication-tag">多毛症</span>
+
+<span class="news-basis">對應：「多毛症」→ 預測適應症「多毛症 (hypertrichosis (disease))」（L4）</span>
+
+來源: [Sin Chew](https://news.google.com/rss/articles/CBMid0FVX3lxTFAya0M0bkJ2ejFRY0s5Y09wa1FjVGprdFlxOFNSTldFR0xKanNHczlSakVjeDZnZV8zQkRCTnZYb3NrV3lRM2hGV0JUeTNlcXpIWTE1dEhuZUpYbEdkZ1llMElNVnVVOTlpLWpDNjBBWjRsQ2FVdktV?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [AAstocks](https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHlCVkNPWWZBS1V6RWVnZ19vQnMzOVRkWWp5NWRCRDdoWkhqZkwwRGQ0R01xSUpUMUxGSXZ6cDhySDBRc1dLZm5wajNhakRKbEJxQ2xIQlp1dUFGLU1PbFJqR01MWjB3WlY3QTY4c0ZudXo5TElQdFdCYVVPTTlMOXNuT0g?oc=5)
-
----
-
-### [「乳房腫瘤穿刺良性」就安了？她拖6個月沒追蹤竟確診乳癌！醫破解「會痛才是癌」迷思：5警訊快就醫| 幸福熟齡X 今周刊 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE93c0RTT1JZSWM1ZU5yQWpvWWVoV0htX3g1Y3VwalNoSFZaSUpPZkREaEUybjgzd2dFVFZhTV93cHJFRGNSMC13b0Y0ZXRuVnFtX1REa01R?oc=5)
-
-2026-12-02 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE93c0RTT1JZSWM1ZU5yQWpvWWVoV0htX3g1Y3VwalNoSFZaSUpPZkREaEUybjgzd2dFVFZhTV93cHJFRGNSMC13b0Y0ZXRuVnFtX1REa01R?oc=5)
 
 ---
 

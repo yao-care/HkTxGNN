@@ -129,6 +129,18 @@
       "count": 1
     }
   ],
+  "/drugs/alfuzosin/": [
+    {
+      "url": "/news/alfuzosin/",
+      "title": "Alfuzosin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/aliskiren/": [
     {
       "url": "/news/aliskiren/",
@@ -203,6 +215,18 @@
     {
       "url": "/news/parkinson-disease/",
       "title": "帕金森氏症 (Parkinson disease) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/ambrisentan/": [
+    {
+      "url": "/news/ambrisentan/",
+      "title": "Ambrisentan 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
       "count": 1
     }
   ],
@@ -299,12 +323,17 @@
     {
       "url": "/news/aprepitant/",
       "title": "Aprepitant 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
       "title": "漢生病 (leprosy) 相關新聞",
       "count": 6
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/arginine/": [
@@ -446,6 +475,11 @@
     {
       "url": "/news/bacitracin/",
       "title": "Bacitracin 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "外耳炎 (otitis externa) 相關新聞",
       "count": 1
     },
     {
@@ -568,6 +602,11 @@
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
       "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
       "count": 3
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/bictegravir/": [
@@ -615,7 +654,7 @@
     {
       "url": "/news/bosentan/",
       "title": "Bosentan 相關新聞",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/gout/",
@@ -626,6 +665,11 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "關節炎 (rheumatoid arthritis) 相關新聞",
       "count": 13
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/brodalumab/": [
@@ -791,12 +835,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Carboplatin 相關新聞",
-      "count": 33
+      "count": 37
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
-      "count": 33
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "count": 37
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -918,16 +962,28 @@
       "count": 1
     }
   ],
+  "/drugs/cetrorelix/": [
+    {
+      "url": "/news/cetrorelix/",
+      "title": "Cetrorelix 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/cetuximab/": [
     {
       "url": "/news/cetuximab/",
       "title": "Cetuximab 相關新聞",
-      "count": 36
+      "count": 40
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
-      "count": 33
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "count": 37
     },
     {
       "url": "/news/pre-malignant-neoplasm/",
@@ -991,6 +1047,18 @@
       "count": 2
     }
   ],
+  "/drugs/chlortetracycline/": [
+    {
+      "url": "/news/chlortetracycline/",
+      "title": "Chlortetracycline 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "外耳炎 (otitis externa) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/chlorzoxazone/": [
     {
       "url": "/news/chlorzoxazone/",
@@ -1007,12 +1075,12 @@
     {
       "url": "/news/cholecalciferol/",
       "title": "Cholecalciferol 相關新聞",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/osteoporosis/",
-      "title": "骨鬆 (osteoporosis) 相關新聞",
-      "count": 4
+      "title": "骨質疏鬆 (osteoporosis) 相關新聞",
+      "count": 5
     }
   ],
   "/drugs/ciclesonide/": [
@@ -1562,12 +1630,17 @@
     {
       "url": "/news/degarelix/",
       "title": "Degarelix 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/prostate-carcinoma/",
       "title": "攝護腺癌 (prostate carcinoma) 相關新聞",
       "count": 6
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/cold-urticaria/",
@@ -1603,7 +1676,7 @@
     {
       "url": "/news/desoximetasone/",
       "title": "Desoximetasone 相關新聞",
-      "count": 19
+      "count": 27
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
@@ -1612,8 +1685,8 @@
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "斑禿 (alopecia areata) 相關新聞",
-      "count": 2
+      "title": "圓禿 (alopecia areata) 相關新聞",
+      "count": 10
     }
   ],
   "/drugs/desvenlafaxine/": [
@@ -1758,12 +1831,17 @@
     {
       "url": "/news/dobutamine/",
       "title": "Dobutamine 相關新聞",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "脫髮 (alopecia) 相關新聞",
       "count": 24
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/docetaxel/": [
@@ -1852,7 +1930,7 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline 相關新聞",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/pneumonia/",
@@ -1863,6 +1941,11 @@
       "url": "/news/acne/",
       "title": "青春痘 (acne) 相關新聞",
       "count": 4
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "外耳炎 (otitis externa) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/bronchitis/",
@@ -1920,6 +2003,18 @@
     {
       "url": "/news/transitional-cell-carcinoma/",
       "title": "尿路上皮癌 (transitional cell carcinoma) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/dutasteride/": [
+    {
+      "url": "/news/dutasteride/",
+      "title": "Dutasteride 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
       "count": 1
     }
   ],
@@ -2070,12 +2165,17 @@
     {
       "url": "/news/ergometrine/",
       "title": "Ergometrine 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
       "title": "漢生病 (leprosy) 相關新聞",
       "count": 6
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/etelcalcetide/": [
@@ -2260,6 +2360,18 @@
       "count": 1
     }
   ],
+  "/drugs/finasteride/": [
+    {
+      "url": "/news/finasteride/",
+      "title": "Finasteride 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/flavoxate/": [
     {
       "url": "/news/flavoxate/",
@@ -2347,7 +2459,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 12
+      "count": 17
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -2405,6 +2517,11 @@
     {
       "url": "/news/fluorometholone/",
       "title": "Fluorometholone 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "外耳炎 (otitis externa) 相關新聞",
       "count": 1
     },
     {
@@ -2526,6 +2643,18 @@
       "count": 4
     }
   ],
+  "/drugs/ganirelix/": [
+    {
+      "url": "/news/ganirelix/",
+      "title": "Ganirelix 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/gefitinib/": [
     {
       "url": "/news/gefitinib/",
@@ -2547,12 +2676,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Gemcitabine 相關新聞",
-      "count": 33
+      "count": 37
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
-      "count": 33
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "count": 37
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -2772,12 +2901,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone 相關新聞",
-      "count": 2
+      "count": 10
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "斑禿 (alopecia areata) 相關新聞",
-      "count": 2
+      "title": "圓禿 (alopecia areata) 相關新聞",
+      "count": 10
     }
   ],
   "/drugs/hydroxocobalamin/": [
@@ -2805,8 +2934,8 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
-      "count": 33
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "count": 37
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -2910,7 +3039,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/myositis/",
@@ -2921,6 +3050,11 @@
       "url": "/news/anaphylaxis/",
       "title": "過敏性休克 (anaphylaxis) 相關新聞",
       "count": 4
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/indomethacin/": [
@@ -3066,6 +3200,18 @@
       "count": 1
     }
   ],
+  "/drugs/ivabradine/": [
+    {
+      "url": "/news/ivabradine/",
+      "title": "Ivabradine 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/ivosidenib/": [
     {
       "url": "/news/ivosidenib/",
@@ -3197,6 +3343,18 @@
       "url": "/news/pancreatitis/",
       "title": "胰臟炎 (pancreatitis) 相關新聞",
       "count": 8
+    }
+  ],
+  "/drugs/lanreotide/": [
+    {
+      "url": "/news/lanreotide/",
+      "title": "Lanreotide 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/lapatinib/": [
@@ -3541,8 +3699,8 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
-      "count": 33
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "count": 37
     },
     {
       "url": "/news/ovarian-carcinoma/",
@@ -3891,12 +4049,17 @@
     {
       "url": "/news/naphazoline/",
       "title": "Naphazoline 相關新聞",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "脫髮 (alopecia) 相關新聞",
       "count": 24
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/natalizumab/": [
@@ -3925,6 +4088,18 @@
     {
       "url": "/news/eye-disease/",
       "title": "眼病 (eye disease) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/nicergoline/": [
+    {
+      "url": "/news/nicergoline/",
+      "title": "Nicergoline 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
       "count": 1
     }
   ],
@@ -4145,12 +4320,12 @@
     {
       "url": "/news/orlistat/",
       "title": "Orlistat 相關新聞",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/obesity/",
       "title": "肥胖 (obesity) 相關新聞",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/orphenadrine/": [
@@ -4210,12 +4385,17 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Oxytetracycline 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
       "count": 15
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "外耳炎 (otitis externa) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/conjunctivitis/",
@@ -4598,7 +4778,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 12
+      "count": 17
     },
     {
       "url": "/news/bronchitis/",
@@ -4666,19 +4846,19 @@
     {
       "url": "/news/prednisolone/",
       "title": "Prednisolone 相關新聞",
-      "count": 2
+      "count": 10
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "斑禿 (alopecia areata) 相關新聞",
-      "count": 2
+      "title": "圓禿 (alopecia areata) 相關新聞",
+      "count": 10
     }
   ],
   "/drugs/prednisone/": [
     {
       "url": "/news/prednisone/",
       "title": "Prednisone 相關新聞",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -4687,8 +4867,8 @@
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "斑禿 (alopecia areata) 相關新聞",
-      "count": 2
+      "title": "圓禿 (alopecia areata) 相關新聞",
+      "count": 10
     },
     {
       "url": "/news/acute-lymphoblasticlymphocytic-leukemia/",
@@ -5187,12 +5367,17 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Roxithromycin 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
       "title": "漢生病 (leprosy) 相關新聞",
       "count": 6
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/sacubitril/": [
@@ -5304,6 +5489,18 @@
       "count": 1
     }
   ],
+  "/drugs/silodosin/": [
+    {
+      "url": "/news/silodosin/",
+      "title": "Silodosin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/siponimod/": [
     {
       "url": "/news/siponimod/",
@@ -5398,7 +5595,12 @@
     {
       "url": "/news/streptomycin/",
       "title": "Streptomycin 相關新聞",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "外耳炎 (otitis externa) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/conjunctivitis/",
@@ -5456,12 +5658,17 @@
     {
       "url": "/news/tadalafil/",
       "title": "Tadalafil 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/erectile-dysfunction/",
       "title": "陽痿 (erectile dysfunction) 相關新聞",
       "count": 11
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/tagraxofusp/": [
@@ -5485,12 +5692,17 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Tamsulosin 相關新聞",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "脫髮 (alopecia) 相關新聞",
       "count": 24
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/telbivudine/": [
@@ -5584,12 +5796,12 @@
     {
       "url": "/news/teriparatide/",
       "title": "Teriparatide 相關新聞",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/osteoporosis/",
-      "title": "骨鬆 (osteoporosis) 相關新聞",
-      "count": 4
+      "title": "骨質疏鬆 (osteoporosis) 相關新聞",
+      "count": 5
     }
   ],
   "/drugs/terlipressin/": [
@@ -5724,6 +5936,11 @@
     {
       "url": "/news/tobramycin/",
       "title": "Tobramycin 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "外耳炎 (otitis externa) 相關新聞",
       "count": 1
     },
     {
@@ -5742,6 +5959,18 @@
       "url": "/news/ankylosing-spondylitis/",
       "title": "僵直性脊椎炎 (ankylosing spondylitis) 相關新聞",
       "count": 2
+    }
+  ],
+  "/drugs/tolvaptan/": [
+    {
+      "url": "/news/tolvaptan/",
+      "title": "Tolvaptan 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/topiramate/": [
@@ -5897,6 +6126,18 @@
       "url": "/news/acne/",
       "title": "青春痘 (acne) 相關新聞",
       "count": 4
+    }
+  ],
+  "/drugs/triptorelin/": [
+    {
+      "url": "/news/triptorelin/",
+      "title": "Triptorelin 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertrichosis/",
+      "title": "多毛症 (hypertrichosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/tropicamide/": [
@@ -6196,7 +6437,7 @@
     {
       "url": "/news/influenza/",
       "title": "流感 (influenza) 相關新聞",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/zanubrutinib/": [

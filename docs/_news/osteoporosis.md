@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "骨鬆 (osteoporosis) 相關新聞"
+title: "骨質疏鬆 (osteoporosis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "骨鬆 (osteoporosis) 的相關健康新聞報導。4 則新聞、2 個相關藥物。"
+description: "骨質疏鬆 (osteoporosis) 的相關健康新聞報導。5 則新聞、2 個相關藥物。"
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-23
 ---
 
-# 骨鬆 (osteoporosis) 相關新聞
+# 骨質疏鬆 (osteoporosis) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="骨鬆 (osteoporosis) 有什麼相關新聞？">
-<strong>骨鬆 (osteoporosis)</strong> 目前有 <strong>4 則</strong>相關新聞報導，2 個相關藥物。
+<p class="key-answer" data-question="骨質疏鬆 (osteoporosis) 有什麼相關新聞？">
+<strong>骨質疏鬆 (osteoporosis)</strong> 目前有 <strong>5 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「骨鬆」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「骨質疏鬆」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [骨質疏鬆非長者專利 日本醫師會示警存骨本須趁年輕 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOOWRhcHRBdFhIZ2JQRElVU29peXBfTjFSMlFuWXVkMWNVTlBvRkphNW1wOW1yaVhEQlhwREo5UUVJajVRdkwtbnYySl9ac010MWlheDBGZlI2MnRPM0hwQmVQM3l6QUM2WG4wdFViNWJ1ODZydnQ5aFJTYUYwRE0zR1NadVFWSVpVM2l5cGdVZFlZZUNVUXl0blZPYWozYjhfVkpTNmFqUWdZcUtsSG5Hb2M2dnp5RFVtbF9ldHdYWEgtMVNwMGVJVkJGTjd3UHNIZk9wRFVqaXl0bjdscWpWeTB1TTRPajNSZS1KWXB3X0pXUWdSekNxTFY2eTJlS2dvcHpEeTRsc2JodmI2X1N0N1hVMlVWbzNZdGNyNUs5bHFRY2l3M1hidm1LcGRRakdvTHlJZHpSMktfcjBkOFo1NnhpdEtjeVlMVkw0T2YzLWZIUjZXYXpMMXBPalI?oc=5)
+
+2026-12-18
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOOWRhcHRBdFhIZ2JQRElVU29peXBfTjFSMlFuWXVkMWNVTlBvRkphNW1wOW1yaVhEQlhwREo5UUVJajVRdkwtbnYySl9ac010MWlheDBGZlI2MnRPM0hwQmVQM3l6QUM2WG4wdFViNWJ1ODZydnQ5aFJTYUYwRE0zR1NadVFWSVpVM2l5cGdVZFlZZUNVUXl0blZPYWozYjhfVkpTNmFqUWdZcUtsSG5Hb2M2dnp5RFVtbF9ldHdYWEgtMVNwMGVJVkJGTjd3UHNIZk9wRFVqaXl0bjdscWpWeTB1TTRPajNSZS1KWXB3X0pXUWdSekNxTFY2eTJlS2dvcHpEeTRsc2JodmI2X1N0N1hVMlVWbzNZdGNyNUs5bHFRY2l3M1hidm1LcGRRakdvTHlJZHpSMktfcjBkOFo1NnhpdEtjeVlMVkw0T2YzLWZIUjZXYXpMMXBPalI?oc=5)
+
+---
 
 ### [健康網》防骨鬆別只靠補鈣！ 醫：少做1事腎結石風險恐增加](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92VzFyMzIxQWpCcVhKVWdITlVjQmtPMUZiYlZSN2Z3QkJNSkJhVldmODF0bkctSGFGQ25GME5CdFliWUhQNUdkRWpvU2IwdjVFbkxZWi00RmtiWF9IVVgzQmpmN0M?oc=5)
 

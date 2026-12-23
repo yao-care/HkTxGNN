@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Aprepitant 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Aprepitant 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Aprepitant 有什麼相關新聞？">
-<strong>Aprepitant</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Aprepitant</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
+
+### [跨越千里送礼物陪吃圣诞餐 沙巴青年义工送爱多毛症养女 - 暖势力 - 最新文章 - Sin Chew](https://news.google.com/rss/articles/CBMid0FVX3lxTFAya0M0bkJ2ejFRY0s5Y09wa1FjVGprdFlxOFNSTldFR0xKanNHczlSakVjeDZnZV8zQkRCTnZYb3NrV3lRM2hGV0JUeTNlcXpIWTE1dEhuZUpYbEdkZ1llMElNVnVVOTlpLWpDNjBBWjRsQ2FVdktV?oc=5)
+
+2026-12-20 <span class="news-indication-tag">多毛症</span>
+
+<span class="news-basis">對應：「多毛症」→ 預測適應症「多毛症 (hypertrichosis (disease))」（L5）</span>
+
+來源: [Sin Chew](https://news.google.com/rss/articles/CBMid0FVX3lxTFAya0M0bkJ2ejFRY0s5Y09wa1FjVGprdFlxOFNSTldFR0xKanNHczlSakVjeDZnZV8zQkRCTnZYb3NrV3lRM2hGV0JUeTNlcXpIWTE1dEhuZUpYbEdkZ1llMElNVnVVOTlpLWpDNjBBWjRsQ2FVdktV?oc=5)
+
+---
 
 ### [討論牆 | 諾華九度藥物捐贈樂生醫院 以永續行動共創沒有漢生病的世界 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nUVdGcldzMEl3NlZwdGp3VnRWVzNlMkU3YVhLWm4wSXluS3VFVDA0YmZ5TVpyTDlrRkhNU0RaN0R5TmdYM0N3c2R5V1owYzFBVUNfLVpBb3h0TERraWJPZEg0MF8?oc=5)
 

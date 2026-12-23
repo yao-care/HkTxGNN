@@ -3,7 +3,7 @@ layout: default
 title: "肥胖 (obesity) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肥胖 (obesity) 的相關健康新聞報導。8 則新聞、1 個相關藥物。"
+description: "肥胖 (obesity) 的相關健康新聞報導。10 則新聞、1 個相關藥物。"
 permalink: /news/obesity/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="肥胖 (obesity) 有什麼相關新聞？">
-<strong>肥胖 (obesity)</strong> 目前有 <strong>8 則</strong>相關新聞報導，1 個相關藥物。
+<strong>肥胖 (obesity)</strong> 目前有 <strong>10 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（10 則）
+
+### [注意！「青少年肥胖」日後罹大腸癌機率高 較常人多2倍](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UazM2Y3h5ZXhqcGwxUzNBNWJYaHBxR080Z3AyYVFPUE0zZno0VmdCRjN0RFhhUi1VTUQ2U3NmY0xyY3FWdUE?oc=5)
+
+2026-12-22
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UazM2Y3h5ZXhqcGwxUzNBNWJYaHBxR080Z3AyYVFPUE0zZno0VmdCRjN0RFhhUi1VTUQ2U3NmY0xyY3FWdUE?oc=5)
+
+---
+
+### [FDA核准首款肥胖複方新藥 雙荷爾蒙機制助患者減重達兩成](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TRTlCbDBQT0ZjX3VUd2djSlBEQnJ1eTFONUZpanhxV1MwdVU3V1JucXVMUFNDM1lMV0t2YUZ1eUxkamk0azBndm53VQ?oc=5)
+
+2026-12-21
+
+來源: [樂聯網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TRTlCbDBQT0ZjX3VUd2djSlBEQnJ1eTFONUZpanhxV1MwdVU3V1JucXVMUFNDM1lMV0t2YUZ1eUxkamk0azBndm53VQ?oc=5) · [LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNVUlQSHpjYWk2d1RXc1BzZldOeTVic2JIamFnUHlmWktDTFZSa18taWpXb3BfZHFjd0RXUDRWU3pPb19HMkV4T2VZNmQyTTBvWXNTVENYOFF1YTk5bEtDQzVRd2pOVzFHbWc4d000SDJud0YzdEhvczZEVmZZVU9EeUhRU1pXMkp0N3lNTU9xRkVPWjdaTEl2dlJ0b3R5NV9NMUtySFZ0MjRCbkVMamxTdkJfaU1BZ2N5YVUxNzNqU0FSM0xMMnVUZjNERkV1cG42eTBlUjU3cERLU3VNUVVYcXRzTVVhS29Wdm90aVl1TGJMTXBnMHIyMFJnUmkxeE9TbzJBY0NrUmMyUWlVMlFYRHJ5eVZpbGdydjN1UHRodjZydHhGRzdBUTJ0Z1o2N0FHVXZoQXprcEllSWhUUklkdk5NS2Y5QXd2M0xCSFcycVNJMk9SMXZrZmtwQncyZi1rQzlwVzNkdVl2TXRa?oc=5)
+
+---
 
 ### [郭珮文自爆中學曾因身形肥胖遭欺凌 入行被公開問價：1Q幾多？](https://news.google.com/rss/articles/CBMipwNBVV95cUxPcXh4OGhqci1BYkE5LTY0RVRLdkpfVFljZkxfeFcxLVZEUXVHbklYYk5XQ0VkdDEtaEYtVllRWGNndTY4cy1PLXo5OXR3clZUU1V3MzI0SzhtQWFLZ2FvN0lrNFJVVUhhdW5VYXhnVjJ5QnlPZEhjWW55Q2ItLXZrQjh3M241NXdDZkF5ZzdYc2wtZWtXU0pVcUlzQ3hWYWcwcFNVSTJrTjJ3c0tyQUpibzdjelQ5N2NnWGNQQUU2dFhBRHVzWmNZbEhrOHU3dXh0a3VpeUxlakRTaERWX0FKVTBkS3dSNThVWVVHNWtQTXI5WjRRME9RV1NnbjVOdi1ENmV4UkFoUi1OOG5KY2NnZG45X1FzVVRZNlBSQ0huOVVyR05mazJNRHlOMGlZZ0N1MW1sRzA3bzdzREY5bVYwN1prVndfdGxLMEVvT3NQUjA1VzJDWnljSlp5aHJDTFVyQUxyMDdabllFVWkxWWh4bDRlU19menBDUmtCb3hhSGQyRlFqQWNqeWlFVEtORG0tNFItZXkzbGFtTFdzRnl6Yy1UZnJJYU0?oc=5)
 
