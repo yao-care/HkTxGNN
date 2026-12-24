@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Norfloxacin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/norfloxacin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Norfloxacin 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（17 則）
+
+### [「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">鼻竇炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
+
+---
 
 ### [調查發現心血管病患疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5)
 
@@ -141,16 +151,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「肺炎」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi4ANBVV95cUxQN3lMOXJaVGRza2lfWTdsZWxndkt5dUZGaFNiemt0eWJFQ1lTTmZwbmNyVzBGR3ZiYXV3cW9zNHZHM3pmTFhQNGVXYlZ1QkptUWlraE5vMzhxeUEtNzdMX3hzcElhUVZwYVEza1NtRWM1dzZsbWU5cjRRTDd5TGFtVXJNV09DbVc4d3J5NnlJemFWT2lYajdTalVOZHh4SFJJbXh6bTRwRTJKRU1lbmFobkE5S2wzWF9ZRXR5RnVpS3F5VVl3SURmczR5SEVNZlJqckpZUV9aUDhWcVQ4V3ZMeDRDR1V6UGh0Y1RqQ0FkdnMyT0JDaXFSekFoQ2M2UmtpSXZlS1pmVERBZjF3eG5KVTdqUG9qZ2JVT1JWRi1YRXdlZk4yOHNNRGFjQ2x4WVJVcVc4Ty1PcDB0UUFHbjZwMmh0bWV0OC01LWVMaDhnbl9jMFhLLXQzcXI3dkpwMXJ2Qy12YktPOVBOellvNXdGd1pXR2hkdUNvdHpwMFhWbjRycmJuWFIwRmhaSWxqNEgxMHoyLUVmVHVYQjNLZExpVnRUYm9DOFhDNjk3a1JqOFJ4RDBsakkzUC1HZzdyOC1IX0ZMZ1RlcXZ0RTdzVi1KNmtlQjluRnhGaGQ1bVJYY0w?oc=5)
-
----
-
-### [「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">鼻竇炎</span>
-
-<span class="news-basis">對應：「肺炎」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
 
 ---
 

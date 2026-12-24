@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Salbutamol 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Salbutamol 相關新聞
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
+### [寒流急凍下探9℃！鼻塞逾3個月別只當過敏 連氣喘也易發作快這樣治 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYnpVWXFMeHFJdDJTOTdiZDdKcS1EMlJKTnFYN0FiTGhQZWZUS2RHdzVQTTZkdVVuempwTUxhNVdSbFR3TENaM2JSWlJaYWFqZkFz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYnpVWXFMeHFJdDJTOTdiZDdKcS1EMlJKTnFYN0FiTGhQZWZUS2RHdzVQTTZkdVVuempwTUxhNVdSbFR3TENaM2JSWlJaYWFqZkFz?oc=5)
+
+---
+
+### [嗅覺變差別當成感冒 鼻內視鏡抓出真兇息肉 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWGktWFRnLTNWMjlua3h6S3pVQUxqZ0xueVBsZHppLW5NSDloRTNzVUxZSFlQTHBfNHZGQ05QNVk2ajFvU2lxem55MkozOFBOMllZRmQ0SEVJTkRON2RROXMtbVc5aHhpWUltbg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWGktWFRnLTNWMjlua3h6S3pVQUxqZ0xueVBsZHppLW5NSDloRTNzVUxZSFlQTHBfNHZGQ05QNVk2ajFvU2lxem55MkozOFBOMllZRmQ0SEVJTkRON2RROXMtbVc5aHhpWUltbg?oc=5)
+
+---
+
 ### [保健》抗憂鬱藥混感冒藥 「血清素症候群」上門](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BYlFIY3QxWnpYWVpWRGJsYTJ2NzRyMkZPYkpSMng0cE9VWjNUcmoza2N3eDg1cUg3c0w1T093Y0s0UVZocXR1RE5SQmg2ZE5uNmc4ZWJ5NlljMUJINzhEOHVlaUc3SF9oREFn?oc=5)
 
 2026-12-21 <span class="news-indication-tag">感冒</span>
@@ -49,6 +69,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BYlFIY3QxWnpYWVpWRGJsYTJ2NzRyMkZPYkpSMng0cE9VWjNUcmoza2N3eDg1cUg3c0w1T093Y0s0UVZocXR1RE5SQmg2ZE5uNmc4ZWJ5NlljMUJINzhEOHVlaUc3SF9oREFn?oc=5)
+
+---
+
+### [影音／感冒吃藥遲遲不好？鼻塞、黃鼻涕、嗅覺變差 當心罹這疾病下場慘！](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nTGNPNWRGQzkwTWJLUHFLM2Nja1REWnZrcFdybnFIRUk4Szd5T0s3ZG1Zam1EUU1EaWdRRzhTaUw4ZE1SeDQyZURlbGQzUUpX?oc=5)
+
+2026-12-21 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nTGNPNWRGQzkwTWJLUHFLM2Nja1REWnZrcFdybnFIRUk4Szd5T0s3ZG1Zam1EUU1EaWdRRzhTaUw4ZE1SeDQyZURlbGQzUUpX?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55NF9GZkpqVF9STVhwaEhlV2ZYRHFqeDE2TXZYeWx0ZlJfTkpkbEQ4X2g2N2dTS2pjb1lCY2hkZGhZeVNIZktqeGVpNHNUZUdidzNJcUNldUdhU3l2MHJuVVUxWUo?oc=5)
-
----
-
-### [易氣喘是心血管病警號？10大強心肺有氧運動排名 榜首好過散步！](https://news.google.com/rss/articles/CBMiswNBVV95cUxOam1sTHBPMFZJV1VTOUVINU5CZjk2cFpYMTlEd0h3ODhIOHZDWjdHb3VYeDI4TmYxano3Vy0ycndqS2tBSk5VejNJcTVzeGRTRm5heWJicDVIWVFoQWRMYzRsYmxYVmhOOTdZZ3hBeWNQRFNDS3RseldoVk9Ra0ZvMThPNFBxRGFXWEw1STMtUE5teHFydnFRc0hmX0ZPSU9ieU9NVmxEZlFudHp3ZFVOWTVhbGRHU3o0THU4U0hqTkM0Z282VHEwQmNmOHBPbUVDVHozcDRfNnRBVUh4SnFOekhGTVdfbUtOZ1lmRGdvYVFqSV9mcUlFd3JIYU5NWkdES3ZPaGc2ekNLcjRubnhqeTlKbDFXUm83R0VTcllrYUtwQlNBWXdPOUNRWHVtdkl2ZHBvbjNUYjFvVU1fSFI5bVB0V3RFQ01lMnIzYXYwT1FXYTlIYmIzQjF6WVNKWnV3QVNlZXJrU0F6QVZWb01kRlRaZEppTnJqVnRvRFlqX2RhSHFrUTRQUk41dHVLRlZKLWtIN2c1emRLN1VJOG11bWZudWdLM0t1NUxJRU9rNTRTWjA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">氣喘</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiswNBVV95cUxOam1sTHBPMFZJV1VTOUVINU5CZjk2cFpYMTlEd0h3ODhIOHZDWjdHb3VYeDI4TmYxano3Vy0ycndqS2tBSk5VejNJcTVzeGRTRm5heWJicDVIWVFoQWRMYzRsYmxYVmhOOTdZZ3hBeWNQRFNDS3RseldoVk9Ra0ZvMThPNFBxRGFXWEw1STMtUE5teHFydnFRc0hmX0ZPSU9ieU9NVmxEZlFudHp3ZFVOWTVhbGRHU3o0THU4U0hqTkM0Z282VHEwQmNmOHBPbUVDVHozcDRfNnRBVUh4SnFOekhGTVdfbUtOZ1lmRGdvYVFqSV9mcUlFd3JIYU5NWkdES3ZPaGc2ekNLcjRubnhqeTlKbDFXUm83R0VTcllrYUtwQlNBWXdPOUNRWHVtdkl2ZHBvbjNUYjFvVU1fSFI5bVB0V3RFQ01lMnIzYXYwT1FXYTlIYmIzQjF6WVNKWnV3QVNlZXJrU0F6QVZWb01kRlRaZEppTnJqVnRvRFlqX2RhSHFrUTRQUk41dHVLRlZKLWtIN2c1emRLN1VJOG11bWZudWdLM0t1NUxJRU9rNTRTWjA?oc=5)
-
----
-
-### [小朋友轉季流鼻水咳唔停？拆解感冒/鼻敏感分別 附噴鼻劑使用貼士｜健康專訪](https://news.google.com/rss/articles/CBMi-gNBVV95cUxPUG1ENUY3VkxqVlRSVEtLeGlCc2pMX0llU2I0Q3J0TV80WGI0bU9iLWE1UXpTRzF5LVhCYjhUT3dzaGtXMDl5amtvOXFmcWVZTXJXd0hPbGJPSWJyX2NFZmNZTUN4enJ1aUczQTN5bDhCWmN3bDExWWw4cWF0NlRCMmx3QWNTdmJ3RUQ3dTl3d0tpNFJMQ3hPT2UxYWRxQ0V5MlVIYnEtNTBiNElqV0tGSWJHLXBpUEFuODh6TmxzTEZkanRPT05WLTFUVmFHYnU5bWdfZmxzRlFKNFZ2OHMtekRQQ2ViT252NmtpVmNMZ3J3aWZaMG5vSWFjdHYwTUN5MHpxTXBLb2lOaklkanQzaWNDcnVzNkJwMVpQREZ1N0lOYjM5dXNLSU9nUDR5WGtob1E4ZHQyOWRuUDFwaG8xY0NUT1dXRVZoQkZ5QURrM1lVN1p6QUVCYWVmZ08yU0xCQTFiZzZLR2dmTDdOUVlIdWZ1RW50ZUl5U3d3bHVDZlNyQ2VXSVhVNGc0dEZQVWVUTTFpWHdkZEFrTmcyUUhiWEdPWjZ0MTl3UWhsdWZGOGtNb25HcnlYSWU5MzdHQVhFT2xIMXAza2NNdnRoY1RfaFhHSnM4SGlGTnpERVRFQ2NOTFBLb2pVWklqajJhVEVxVkVNUEVqeGtrUdIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
-
-來源: [singtao.ca](https://news.google.com/rss/articles/CBMi-gNBVV95cUxPUG1ENUY3VkxqVlRSVEtLeGlCc2pMX0llU2I0Q3J0TV80WGI0bU9iLWE1UXpTRzF5LVhCYjhUT3dzaGtXMDl5amtvOXFmcWVZTXJXd0hPbGJPSWJyX2NFZmNZTUN4enJ1aUczQTN5bDhCWmN3bDExWWw4cWF0NlRCMmx3QWNTdmJ3RUQ3dTl3d0tpNFJMQ3hPT2UxYWRxQ0V5MlVIYnEtNTBiNElqV0tGSWJHLXBpUEFuODh6TmxzTEZkanRPT05WLTFUVmFHYnU5bWdfZmxzRlFKNFZ2OHMtekRQQ2ViT252NmtpVmNMZ3J3aWZaMG5vSWFjdHYwTUN5MHpxTXBLb2lOaklkanQzaWNDcnVzNkJwMVpQREZ1N0lOYjM5dXNLSU9nUDR5WGtob1E4ZHQyOWRuUDFwaG8xY0NUT1dXRVZoQkZ5QURrM1lVN1p6QUVCYWVmZ08yU0xCQTFiZzZLR2dmTDdOUVlIdWZ1RW50ZUl5U3d3bHVDZlNyQ2VXSVhVNGc0dEZQVWVUTTFpWHdkZEFrTmcyUUhiWEdPWjZ0MTl3UWhsdWZGOGtNb25HcnlYSWU5MzdHQVhFT2xIMXAza2NNdnRoY1RfaFhHSnM4SGlGTnpERVRFQ2NOTFBLb2pVWklqajJhVEVxVkVNUEVqeGtrUdIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
-
----
-
-### [小朋友轉季流鼻水咳唔停？拆解感冒/鼻敏感分別 附噴鼻劑使用貼士｜健康專訪](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVkxtQm5tTFNnZUx1MW92NHExTTl0VnNIbEFHUHVVMm9hS3VudmxKZXJhMm9MV19oa1I4akpMcHVGemZZUDIwcUU3R29FT1J4c0tjYmZVSHFqSS1fVWN6TTBDWUh3REg1SE01UERMTFQ5enMwT0ZPTUxiZi11Z3ljVGZHc054UVhCdHNfS3Q3X1ZlMktJc3djeGxsR0NSdExQYWpCVDhYUEpWMFVBUnFZUzFSSjNNZXk4UV9FNkV4RUtNYWd5TlltV19UcVExcUxHdG1Bd3B6b0otZV9YTFQ0bjMxUFdkbDN2d1hQODhva0FEbWt1cnA2MURDdjYtTlcyY0xnMnFGUmtqQnZiN1JPS1RWd0xpb2kyMGVRbW5SS0hTSWpDaEpkSEIyS0Z1bmJaYmd0N3JISFhKYUpXOHVaRkU4U3ktcllNVzI2N0RqQTUyWDlaNHZxSNIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
-
-來源: [singtao.ca](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVkxtQm5tTFNnZUx1MW92NHExTTl0VnNIbEFHUHVVMm9hS3VudmxKZXJhMm9MV19oa1I4akpMcHVGemZZUDIwcUU3R29FT1J4c0tjYmZVSHFqSS1fVWN6TTBDWUh3REg1SE01UERMTFQ5enMwT0ZPTUxiZi11Z3ljVGZHc054UVhCdHNfS3Q3X1ZlMktJc3djeGxsR0NSdExQYWpCVDhYUEpWMFVBUnFZUzFSSjNNZXk4UV9FNkV4RUtNYWd5TlltV19UcVExcUxHdG1Bd3B6b0otZV9YTFQ0bjMxUFdkbDN2d1hQODhva0FEbWt1cnA2MURDdjYtTlcyY0xnMnFGUmtqQnZiN1JPS1RWd0xpb2kyMGVRbW5SS0hTSWpDaEpkSEIyS0Z1bmJaYmd0N3JISFhKYUpXOHVaRkU4U3ktcllNVzI2N0RqQTUyWDlaNHZxSNIBkgFBVV95cUxNVGlZazFwdHpPMU5wdENndTFEd25HaVJhbkNkcnpqMXREZVJNc3VHYU16UElGdFRLN2hHZGdlZ3BmXzNtT2h4MlJ6S0l3Vjh2aG5nSmZGOTdsQm5kTW93LVlva2ZZVHNmV2Nac1Z4YnU4RjVUamJxUzlNM3cyTjlxRzJJVGU0YVI0Ni1Yc0hDQXQ1Zw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Zanamivir 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Zanamivir 相關新聞
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-23
 
 ## 相關新聞（50 則）
 
+### [嗅覺變差別當成感冒 鼻內視鏡抓出真兇息肉 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWGktWFRnLTNWMjlua3h6S3pVQUxqZ0xueVBsZHppLW5NSDloRTNzVUxZSFlQTHBfNHZGQ05QNVk2ajFvU2lxem55MkozOFBOMllZRmQ0SEVJTkRON2RROXMtbVc5aHhpWUltbg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWGktWFRnLTNWMjlua3h6S3pVQUxqZ0xueVBsZHppLW5NSDloRTNzVUxZSFlQTHBfNHZGQ05QNVk2ajFvU2lxem55MkozOFBOMllZRmQ0SEVJTkRON2RROXMtbVc5aHhpWUltbg?oc=5)
+
+---
+
 ### [流感肆虐切勿等中招 醫生推介5大抗流感食材 輕鬆增強免疫力](https://news.google.com/rss/articles/CBMimgNBVV95cUxPLUh6Qk9BTFBBTHQwMUhmRlh1RUhELWVJTHg5eUpsUkwyRUJTRzNjT3d2dEJrX2dueWw2NjdWYUVGVUlURFBKVUF6X2t5OHhBUEJyWXBCRzRXZW9wNm1xM2JocDNqUGhzQzkxTjFMMVNEWGRjV2ZEMWRJZ0tRR3JSYnE4NEszRDdjNW1IZkVkeGdJaUZJVy1oRUVNR3lJTWFZR2RSNU9YTWpRVEowaEkwaGpyaUhIOGdPa1NlbGRSbWhvTVNxaW5lZHBSdlFvdXR0V2t3MHpZTGtEeWVVNUJsRWNrT3dDQnI4MndWVDh1VmxmVnNfNE1VSkdNcm55UXB1dWVWSjBhTGFvYzhvSzR6VHpHdTFrcmdsa1A4UUx5S21CYjMtS1I3c2N4TFBSbnB1MmZ5bXlwQS1ud2FvNEh5aGp1S1oyaExnemk3OVg5akh1SWpWdkVPb3hFRE5rLXFlcUpsSHVKSERZQ0R4a1hpSEh3M195eVNkb21fRll3TTVXUjhqdTFOQkZQd0hFaGM5aFRPWTE4VE5PQQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">流感</span>
@@ -53,6 +63,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BYlFIY3QxWnpYWVpWRGJsYTJ2NzRyMkZPYkpSMng0cE9VWjNUcmoza2N3eDg1cUg3c0w1T093Y0s0UVZocXR1RE5SQmg2ZE5uNmc4ZWJ5NlljMUJINzhEOHVlaUc3SF9oREFn?oc=5)
+
+---
+
+### [影音／感冒吃藥遲遲不好？鼻塞、黃鼻涕、嗅覺變差 當心罹這疾病下場慘！](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nTGNPNWRGQzkwTWJLUHFLM2Nja1REWnZrcFdybnFIRUk4Szd5T0s3ZG1Zam1EUU1EaWdRRzhTaUw4ZE1SeDQyZURlbGQzUUpX?oc=5)
+
+2026-12-21 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nTGNPNWRGQzkwTWJLUHFLM2Nja1REWnZrcFdybnFIRUk4Szd5T0s3ZG1Zam1EUU1EaWdRRzhTaUw4ZE1SeDQyZURlbGQzUUpX?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [Heho健康](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Yd1VGS0VENGRJXzJLbHlrN0JQdWZoT1VZRXhlSXhJQWt1Y0JGWC1rMUtEOGhLRUthYnI1QU8zZU5VZ2UwRWt1V1Z3?oc=5)
-
----
-
-### [感冒後久咳睡不著！醫揭危險徵兆 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PRExWN0lvR3p5Zk1YaHNTQ0NSd1hUV0tiWU5HRm4xT0EzXzFRcy1yLS1iaVJUQ3JjNnc2TTVvQUhhYzV4OVBBelpOMVVyei1mdTc2MWRGR3dLVEFq?oc=5)
-
-2026-12-13 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PRExWN0lvR3p5Zk1YaHNTQ0NSd1hUV0tiWU5HRm4xT0EzXzFRcy1yLS1iaVJUQ3JjNnc2TTVvQUhhYzV4OVBBelpOMVVyei1mdTc2MWRGR3dLVEFq?oc=5)
-
----
-
-### [感冒鼻塞 鼻炎 吃芥菜就能通❗為什麼山東人冬天必吃芥菜](https://news.google.com/rss/articles/CBMid0FVX3lxTE14ZnBNRVBva0NlM0Q4ejVkZjNXV3Jnb05UN1VVdkJzUDQzcUlGMnpDMUNpWVBaOGswdnFaQ0JJNG45TG9iYXVVNXRuNGdjTm1kRnNmc2xlY25iNUFqTEtIVW0wVDRSOE9hR1JTQmN6MWp0X0FWT3lZ0gF8QVVfeXFMUGVTYlppaVc1bHd1N0EwTEhVZXd2MmxEVFYxd2d6M2REOGQtOXUzVHg0RlFsemplYVVTTlU1ZjFaem1wLUo1Vi1zYURzUlc1T3hkWUpOVE1feGJJSFBiLVpKQ2h5NjZkNzVEdTcybHJWRGE1aWhsQ0F1RVNzcQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">鼻炎</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [禁闻网](https://news.google.com/rss/articles/CBMid0FVX3lxTE14ZnBNRVBva0NlM0Q4ejVkZjNXV3Jnb05UN1VVdkJzUDQzcUlGMnpDMUNpWVBaOGswdnFaQ0JJNG45TG9iYXVVNXRuNGdjTm1kRnNmc2xlY25iNUFqTEtIVW0wVDRSOE9hR1JTQmN6MWp0X0FWT3lZ0gF8QVVfeXFMUGVTYlppaVc1bHd1N0EwTEhVZXd2MmxEVFYxd2d6M2REOGQtOXUzVHg0RlFsemplYVVTTlU1ZjFaem1wLUo1Vi1zYURzUlc1T3hkWUpOVE1feGJJSFBiLVpKQ2h5NjZkNzVEdTcybHJWRGE1aWhsQ0F1RVNzcQ?oc=5)
 
 ---
 

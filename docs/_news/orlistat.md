@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Orlistat 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/orlistat/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Orlistat 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Orlistat 有什麼相關新聞？">
-<strong>Orlistat</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Orlistat</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [衞生署嚴厲打擊非法銷售未經註冊抗肥胖症藥物](https://news.google.com/rss/articles/CBMidEFVX3lxTFB2a3dlN09MOWc3R0lsVkhyZFdObXktOWdMNjB4TmozUU05eXFOWGtITDFwR2U2WS05ekloc0pQUzJZTVhPUTdra2lBZ2lMN3Z4MzI0ajVwd0tLZnhTSjdPR05xRWhCTmJrUlMyUWVjczlPUnRS?oc=5)
+
+2026-12-24 <span class="news-indication-tag">肥胖症</span>
+
+<span class="news-basis">對應：「肥胖症」→ 原適應症</span>
+
+來源: [風火輪傳媒有限公司](https://news.google.com/rss/articles/CBMidEFVX3lxTFB2a3dlN09MOWc3R0lsVkhyZFdObXktOWdMNjB4TmozUU05eXFOWGtITDFwR2U2WS05ekloc0pQUzJZTVhPUTdra2lBZ2lMN3Z4MzI0ajVwd0tLZnhTSjdPR05xRWhCTmJrUlMyUWVjczlPUnRS?oc=5)
+
+---
 
 ### [注意！「青少年肥胖」日後罹大腸癌機率高 較常人多2倍](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UazM2Y3h5ZXhqcGwxUzNBNWJYaHBxR080Z3AyYVFPUE0zZno0VmdCRjN0RFhhUi1VTUQ2U3NmY0xyY3FWdUE?oc=5)
 

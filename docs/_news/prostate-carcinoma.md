@@ -3,9 +3,9 @@ layout: default
 title: "攝護腺癌 (prostate carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "攝護腺癌 (prostate carcinoma) 的相關健康新聞報導。6 則新聞、2 個相關藥物。"
+description: "攝護腺癌 (prostate carcinoma) 的相關健康新聞報導。7 則新聞、2 個相關藥物。"
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # 攝護腺癌 (prostate carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="攝護腺癌 (prostate carcinoma) 有什麼相關新聞？">
-<strong>攝護腺癌 (prostate carcinoma)</strong> 目前有 <strong>6 則</strong>相關新聞報導，2 個相關藥物。
+<strong>攝護腺癌 (prostate carcinoma)</strong> 目前有 <strong>7 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
+
+### [PSMA-PET 翻轉攝護腺癌診斷 專家提醒陰性仍難排除微轉移 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNc2tkM3RYSUVfbHRtaHBrWUdxOFo0UHAxNFR5VkRIT0pRLWdzdk1BemRUeUpqajdjcWhENjd2ZDVkTEtJc3M4UHNpWVRFVEFPMVI0SFFDd3RxQkJqUFNRYWp6cG9sTWxweGhGSFREYW13X2tmbHQzZnJMTTVCdlRrODBZQV9EV29UdGIzeldrNVJDR1BKNThPSk1qVGhJQ1VlTC1GS3Z3dmNEMjhleFllRlMzRjExbV9rZHVJVHBnTlFINXJSd3poZVE5OEpuaGdxSFRtdkQ4ZHp1cTdYMGZzM3dCaDBYZ3RuMjZrSzl6bC1mdGw5T01vdkIwR2NlLUZSTzdpeE5Udmt5bzExM2ZnZll1U0k2UExxY2tQMlJiT3hoN0NNNHdIYWxJUzNJWFMzTWpEXzBiY1lXMnBvTDRjcVQ5SHA?oc=5)
+
+2026-12-24
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNc2tkM3RYSUVfbHRtaHBrWUdxOFo0UHAxNFR5VkRIT0pRLWdzdk1BemRUeUpqajdjcWhENjd2ZDVkTEtJc3M4UHNpWVRFVEFPMVI0SFFDd3RxQkJqUFNRYWp6cG9sTWxweGhGSFREYW13X2tmbHQzZnJMTTVCdlRrODBZQV9EV29UdGIzeldrNVJDR1BKNThPSk1qVGhJQ1VlTC1GS3Z3dmNEMjhleFllRlMzRjExbV9rZHVJVHBnTlFINXJSd3poZVE5OEpuaGdxSFRtdkQ4ZHp1cTdYMGZzM3dCaDBYZ3RuMjZrSzl6bC1mdGw5T01vdkIwR2NlLUZSTzdpeE5Udmt5bzExM2ZnZll1U0k2UExxY2tQMlJiT3hoN0NNNHdIYWxJUzNJWFMzTWpEXzBiY1lXMnBvTDRjcVQ5SHA?oc=5)
+
+---
 
 ### [6旬男罹早期攝護腺癌 奈米刀治療保「性」福](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeENKY1ZXZ1ZkTDItR1dkMzlYN05vTmlPeFY2dXY4aXFwRi1BYmpPSVkwUFN0T29leU5aVURDX2tyc1V4Xzk3dGllbUhkX0xWbEl5bDdCMFFkd0JSQ0prcDlHSXFlam4xOE5zR2VBLW5JRENPMUJpNjhXR2RCX3R5cXJlVml6WHdGQ3l4ZVc3LTNjYTg4WTQ5V0VWd3hVVHdqclJjRUpYbkRzU2dkTUp4d0dYV1I4TWVlSTQ2NDJfTHRDVVlLdE1paG1ISk9RdlF0R3I5YUU1UFM2U21pZ2tZ?oc=5)
 

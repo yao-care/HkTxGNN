@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Degarelix 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/degarelix/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Degarelix 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Degarelix 有什麼相關新聞？">
-<strong>Degarelix</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Degarelix</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/degarelix/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [PSMA-PET 翻轉攝護腺癌診斷 專家提醒陰性仍難排除微轉移 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNc2tkM3RYSUVfbHRtaHBrWUdxOFo0UHAxNFR5VkRIT0pRLWdzdk1BemRUeUpqajdjcWhENjd2ZDVkTEtJc3M4UHNpWVRFVEFPMVI0SFFDd3RxQkJqUFNRYWp6cG9sTWxweGhGSFREYW13X2tmbHQzZnJMTTVCdlRrODBZQV9EV29UdGIzeldrNVJDR1BKNThPSk1qVGhJQ1VlTC1GS3Z3dmNEMjhleFllRlMzRjExbV9rZHVJVHBnTlFINXJSd3poZVE5OEpuaGdxSFRtdkQ4ZHp1cTdYMGZzM3dCaDBYZ3RuMjZrSzl6bC1mdGw5T01vdkIwR2NlLUZSTzdpeE5Udmt5bzExM2ZnZll1U0k2UExxY2tQMlJiT3hoN0NNNHdIYWxJUzNJWFMzTWpEXzBiY1lXMnBvTDRjcVQ5SHA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「攝護腺癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNc2tkM3RYSUVfbHRtaHBrWUdxOFo0UHAxNFR5VkRIT0pRLWdzdk1BemRUeUpqajdjcWhENjd2ZDVkTEtJc3M4UHNpWVRFVEFPMVI0SFFDd3RxQkJqUFNRYWp6cG9sTWxweGhGSFREYW13X2tmbHQzZnJMTTVCdlRrODBZQV9EV29UdGIzeldrNVJDR1BKNThPSk1qVGhJQ1VlTC1GS3Z3dmNEMjhleFllRlMzRjExbV9rZHVJVHBnTlFINXJSd3poZVE5OEpuaGdxSFRtdkQ4ZHp1cTdYMGZzM3dCaDBYZ3RuMjZrSzl6bC1mdGw5T01vdkIwR2NlLUZSTzdpeE5Udmt5bzExM2ZnZll1U0k2UExxY2tQMlJiT3hoN0NNNHdIYWxJUzNJWFMzTWpEXzBiY1lXMnBvTDRjcVQ5SHA?oc=5)
+
+---
 
 ### [跨越千里送礼物陪吃圣诞餐 沙巴青年义工送爱多毛症养女 - 暖势力 - 最新文章 - Sin Chew](https://news.google.com/rss/articles/CBMid0FVX3lxTFAya0M0bkJ2ejFRY0s5Y09wa1FjVGprdFlxOFNSTldFR0xKanNHczlSakVjeDZnZV8zQkRCTnZYb3NrV3lRM2hGV0JUeTNlcXpIWTE1dEhuZUpYbEdkZ1llMElNVnVVOTlpLWpDNjBBWjRsQ2FVdktV?oc=5)
 
