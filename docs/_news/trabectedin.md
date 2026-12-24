@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Trabectedin 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Trabectedin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Trabectedin 有什麼相關新聞？">
-<strong>Trabectedin</strong> 目前有 <strong>47 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Trabectedin</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/trabectedin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（47 則）
+## 相關新聞（50 則）
+
+### [乳癌迎標靶新時代 抗體藥物複合體改寫微量表現治療策略 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOcFc5N2Z1ajl4bkltUnRfX000ekVWZFdKc0JiLXYzNWdPVUZkQjVoRGgwZWlvaWVTVWtlbF9vN0RXYlpJUGZrTFd5TDdlazlvVHhNMzRBZ2lnUk1SQ3Y3Unkta0tVanlaektvM1JwZ3RMZDdYRm14WW03dXE3TWtnY245Z2NOUkxSYUVRaC1DbzZ0Yl9lUnpRemtBR1B3TkYxMjRYbHBuQTRnakNITF84LXNKUFFTN1VUeHdTdkNHSWJ2OFFYSWFYLW9fdURwUFNiQjZFNEQ3bWlXckpDRTI2eDJZVFBSb1Z5bzZvYVIyUlN6Wl8xSXAyTE9PRl93X2RDMERjVzJoSjUwWmNuY2NPQ3ZHcmx0cU1CSjAzWXBOcnd6YmZqY1R3MDdxdVpiWUVEOVQtbmhfb1NWMHFlbk5kVWJOdjNqeWl1ODR6a2trdE1jaDRXS1pPVHVPREhfX2YwNk54b1lUTERIZ1VZc09RQ05PdjE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOcFc5N2Z1ajl4bkltUnRfX000ekVWZFdKc0JiLXYzNWdPVUZkQjVoRGgwZWlvaWVTVWtlbF9vN0RXYlpJUGZrTFd5TDdlazlvVHhNMzRBZ2lnUk1SQ3Y3Unkta0tVanlaektvM1JwZ3RMZDdYRm14WW03dXE3TWtnY245Z2NOUkxSYUVRaC1DbzZ0Yl9lUnpRemtBR1B3TkYxMjRYbHBuQTRnakNITF84LXNKUFFTN1VUeHdTdkNHSWJ2OFFYSWFYLW9fdURwUFNiQjZFNEQ3bWlXckpDRTI2eDJZVFBSb1Z5bzZvYVIyUlN6Wl8xSXAyTE9PRl93X2RDMERjVzJoSjUwWmNuY2NPQ3ZHcmx0cU1CSjAzWXBOcnd6YmZqY1R3MDdxdVpiWUVEOVQtbmhfb1NWMHFlbk5kVWJOdjNqeWl1ODR6a2trdE1jaDRXS1pPVHVPREhfX2YwNk54b1lUTERIZ1VZc09RQ05PdjE?oc=5)
+
+---
+
+### [研究：高強度間歇運動後血清 抑制三陰性乳癌細胞最多29%](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBILVAxZTRFV0N4SkJLcllwTTNicXY1XzFOR01aOG03UGFQX3F1d2dyUDk0ajdPREw0WFVsX3pHWlI4cklXU1Y0eElJMHJjdFR1ajdJ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">三陰性乳癌</span>
+
+<span class="news-basis">對應：「三陰性乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBILVAxZTRFV0N4SkJLcllwTTNicXY1XzFOR01aOG03UGFQX3F1d2dyUDk0ajdPREw0WFVsX3pHWlI4cklXU1Y0eElJMHJjdFR1ajdJ?oc=5)
+
+---
+
+### [日本醫院發表乳癌BNCT臨床成果 8例腫瘤皆縮小、半數影像病灶消失 - LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSmJ2c0pFbGdYMHdmcUpmZU85LXRDY1R6bnRBblJhcWswOTRNNnd3R3BFS0luN0FXbFNQbGowTzN6NDJSekltRWRZNDV4M0k2SXBuSGJacDFTMTZGTmxXY29ZdFc1cmplcWtGRlJoQjBaaEQyRjVpbjB4NUswN09YTWJCNGFya05iMy14b1Y5REVZMGFRQWxWSWxaVmJHejBxNS1DU2ljTmFrV2otX2VDZGEzYndQdkxaRlZzbXNoaTlSWklYZGQ2WjRDMV9iSWxRcnIxZDk5bTZOYVRZV2s1aU1GR0o4blIxc3hSMXl6QjJBQ0p6OVV3emhxd0JOUWk2ZGpLMmluREdsbUNmSUlGQktlU1JQSGw0QkJoeWEzcG56UXJleHJOYVRlbnB2MGpkdTRVdXp6cG84WXJsOVFfOWlTakowLWFyMEhOZDVmZXlkVm1QaUJoRGNKYzNNYWwtWHQtRg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSmJ2c0pFbGdYMHdmcUpmZU85LXRDY1R6bnRBblJhcWswOTRNNnd3R3BFS0luN0FXbFNQbGowTzN6NDJSekltRWRZNDV4M0k2SXBuSGJacDFTMTZGTmxXY29ZdFc1cmplcWtGRlJoQjBaaEQyRjVpbjB4NUswN09YTWJCNGFya05iMy14b1Y5REVZMGFRQWxWSWxaVmJHejBxNS1DU2ljTmFrV2otX2VDZGEzYndQdkxaRlZzbXNoaTlSWklYZGQ2WjRDMV9iSWxRcnIxZDk5bTZOYVRZV2s1aU1GR0o4blIxc3hSMXl6QjJBQ0p6OVV3emhxd0JOUWk2ZGpLMmluREdsbUNmSUlGQktlU1JQSGw0QkJoeWEzcG56UXJleHJOYVRlbnB2MGpkdTRVdXp6cG84WXJsOVFfOWlTakowLWFyMEhOZDVmZXlkVm1QaUJoRGNKYzNNYWwtWHQtRg?oc=5)
+
+---
+
+### [早期乳癌新藥 lidERA 試驗療效增近 3% 專家對合併療法持保留態度 - LIFE 生活網](https://news.google.com/rss/articles/CBMiugJBVV95cUxNNDlXbTlkYmxVaG4yQjhuZExTMGhsYndqbzRnRXBNMjdDQkxITjNiUEJBbkJUWkR5cGY2LUpKSE9DY0UtM1VXQy1TNXFLZlZQMVpQS0JzaG1TWTlJUjdwVE5GRFF4S3lNUjZPQnRNdkVFV0RPTEp0X2RHTEd3ZGdDTnppUTRlanlUOHpMV1hqQ0R1TFlQTDU0NGJuV2lzMy1XcXkyLTVXT3o0TE9JM3VUZDBhQndTLWI4RnBUYXlEOE0yZ21CbmNoOXJmRFhkblZ3cFBYcmV1VVZDdFNfSS10dW9mQkJvLTRBS1BuVEZCWlBEUkExd2FPTnh5MjJGQnVWanY0aGFXZldnLVZoTkRRcm9kRDZMb21CQ1VDMUV3OWloOU1xN1ZEYzRJNGsxUXlQZXFLRGZDLTI5Zw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiugJBVV95cUxNNDlXbTlkYmxVaG4yQjhuZExTMGhsYndqbzRnRXBNMjdDQkxITjNiUEJBbkJUWkR5cGY2LUpKSE9DY0UtM1VXQy1TNXFLZlZQMVpQS0JzaG1TWTlJUjdwVE5GRFF4S3lNUjZPQnRNdkVFV0RPTEp0X2RHTEd3ZGdDTnppUTRlanlUOHpMV1hqQ0R1TFlQTDU0NGJuV2lzMy1XcXkyLTVXT3o0TE9JM3VUZDBhQndTLWI4RnBUYXlEOE0yZ21CbmNoOXJmRFhkblZ3cFBYcmV1VVZDdFNfSS10dW9mQkJvLTRBS1BuVEZCWlBEUkExd2FPTnh5MjJGQnVWanY0aGFXZldnLVZoTkRRcm9kRDZMb21CQ1VDMUV3OWloOU1xN1ZEYzRJNGsxUXlQZXFLRGZDLTI5Zw?oc=5)
+
+---
+
+### [澳洲研究發現現有乳癌藥新用途 可望抑制三陰性乳癌擴散 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWGJCS3AwQjF6YmpLVDRhN0F5OElYWW5yUC1rd2k3ZVNsdXk4YW5GWjZocGtUdGZQempEblU1SXhPRTltQ0xNdWFnOEhybW1zSU1kT0lna3JIMU5VZzNNblRlc1VfV2tmMUoxc0huNnZKNFJmZ200SmwxNmtmODcza2ljbnpIdVl4cEliTzN1RU9zeE1teERrUnFqMjM2SjcxZGR0Znlna1g3TjRTZVdKczY0RnNJTDFJS1B1QU5tb2w4TFQzbWxuWmxaT0E3WnJOQzN6UVprUTRidWtNVzBXNXhtZ0lyc3B0ZXpfWFZ1MWt0eS1abGdqYUhyZHgySEN0R0gweFY2bXZwN3V3RmlnUkhCcHNkY2ZqSWlOb19wT2dMblp0a1M2VGU0Q08wb2w2WnlOWUVYdjVBaGNQZlBLTklnSEpBbFpxTExEbFU0VEtpLXppcldLMHJoNFVUTWFvNXkxa2dmVDk5OVlqdm9rUW0yQTg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWGJCS3AwQjF6YmpLVDRhN0F5OElYWW5yUC1rd2k3ZVNsdXk4YW5GWjZocGtUdGZQempEblU1SXhPRTltQ0xNdWFnOEhybW1zSU1kT0lna3JIMU5VZzNNblRlc1VfV2tmMUoxc0huNnZKNFJmZ200SmwxNmtmODcza2ljbnpIdVl4cEliTzN1RU9zeE1teERrUnFqMjM2SjcxZGR0Znlna1g3TjRTZVdKczY0RnNJTDFJS1B1QU5tb2w4TFQzbWxuWmxaT0E3WnJOQzN6UVprUTRidWtNVzBXNXhtZ0lyc3B0ZXpfWFZ1MWt0eS1abGdqYUhyZHgySEN0R0gweFY2bXZwN3V3RmlnUkhCcHNkY2ZqSWlOb19wT2dMblp0a1M2VGU0Q08wb2w2WnlOWUVYdjVBaGNQZlBLTklnSEpBbFpxTExEbFU0VEtpLXppcldLMHJoNFVUTWFvNXkxa2dmVDk5OVlqdm9rUW0yQTg?oc=5)
+
+---
 
 ### [華上生醫拚明年1月下旬上櫃　乳癌藥帶動營收年增逾10倍](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fd09iWlpyQTR2clJUcVBzRVNFNC05cTROempxdmhMNE9RUEJ0bXJCbUxTR3cxekdzN2k0RTlnaUVDWFYxTTVZZFZxVHB2QWprbVHSAVBBVV95cUxOdjFsZkRlY044S3J4d1JhWFl6c29qSzJFcWY1ZDYtVTBMdnUzWExaX29OZjhoUFl3b0NqN0V0a2w0d0pfOHpFQUpLM1YyMGJJTQ?oc=5)
 
@@ -52,6 +102,46 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xaEZGOEdWcVB6ek1BUDRFcUJkTXV1WEM0N0RWcmktUW85UE9nNWxVWGt2RWktZUVwUHFHZ3ZGVFVIVmw4VUpWWl8yTnBqOUZIU21TSnBpRGJvRC1YS2FLZ0VrM0U?oc=5)
+
+---
+
+### [早期三陰性乳癌減藥新契機 免疫標記助高反應患者免受重度化療 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPalNfSVVmc3hsSTcwMlhTUmlFNzM3RzdNOTV0UjgtX2t3ZlFMemcwTUw5U3g5ckJqSFVDalVhekZBUG9zeEd3dzFzRGlJcHBoemJlX3lMX0Y3cWdabVZUX1hqeXNfc256bGpPWlVLUGFPbTFMU0ktWW5uWDdRTW9LekFwQmlrbEpIaVpXQkhiUFVfclJCOXBnN2YxX2JqVElfenhlczhiVFBMUGpVbDR1U3p6RC1OMHhnOHRpdmJqMjdYanZ5dDJ6aHhsMFctV19IVGhrRjE5WHVaSmlfV19vMVBwSnZTZWFNb2ZXMmpReTdiV3dSbm9tenAxUkpIQVlYdjljVHlwLXRfTnBDWWFKS2dRRFlBbFlFNWJVemZPQVFjcUZjb0QtLThYdUNPNnhiemxxeVNURUtJdWdVUm04TmNfMU5kZ3I5NERHVFF0ZURqUGVQQzBLQmhzdGNnbnJ2d1c2a05XdG01d2RyRm9PUFV0SjAyWWdNTFM4VzhHUWtyRWVyMGlISkxuUlV0azJGVEhSS25KVlg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">三陰性乳癌</span>
+
+<span class="news-basis">對應：「三陰性乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPalNfSVVmc3hsSTcwMlhTUmlFNzM3RzdNOTV0UjgtX2t3ZlFMemcwTUw5U3g5ckJqSFVDalVhekZBUG9zeEd3dzFzRGlJcHBoemJlX3lMX0Y3cWdabVZUX1hqeXNfc256bGpPWlVLUGFPbTFMU0ktWW5uWDdRTW9LekFwQmlrbEpIaVpXQkhiUFVfclJCOXBnN2YxX2JqVElfenhlczhiVFBMUGpVbDR1U3p6RC1OMHhnOHRpdmJqMjdYanZ5dDJ6aHhsMFctV19IVGhrRjE5WHVaSmlfV19vMVBwSnZTZWFNb2ZXMmpReTdiV3dSbm9tenAxUkpIQVlYdjljVHlwLXRfTnBDWWFKS2dRRFlBbFlFNWJVemZPQVFjcUZjb0QtLThYdUNPNnhiemxxeVNURUtJdWdVUm04TmNfMU5kZ3I5NERHVFF0ZURqUGVQQzBLQmhzdGNnbnJ2d1c2a05XdG01d2RyRm9PUFV0SjAyWWdNTFM4VzhHUWtyRWVyMGlISkxuUlV0azJGVEhSS25KVlg?oc=5)
+
+---
+
+### [台康生技授權夥伴向美國FDA申覆 乳癌用藥150毫克規格待審](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JTnAwU1E0OHRWeDEya3hKcTdfcEdjSjE3OHpDOGJvZVhZSk5pemlzaFRtc294bmR4YzI2OW43ZnNQdklBT3lVYUw3SkxCVW1wQm5ZQXpSZi14d0Zqc1E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [鉅聞天下](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JTnAwU1E0OHRWeDEya3hKcTdfcEdjSjE3OHpDOGJvZVhZSk5pemlzaFRtc294bmR4YzI2OW43ZnNQdklBT3lVYUw3SkxCVW1wQm5ZQXpSZi14d0Zqc1E?oc=5)
+
+---
+
+### [乳癌試驗難落地資源匱乏國 專家籲診療準則因地制宜 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxQMmtkWUtRS3lrNHBGamJtNUdUWWdjRGtjeGd6NzRDMVQ5WXRzck02NmpwcjBxTUhtOE13WnlmVWZIN015OUJ4Z1JqZUdRVXVqT0Rhc3VDQmxSdGNjTlVJbHpoTENJZXBlaHV2dW1lbmtwZThxdjZ5VTBkV05fUjUtSko5bTJlTjZkSVl2ZjZaZFpJcFI1enE2N3ZLNm5UNU4tdUpyME56VU5wRDBTM3V2T1BfT0RGWVpGWjluTHNWTzc1Y1VGeHVWejJ1MFBCQUZDRTlJV3pSMl9kUmtzS2hYQjQyQzl2Zl9CaWJJRzdwc1hZM2RoZ1JWMnBKbXNERGpRTUptX1dod0J6cGwtdEVGYzF6OUNXTXNuc0k0aXZnM3IzbWhuTDlhc2tfR2I5Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxQMmtkWUtRS3lrNHBGamJtNUdUWWdjRGtjeGd6NzRDMVQ5WXRzck02NmpwcjBxTUhtOE13WnlmVWZIN015OUJ4Z1JqZUdRVXVqT0Rhc3VDQmxSdGNjTlVJbHpoTENJZXBlaHV2dW1lbmtwZThxdjZ5VTBkV05fUjUtSko5bTJlTjZkSVl2ZjZaZFpJcFI1enE2N3ZLNm5UNU4tdUpyME56VU5wRDBTM3V2T1BfT0RGWVpGWjluTHNWTzc1Y1VGeHVWejJ1MFBCQUZDRTlJV3pSMl9kUmtzS2hYQjQyQzl2Zl9CaWJJRzdwc1hZM2RoZ1JWMnBKbXNERGpRTUptX1dod0J6cGwtdEVGYzF6OUNXTXNuc0k0aXZnM3IzbWhuTDlhc2tfR2I5Zw?oc=5)
+
+---
+
+### [精準醫療抗乳癌！花蓮慈院分享最新資訊　為晚期患者帶來新希望](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZdjdOQTljbGVJMkVfSy1oQ3ljZWZjaW0wWXNweUZwWWtpU0xjcmtVczBocFRKS0VVbkdVOHUxMFU3WjlUTTVzRlljb1ZYRDEz0gFPQVVfeXFMTkVXenJMa3pJeC1KSGZ2RHJoOWhXTElKVmZMOUNMcXh2eG9mRDhkbGg2YTltWkdFa1Jhc1JwR3prMEJ5TWJONDYyeGxZWThPTQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZdjdOQTljbGVJMkVfSy1oQ3ljZWZjaW0wWXNweUZwWWtpU0xjcmtVczBocFRKS0VVbkdVOHUxMFU3WjlUTTVzRlljb1ZYRDEz0gFPQVVfeXFMTkVXenJMa3pJeC1KSGZ2RHJoOWhXTElKVmZMOUNMcXh2eG9mRDhkbGg2YTltWkdFa1Jhc1JwR3prMEJ5TWJONDYyeGxZWThPTQ?oc=5)
 
 ---
 
@@ -82,6 +172,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxPNl9fMURCWWhDaHlHUHBTUlI4MUVxc3B5NHlTcHIzSmoxRVdlQmsxYzBCN0UtcGVIUUwzZ09abW0tNDZiUmFRNk5HZ2c4YUFUcmpmMnhRUVV0ZmRQb2RlV3lzb1ZOZGZJRGFEWFY3ODRRTllTOGJ4RGF0M3p0a2JvT20xZFo4RHVBR3pyNHl2a0l4bWp0bkdRQmpNTkNIbmxIOVlyVWYyck5NMFZWZWE0UDlZb1VZVTMwcUdDcUNrOUFBWERMNXBzZHFoNG5DaWc0c3ZpN1ozemh4bFhOM3dmSlNBMzBWaFRYUzFtLWZlZlFlR0laa1c4VjBiUC0wTkZDd0x3LUVYY2t6RVpyeERySTRPNG5lUzE5aFplS2NHOWppaVdyakdzazNTUEt4aHVNVlBuZC02b3VTdWZhUFBPSkRNMkI?oc=5)
+
+---
+
+### [中年婦摸到硬塊…確診乳癌！「1作法」維持5個月　2.7公分腫瘤消失了](https://news.google.com/rss/articles/CBMiSEFVX3lxTE54WDJoMTB5Z1BrYkhtZUptV3dXQ3gyNHdJSE1ya2Rfa2R0eGVCc21UaHVwTG9vX0dVSFFicVZ1RGlmWVBwdUtVUtIBTEFVX3lxTE1JcWF3azZHUG1Bd3RaNDBzbkVQY25IS3JXLTlVSEpPdmpfSnJXSEdwdW9ldUl3enJyRnNYV2RwVHRwUzVLS0xnbk5TYVg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE54WDJoMTB5Z1BrYkhtZUptV3dXQ3gyNHdJSE1ya2Rfa2R0eGVCc21UaHVwTG9vX0dVSFFicVZ1RGlmWVBwdUtVUtIBTEFVX3lxTE1JcWF3azZHUG1Bd3RaNDBzbkVQY25IS3JXLTlVSEpPdmpfSnJXSEdwdW9ldUl3enJyRnNYV2RwVHRwUzVLS0xnbk5TYVg?oc=5)
 
 ---
 
@@ -432,76 +532,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dnhmMUMtMjB4Q0FaaUpFRjltdGVyQi1DV3E1MkF1YnlhcjRuY0ZDUE9qbWZVaXdjX3REZWpFR01NNGFxbjZRclc5Wi1SZnNtVEE?oc=5)
-
----
-
-### [異動股丨藥捷安康飆37% 推進乳腺癌藥III期試驗](https://news.google.com/rss/articles/CBMiygJBVV95cUxOTHBYdjdxSmhvWm9Gd21aOEZJeWozMTZzamViYVFwWXNFRjVrbVRXYmVKQmhzWkhWXzhETkZDTnBablhXTFpqV3VPUHRXT1V3bFZuWUtMWXJsaVZCRmREU2t3T0FMZ2QyYmNLWU9oZVZNMG1ZdTVIQXBmZlpNekRPX1Nnb1hFa3ZKdDRYWmgxTURVcGZWdlBuMDhYTWJieFI4UF9TX1J0TVoxVzNoUVhSN0ZnWDRWSWRoOTU2b0NreUlBa0JxRWJPVnp2eW5EWkJiOWhVNUhqSXFURTZSb1c1SFRYZU41LTJvWlphU1I0SlNDMnlBRk8tUlRyaHF1M3NVU1VHWFlEV3hxVjhDdEFSNzdlalBlT3gwLUVMLVZhdEVoYzJObG9TVFBYYlowRndsRHFGd3RndEsyWE1wRlZmeXZOZHF6QkttRnc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [信報網站](https://news.google.com/rss/articles/CBMiygJBVV95cUxOTHBYdjdxSmhvWm9Gd21aOEZJeWozMTZzamViYVFwWXNFRjVrbVRXYmVKQmhzWkhWXzhETkZDTnBablhXTFpqV3VPUHRXT1V3bFZuWUtMWXJsaVZCRmREU2t3T0FMZ2QyYmNLWU9oZVZNMG1ZdTVIQXBmZlpNekRPX1Nnb1hFa3ZKdDRYWmgxTURVcGZWdlBuMDhYTWJieFI4UF9TX1J0TVoxVzNoUVhSN0ZnWDRWSWRoOTU2b0NreUlBa0JxRWJPVnp2eW5EWkJiOWhVNUhqSXFURTZSb1c1SFRYZU41LTJvWlphU1I0SlNDMnlBRk8tUlRyaHF1M3NVU1VHWFlEV3hxVjhDdEFSNzdlalBlT3gwLUVMLVZhdEVoYzJObG9TVFBYYlowRndsRHFGd3RndEsyWE1wRlZmeXZOZHF6QkttRnc?oc=5)
-
----
-
-### [藥捷安康乳癌新藥二期臨床收案達標 股價早盤跳空漲逾8% - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5ldFJIN2xVRmUyblhvenlGcEtXR2ZuWWl5aWFTTHRxcU5mSkVrMy1GcGlJRE5qVEtSRWtHYnV6NTZ1cThDSGpsOHp6dkFSaEQ5QmVucDlfM0t2Ync4V2hxR1VCQ2RqQ1lIWHo3bHZLb2Fyc0MtUHF3T3ln?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5ldFJIN2xVRmUyblhvenlGcEtXR2ZuWWl5aWFTTHRxcU5mSkVrMy1GcGlJRE5qVEtSRWtHYnV6NTZ1cThDSGpsOHp6dkFSaEQ5QmVucDlfM0t2Ync4V2hxR1VCQ2RqQ1lIWHo3bHZLb2Fyc0MtUHF3T3ln?oc=5)
-
----
-
-### [藥捷安康(02617.HK)替恩戈替尼聯合氟維司群治療經治失敗乳腺癌患者II期臨床完成入組](https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHlCVkNPWWZBS1V6RWVnZ19vQnMzOVRkWWp5NWRCRDdoWkhqZkwwRGQ0R01xSUpUMUxGSXZ6cDhySDBRc1dLZm5wajNhakRKbEJxQ2xIQlp1dUFGLU1PbFJqR01MWjB3WlY3QTY4c0ZudXo5TElQdFdCYVVPTTlMOXNuT0g?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHlCVkNPWWZBS1V6RWVnZ19vQnMzOVRkWWp5NWRCRDdoWkhqZkwwRGQ0R01xSUpUMUxGSXZ6cDhySDBRc1dLZm5wajNhakRKbEJxQ2xIQlp1dUFGLU1PbFJqR01MWjB3WlY3QTY4c0ZudXo5TElQdFdCYVVPTTlMOXNuT0g?oc=5)
-
----
-
-### [「乳房腫瘤穿刺良性」就安了？她拖6個月沒追蹤竟確診乳癌！醫破解「會痛才是癌」迷思：5警訊快就醫| 幸福熟齡X 今周刊 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE93c0RTT1JZSWM1ZU5yQWpvWWVoV0htX3g1Y3VwalNoSFZaSUpPZkREaEUybjgzd2dFVFZhTV93cHJFRGNSMC13b0Y0ZXRuVnFtX1REa01R?oc=5)
-
-2026-12-02 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE93c0RTT1JZSWM1ZU5yQWpvWWVoV0htX3g1Y3VwalNoSFZaSUpPZkREaEUybjgzd2dFVFZhTV93cHJFRGNSMC13b0Y0ZXRuVnFtX1REa01R?oc=5)
-
----
-
-### [良性腫瘤不管？醫曝乳癌3警訊](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3azlyOTJBTnFEZ3FhSTRya0E1NzdlZVkzWHlwNjBhRkpHMXJUR1pPOFloRDVrd0wyTjNjM2dRVHE4dVp2Q3dFamxDV3lHV1lzM2ZDVA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3azlyOTJBTnFEZ3FhSTRya0E1NzdlZVkzWHlwNjBhRkpHMXJUR1pPOFloRDVrd0wyTjNjM2dRVHE4dVp2Q3dFamxDV3lHV1lzM2ZDVA?oc=5)
-
----
-
-### [60歲抗癌網紅預錄影片宣告離世 抗乳癌4年笑看生死 臨終遺言：勇敢生活](https://news.google.com/rss/articles/CBMiugNBVV95cUxNQ0xKampSZUNRTHNTU25mX0pjUVd3MkxUSUpoQTN0bDd1YlI4UkI5QUpEdlBfandLdnhVUjNRcjBUaGpjUXl0RnlQOHU5Z3VnYXYySmFMM3dERVlxNGI3LXowd25kdjBQczdBQkdIMWdHVjhsdDk3ZlVaYXZDeTY2RGVTUHZhSVVDdUtpendwOHBUUTQzR2NvazIwUk9EQmhPWGRiZXl5WTUwUXEzc3JiU1BFdzB4MUdzQWE0djBsVVAzYXZFUFBacldpLXBaOHdnRS0tZjZMUk0wYWZiZ2RFbXcwenFVd1ktNEgzelBqdERTZFRZR1ozTWJIazJXR05ydmRDRGpSSTVvM1IyNVQ4WVRaNGRMTXRzbFowWVZ3cFZZS3JYM1RSREU3cW1tc2VzR1ZEc19PSkhqSFBQTGpac29yVHFDYUNiM0w5S0ZfSVJPY3JMSnQ5WjVzbGVJMVY4d3lFc0JOQmtudExIMHJvM1h4WVpTdmxDTF82QmN5dGtDMUVMRGx3dFZibElFVTY0SGhhZUd1Q3BUdzlVcXRDYk12S2EtM0tYT2V0SENoYVdMNjRZN2tHVmhn?oc=5)
-
-2026-11-30 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [星島頭條](https://news.google.com/rss/articles/CBMiugNBVV95cUxNQ0xKampSZUNRTHNTU25mX0pjUVd3MkxUSUpoQTN0bDd1YlI4UkI5QUpEdlBfandLdnhVUjNRcjBUaGpjUXl0RnlQOHU5Z3VnYXYySmFMM3dERVlxNGI3LXowd25kdjBQczdBQkdIMWdHVjhsdDk3ZlVaYXZDeTY2RGVTUHZhSVVDdUtpendwOHBUUTQzR2NvazIwUk9EQmhPWGRiZXl5WTUwUXEzc3JiU1BFdzB4MUdzQWE0djBsVVAzYXZFUFBacldpLXBaOHdnRS0tZjZMUk0wYWZiZ2RFbXcwenFVd1ktNEgzelBqdERTZFRZR1ozTWJIazJXR05ydmRDRGpSSTVvM1IyNVQ4WVRaNGRMTXRzbFowWVZ3cFZZS3JYM1RSREU3cW1tc2VzR1ZEc19PSkhqSFBQTGpac29yVHFDYUNiM0w5S0ZfSVJPY3JMSnQ5WjVzbGVJMVY4d3lFc0JOQmtudExIMHJvM1h4WVpTdmxDTF82QmN5dGtDMUVMRGx3dFZibElFVTY0SGhhZUd1Q3BUdzlVcXRDYk12S2EtM0tYT2V0SENoYVdMNjRZN2tHVmhn?oc=5)
-
----
-
-### [乳房腫瘤明明是良性！38歲女「半年後竟確診乳癌」醫揭關鍵原因](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IVVlvUHJkbEd4cnctMFVXbUdFWjFDUlhKYmRQSEVscV9TMkR4aUVka1Fod0ZTeHlkWS1wclZTMDQzZXNXOVFJM2hyaEpza2lIS3RYS25n?oc=5)
-
-2026-11-27 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IVVlvUHJkbEd4cnctMFVXbUdFWjFDUlhKYmRQSEVscV9TMkR4aUVka1Fod0ZTeHlkWS1wclZTMDQzZXNXOVFJM2hyaEpza2lIS3RYS25n?oc=5)
 
 ---
 

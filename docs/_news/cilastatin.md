@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cilastatin 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-24
 ---
 
 # Cilastatin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Cilastatin 有什麼相關新聞？">
-<strong>Cilastatin</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Cilastatin</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">鼻竇炎</span>
+
+<span class="news-basis">對應：「鼻竇炎」→ 預測適應症「鼻竇炎 (sinusitis)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
+
+---
+
+### [三生國健(688336.SH)：卡泰奇拜單抗注射液(皮下注射)慢性鼻竇炎伴鼻息肉適應症的上市申請獲得受理](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEhNMVp4N0oyN3F1LXdzT3dXYXJ2TVppalpFQjkyaTN6U1JhZGtHWGZCSFcteDE4d0pfRlAydDFvQmNWYW40NVlEZG9qYkxzSllHN29ORWIteG90RElGU292SWlVSEpzdXlQOVZ5TlJqa1BTakR6bDZqQjMxY3ZqbTY4dDNJRHB2bnpUSnFyalp3TlVMZC1PSTU0WWJEcVJzQnlydjFHNG4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">慢性鼻竇炎</span>
+
+<span class="news-basis">對應：「慢性鼻竇炎」→ 預測適應症「慢性鼻竇炎 (chronic rhinosinusitis)」（L5）</span>
+
+來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEhNMVp4N0oyN3F1LXdzT3dXYXJ2TVppalpFQjkyaTN6U1JhZGtHWGZCSFcteDE4d0pfRlAydDFvQmNWYW40NVlEZG9qYkxzSllHN29ORWIteG90RElGU292SWlVSEpzdXlQOVZ5TlJqa1BTakR6bDZqQjMxY3ZqbTY4dDNJRHB2bnpUSnFyalp3TlVMZC1PSTU0WWJEcVJzQnlydjFHNG4?oc=5)
+
+---
 
 ### [白安杭州開唱陪伴20年愛貓離世！強忍悲傷獻唱 支氣管炎沙啞自嘲「好想當伍佰老師」 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOTkdfenVZajBrbEE4NnV3M2xoLTVpMHhXM2s0Mmt1OFdjRE1sN2VTMVlvZzkta0xrbGxiY0tsTW5Gd085OG9nZWRPVV9UcnJlaFQyRUUzVXJGRUFNbGlONG4xUXZaZzNXcFdPZWUybXhBVE9neVB1ckdDQU9qQlMxakdJS3R6Mm9jZXJWSnFIYUNRdjNmN1lhZFhsd0ZzbTdiMFlOWFNlaTNWSHEyWW14VkNaaGR5WFBKV1ZJbGJYTzVoeTJKOWtBSUpvelYyUUtBQkI4dm5yZ3c5c1c1YnNXeU95UGlYdkJYTUtLR3o3dERtamNONDlRQUJLeUZ4dE9QWnBEbGhVai10eDU0VWxBa0ZuUEVfeEJ3Rk9hbWtEbmZmZFN6dUYwMnpuUnA0VTVuemE1UmpoMTFUX25qbExITFFPN3hFd052c3E4NU5oOG5IaDlER2M5N0pnLVlvZnE3UTZYeFJhcC1Sa05JakxFY3BkTmFzOUVoVWxPWEpzT2o0Smh1?oc=5)
 
@@ -70,16 +90,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「鼻竇炎」→ 預測適應症「鼻竇炎 (sinusitis)」（L5）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDRqUW9hNHI0QTdjUlZSSUVJdTlMN3lnY1FrQk00LVp0N2tESGlEUF9Wd1duUjZfOWJZbVByU2V4T1I4YXd1X1NYV3J2UnBub0k4Y1Q4LWM2NXc3UkFia2lMUkFoQkdic05pQkFweVVpQ3BtUXVNcVlQeU9wOFBLTDE0cTBNTWdBbVpGSTIzcFZhTEk?oc=5)
-
----
-
-### [「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">鼻竇炎</span>
-
-<span class="news-basis">對應：「鼻竇炎」→ 預測適應症「鼻竇炎 (sinusitis)」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
 
 ---
 

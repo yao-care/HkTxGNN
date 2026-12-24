@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Tetryzoline 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/tetryzoline/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Tetryzoline 相關新聞
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
+### [嗅覺變差別當成感冒 鼻內視鏡抓出真兇息肉 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWGktWFRnLTNWMjlua3h6S3pVQUxqZ0xueVBsZHppLW5NSDloRTNzVUxZSFlQTHBfNHZGQ05QNVk2ajFvU2lxem55MkozOFBOMllZRmQ0SEVJTkRON2RROXMtbVc5aHhpWUltbg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWGktWFRnLTNWMjlua3h6S3pVQUxqZ0xueVBsZHppLW5NSDloRTNzVUxZSFlQTHBfNHZGQ05QNVk2ajFvU2lxem55MkozOFBOMllZRmQ0SEVJTkRON2RROXMtbVc5aHhpWUltbg?oc=5)
+
+---
+
 ### [保健》抗憂鬱藥混感冒藥 「血清素症候群」上門](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BYlFIY3QxWnpYWVpWRGJsYTJ2NzRyMkZPYkpSMng0cE9VWjNUcmoza2N3eDg1cUg3c0w1T093Y0s0UVZocXR1RE5SQmg2ZE5uNmc4ZWJ5NlljMUJINzhEOHVlaUc3SF9oREFn?oc=5)
 
 2026-12-21 <span class="news-indication-tag">感冒</span>
@@ -42,6 +52,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BYlFIY3QxWnpYWVpWRGJsYTJ2NzRyMkZPYkpSMng0cE9VWjNUcmoza2N3eDg1cUg3c0w1T093Y0s0UVZocXR1RE5SQmg2ZE5uNmc4ZWJ5NlljMUJINzhEOHVlaUc3SF9oREFn?oc=5)
+
+---
+
+### [影音／感冒吃藥遲遲不好？鼻塞、黃鼻涕、嗅覺變差 當心罹這疾病下場慘！](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nTGNPNWRGQzkwTWJLUHFLM2Nja1REWnZrcFdybnFIRUk4Szd5T0s3ZG1Zam1EUU1EaWdRRzhTaUw4ZE1SeDQyZURlbGQzUUpX?oc=5)
+
+2026-12-21 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nTGNPNWRGQzkwTWJLUHFLM2Nja1REWnZrcFdybnFIRUk4Szd5T0s3ZG1Zam1EUU1EaWdRRzhTaUw4ZE1SeDQyZURlbGQzUUpX?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WM2g0YWdMMGp2M2l0OVZFUE90M25kWkVUQXZfbG94ZkxOaGhNYzMtaE9aaVhhcDhERjBLbXdwQUMyWGhReFFTRlF1TXhpeEp4a0JEMFVwVkRrWXRsbzl3d2t0U3k?oc=5)
-
----
-
-### [天冷咳不停別當感冒！醫示警肺阻塞、氣喘 3症狀應及早就醫](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QQ1g4NGdEWW5kY0F5aHk4OW5NR04wOU1MRDFqcWtsN2MxcC0xb3M2WWpDLXNtNTIycUwzbUxjcUNoTWNidDZuSlpuYnM3RFp30gFWQVVfeXFMUGhBX3JrVEc1Tlhya1NnTFFpWWV6Z3lTTEY1NVRUQ2IwZGREMDZzU3VVYmRVNGpTNzViMk1RUUxmZ1ByUWY5c3BkYWtRd3g3eE1EUlJnQ0E?oc=5)
-
-2026-12-08 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QQ1g4NGdEWW5kY0F5aHk4OW5NR04wOU1MRDFqcWtsN2MxcC0xb3M2WWpDLXNtNTIycUwzbUxjcUNoTWNidDZuSlpuYnM3RFp30gFWQVVfeXFMUGhBX3JrVEc1Tlhya1NnTFFpWWV6Z3lTTEY1NVRUQ2IwZGREMDZzU3VVYmRVNGpTNzViMk1RUUxmZ1ByUWY5c3BkYWtRd3g3eE1EUlJnQ0E?oc=5)
-
----
-
-### [越南境外移入麻疹！男子被當腸胃型感冒 三度就醫才確診](https://news.google.com/rss/articles/CBMi9gJBVV95cUxOVHFYY0h5T1dnTFRkMVNSakNfanpsb2oyZ3IxWC0xaDZacnNfVDU2MlhSU3BiUnVvRkRUQjNQNkpXdEVob3hrdWkxenBiTGVDTVFsRDl5ckdocnVrLTlScXUwU1pRRE9FeGFYYkFvWUVmSzdyV3N6dEttUlY2YmZnNm9ueVM0RWdOdXlseUdwNURGMmRwX2JmTVVaU21rbGF5T1FfTGpCM1lBVm1hZDQxcXFtWUM1bnBkZ0NlME9IR3ZvU09lOENKRF9scy1fVzdXV3VYbEdEeVpnYmZFSS1JOExuWkhFMnF2U1NLTFF0RlpXalplcnBsZ2MxR3FYNWl2QVhEZXJqaXZWOWJ3cDltSnU4Rk5TaUhfTVBkNmRXU19DM2hqS2ZmUTdNa3M2R1lyYlRfczNTRnBzajh4QkdmakJ4RVI1OXE0TXFhUmtmVnhidm44cXVkSkMzdGI4YVQ3VjllSnFXT2dlMjQzRXhCbTIxUFZmUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi9gJBVV95cUxOVHFYY0h5T1dnTFRkMVNSakNfanpsb2oyZ3IxWC0xaDZacnNfVDU2MlhSU3BiUnVvRkRUQjNQNkpXdEVob3hrdWkxenBiTGVDTVFsRDl5ckdocnVrLTlScXUwU1pRRE9FeGFYYkFvWUVmSzdyV3N6dEttUlY2YmZnNm9ueVM0RWdOdXlseUdwNURGMmRwX2JmTVVaU21rbGF5T1FfTGpCM1lBVm1hZDQxcXFtWUM1bnBkZ0NlME9IR3ZvU09lOENKRF9scy1fVzdXV3VYbEdEeVpnYmZFSS1JOExuWkhFMnF2U1NLTFF0RlpXalplcnBsZ2MxR3FYNWl2QVhEZXJqaXZWOWJ3cDltSnU4Rk5TaUhfTVBkNmRXU19DM2hqS2ZmUTdNa3M2R1lyYlRfczNTRnBzajh4QkdmakJ4RVI1OXE0TXFhUmtmVnhidm44cXVkSkMzdGI4YVQ3VjllSnFXT2dlMjQzRXhCbTIxUFZmUQ?oc=5)
 
 ---
 

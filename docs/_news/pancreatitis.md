@@ -3,9 +3,9 @@ layout: default
 title: "胰臟炎 (pancreatitis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "胰臟炎 (pancreatitis) 的相關健康新聞報導。8 則新聞、2 個相關藥物。"
+description: "胰臟炎 (pancreatitis) 的相關健康新聞報導。9 則新聞、2 個相關藥物。"
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # 胰臟炎 (pancreatitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="胰臟炎 (pancreatitis) 有什麼相關新聞？">
-<strong>胰臟炎 (pancreatitis)</strong> 目前有 <strong>8 則</strong>相關新聞報導，2 個相關藥物。
+<strong>胰臟炎 (pancreatitis)</strong> 目前有 <strong>9 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [討論牆 | 不菸不酒命危竟是「吃水果」！男胰臟炎抽出整管奶油血 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RRXVOVnBXbjAwemV1Z1VtZjR3NlBEazBoVFMyY1RFRVNqeGVqdmpPdU5zdzJHNmNzdHFGZXJ4bW0wU0pnMlJjVTdHOVNPZFZlUEo2S29paEpTY0FBWUhKbUtfaFE?oc=5)
+
+2026-12-22
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RRXVOVnBXbjAwemV1Z1VtZjR3NlBEazBoVFMyY1RFRVNqeGVqdmpPdU5zdzJHNmNzdHFGZXJ4bW0wU0pnMlJjVTdHOVNPZFZlUEo2S29paEpTY0FBWUhKbUtfaFE?oc=5)
+
+---
 
 ### [GLP-1不是瘦瘦針！醫揭5大用藥風險：膽結石、胰臟炎、肌肉流失都要注意 | 信傳媒 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwNnVwaGt5dUFGWTk0ZEV2SXhHSUtPMmtIaGJ0dEhpZlZkRXI2dWtteDl3QlNqZlg5REdacG9keVdxN2ZQUlpWNWtmM3BjUy1ST0VaNFd3?oc=5)
 

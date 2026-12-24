@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ampicillin 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Ampicillin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Ampicillin 有什麼相關新聞？">
-<strong>Ampicillin</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ampicillin</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [三生國健(688336.SH)：卡泰奇拜單抗注射液(皮下注射)慢性鼻竇炎伴鼻息肉適應症的上市申請獲得受理](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEhNMVp4N0oyN3F1LXdzT3dXYXJ2TVppalpFQjkyaTN6U1JhZGtHWGZCSFcteDE4d0pfRlAydDFvQmNWYW40NVlEZG9qYkxzSllHN29ORWIteG90RElGU292SWlVSEpzdXlQOVZ5TlJqa1BTakR6bDZqQjMxY3ZqbTY4dDNJRHB2bnpUSnFyalp3TlVMZC1PSTU0WWJEcVJzQnlydjFHNG4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">慢性鼻竇炎</span>
+
+<span class="news-basis">對應：「慢性鼻竇炎」→ 預測適應症「慢性鼻竇炎 (chronic rhinosinusitis)」（L5）</span>
+
+來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEhNMVp4N0oyN3F1LXdzT3dXYXJ2TVppalpFQjkyaTN6U1JhZGtHWGZCSFcteDE4d0pfRlAydDFvQmNWYW40NVlEZG9qYkxzSllHN29ORWIteG90RElGU292SWlVSEpzdXlQOVZ5TlJqa1BTakR6bDZqQjMxY3ZqbTY4dDNJRHB2bnpUSnFyalp3TlVMZC1PSTU0WWJEcVJzQnlydjFHNG4?oc=5)
+
+---
 
 ### [討論牆 | 眼睛紅癢有分泌物是結膜炎嗎？細菌病毒過敏差別與照護 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNUkI3N01wZkh4S1g5VWFaaDJhZDNIV21vZEVveW05V2VCQWYyd0pUdTM2ZUNGTC1MR0ZGS1M0MDZFRGhWRXRITkZKVUJmM3FlT0IxdGlDUW1faUVUWlFKcFRCOXI?oc=5)
 

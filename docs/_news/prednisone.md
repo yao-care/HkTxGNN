@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Prednisone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/prednisone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Prednisone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Prednisone 有什麼相關新聞？">
-<strong>Prednisone</strong> 目前有 <strong>40 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Prednisone</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,117 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/prednisone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（40 則）
+## 相關新聞（50 則）
+
+### [圓禿是免疫病 口服標靶藥助逆轉](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5aW1XUTFFOEJGSjNQOTduWE1feHNVV2dQNHM4Q1dYS1B1NUs1Z04xeG1iN2Q4b05JUGNSTWRDR2J2cGtiZTU1VDVfWURBZUN0amc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「斑禿 (alopecia areata)」（L5）</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5aW1XUTFFOEJGSjNQOTduWE1feHNVV2dQNHM4Q1dYS1B1NUs1Z04xeG1iN2Q4b05JUGNSTWRDR2J2cGtiZTU1VDVfWURBZUN0amc?oc=5)
+
+---
+
+### [鬼剃頭不是壓力大 恐是自體免疫疾病](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSXFPU3RXWHQ1QlNIS2xEUWRTZno2V2FtdWdpck9ZQkdsWS1XX21JSHhhT3F5dV84MUlvUEpLLXFUR1NHVS1jNzFjMEZDX1l3NGEtSUpsSlhnVGs?oc=5)
+
+2026-12-22 <span class="news-indication-tag">鬼剃頭</span>
+
+<span class="news-basis">對應：「鬼剃頭」→ 預測適應症「斑禿 (alopecia areata)」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSXFPU3RXWHQ1QlNIS2xEUWRTZno2V2FtdWdpck9ZQkdsWS1XX21JSHhhT3F5dV84MUlvUEpLLXFUR1NHVS1jNzFjMEZDX1l3NGEtSUpsSlhnVGs?oc=5)
+
+---
+
+### [吉利德競品血癌療法獲批，傳奇生物大跌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MVFFEdnF4VmJwRFVKdkg0Yld5WHJLT2VCeVpMZkJaclY0cXFpbTV5d2Y4bzVodkNNTGUxZmJLOHBXY0xxem0wb3BaX01XcUI0aUd4V3ZNa21ON05NcVFWT0FOZWp2X2lYMjBfSm1aaGF2YjE0cllr?oc=5)
+
+2026-12-22 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MVFFEdnF4VmJwRFVKdkg0Yld5WHJLT2VCeVpMZkJaclY0cXFpbTV5d2Y4bzVodkNNTGUxZmJLOHBXY0xxem0wb3BaX01XcUI0aUd4V3ZNa21ON05NcVFWT0FOZWp2X2lYMjBfSm1aaGF2YjE0cllr?oc=5)
+
+---
+
+### [吉利德獲美批新血癌療法後上漲](https://news.google.com/rss/articles/CBMid0FVX3lxTE9wM1plWDFWejlRZUlsN3NSVWFRLVhsZVlISzNTSG5saFZEVmNTc180Rm9Ud2pxOWdkUXdQUVBrbFdIb0dXa2w1bFIxSUpqbEtWRTFSTW9rWGxtRzdVVDJMZTBGY29wLXllX0tPZW5vTlc5bjNBZU9R?oc=5)
+
+2026-12-22 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9wM1plWDFWejlRZUlsN3NSVWFRLVhsZVlISzNTSG5saFZEVmNTc180Rm9Ud2pxOWdkUXdQUVBrbFdIb0dXa2w1bFIxSUpqbEtWRTFSTW9rWGxtRzdVVDJMZTBGY29wLXllX0tPZW5vTlc5bjNBZU9R?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTFBqUjNlOHFRSG5MTDhKaFlrYWFNMFowSVhaa18wQy1EaWZHbi0yb1hBbl9yQl9tMWlYNnc0Z1M5RHV2OWlMNWJXLTJxUkZTVUJfYml5Y0tkQUpnVnYyS2V1TlQwZzFrQ0ZwZnRrN1lDR3NfLUtMdmlTSw?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFBaREktNkZiTVFpYUZMZWRkOUJtZThMa25ZYWRmdm5QRVZuMEdnNW53bDRadlRkR1dvQnlFZGEyT3ZYT0hEX1owM3J1ZFNvNWo3ZmJ3Y0E2bjl5c1RNZzlaaDhuazZaZmY1aXc5VDZDbFdkTXRwdXNJ?oc=5)
+
+---
+
+### [鬼剃頭恐是自體免疫警訊！高雄榮總揭圓禿成因與治療關鍵](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HLU5ia25rVjFWeEptaXNjdDgyUWtSU1hpODg1SmdZTEFyUGZXOW1EamxvSm8xOFgwWS15ZTlpRUYyU1BWZFdyNUJtRnVhZGhGU3FERGl0SQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「斑禿 (alopecia areata)」（L5）</span>
+
+來源: [焦點時報](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HLU5ia25rVjFWeEptaXNjdDgyUWtSU1hpODg1SmdZTEFyUGZXOW1EamxvSm8xOFgwWS15ZTlpRUYyU1BWZFdyNUJtRnVhZGhGU3FERGl0SQ?oc=5)
+
+---
+
+### [圓禿不是壓力大！高雄榮總揭「鬼剃頭」真相](https://news.google.com/rss/articles/CBMiswJBVV95cUxPQXZyYVMxY3VqSk5iQUh1Tno1RVFlcHJucElhczlYcFhwZnJWZXRCcENkNWJRTEhPLWktOHM3dVJTZ1k5bGZGSmliMFVBMHdjamZxQ1p0YU11RGhMVlE1QWJaNGp5RGdIdENVSkNmamtjQnZrb1ZIZGl3M3V5RDV6a2JpSUYyLWU1dHcyamd3RkdNYnZIMzJZQThqTFh0bWsweXN1eG5vTDlGUk01alo5WmFTQWd1TlJ4QXF0NW56VmVDOVY0eUlNZGVZTkQzRnFpWUpBMGczcGxhYkFhT1l4WG1SLUY0MnRwUGtjdnhlSWdQbEFwYUZ4T3RIOHBFQjkyY29aY0tERlh0cERBeWFaWFJDeDZjdzVjcWJ3YnFmVUNWS2dTcHo1Q04ybG9tVHpQRU0w?oc=5)
+
+2026-12-22 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「斑禿 (alopecia areata)」（L5）</span>
+
+來源: [https://www.yesmedia.com.tw/](https://news.google.com/rss/articles/CBMiswJBVV95cUxPQXZyYVMxY3VqSk5iQUh1Tno1RVFlcHJucElhczlYcFhwZnJWZXRCcENkNWJRTEhPLWktOHM3dVJTZ1k5bGZGSmliMFVBMHdjamZxQ1p0YU11RGhMVlE1QWJaNGp5RGdIdENVSkNmamtjQnZrb1ZIZGl3M3V5RDV6a2JpSUYyLWU1dHcyamd3RkdNYnZIMzJZQThqTFh0bWsweXN1eG5vTDlGUk01alo5WmFTQWd1TlJ4QXF0NW56VmVDOVY0eUlNZGVZTkQzRnFpWUpBMGczcGxhYkFhT1l4WG1SLUY0MnRwUGtjdnhlSWdQbEFwYUZ4T3RIOHBFQjkyY29aY0tERlh0cERBeWFaWFJDeDZjdzVjcWJ3YnFmVUNWS2dTcHo1Q04ybG9tVHpQRU0w?oc=5)
+
+---
+
+### [吉利德科學美股盤前漲超5%，此前該公司的新血癌藥物獲得美國批准。](https://news.google.com/rss/articles/CBMilAFBVV95cUxNa25ZN1lvNE5nRlBfdkhkZ3Q2Y19aN2oyQ2QtdEROMml3bkNCNHFEbFVNX0NHRFAxNG5iMUxfWXpueXZHZmNwZE54ekF1bzlwSmU1R1kxYzNXQmhqd19NR0R6SmVhS24yeWpwUEVtNURmWG5MRzZwbmRfSlZXMzZra096ZXBtN1l6djZTLVZJTy05UmdS?oc=5)
+
+2026-12-22 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [富途牛牛](https://news.google.com/rss/articles/CBMilAFBVV95cUxNa25ZN1lvNE5nRlBfdkhkZ3Q2Y19aN2oyQ2QtdEROMml3bkNCNHFEbFVNX0NHRFAxNG5iMUxfWXpueXZHZmNwZE54ekF1bzlwSmU1R1kxYzNXQmhqd19NR0R6SmVhS24yeWpwUEVtNURmWG5MRzZwbmRfSlZXMzZra096ZXBtN1l6djZTLVZJTy05UmdS?oc=5)
+
+---
+
+### [吉利德新血癌藥獲美國批準後上漲](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DVVYwV2RpUmR4NXYza2Z0YUZadnI3SHJFNk92ME9NV0lScnlSU1ctX2ZYUmtMcFVUM0wxWXl4ZWdaZUhlSUFweFNyenVodUl6cFZXM2ZuYUJpbjRqZm9fU1k2ZGdTUUNBSFBhSFZLaVd4TXJPVXpn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DVVYwV2RpUmR4NXYza2Z0YUZadnI3SHJFNk92ME9NV0lScnlSU1ctX2ZYUmtMcFVUM0wxWXl4ZWdaZUhlSUFweFNyenVodUl6cFZXM2ZuYUJpbjRqZm9fU1k2ZGdTUUNBSFBhSFZLaVd4TXJPVXpn?oc=5)
+
+---
+
+### [圓禿每年逾3千人就醫！高雄榮總解析免疫病因 口服標靶藥治療新選擇](https://news.google.com/rss/articles/CBMiYkFVX3lxTE52aVFuQ0xnXzU2MDNiRmFoMHItUUphS3VSSDh3ZEhQX1E0aFRpbHc4djJMcl9KNTZVQlBVdXZQalJwTDgzb1M0UnBBLUVtb0RYNFQ5ZUhkNmtUQ1pHdDhjWnV3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「斑禿 (alopecia areata)」（L5）</span>
+
+來源: [三星傳媒](https://news.google.com/rss/articles/CBMiYkFVX3lxTE52aVFuQ0xnXzU2MDNiRmFoMHItUUphS3VSSDh3ZEhQX1E0aFRpbHc4djJMcl9KNTZVQlBVdXZQalJwTDgzb1M0UnBBLUVtb0RYNFQ5ZUhkNmtUQ1pHdDhjWnV3?oc=5)
+
+---
+
+### [美國FDA批準吉利德血癌細胞療法](https://news.google.com/rss/articles/CBMieEFVX3lxTE5NVWhOVmpDWGszLWE5N0VtZ1M0dEZrRHA2SlRDVGctUzBIUEF1R3QtSlkydXNiaXFrNlBsdS1kZHFGaTBBNDdPMkMxYmc1UkFXTXZua29SWHNBNXc4NW94dk5FQ0lGMFpkeVZxa0FwRDQ2blhFdzBYaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE5NVWhOVmpDWGszLWE5N0VtZ1M0dEZrRHA2SlRDVGctUzBIUEF1R3QtSlkydXNiaXFrNlBsdS1kZHFGaTBBNDdPMkMxYmc1UkFXTXZua29SWHNBNXc4NW94dk5FQ0lGMFpkeVZxa0FwRDQ2blhFdzBYaw?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE43Nm9XRU1vVXlscVI3LWRYRDJVRExadV9kRnNLdGRPYmNDSHJkcms2N2Z5LWJVcjloRHE4UnRqVEd0Y0drb19hbHM4MjFPRUZNbUlHTUgzb3o1R0FBU3FORENBVTZvRngtY0lsc3dDWG93N2J4b3NF?oc=5)
+
+---
+
+### [鬼剃頭不是壓力大 高榮揭圓禿真正原因與治療](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5QllNNkNqTmppQ0lVTllfU2RCenpkTWx3SkdWLXhMNkZScVlldWRFNUNSbk0xQ0x3VEZrcFlMRW9nLVRPNW5oaUlWcVVIaDl5ZUZvYVdvanZaVmxJUFlSWTdLS3Y?oc=5)
+
+2026-12-22 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「斑禿 (alopecia areata)」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5QllNNkNqTmppQ0lVTllfU2RCenpkTWx3SkdWLXhMNkZScVlldWRFNUNSbk0xQ0x3VEZrcFlMRW9nLVRPNW5oaUlWcVVIaDl5ZUZvYVdvanZaVmxJUFlSWTdLS3Y?oc=5)
+
+---
 
 ### [十大罹癌行業！長期暴露宇宙輻射機師、空姐易罹血癌| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVclhIWVZPUDhrcTRadHFWNFdUTjJFend2Skw5Rm8tV21JSWtQenR5bDJDbTk4T09ZRVZVTnpmZ0dSdllNYWc?oc=5)
 
@@ -53,6 +163,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [圓禿「鬼剃頭」成憾 高雄榮總林佳樺醫師 口服標靶藥成重度治療新選擇 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcW9WTTA4Mzg2NmcwMlF4OEZFNlY4ZjRWZ3djZEZQbjRHRDM3Ymp3VWphTmNXUE9tRGNQRFp3WEZYUGtGRFlSSk5Kd1VuaTFkc1RhY3hQcHJhcXAtMW9OWGF1SHRrMzJaNnBsamVQRm9jbF9lb3g1UUxCT3dwU3I2Q3FJMkpFSnRQZS1Pa1Vlaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「斑禿 (alopecia areata)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcW9WTTA4Mzg2NmcwMlF4OEZFNlY4ZjRWZ3djZEZQbjRHRDM3Ymp3VWphTmNXUE9tRGNQRFp3WEZYUGtGRFlSSk5Kd1VuaTFkc1RhY3hQcHJhcXAtMW9OWGF1SHRrMzJaNnBsamVQRm9jbF9lb3g1UUxCT3dwU3I2Q3FJMkpFSnRQZS1Pa1Vlaw?oc=5)
+
+---
+
 ### [仁新(6696)LBS-007急性白血病一/二期臨床試驗設計變更案，獲TFDA核准執行](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yS3lickVIRUN3VmFyOVhkTHF5OUY2TjBqbkNZVVFGWHdUNW1zdXkxcWxLVkppS3hETURkTTN6MFd2UnctMlJvZnk5ZEZzVGYxQ0ZpVkx1WGQ5VUVTbENUYmZwbElNMWM?oc=5)
 
 2026-12-21 <span class="news-indication-tag">白血病</span>
@@ -60,6 +180,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「白血病」→ 原適應症</span>
 
 來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yS3lickVIRUN3VmFyOVhkTHF5OUY2TjBqbkNZVVFGWHdUNW1zdXkxcWxLVkppS3hETURkTTN6MFd2UnctMlJvZnk5ZEZzVGYxQ0ZpVkx1WGQ5VUVTbENUYmZwbElNMWM?oc=5)
+
+---
+
+### [圓禿不只是壓力造成 高雄榮總口服JAK標靶藥為重度患者帶來契機](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWXFtaFgzT2hGaXliQ29IVk8xUzh3V1lab3JFX3BndEctWWx5QkZ5cHpQVnN1VkQwT1JqUWZ1dld5MEpDcGoxMHF4YWdnMTJpYVMzaVA5QW1FeFdBRnk5U09zOHN0S1VMc1ptY2hFbDJkN3hKMGZ1RGVOY2FfVk01UU8xNHFjSHpGWFVUTzZ1SGxZemdBMW5YcGgxajc5NElOcFp3bUhjN2JDeHlxSTBhSVNEamduazdiM0pvc0hVNzZhUGFzUHdkeU5Icm5UdXphSl9WOEdiVFlGYUNLZUR4SXktMWxVQ0xadWZwS0VMRmRLQ2dWQldoUkNya3gyc1NiNDB1Unh6RDdFLXNfYXFhbHpkRE0zV29oMHMxQ1d2b001TFNGUUpRdFFTN2JjUU1SY3hwZGVLbldTdm8?oc=5)
+
+2026-12-21 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「斑禿 (alopecia areata)」（L5）</span>
+
+來源: [銳傳媒](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWXFtaFgzT2hGaXliQ29IVk8xUzh3V1lab3JFX3BndEctWWx5QkZ5cHpQVnN1VkQwT1JqUWZ1dld5MEpDcGoxMHF4YWdnMTJpYVMzaVA5QW1FeFdBRnk5U09zOHN0S1VMc1ptY2hFbDJkN3hKMGZ1RGVOY2FfVk01UU8xNHFjSHpGWFVUTzZ1SGxZemdBMW5YcGgxajc5NElOcFp3bUhjN2JDeHlxSTBhSVNEamduazdiM0pvc0hVNzZhUGFzUHdkeU5Icm5UdXphSl9WOEdiVFlGYUNLZUR4SXktMWxVQ0xadWZwS0VMRmRLQ2dWQldoUkNya3gyc1NiNDB1Unh6RDdFLXNfYXFhbHpkRE0zV29oMHMxQ1d2b001TFNGUUpRdFFTN2JjUU1SY3hwZGVLbldTdm8?oc=5)
 
 ---
 
@@ -410,36 +540,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「白血病」→ 原適應症</span>
 
 來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBleUJ5UlBIcHdmZE14SU9VRlYwYzJYVlQ3UEo3YmV4cldyN3YzRWkyRFBVbWx6MFY3QVdyTzIwR09waDVyMUJLZlJQTUIxdlBFckd0c2pFQU44RGlScGljSllCTjZ5azV3TTUxX1BCazNkYS03SEYzbUx3Q3oyQQ?oc=5)
-
----
-
-### [殺癌也要保造血 白血病細胞療法新進展](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lRUs2dnNnMzR5ZFp5OFI2NDdiMzdQNy1WV2RjMF94Tzk3WXhUcjVjZTJBR1R6MjdSdDZFYXRiRDd1VVFMc1o5TS00TUswR0U3c3c?oc=5)
-
-2026-12-04 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lRUs2dnNnMzR5ZFp5OFI2NDdiMzdQNy1WV2RjMF94Tzk3WXhUcjVjZTJBR1R6MjdSdDZFYXRiRDd1VVFMc1o5TS00TUswR0U3c3c?oc=5)
-
----
-
-### [瞄準急性骨髓性白血病治療市場！ 博研醫藥BYT-1007完成澳洲臨床啟動訪視、一期試驗收案展開](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCSEVmNXFZT203OVIwVlVvMTFJQzJDc1BiNHR5ekF1YkUtQTRNZkxaSDY1d1RfQnQxdkhVMmZvdU5RbENRZXRweEZ5aFFYLTdhejJLQWQ5WV9VQmo3aVZtT29Iejl1ZHA0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">骨髓性白血病</span>
-
-<span class="news-basis">對應：「骨髓性白血病」→ 原適應症</span>
-
-來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCSEVmNXFZT203OVIwVlVvMTFJQzJDc1BiNHR5ekF1YkUtQTRNZkxaSDY1d1RfQnQxdkhVMmZvdU5RbENRZXRweEZ5aFFYLTdhejJLQWQ5WV9VQmo3aVZtT29Iejl1ZHA0?oc=5)
-
----
-
-### [重磅|合源生物源瑞達®兒童復發或難治性B細胞急性淋巴細胞白血病適應症獲批，實現三大血液腫瘤適應症全覆蓋](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNdERpbWZZSk16WnB4R1BDMUxEWjNDZkpwdTA5VnBXc0tvTDM5WDZVTFpyRlo5QUxSVGduMXplMkktRDJoejFIOC1VandDTnlULWJRVWtKZjV6T2xnYU5IMFIta1liZDNndnlBcFJBMmxmbUNYTEdINVRlQ2huTVdLMWlFcUQ2UFRJdkxNYVZCYmNfbGNPYms5MW9vdlRNTklBOW5IekVraUlWSWZ2WVFWeXBwZXBtX3hIYlAzSGlXb19sdFc3SGUydG5hM0RQZjc5R1lfY2xoQTZoQkh2RXhqVFZLVVZZVmZhS1A2SEVOcUh0ekdiVTlNMndZbWdpQlBscFNMYU0yUmxJSGZvcWhRR3dqNmg1dlhsS1hlVGZZLThoeUgyVkJENFJROTQ4TExMc1VKcm80ZVhtLWRIR2hrVkJrb2hUWVJPb21iUTRTU1M4eEl1OVNkM1hNVWxfN3Q0V0cw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">急性淋巴細胞白血病</span>
-
-<span class="news-basis">對應：「急性淋巴細胞白血病」→ 原適應症</span>
-
-來源: [巴士的報](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNdERpbWZZSk16WnB4R1BDMUxEWjNDZkpwdTA5VnBXc0tvTDM5WDZVTFpyRlo5QUxSVGduMXplMkktRDJoejFIOC1VandDTnlULWJRVWtKZjV6T2xnYU5IMFIta1liZDNndnlBcFJBMmxmbUNYTEdINVRlQ2huTVdLMWlFcUQ2UFRJdkxNYVZCYmNfbGNPYms5MW9vdlRNTklBOW5IekVraUlWSWZ2WVFWeXBwZXBtX3hIYlAzSGlXb19sdFc3SGUydG5hM0RQZjc5R1lfY2xoQTZoQkh2RXhqVFZLVVZZVmZhS1A2SEVOcUh0ekdiVTlNMndZbWdpQlBscFNMYU0yUmxJSGZvcWhRR3dqNmg1dlhsS1hlVGZZLThoeUgyVkJENFJROTQ4TExMc1VKcm80ZVhtLWRIR2hrVkJrb2hUWVJPb21iUTRTU1M4eEl1OVNkM1hNVWxfN3Q0V0cw?oc=5)
 
 ---
 

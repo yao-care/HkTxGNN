@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Dronedarone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Dronedarone 相關新聞
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivgNBVV95cUxObjRMQ0pIWjNqQUpBRzExb184bGVLLWloUFpTSUFnVjk3OWFzUzg2Qmx2aXNIMUI5ZDhJYjVKQXYwSFFIMVVPOHZyRERpamVHTXBJV2g0RDF3a1Jocm03RjV2SmFvRGZnT0RrNlBtYlRodFVRWFprR1ozWmw1Y1VhUnpJOGZ1Y1BXX01HNEJWdlYza1FGZ1dXVUpMaEtkUldDOExLZWQ3Z0ZqVDZxM282elZvVThxT252Y2FCazhjUDBzajhTODExYm8zb0hNaEJUMl9pUkNSNFRidVdpaG94aG1YNGJqVUVlbmpFSnNYQUxWTlZzdDM4TmZ6TDVHTEhleXBwSmJEM2dOSFBwYml2SEJfaXFpLTBkYlFFQ0YzTmZ4cTJFNXZBM2FKVlZEbjZBZ05jdU1hXzR3eXhUUk8zcVp0NTRSWnQyS1R1b1Y5Y2pueFpET2N2bldHdGV2NFdyVlV2eFVmVDZEUE1sOXE0bjlyelJZc2cxSVQ4MDhESE93VnVQc1JkOV9Nb1lJaW96ZkJsbktIeDNseUZBMVlhUUpVVEExUVVEcW1CR3FoOGNnd3BZZUlJQUdIbHFYUQ?oc=5)
+
+---
+
+### [耳朵劇痛、臉歪嘴斜不是中風 醫師提醒：恐是「耳帶狀疱疹」雷氏症候群](https://news.google.com/rss/articles/CBMi0gNBVV95cUxNbHVocjFyYXJ4Tlc1UEpoZTNmMXVJaklMYW5YNWt6T25OTDEwbjFaQU1TVEttXzRqTkhTcS00MUVHeHhrUUVJLUVjZTRsRkRDZzFDNElJa1k5cm9VU2J4dmV1cHFPUUcxV0xKQXlwSTFDVGxqX21Na3QtaEktRlJEbkZkWFRnLXVWNVk3Q1dsdXUzNTZiS2Y4ZWRKX01oTmtpWGxJYXBuQ3k4MXVDR1VpN1NnYTRVNU5pb1FYZ3hxUXl0OXVhMnNqT1pGY2dOdjE0RmVhM2FJdDg2ckJGRjJoazNwMjVxUWUxWEsyM21wZzZFMUZISkxxTy1hV1FzZWc1cnRkM0xIeEdkMHpvTFpXMV9iQXZzLVdqdm92V0ZfSjU2TDJpSnBmbzczMEg4Q0I1dDk3T1hzOU5WU19RNlpvVi1qLUhQMXQ5ZnNQMWo3RzNGVDFDdXVwdEFqVVFpaXBzNlRYb1c1M0JoTUZMVU1QcWpVaDk5UFU5WFNIbUdSN19La2piVVQyS04zYXRUX0xXbjRuYWRVZzVyR0VINjFISDRfZi1TeS1pR0NfbEI0a2F3YXFLSmZ4U016V29SUVQzWlYtZ1k3bUVRRTZ5Tm50ejlB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
+
+來源: [台灣好新聞](https://news.google.com/rss/articles/CBMi0gNBVV95cUxNbHVocjFyYXJ4Tlc1UEpoZTNmMXVJaklMYW5YNWt6T25OTDEwbjFaQU1TVEttXzRqTkhTcS00MUVHeHhrUUVJLUVjZTRsRkRDZzFDNElJa1k5cm9VU2J4dmV1cHFPUUcxV0xKQXlwSTFDVGxqX21Na3QtaEktRlJEbkZkWFRnLXVWNVk3Q1dsdXUzNTZiS2Y4ZWRKX01oTmtpWGxJYXBuQ3k4MXVDR1VpN1NnYTRVNU5pb1FYZ3hxUXl0OXVhMnNqT1pGY2dOdjE0RmVhM2FJdDg2ckJGRjJoazNwMjVxUWUxWEsyM21wZzZFMUZISkxxTy1hV1FzZWc1cnRkM0xIeEdkMHpvTFpXMV9iQXZzLVdqdm92V0ZfSjU2TDJpSnBmbzczMEg4Q0I1dDk3T1hzOU5WU19RNlpvVi1qLUhQMXQ5ZnNQMWo3RzNGVDFDdXVwdEFqVVFpaXBzNlRYb1c1M0JoTUZMVU1QcWpVaDk5UFU5WFNIbUdSN19La2piVVQyS04zYXRUX0xXbjRuYWRVZzVyR0VINjFISDRfZi1TeS1pR0NfbEI0a2F3YXFLSmZ4U016V29SUVQzWlYtZ1k3bUVRRTZ5Tm50ejlB?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMihANBVV95cUxQSDBiX1piN1JGVnpqMUs0MS1JSlQ1N05uYkRJbDJkb1VlZXppR094RU8xZXZNLVFjWXVXQU1DVjFUZGt0Zms3Qnp1dmcwQy1tVUZjNHpRUUdBWDVlRFgzU0ZHYWhmU0FFVFBMN0FYVWRwYkJSQ2txX2d6bFBlNlNOeTktd3p4MVhGakdtYVk4WWY5bk5sRDhlZFc3ZFNLRjFSUXJ1LTZKTTJ3dzV1QnpReDA1ajBNLWFScjdDNnVqLXhvNDdYQ19FTVdXS0NRWVQwQThVZElMUEp3TEZpR2czM0U4dXhLWFZVMVVqYl9UNi1MX1R0WkE5QUlGUWIyMUZjeUJfbm5NS2Y1NTVzTDUwMkVpMEtCRnFrWno0SUtoRzhBUVVScVBTUGVoN0xoc2F3MVE0VUV4T3RVaElwZVg4cC0yOXlVM3czUVV1QU43RUNkV28zTGdIVW1ZVVZ6YXRnQW5CcDIxN0s3SXN1WGJlem01aEFxS0pkQXdFclctamRwdVk0?oc=5)
-
----
-
-### [亞東醫院引進雙能量消融技術心房顫動治療添新選擇結合脈衝場與射頻消融提升複雜心律不整治療彈性](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOYk1ZX214aE94anR0NjRXU1lOc3hLLUh4WElJNWhvaVJzcm16bE94Z2lheUdlLUhFblhfMjB5b1RkYzlkZ2dYYy1hYnJIQXRTNkE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">心房顫動</span>
-
-<span class="news-basis">對應：「心房顫動」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOYk1ZX214aE94anR0NjRXU1lOc3hLLUh4WElJNWhvaVJzcm16bE94Z2lheUdlLUhFblhfMjB5b1RkYzlkZ2dYYy1hYnJIQXRTNkE?oc=5)
 
 ---
 

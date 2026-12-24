@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Levocetirizine 的相關健康新聞報導。預測適應症 3 個。"
 permalink: /news/levocetirizine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Levocetirizine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Levocetirizine 有什麼相關新聞？">
-<strong>Levocetirizine</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Levocetirizine</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/levocetirizine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（14 則）
 
 ### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
 
@@ -53,7 +53,17 @@ last_modified_at: 2026-12-21
 
 <span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVhSS1kWmFtVkMzYUpxcUFtbVRpSlF1Zi11UThKV3ZDY2NvTHhGLV9WbV8xS0NXMG9nS2EyZHMwbGNFWU5YeUg0X0RxazVrMXlNdGhUVWN2Y1NKN2VMdnFoYnN6ZFJlamFzVGV4c053ZUF3Vzh6YUhnbEFqcmZJVVlwMA?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hYjlLdzdvbjNPRUdxTlVfUk1qX0JGbWNrcmNjLXRXQ1V1SE9pQjR6VlN6cEVOMWxqU0RGaHVKSXRoUmlURV9ndnZtUWhtZE1YWVRYdm5aSUlOZHBUMURpdWFycy0?oc=5)
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVhSS1kWmFtVkMzYUpxcUFtbVRpSlF1Zi11UThKV3ZDY2NvTHhGLV9WbV8xS0NXMG9nS2EyZHMwbGNFWU5YeUg0X0RxazVrMXlNdGhUVWN2Y1NKN2VMdnFoYnN6ZFJlamFzVGV4c053ZUF3Vzh6YUhnbEFqcmZJVVlwMA?oc=5)
+
+---
+
+### [髖關節發育不全變關節炎！ 該保髖還是換人工關節？](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sV0dmU3dsbU9pUVZhdVl2SHVnZTI1RnprdlNzS0tUMHZYV3FJNlFWaEpWSU5ROWNOZVR1cFRUSkh0ZjNXZVBtRFRhZ2h3bGR6?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sV0dmU3dsbU9pUVZhdVl2SHVnZTI1RnprdlNzS0tUMHZYV3FJNlFWaEpWSU5ROWNOZVR1cFRUSkh0ZjNXZVBtRFRhZ2h3bGR6?oc=5)
 
 ---
 

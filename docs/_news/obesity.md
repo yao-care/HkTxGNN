@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "肥胖 (obesity) 相關新聞"
+title: "肥胖症 (obesity) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肥胖 (obesity) 的相關健康新聞報導。7 則新聞、1 個相關藥物。"
+description: "肥胖症 (obesity) 的相關健康新聞報導。11 則新聞、1 個相關藥物。"
 permalink: /news/obesity/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
-# 肥胖 (obesity) 相關新聞
+# 肥胖症 (obesity) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="肥胖 (obesity) 有什麼相關新聞？">
-<strong>肥胖 (obesity)</strong> 目前有 <strong>7 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="肥胖症 (obesity) 有什麼相關新聞？">
+<strong>肥胖症 (obesity)</strong> 目前有 <strong>11 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「肥胖」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「肥胖症」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（11 則）
+
+### [衞生署嚴厲打擊非法銷售未經註冊抗肥胖症藥物](https://news.google.com/rss/articles/CBMidEFVX3lxTFB2a3dlN09MOWc3R0lsVkhyZFdObXktOWdMNjB4TmozUU05eXFOWGtITDFwR2U2WS05ekloc0pQUzJZTVhPUTdra2lBZ2lMN3Z4MzI0ajVwd0tLZnhTSjdPR05xRWhCTmJrUlMyUWVjczlPUnRS?oc=5)
+
+2026-12-24
+
+來源: [風火輪傳媒有限公司](https://news.google.com/rss/articles/CBMidEFVX3lxTFB2a3dlN09MOWc3R0lsVkhyZFdObXktOWdMNjB4TmozUU05eXFOWGtITDFwR2U2WS05ekloc0pQUzJZTVhPUTdra2lBZ2lMN3Z4MzI0ajVwd0tLZnhTSjdPR05xRWhCTmJrUlMyUWVjczlPUnRS?oc=5)
+
+---
+
+### [注意！「青少年肥胖」日後罹大腸癌機率高 較常人多2倍](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UazM2Y3h5ZXhqcGwxUzNBNWJYaHBxR080Z3AyYVFPUE0zZno0VmdCRjN0RFhhUi1VTUQ2U3NmY0xyY3FWdUE?oc=5)
+
+2026-12-22
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UazM2Y3h5ZXhqcGwxUzNBNWJYaHBxR080Z3AyYVFPUE0zZno0VmdCRjN0RFhhUi1VTUQ2U3NmY0xyY3FWdUE?oc=5)
+
+---
+
+### [FDA核准首款肥胖複方新藥 雙荷爾蒙機制助患者減重達兩成](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TRTlCbDBQT0ZjX3VUd2djSlBEQnJ1eTFONUZpanhxV1MwdVU3V1JucXVMUFNDM1lMV0t2YUZ1eUxkamk0azBndm53VQ?oc=5)
+
+2026-12-21
+
+來源: [樂聯網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TRTlCbDBQT0ZjX3VUd2djSlBEQnJ1eTFONUZpanhxV1MwdVU3V1JucXVMUFNDM1lMV0t2YUZ1eUxkamk0azBndm53VQ?oc=5) · [LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNVUlQSHpjYWk2d1RXc1BzZldOeTVic2JIamFnUHlmWktDTFZSa18taWpXb3BfZHFjd0RXUDRWU3pPb19HMkV4T2VZNmQyTTBvWXNTVENYOFF1YTk5bEtDQzVRd2pOVzFHbWc4d000SDJud0YzdEhvczZEVmZZVU9EeUhRU1pXMkp0N3lNTU9xRkVPWjdaTEl2dlJ0b3R5NV9NMUtySFZ0MjRCbkVMamxTdkJfaU1BZ2N5YVUxNzNqU0FSM0xMMnVUZjNERkV1cG42eTBlUjU3cERLU3VNUVVYcXRzTVVhS29Wdm90aVl1TGJMTXBnMHIyMFJnUmkxeE9TbzJBY0NrUmMyUWlVMlFYRHJ5eVZpbGdydjN1UHRodjZydHhGRzdBUTJ0Z1o2N0FHVXZoQXprcEllSWhUUklkdk5NS2Y5QXd2M0xCSFcycVNJMk9SMXZrZmtwQncyZi1rQzlwVzNkdVl2TXRa?oc=5)
+
+---
 
 ### [郭珮文自爆中學曾因身形肥胖遭欺凌 入行被公開問價：1Q幾多？](https://news.google.com/rss/articles/CBMipwNBVV95cUxPcXh4OGhqci1BYkE5LTY0RVRLdkpfVFljZkxfeFcxLVZEUXVHbklYYk5XQ0VkdDEtaEYtVllRWGNndTY4cy1PLXo5OXR3clZUU1V3MzI0SzhtQWFLZ2FvN0lrNFJVVUhhdW5VYXhnVjJ5QnlPZEhjWW55Q2ItLXZrQjh3M241NXdDZkF5ZzdYc2wtZWtXU0pVcUlzQ3hWYWcwcFNVSTJrTjJ3c0tyQUpibzdjelQ5N2NnWGNQQUU2dFhBRHVzWmNZbEhrOHU3dXh0a3VpeUxlakRTaERWX0FKVTBkS3dSNThVWVVHNWtQTXI5WjRRME9RV1NnbjVOdi1ENmV4UkFoUi1OOG5KY2NnZG45X1FzVVRZNlBSQ0huOVVyR05mazJNRHlOMGlZZ0N1MW1sRzA3bzdzREY5bVYwN1prVndfdGxLMEVvT3NQUjA1VzJDWnljSlp5aHJDTFVyQUxyMDdabllFVWkxWWh4bDRlU19menBDUmtCb3hhSGQyRlFqQWNqeWlFVEtORG0tNFItZXkzbGFtTFdzRnl6Yy1UZnJJYU0?oc=5)
 
@@ -45,6 +69,14 @@ last_modified_at: 2026-12-22
 2026-12-20
 
 來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KbW5yUUhfMTF3bnVHcTBlZ2pZd2d5aURKaDRNNjVtZ2JTSTd3RlpQemZoLXRUTTAtdEU3MEdNOHhTY29tdlZKSXVWbWVwSWw1TFFnVVFzT0JvaFAydWxIbg?oc=5)
+
+---
+
+### [肥胖如何引發慢性發炎？研究揭調節性T細胞竟「黑化」倒戈 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQM2JTeXBJamRpaEktNk9aMENwckJhTjVoZU9NMEtjNktoUXJlWVk5Ti1XTXFlWG5oSXpGNk9XTEhSS1pNaDVSSHVIUFdFb2ZFdnVmdU9ncVE2MmNyX1BOVUc5dmVxeW9WSHJCRGtQTXFYWDhxNlJqd3lfMkx1Nm8xNnVHZGttLW9nbEN4NksxbXp2aG5qZ3UzVHdadlkxd1hxMDN1ajZ5MlhoX19zamwta2tyZlczNk9JbEVfWVRRNzRzc0lPOFoxa25GaVVFTnhBLTgxTjZpVno3b0xocHBpU3B0R2xnRFRGUFVHRWR2MHZfelNIQVhrcW5BU1hmOTUyVEVCbHZNZkFmcV91RjRtVVZxSkcycXJtWlphbzlPVkF1NFVEUDNkMTdRREpYclo0T1oxUGlESG5zVE96MWRNeERTZGdoZ1NRd3ZSMmZOenhFYUJVdjdfZ1BSOW5UeTRJ?oc=5)
+
+2026-12-18
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQM2JTeXBJamRpaEktNk9aMENwckJhTjVoZU9NMEtjNktoUXJlWVk5Ti1XTXFlWG5oSXpGNk9XTEhSS1pNaDVSSHVIUFdFb2ZFdnVmdU9ncVE2MmNyX1BOVUc5dmVxeW9WSHJCRGtQTXFYWDhxNlJqd3lfMkx1Nm8xNnVHZGttLW9nbEN4NksxbXp2aG5qZ3UzVHdadlkxd1hxMDN1ajZ5MlhoX19zamwta2tyZlczNk9JbEVfWVRRNzRzc0lPOFoxa25GaVVFTnhBLTgxTjZpVno3b0xocHBpU3B0R2xnRFRGUFVHRWR2MHZfelNIQVhrcW5BU1hmOTUyVEVCbHZNZkFmcV91RjRtVVZxSkcycXJtWlphbzlPVkF1NFVEUDNkMTdRREpYclo0T1oxUGlESG5zVE96MWRNeERTZGdoZ1NRd3ZSMmZOenhFYUJVdjdfZ1BSOW5UeTRJ?oc=5)
 
 ---
 

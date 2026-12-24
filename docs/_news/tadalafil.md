@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Tadalafil 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/tadalafil/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Tadalafil 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Tadalafil 有什麼相關新聞？">
-<strong>Tadalafil</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Tadalafil</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/tadalafil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [跨越千里送礼物陪吃圣诞餐 沙巴青年义工送爱多毛症养女 - 暖势力 - 最新文章 - Sin Chew](https://news.google.com/rss/articles/CBMid0FVX3lxTFAya0M0bkJ2ejFRY0s5Y09wa1FjVGprdFlxOFNSTldFR0xKanNHczlSakVjeDZnZV8zQkRCTnZYb3NrV3lRM2hGV0JUeTNlcXpIWTE1dEhuZUpYbEdkZ1llMElNVnVVOTlpLWpDNjBBWjRsQ2FVdktV?oc=5)
+
+2026-12-20 <span class="news-indication-tag">多毛症</span>
+
+<span class="news-basis">對應：「多毛症」→ 預測適應症「多毛症 (hypertrichosis (disease))」（L5）</span>
+
+來源: [Sin Chew](https://news.google.com/rss/articles/CBMid0FVX3lxTFAya0M0bkJ2ejFRY0s5Y09wa1FjVGprdFlxOFNSTldFR0xKanNHczlSakVjeDZnZV8zQkRCTnZYb3NrV3lRM2hGV0JUeTNlcXpIWTE1dEhuZUpYbEdkZ1llMElNVnVVOTlpLWpDNjBBWjRsQ2FVdktV?oc=5)
+
+---
 
 ### [2376 技嘉 - 早說了！柳下惠陽痿機率比技嘉高1萬倍....... - 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uSEpyZFVLVmtacGxrd3B2SEFfSDc3V01Ld095RnJnY1RwcllfRmNiRldZcmJHN2lBS3ZmQl9QSXN1YUNyVnp0QkV4NHppbFMzM0tCaHZvekU?oc=5)
 

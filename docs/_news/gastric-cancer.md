@@ -3,9 +3,9 @@ layout: default
 title: "胃癌 (gastric cancer) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "胃癌 (gastric cancer) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
+description: "胃癌 (gastric cancer) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
 permalink: /news/gastric-cancer/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-23
 ---
 
 # 胃癌 (gastric cancer) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="胃癌 (gastric cancer) 有什麼相關新聞？">
-<strong>胃癌 (gastric cancer)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
+<strong>胃癌 (gastric cancer)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [天文台料下周分區僅6°C│熱水千萬別亂喝 20歲女1習慣 揭患胃癌](https://news.google.com/rss/articles/CBMiogNBVV95cUxOanRDYXJDcHpBdU9GYzAyWldTYVkzX3d5eklRakgtX1FTUy1BQkdoMk82VFVIRkRQX3dIZ291cDNKdHhjU2MxaDVqb0pkWmxJS3k3R2tjUHRCOW54WGZXYnUzUkxIZGd6R2N5eGFpZEY1NzBCWW9kSU1Fa1JZUUF6cUJuZW1wbDVTQ2FtNkZSdllXQjJTS0x5N0c2V3NEV2RNSm1tVzBEdVQzZkR3bnVKeFZWMTRTVC02dlFLLTRsbkRhVy10dUNBQVZMSWlFRU9kYXluU3VMWTQxTzh5QmVvbjlwZzlpY3ZSRVdNOHNVV3BGek5POEZwLWtGTzZwSlhJNVVCSU9pemNOQjhpNjdTVmRwZTZ0dDltb3pZeUxhMU5ya1pnZlRwTDhUU1gxZHZYNmlqREdRc09SbGZtQjVHbkJxM01XYUpjYWt4eVUwSVlfaV80Um9pWWdGMDRXbEZZRXp6S3lVQmNGdG4tbFh6bHcwdFoxQmRKeUZoWVRBQ2NIOW12TWNHOUtrS0U1Y3dfWXh2bmJBQndjdFV2YV9IQTV3?oc=5)
+
+2026-12-18
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiogNBVV95cUxOanRDYXJDcHpBdU9GYzAyWldTYVkzX3d5eklRakgtX1FTUy1BQkdoMk82VFVIRkRQX3dIZ291cDNKdHhjU2MxaDVqb0pkWmxJS3k3R2tjUHRCOW54WGZXYnUzUkxIZGd6R2N5eGFpZEY1NzBCWW9kSU1Fa1JZUUF6cUJuZW1wbDVTQ2FtNkZSdllXQjJTS0x5N0c2V3NEV2RNSm1tVzBEdVQzZkR3bnVKeFZWMTRTVC02dlFLLTRsbkRhVy10dUNBQVZMSWlFRU9kYXluU3VMWTQxTzh5QmVvbjlwZzlpY3ZSRVdNOHNVV3BGek5POEZwLWtGTzZwSlhJNVVCSU9pemNOQjhpNjdTVmRwZTZ0dDltb3pZeUxhMU5ya1pnZlRwTDhUU1gxZHZYNmlqREdRc09SbGZtQjVHbkJxM01XYUpjYWt4eVUwSVlfaV80Um9pWWdGMDRXbEZZRXp6S3lVQmNGdG4tbFh6bHcwdFoxQmRKeUZoWVRBQ2NIOW12TWNHOUtrS0U1Y3dfWXh2bmJBQndjdFV2YV9IQTV3?oc=5)
+
+---
 
 ### [打邊爐打出病？小心「幽門螺旋菌」從口入！醫生拆解胃癌隱形殺手 附4大護胃關鍵](https://news.google.com/rss/articles/CBMijwRBVV95cUxQSHJ4aVQweERIQUhhU0ZrOXNlZTBjblNlVDlfNGtBdVRyWE0xclZBbkhEYnVQZVlPRG00eWhweFdnWGxWMThqMU5FdUkzTVlDQ2ozNC1XT1lWT3BMWWg0NW9ObjJxckhFazFScmdIVHctUDdxb3hYTWxXaThrNm9KOUJZVFJMNkxBM1ItTng2bW1ueWY2SkNZTTQ4dHpOX2YxMmMxNDhCU2RSNmlXUFhaSG5ZT25zQTVKVmVkc1RhSzFWSHpPMGFXdjdlWmlEbzRlVS1GVXROeVlkWWcyN2JTZ052SU9RM1QyT3FXVEdPaVpUWWpnY2ctSHJ2R1FRMktLcXBJLThSWk9WM3I1RUpCTlpwTGVJeHJRQjY4WVZ1dlladDBkR2dHSzFEOENfdkpfdjNpbXoyLUoyUlhsRWRKVV9mTXNKckpfYUtIOXlwY1pfai1ya1J3LWhzdEx1Y3EyeUhxRmF5ODhYb3NibHpULWZaV1dRVWFKZkw4R29oUmRhbjZERkt0Ukg2RTlPeHlVNTJUdkV0bGxKWmoxYkgzQnM2cktEcU52N1RuU1FYbFM1TGtuYzYtdUhsZTBpWVhsYWVDVEZmU3lMYjdIbWFHeWNiT0hXdkRHYXVLcW9DYmZBekJSY3NhaTR5blJ1U0lRUDQtM28tQXZQN0sya3BoWXdLMzg1R0dRbXFITTE2TdIBjwFBVV95cUxNdG5MQVQ0NGkyZncxWjk0UjhfQ2JjRV9Gc0xleTV4OFJIaXBfRDdnTF9Id1ZieDgxUHJQMG5NdlN3NnR4bVhWOFE3dU9ZVHNKX2NreXB1TXVIZHVEZ0N5RHRKYjA5VXdxRHRodm1lNE10ekgtN0xtVTdwUENoLVBOSjVaLTN2d1lQQjFsRUM5bw?oc=5)
 

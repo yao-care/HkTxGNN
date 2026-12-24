@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Daptomycin 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Daptomycin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Daptomycin 有什麼相關新聞？">
-<strong>Daptomycin</strong> 目前有 <strong>35 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Daptomycin</strong> 目前有 <strong>36 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/daptomycin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（35 則）
+## 相關新聞（36 則）
 
 ### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
 
@@ -59,7 +59,7 @@ last_modified_at: 2026-12-21
 
 <span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVhSS1kWmFtVkMzYUpxcUFtbVRpSlF1Zi11UThKV3ZDY2NvTHhGLV9WbV8xS0NXMG9nS2EyZHMwbGNFWU5YeUg0X0RxazVrMXlNdGhUVWN2Y1NKN2VMdnFoYnN6ZFJlamFzVGV4c053ZUF3Vzh6YUhnbEFqcmZJVVlwMA?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hYjlLdzdvbjNPRUdxTlVfUk1qX0JGbWNrcmNjLXRXQ1V1SE9pQjR6VlN6cEVOMWxqU0RGaHVKSXRoUmlURV9ndnZtUWhtZE1YWVRYdm5aSUlOZHBUMURpdWFycy0?oc=5)
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVhSS1kWmFtVkMzYUpxcUFtbVRpSlF1Zi11UThKV3ZDY2NvTHhGLV9WbV8xS0NXMG9nS2EyZHMwbGNFWU5YeUg0X0RxazVrMXlNdGhUVWN2Y1NKN2VMdnFoYnN6ZFJlamFzVGV4c053ZUF3Vzh6YUhnbEFqcmZJVVlwMA?oc=5)
 
 ---
 
@@ -70,6 +70,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMilwNBVV95cUxPc2Q4MlJKZUJ6bUZnWTBWU3k5XzZsZVF5ZWhCTTF1MUF3b0szWmxtUmltakR5Q3JBTVJNbnZrQmlneUNyY1R2M0NwS0stUjNtVENvRGhrVTc0b0tQMkpsaXJ1ZkFjOWI1UElDWGRtVmV5ZWU4RklNU2JyanBoczllUHN1MFlXdk9LcU1rM2laVWphVlE1M3BkbnUyalpuMXVqYk81bzMwd0JqbnlLSHg4SUNPWGI1eDJZQl9PN0lVOEJ1VFY2WTNZb3NiOG9LZHN2VFl4Vk5FakRpaGtpSzVDZjd3QUFFR19xV3JwUVVrUjF0a1NDSWdFRkpQSUpsSXh1bzY0VnBkaUxRUnRickl3X3JWbml2Qlo2UVVoeUV2dGRlTUVfVVljNkR0c1Ftc3BXXzlON0luMk5EVC1aa0tuQVZHYUFSYVZXSlZWSG9WNUtSTHNYYml1LVU1OUo0VWlJUGEwaUNEdWJOZEFvTjJlQzMxa3c5bV9VNzMwNlNDbGdfNXJfMU5xVHQ4cVJwWnF3Vk1YOC15d9IBjAFBVV95cUxPczZud1pqR2dzdGpFQ3NvTGctcDJIaFI4Z09xcGR0WGVsNW1CZnlZV3hGVkswaW1hZkhTbXV3X1VXU1Q0OUpqSG5CNUhkRTgxSkh2T0wzTE1wbkdESThpMjNTdkNJazVaTHBEQ2JZZC1vVEZwTFQ2dE10bENjczhPUmdIWGxEX1h3c2xJeg?oc=5) · [星島頭條](https://news.google.com/rss/articles/CBMi8gJBVV95cUxPcjctQ1Y2REhJUFdpRHBFWlNiRG1kOHpwS2l4LXpUeV8yRG5nSElva2Q2cDZVRTJhNjBNVFBBaEN6OFA2YUpjYjRpeVVVcGxtRWRTYU1DSVl4alN0V3dsc1N3OVNiT05URkEtQ1VXLUNIbUppeGplUEhuWEJXckZVNmYyeGxvb01iYS1qQUhSV1JRbWxSdDc0UkpjUWlUVG9vUFpmQnF3di1xY0tfZGZkWWFab0pSbDJObjJEeWdlXzUtWWNQMll4M1IzcUx2MFljN3lYYjNRVXlEazJQN0IzMHExalpXSldESHhTeDUxcUZMNUhPUTEzajBBRlFxSVh0VmYwYXJVbEF5c3p2VXNYc3o2MHFqbWozTWlVWnBBVDgwMUFORkwzWXRiYzVvcHhGTHhRd3VnYmpBTTM2aXFpbWVZdDViQjJ0OEZuM3pvb1ZSM2VTci1ZMGdnS3BIUms0REFXR2xDT2gwa1ZOZ0tSdUV3?oc=5)
+
+---
+
+### [髖關節發育不全變關節炎！ 該保髖還是換人工關節？](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sV0dmU3dsbU9pUVZhdVl2SHVnZTI1RnprdlNzS0tUMHZYV3FJNlFWaEpWSU5ROWNOZVR1cFRUSkh0ZjNXZVBtRFRhZ2h3bGR6?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sV0dmU3dsbU9pUVZhdVl2SHVnZTI1RnprdlNzS0tUMHZYV3FJNlFWaEpWSU5ROWNOZVR1cFRUSkh0ZjNXZVBtRFRhZ2h3bGR6?oc=5)
 
 ---
 

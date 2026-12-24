@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Desoximetasone 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/desoximetasone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Desoximetasone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Desoximetasone 有什麼相關新聞？">
-<strong>Desoximetasone</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Desoximetasone</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/desoximetasone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（27 則）
+
+### [NCCN更新癌症指引 擴大淋巴瘤與胰臟癌ctDNA微量殘留病灶檢測 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNTmFHY0FVVU5OdmRUN3BWcFJ0R3lyZGZKVWt3UEVVakRtUnFNTkcyazhDQldKajF1eGxNUGlUbFF1anZXUEp5enJzLVBMRmdBRzJtaHhva2NoeVV2eDQzNF9odnBOSk9KTjNic3RUdlFYbE9LVDlEQ0d5aXBpZ0hNWDZva3pMbU4zeUtlQmVlVU9Cd3dFNDBjTXEyeXQ1WEstb1gyZ2lQVGxDUjVjRHNfUExpanM0VDZNZ2JXaUwzS2hlTVBVQ2RFbXJYY3RGTmdEaVlqaXRMTThOVTc5dEhPSjU2aUhLd3R4aWdZcE9SVzFjSGxTNFZGOTdkSTZwakx4N3k5bFpydmZkXzg3bG13Nk1xMzNjMkVyRm1pUFowcHJXU0dVaEJmN2Q1X21CQ2M1TlJPZTVuZG55M1BMSVBMZVRkcGI?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNTmFHY0FVVU5OdmRUN3BWcFJ0R3lyZGZKVWt3UEVVakRtUnFNTkcyazhDQldKajF1eGxNUGlUbFF1anZXUEp5enJzLVBMRmdBRzJtaHhva2NoeVV2eDQzNF9odnBOSk9KTjNic3RUdlFYbE9LVDlEQ0d5aXBpZ0hNWDZva3pMbU4zeUtlQmVlVU9Cd3dFNDBjTXEyeXQ1WEstb1gyZ2lQVGxDUjVjRHNfUExpanM0VDZNZ2JXaUwzS2hlTVBVQ2RFbXJYY3RGTmdEaVlqaXRMTThOVTc5dEhPSjU2aUhLd3R4aWdZcE9SVzFjSGxTNFZGOTdkSTZwakx4N3k5bFpydmZkXzg3bG13Nk1xMzNjMkVyRm1pUFowcHJXU0dVaEJmN2Q1X21CQ2M1TlJPZTVuZG55M1BMSVBMZVRkcGI?oc=5)
+
+---
+
+### [圓禿是免疫病 口服標靶藥助逆轉](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5aW1XUTFFOEJGSjNQOTduWE1feHNVV2dQNHM4Q1dYS1B1NUs1Z04xeG1iN2Q4b05JUGNSTWRDR2J2cGtiZTU1VDVfWURBZUN0amc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「圓禿 (alopecia areata)」（L2）</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5aW1XUTFFOEJGSjNQOTduWE1feHNVV2dQNHM4Q1dYS1B1NUs1Z04xeG1iN2Q4b05JUGNSTWRDR2J2cGtiZTU1VDVfWURBZUN0amc?oc=5)
+
+---
+
+### [鬼剃頭不是壓力大 恐是自體免疫疾病](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSXFPU3RXWHQ1QlNIS2xEUWRTZno2V2FtdWdpck9ZQkdsWS1XX21JSHhhT3F5dV84MUlvUEpLLXFUR1NHVS1jNzFjMEZDX1l3NGEtSUpsSlhnVGs?oc=5)
+
+2026-12-22 <span class="news-indication-tag">鬼剃頭</span>
+
+<span class="news-basis">對應：「鬼剃頭」→ 預測適應症「圓禿 (alopecia areata)」（L2）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSXFPU3RXWHQ1QlNIS2xEUWRTZno2V2FtdWdpck9ZQkdsWS1XX21JSHhhT3F5dV84MUlvUEpLLXFUR1NHVS1jNzFjMEZDX1l3NGEtSUpsSlhnVGs?oc=5)
+
+---
+
+### [鬼剃頭恐是自體免疫警訊！高雄榮總揭圓禿成因與治療關鍵](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HLU5ia25rVjFWeEptaXNjdDgyUWtSU1hpODg1SmdZTEFyUGZXOW1EamxvSm8xOFgwWS15ZTlpRUYyU1BWZFdyNUJtRnVhZGhGU3FERGl0SQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「圓禿 (alopecia areata)」（L2）</span>
+
+來源: [焦點時報](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HLU5ia25rVjFWeEptaXNjdDgyUWtSU1hpODg1SmdZTEFyUGZXOW1EamxvSm8xOFgwWS15ZTlpRUYyU1BWZFdyNUJtRnVhZGhGU3FERGl0SQ?oc=5)
+
+---
+
+### [圓禿不是壓力大！高雄榮總揭「鬼剃頭」真相](https://news.google.com/rss/articles/CBMiswJBVV95cUxPQXZyYVMxY3VqSk5iQUh1Tno1RVFlcHJucElhczlYcFhwZnJWZXRCcENkNWJRTEhPLWktOHM3dVJTZ1k5bGZGSmliMFVBMHdjamZxQ1p0YU11RGhMVlE1QWJaNGp5RGdIdENVSkNmamtjQnZrb1ZIZGl3M3V5RDV6a2JpSUYyLWU1dHcyamd3RkdNYnZIMzJZQThqTFh0bWsweXN1eG5vTDlGUk01alo5WmFTQWd1TlJ4QXF0NW56VmVDOVY0eUlNZGVZTkQzRnFpWUpBMGczcGxhYkFhT1l4WG1SLUY0MnRwUGtjdnhlSWdQbEFwYUZ4T3RIOHBFQjkyY29aY0tERlh0cERBeWFaWFJDeDZjdzVjcWJ3YnFmVUNWS2dTcHo1Q04ybG9tVHpQRU0w?oc=5)
+
+2026-12-22 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「圓禿 (alopecia areata)」（L2）</span>
+
+來源: [https://www.yesmedia.com.tw/](https://news.google.com/rss/articles/CBMiswJBVV95cUxPQXZyYVMxY3VqSk5iQUh1Tno1RVFlcHJucElhczlYcFhwZnJWZXRCcENkNWJRTEhPLWktOHM3dVJTZ1k5bGZGSmliMFVBMHdjamZxQ1p0YU11RGhMVlE1QWJaNGp5RGdIdENVSkNmamtjQnZrb1ZIZGl3M3V5RDV6a2JpSUYyLWU1dHcyamd3RkdNYnZIMzJZQThqTFh0bWsweXN1eG5vTDlGUk01alo5WmFTQWd1TlJ4QXF0NW56VmVDOVY0eUlNZGVZTkQzRnFpWUpBMGczcGxhYkFhT1l4WG1SLUY0MnRwUGtjdnhlSWdQbEFwYUZ4T3RIOHBFQjkyY29aY0tERlh0cERBeWFaWFJDeDZjdzVjcWJ3YnFmVUNWS2dTcHo1Q04ybG9tVHpQRU0w?oc=5)
+
+---
+
+### [圓禿每年逾3千人就醫！高雄榮總解析免疫病因 口服標靶藥治療新選擇](https://news.google.com/rss/articles/CBMiYkFVX3lxTE52aVFuQ0xnXzU2MDNiRmFoMHItUUphS3VSSDh3ZEhQX1E0aFRpbHc4djJMcl9KNTZVQlBVdXZQalJwTDgzb1M0UnBBLUVtb0RYNFQ5ZUhkNmtUQ1pHdDhjWnV3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「圓禿 (alopecia areata)」（L2）</span>
+
+來源: [三星傳媒](https://news.google.com/rss/articles/CBMiYkFVX3lxTE52aVFuQ0xnXzU2MDNiRmFoMHItUUphS3VSSDh3ZEhQX1E0aFRpbHc4djJMcl9KNTZVQlBVdXZQalJwTDgzb1M0UnBBLUVtb0RYNFQ5ZUhkNmtUQ1pHdDhjWnV3?oc=5)
+
+---
+
+### [鬼剃頭不是壓力大 高榮揭圓禿真正原因與治療](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5QllNNkNqTmppQ0lVTllfU2RCenpkTWx3SkdWLXhMNkZScVlldWRFNUNSbk0xQ0x3VEZrcFlMRW9nLVRPNW5oaUlWcVVIaDl5ZUZvYVdvanZaVmxJUFlSWTdLS3Y?oc=5)
+
+2026-12-22 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「圓禿 (alopecia areata)」（L2）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5QllNNkNqTmppQ0lVTllfU2RCenpkTWx3SkdWLXhMNkZScVlldWRFNUNSbk0xQ0x3VEZrcFlMRW9nLVRPNW5oaUlWcVVIaDl5ZUZvYVdvanZaVmxJUFlSWTdLS3Y?oc=5)
+
+---
+
+### [圓禿「鬼剃頭」成憾 高雄榮總林佳樺醫師 口服標靶藥成重度治療新選擇 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcW9WTTA4Mzg2NmcwMlF4OEZFNlY4ZjRWZ3djZEZQbjRHRDM3Ymp3VWphTmNXUE9tRGNQRFp3WEZYUGtGRFlSSk5Kd1VuaTFkc1RhY3hQcHJhcXAtMW9OWGF1SHRrMzJaNnBsamVQRm9jbF9lb3g1UUxCT3dwU3I2Q3FJMkpFSnRQZS1Pa1Vlaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「圓禿 (alopecia areata)」（L2）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcW9WTTA4Mzg2NmcwMlF4OEZFNlY4ZjRWZ3djZEZQbjRHRDM3Ymp3VWphTmNXUE9tRGNQRFp3WEZYUGtGRFlSSk5Kd1VuaTFkc1RhY3hQcHJhcXAtMW9OWGF1SHRrMzJaNnBsamVQRm9jbF9lb3g1UUxCT3dwU3I2Q3FJMkpFSnRQZS1Pa1Vlaw?oc=5)
+
+---
 
 ### [80歲名導吳宇森抗癌近況曝光！醫曝：這款淋巴癌專挑中老年人 發燒已是晚期](https://news.google.com/rss/articles/CBMizgNBVV95cUxQUnd4Nkhta0RTY0IxQ04zT3F6NXNIbVFVY2hQaFJDR3RYdm8zZFIwNzJ5WUFXR1dhbkpGT0dJekhjVDVLb1RWV3VsenB4bUFycEppaDU2SW9TZUo4Y0I5YmpiclJBSkJrU1hjWlA3a3VWWkFKaE5IUVVqYmpNTldTRjU1S0FnVExjSGExRWVGdVZmR3BmcVgxM3lVSVczazVTQklDaF9ObGkwMzJYSlJOeHN1MFFsM24xcS03Z0I3YjBCSjJ5dlN5Q0lhNXNndDZXUGFvaHFlRWlOUWZlZ0hvTkhwbXFGdWUyLWRyNVNkQ0pERkY2ZnJlWGU2OEMwc2hib21SaHI3X3pzazdGVFdJUFdHVmZXOVZ6WXB3elNSRDlKVW5TTVZRVXlHUk55M1B3d0JMZVp5clJUclU3ajRURU8zc2RGZ2RJbGVfb2ZrQ0NBMzNsN3F6OHh6Mk12ZHprUm4yQjFDTWd4Q01PVlpwdnhHN2NRanJxRDB2TklqeDV5Tko5cTFrc214RWtSSGlZbFVJREtXQzRxeF93cFk3VE9TTDVWMkszSndpUHlzc1hDUWdFa3NwZHlRbUd6RXVLN295bndLdUNoNXc5OFE?oc=5)
 
@@ -81,6 +161,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「淋巴癌」→ 預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
 
 來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sVjBaeWFQRVc3ZmIyRlNJZkV5MHZ1aHFSZkV1SFBoWFpfUExGV0F2MklKV0hGZ2QxSnAxcFpfSEF5eEdJVW1QNDdrOA?oc=5)
+
+---
+
+### [圓禿不只是壓力造成 高雄榮總口服JAK標靶藥為重度患者帶來契機](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWXFtaFgzT2hGaXliQ29IVk8xUzh3V1lab3JFX3BndEctWWx5QkZ5cHpQVnN1VkQwT1JqUWZ1dld5MEpDcGoxMHF4YWdnMTJpYVMzaVA5QW1FeFdBRnk5U09zOHN0S1VMc1ptY2hFbDJkN3hKMGZ1RGVOY2FfVk01UU8xNHFjSHpGWFVUTzZ1SGxZemdBMW5YcGgxajc5NElOcFp3bUhjN2JDeHlxSTBhSVNEamduazdiM0pvc0hVNzZhUGFzUHdkeU5Icm5UdXphSl9WOEdiVFlGYUNLZUR4SXktMWxVQ0xadWZwS0VMRmRLQ2dWQldoUkNya3gyc1NiNDB1Unh6RDdFLXNfYXFhbHpkRE0zV29oMHMxQ1d2b001TFNGUUpRdFFTN2JjUU1SY3hwZGVLbldTdm8?oc=5)
+
+2026-12-21 <span class="news-indication-tag">圓禿</span>
+
+<span class="news-basis">對應：「圓禿」→ 預測適應症「圓禿 (alopecia areata)」（L2）</span>
+
+來源: [銳傳媒](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWXFtaFgzT2hGaXliQ29IVk8xUzh3V1lab3JFX3BndEctWWx5QkZ5cHpQVnN1VkQwT1JqUWZ1dld5MEpDcGoxMHF4YWdnMTJpYVMzaVA5QW1FeFdBRnk5U09zOHN0S1VMc1ptY2hFbDJkN3hKMGZ1RGVOY2FfVk01UU8xNHFjSHpGWFVUTzZ1SGxZemdBMW5YcGgxajc5NElOcFp3bUhjN2JDeHlxSTBhSVNEamduazdiM0pvc0hVNzZhUGFzUHdkeU5Icm5UdXphSl9WOEdiVFlGYUNLZUR4SXktMWxVQ0xadWZwS0VMRmRLQ2dWQldoUkNya3gyc1NiNDB1Unh6RDdFLXNfYXFhbHpkRE0zV29oMHMxQ1d2b001TFNGUUpRdFFTN2JjUU1SY3hwZGVLbldTdm8?oc=5)
 
 ---
 

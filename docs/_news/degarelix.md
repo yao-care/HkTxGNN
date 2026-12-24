@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Degarelix 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/degarelix/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Degarelix 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Degarelix 有什麼相關新聞？">
-<strong>Degarelix</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Degarelix</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/degarelix/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（9 則）
+
+### [PSMA-PET 翻轉攝護腺癌診斷 專家提醒陰性仍難排除微轉移 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNc2tkM3RYSUVfbHRtaHBrWUdxOFo0UHAxNFR5VkRIT0pRLWdzdk1BemRUeUpqajdjcWhENjd2ZDVkTEtJc3M4UHNpWVRFVEFPMVI0SFFDd3RxQkJqUFNRYWp6cG9sTWxweGhGSFREYW13X2tmbHQzZnJMTTVCdlRrODBZQV9EV29UdGIzeldrNVJDR1BKNThPSk1qVGhJQ1VlTC1GS3Z3dmNEMjhleFllRlMzRjExbV9rZHVJVHBnTlFINXJSd3poZVE5OEpuaGdxSFRtdkQ4ZHp1cTdYMGZzM3dCaDBYZ3RuMjZrSzl6bC1mdGw5T01vdkIwR2NlLUZSTzdpeE5Udmt5bzExM2ZnZll1U0k2UExxY2tQMlJiT3hoN0NNNHdIYWxJUzNJWFMzTWpEXzBiY1lXMnBvTDRjcVQ5SHA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「攝護腺癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNc2tkM3RYSUVfbHRtaHBrWUdxOFo0UHAxNFR5VkRIT0pRLWdzdk1BemRUeUpqajdjcWhENjd2ZDVkTEtJc3M4UHNpWVRFVEFPMVI0SFFDd3RxQkJqUFNRYWp6cG9sTWxweGhGSFREYW13X2tmbHQzZnJMTTVCdlRrODBZQV9EV29UdGIzeldrNVJDR1BKNThPSk1qVGhJQ1VlTC1GS3Z3dmNEMjhleFllRlMzRjExbV9rZHVJVHBnTlFINXJSd3poZVE5OEpuaGdxSFRtdkQ4ZHp1cTdYMGZzM3dCaDBYZ3RuMjZrSzl6bC1mdGw5T01vdkIwR2NlLUZSTzdpeE5Udmt5bzExM2ZnZll1U0k2UExxY2tQMlJiT3hoN0NNNHdIYWxJUzNJWFMzTWpEXzBiY1lXMnBvTDRjcVQ5SHA?oc=5)
+
+---
+
+### [跨越千里送礼物陪吃圣诞餐 沙巴青年义工送爱多毛症养女 - 暖势力 - 最新文章 - Sin Chew](https://news.google.com/rss/articles/CBMid0FVX3lxTFAya0M0bkJ2ejFRY0s5Y09wa1FjVGprdFlxOFNSTldFR0xKanNHczlSakVjeDZnZV8zQkRCTnZYb3NrV3lRM2hGV0JUeTNlcXpIWTE1dEhuZUpYbEdkZ1llMElNVnVVOTlpLWpDNjBBWjRsQ2FVdktV?oc=5)
+
+2026-12-20 <span class="news-indication-tag">多毛症</span>
+
+<span class="news-basis">對應：「多毛症」→ 預測適應症「多毛症 (hypertrichosis (disease))」（L5）</span>
+
+來源: [Sin Chew](https://news.google.com/rss/articles/CBMid0FVX3lxTFAya0M0bkJ2ejFRY0s5Y09wa1FjVGprdFlxOFNSTldFR0xKanNHczlSakVjeDZnZV8zQkRCTnZYb3NrV3lRM2hGV0JUeTNlcXpIWTE1dEhuZUpYbEdkZ1llMElNVnVVOTlpLWpDNjBBWjRsQ2FVdktV?oc=5)
+
+---
 
 ### [6旬男罹早期攝護腺癌 奈米刀治療保「性」福](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeENKY1ZXZ1ZkTDItR1dkMzlYN05vTmlPeFY2dXY4aXFwRi1BYmpPSVkwUFN0T29leU5aVURDX2tyc1V4Xzk3dGllbUhkX0xWbEl5bDdCMFFkd0JSQ0prcDlHSXFlam4xOE5zR2VBLW5JRENPMUJpNjhXR2RCX3R5cXJlVml6WHdGQ3l4ZVc3LTNjYTg4WTQ5V0VWd3hVVHdqclJjRUpYbkRzU2dkTUp4d0dYV1I4TWVlSTQ2NDJfTHRDVVlLdE1paG1ISk9RdlF0R3I5YUU1UFM2U21pZ2tZ?oc=5)
 
