@@ -3,9 +3,9 @@ layout: default
 title: "肌炎 (myositis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肌炎 (myositis) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
+description: "肌炎 (myositis) 的相關健康新聞報導。6 則新聞、1 個相關藥物。"
 permalink: /news/myositis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 肌炎 (myositis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="肌炎 (myositis) 有什麼相關新聞？">
-<strong>肌炎 (myositis)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
+<strong>肌炎 (myositis)</strong> 目前有 <strong>6 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [新發現生物標記CCL8可預測皮肌炎併發間質性肺病死亡風險](https://news.google.com/rss/articles/CBMivwJBVV95cUxPeFFVcEJhbHlXcklZSnB6ZjFjRm1lNnF6YW5ZOGJ1cktiZm5HQWhibUdsR2Q5TlJ5S05mSUs3dDJtWmNycmdIZnZ5ck5GSkNDbWJQZkF5SmJadE9PSV9HWjlVOFQ3T0dYeXh0LW9tRndoZVNacng4QzZ3U1RPaFJlSVBCZS01VWFrUFBkcDJMb1gtQlphRnNjLTNLOWdvSDlNMjdvMWF1dUhMZ2t2VFVVcjd4WTM4UmlHMTBvc1poSzZqbFB0Tm1FU2Q0RFlwZEpKQ3VLMXllbXRYcFVTeXZ6UDBNR1U4Nml0eU9vbkI4OFJGOVVnZnhVTktKalhLeXRBVTJtaXlKaWk2cmZYaHhVTXhOaHlBOUFKc1FEaE5kYVd3QWoycGIxLXM0RUlkcWVibE9za09mTzBhWjlLelQ4?oc=5)
+
+2026-12-22
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMivwJBVV95cUxPeFFVcEJhbHlXcklZSnB6ZjFjRm1lNnF6YW5ZOGJ1cktiZm5HQWhibUdsR2Q5TlJ5S05mSUs3dDJtWmNycmdIZnZ5ck5GSkNDbWJQZkF5SmJadE9PSV9HWjlVOFQ3T0dYeXh0LW9tRndoZVNacng4QzZ3U1RPaFJlSVBCZS01VWFrUFBkcDJMb1gtQlphRnNjLTNLOWdvSDlNMjdvMWF1dUhMZ2t2VFVVcjd4WTM4UmlHMTBvc1poSzZqbFB0Tm1FU2Q0RFlwZEpKQ3VLMXllbXRYcFVTeXZ6UDBNR1U4Nml0eU9vbkI4OFJGOVVnZnhVTktKalhLeXRBVTJtaXlKaWk2cmZYaHhVTXhOaHlBOUFKc1FEaE5kYVd3QWoycGIxLXM0RUlkcWVibE9za09mTzBhWjlLelQ4?oc=5)
+
+---
 
 ### [感冒也能“傷心”？出現這些信號，當心是心肌炎（美中报导）](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdURXRmdkbEhFallqSXJCOE95ay15LXg3emZQeHlMaUotZHRtYkdLREF2Wll6QWRKek8wdnpwZ2lEYWFNTGZKZmRPT05sQkktX3JqVmZTQXl4bGRHSUkxZGxuSkZzX1hzMGVRRjZxaUZJbGtWcm1sOG5mQzVpVnlDSWdENGg2d1ZJSDduSVJ3?oc=5)
 

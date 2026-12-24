@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Serine 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/serine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Serine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Serine 有什麼相關新聞？">
-<strong>Serine</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Serine</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/serine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [青光眼：本港頭號致盲殺手 五十歲以上應每年驗眼｜最強生命線‧延伸閱讀](https://news.google.com/rss/articles/CBMirwNBVV95cUxNUDlBajZybHFGZ1dCZ3lHZGZFcFJ1VXZqYUs0eGYtbUxNeUl4X1VMTlREc0Zhekw5UHRsUlYzTlo0eVJUZ0NvNHN5ZVZ1TjFsWGRfWXVXYUF2Z0VWUGtDOE03cVItbi1nZlJFd1RMVmo3cS1wQ0VzT0Y5b2ZpNFBwYWk4cVdyYVhQOFljRkFwMmpWWE4ydHFQb25oclQ0VXdySURSOWR3SDVVdTFaalpTNDVLU0FtZ3ByRWFUYWZWZGptYm9hV196Y1EwWWRiSHpzZWE4TlIyZk5odHlfbzdjRm5DSHg4bDc1YmdpeUhQamdQX2Rib2FzRjFRYWRLSHhmblVZd3ZkdGl0WWFHdGowdUJ3aDVhLUFqS0dMeVl1ckpIaUYxRG9Kd1ZkQmdQRVpidXc1SUhOT3BZVlhWa2Zjd21SR2dOMkczdkVDZ2dkM1RPcGlaVkxVRmxTZjVuek1WNkMwbGw5a2xYbUM2RVVkdTN3U3ZVYUhRUFNiVFN6Umh0S2lDdUpMSTF1ZWNxOXJObWV0cVo0WFRoc25FOTdqdElwRHg0SU9SSXdKRjRqRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxNUDlBajZybHFGZ1dCZ3lHZGZFcFJ1VXZqYUs0eGYtbUxNeUl4X1VMTlREc0Zhekw5UHRsUlYzTlo0eVJUZ0NvNHN5ZVZ1TjFsWGRfWXVXYUF2Z0VWUGtDOE03cVItbi1nZlJFd1RMVmo3cS1wQ0VzT0Y5b2ZpNFBwYWk4cVdyYVhQOFljRkFwMmpWWE4ydHFQb25oclQ0VXdySURSOWR3SDVVdTFaalpTNDVLU0FtZ3ByRWFUYWZWZGptYm9hV196Y1EwWWRiSHpzZWE4TlIyZk5odHlfbzdjRm5DSHg4bDc1YmdpeUhQamdQX2Rib2FzRjFRYWRLSHhmblVZd3ZkdGl0WWFHdGowdUJ3aDVhLUFqS0dMeVl1ckpIaUYxRG9Kd1ZkQmdQRVpidXc1SUhOT3BZVlhWa2Zjd21SR2dOMkczdkVDZ2dkM1RPcGlaVkxVRmxTZjVuek1WNkMwbGw5a2xYbUM2RVVkdTN3U3ZVYUhRUFNiVFN6Umh0S2lDdUpMSTF1ZWNxOXJObWV0cVo0WFRoc25FOTdqdElwRHg0SU9SSXdKRjRqRQ?oc=5)
+
+---
 
 ### [醫療室｜青光眼難逆轉 早期篩查避風險](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHlqaXI0VGd3S0xQNUpmTl9rREZ2czJ3a1JpS0dZLTU1VVZZSENKeUpZZGVzc2hnRVdBSE9Kd1NYdWd5NVJ4NUV1WmxOT0RGZjNBdnVzaloybXMzRzFxZW9XUnlHUS11dTFlS2VqeWlOaE5fdHpIcEtPS082QzJib09zakJuOWl1b0h6T2JxVUtNdTd4Um5OeDhSZWpKa211YWJpU0I3UEpQejFIYXdMZk14WlpUMDhJcHFfd01PTFFGRVZ3aUUzNGtwN1JGLWVTcmNaekxsSHhKOUhXcXpla1UtZ2FHN0YwSjNuU1pUenM2UksyOUhwSjU1WWFGcW11aElhMzlYSQ?oc=5)
 

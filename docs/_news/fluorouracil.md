@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Fluorouracil 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Fluorouracil 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Fluorouracil 有什麼相關新聞？">
-<strong>Fluorouracil</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Fluorouracil</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/fluorouracil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（34 則）
+
+### [路迦生醫完成4,000萬元私募 肝癌免疫細胞療法拚2027年申請臨時藥證](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ndktVZHZOMkc3U3dNeGY3eXg1T3hnUlRucy1qenhpeGYwaFVzbFN0SnpkRFJYeUh3N0pUNmF4X1lFdUVwbGVLd01UQ3A2YmIyX284OHBhRnFSeER2cXRzTTJWc1lLODg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ndktVZHZOMkc3U3dNeGY3eXg1T3hnUlRucy1qenhpeGYwaFVzbFN0SnpkRFJYeUh3N0pUNmF4X1lFdUVwbGVLd01UQ3A2YmIyX284OHBhRnFSeER2cXRzTTJWc1lLODg?oc=5)
+
+---
+
+### [日本年近38萬人罹癌病逝 肝癌死亡率靠公衛防治逆勢下降 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxQbXpYS2VMTmhaOVVkUGZuMVlhQkdncVloendDVjBhSV82dDE1SnJpTUR2VDg4N0p3SGNBcnZ4cUQzWVdJUmNhbHZMSlBGWDZwS1ljeUdteTMzM1dUc25WU2lfbGhOT2UzSTV3ak9jU1BabXNPY0Y3ZU1kVDlEbzdGclBtMmcyYnhtTzBuNk1vb3liYTdNZW5UNW94bFVHSzB4WFVEWXNodEdsQ3A2TnpIdVRNTDI1b0dSbWhaOE5WVFlqSUlraXJRc3hfenFtX2t6Y1VzQkhhRURCS3JWWFhyOU1ldTctbUcwaHJGSmdTaVR5eWV6WFE5WHhQNmJsOURISjd6M2VvNTRxWXk1WGxNWmdMaXpwa21aWE5kOWdPNGZzS1hGTmVnS2NWRmxDWUlER2pNYzgtcGc0aGJKVkpYRHhucjQzOTNvel9UYnotWFphMVd5SDN5OVRIMXlPLTM2NjBVSzVxRmdFc1k?oc=5)
+
+2026-12-24 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxQbXpYS2VMTmhaOVVkUGZuMVlhQkdncVloendDVjBhSV82dDE1SnJpTUR2VDg4N0p3SGNBcnZ4cUQzWVdJUmNhbHZMSlBGWDZwS1ljeUdteTMzM1dUc25WU2lfbGhOT2UzSTV3ak9jU1BabXNPY0Y3ZU1kVDlEbzdGclBtMmcyYnhtTzBuNk1vb3liYTdNZW5UNW94bFVHSzB4WFVEWXNodEdsQ3A2TnpIdVRNTDI1b0dSbWhaOE5WVFlqSUlraXJRc3hfenFtX2t6Y1VzQkhhRURCS3JWWFhyOU1ldTctbUcwaHJGSmdTaVR5eWV6WFE5WHhQNmJsOURISjd6M2VvNTRxWXk1WGxNWmdMaXpwa21aWE5kOWdPNGZzS1hGTmVnS2NWRmxDWUlER2pNYzgtcGc0aGJKVkpYRHhucjQzOTNvel9UYnotWFphMVd5SDN5OVRIMXlPLTM2NjBVSzVxRmdFc1k?oc=5)
+
+---
+
+### [不是三高！「40歲前得這病」 5癌風險狂飆：肝癌風險更翻倍](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPaUdVbHRsZmEwYzNBR0NMUE5QNFd4cEhvRUNMdjhKY0ZmUzhBaGF4UDRvdDJfT2dibDJPY0xJbHZUZDQ3c055ZDFCN2Q?oc=5)
+
+2026-12-24 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPaUdVbHRsZmEwYzNBR0NMUE5QNFd4cEhvRUNMdjhKY0ZmUzhBaGF4UDRvdDJfT2dibDJPY0xJbHZUZDQ3c055ZDFCN2Q?oc=5)
+
+---
+
+### [路迦生醫完成4,000萬元私募 AI科技業者呂柏彥入股、肝癌細胞療法拚2027年取證](https://news.google.com/rss/articles/CBMiPkFVX3lxTE4zZXM1ZDhoV3RsOE9LVlI0UkpVUzQxWHk2a2w5dnUyRXBWZ3BmbjlwV3hiZlk3UFBWajJDNlpn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [3kingtw.com](https://news.google.com/rss/articles/CBMiPkFVX3lxTE4zZXM1ZDhoV3RsOE9LVlI0UkpVUzQxWHk2a2w5dnUyRXBWZ3BmbjlwV3hiZlk3UFBWajJDNlpn?oc=5)
+
+---
+
+### [B 肝防治最後一哩路！專家籲及早治療對齊國際治療新目標降低肝癌風險- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBueEE2d2VFOHRtUFRyTUxWVEkwUHNtQ2hoei1TbzNvQWk2dS16NjhIMjZ4ZlhYN3UtRXlBRFdkUEQ5ZlgzNUZHU1JFZVJvd1B0RmxHMnpIeVA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBueEE2d2VFOHRtUFRyTUxWVEkwUHNtQ2hoei1TbzNvQWk2dS16NjhIMjZ4ZlhYN3UtRXlBRFdkUEQ5ZlgzNUZHU1JFZVJvd1B0RmxHMnpIeVA?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XSXU3eGNJRVZtNWdSQnZHbG5uTVFFS3dTR2MwMy0yMXY4WW80cGg2WjBGNF9tS3V3ZjV6M1ozLVlvc0NCOGNvS1A1WGdpalRU?oc=5)
+
+---
 
 ### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
 

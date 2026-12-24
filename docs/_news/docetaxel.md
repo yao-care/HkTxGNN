@@ -41,6 +41,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [健康不能只看BMI 研究：腹部脂肪或削弱肺部抵禦癌症能力](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05M2VPeVV3OEFOa05tQ1F5WFItdVQwLTRoMUttbU93Z0RIRDlBMXBfRVJfZFFqTFZvQUxhLXZ2QWxwODNtc2cwekxtQlBHdmtnTEJoaXBsVThza2xlMWJuWDJhank?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L2）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05M2VPeVV3OEFOa05tQ1F5WFItdVQwLTRoMUttbU93Z0RIRDlBMXBfRVJfZFFqTFZvQUxhLXZ2QWxwODNtc2cwekxtQlBHdmtnTEJoaXBsVThza2xlMWJuWDJhank?oc=5)
+
+---
+
 ### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究釐清純素與癌症風險](https://news.google.com/rss/articles/CBMiTEFVX3lxTE51NFBBSFZrT2prODJPTnJuNHJlMk0wSUp0cnQwVFNIOGt6N0dOT1BqdVJIa3dmU3c1dnlNRTVOVWkwRnBlX000S1VXWWg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
@@ -58,6 +68,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L2）</span>
 
 來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMipwVBVV95cUxNc0tqTXNnTmgxT0VIeDdGNVFUOXlpT1BNcUdqNGtmeUJ4TU5jTDJQa1NtRXp3VFZvbFgtTWRMZVlhUGlRSUh0TDdMdkIxeWlQYTNIcVhiRk54X0xaVGNIV09QWUtFOFI2WURZcDc2TUlYUDNybUVFTzEyaDFudy0zS2U0bS1yRFNHbXVUYzV6OHh6X041aHBRektWM3MzUzVrQU5GNFBabWktTnR6RUgxVndOWVhOMnpuX3dOVnJKZTI2RjdSV3ZHYlRJMFNYYmJCRTR5SnJUN1BlcGxMRkVoU25CaWVma05QVGc2cnQxTUZrQnlLcWlMeTF3bGItc1dGZlp6UTZOcmFlTUprNm0zMGVOLWwzMlRGbTFjX1RiQXc3NWYzZUpHdjZzalQ2YjNjVktsbS12ZTdoOFFBbjc4bGFTLS1faXdiU0VXNXppMS1DQkNqUmVPY3Nrdi1QS0RZMWdxNVRxczVXOUx4SHRVQUJzUzkzV01TTm9VMXBGdlB6d0xrSE9Kbm0yWjl0dUtFWEhydjZHbGVESG1JUkFYRWpzWmptNmtPN0hkY29NSjI3UlhnbTUwejdPU242bE0tQ3lVQl92MFJSNmM4UGhlVFdUYjhGZjFVYnJXbDducjRxb0QwcFY2bkw3OTRJeHo0V1diRlVXZDQ3czVnUEZJR0dyT2ZPTVR3VDhyRVVnMWxsajZUeVpMMmNQYnExdUdEVC1Cc0tMX1lGX2xBSU0yT3A1bjRNLW1XX0gzcWE4OHdpWGtDblFQQ0lEOXJfQmdnZDFodHVBMFp3cW40Q2JxOXRueXB6VW80MFVJaHVfRndlRUNVTG5zNmpNQlpVTzd4cFZRTzhYZFlhUUlNeWFiOVhCZlNMVmxRZlVRcEc5bFlVcldiSmhr?oc=5)
+
+---
+
+### [衛生署提醒：佳節飲酒勿一次過5杯 增患多種癌症風險](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPdjFBTlEtQzl0YzVEYV83SjlsdkZEMTZoSTY0bFZTWkE2UXYxZnVTeWlJMTMyOGFIX0NhN1g1aHVhWEVqZU9fb1c5YXpvRTdsSU5ZR3pRZm9JVVE3cV93RXVGTExjX3R5YTZPZ05LR1ZiN0tyT1ZCWE1Db1VzWFlNZGVqMU9IdTRnSE4zMmJmbXVWRmZoNkt5YXVFbDlOZG9xOGNzVGNTRzFBbC1VN2xhOW12M0xES0hGS3VrV3QxWnhqdlZRVHNsS1otZ1Q5azNvSHdTV19QZ0N2NHc4bG5nY3dCOFZnMjF3TmM1NTQ5bHg1WHdSUGlyZWQtZzVkeGkzbU0xYV8zTHZBNnR4cnlJQ3RSNVc1bjF4b1dDWTh3LVlGa3BsZHJ1MTNOV05icFludHc1eWw2N0ttZ2ktTUx3SEJn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L2）</span>
+
+來源: [明報健康網](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPdjFBTlEtQzl0YzVEYV83SjlsdkZEMTZoSTY0bFZTWkE2UXYxZnVTeWlJMTMyOGFIX0NhN1g1aHVhWEVqZU9fb1c5YXpvRTdsSU5ZR3pRZm9JVVE3cV93RXVGTExjX3R5YTZPZ05LR1ZiN0tyT1ZCWE1Db1VzWFlNZGVqMU9IdTRnSE4zMmJmbXVWRmZoNkt5YXVFbDlOZG9xOGNzVGNTRzFBbC1VN2xhOW12M0xES0hGS3VrV3QxWnhqdlZRVHNsS1otZ1Q5azNvSHdTV19QZ0N2NHc4bG5nY3dCOFZnMjF3TmM1NTQ5bHg1WHdSUGlyZWQtZzVkeGkzbU0xYV8zTHZBNnR4cnlJQ3RSNVc1bjF4b1dDWTh3LVlGa3BsZHJ1MTNOV05icFludHc1eWw2N0ttZ2ktTUx3SEJn?oc=5)
 
 ---
 
@@ -108,6 +128,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L2）</span>
 
 來源: [優分析 UAnalyze](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UclpTak1HSlpqRklyX25zYTJPWFdveFV4QmJTamZSWVI4bXJzZzdhWndpRmtsSXVSTW1rZ3NBd1lBdWs5RWlkV01GZElhZGQ4MnBfZGNR?oc=5)
+
+---
+
+### [阿斯利康放棄癌症藥物開發，Saphnelo試驗傳捷報 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlRThxY3ZBR1NwTjdBQzEtMlkzMDc1V2RZcVRTVEZEMnRacExXXzdwV3BpbHg4am9iVFZHeWJmd2pwSEgtb1RNb2UzVEJ5a2ZDYkZOdGVqLTVna2NmUW5fMlF2eDFhS0cwOVBjWDBSNDU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L2）</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlRThxY3ZBR1NwTjdBQzEtMlkzMDc1V2RZcVRTVEZEMnRacExXXzdwV3BpbHg4am9iVFZHeWJmd2pwSEgtb1RNb2UzVEJ5a2ZDYkZOdGVqLTVna2NmUW5fMlF2eDFhS0cwOVBjWDBSNDU?oc=5)
 
 ---
 
@@ -514,36 +544,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L2）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2RvS2Jzb2pyRk80V2JXTVhJU0FxV0RTVFhqcDFNaW9pd25IZWhnRVVPTnlfQmJzMW5vUGdkZGVwQ0NtcEZmU0dzOEpYYmx3cmpna0N6T0Ric1hYQWlEQzlyTVRGV3NVemZsN3hpeVMxNk9VZ3hqSU1aSm1ncGtCMVk4SGxfZHQ0YzRkLVE1M20?oc=5)
-
----
-
-### [美國癌症年會揭多項血液腫瘤新突破 新型免疫藥物一年無惡化率破七成 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPWjN4QzRtdEx6ZUpUTXlHOWRJbjN0Q2laQVp5ZndsdGgwc0o3RlpFT0tWV0czVEJTcVFLMWluNWJfVUViNl83V1FmVDdsNS1QdldfT1pXMEFZTmR0dlBoQzZNYzR3Rm91TnN0NXE1ZXo1WlRLUk1TQ3YzVV9vam9WcENkME1odEU2R244c09vUk1VOEFERW5iamtKSlJKNVlTc1VraUdKN1FUOGh1NE9HcVVKOTBQT0FmWXVCT1NIaS1NdnhjM2NhcjdhX0N3SE9rcmY4QnRVN0YzR1dwLVNELWl1aGZaUjRXY2p4UjNoNlF1ellRRVVjN0RiUGtET1c3U3pqb1Q5VnZ0ZmthMEFhREtDVVh5bkw5bk9QXzg0aGRMNVN6ZWZOMGloa2pYcXNweG5EUHRPR3N0cHJaa3ZVLVBOUUFJM0Q5dUpXdEtTQlBidTIySVlhZGthVE5ST0hFU2RINjFDaUlIMWFmbHVzek5Za0NPSVB0c19NQ1lwcDFkOEw2V2hNRE9KN181aWJxbGZyeG0xMlRFQjhXQTFKUjNxUGU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L2）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPWjN4QzRtdEx6ZUpUTXlHOWRJbjN0Q2laQVp5ZndsdGgwc0o3RlpFT0tWV0czVEJTcVFLMWluNWJfVUViNl83V1FmVDdsNS1QdldfT1pXMEFZTmR0dlBoQzZNYzR3Rm91TnN0NXE1ZXo1WlRLUk1TQ3YzVV9vam9WcENkME1odEU2R244c09vUk1VOEFERW5iamtKSlJKNVlTc1VraUdKN1FUOGh1NE9HcVVKOTBQT0FmWXVCT1NIaS1NdnhjM2NhcjdhX0N3SE9rcmY4QnRVN0YzR1dwLVNELWl1aGZaUjRXY2p4UjNoNlF1ellRRVVjN0RiUGtET1c3U3pqb1Q5VnZ0ZmthMEFhREtDVVh5bkw5bk9QXzg0aGRMNVN6ZWZOMGloa2pYcXNweG5EUHRPR3N0cHJaa3ZVLVBOUUFJM0Q5dUpXdEtTQlBidTIySVlhZGthVE5ST0hFU2RINjFDaUlIMWFmbHVzek5Za0NPSVB0c19NQ1lwcDFkOEw2V2hNRE9KN181aWJxbGZyeG0xMlRFQjhXQTFKUjNxUGU?oc=5)
-
----
-
-### [嬌生血液癌新藥二期臨床報捷 九成患者腫瘤完全消失 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPZEhWQUxPXzdyYkVvaEprT2h2UHVGMDJhUUlPYWVLdU5nT3ZMRXZFRlJIRzVESEZqbUlSUG5JUU1pRjJLRzJUZERzbjdHWFI2OENhczY0MnpqNEpnd2E3LXhNdmpsdE0wSTlYSl9RZ2NxN3YzZkFoazQ4aG90VU1mZzA0ODRxYWVlNUV6c0FUVkJDdjhpZUo5YW9VdGpnQXJQVllNM19VQ3lVaFhGZXEyeG9tNkNLTlRrcVhVNUNCRTFpSVVqWUdDeTJZNXRrZnJSMXR1VXZPRkg3RVBOZ1pXTEFHLUtaWUtGeTVodll4VXZzMnIza21rMmZLUzI2M29LeUg1MHVMeElyVDNybGE4LW91T3plQm1qZWNQNVQ5LWVzeGsxSk1ZVXhkdk1sN2hQNENveFB2bDM3Z1ozc3Rnc09wMEt5Y0dvYWdTTF92dk15TEJkTzFRTGtiWGU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L2）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPZEhWQUxPXzdyYkVvaEprT2h2UHVGMDJhUUlPYWVLdU5nT3ZMRXZFRlJIRzVESEZqbUlSUG5JUU1pRjJLRzJUZERzbjdHWFI2OENhczY0MnpqNEpnd2E3LXhNdmpsdE0wSTlYSl9RZ2NxN3YzZkFoazQ4aG90VU1mZzA0ODRxYWVlNUV6c0FUVkJDdjhpZUo5YW9VdGpnQXJQVllNM19VQ3lVaFhGZXEyeG9tNkNLTlRrcVhVNUNCRTFpSVVqWUdDeTJZNXRrZnJSMXR1VXZPRkg3RVBOZ1pXTEFHLUtaWUtGeTVodll4VXZzMnIza21rMmZLUzI2M29LeUg1MHVMeElyVDNybGE4LW91T3plQm1qZWNQNVQ5LWVzeGsxSk1ZVXhkdk1sN2hQNENveFB2bDM3Z1ozc3Rnc09wMEt5Y0dvYWdTTF92dk15TEJkTzFRTGtiWGU?oc=5)
-
----
-
-### [大腸直腸癌一線標靶新試驗 11名患者腫瘤全縮小 - LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">直腸癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L2）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
 
 ---
 

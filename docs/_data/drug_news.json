@@ -751,12 +751,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Cabergoline 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/glaucoma/",
       "title": "青光眼 (glaucoma) 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/cabotegravir/": [
@@ -1206,12 +1206,12 @@
     {
       "url": "/news/cladribine/",
       "title": "Cladribine 相關新聞",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/clarithromycin/": [
@@ -1356,7 +1356,7 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Clopidogrel 相關新聞",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1367,6 +1367,11 @@
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
       "count": 5
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "肌腱炎 (tendinitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/clotrimazole/": [
@@ -1732,12 +1737,17 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Dexketoprofen 相關新聞",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "關節炎 (rheumatoid arthritis) 相關新聞",
       "count": 14
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "肌腱炎 (tendinitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/dexpanthenol/": [
@@ -2297,13 +2307,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -2561,12 +2571,12 @@
     {
       "url": "/news/fluorouracil/",
       "title": "Fluorouracil 相關新聞",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/fluoxetine/": [
@@ -3071,12 +3081,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/myositis/",
       "title": "肌炎 (myositis) 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/anaphylaxis/",
@@ -3427,12 +3437,12 @@
     {
       "url": "/news/latanoprost/",
       "title": "Latanoprost 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/glaucoma/",
       "title": "青光眼 (glaucoma) 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/lenalidomide/": [
@@ -3985,6 +3995,18 @@
       "count": 1
     }
   ],
+  "/drugs/milnacipran/": [
+    {
+      "url": "/news/milnacipran/",
+      "title": "Milnacipran 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "肌腱炎 (tendinitis) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/milrinone/": [
     {
       "url": "/news/milrinone/",
@@ -4523,8 +4545,8 @@
     },
     {
       "url": "/news/skin-cancer/",
-      "title": "皮膚癌 (skin cancer) 相關新聞",
-      "count": 3
+      "title": "黑色素瘤 (skin cancer) 相關新聞",
+      "count": 4
     },
     {
       "url": "/news/non-small-cell-lung-carcinoma/",
@@ -4917,12 +4939,17 @@
     {
       "url": "/news/pregabalin/",
       "title": "Pregabalin 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "焦慮症 (anxiety disorder) 相關新聞",
       "count": 8
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "肌腱炎 (tendinitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/pretomanid/": [
@@ -4958,12 +4985,17 @@
     {
       "url": "/news/procaine/",
       "title": "Procaine 相關新聞",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "過敏性休克 (anaphylaxis) 相關新聞",
       "count": 4
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "肌腱炎 (tendinitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/procarbazine/": [
@@ -5292,12 +5324,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/glaucoma/",
       "title": "青光眼 (glaucoma) 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/rocuronium/": [
@@ -5513,16 +5545,28 @@
     {
       "url": "/news/serine/",
       "title": "Serine 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/glaucoma/",
       "title": "青光眼 (glaucoma) 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/tuberculosis/",
       "title": "肺結核 (tuberculosis) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/sevoflurane/": [
+    {
+      "url": "/news/sevoflurane/",
+      "title": "Sevoflurane 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "肌腱炎 (tendinitis) 相關新聞",
       "count": 1
     }
   ],
@@ -6101,7 +6145,7 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost 相關新聞",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/vascular-disease/",
@@ -6111,7 +6155,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "青光眼 (glaucoma) 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/trazodone/": [
@@ -6377,7 +6421,7 @@
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 29
+      "count": 34
     }
   ],
   "/drugs/vinorelbine/": [

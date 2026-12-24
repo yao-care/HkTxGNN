@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Travoprost 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Travoprost 有什麼相關新聞？">
-<strong>Travoprost</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Travoprost</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（33 則）
+
+### [青光眼：本港頭號致盲殺手 五十歲以上應每年驗眼｜最強生命線‧延伸閱讀](https://news.google.com/rss/articles/CBMirwNBVV95cUxNUDlBajZybHFGZ1dCZ3lHZGZFcFJ1VXZqYUs0eGYtbUxNeUl4X1VMTlREc0Zhekw5UHRsUlYzTlo0eVJUZ0NvNHN5ZVZ1TjFsWGRfWXVXYUF2Z0VWUGtDOE03cVItbi1nZlJFd1RMVmo3cS1wQ0VzT0Y5b2ZpNFBwYWk4cVdyYVhQOFljRkFwMmpWWE4ydHFQb25oclQ0VXdySURSOWR3SDVVdTFaalpTNDVLU0FtZ3ByRWFUYWZWZGptYm9hV196Y1EwWWRiSHpzZWE4TlIyZk5odHlfbzdjRm5DSHg4bDc1YmdpeUhQamdQX2Rib2FzRjFRYWRLSHhmblVZd3ZkdGl0WWFHdGowdUJ3aDVhLUFqS0dMeVl1ckpIaUYxRG9Kd1ZkQmdQRVpidXc1SUhOT3BZVlhWa2Zjd21SR2dOMkczdkVDZ2dkM1RPcGlaVkxVRmxTZjVuek1WNkMwbGw5a2xYbUM2RVVkdTN3U3ZVYUhRUFNiVFN6Umh0S2lDdUpMSTF1ZWNxOXJObWV0cVo0WFRoc25FOTdqdElwRHg0SU9SSXdKRjRqRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxNUDlBajZybHFGZ1dCZ3lHZGZFcFJ1VXZqYUs0eGYtbUxNeUl4X1VMTlREc0Zhekw5UHRsUlYzTlo0eVJUZ0NvNHN5ZVZ1TjFsWGRfWXVXYUF2Z0VWUGtDOE03cVItbi1nZlJFd1RMVmo3cS1wQ0VzT0Y5b2ZpNFBwYWk4cVdyYVhQOFljRkFwMmpWWE4ydHFQb25oclQ0VXdySURSOWR3SDVVdTFaalpTNDVLU0FtZ3ByRWFUYWZWZGptYm9hV196Y1EwWWRiSHpzZWE4TlIyZk5odHlfbzdjRm5DSHg4bDc1YmdpeUhQamdQX2Rib2FzRjFRYWRLSHhmblVZd3ZkdGl0WWFHdGowdUJ3aDVhLUFqS0dMeVl1ckpIaUYxRG9Kd1ZkQmdQRVpidXc1SUhOT3BZVlhWa2Zjd21SR2dOMkczdkVDZ2dkM1RPcGlaVkxVRmxTZjVuek1WNkMwbGw5a2xYbUM2RVVkdTN3U3ZVYUhRUFNiVFN6Umh0S2lDdUpMSTF1ZWNxOXJObWV0cVo0WFRoc25FOTdqdElwRHg0SU9SSXdKRjRqRQ?oc=5)
+
+---
 
 ### [被嫌棄的身材＝保命符！「這處脂肪」比例高 降40%心血管疾病風險](https://news.google.com/rss/articles/CBMipwJBVV95cUxPT01DNVZrUEtJUURmVWlfY3lWRDRPaHBibVZGeUFmajYyNkNRRjAzdEJyUXdUU3BqMkR4X01UdzZPY0hoZHVlbWp2M290NlMxajJEbHlGeUpkVGwzeUxRLWJaV3hzbVNkVFI0VTlGbU5PTGJfWk5seldFcV9QejBPVTl6NDRmRzVzQVBfd3ZhRFVjR0lRRUUwU2tpeERuSS1pei1VMzludWFhcW9NZkZpLXItcWp1djFobUI5ekd3SWRIbURlb1FwMFhuU2NnRGJWYkRJaVFSNDlKWGd0MGtRMTU3RXBObEt3ZjFQRGR3ZEZOdWgwUnpRREpMamFFWFBENUU4bG9GYTZURTk1b0lnUjg3Vi1JZ1cxelVHUmxYX2FGWElRU3Fz?oc=5)
 

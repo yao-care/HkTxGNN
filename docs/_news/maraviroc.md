@@ -44,6 +44,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [健康不能只看BMI 研究：腹部脂肪或削弱肺部抵禦癌症能力](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05M2VPeVV3OEFOa05tQ1F5WFItdVQwLTRoMUttbU93Z0RIRDlBMXBfRVJfZFFqTFZvQUxhLXZ2QWxwODNtc2cwekxtQlBHdmtnTEJoaXBsVThza2xlMWJuWDJhank?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05M2VPeVV3OEFOa05tQ1F5WFItdVQwLTRoMUttbU93Z0RIRDlBMXBfRVJfZFFqTFZvQUxhLXZ2QWxwODNtc2cwekxtQlBHdmtnTEJoaXBsVThza2xlMWJuWDJhank?oc=5)
+
+---
+
 ### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究釐清純素與癌症風險](https://news.google.com/rss/articles/CBMiTEFVX3lxTE51NFBBSFZrT2prODJPTnJuNHJlMk0wSUp0cnQwVFNIOGt6N0dOT1BqdVJIa3dmU3c1dnlNRTVOVWkwRnBlX000S1VXWWg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMipwVBVV95cUxNc0tqTXNnTmgxT0VIeDdGNVFUOXlpT1BNcUdqNGtmeUJ4TU5jTDJQa1NtRXp3VFZvbFgtTWRMZVlhUGlRSUh0TDdMdkIxeWlQYTNIcVhiRk54X0xaVGNIV09QWUtFOFI2WURZcDc2TUlYUDNybUVFTzEyaDFudy0zS2U0bS1yRFNHbXVUYzV6OHh6X041aHBRektWM3MzUzVrQU5GNFBabWktTnR6RUgxVndOWVhOMnpuX3dOVnJKZTI2RjdSV3ZHYlRJMFNYYmJCRTR5SnJUN1BlcGxMRkVoU25CaWVma05QVGc2cnQxTUZrQnlLcWlMeTF3bGItc1dGZlp6UTZOcmFlTUprNm0zMGVOLWwzMlRGbTFjX1RiQXc3NWYzZUpHdjZzalQ2YjNjVktsbS12ZTdoOFFBbjc4bGFTLS1faXdiU0VXNXppMS1DQkNqUmVPY3Nrdi1QS0RZMWdxNVRxczVXOUx4SHRVQUJzUzkzV01TTm9VMXBGdlB6d0xrSE9Kbm0yWjl0dUtFWEhydjZHbGVESG1JUkFYRWpzWmptNmtPN0hkY29NSjI3UlhnbTUwejdPU242bE0tQ3lVQl92MFJSNmM4UGhlVFdUYjhGZjFVYnJXbDducjRxb0QwcFY2bkw3OTRJeHo0V1diRlVXZDQ3czVnUEZJR0dyT2ZPTVR3VDhyRVVnMWxsajZUeVpMMmNQYnExdUdEVC1Cc0tMX1lGX2xBSU0yT3A1bjRNLW1XX0gzcWE4OHdpWGtDblFQQ0lEOXJfQmdnZDFodHVBMFp3cW40Q2JxOXRueXB6VW80MFVJaHVfRndlRUNVTG5zNmpNQlpVTzd4cFZRTzhYZFlhUUlNeWFiOVhCZlNMVmxRZlVRcEc5bFlVcldiSmhr?oc=5)
+
+---
+
+### [衛生署提醒：佳節飲酒勿一次過5杯 增患多種癌症風險](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPdjFBTlEtQzl0YzVEYV83SjlsdkZEMTZoSTY0bFZTWkE2UXYxZnVTeWlJMTMyOGFIX0NhN1g1aHVhWEVqZU9fb1c5YXpvRTdsSU5ZR3pRZm9JVVE3cV93RXVGTExjX3R5YTZPZ05LR1ZiN0tyT1ZCWE1Db1VzWFlNZGVqMU9IdTRnSE4zMmJmbXVWRmZoNkt5YXVFbDlOZG9xOGNzVGNTRzFBbC1VN2xhOW12M0xES0hGS3VrV3QxWnhqdlZRVHNsS1otZ1Q5azNvSHdTV19QZ0N2NHc4bG5nY3dCOFZnMjF3TmM1NTQ5bHg1WHdSUGlyZWQtZzVkeGkzbU0xYV8zTHZBNnR4cnlJQ3RSNVc1bjF4b1dDWTh3LVlGa3BsZHJ1MTNOV05icFludHc1eWw2N0ttZ2ktTUx3SEJn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [明報健康網](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPdjFBTlEtQzl0YzVEYV83SjlsdkZEMTZoSTY0bFZTWkE2UXYxZnVTeWlJMTMyOGFIX0NhN1g1aHVhWEVqZU9fb1c5YXpvRTdsSU5ZR3pRZm9JVVE3cV93RXVGTExjX3R5YTZPZ05LR1ZiN0tyT1ZCWE1Db1VzWFlNZGVqMU9IdTRnSE4zMmJmbXVWRmZoNkt5YXVFbDlOZG9xOGNzVGNTRzFBbC1VN2xhOW12M0xES0hGS3VrV3QxWnhqdlZRVHNsS1otZ1Q5azNvSHdTV19QZ0N2NHc4bG5nY3dCOFZnMjF3TmM1NTQ5bHg1WHdSUGlyZWQtZzVkeGkzbU0xYV8zTHZBNnR4cnlJQ3RSNVc1bjF4b1dDWTh3LVlGa3BsZHJ1MTNOV05icFludHc1eWw2N0ttZ2ktTUx3SEJn?oc=5)
 
 ---
 
@@ -111,6 +131,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [優分析 UAnalyze](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UclpTak1HSlpqRklyX25zYTJPWFdveFV4QmJTamZSWVI4bXJzZzdhWndpRmtsSXVSTW1rZ3NBd1lBdWs5RWlkV01GZElhZGQ4MnBfZGNR?oc=5)
+
+---
+
+### [阿斯利康放棄癌症藥物開發，Saphnelo試驗傳捷報 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlRThxY3ZBR1NwTjdBQzEtMlkzMDc1V2RZcVRTVEZEMnRacExXXzdwV3BpbHg4am9iVFZHeWJmd2pwSEgtb1RNb2UzVEJ5a2ZDYkZOdGVqLTVna2NmUW5fMlF2eDFhS0cwOVBjWDBSNDU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlRThxY3ZBR1NwTjdBQzEtMlkzMDc1V2RZcVRTVEZEMnRacExXXzdwV3BpbHg4am9iVFZHeWJmd2pwSEgtb1RNb2UzVEJ5a2ZDYkZOdGVqLTVna2NmUW5fMlF2eDFhS0cwOVBjWDBSNDU?oc=5)
 
 ---
 
@@ -517,36 +547,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
-
----
-
-### [中年婦摸到硬塊…確診乳癌！「1作法」維持5個月　2.7公分腫瘤消失了](https://news.google.com/rss/articles/CBMiSEFVX3lxTE54WDJoMTB5Z1BrYkhtZUptV3dXQ3gyNHdJSE1ya2Rfa2R0eGVCc21UaHVwTG9vX0dVSFFicVZ1RGlmWVBwdUtVUtIBTEFVX3lxTE1JcWF3azZHUG1Bd3RaNDBzbkVQY25IS3JXLTlVSEpPdmpfSnJXSEdwdW9ldUl3enJyRnNYV2RwVHRwUzVLS0xnbk5TYVg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE54WDJoMTB5Z1BrYkhtZUptV3dXQ3gyNHdJSE1ya2Rfa2R0eGVCc21UaHVwTG9vX0dVSFFicVZ1RGlmWVBwdUtVUtIBTEFVX3lxTE1JcWF3azZHUG1Bd3RaNDBzbkVQY25IS3JXLTlVSEpPdmpfSnJXSEdwdW9ldUl3enJyRnNYV2RwVHRwUzVLS0xnbk5TYVg?oc=5)
-
----
-
-### [肝癌症狀︱40歲男急性肝衰竭康復肝指數正常卻現1痛症 確診晚期肝癌半年離世](https://news.google.com/rss/articles/CBMi7gNBVV95cUxQMnNBaXVPSmNKcG50QUpUcnUtLVpPSnRaTWdZM0Fpa1p5TEFBVWpSLXFLTXA2UnVuTENZY3pqcWpRTUJTWFEwOTl2N2NXQTdHT1dHLWlWSmVHRkdLQUVYM2dwZkRUR3ppcGVfZlEtd0JULW1fUDVuNlBUbnFsdFhxb0x5dENBcmM4S0FJVWhCUTZLQ0RHb3JQQ2RsWjIzRkRraU8tZWd1YzJKZnV5bkMzal9MZ2JKa0ZzbjhiN25iS0NhWWlrLWUtWVdBcUNXc2tvNXczSlZmSWRLZTNhZzJVbTRTVG51Q2FmeVdLVnpIRHBvbGpkWWowNXBhQTU3a3ZwRHg1ZFhRZ1Uxc2EwN0FsaDRBQ3N4aG92ck12V3FvcDY3eExHWEJaeHBJU0ZOY0o5MVFoeDdqc3JjeU5HcEt6UXBCT1A2cGdqQVE4Z0ROY3g0cndUS2JDaGU5cVU0cF9JZHlFa1BzZGptanZFWGJGZVJKc2lRYUdQWWJQWUhUU1dqZ3U2WWo4UWkzbUlaX3paekhPaTIwWjVTTGxLendHR1hBOWZ2dF8zNUJLbnF2enlseVl6Qm84ZVVDY28ycFdCcjBKZ0lCamZaVTZ6c2hSS0xmeWJzV0Z1M2NrWUw4RkdfekV3Z3RWVzlYdlJwQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi7gNBVV95cUxQMnNBaXVPSmNKcG50QUpUcnUtLVpPSnRaTWdZM0Fpa1p5TEFBVWpSLXFLTXA2UnVuTENZY3pqcWpRTUJTWFEwOTl2N2NXQTdHT1dHLWlWSmVHRkdLQUVYM2dwZkRUR3ppcGVfZlEtd0JULW1fUDVuNlBUbnFsdFhxb0x5dENBcmM4S0FJVWhCUTZLQ0RHb3JQQ2RsWjIzRkRraU8tZWd1YzJKZnV5bkMzal9MZ2JKa0ZzbjhiN25iS0NhWWlrLWUtWVdBcUNXc2tvNXczSlZmSWRLZTNhZzJVbTRTVG51Q2FmeVdLVnpIRHBvbGpkWWowNXBhQTU3a3ZwRHg1ZFhRZ1Uxc2EwN0FsaDRBQ3N4aG92ck12V3FvcDY3eExHWEJaeHBJU0ZOY0o5MVFoeDdqc3JjeU5HcEt6UXBCT1A2cGdqQVE4Z0ROY3g0cndUS2JDaGU5cVU0cF9JZHlFa1BzZGptanZFWGJGZVJKc2lRYUdQWWJQWUhUU1dqZ3U2WWo4UWkzbUlaX3paekhPaTIwWjVTTGxLendHR1hBOWZ2dF8zNUJLbnF2enlseVl6Qm84ZVVDY28ycFdCcjBKZ0lCamZaVTZ6c2hSS0xmeWJzV0Z1M2NrWUw4RkdfekV3Z3RWVzlYdlJwQQ?oc=5)
-
----
-
-### [網民實測超有效全方位逆齡精華！暗粒/暗瘡消失、玫瑰痤瘡都適用！ - U Beauty](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNMGQ2S0tGQldlNFpJS05MTm5uUHA0Rk9IaWw1SF96dndJajJYNTh6RWJfZktaVjhHWVVtQjdPcGJ1ZUdUYmU5Y2Q5QkhDc2ZKUEF1bUduaEFVOUhQejZlaXcwWF93aWRLZkFCZW5wcFlWazkwazlJSWZGcDh0b2pJaG1oVU1CUHREdG41WEdpVkd1WlpMWnpna2x4SGY3TWp2LXUzcEZUUGFvX3pGNVdvWXpab1FLZ19ZQUFDUnVLZHEtSUJieDdtYm5EWW9RSkNyM1NocWJrTjBsV1BMX052OGdic05oRUNoaEx6Q25wLUU3NmZscDR3QjhXVVJtSy13X1IwdFZucjhGQ1pzM2I1dEh4NE1SWWdtSG5YZVRTcERXZnFJUHhkWTdqVFl4aXhkdjRoLS0tQ1pQb0c2YjdWNGFvSzNoNlBQUnpkX3BNZHJFcDJYOENKd3JnbnM0WXoyM21zaVhfUmgybkZhVVpOT2VR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">痤瘡</span>
-
-<span class="news-basis">對應：「痤瘡」→ 預測適應症「痤瘡 (acne (disease))」（L5）</span>
-
-來源: [U Beauty](https://news.google.com/rss/articles/CBMi8gJBVV95cUxNMGQ2S0tGQldlNFpJS05MTm5uUHA0Rk9IaWw1SF96dndJajJYNTh6RWJfZktaVjhHWVVtQjdPcGJ1ZUdUYmU5Y2Q5QkhDc2ZKUEF1bUduaEFVOUhQejZlaXcwWF93aWRLZkFCZW5wcFlWazkwazlJSWZGcDh0b2pJaG1oVU1CUHREdG41WEdpVkd1WlpMWnpna2x4SGY3TWp2LXUzcEZUUGFvX3pGNVdvWXpab1FLZ19ZQUFDUnVLZHEtSUJieDdtYm5EWW9RSkNyM1NocWJrTjBsV1BMX052OGdic05oRUNoaEx6Q25wLUU3NmZscDR3QjhXVVJtSy13X1IwdFZucjhGQ1pzM2I1dEh4NE1SWWdtSG5YZVRTcERXZnFJUHhkWTdqVFl4aXhkdjRoLS0tQ1pQb0c2YjdWNGFvSzNoNlBQUnpkX3BNZHJFcDJYOENKd3JnbnM0WXoyM21zaVhfUmgybkZhVVpOT2VR?oc=5)
 
 ---
 

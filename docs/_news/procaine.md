@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Procaine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/procaine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-24
 ---
 
 # Procaine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Procaine 有什麼相關新聞？">
-<strong>Procaine</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Procaine</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [討論牆 | 旋轉肌腱炎併50肩黏連 增生治療免開刀 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWmlQeXNhNE9VME5JamdLMlk5ZDVYVXRzT2hrUDFMOHdyZFhiSi1sNUVPWVhLRTU1UEdyc1dZLUJpWVg2c1pBNkMzaDFmM285OUNKRGRsVTJBUWFZNXY4a0lmWV8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">肌腱炎</span>
+
+<span class="news-basis">對應：「肌腱炎」→ 預測適應症「肌腱炎 (tendinitis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWmlQeXNhNE9VME5JamdLMlk5ZDVYVXRzT2hrUDFMOHdyZFhiSi1sNUVPWVhLRTU1UEdyc1dZLUJpWVg2c1pBNkMzaDFmM285OUNKRGRsVTJBUWFZNXY4a0lmWV8?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oTDhVOEk3blpTdHA5Q2FNTXJRZ1Z2U1FSUF9Ja1lzYlVVY1lfZGNNcXdHSHV2RERyMzBQU1NleFRydEtUMkFTUUZBVzJ6LWZkdHdsc2RB?oc=5)
+
+---
 
 ### [腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xcmlHN21uRlZRMDIybHMyQlZXdEliR3NCTHUxNGdXLV9tOFlaLU9pZU51WjM5TzlRR3dnVmNyMU5LX3lwLUROVzZ4RFJVQQ?oc=5)
 

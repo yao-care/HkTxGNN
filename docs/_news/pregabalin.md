@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pregabalin 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Pregabalin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Pregabalin 有什麼相關新聞？">
-<strong>Pregabalin</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Pregabalin</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
 
 ### [告別社群健康陷阱！專家點名應淘汰的極端養生風潮與睡眠焦慮症](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KaEItak4xY1NUUU91dXY4Y0J5MlJmLWFNQUNYckpsSGZNcjd5Y0lVTXhUSWVWLURsU2lpNEhtUVY5RUwwa2plQUFhbll5bnc4VkE?oc=5)
 
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「焦慮症」→ 原適應症</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KaEItak4xY1NUUU91dXY4Y0J5MlJmLWFNQUNYckpsSGZNcjd5Y0lVTXhUSWVWLURsU2lpNEhtUVY5RUwwa2plQUFhbll5bnc4VkE?oc=5)
+
+---
+
+### [討論牆 | 旋轉肌腱炎併50肩黏連 增生治療免開刀 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWmlQeXNhNE9VME5JamdLMlk5ZDVYVXRzT2hrUDFMOHdyZFhiSi1sNUVPWVhLRTU1UEdyc1dZLUJpWVg2c1pBNkMzaDFmM285OUNKRGRsVTJBUWFZNXY4a0lmWV8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">肌腱炎</span>
+
+<span class="news-basis">對應：「肌腱炎」→ 預測適應症「肌腱炎 (tendinitis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWmlQeXNhNE9VME5JamdLMlk5ZDVYVXRzT2hrUDFMOHdyZFhiSi1sNUVPWVhLRTU1UEdyc1dZLUJpWVg2c1pBNkMzaDFmM285OUNKRGRsVTJBUWFZNXY4a0lmWV8?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oTDhVOEk3blpTdHA5Q2FNTXJRZ1Z2U1FSUF9Ja1lzYlVVY1lfZGNNcXdHSHV2RERyMzBQU1NleFRydEtUMkFTUUZBVzJ6LWZkdHdsc2RB?oc=5)
 
 ---
 

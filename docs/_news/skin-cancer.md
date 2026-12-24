@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "皮膚癌 (skin cancer) 相關新聞"
+title: "黑色素瘤 (skin cancer) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "皮膚癌 (skin cancer) 的相關健康新聞報導。3 則新聞、1 個相關藥物。"
+description: "黑色素瘤 (skin cancer) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
-# 皮膚癌 (skin cancer) 相關新聞
+# 黑色素瘤 (skin cancer) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="皮膚癌 (skin cancer) 有什麼相關新聞？">
-<strong>皮膚癌 (skin cancer)</strong> 目前有 <strong>3 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="黑色素瘤 (skin cancer) 有什麼相關新聞？">
+<strong>黑色素瘤 (skin cancer)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「皮膚癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「黑色素瘤」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [NAD代謝調控機制與黑色素瘤治療策略之研究進展](https://news.google.com/rss/articles/CBMisgJBVV95cUxQbjh1TUloaFg2YWVELUdpd0FnSWpPSnpUWG40UEZ4ekNjamFLM0w2TjdMaE5ONWNSSXZqVi04ZjRXbkNkLUpPamlERnIxS0JNcThua3RGLTdGWEphWjFndDg0QVp6dldlN1ZwNU5OdGFYMURRanVJOGppVWlWdHJZNWVDNm5yaklLQnkxUVNMOTRIbzZFSlEwOEIwamNYWEVrM3o2NTBqSnZzNHJ0ZEY2MzAtcEpUS0gtc1FvcV9DVUdRSmdoSU1sazJMdTNVbFNDUFB6MWlFTHg2cGpCbzlIc3JJNW43MkNISmR5OGIxY0tvX3hPNWNBcWRRRHhpVGlBZGpmRUJ4RDJFLXNiVGtkREw3VDhuQUlsMFVYVHBiUDJ2SkxQU09vemM2NEhUT0R5X0E?oc=5)
+
+2026-12-22
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMisgJBVV95cUxQbjh1TUloaFg2YWVELUdpd0FnSWpPSnpUWG40UEZ4ekNjamFLM0w2TjdMaE5ONWNSSXZqVi04ZjRXbkNkLUpPamlERnIxS0JNcThua3RGLTdGWEphWjFndDg0QVp6dldlN1ZwNU5OdGFYMURRanVJOGppVWlWdHJZNWVDNm5yaklLQnkxUVNMOTRIbzZFSlEwOEIwamNYWEVrM3o2NTBqSnZzNHJ0ZEY2MzAtcEpUS0gtc1FvcV9DVUdRSmdoSU1sazJMdTNVbFNDUFB6MWlFTHg2cGpCbzlIc3JJNW43MkNISmR5OGIxY0tvX3hPNWNBcWRRRHhpVGlBZGpmRUJ4RDJFLXNiVGtkREw3VDhuQUlsMFVYVHBiUDJ2SkxQU09vemM2NEhUT0R5X0E?oc=5)
+
+---
 
 ### [十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻 - TechNews 科技新報](https://news.google.com/rss/articles/CBMic0FVX3lxTE56M2g5N253Skh4dndUaTg1c0hBUENjbkx4akRLUktsYi1jb1VvUFNtdzVwNWQxRHpndVNCM0p1MGlSTWVmc1d2NzByNXdWc0NnTTVXLXRpa29HRldSR3BCS2xIXy1QVTRzS2thTW9NNFdnalk?oc=5)
 
