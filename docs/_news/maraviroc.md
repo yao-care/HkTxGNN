@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Maraviroc 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Maraviroc 相關新聞
@@ -211,6 +211,26 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）；「淋巴癌」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
 
 來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sVjBaeWFQRVc3ZmIyRlNJZkV5MHZ1aHFSZkV1SFBoWFpfUExGV0F2MklKV0hGZ2QxSnAxcFpfSEF5eEdJVW1QNDdrOA?oc=5)
+
+---
+
+### [癌症都有樣睇？醫生一眼看穿同事面色有異揭患腸癌 拆解3大癌症面相 - U Food](https://news.google.com/rss/articles/CBMiwwNBVV95cUxQNkJyZG5NcXdNbW5la0FSdVZSS183Q1h1X2wzdzhHLUpUdFBuUnIzVjFWdExPWUROYzV3bVlWU256UHpuS19pMXRrYWwySF9Db0w4a2xjem13TTNzY1VqaWxYVXBFMWZneWMyNGJ5UTVPbVVod2JJcjB2bXptQVdUNFFzQWxjNU1uRnRQUWpNc2NZM0tEdTdocklic0dVS1BLRmRncnNRYU44LTJya2NydzRlSWhKRVVuRmY3bUxaUzNoczFvYkt5RDcySTc3cWlINXcxelQyU1Nyc19LcnZZc1VqSnVnekV1bzBWQ1JPNENzZjZIaVlpZzR4ZE9CekpJZDhsWXNsNVJJcEZfcW9vUjJZMmU3OS1YZ21DdTVfaW1yRnNCcWp2S3NzdzhJVllZNEhjQjcxTUo2WXRLNExRODZNVUJKSFN6c2F3a2wwd0NiV1ZVMnA5amEzNndVV0o0LWo1b2J5MFRlNHFScUNqVGMxVjNxbl9ZM3p4TDZ1VVVabFNZYm9KZGg1UDBUTTVMMU9OMDM0STdPZ01taF9vNUdNYzlhX2kwZTd0aVlIYWlyVk5uSHg4N1J2S1pSVWtNQnZj?oc=5)
+
+2026-12-21 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腸癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [U Food](https://news.google.com/rss/articles/CBMiwwNBVV95cUxQNkJyZG5NcXdNbW5la0FSdVZSS183Q1h1X2wzdzhHLUpUdFBuUnIzVjFWdExPWUROYzV3bVlWU256UHpuS19pMXRrYWwySF9Db0w4a2xjem13TTNzY1VqaWxYVXBFMWZneWMyNGJ5UTVPbVVod2JJcjB2bXptQVdUNFFzQWxjNU1uRnRQUWpNc2NZM0tEdTdocklic0dVS1BLRmRncnNRYU44LTJya2NydzRlSWhKRVVuRmY3bUxaUzNoczFvYkt5RDcySTc3cWlINXcxelQyU1Nyc19LcnZZc1VqSnVnekV1bzBWQ1JPNENzZjZIaVlpZzR4ZE9CekpJZDhsWXNsNVJJcEZfcW9vUjJZMmU3OS1YZ21DdTVfaW1yRnNCcWp2S3NzdzhJVllZNEhjQjcxTUo2WXRLNExRODZNVUJKSFN6c2F3a2wwd0NiV1ZVMnA5amEzNndVV0o0LWo1b2J5MFRlNHFScUNqVGMxVjNxbl9ZM3p4TDZ1VVVabFNZYm9KZGg1UDBUTTVMMU9OMDM0STdPZ01taF9vNUdNYzlhX2kwZTd0aVlIYWlyVk5uSHg4N1J2S1pSVWtNQnZj?oc=5)
+
+---
+
+### [撒但要打擊我，讓我無法講道！張茂松烈火特會上台前得知「妻腫瘤消息」 邀眾人代禱，願經歷神蹟](https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1QzQ3RnSUJqZnRxZV9Na1U5SzY2RFVQX2E1bGVJS0lBdGFLY19SZ1B3YmxVZzNreXlpRTNUY1Z2Umgwc3lhZFRocGJKU2V6WEdubGZJRGltdGFtMlpZTE1HcHpWYVdtU0htWW1wUTIyNEhxakpHd2huVktZMjdnOA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [基督教今日報](https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1QzQ3RnSUJqZnRxZV9Na1U5SzY2RFVQX2E1bGVJS0lBdGFLY19SZ1B3YmxVZzNreXlpRTNUY1Z2Umgwc3lhZFRocGJKU2V6WEdubGZJRGltdGFtMlpZTE1HcHpWYVdtU0htWW1wUTIyNEhxakpHd2huVktZMjdnOA?oc=5)
 
 ---
 
@@ -527,26 +547,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB5MUV5TVl1dXhLenE4S3UwM2dMSXJVSHZJYy1kX05QSk1nMzgyVlgtaVZLWFdCZVZPZjZ4cERFMWFUbHk5WXhQUGlGNXl0SE5JQXJVZ1JrWUotOEUwYktlZU9FLWYyZXRyOVU0?oc=5)
-
----
-
-### [Moderna及默克癌症疫苗於試驗中達到中期療效目標財經新聞Financial News](https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXNmaHotRHcxUkJHbGdsYl9UUFk5MEJLVHNxdEh3Y0h1QXRQVnpfNmN2WXAzZDF6VThOZTFkM0xGMklERU1YbFNwVzlTd2swZnM4Wl9YWHJNVkZjX016ajYxUkh0TkJuRlJPNk13bDZkc0pUSEdZN0ttamxiSzB5WG93dE8tZw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXNmaHotRHcxUkJHbGdsYl9UUFk5MEJLVHNxdEh3Y0h1QXRQVnpfNmN2WXAzZDF6VThOZTFkM0xGMklERU1YbFNwVzlTd2swZnM4Wl9YWHJNVkZjX016ajYxUkh0TkJuRlJPNk13bDZkc0pUSEdZN0ttamxiSzB5WG93dE8tZw?oc=5) · [AAstocks](https://news.google.com/rss/articles/CBMib0FVX3lxTE54N3p5RTFNSXdlZ0FISWN0dFRPNnoxOVhVUmFyOXk4Q1A3UU9FRk51MUoxTXJ6OXVDOWhLTldyX210UTVnWi1TcFFKVDN2RWF1T3RyVjFpMHhBczJKMVVXbk1jdXNJcHhQZ1VneG1yMA?oc=5)
-
----
-
-### [膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
 
 ---
 

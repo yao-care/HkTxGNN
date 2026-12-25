@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Enrofloxacin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/enrofloxacin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Enrofloxacin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Enrofloxacin 有什麼相關新聞？">
-<strong>Enrofloxacin</strong> 目前有 <strong>46 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Enrofloxacin</strong> 目前有 <strong>48 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/enrofloxacin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（46 則）
+## 相關新聞（48 則）
+
+### [眼袋浮腫是慢性過敏？面部現9大異樣恐是中風心臟病大病前兆](https://news.google.com/rss/articles/CBMingNBVV95cUxQRHFERmRWcDN4anZkMnZtMndaR2dhZlVmbjJGSTEtaEd6Uy1hYVNBeE5PZlVQVHB4QlE3X3F2dVFUM3drYnVuRnF1Y0dneUJTLUdMYlhIMFgzSVRtRV9rOU5lbHB6cS1NSGRCT3JsWF9HY0NGQW5IbVV1VjRaZzVUX3pfeXNvRVQ1aU91TkVRbjRMSFBzVWFCMlgtdExlb01HU1lvbk1WSTlmVGdmdkZTTm13SlJQSDVmTHV2Vll4ZmYxaUtKUDhxeXhaYU8xMktrNUVjVFQ0TWk0aUdhc0NzckhzV3A4YXRTWldVaHR3UVhXUDdobFlySE9saVRVN3hSUE1odDhjZHBwM1B3ejVOdkRmMnQ3NUdzRjRMY0xmM04tU09NOFFEeXUxOG9qOTZyVEJ6YXlZaVhGT0FYNU5xRHRCX2hVUThNbDRDNk1rOGkwaXpoa2xDcWRTMlZhOGEtbWRBTmZiUUwxRUFLcTVLSzkySzVxY25rWGxTSnJkZmVBUkQ4WENtRHhPYlBLT1FlNEhMeUZVQm45RzRaRnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMingNBVV95cUxQRHFERmRWcDN4anZkMnZtMndaR2dhZlVmbjJGSTEtaEd6Uy1hYVNBeE5PZlVQVHB4QlE3X3F2dVFUM3drYnVuRnF1Y0dneUJTLUdMYlhIMFgzSVRtRV9rOU5lbHB6cS1NSGRCT3JsWF9HY0NGQW5IbVV1VjRaZzVUX3pfeXNvRVQ1aU91TkVRbjRMSFBzVWFCMlgtdExlb01HU1lvbk1WSTlmVGdmdkZTTm13SlJQSDVmTHV2Vll4ZmYxaUtKUDhxeXhaYU8xMktrNUVjVFQ0TWk0aUdhc0NzckhzV3A4YXRTWldVaHR3UVhXUDdobFlySE9saVRVN3hSUE1odDhjZHBwM1B3ejVOdkRmMnQ3NUdzRjRMY0xmM04tU09NOFFEeXUxOG9qOTZyVEJ6YXlZaVhGT0FYNU5xRHRCX2hVUThNbDRDNk1rOGkwaXpoa2xDcWRTMlZhOGEtbWRBTmZiUUwxRUFLcTVLSzkySzVxY25rWGxTSnJkZmVBUkQ4WENtRHhPYlBLT1FlNEhMeUZVQm45RzRaRnc?oc=5)
+
+---
 
 ### [聖誕新年大魚大肉飲酒撞正冬天心臟病高峰期｜心臟病唔一定胸痛！節日飲酒影響降膽固醇藥、血糖藥？醫生教你護心飲食＋按時服藥](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKYlYzc19ydWs3S1JHVTNkMndrUjI3S3EtTzVEWmtiVTExc0hIbmQxdTN6RXBUVnVDQmFXTy0tclZNbWpINEptaVM1TnhQT1I5cnVsVA?oc=5)
 
@@ -141,6 +151,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「心臟衰竭」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMixwJBVV95cUxOeFlNWFJ2YnlfSWJ2UmJUVy1DaXlhQm11cGhKLXlMNWdaWi1NLUtqa3F1WVpQWldYWXpldXJMQnFxSkE1RDJkaWZrNkprdENDTk9DRmQ5YTJYd2JvNHJBbGtLZTFXOFpUcEx6NjdCX1lnLUJTMC1oUlM3cko1SnR2eTA4NFZhUEdaa21NQm1JZkxqQWxuVkF6a1ljbzdxblZIZENkcmM0T1RUeUM4NXA5Szl3MjVnNW05OUNwSkFYWmxHVHJlOUFpOExfLXRpdzNoRW15WjdxdGlvSGhkRndfblRhb0ZONXplMGNDbUdfVDY1T0JYTloybU9kb3IxeS13NlppYVRMUkROUjIyU2Zyck8xbnZJRFR2OWpsMHdaNnJScFJOekdVTUNBS0xTX0NuaEFOZi1xQW9SLWV5b3lsZFE0WDFHcUk?oc=5)
+
+---
+
+### [女性心臟病不只症狀不同！研究揭治療反應、用藥策略也有差異性別醫學成精準照護關鍵| 信傳媒 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yWkg3LXdzdG1qTHF2YW5wdjVpcEJhZ0JvaUhKOFBLV21tUzRmWkwtV1RHcEZpcXVucjR4TkgzUFVXWFRiQ3dOU0FyOFR2bUpuRndkZUpn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yWkg3LXdzdG1qTHF2YW5wdjVpcEJhZ0JvaUhKOFBLV21tUzRmWkwtV1RHcEZpcXVucjR4TkgzUFVXWFRiQ3dOU0FyOFR2bUpuRndkZUpn?oc=5)
 
 ---
 

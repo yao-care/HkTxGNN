@@ -3,9 +3,9 @@ layout: default
 title: "多發性骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。17 則新聞、2 個相關藥物。"
+description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。18 則新聞、2 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # 多發性骨髓瘤 (plasma cell myeloma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="多發性骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>17 則</strong>相關新聞報導，2 個相關藥物。
+<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>18 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
 
 ### [《CAR-T》第四線治療!! FDA加速核准吉立亞(Gilead)治療多發性骨髓瘤自體CAR-T療法ZENDDMYA(anito-cel ) 年銷售高峰將達46億美元 公司12/22日股價大漲3.75% 競爭對手南京傳奇生物大跌12.14%](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uUVRmc1B3SlU2U1pDZnM3bXZIUHVOcW1Na0NrNFQ1TlZJSWVDdjMyMVdXdEdpN3pXdlJ1YmdGTUhkUWZSa1lySmlOVmhWUkRzanFlSFAtdDNpR3FldktJbnpuZW1waVJqZGZRSVdn?oc=5)
 
@@ -53,6 +53,14 @@ last_modified_at: 2026-12-23
 2026-12-23
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hSlRXY3FpaFBPY2lYb1hKdVduY2g5TFA5dUxTcXVlMVJmV1VQNGUxN0dDS2dNOTdMT2xEVkJpZklIT090X3NPYVZaUGkyV2RQZ2c?oc=5)
+
+---
+
+### [美國FDA加速核准多發性骨髓瘤CAR-T新療法Anito-Cel - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMinwJBVV95cUxPcy1pUDMxZ2Y2QktyN19RREtNY2wtbW9zY29fMDdSSnpHbEtBZkFKRkJGVXplN1lSVzYxbjg1S2xqc1hhOTJuclhvQVpkSjlkRmwyZDJkSnpQYXBEdmNoZVcxaWRaV2tobEQyQ0VPb01tZGtXTFkwQ096NEw3bmdaa1BRdFV1VFJVN2VDQkNXMkFOTXlfZDN6NFNWR3U5TExjLU1VWERjLWZKbFkxUUEyMHFyNFhUZVd0a0tqLWY5emNSV2tuaHFpeU92emUzUHdFcXY1ZUllZjRKM3NrQ2JOUm9hOWQ0SFp2blAxbkVxcFY2Vmp1YmVQcFBSN005dzJ4UHBEekh0b3g0amJVRVdobFBLRlFpMUVCNHRrUTBpYw?oc=5)
+
+2026-12-22
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMinwJBVV95cUxPcy1pUDMxZ2Y2QktyN19RREtNY2wtbW9zY29fMDdSSnpHbEtBZkFKRkJGVXplN1lSVzYxbjg1S2xqc1hhOTJuclhvQVpkSjlkRmwyZDJkSnpQYXBEdmNoZVcxaWRaV2tobEQyQ0VPb01tZGtXTFkwQ096NEw3bmdaa1BRdFV1VFJVN2VDQkNXMkFOTXlfZDN6NFNWR3U5TExjLU1VWERjLWZKbFkxUUEyMHFyNFhUZVd0a0tqLWY5emNSV2tuaHFpeU92emUzUHdFcXY1ZUllZjRKM3NrQ2JOUm9hOWQ0SFp2blAxbkVxcFY2Vmp1YmVQcFBSN005dzJ4UHBEekh0b3g0amJVRVdobFBLRlFpMUVCNHRrUTBpYw?oc=5)
 
 ---
 

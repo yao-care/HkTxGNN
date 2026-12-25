@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Hemin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/hemin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-25
 ---
 
 # Hemin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Hemin 有什麼相關新聞？">
-<strong>Hemin</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Hemin</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/hemin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [B型血友病基因治療取得藥證近兩年 病友盼及早納入健保給付](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5peWpVQ1k4ZnhYREVzOW5XenBsTzIxdVNna3QxOU9ick9rSDFSUEJvVzgtU1dSQmFXOWxZT045YjJEQWxkcS03RFFn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [草根影響力新視野](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5peWpVQ1k4ZnhYREVzOW5XenBsTzIxdVNna3QxOU9ick9rSDFSUEJvVzgtU1dSQmFXOWxZT045YjJEQWxkcS03RFFn?oc=5)
+
+---
 
 ### [94要客訴 &sol; 血友病童媽呼喚武漢包機！誰在作怪？](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1veTBQTXU4UlpCVkFlRmEwYnJuZEhPUE0zU2RxN29Qb2FUY2V4aHpaUEF5eUEwekNPekRhSzFNYWQydjBLaFJuLU1tcGg4OWhlMTdV?oc=5)
 

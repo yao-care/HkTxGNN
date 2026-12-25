@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Plerixafor 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Plerixafor 相關新聞
@@ -57,6 +57,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「骨髓瘤」→ 原適應症</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hSlRXY3FpaFBPY2lYb1hKdVduY2g5TFA5dUxTcXVlMVJmV1VQNGUxN0dDS2dNOTdMT2xEVkJpZklIT090X3NPYVZaUGkyV2RQZ2c?oc=5)
+
+---
+
+### [美國FDA加速核准多發性骨髓瘤CAR-T新療法Anito-Cel - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMinwJBVV95cUxPcy1pUDMxZ2Y2QktyN19RREtNY2wtbW9zY29fMDdSSnpHbEtBZkFKRkJGVXplN1lSVzYxbjg1S2xqc1hhOTJuclhvQVpkSjlkRmwyZDJkSnpQYXBEdmNoZVcxaWRaV2tobEQyQ0VPb01tZGtXTFkwQ096NEw3bmdaa1BRdFV1VFJVN2VDQkNXMkFOTXlfZDN6NFNWR3U5TExjLU1VWERjLWZKbFkxUUEyMHFyNFhUZVd0a0tqLWY5emNSV2tuaHFpeU92emUzUHdFcXY1ZUllZjRKM3NrQ2JOUm9hOWQ0SFp2blAxbkVxcFY2Vmp1YmVQcFBSN005dzJ4UHBEekh0b3g0amJVRVdobFBLRlFpMUVCNHRrUTBpYw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">多發性骨髓瘤</span>
+
+<span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMinwJBVV95cUxPcy1pUDMxZ2Y2QktyN19RREtNY2wtbW9zY29fMDdSSnpHbEtBZkFKRkJGVXplN1lSVzYxbjg1S2xqc1hhOTJuclhvQVpkSjlkRmwyZDJkSnpQYXBEdmNoZVcxaWRaV2tobEQyQ0VPb01tZGtXTFkwQ096NEw3bmdaa1BRdFV1VFJVN2VDQkNXMkFOTXlfZDN6NFNWR3U5TExjLU1VWERjLWZKbFkxUUEyMHFyNFhUZVd0a0tqLWY5emNSV2tuaHFpeU92emUzUHdFcXY1ZUllZjRKM3NrQ2JOUm9hOWQ0SFp2blAxbkVxcFY2Vmp1YmVQcFBSN005dzJ4UHBEekh0b3g0amJVRVdobFBLRlFpMUVCNHRrUTBpYw?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
 
 來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE03TnpuYi1XNU5HcEVZWTlBUG9IM01WakRHRzBpNVFuSUVoLTExM1VyWXJHVHYzVnpkYkhpTUpsUmxBalBlSHhhRmJR?oc=5)
-
----
-
-### [23歲千萬美妝網紅血癌病逝！生前曾曝「2大壞習慣」 抗癌7個月仍不敵病魔](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pR3pTOXNxNlhDVzlWZjd5RmswMkdpWEExVWhjSXhUOFRTSUJETXpvczl3dERlb2VDWGZHUks5Y3JEbFNWaUlaQWp2TW81TUVYc3JmOXp5TXJEYXMy0gFiQVVfeXFMTUFDVFRtS2tybjR1TVlEbHhQSjNoZ3FOU2t5YkJBeHRUd1JINVZRT0FPaWxES0dnN3czNmw4LWxpR2JoOXRFczVPQUFkdHItTmx4Mzl5dW82WXhLZXRRcFN4cFE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pR3pTOXNxNlhDVzlWZjd5RmswMkdpWEExVWhjSXhUOFRTSUJETXpvczl3dERlb2VDWGZHUks5Y3JEbFNWaUlaQWp2TW81TUVYc3JmOXp5TXJEYXMy0gFiQVVfeXFMTUFDVFRtS2tybjR1TVlEbHhQSjNoZ3FOU2t5YkJBeHRUd1JINVZRT0FPaWxES0dnN3czNmw4LWxpR2JoOXRFczVPQUFkdHItTmx4Mzl5dW82WXhLZXRRcFN4cFE?oc=5) · [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lWkU4TVhRRzVhOGZYVjYzQW5ZQkVfZ3BJa1BtNldyQmowbm9zWF9OcDZPbThXTmRvODVON3ZuVVJGMkNZZ3VKMVVtOGdCRnVrMEpXNVRmd21tZw?oc=5)
 
 ---
 

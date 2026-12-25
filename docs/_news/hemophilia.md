@@ -3,9 +3,9 @@ layout: default
 title: "血友病 (hemophilia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "血友病 (hemophilia) 的相關健康新聞報導。9 則新聞、7 個相關藥物。"
+description: "血友病 (hemophilia) 的相關健康新聞報導。10 則新聞、7 個相關藥物。"
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-25
 ---
 
 # 血友病 (hemophilia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="血友病 (hemophilia) 有什麼相關新聞？">
-<strong>血友病 (hemophilia)</strong> 目前有 <strong>9 則</strong>相關新聞報導，7 個相關藥物。
+<strong>血友病 (hemophilia)</strong> 目前有 <strong>10 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [B型血友病基因治療取得藥證近兩年 病友盼及早納入健保給付](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5peWpVQ1k4ZnhYREVzOW5XenBsTzIxdVNna3QxOU9ick9rSDFSUEJvVzgtU1dSQmFXOWxZT045YjJEQWxkcS03RFFn?oc=5)
+
+2026-12-22
+
+來源: [草根影響力新視野](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5peWpVQ1k4ZnhYREVzOW5XenBsTzIxdVNna3QxOU9ick9rSDFSUEJvVzgtU1dSQmFXOWxZT045YjJEQWxkcS03RFFn?oc=5)
+
+---
 
 ### [94要客訴 &sol; 血友病童媽呼喚武漢包機！誰在作怪？](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1veTBQTXU4UlpCVkFlRmEwYnJuZEhPUE0zU2RxN29Qb2FUY2V4aHpaUEF5eUEwekNPekRhSzFNYWQydjBLaFJuLU1tcGg4OWhlMTdV?oc=5)
 

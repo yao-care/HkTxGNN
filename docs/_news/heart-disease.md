@@ -3,9 +3,9 @@ layout: default
 title: "心臟病 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心臟病 的相關健康新聞報導。32 則新聞、2 個相關藥物。"
+description: "心臟病 的相關健康新聞報導。34 則新聞、2 個相關藥物。"
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # 心臟病 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="心臟病 有什麼相關新聞？">
-<strong>心臟病</strong> 目前有 <strong>32 則</strong>相關新聞報導，2 個相關藥物。
+<strong>心臟病</strong> 目前有 <strong>34 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（34 則）
+
+### [眼袋浮腫是慢性過敏？面部現9大異樣恐是中風心臟病大病前兆](https://news.google.com/rss/articles/CBMingNBVV95cUxQRHFERmRWcDN4anZkMnZtMndaR2dhZlVmbjJGSTEtaEd6Uy1hYVNBeE5PZlVQVHB4QlE3X3F2dVFUM3drYnVuRnF1Y0dneUJTLUdMYlhIMFgzSVRtRV9rOU5lbHB6cS1NSGRCT3JsWF9HY0NGQW5IbVV1VjRaZzVUX3pfeXNvRVQ1aU91TkVRbjRMSFBzVWFCMlgtdExlb01HU1lvbk1WSTlmVGdmdkZTTm13SlJQSDVmTHV2Vll4ZmYxaUtKUDhxeXhaYU8xMktrNUVjVFQ0TWk0aUdhc0NzckhzV3A4YXRTWldVaHR3UVhXUDdobFlySE9saVRVN3hSUE1odDhjZHBwM1B3ejVOdkRmMnQ3NUdzRjRMY0xmM04tU09NOFFEeXUxOG9qOTZyVEJ6YXlZaVhGT0FYNU5xRHRCX2hVUThNbDRDNk1rOGkwaXpoa2xDcWRTMlZhOGEtbWRBTmZiUUwxRUFLcTVLSzkySzVxY25rWGxTSnJkZmVBUkQ4WENtRHhPYlBLT1FlNEhMeUZVQm45RzRaRnc?oc=5)
+
+2026-12-22
+
+來源: [香港01](https://news.google.com/rss/articles/CBMingNBVV95cUxQRHFERmRWcDN4anZkMnZtMndaR2dhZlVmbjJGSTEtaEd6Uy1hYVNBeE5PZlVQVHB4QlE3X3F2dVFUM3drYnVuRnF1Y0dneUJTLUdMYlhIMFgzSVRtRV9rOU5lbHB6cS1NSGRCT3JsWF9HY0NGQW5IbVV1VjRaZzVUX3pfeXNvRVQ1aU91TkVRbjRMSFBzVWFCMlgtdExlb01HU1lvbk1WSTlmVGdmdkZTTm13SlJQSDVmTHV2Vll4ZmYxaUtKUDhxeXhaYU8xMktrNUVjVFQ0TWk0aUdhc0NzckhzV3A4YXRTWldVaHR3UVhXUDdobFlySE9saVRVN3hSUE1odDhjZHBwM1B3ejVOdkRmMnQ3NUdzRjRMY0xmM04tU09NOFFEeXUxOG9qOTZyVEJ6YXlZaVhGT0FYNU5xRHRCX2hVUThNbDRDNk1rOGkwaXpoa2xDcWRTMlZhOGEtbWRBTmZiUUwxRUFLcTVLSzkySzVxY25rWGxTSnJkZmVBUkQ4WENtRHhPYlBLT1FlNEhMeUZVQm45RzRaRnc?oc=5)
+
+---
 
 ### [聖誕新年大魚大肉飲酒撞正冬天心臟病高峰期｜心臟病唔一定胸痛！節日飲酒影響降膽固醇藥、血糖藥？醫生教你護心飲食＋按時服藥](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKYlYzc19ydWs3S1JHVTNkMndrUjI3S3EtTzVEWmtiVTExc0hIbmQxdTN6RXBUVnVDQmFXTy0tclZNbWpINEptaVM1TnhQT1I5cnVsVA?oc=5)
 
@@ -78,6 +86,14 @@ last_modified_at: 2026-12-23
 2026-12-19
 
 來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOVVdiR2FfRld2T0hLb0NENGRYWTNGbjVoMTFFaUdpdXljQWhnRUY3d0NFRnF3NVlEN1dPZ1JBWjhzVDl3RXhFdlp3bE12cDUtYmg5SVdTZnR6YlhsOWlnQk9ycmRLUUF1cDZodVN1bWU1d2dBTVpFZW1yLVpucUdhanRpSlpadEJGQ2VPZXpGZERiQUlGblN1OFRUYnBnZE1YZHVKWEhGQmkzSFZCS3c4X25PLUJMcnhXNXhGRE9ob0dJbkR3UmJvMEZFMGcxVUcweGtJWmVLRC1YTlZHd0ZOMzFoWmYyZ194SFRhX2pQZms0YmJNRFd3Uk5XQmlVZVB5M21NZnhCSzdpQWlBRVBqRFFnUDhzU2x3WHZaNzlFR1ZnbTBORzFkSjJhMWp1NE53X0h6TDVvU1plX29mYzhPUHJWQjM2aVZMS3Q2eXpWSFVUVnJfckk1MG44S3BDZnZ0ZUpjZlVid2hlWW5jMXlB?oc=5)
+
+---
+
+### [女性心臟病不只症狀不同！研究揭治療反應、用藥策略也有差異性別醫學成精準照護關鍵| 信傳媒 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yWkg3LXdzdG1qTHF2YW5wdjVpcEJhZ0JvaUhKOFBLV21tUzRmWkwtV1RHcEZpcXVucjR4TkgzUFVXWFRiQ3dOU0FyOFR2bUpuRndkZUpn?oc=5)
+
+2026-12-19
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yWkg3LXdzdG1qTHF2YW5wdjVpcEJhZ0JvaUhKOFBLV21tUzRmWkwtV1RHcEZpcXVucjR4TkgzUFVXWFRiQ3dOU0FyOFR2bUpuRndkZUpn?oc=5)
 
 ---
 

@@ -444,12 +444,17 @@
     {
       "url": "/news/avatrombopag/",
       "title": "Avatrombopag 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "漸凍症 (amyotrophic lateral sclerosis) 相關新聞",
       "count": 7
+    },
+    {
+      "url": "/news/thrombocytopenia/",
+      "title": "血小板低下症 (thrombocytopenia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/azathioprine/": [
@@ -840,12 +845,12 @@
     {
       "url": "/news/carboplatin/",
       "title": "Carboplatin 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -983,12 +988,12 @@
     {
       "url": "/news/cetuximab/",
       "title": "Cetuximab 相關新聞",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/pre-malignant-neoplasm/",
@@ -2067,6 +2072,18 @@
       "count": 11
     }
   ],
+  "/drugs/eltrombopag/": [
+    {
+      "url": "/news/eltrombopag/",
+      "title": "Eltrombopag 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/thrombocytopenia/",
+      "title": "血小板低下症 (thrombocytopenia) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/empagliflozin/": [
     {
       "url": "/news/empagliflozin/",
@@ -2100,12 +2117,12 @@
     {
       "url": "/news/enrofloxacin/",
       "title": "Enrofloxacin 相關新聞",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/heart-failure/",
@@ -2307,13 +2324,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -2496,7 +2513,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -2713,12 +2730,12 @@
     {
       "url": "/news/gemcitabine/",
       "title": "Gemcitabine 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -2880,12 +2897,12 @@
     {
       "url": "/news/hemin/",
       "title": "Hemin 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hemophilia/",
       "title": "血友病 (hemophilia) 相關新聞",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/hesperidin/": [
@@ -2972,7 +2989,7 @@
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -3742,7 +3759,7 @@
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -4837,7 +4854,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/bronchitis/",
@@ -5014,12 +5031,12 @@
     {
       "url": "/news/propafenone/",
       "title": "Propafenone 相關新聞",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/heart-failure/",
@@ -5192,6 +5209,11 @@
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 42
+    },
+    {
+      "url": "/news/thrombocytopenia/",
+      "title": "血小板低下症 (thrombocytopenia) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/rifabutin/": [
@@ -5766,6 +5788,13 @@
     {
       "url": "/news/esotropia/",
       "title": "鬥雞眼 (esotropia) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/tamoxifen/": [
+    {
+      "url": "/news/tamoxifen/",
+      "title": "Tamoxifen 相關新聞",
       "count": 1
     }
   ],
