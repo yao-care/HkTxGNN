@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ranibizumab 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Ranibizumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Ranibizumab 有什麼相關新聞？">
-<strong>Ranibizumab</strong> 目前有 <strong>25 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ranibizumab</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/ranibizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（25 則）
+## 相關新聞（26 則）
+
+### [印度職場女性糖尿病風險攀升 18至30歲逾兩成亮紅燈 - LIFE 生活網](https://news.google.com/rss/articles/CBMiygJBVV95cUxNYnA1RUxfY0Z3MEdVR3E2aHUtYmU0bTR1X2xvemxrMVVod1RlenB1anh4RnZ0bTI4NUtXTDNIYUhrcVlXaXhGZEhkOGM2eDN2VmFRSW81NG9XdnhYbXYzVmRaOXFRc3ZHZHFORllMSHV5aTdnVDJDbGRWSVB0ZHpORThMbUF1UWxMdEg5TmE4TWZ1Mm1kWks3Q0tQdkthdDUzaDJHTmRIcnZSWVdYTElwQjJHdGFGZ2hKYW45bGF0SHZjZlNDYzVfa283MlVVcVM0V1FiYVg3djBBNElOTGg2Nk1nMnBULXN0OGVVT0FDR3VCdHk1WjE4SmZiTjlhaWl3WTdEeEhid0FHVFJiRUxROVN0YjU1SDJzekgzRjdROXBCX1hDM1ZFaGFIX2ZTZlU5LTV6MUo1Zm04ckNyOVA1bWhmdlhuQTVOUXc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiygJBVV95cUxNYnA1RUxfY0Z3MEdVR3E2aHUtYmU0bTR1X2xvemxrMVVod1RlenB1anh4RnZ0bTI4NUtXTDNIYUhrcVlXaXhGZEhkOGM2eDN2VmFRSW81NG9XdnhYbXYzVmRaOXFRc3ZHZHFORllMSHV5aTdnVDJDbGRWSVB0ZHpORThMbUF1UWxMdEg5TmE4TWZ1Mm1kWks3Q0tQdkthdDUzaDJHTmRIcnZSWVdYTElwQjJHdGFGZ2hKYW45bGF0SHZjZlNDYzVfa283MlVVcVM0V1FiYVg3djBBNElOTGg2Nk1nMnBULXN0OGVVT0FDR3VCdHk1WjE4SmZiTjlhaWl3WTdEeEhid0FHVFJiRUxROVN0YjU1SDJzekgzRjdROXBCX1hDM1ZFaGFIX2ZTZlU5LTV6MUo1Zm04ckNyOVA1bWhmdlhuQTVOUXc?oc=5)
+
+---
 
 ### [討論牆 | 糖尿病、心臟病4大慢性病是共通元凶 醫曝2招有助改善 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1raTQwaW5ZdEU4VDRWZGJaR1oyRXl1NU1FUlY1cUsyVkRiNXZsZG5UT0ZFUXJIYzBGRGhXcEoxQWx2WHJTUWlfdW00cGJleGpyZkZwLVhiZ0RIMXYtYXlpZWRERVI?oc=5)
 

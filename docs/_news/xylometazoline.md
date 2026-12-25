@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Xylometazoline 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Xylometazoline 相關新聞
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 相關新聞（50 則）
+
+### [以為是小感冒卻害寶寶呼吸暫停進加護！無特效藥的RSV有多危險？兒科醫揭4大送醫警訊與預防關鍵 - PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WWDJsUHctYW9LVXFJbmgwdnJaMWFacHVBc0xRalozcDFyN1JQa0lKdmhqZmVseXlpSjhIWDZXcWxac2swU0JxaEZQQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WWDJsUHctYW9LVXFJbmgwdnJaMWFacHVBc0xRalozcDFyN1JQa0lKdmhqZmVseXlpSjhIWDZXcWxac2swU0JxaEZQQQ?oc=5)
+
+---
 
 ### [嗅覺變差別當成感冒 鼻內視鏡抓出真兇息肉 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWGktWFRnLTNWMjlua3h6S3pVQUxqZ0xueVBsZHppLW5NSDloRTNzVUxZSFlQTHBfNHZGQ05QNVk2ajFvU2lxem55MkozOFBOMllZRmQ0SEVJTkRON2RROXMtbVc5aHhpWUltbg?oc=5)
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMijgVBVV95cUxQZm5pVFBxc0plZWd5NmlSS0NvZHJfNFNhdVpKdnBWdHVqbnIwSW1wOFhBREZRUUZFeU9lNHUxT2JidHFKM0RDa0F4bjFyOU9iY0ZweVVWWEpSamRlOUdUVFFFdEkzT3VOWmNIMUl6ejc3X2ZwV3B6cXJNXzFodXpvVnc4VU1rcDFXVE90TFhrZEdsTkJhcG51ek5KN1FPcUxnckwyUjBoMFg1Q1lpZDdyM1lBMXAtU2JNZ0s2OFYxVG9qQ0NyanZ5NlU1TFBHeEtaZHBoY1NJeko5SDdSTE1QaHcyTmJ0czdCV3NUQnFWRHBGTEpmOC01THlOQldCemMyem5OWGZZZU1aSnRIYzVNZzFZNzBIQW9ZMHlGNVgxX3h6bWhvemkwOHFEY05zZS1KUXljNmNYYTN1N3RYM3QzaXRvLWV5aUZEb3NFSVpRaldGVVpmbi1TOWtTRXdDU3FIcEh1dC1hb0prVG1vUGw4bC14MXJZa3pPWnpwTHo5MlhJZnpnanUxa0R0RHQtd2sxWmNiUkkxTkRQQjNqcW1fT2FFeGkzcnItZW5jcXlVR2poQjhGTUI3UHk0dDhYZkJ0bHpUU2pKOXlSZTFvM2NOcGl5VWZGLUdqY2xZX01mNXY4VnpYRjZ0alRDRUU0TzUxZjFLR3dGSjdCaGs1aFV1MnEtSHoxQlhFT1RGWV9aT3lvTkpibWdJZE81bkRFNkw2em9aR2FUTk9vOWFqbDNSWUlLazV6eDFteG0wanBKRW9heEJuR0p3cTRQamllYW5CTzBhdGtZdTh1M000d3kyR1dRZVdiZTRMMXRZVkt2d3NtN1FzVF9EbmxkUlJKUmZYdXZVYlZrREpna0FHM0E?oc=5)
-
----
-
-### [討論牆 | 鼻竇炎會自己好嗎？感冒後黃綠鼻涕、臉頰痛何時要就醫 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WM2g0YWdMMGp2M2l0OVZFUE90M25kWkVUQXZfbG94ZkxOaGhNYzMtaE9aaVhhcDhERjBLbXdwQUMyWGhReFFTRlF1TXhpeEp4a0JEMFVwVkRrWXRsbzl3d2t0U3k?oc=5)
-
-2026-12-08 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">鼻竇炎</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WM2g0YWdMMGp2M2l0OVZFUE90M25kWkVUQXZfbG94ZkxOaGhNYzMtaE9aaVhhcDhERjBLbXdwQUMyWGhReFFTRlF1TXhpeEp4a0JEMFVwVkRrWXRsbzl3d2t0U3k?oc=5)
 
 ---
 
