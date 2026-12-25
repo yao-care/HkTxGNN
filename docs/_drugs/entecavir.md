@@ -94,6 +94,31 @@ C 型肝炎病毒 (HCV) 是 RNA 病毒，靠 NS5B RNA 依賴性 RNA 聚合酶複
 
 ---
 
+<!-- review:begin hk-lt-20261225-entecavir-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Entecavir 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00614471](https://clinicaltrials.gov/study/NCT00614471) | A Study of PEGASYS (Peginterferon Alfa-2a (40KD)) Plus Entecavir in Treatment-Naive Patients With HBeAg-Positive Chronic Hepatitis B. | Phase 4 | Completed | 219 | Hong Kong | 2007-08 – 2009-10 |
+| [NCT00410202](https://clinicaltrials.gov/study/NCT00410202) | Entecavir Plus Adefovir Combination Therapy Versus Entecavir Monotherapy vs Therapy With Adefovir Plus Lamivudine for Chronic Hepatitis B Infected Sub… | Phase 3 | Completed | 629 | Local Institution | 2008-03 – 2012-07 |
+| [NCT00065507](https://clinicaltrials.gov/study/NCT00065507) | Comparison of Entecavir to Adefovir in Chronic Hepatitis B Virus (HBV) Patients With Hepatic Decompensation | Phase 3 | Completed | 195 | Local Institution | 2003-08 – 2013-05 |
+| [NCT00096785](https://clinicaltrials.gov/study/NCT00096785) | Comparative Trial of Entecavir Versus Adefovir in the Treatment of Chronic Hepatitis B Infection | Phase 3 | Completed | 69 | Local Institution | 2004-12 – 2008-04 |
+| [NCT01204762](https://clinicaltrials.gov/study/NCT01204762) | Dose Ranging Study of Pegylated Interferon Lambda in Patients With Hepatitis B and Positive for the Hepatitis B e Antigen | Phase 2 | Completed | 197 | Local Institution | 2010-11 – 2013-12 |
+| [NCT01217632](https://clinicaltrials.gov/study/NCT01217632) | A Study of FG-3019 in Subjects With Liver Fibrosis Due to Chronic Hepatitis B Infection | Phase 2 | Terminated | 114 | Queen Mary Hospital · Ruttonjee Hospital · Princess Margaret Hospital，另有 3 間 | 2010-08 – 2015-06 |
+| [NCT04398134](https://clinicaltrials.gov/study/NCT04398134) | A Study of ABI-H2158-containing Regimens in Participants With Chronic Hepatitis B Virus Infection | Phase 2 | Terminated | 88 | Prince of Wales Hospital · Queen Mary Hospital | 2020-08-28 – 2021-12-28 |
+| [NCT02065336](https://clinicaltrials.gov/study/NCT02065336) | A Multicenter Study to Determine the Depth and Duration of Hepatitis B Surface Antigen (HBsAg) Reduction After Single or Multiple Doses of ARC-520, in… | Phase 2 | Terminated | 58 | Research Site 1 · Research Site 2 | 2014-03 – 2017-01 |
+| [NCT03109730](https://clinicaltrials.gov/study/NCT03109730) | Phase 1b/2a Study of ABI-H0731 in Patients With Chronic Hepatitis B | Phase 1/2 | Completed | 38 | University of Hong Kong | 2017-06-15 – 2018-06-12 |
+| [NCT02391805](https://clinicaltrials.gov/study/NCT02391805) | A Study of Treatment With RO6864018 in Virologically Suppressed Participants With Chronic Hepatitis B Virus (HBV) Infection | Phase 2 | Completed | 31 | Queen Mary Hospital · Prince of Wales Hospital; Special Medical Clinic | 2015-05-17 – 2017-10-16 |
+| [NCT04465916](https://clinicaltrials.gov/study/NCT04465916) | Study of EYP001a to Assess Its Safety and Anti-viral Effect in CHB Patients in Combination With NA (ETV or TD) | Phase 2 | Terminated | 26 | ENYO PHARMA Investigative site HK01 | 2020-05-12 – 2021-11-25 |
+| [NCT04365933](https://clinicaltrials.gov/study/NCT04365933) | A Study of the Oral Farnesoid X Receptor Modulator EYP001a to Assess Its Safety and Anti-viral Effect in Chronic Hepatitis B Patients in Combination W… | Phase 2 | Completed | 20 | ENYO PHARMA Investigative site HK01 | 2020-05-25 – 2021-11-29 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 15 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-entecavir-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表，以下列出 5 張主要許可證（資料中未載明劑型與核准適應症文字）：
@@ -119,6 +144,27 @@ C 型肝炎病毒 (HCV) 是 RNA 病毒，靠 NS5B RNA 依賴性 RNA 聚合酶複
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-entecavir-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Entecavir 在資料中有 27 項註冊，其中 23 項仍在現行名單，4 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | entecavir | 23 |
+| 註冊證持有商 | LSB (HK) LIMITED | 3 |
+| 註冊證持有商 | BRISTOL-MYERS SQUIBB PHARMA (HK) LTD | 2 |
+| 註冊證持有商 | SINO PACIFIC PHARMA COMPANY LIMITED | 2 |
+| 註冊證持有商 | MAIN LIFE CORP LTD | 2 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 2 |
+| 註冊證持有商 | 其餘 11 項 | 12 |
+| 製劑類別 | 單一成分 | 23 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 23 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-entecavir-1 -->
 
 ## 安全性考量
 
@@ -163,6 +209,8 @@ C 型肝炎病毒 (HCV) 是 RNA 病毒，靠 NS5B RNA 依賴性 RNA 聚合酶複
 |------|------|------|------|
 | 2026-11-24 | 「Entecavir 在香港共有 20 張有效單一成分許可證，」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 23 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

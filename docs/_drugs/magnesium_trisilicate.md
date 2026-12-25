@@ -108,6 +108,34 @@ ChEMBL（EMBL-EBI）收錄的 Magnesium Trisilicate 作用機轉（非官方翻�
 
 ---
 
+<!-- review:begin hk-lf-20261225-magnesium_trisilicate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Magnesium Trisilicate 在資料中有 45 項註冊，其中 45 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | cyanocobalamin; indomethacin; magnesium trisilicate; pyridoxine hydrochloride; thiamine hydrochloride | 26 |
+| 有效成分組合（註冊名單原文） | dried aluminium hydroxide; magnesium trisilicate; simeticone | 6 |
+| 有效成分組合（註冊名單原文） | dried aluminium hydroxide gel; magnesium trisilicate; simeticone | 3 |
+| 有效成分組合（註冊名單原文） | dried aluminium hydroxide gel; magnesium trisilicate | 2 |
+| 有效成分組合（註冊名單原文） | dried aluminium hydroxide; magnesium trisilicate | 2 |
+| 有效成分組合（註冊名單原文） | magnesium carbonate; magnesium trisilicate; sodium bicarbonate | 2 |
+| 有效成分組合（註冊名單原文） | 其餘 4 項 | 4 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 27 |
+| 註冊證持有商 | NATIONAL PHARMACEUTICAL CO LTD | 3 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 3 |
+| 註冊證持有商 | MEYER PHARMACEUTICALS LTD | 2 |
+| 註冊證持有商 | MEDIPHARMA LTD | 2 |
+| 註冊證持有商 | 其餘 8 項 | 8 |
+| 製劑類別 | 複方 | 44 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 45 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-magnesium_trisilicate-1 -->
+
 ## 安全性考量
 
 - **知識圖譜顯示的禁忌疾病**（來自藥物與疾病關聯資料，並非仿單原文）：腎臟疾病、輸尿管積膿、充血性心衰竭、腹瀉性疾病（含慢性腹瀉）、便秘性疾病、低磷血症、腸道阻塞（糞便嵌塞）、痔瘡。
@@ -141,6 +169,7 @@ ChEMBL（EMBL-EBI）收錄的 Magnesium Trisilicate 作用機轉（非官方翻�
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效的單方許可證，無已註銷者。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 45 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

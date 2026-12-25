@@ -111,6 +111,23 @@ TxGNN 模型預測它可能對**皮膚炎 (dermatitis)** 有效，目前有 **6 
 
 <!-- review:end hk-lic-20261201s-ustekinumab-1 -->
 
+<!-- review:begin hk-lf-20261225-ustekinumab-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ustekinumab 在資料中有 8 項註冊，其中 6 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | ustekinumab | 6 |
+| 註冊證持有商 | JOHNSON & JOHNSON (HONG KONG) LTD. | 4 |
+| 註冊證持有商 | AMGEN HONG KONG LIMITED | 2 |
+| 製劑類別 | 單一成分 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ustekinumab-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：彙整資料共 100 筆交互作用紀錄，以下為部分主要項目：
@@ -146,6 +163,7 @@ TxGNN 模型預測它可能對**皮膚炎 (dermatitis)** 有效，目前有 **6 
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
 | 2026-12-01 | 「共 8 張單一成分，列 5 張」→「皆為單一成分，列部分」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

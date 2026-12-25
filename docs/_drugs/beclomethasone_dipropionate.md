@@ -108,6 +108,31 @@ TxGNN 模型預測它可能對**異位性皮膚炎 (atopic eczema)** 有效，
 
 目前香港上市的劑型為鼻用與吸入劑型，未見外用皮膚劑型，與預測的皮膚適應症之間存在給藥途徑落差。
 
+<!-- review:begin hk-lf-20261225-beclomethasone_dipropionate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Beclomethasone Dipropionate 在資料中有 22 項註冊，其中 22 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | beclomethasone dipropionate | 17 |
+| 有效成分組合（註冊名單原文） | beclomethasone dipropionate; formoterol fumarate dihydrate | 3 |
+| 有效成分組合（註冊名單原文） | beclomethasone dipropionate; formoterol fumarate | 1 |
+| 有效成分組合（註冊名單原文） | beclomethasone dipropionate; formoterol fumarate; glycopyrronium (as bromide) | 1 |
+| 註冊證持有商 | ZENFIELDS (H.K.) LIMITED | 5 |
+| 註冊證持有商 | CHEMILLENNIUM INTERNATIONAL (HK) LIMITED | 4 |
+| 註冊證持有商 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED | 3 |
+| 註冊證持有商 | CONTROLLED MEDICATIONS LIMITED | 3 |
+| 註冊證持有商 | JINDUN PHARMA (H.K.) LIMITED | 2 |
+| 註冊證持有商 | 其餘 5 項 | 5 |
+| 製劑類別 | 單一成分 | 17 |
+| 製劑類別 | 複方 | 5 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 22 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-beclomethasone_dipropionate-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：共查得 49 筆交互作用。重要者包括：
@@ -142,6 +167,7 @@ TxGNN 模型預測它可能對**異位性皮膚炎 (atopic eczema)** 有效，
 |------|------|------|------|
 | 2026-11-24 | 「香港共有多張有效的單一成分許可證（本次資料可能僅為部分記錄），以下列出 5 張主」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Qnasl (beclomethasone dipropionate) prescribing information, Teva Respiratory, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b8d8e84-b5d2-4e56-97ec-4f72971465c5) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 22 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

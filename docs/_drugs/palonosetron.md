@@ -109,6 +109,26 @@ TxGNN 模型（深度學習）給出的高分（0.9974）可能反映模型從�
 
 ---
 
+<!-- review:begin hk-lf-20261225-palonosetron-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Palonosetron 在資料中有 6 項註冊，其中 6 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | palonosetron (as hydrochloride) | 4 |
+| 有效成分組合（註冊名單原文） | fosnetupitant (as chloride hydrochloride); palonosetron (as hydrochloride) | 1 |
+| 有效成分組合（註冊名單原文） | netupitant; palonosetron (as hydrochloride) | 1 |
+| 註冊證持有商 | FOSUN INDUSTRIAL CO., LIMITED | 5 |
+| 註冊證持有商 | JACOBSON MARKETING LIMITED | 1 |
+| 製劑類別 | 單一成分 | 4 |
+| 製劑類別 | 複方 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-palonosetron-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫共查得 100 筆交互作用，其中多項為重大（Major）等級，主要包括：
@@ -146,6 +166,7 @@ TxGNN 模型（深度學習）給出的高分（0.9974）可能反映模型從�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Posfrea (palonosetron) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13a201ba-c86d-48c5-a0e1-a3e0b4e6a2a7) |
 | 2026-12-01 | 「另有 HK-65260，共 6 張有效」→「上表未列的另有 HK-65260」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

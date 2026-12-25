@@ -80,6 +80,23 @@ TxGNN 模型預測它可能對**毛細胞白血病 (Hairy Cell Leukemia)** 有�
 
 ---
 
+<!-- review:begin hk-lt-20261225-interferon_beta-1b-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Interferon Beta-1B 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04276688](https://clinicaltrials.gov/study/NCT04276688) | Lopinavir/ Ritonavir, Ribavirin and IFN-beta Combination for nCoV Treatment | Phase 2 | Completed | 127 | University of Hong Kong, Queen Mary Hospital | 2020-02-10 – 2020-03-31 |
+| [NCT04647695](https://clinicaltrials.gov/study/NCT04647695) | IFN-beta 1b and Remdesivir for COVID19 | Phase 2 | Unknown | 100 | Queen Mary Hospital | 2020-11-20 – 2021-09-30 |
+| [NCT04494399](https://clinicaltrials.gov/study/NCT04494399) | IFN Beta-1b and Ribavirin for Covid-19 | Phase 2 | Unknown | 96 | The University of Hong Kong, Queen Mary Hospital | 2020-07-29 – 2022-08-01 |
+| [NCT04350281](https://clinicaltrials.gov/study/NCT04350281) | Double Therapy With IFN-beta 1b and Hydroxychloroquine | Phase 2 | Completed | 60 | The University of Hong Kong, Queen Mary Hospital | 2020-04-09 – 2020-07-07 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 4 項，表中列出 4 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-interferon_beta-1b-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -133,6 +150,7 @@ TxGNN 模型預測它可能對**毛細胞白血病 (Hairy Cell Leukemia)** 有�
 | 2026-11-17 | 「BAYER HEALTHCARE LIMITED &#124; 有效（單一成分）」→「BAYER HEALTHCARE LIMITED &#124; 已註銷（單一成分）」 | 已由程式產生的許可證表取代（原為更正） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Betaseron (interferon beta-1b) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66311f74-0472-4fa3-848a-06002ca0def5) |
 | 2026-11-20 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [DailyMed: Betaseron (interferon beta-1b) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66311f74-0472-4fa3-848a-06002ca0def5) |
+| 2026-12-25 | 在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

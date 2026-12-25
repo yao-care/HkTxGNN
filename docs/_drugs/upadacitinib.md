@@ -82,6 +82,27 @@ TxGNN 模型預測它可能對**眼缺損小眼症－肢根型骨發育不良症
 
 ---
 
+<!-- review:begin hk-lt-20261225-upadacitinib-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Upadacitinib 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03104400](https://clinicaltrials.gov/study/NCT03104400) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Participants With Psoriatic Arthritis Who Have an Inadequate Response to at L… | Phase 3 | Completed | 1705 | Prince of Wales Hospital /ID# 163506 · Queen Mary Hospital /ID# 162492 · Tuen Mun Hospital /ID# 162493 | 2017-04-27 – 2024-09-09 |
+| [NCT02629159](https://clinicaltrials.gov/study/NCT02629159) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Adults With Rheumatoid Arthritis Who Are on a Stable Dose of Methotrexate and… | Phase 3 | Active Not Recruiting | 1629 | Queen Mary Hospital /ID# 142938 · Tuen Mun Hospital /ID# 142939 | 2015-12-01 – 2027-09-30 |
+| [NCT03568318](https://clinicaltrials.gov/study/NCT03568318) | A Study to Evaluate Upadacitinib in Combination With Topical Corticosteroids in Adolescent and Adult Participants With Moderate to Severe Atopic Derma… | Phase 3 | Active Not Recruiting | 1533 | Prince of Wales Hospital /ID# 205152 · Queen Mary Hospital /ID# 205146 | 2018-08-09 – 2030-10-23 |
+| [NCT02706873](https://clinicaltrials.gov/study/NCT02706873) | A Study to Compare Upadacitinib (ABT-494) Monotherapy to Methotrexate (MTX) Monotherapy in Adults With Rheumatoid Arthritis (RA) Who Have Not Previous… | Phase 3 | Completed | 1002 | Queen Mary Hospital /ID# 143255 · Tuen Mun Hospital /ID# 143256 | 2016-02-23 – 2022-11-10 |
+| [NCT03345823](https://clinicaltrials.gov/study/NCT03345823) | A Maintenance and Long-Term Extension Study of the Efficacy and Safety of Upadacitinib (ABT-494) in Participants With Crohn's Disease Who Completed th… | Phase 3 | Active Not Recruiting | 747 | Queen Mary Hospital /ID# 171214 · Tuen Mun Hospital /ID# 171213 | 2018-03-21 – 2027-09 |
+| [NCT02675426](https://clinicaltrials.gov/study/NCT02675426) | A Study Comparing Upadacitinib (ABT-494) to Placebo in Adults With Rheumatoid Arthritis on a Stable Dose of Conventional Synthetic Disease-Modifying A… | Phase 3 | Completed | 661 | Prince of Wales Hospital /ID# 139314 | 2015-12-17 – 2022-03-10 |
+| [NCT03345836](https://clinicaltrials.gov/study/NCT03345836) | A Study of the Efficacy and Safety of Upadacitinib (ABT-494) in Participants With Moderately to Severely Active Crohn's Disease Who Have Inadequately… | Phase 3 | Completed | 624 | Queen Mary Hospital /ID# 171217 | 2017-11-29 – 2021-08-11 |
+| [NCT03345849](https://clinicaltrials.gov/study/NCT03345849) | A Study of the Efficacy and Safety of Upadacitinib in Participants With Moderately to Severely Active Crohn's Disease Who Have Inadequately Responded… | Phase 3 | Completed | 526 | Tuen Mun Hospital /ID# 171218 | 2017-12-07 – 2022-01-13 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 8 項，表中列出 8 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-upadacitinib-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -103,6 +124,22 @@ TxGNN 模型預測它可能對**眼缺損小眼症－肢根型骨發育不良症
 <!-- review:end hk-lic-20261201s-upadacitinib-1 -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-upadacitinib-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Upadacitinib 在資料中有 3 項註冊，其中 3 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | upadacitinib | 3 |
+| 註冊證持有商 | ABBVIE LIMITED | 3 |
+| 製劑類別 | 單一成分 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 3 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-upadacitinib-1 -->
 
 ## 安全性考量
 
@@ -141,6 +178,8 @@ TxGNN 模型預測它可能對**眼缺損小眼症－肢根型骨發育不良症
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
 | 2026-12-01 | 「以上三張…狀態皆有效」→「上表所列均為單方」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 3 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 8 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

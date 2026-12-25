@@ -100,6 +100,27 @@ TxGNN 模型預測它可能對**類風濕性關節炎 (Rheumatoid Arthritis)** �
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-gemfibrozil-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Gemfibrozil 在資料中有 16 項註冊，其中 16 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | gemfibrozil | 16 |
+| 註冊證持有商 | APT PHARMA LIMITED | 4 |
+| 註冊證持有商 | HEALTHCARE PHARMASCIENCE LIMITED | 3 |
+| 註冊證持有商 | YUNG SHIN CO LTD | 2 |
+| 註冊證持有商 | STAR MEDICAL SUPPLIES LTD | 2 |
+| 註冊證持有商 | NATURAL HEALTH RESOURCES COMPANY LIMITED | 1 |
+| 註冊證持有商 | 其餘 4 項 | 4 |
+| 製劑類別 | 單一成分 | 16 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 16 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-gemfibrozil-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯（非仿單文字）**：肝病、膽囊疾病、膽結石（含膽囊結石、膽管結石）、原發性膽汁性膽管炎、血小板減少、貧血（含大球性貧血）、白血球減少、腎功能不全、Reynolds 症候群。
@@ -135,6 +156,7 @@ TxGNN 模型預測它可能對**類風濕性關節炎 (Rheumatoid Arthritis)** �
 |------|------|------|------|
 | 2026-12-01 | 「香港共有 15 張有效的單一成分許可證」→「香港含本藥成分的許可證皆為單一成分（張數與有效張數見本頁快速」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: gemfibrozil prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5501438d-5247-4f2a-8e15-085276d01725) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 16 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

@@ -76,6 +76,22 @@ TxGNN 模型預測它可能對**肺高壓（因肺部疾病和/或缺氧所致�
 | [12069940](https://pubmed.ncbi.nlm.nih.gov/12069940/) | 2002 | 動物研究 | Am J Physiol Regul Integr Comp Physiol | 轉基因大鼠研究 RAS 與心肌缺氧再灌注，屬心臟而非肺部，僅提供間接參考 |
 | [15671045](https://pubmed.ncbi.nlm.nih.gov/15671045/) | 2005 | 大鼠與人體組織 | Eur Heart J | 心肌梗塞後 ACE2 表現增加，與肺高壓無直接關係 |
 
+<!-- review:begin hk-lt-20261225-ramipril-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Ramipril 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00153101](https://clinicaltrials.gov/study/NCT00153101) | Effectiveness and Safety of Ramipril Alone Compared With Telmisartan Alone and in Combination With Ramipril in Patients at High Risk for Cardiovascula… | Phase 4 | Completed | 31546 | 502.373.0676 Boehringer Ingelheim Investigational Site · 502.373.0677 Boehringer Ingelheim Investigational Site · 502.373.0680 Boehringer Ingelheim Investigational Site，另有 2 間 | 2001-11 |
+| [NCT00437463](https://clinicaltrials.gov/study/NCT00437463) | Treatment of Immunoglobulin A (IgA) Nephropathy by Angiotensin-Converting Enzyme (ACE) Inhibitor | Phase 3 | Completed | 60 | Sanofi-Aventis | 2004-07 – 2010-09 |
+| [NCT01225445](https://clinicaltrials.gov/study/NCT01225445) | Treatment of Early Immunoglobulin A Nephropathy by Angiotensin Converting Enzyme Inhibitor - A Randomized Controlled Trial | Phase 3 | Completed | 60 | Department of Medicine & Therapeutics, Prince of Wales Hospital | 2002-04 – 2010-10 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 3 項，表中列出 3 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-ramipril-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -93,6 +109,24 @@ TxGNN 模型預測它可能對**肺高壓（因肺部疾病和/或缺氧所致�
 <!-- licenses:end -->
 
 另有 1 張許可證（HK-57478，APO-RAMIPRIL CAP 2.5MG）未列於上表。
+
+<!-- review:begin hk-lf-20261225-ramipril-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ramipril 在資料中有 6 項註冊，其中 6 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | ramipril | 6 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 2 |
+| 註冊證持有商 | HIND WING CO LTD | 2 |
+| 註冊證持有商 | SANOFI HONG KONG LIMITED | 2 |
+| 製劑類別 | 單一成分 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ramipril-1 -->
 
 ## 安全性考量
 
@@ -121,11 +155,13 @@ TxGNN 模型預測它可能對**肺高壓（因肺部疾病和/或缺氧所致�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: ramipril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=245d3580-77c6-4c0f-b324-c8514b792c59) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 3 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -111,6 +111,31 @@ TxGNN 模型預測它可能對**腎小管酸中毒 (Renal Tubular Acidosis)** �
 
 ---
 
+<!-- review:begin hk-lf-20261225-aspartic_acid-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Aspartic Acid 在資料中有 17 項註冊，其中 17 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; calcium chloride dihydrate; glucose (as monohydrate); glutamic acid; glycine; histidine (as hydrochloride); isoleucine; leucine; lysine (as hydrochloride); magnesium acetate tetrahydrate; methionine; omega-3-acid triglycerides; phenylalanine; potassium acetate; proline; serine; sodium acetate trihydrate; sodium chloride; sodium dihydrogen phosphate dihydrate; sodium hydroxide; soya oil; threonine; triglycerides medium-chain; tryptophan; valine; zinc acetate dihydrate | 3 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; calcium chloride dihydrate; glucose (as monohydrate); glutamic acid; glycine; histidine; isoleucine; leucine; lysine (as acetate); magnesium chloride hexahydrate; methionine; olive oil, refined; phenylalanine; potassium chloride; proline; serine; sodium acetate trihydrate; sodium glycerophosphate; soya oil; threonine; tryptophan; tyrosine; valine | 2 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; calcium chloride dihydrate; cysteine; glucose monohydrate; glutamic acid; glycine; histidine; isoleucine; leucine; lysine; magnesium acetate tetrahydrate; methionine; ornithine hydrochloride; phenylalanine; potassium acetate; proline; serine; sodium chloride; sodium glycerophosphate; soya oil and olive oil; taurine; threonine; tryptophan; tyrosine; valine | 2 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; cysteine; glutamic acid; glycine; histidine; isoleucine; leucine; lysine; methionine; phenylalanine; proline; serine; taurine; threonine; tryptophan; tyrosine; valine | 1 |
+| 有效成分組合（註冊名單原文） | acetylcysteine; acetyltyrosine; alanine; arginine; asparagine; aspartic acid; glutamic acid; glycine; histidine; isoleucine; leucine; lysine acetate; methionine; ornithine hydrochloride; phenylalanine; proline; serine; threonine; tryptophan; valine | 1 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; disodium hydrogen phosphate dodecahydrate; glutamic acid; glycine; histidine; isoleucine; leucine; lysine (as hydrochloride); magnesium chloride hexahydrate; methionine; phenylalanine; potassium acetate; proline; serine; sodium acetate trihydrate; sodium hydroxide; threonine; tryptophan; tyrosine; valine | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 7 項 | 7 |
+| 註冊證持有商 | B. BRAUN MEDICAL (HK) LTD | 9 |
+| 註冊證持有商 | BAXTER HEALTHCARE LIMITED | 6 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 1 |
+| 註冊證持有商 | OTSUKA PHARMACEUTICAL (H.K.) LIMITED | 1 |
+| 製劑類別 | 複方 | 17 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 17 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-aspartic_acid-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自藥物－疾病關聯資料，並非仿單原文）：腎臟疾病、輸尿管積膿、腹瀉性疾病、慢性腹瀉性疾病、房室傳導阻滯、高血鉀型週期性麻痺、週期性麻痺、醛固酮低下症、先天性肌強直症、胃輕癱。
@@ -145,6 +170,7 @@ TxGNN 模型預測它可能對**腎小管酸中毒 (Renal Tubular Acidosis)** �
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「（共 17 張有效單一成分許可證，此處僅列 5 張。」→「（香港含本藥成分的許可證皆為複方，此處僅列部分；張數與有效張」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 17 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

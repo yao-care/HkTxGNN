@@ -109,6 +109,27 @@ TxGNN 模型預測它可能對**類風濕性關節炎 (Rheumatoid Arthritis)** �
 
 ---
 
+<!-- review:begin hk-lf-20261225-levocetirizine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Levocetirizine 在資料中有 29 項註冊，其中 29 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | levocetirizine hydrochloride | 29 |
+| 註冊證持有商 | SINO PACIFIC PHARMA COMPANY LIMITED | 5 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 4 |
+| 註冊證持有商 | GLAXOSMITHKLINE LIMITED | 2 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 2 |
+| 註冊證持有商 | R. MANSTIEN (AUSTRALIA) LIMITED | 2 |
+| 註冊證持有商 | 其餘 14 項 | 14 |
+| 製劑類別 | 單一成分 | 29 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 29 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-levocetirizine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的疾病禁忌**（來自 TxGNN 知識圖譜，非仿單內容）：腎臟疾病、慢性腎臟病、慢性腎衰竭症候群、末期腎衰竭、輸尿管積膿。Levocetirizine 主要經腎臟排除，腎功能不全患者需特別留意。
@@ -148,6 +169,7 @@ TxGNN 模型預測它可能對**類風濕性關節炎 (Rheumatoid Arthritis)** �
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效的單方許可證，以下列出 5 張主要許可證（許可證資料未提供」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Xyzal (levocetirizine dihydrochloride) prescribing information, Chattem, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1673f7ff-0c7c-4403-86cf-c05eb1475222) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 29 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

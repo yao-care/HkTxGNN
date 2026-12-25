@@ -80,6 +80,28 @@ B 型、C 型與 E 型肝炎都屬於嗜肝病毒感染，在宿主免疫反應�
 |------|-----|------|------|---------|
 | [36031077](https://pubmed.ncbi.nlm.nih.gov/36031077/) | 2022 | Review | Transplantation and Cellular Therapy | 回顧癌症患者的 E 型肝炎病毒感染特徵（405 人檢測中 63 人，16%，檢出病毒）；並未評估 peginterferon |
 
+<!-- review:begin hk-lt-20261225-peginterferon_alfa-2a-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Peginterferon Alfa-2A 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00435825](https://clinicaltrials.gov/study/NCT00435825) | A Study of PEGASYS (Peginterferon Alfa-2a (40KD)) in Patients With Hepatitis Be Antigen (HBeAg) Positive Chronic Hepatitis B (CHB). | Phase 4 | Completed | 551 | Hong Kong | 2007-03 – 2010-12 |
+| [NCT00927082](https://clinicaltrials.gov/study/NCT00927082) | A Follow-Up Study to WV19432, to Evaluate Long Term Post-Treatment Effects of PEGASYS (Peginterferon Alfa-2a(40KD))in Patients With HBeAg Positive Chr… | Phase 4 | Completed | 383 | Hong Kong | 2009-04 – 2014-11 |
+| [NCT02598063](https://clinicaltrials.gov/study/NCT02598063) | A Study to Evaluate Efficacy and Safety of Peginterferon Alfa-2a (Pegasys) and Adeforvir Dipivoxil (ADV) in Participants With Lamivudine-Resistant Hep… | Phase 4 | Completed | 255 | Hong Kong | 2005-10 – 2009-04 |
+| [NCT00614471](https://clinicaltrials.gov/study/NCT00614471) | A Study of PEGASYS (Peginterferon Alfa-2a (40KD)) Plus Entecavir in Treatment-Naive Patients With HBeAg-Positive Chronic Hepatitis B. | Phase 4 | Completed | 219 | Hong Kong | 2007-08 – 2009-10 |
+| [NCT01318694](https://clinicaltrials.gov/study/NCT01318694) | Efficacy and Safety of Alisporivir Triple Therapy in Chronic Hepatitis C Genotype 1 Treatment-naïve Participants | Phase 3 | Completed | 1081 | Novartis Investigative Site | 2011-03 – 2013-08 |
+| [NCT01616524](https://clinicaltrials.gov/study/NCT01616524) | Safety and Efficacy Study of Pegylated Interferon Lambda With and Without Daclatasvir, Compared to Pegylated Interferon Alfa, Plus Ribavirin in Subjec… | Phase 3 | Completed | 880 | Local Institution | 2012-07 – 2014-09 |
+| [NCT03109730](https://clinicaltrials.gov/study/NCT03109730) | Phase 1b/2a Study of ABI-H0731 in Patients With Chronic Hepatitis B | Phase 1/2 | Completed | 38 | University of Hong Kong | 2017-06-15 – 2018-06-12 |
+| [NCT02573025](https://clinicaltrials.gov/study/NCT02573025) | A Bioequivalence Study of Pegylated Interferon Alfa-2a (PEG-IFN Alfa-2a) Benzyl Alcohol (BA)-Free Formulation Versus PEG-IFN Alfa-2a (Pegasys) Followi… | Phase 1 | Completed | 277 | The University of Hong Kong; Pharmacy Clinical Trials · The Chinese University of Hong Kong; Emergency Medicine | 2015-09-17 – 2016-04-11 |
+| [NCT07389044](https://clinicaltrials.gov/study/NCT07389044) | A Study on IB-001 Dose Response and Tolerability in Healthy Adults and Those With Chronic Hepatitis B | Phase 1 | Recruiting | 88 | Prince of Wales Hospital · Queen Mary Hospital | 2026-02-20 – 2027-07-01 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 9 項，表中列出 9 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-peginterferon_alfa-2a-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -98,6 +120,22 @@ B 型、C 型與 E 型肝炎都屬於嗜肝病毒感染，在宿主免疫反應�
 > **查核更正（2026-12-01）**：原文為「兩張許可證均為單一成分製劑，持證商為 DKSH Hong Kong Limited，狀態皆為有效。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-peginterferon_alfa-2a-1 -->
+
+<!-- review:begin hk-lf-20261225-peginterferon_alfa-2a-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Peginterferon Alfa-2A 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | peginterferon alfa-2a | 2 |
+| 註冊證持有商 | DKSH HONG KONG LIMITED | 2 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-peginterferon_alfa-2a-1 -->
 
 ## 安全性考量
 
@@ -131,6 +169,8 @@ B 型、C 型與 E 型肝炎都屬於嗜肝病毒感染，在宿主免疫反應�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Pegasys (peginterferon alfa-2a) prescribing information, pharmaand GmbH](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9290e5b-6d40-2318-e053-2995a90a9916) |
 | 2026-12-01 | 「兩張…狀態皆有效」→「上表所列均為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 9 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

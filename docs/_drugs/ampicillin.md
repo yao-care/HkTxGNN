@@ -82,6 +82,20 @@ Ampicillin 透過抑制細菌細胞壁合成而殺菌。根據美國 FDA 核准�
 | [3290661](https://pubmed.ncbi.nlm.nih.gov/3290661/) | 1988 | 未分類 | Monatsschr Kinderheilkd | Hib 對 ampicillin 抗藥性改變所帶來的會厭炎治療調整 |
 | [6881564](https://pubmed.ncbi.nlm.nih.gov/6881564/) | 1983 | 未分類 | Anesth Analg | 23 名兒童會厭炎插管時間，以 ampicillin 或 chloramphenicol 治療 |
 
+<!-- review:begin hk-lt-20261225-ampicillin-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Ampicillin 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00368537](https://clinicaltrials.gov/study/NCT00368537) | Study Comparing the Safety and Efficacy of Tigecycline With Ampicillin-Sulbactam or Amoxicillin-Clavulanate to Treat Skin Infections | Phase 4 | Completed | 550 | Hong Kong | 2006-09 – 2008-09 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 1 項，表中列出 1 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-ampicillin-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表，主要如下：
@@ -105,6 +119,33 @@ Ampicillin 透過抑制細菌細胞壁合成而殺菌。根據美國 FDA 核准�
 上表列出其中 5 張（共 32 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-ampicillin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ampicillin 在資料中有 32 項註冊，其中 31 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | ampicillin (as trihydrate) | 11 |
+| 有效成分組合（註冊名單原文） | ampicillin (as trihydrate); cloxacillin (as sodium) | 10 |
+| 有效成分組合（註冊名單原文） | ampicillin (as sodium) | 4 |
+| 有效成分組合（註冊名單原文） | ampicillin (as sodium); sulbactam (as sodium) | 3 |
+| 有效成分組合（註冊名單原文） | ampicillin trihydrate; cloxacillin sodium | 2 |
+| 有效成分組合（註冊名單原文） | ampicillin; colistin sulfate; dexamethasone | 1 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 9 |
+| 註冊證持有商 | CEUTICAL TRADING COMPANY LIMITED | 3 |
+| 註冊證持有商 | JINDUN PHARMA (H.K.) LIMITED | 3 |
+| 註冊證持有商 | THE UNITED LABORATORIES LTD | 2 |
+| 註冊證持有商 | APT PHARMA LIMITED | 2 |
+| 註冊證持有商 | 其餘 11 項 | 12 |
+| 製劑類別 | 複方 | 16 |
+| 製劑類別 | 單一成分 | 15 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 31 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ampicillin-1 -->
 
 ## 安全性考量
 
@@ -136,6 +177,8 @@ Ampicillin 透過抑制細菌細胞壁合成而殺菌。根據美國 FDA 核准�
 |------|------|------|------|
 | 2026-11-24 | 「香港共有多張含 ampicillin 單方成分的有效許可證（資料可能不完整），」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: ampicillin prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4134cd79-c895-4e6e-b1d5-8e01c38bf2d1) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 31 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

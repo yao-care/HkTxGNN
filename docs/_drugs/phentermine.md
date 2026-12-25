@@ -112,6 +112,27 @@ TxGNN 模型預測它可能對 **維生素過多症 (Hypervitaminosis)** 有效�
 
 ---
 
+<!-- review:begin hk-lf-20261225-phentermine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Phentermine 在資料中有 11 項註冊，其中 11 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | phentermine hydrochloride | 7 |
+| 有效成分組合（註冊名單原文） | phentermine | 3 |
+| 有效成分組合（註冊名單原文） | phentermine (as hydrochloride) | 1 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 4 |
+| 註冊證持有商 | INOVA PHARMACEUTICALS (HONG KONG) LIMITED | 3 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 2 |
+| 註冊證持有商 | DCH AURIGA (HONG KONG) LIMITED - HEALTHCARE DIVISION | 2 |
+| 製劑類別 | 單一成分 | 11 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 11 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-phentermine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關疾病（禁忌／需謹慎）**：高血壓、充血性心衰竭、心血管疾病、心臟傳導疾病、心臟瓣膜疾病、肺高壓、心因性猝死、精神病性疾患（含思覺失調、情感性思覺失調）、物質濫用／依賴、第 1 型糖尿病與糖尿病酮酸中毒、青光眼、甲狀腺機能亢進（含 Graves 病）、閉塞性動脈硬化、子癇前症。此資料來自知識圖譜，並非仿單文字。
@@ -147,6 +168,7 @@ TxGNN 模型預測它可能對 **維生素過多症 (Hypervitaminosis)** 有效�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Lomaira (phentermine hydrochloride) prescribing information, Calvin Scott & Co., Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0718f0f3-77f2-45d7-be12-1ed718c8b806) |
 | 2026-12-01 | 「11 張有效單一成分（無已註銷）」→「皆為單一成分」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

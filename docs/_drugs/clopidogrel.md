@@ -105,6 +105,29 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，目前�
 
 ---
 
+<!-- review:begin hk-lt-20261225-clopidogrel-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Clopidogrel 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00153062](https://clinicaltrials.gov/study/NCT00153062) | PRoFESS - Prevention Regimen For Effectively Avoiding Second Strokes | Phase 4 | Completed | 20332 | 9.159.2713 Boehringer Ingelheim Investigational Site · 9.159.2714 Boehringer Ingelheim Investigational Site | 2003-08 |
+| [NCT00130039](https://clinicaltrials.gov/study/NCT00130039) | Trial of Cilostazol in Symptomatic Intracranial Arterial Stenosis II | Phase 4 | Completed | 457 | Prince of Wales Hospital · Queen Mary Hospital | 2005-08 – 2009-01 |
+| [NCT01994941](https://clinicaltrials.gov/study/NCT01994941) | Genotype Guided Versus Conventional Approach in Selection of Oral P2Y12 Receptor Blocker in Chinese Patients Suffering From Acute Coronary Syndrome | Phase 4 | Completed | 133 | Department of Medicine, the University of Hong Kong, Queen Mary Hospital, Hospital Authority | 2013-08 – 2015-08 |
+| [NCT00391872](https://clinicaltrials.gov/study/NCT00391872) | A Comparison of Ticagrelor (AZD6140) and Clopidogrel in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 18624 | Research Site | 2006-10 – 2009-03 |
+| [NCT00050817](https://clinicaltrials.gov/study/NCT00050817) | Clopidogrel for High Atherothrombotic Risk and Ischemic Stabilization, Management and Avoidance (CHARISMA) | Phase 3 | Completed | 15603 | Sanofi-aventis Administrative Office | 2002-10 – 2005-08 |
+| [NCT00249873](https://clinicaltrials.gov/study/NCT00249873) | Atrial Fibrillation Clopidogrel Trial With Irbesartan for Prevention of Vascular Events (ACTIVE A) | Phase 3 | Completed | 7554 | Sanofi-Aventis Administrative Office | 2003-06 – 2009-03 |
+| [NCT00243178](https://clinicaltrials.gov/study/NCT00243178) | Atrial Fibrillation Clopidogrel Trial With Irbesartan for Prevention of Vascular Events (ACTIVE W) | Phase 3 | Terminated | 6706 | Sanofi-Aventis Administrative Office | 2003-07 – 2005-09 |
+| [NCT02164864](https://clinicaltrials.gov/study/NCT02164864) | Evaluation of Dual Therapy With Dabigatran vs. Triple Therapy With Warfarin in Patients With AF That Undergo a PCI With Stenting (REDUAL-PCI) | Phase 3 | Completed | 2725 | Prince of Wales Hosp, Dept of Med & Therapeutics · Princess Margaret Hospital · Queen Elizabeth Hospital，另有 1 間 | 2014-07-22 – 2017-06-05 |
+| [NCT00396877](https://clinicaltrials.gov/study/NCT00396877) | Efficacy And Safety Of Clopidogrel In Neonates /Infants With Systemic To Pulmonary Artery Shunt Palliation | Phase 3 | Completed | 906 | Sanofi-Aventis Administrative Office | 2006-11 – 2010-02 |
+| [NCT03766581](https://clinicaltrials.gov/study/NCT03766581) | A Study on BMS-986177 for the Prevention of a Stroke in Patients Receiving Aspirin and Clopidogrel | Phase 2 | Completed | 2366 | Local Institution | 2019-01-27 – 2022-03-31 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 10 項，表中列出 10 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-clopidogrel-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表，以下列出部分主要許可證（許可證資料中未載明劑型與核准適應症文字）：
@@ -130,6 +153,30 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，目前�
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-clopidogrel-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Clopidogrel 在資料中有 27 項註冊，其中 26 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | clopidogrel (as bisulfate) | 24 |
+| 有效成分組合（註冊名單原文） | aspirin; clopidogrel (as bisulfate) | 1 |
+| 有效成分組合（註冊名單原文） | clopidogrel (as napadisilate) | 1 |
+| 註冊證持有商 | SANOFI HONG KONG LIMITED | 3 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 2 |
+| 註冊證持有商 | CHARIOT PHARMA LIMITED | 1 |
+| 註冊證持有商 | DELTAPHARM LIMITED | 1 |
+| 註冊證持有商 | VIEWBEST HOLDINGS LIMITED | 1 |
+| 註冊證持有商 | 其餘 18 項 | 18 |
+| 製劑類別 | 單一成分 | 25 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 26 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-clopidogrel-1 -->
 
 ## 安全性考量
 
@@ -174,6 +221,8 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，目前�
 | 2026-11-24 | 「香港共有 20 張有效許可證，以下列出 5 張主要許可證」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
 | 2026-11-24 | 措辭調整（意思不變） | 更正 | [HkTxGNN 許可證事實層（衞生署藥劑製品註冊名單 DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 26 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 10 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -76,6 +76,20 @@ IL-23/IL-17 訊號路徑在發炎性骨流失中可能扮演角色，因此理�
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-guselkumab-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Guselkumab 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04929210](https://clinicaltrials.gov/study/NCT04929210) | A Study of Guselkumab Administered Subcutaneously in Bio-naive Participants With Active Psoriatic Arthritis Axial Disease | Phase 4 | Active Not Recruiting | 411 | Prince Of Wales Hospital | 2021-08-30 – 2027-04-13 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 1 項，表中列出 1 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-guselkumab-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -90,6 +104,22 @@ IL-23/IL-17 訊號路徑在發炎性骨流失中可能扮演角色，因此理�
 <!-- licenses:end -->
 
 兩張許可證均為單一成分製劑，持有者為 Johnson & Johnson (Hong Kong) Ltd.。
+
+<!-- review:begin hk-lf-20261225-guselkumab-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Guselkumab 在資料中有 5 項註冊，其中 5 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | guselkumab | 5 |
+| 註冊證持有商 | JOHNSON & JOHNSON (HONG KONG) LTD. | 5 |
+| 製劑類別 | 單一成分 | 5 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 5 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-guselkumab-1 -->
 
 ## 安全性考量
 
@@ -124,6 +154,8 @@ IL-23/IL-17 訊號路徑在發炎性骨流失中可能扮演角色，因此理�
 |------|------|------|------|
 | 2026-11-24 | 「在香港已有 2 張有效許可證」→「在香港已有有效許可證（張數見本頁快速總覽與「香港上市資訊」的」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Tremfya (guselkumab) prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6dc9ae-1c4c-42d9-87aa-c315ecc51b56) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 5 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -103,6 +103,27 @@ Tamoxifen 是選擇性雌激素受體調節劑，原本用於治療女性乳癌�
 
 ---
 
+<!-- review:begin hk-lt-20261225-tamoxifen-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Tamoxifen 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT05514054](https://clinicaltrials.gov/study/NCT05514054) | A Study of Imlunestrant Versus Standard Endocrine Therapy in Participants With Early Breast Cancer | Phase 3 | Active Not Recruiting | 8000 | Queen Mary Hospital | 2022-10-04 – 2032-03 |
+| [NCT00038467](https://clinicaltrials.gov/study/NCT00038467) | Randomized Trial Of Exemestane Versus Continued Tamoxifen In Postmenopausal Women With Early Breast Cancer | Phase 3 | Completed | 4740 | Pfizer Investigational Site | 1998-02 – 2013-03 |
+| [NCT06492616](https://clinicaltrials.gov/study/NCT06492616) | A Study of Elacestrant Versus Standard Endocrine Therapy in Women and Men With ER+,HER2-, Early Breast Cancer With High Risk of Recurrence | Phase 3 | Active Not Recruiting | 4556 | Hong Kong Sanatorium & Hospital (HKSH) · Pamela Youde Nethersole Eastern Hospital · Queen Mary Hospital - Clinical Oncology，另有 1 間 | 2024-09-27 – 2032-10 |
+| [NCT04852887](https://clinicaltrials.gov/study/NCT04852887) | De-Escalation of Breast Radiation Trial for Hormone Sensitive, HER-2 Negative, Oncotype Recurrence Score Less Than or Equal to 18 Breast Cancer (DEBRA… | Phase 3 | Recruiting | 1670 | Pamela Youde Nethersole Eastern Hospital | 2021-06-23 – 2041-07 |
+| [NCT02278120](https://clinicaltrials.gov/study/NCT02278120) | Study of Efficacy and Safety in Premenopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 672 | Novartis Investigative Site | 2014-11-20 – 2023-04-20 |
+| [NCT00003424](https://clinicaltrials.gov/study/NCT00003424) | Tamoxifen in Treating Patients With Primary Liver Cancer | Phase 3 | Completed | 300 | Prince of Wales Hospital | 1997-04 – 2009-08 |
+| [NCT02333370](https://clinicaltrials.gov/study/NCT02333370) | A Phase Ib Dose Escalation Study of the Combination of LEE011 With Letrozole and Dose Expansion of LEE011 With Hormonal Therapy for the Treatment of P… | Phase 1 | Completed | 88 | Novartis Investigative Site | 2015-02-04 – 2022-09-29 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 8 項，表中列出 8 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-tamoxifen-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -128,6 +149,27 @@ Tamoxifen 是選擇性雌激素受體調節劑，原本用於治療女性乳癌�
 <!-- review:end hk-lic-20261201s-tamoxifen-1 -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-tamoxifen-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Tamoxifen 在資料中有 14 項註冊，其中 14 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | tamoxifen (as citrate) | 14 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 4 |
+| 註冊證持有商 | LSB (HK) LIMITED | 2 |
+| 註冊證持有商 | JACOBSON MARKETING LIMITED | 2 |
+| 註冊證持有商 | STAR MEDICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | ASTRAZENECA HONG KONG LIMITED | 1 |
+| 註冊證持有商 | 其餘 4 項 | 4 |
+| 製劑類別 | 單一成分 | 14 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 14 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-tamoxifen-1 -->
 
 ## 細胞毒性
 
@@ -192,6 +234,8 @@ Tamoxifen 是選擇性雌激素受體調節劑，原本用於治療女性乳癌�
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
 | 2026-12-01 | 「14 張有效單方（皆有效、無註銷）」→「皆為單方」＋指向表；規格保留 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「已有 14 張有效許可證」→「有註冊藥劑製品（見快速總覽與表）」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 14 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 8 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

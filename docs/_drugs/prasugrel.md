@@ -114,6 +114,22 @@ TxGNN 模型預測分數最高的新適應症是**肺高壓 (pulmonary hypertens
 
 ---
 
+<!-- review:begin hk-lf-20261225-prasugrel-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Prasugrel 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | prasugrel (as hydrochloride) | 2 |
+| 註冊證持有商 | CAMBER PHARMACEUTICALS HONG KONG LIMITED | 2 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-prasugrel-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自模型知識圖譜，非仿單內容）：肝衰竭、低血壓、凝血疾病、中風、腦血管疾病、腦梗塞、外傷、血栓性血小板減少性紫斑症、顱內出血、短暫性腦缺血發作、椎基底動脈循環不全。
@@ -151,6 +167,7 @@ TxGNN 模型預測分數最高的新適應症是**肺高壓 (pulmonary hypertens
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Effient (prasugrel hydrochloride) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69ea2d58-5353-4222-b61f-cab976fa7e5e) |
 | 2026-12-01 | 「兩張皆單方、有效」→「上表所列皆為單方」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

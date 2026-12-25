@@ -96,6 +96,30 @@ TxGNN 模型預測它可能對**咽炎 (pharyngitis)** 有效，但目前僅有 
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-zinc_sulfate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Zinc Sulfate 在資料中有 7 項註冊，其中 7 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | alanine; arginine; calcium chloride; fish oil; glucose; glycine; histidine; isoleucine; leucine; lysine (as acetate); magnesium sulfate; methionine; olive oil, refined; phenylalanine; potassium chloride; proline; serine; sodium acetate; sodium glycerophosphate; soya oil; taurine; threonine; triglycerides medium-chain; tryptophan; tyrosine; valine; zinc sulfate | 3 |
+| 有效成分組合（註冊名單原文） | boric acid; sodium chloride; zinc sulfate | 1 |
+| 有效成分組合（註冊名單原文） | allantoin; magnesium potassium aspartate; naphazoline hydrochloride; zinc sulfate | 1 |
+| 有效成分組合（註冊名單原文） | allantoin; chlorphenamine maleate; chondroitin sulfate sodium; naphazoline hydrochloride; potassium magnesium l-aspartate; zinc sulfate | 1 |
+| 有效成分組合（註冊名單原文） | arginine hydrochloride; biotin; bisbentiamine; calcium glycerophosphate; calcium pantothenate; choline bitartrate; copper sulfate; cyanocobalamin; dextrin; ergocalciferol; folic acid; gelatin hydrolysate; histidine hydrochloride; isoleucine; leucine; lysine hydrochloride; magnesium sulfate; manganese sulfate; nicotinamide; phytomenadione; potassium chloride; potassium iodide; pyridoxine hydrochloride; riboflavin; rice bran oil; sodium ascorbate; sodium dihydrogen phosphate dihydrate; sodium ferrous citrate; threonine; tryptophan; valine; vitamin A; vitamin E (as tocoferil acetate); zinc sulfate | 1 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 3 |
+| 註冊證持有商 | PERFECT GROUPS LTD | 1 |
+| 註冊證持有商 | MENTHOLATUM (ASIA PACIFIC) LIMITED | 1 |
+| 註冊證持有商 | ENG AN TRADING COMPANY LIMITED | 1 |
+| 註冊證持有商 | OTSUKA PHARMACEUTICAL (H.K.) LIMITED | 1 |
+| 製劑類別 | 複方 | 7 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 7 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-zinc_sulfate-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：已查詢到多項交互作用，其中中度者包括 alendronic acid、risedronic acid、ibandronate（雙磷酸鹽類）、tetracycline 及 baloxavir marboxil；其餘多為輕度（如多種皮質類固醇與免疫抑制劑）。鋅可能與部分藥物在腸道結合而降低吸收，併用時宜錯開服藥時間。
@@ -125,6 +149,7 @@ TxGNN 模型預測它可能對**咽炎 (pharyngitis)** 有效，但目前僅有 
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: zinc sulfate prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49698d00-f44b-4b1f-ae34-6b9067911757) |
 | 2026-11-24 | 「目前在香港有多張單一成分許可證。」→「目前在香港有多張含本藥成分的許可證（皆為」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 7 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

@@ -108,6 +108,30 @@ TxGNN 模型預測它可能對**支氣管炎 (Bronchitis)** 有效，但目前**
 
 ---
 
+<!-- review:begin hk-lf-20261225-cinchocaine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Cinchocaine 在資料中有 19 項註冊，其中 19 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | cinchocaine hydrochloride; esculin; hydrocortisone (as acetate); neomycin (as sulfate) | 9 |
+| 有效成分組合（註冊名單原文） | cinchocaine hydrochloride; policresulen | 8 |
+| 有效成分組合（註冊名單原文） | cinchocaine hydrochloride; hydrocortisone | 1 |
+| 有效成分組合（註冊名單原文） | cinchocaine hydrochloride; dequalinium chloride | 1 |
+| 註冊證持有商 | WILSON TRADING COMPANY LIMITED | 9 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 4 |
+| 註冊證持有商 | TAKEDA PHARMACEUTICALS (HONG KONG) LIMITED | 2 |
+| 註冊證持有商 | WINGS PHARMACEUTICAL LTD | 2 |
+| 註冊證持有商 | BRIGHT FUTURE PHARMACEUTICALS FACTORY O/B BRIGHT FUTURE PHARMACEUTICAL LABORATORIES LIMITED | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 複方 | 19 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 19 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-cinchocaine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的潛在禁忌疾病**（來自藥物－疾病關聯資料，並非仿單內容）：癲癇、腎臟疾病、膿尿輸尿管、肝臟疾病、膽囊疾病、心因性猝死、心臟傳導疾病、呼吸衰竭、重症肌無力（含成人型）、神經肌肉接合部疾病、丁醯膽鹼酯酶缺乏症、心血管疾病、心臟病。
@@ -142,6 +166,7 @@ TxGNN 模型預測它可能對**支氣管炎 (Bronchitis)** 有效，但目前**
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-12-01 | 「香港共有 19 張有效單方製劑許可證（無已註銷者），以下列出 5 張主要許可證。」→「香港含本藥成分的許可證皆為複方（張數與有效張數見」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 19 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

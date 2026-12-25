@@ -76,6 +76,24 @@ Temozolomide 是口服烷化劑，會使 DNA 甲基化（O6-鳥嘌呤、N7-鳥�
 
 上述文獻皆為單一病例報告，證據力有限。其中 PMID 29270703 討論的是脊髓黏液乳突型室管膜瘤（此類腫瘤好發於終絲／馬尾區），與本預測最為接近，但並非直接針對「馬尾腫瘤」這一疾病的研究，故不足以將證據等級提升。
 
+<!-- review:begin hk-lt-20261225-temozolomide-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Temozolomide 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00943826](https://clinicaltrials.gov/study/NCT00943826) | A Study of Bevacizumab (Avastin®) in Combination With Temozolomide and Radiotherapy in Participants With Newly Diagnosed Glioblastoma | Phase 3 | Completed | 921 | Dr Stephen Yau; Clinical oncology · Hong Kong Sanatorium & Hospital; Comprehensive Oncology Centre · Queen Mary Hospital; Microbiology Dept. | 2009-06-29 – 2015-09-09 |
+| [NCT02573324](https://clinicaltrials.gov/study/NCT02573324) | A Study of ABT-414 in Participants With Newly Diagnosed Glioblastoma (GBM) With Epidermal Growth Factor Receptor (EGFR) Amplification | Phase 3 | Completed | 691 | Prince of Wales Hospital /ID# 143952 | 2015-01-04 – 2022-04-04 |
+| [NCT03899155](https://clinicaltrials.gov/study/NCT03899155) | Pan Tumor Rollover Study | Phase 2 | Recruiting | 1500 | Queen Mary Hospital | 2019-08-09 – 2029-08-25 |
+| [NCT07492680](https://clinicaltrials.gov/study/NCT07492680) | A Study of Navlimetostat (BMS-986504) Monotherapy and in Combination With Other Agents in Participants With Advanced and/or Metastatic Solid Tumors Wi… | Phase 2 | Recruiting | 254 | Queen Mary Hospital · Local Institution - 0063 | 2026-07-27 – 2032-05-20 |
+| [NCT04560166](https://clinicaltrials.gov/study/NCT04560166) | Naxitamab and GM-CSF in Combination With IT in Patients With High-Risk Neuroblastoma | Phase 2 | Terminated | 2 | Hong Kong Children's Hospital | 2021-11-08 – 2022-09-21 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 5 項，表中列出 5 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-temozolomide-1 -->
+
 ## 香港上市資訊
 
 下表列出部分主要許可證（香港含本藥成分的許可證皆為單一成分製劑）。資料中未提供核准適應症文字與劑型。
@@ -99,6 +117,26 @@ Temozolomide 是口服烷化劑，會使 DNA 甲基化（O6-鳥嘌呤、N7-鳥�
 上表列出其中 5 張（共 17 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-temozolomide-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Temozolomide 在資料中有 17 項註冊，其中 17 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | temozolomide | 17 |
+| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 5 |
+| 註冊證持有商 | JACOBSON MARKETING LIMITED | 4 |
+| 註冊證持有商 | MERCK SHARP & DOHME (ASIA) LTD | 4 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 2 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 2 |
+| 製劑類別 | 單一成分 | 17 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 17 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-temozolomide-1 -->
 
 ## 細胞毒性
 
@@ -146,6 +184,8 @@ Temozolomide 是口服烷化劑，會使 DNA 甲基化（O6-鳥嘌呤、N7-鳥�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56) |
 | 2026-12-01 | 「列 5 張（共 17 張，皆有效單一成分）」→「列部分；皆為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 17 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 5 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

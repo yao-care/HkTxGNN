@@ -80,6 +80,26 @@ Esomeprazole 是質子幫浦抑制劑，原本用於消化性潰瘍、胃食道�
 
 ---
 
+<!-- review:begin hk-lt-20261225-esomeprazole-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Esomeprazole 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00951431](https://clinicaltrials.gov/study/NCT00951431) | Gastric Functions & Proton Pump Inhibitor( PPI) Study | Phase 4 | Completed | 155 | Prince of Wales Hospital | 2009-12-03 – 2016-02-19 |
+| [NCT01349413](https://clinicaltrials.gov/study/NCT01349413) | BRAVO Study for Functional Dyspepsia | Phase 4 | Completed | 130 | Prince of Wales Hospital | 2011-08-24 – 2018-07-19 |
+| [NCT00251979](https://clinicaltrials.gov/study/NCT00251979) | A Study to Prevent Rebleeding After Initial Successful Primary Endoscopic Haemostasis of a Bleeding Peptic Ulcer | Phase 3 | Completed | 1312 | Research Site | 2005-10 – 2007-12 |
+| [NCT00251966](https://clinicaltrials.gov/study/NCT00251966) | ASTERIX: Low Dose ASA and Nexium | Phase 3 | Completed | 960 | Research Site | 2004-05 – 2005-09 |
+| [NCT00401752](https://clinicaltrials.gov/study/NCT00401752) | Efficacy and Safety Study of Esomeprazole 20mg qd vs Ranitidine 150mg Bid in Patients With an NSAID-induced Gastric Ulcer | Phase 3 | Completed | 397 | Research Site | 2006-03 – 2008-11 |
+| [NCT03142620](https://clinicaltrials.gov/study/NCT03142620) | Effect of Vitamin D on Drug Resistant Helicobacter Pylori (HP) Eradication Study | Phase 3 | Unknown | 96 | Prince of Wales Hospital | 2015-03 – 2017-12 |
+| [NCT02840929](https://clinicaltrials.gov/study/NCT02840929) | Effect of Second-look Endoscopy on Peptic Ulcer Rebleeding in Patients With Early Resumption of Antiplatelet Agents | N/A | Terminated | 2 | Queen Mary Hospital | 2016-07 – 2017-09 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 7 項，表中列出 7 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-esomeprazole-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表，以下列出部分主要許可證。許可證資料未提供劑型與核准適應症文字。
@@ -105,6 +125,28 @@ Esomeprazole 是質子幫浦抑制劑，原本用於消化性潰瘍、胃食道�
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-esomeprazole-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Esomeprazole 在資料中有 59 項註冊，其中 58 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | esomeprazole (as magnesium) | 52 |
+| 有效成分組合（註冊名單原文） | esomeprazole (as sodium) | 6 |
+| 註冊證持有商 | SINO PACIFIC PHARMA COMPANY LIMITED | 16 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 7 |
+| 註冊證持有商 | ASTRAZENECA HONG KONG LIMITED | 4 |
+| 註冊證持有商 | CONTROLLED MEDICATIONS LIMITED | 4 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 3 |
+| 註冊證持有商 | 其餘 13 項 | 24 |
+| 製劑類別 | 單一成分 | 58 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 58 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-esomeprazole-1 -->
 
 ## 安全性考量
 
@@ -155,6 +197,8 @@ Esomeprazole 是質子幫浦抑制劑，原本用於消化性潰瘍、胃食道�
 |------|------|------|------|
 | 2026-11-24 | 「共 20 張有效許可證，以下列出 5 張主要許可證。」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Nexium (esomeprazole magnesium) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4853677-1622-4037-688b-fdf533a11d96) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 58 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 7 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -106,6 +106,29 @@ TxGNN 模型預測它可能對**肺部疾病及/或缺氧所致肺高壓 (pulmon
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-felodipine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Felodipine 在資料中有 16 項註冊，其中 16 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | felodipine | 15 |
+| 有效成分組合（註冊名單原文） | felodipine; metoprolol tartrate | 1 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 3 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 3 |
+| 註冊證持有商 | DCH AURIGA (HONG KONG) LIMITED - HEALTHCARE DIVISION | 3 |
+| 註冊證持有商 | SYNMOSA BIOPHARMA (HONG KONG) COMPANY LIMITED | 1 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 1 |
+| 註冊證持有商 | 其餘 5 項 | 5 |
+| 製劑類別 | 單一成分 | 15 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 16 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-felodipine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯（非仿單內容）**：腎臟疾病、肝臟疾病、膽囊疾病、血管水腫、嗜中性白血球低下、無顆粒球症、主動脈瓣狹窄、低血壓、肥厚性心肌病變、心肌梗塞、冠狀動脈疾病、動脈粥樣硬化等。
@@ -144,6 +167,7 @@ TxGNN 模型預測它可能對**肺部疾病及/或缺氧所致肺高壓 (pulmon
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Felopdipine (felodipine) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=129c48eb-29f2-462b-ad8a-b3bf1b193115) |
 | 2026-11-24 | 「香港共有 16 張單方許可證，皆為有效狀態（資料中未載明劑型與核准適應症文字）。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 16 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

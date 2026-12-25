@@ -21,12 +21,13 @@
   "items_current": 16450
  },
  "reviews": {
-  "records": 1682,
-  "pages": 997,
-  "public_pages_with_records": 852,
+  "records": 2970,
+  "pages": 1078,
+  "public_pages_with_records": 933,
   "by_action": {
    "correct": 666,
-   "mechanism": 1016
+   "mechanism": 1016,
+   "section": 1288
   }
  },
  "fhir": {
@@ -40,7 +41,7 @@
    "l": "N/A",
    "lt": 711,
    "lv": 695,
-   "r": 1,
+   "r": 3,
    "i": ""
   },
   {
@@ -49,7 +50,7 @@
    "l": "N/A",
    "lt": 711,
    "lv": 695,
-   "r": 0,
+   "r": 2,
    "i": ""
   },
   {
@@ -58,7 +59,7 @@
    "l": "L4",
    "lt": 561,
    "lv": 558,
-   "r": 2,
+   "r": 3,
    "i": "鼻腔疾病"
   },
   {
@@ -67,7 +68,7 @@
    "l": "L5",
    "lt": 417,
    "lv": 408,
-   "r": 2,
+   "r": 4,
    "i": "鼻腔疾病"
   },
   {
@@ -76,7 +77,7 @@
    "l": "L4",
    "lt": 416,
    "lv": 402,
-   "r": 2,
+   "r": 3,
    "i": "鼻腔疾病"
   },
   {
@@ -85,7 +86,7 @@
    "l": "L5",
    "lt": 397,
    "lv": 395,
-   "r": 2,
+   "r": 4,
    "i": "痤瘡"
   },
   {
@@ -94,7 +95,7 @@
    "l": "L5",
    "lt": 345,
    "lv": 331,
-   "r": 2,
+   "r": 3,
    "i": "鼻腔疾病"
   },
   {
@@ -103,7 +104,7 @@
    "l": "L5",
    "lt": 281,
    "lv": 279,
-   "r": 2,
+   "r": 3,
    "i": "外陰倒置性毛囊角化症"
   }
  ],
@@ -132,7 +133,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 3,
+   "r": 4,
    "i": "hairy cell leukemia"
   },
   {
@@ -166,39 +167,12 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
-   "t": "Ethyl Chloride",
-   "u": "/drugs/ethyl-chloride/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 0,
-   "r": 4,
-   "i": "未成熟白內障"
-  },
-  {
-   "t": "Valproic Acid",
-   "u": "/drugs/valproic-acid/",
-   "l": "L5",
-   "lt": 3,
-   "lv": 3,
-   "r": 4,
-   "i": "三叉神經腫瘤"
-  },
-  {
-   "t": "Allopurinol",
-   "u": "/drugs/allopurinol/",
-   "l": "L5",
-   "lt": 30,
-   "lv": 30,
-   "r": 3,
-   "i": "hepatic porphyria"
-  },
-  {
    "t": "Amlodipine",
    "u": "/drugs/amlodipine/",
    "l": "L5",
    "lt": 146,
    "lv": 141,
-   "r": 3,
+   "r": 5,
    "i": "腦幹梗塞"
   },
   {
@@ -207,17 +181,44 @@
    "l": "L5",
    "lt": 7,
    "lv": 7,
-   "r": 3,
+   "r": 5,
    "i": "腎因性抗利尿不適當症候群"
   },
   {
-   "t": "Atenolol",
-   "u": "/drugs/atenolol/",
+   "t": "Brivaracetam",
+   "u": "/drugs/brivaracetam/",
    "l": "L5",
-   "lt": 42,
-   "lv": 40,
-   "r": 3,
-   "i": "malignant hypertensive renal disease"
+   "lt": 6,
+   "lv": 6,
+   "r": 5,
+   "i": "β-酮硫解酶缺乏症"
+  },
+  {
+   "t": "Clarithromycin",
+   "u": "/drugs/clarithromycin/",
+   "l": "L5",
+   "lt": 38,
+   "lv": 37,
+   "r": 5,
+   "i": "hyperamylasemia"
+  },
+  {
+   "t": "Clopidogrel",
+   "u": "/drugs/clopidogrel/",
+   "l": "L5",
+   "lt": 27,
+   "lv": 26,
+   "r": 5,
+   "i": "migraine with brainstem aura"
+  },
+  {
+   "t": "Dexamethasone",
+   "u": "/drugs/dexamethasone/",
+   "l": "L5",
+   "lt": 101,
+   "lv": 100,
+   "r": 5,
+   "i": "黏液性禿髮"
   }
  ],
  "example": {
@@ -226,203 +227,173 @@
   "l": "L1",
   "lt": 9,
   "lv": 9,
-  "r": 1,
+  "r": 3,
   "i": "被套細胞淋巴瘤"
  },
  "recent_reviews": [
   {
-   "t": "Zuclopenthixol",
-   "u": "/drugs/zuclopenthixol/",
-   "s": "「狀態：有效（單一成分）。…」→「單一成分製劑（狀態見上表）。…」",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Zolpidem",
-   "u": "/drugs/zolpidem/",
-   "s": "「19 張有效單方，無已註銷」→「皆為單方」＋指向表",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Ziprasidone",
    "u": "/drugs/ziprasidone/",
-   "s": "「12 張皆有效，列 5 張」→ 刪除",
-   "d": "2026-12-01"
+   "s": "在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
-   "t": "Xylometazoline",
-   "u": "/drugs/xylometazoline/",
-   "s": "「已有 16 張許可證在市」→ 註冊情況指向快速總覽與許可證表",
-   "d": "2026-12-01"
+   "t": "Zanamivir",
+   "u": "/drugs/zanamivir/",
+   "s": "在香港登記的臨床試驗 3 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "在香港登記的臨床試驗 8 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
    "t": "Vortioxetine",
    "u": "/drugs/vortioxetine/",
-   "s": "「三張皆單一成分、有效」→「上表所列皆為單一成分」",
-   "d": "2026-12-01"
+   "s": "在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamin E",
+   "u": "/drugs/vitamin-e/",
+   "s": "在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamin A",
+   "u": "/drugs/vitamin-a/",
+   "s": "在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
    "t": "Vinorelbine",
    "u": "/drugs/vinorelbine/",
-   "s": "「另有 HK-56212，共 6 張…皆有效」→「上表未列的另有 HK-56212；皆單一成分」",
-   "d": "2026-12-01"
+   "s": "在香港登記的臨床試驗 8 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
    "t": "Vincristine",
    "u": "/drugs/vincristine/",
-   "s": "「三張…狀態均有效」→「上表所列皆為單一成分」",
-   "d": "2026-12-01"
+   "s": "在香港登記的臨床試驗 9 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinblastine",
+   "u": "/drugs/vinblastine/",
+   "s": "在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vilanterol",
+   "u": "/drugs/vilanterol/",
+   "s": "在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Verteporfin",
+   "u": "/drugs/verteporfin/",
+   "s": "在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
    "t": "Venetoclax",
    "u": "/drugs/venetoclax/",
-   "s": "「三張皆為單一成分製劑，持有人為 ABBVIE LIMIT…」→「上表所列許可證皆為單一成分製劑，持有人為 ABBVIE …」",
-   "d": "2026-12-01"
+   "s": "在香港登記的臨床試驗 9 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
-   "t": "Vasopressin",
-   "u": "/drugs/vasopressin/",
-   "s": "「PFIZER CORPORATION HONG KONG…」→「PFIZER CORPORATION HONG KONG…」",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Varenicline",
-   "u": "/drugs/varenicline/",
-   "s": "「兩張皆單方、有效」→「上表所列皆為單方」",
-   "d": "2026-12-01"
+   "t": "Vandetanib",
+   "u": "/drugs/vandetanib/",
+   "s": "在香港登記的臨床試驗 3 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
    "t": "Vancomycin",
    "u": "/drugs/vancomycin/",
-   "s": "「共 7 張單一成分，列前 5 張」→「皆為單一成分，列部分」＋指向表",
-   "d": "2026-12-01"
+   "s": "在香港登記的臨床試驗 5 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
-   "t": "Valproic Acid",
-   "u": "/drugs/valproic-acid/",
-   "s": "「三張許可證皆為 SANOFI…」→「上表所列許可證皆為 SANOFI…」",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ustekinumab",
-   "u": "/drugs/ustekinumab/",
-   "s": "「共 8 張單一成分，列 5 張」→「皆為單一成分，列部分」＋指向表",
-   "d": "2026-12-01"
+   "t": "Valsartan",
+   "u": "/drugs/valsartan/",
+   "s": "在香港登記的臨床試驗 5 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
    "t": "Upadacitinib",
    "u": "/drugs/upadacitinib/",
-   "s": "「以上三張…狀態皆有效」→「上表所列均為單方」",
-   "d": "2026-12-01"
+   "s": "在香港登記的臨床試驗 8 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
-   "t": "Triptorelin",
-   "u": "/drugs/triptorelin/",
-   "s": "「5 張單一成分均有效」→「上表所列均為單一成分」",
-   "d": "2026-12-01"
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
-   "t": "Trifarotene",
-   "u": "/drugs/trifarotene/",
-   "s": "「屬單一成分製劑，許可證狀態為有效。…」→「屬單一成分製劑，許可證狀態見上表。…」",
-   "d": "2026-12-01"
+   "t": "Triamcinolone Acetonide",
+   "u": "/drugs/triamcinolone-acetonide/",
+   "s": "在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Triamcinolone",
+   "u": "/drugs/triamcinolone/",
+   "s": "在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
    "t": "Trazodone",
    "u": "/drugs/trazodone/",
-   "s": "「另有 6 張（共 11 張，皆有效、無註銷）」→「上表未列的另有…等品項」",
-   "d": "2026-12-01"
+   "s": "在香港登記的臨床試驗 3 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
-   "t": "Travoprost",
-   "u": "/drugs/travoprost/",
-   "s": "「共 9 張有效，列 5 張」→ 刪除",
-   "d": "2026-12-01"
+   "t": "Trastuzumab Emtansine",
+   "u": "/drugs/trastuzumab-emtansine/",
+   "s": "在香港登記的臨床試驗 9 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
    "t": "Trastuzumab Deruxtecan",
    "u": "/drugs/trastuzumab-deruxtecan/",
-   "s": "「許可證狀態為有效（單一成分）。…」→「單一成分製劑（狀態見上表）。…」",
-   "d": "2026-12-01"
+   "s": "在香港登記的臨床試驗 7 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   },
   {
-   "t": "Trametinib",
-   "u": "/drugs/trametinib/",
-   "s": "「兩張皆單方、有效」→「上表所列皆為單方」",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tolvaptan",
-   "u": "/drugs/tolvaptan/",
-   "s": "「7 張有效許可證中的 5 張」→「部分許可證」",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tolperisone",
-   "u": "/drugs/tolperisone/",
-   "s": "「（單方、有效）。…」→「（單方，狀態見上表）。…」",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tiotropium",
-   "u": "/drugs/tiotropium/",
-   "s": "「目前 4 張皆有效」→ 刪除",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Theophylline",
-   "u": "/drugs/theophylline/",
-   "s": "「8 張有效單方，列 5 張」→ 刪除",
-   "d": "2026-12-01"
+   "t": "Trastuzumab",
+   "u": "/drugs/trastuzumab/",
+   "s": "在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Zuclopenthixol",
-   "u": "/drugs/zuclopenthixol/",
-   "s": "「狀態：有效（單一成分）。…」→「單一成分製劑（狀態見上表）。…」",
+   "t": "Caspofungin",
+   "u": "/drugs/caspofungin/",
+   "s": "「兩張許可證皆為單方、有效狀態，」→「兩張許可證皆為單方，均已註銷（已不在註冊名單上），」",
    "d": "2026-12-01"
   },
   {
-   "t": "Zolpidem",
-   "u": "/drugs/zolpidem/",
-   "s": "「19 張有效單方，無已註銷」→「皆為單方」＋指向表",
-   "d": "2026-12-01"
+   "t": "Ethyl Chloride",
+   "u": "/drugs/ethyl-chloride/",
+   "s": "description：「原適應症：許可證資料未載明」→「香港藥劑製品註冊：本站資料查無註冊」",
+   "d": "2026-11-25"
   },
   {
-   "t": "Ziprasidone",
-   "u": "/drugs/ziprasidone/",
-   "s": "「12 張皆有效，列 5 張」→ 刪除",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Xylometazoline",
-   "u": "/drugs/xylometazoline/",
-   "s": "「已有 16 張許可證在市」→ 註冊情況指向快速總覽與許可證表",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vortioxetine",
-   "u": "/drugs/vortioxetine/",
-   "s": "「三張皆單一成分、有效」→「上表所列皆為單一成分」",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vinorelbine",
-   "u": "/drugs/vinorelbine/",
-   "s": "「另有 HK-56212，共 6 張…皆有效」→「上表未列的另有 HK-56212；皆單一成分」",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vincristine",
-   "u": "/drugs/vincristine/",
-   "s": "「三張…狀態均有效」→「上表所列皆為單一成分」",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "「三張皆為單一成分製劑，持有人為 ABBVIE LIMIT…」→「上表所列許可證皆為單一成分製劑，持有人為 ABBVIE …」",
-   "d": "2026-12-01"
+   "t": "Naftidrofuryl",
+   "u": "/drugs/naftidrofuryl/",
+   "s": "「狀態為有效的單方製劑。」→「為單方製劑；此許可證（HK-27160）已註銷。」",
+   "d": "2026-11-17"
   }
  ],
  "files": {

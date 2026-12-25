@@ -92,6 +92,28 @@ Ewing 肉瘤是兒童與年輕成人的惡性骨與軟組織腫瘤。文獻指�
 | [39713774](https://pubmed.ncbi.nlm.nih.gov/39713774/) | 2024 | 回溯性分析 | Sarcoma | 33 位青少年與成人復發／難治 Ewing 肉瘤患者使用口服 etoposide |
 | [29513652](https://pubmed.ncbi.nlm.nih.gov/29513652/) | 2018 | 機轉研究 | Nature | EWS-FLI1 造成 R-loop 並阻斷 BRCA1 修復，解釋對 etoposide 等基因毒性藥物的敏感性 |
 
+<!-- review:begin hk-lt-20261225-etoposide-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Etoposide 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03071822](https://clinicaltrials.gov/study/NCT03071822) | Combination Chemotherapy Including Cisplatin, Ifosfamide, Gemcitabine, L-asparaginase, Etoposide and Dexamethasone as Treatment of Newly Diagnosed and… | Phase 4 | Unknown | 50 | The University of Hong Kong | 2017-02-24 – 2022-02-28 |
+| [NCT01450761](https://clinicaltrials.gov/study/NCT01450761) | Trial in Extensive-Disease Small Cell Lung Cancer (ED-SCLC) Subjects Comparing Ipilimumab Plus Etoposide and Platinum Therapy to Etoposide and Platinu… | Phase 3 | Completed | 1351 | Local Institution | 2011-12-13 – 2017-05-17 |
+| [NCT07472517](https://clinicaltrials.gov/study/NCT07472517) | DAREON ® -Lung-1: A Study in People With Advanced Small Cell Lung Cancer to Compare Obrixtamig Plus Atezolizumab, Carboplatin, and Etoposide Treatment… | Phase 3 | Recruiting | 670 | Queen Mary Hospital · Prince of Wales Hospital-Hong Kong-20715 | 2026-04-13 – 2029-07-30 |
+| [NCT07544654](https://clinicaltrials.gov/study/NCT07544654) | DAREON®-NEC-1: A Study in People With Advanced Extrapulmonary Neuroendocrine Cancer (epNEC) to Compare Obrixtamig Plus Carboplatin and Etoposide Treat… | Phase 3 | Recruiting | 390 | Prince of Wales Hospital-Hong Kong-20715 · Queen Mary Hospital | 2026-07-10 – 2029-12-13 |
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | Hong Kong Children's Hospital | 2017-08-08 – 2034-09-30 |
+| [NCT07005128](https://clinicaltrials.gov/study/NCT07005128) | A Study Comparing Tarlatamab, Durvalumab, Carboplatin, and Etoposide Versus Durvalumab, Carboplatin, and Etoposide in First-line Extensive Stage Small… | Phase 3 | Active Not Recruiting | 350 | Queen Mary Hospital, The University of Hong Kong · Prince of Wales Hospital, Chinese University of Hong Kong | 2025-08-18 – 2029-08-15 |
+| [NCT03623087](https://clinicaltrials.gov/study/NCT03623087) | SIMPLE Chemotherapy for NK Lymphoma/Leukaemia | Phase 3 | Unknown | 68 | The University of Hong Kong | 2017-07-01 – 2020-06-30 |
+| [NCT06564844](https://clinicaltrials.gov/study/NCT06564844) | A Phase III, Randomised Study of Adjuvant Dato-DXd in Combination With Rilvegostomig or Rilvegostomig Monotherapy Versus Standard of Care, Following C… | Phase 3 | Active Not Recruiting | 25 | Research Site | 2024-10-15 – 2027-03-31 |
+| [NCT04154189](https://clinicaltrials.gov/study/NCT04154189) | A Study to Compare the Efficacy and Safety of Ifosfamide and Etoposide With or Without Lenvatinib in Children, Adolescents and Young Adults With Relap… | Phase 2 | Completed | 81 | Hong Kong Children's Hospital · Prince of Wales Hospital | 2020-03-23 – 2023-08-17 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 9 項，表中列出 9 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-etoposide-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -112,6 +134,24 @@ Ewing 肉瘤是兒童與年輕成人的惡性骨與軟組織腫瘤。文獻指�
 > **查核更正（2026-12-01）**：原文為「以上 4 張許可證均為單一成分且有效。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-etoposide-1 -->
+
+<!-- review:begin hk-lf-20261225-etoposide-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Etoposide 在資料中有 4 項註冊，其中 4 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | etoposide | 4 |
+| 註冊證持有商 | MAIN LIFE CORP LTD | 2 |
+| 註冊證持有商 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED | 1 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 1 |
+| 製劑類別 | 單一成分 | 4 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 4 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-etoposide-1 -->
 
 ## 細胞毒性
 
@@ -154,6 +194,8 @@ Ewing 肉瘤是兒童與年輕成人的惡性骨與軟組織腫瘤。文獻指�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Avopef (etoposide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059) |
 | 2026-12-01 | 「以上 4 張均單一成分且有效」→「上表所列均為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 4 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 9 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

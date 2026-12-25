@@ -135,6 +135,26 @@ HIV 感染者常因蛋白酶抑制劑（PI）等抗反轉錄病毒療法出現�
 
 ---
 
+<!-- review:begin hk-lf-20261225-pravastatin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Pravastatin 在資料中有 8 項註冊，其中 6 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | pravastatin sodium | 5 |
+| 有效成分組合（註冊名單原文） | fenofibrate; pravastatin sodium | 1 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 3 |
+| 註冊證持有商 | HIND WING CO LTD | 2 |
+| 註冊證持有商 | GALEPHAR HK LIMITED | 1 |
+| 製劑類別 | 單一成分 | 5 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-pravastatin-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（非仿單內容，僅供參考）：腎臟疾病、肝臟疾病、膽囊疾病、肌病變、橫紋肌溶解症、血小板低下、痛風、消化性潰瘍等。
@@ -173,6 +193,7 @@ HIV 感染者常因蛋白酶抑制劑（PI）等抗反轉錄病毒療法出現�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: pravastatin sodium prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be592e98-8a17-4c18-99b8-0f3a67000e2d) |
 | 2026-12-01 | 「另有 3 張有效許可證（HK-52755、HK-49921、HK-67527），」→「另有 HK-52755、HK-49921、HK-67527 」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

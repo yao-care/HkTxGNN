@@ -99,6 +99,22 @@ FLT3/AXL 抑制與小兒麻痺病毒感染腦幹運動神經元之間，**沒有
 
 ---
 
+<!-- review:begin hk-lf-20261225-gilteritinib-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Gilteritinib 在資料中有 1 項註冊，其中 1 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | gilteritinib (as fumarate) | 1 |
+| 註冊證持有商 | ASTELLAS PHARMA HONG KONG COMPANY LIMITED | 1 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 1 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-gilteritinib-1 -->
+
 ## 細胞毒性
 
 | 項目 | 內容 |
@@ -148,6 +164,7 @@ FLT3/AXL 抑制與小兒麻痺病毒感染腦幹運動神經元之間，**沒有
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Xospata (gilteritinib) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5ff59aa-9c0d-49a8-9053-1f179b482383) |
 | 2026-12-01 | 「（單方、有效）。…」→「（單方，狀態見上表）。…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 1 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

@@ -79,6 +79,26 @@ TxGNN 模型預測它可能對**遺傳性牙齦纖維瘤病 (Fibromatosis, Gingi
 
 目前無相關文獻（針對預測的牙齦纖維瘤病）。
 
+<!-- review:begin hk-lt-20261225-crizotinib-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Crizotinib 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02075840](https://clinicaltrials.gov/study/NCT02075840) | A Study Comparing Alectinib With Crizotinib in Treatment-Naive Anaplastic Lymphoma Kinase-Positive Advanced Non-Small Cell Lung Cancer Participants | Phase 3 | Completed | 303 | Tuen Mun Hospital · Pamela Youde Nethersole Eastern Hospital · Princess Margaret Hospital，另有 2 間 | 2014-08-19 – 2025-04-28 |
+| [NCT03052608](https://clinicaltrials.gov/study/NCT03052608) | A Study Of Lorlatinib Versus Crizotinib In First Line Treatment Of Patients With ALK-Positive NSCLC | Phase 3 | Active Not Recruiting | 296 | The University of Hong Kong, Department of Clinical Oncology · The University of Hong Kong, Department of Medicine · Tuen Mun Hospital | 2017-04-27 – 2028-12-31 |
+| [NCT02767804](https://clinicaltrials.gov/study/NCT02767804) | eXalt3: Study Comparing X-396 (Ensartinib) to Crizotinib in ALK Positive Non-Small Cell Lung Cancer (NSCLC) Patients | Phase 3 | Active Not Recruiting | 290 | Prince of Wales Hospital · Queen Elizabeth Hospital · The University of Hong Kong/Queen Mary Hospital | 2016-06 – 2025-12-31 |
+| [NCT02737501](https://clinicaltrials.gov/study/NCT02737501) | ALTA-1L Study: A Study of Brigatinib Versus Crizotinib in Anaplastic Lymphoma Kinase Positive (ALK+) Advanced Non-small Cell Lung Cancer (NSCLC) Parti… | Phase 3 | Completed | 275 | Tuen Mun Hospital · Queen Mary Hospital · Queen Elizabeth Hospital | 2016-05-26 – 2021-01-29 |
+| [NCT01639001](https://clinicaltrials.gov/study/NCT01639001) | A Study Of Crizotinib Versus Chemotherapy In Previously Untreated ALK Positive East Asian Non-Small Cell Lung Cancer Patients | Phase 3 | Completed | 207 | Pamela Youde Nethersole Eastern Hospital · Queen Mary Hospital · Prince of Wales Hospital | 2012-09-29 – 2020-01-08 |
+| [NCT03194893](https://clinicaltrials.gov/study/NCT03194893) | A Rollover Study of Alectinib in Patients With Anaplastic Lymphoma Kinase (ALK)-Positive or Rearranged During Transfection (RET)-Positive Cancer | Phase 3 | Completed | 50 | Queen Mary Hospital · Queen Elizabeth Hospital Department of Clinical Oncology | 2017-07-05 – 2025-09-18 |
+| [NCT01970865](https://clinicaltrials.gov/study/NCT01970865) | A Study Of PF-06463922 An ALK/ROS1 Inhibitor In Patients With Advanced Non Small Cell Lung Cancer With Specific Molecular Alterations | Phase 1/2 | Completed | 364 | Department of Clinical Oncology, Prince of Wales Hospital | 2014-01-08 – 2023-05-24 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 7 項，表中列出 7 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-crizotinib-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -97,6 +117,22 @@ TxGNN 模型預測它可能對**遺傳性牙齦纖維瘤病 (Fibromatosis, Gingi
 > **查核更正（2026-12-01）**：原文為「兩張許可證皆為單方、有效，持證商為 Pfizer Corporation Hong Kong Limited。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-crizotinib-1 -->
+
+<!-- review:begin hk-lf-20261225-crizotinib-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Crizotinib 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | crizotinib | 2 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 2 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-crizotinib-1 -->
 
 ## 細胞毒性
 
@@ -141,6 +177,8 @@ TxGNN 模型預測它可能對**遺傳性牙齦纖維瘤病 (Fibromatosis, Gingi
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7) |
 | 2026-12-01 | 「兩張皆單方、有效」→「上表所列皆為單方」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 7 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

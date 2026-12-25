@@ -92,6 +92,31 @@ TxGNN 模型預測它可能對**典型僵人症候群 (Classic Stiff Person Synd
 
 ---
 
+<!-- review:begin hk-lt-20261225-metformin-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Metformin 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01528254](https://clinicaltrials.gov/study/NCT01528254) | VERIFY:A Study to Compare Combination Regimen With Vildagliptin & Metformin Versus Metformin in Treatment-naïve Patients With Type 2 Diabetes Mellitus | Phase 4 | Completed | 2004 | Novartis Investigative Site | 2012-03-30 – 2019-04-04 |
+| [NCT01438814](https://clinicaltrials.gov/study/NCT01438814) | Linagliptin in Combination With Metformin in Treatment Naive Patients With Type 2 Diabetes Mellitus and Insufficient Glycaemic Control | Phase 4 | Completed | 689 | 1218.60.85001 Boehringer Ingelheim Investigational Site · 1218.60.85002 Boehringer Ingelheim Investigational Site | 2011-11 – 2013-03 |
+| [NCT00751114](https://clinicaltrials.gov/study/NCT00751114) | Evaluation of Insulin Glargine Versus Sitagliptin in Insulin-naive Patients | Phase 4 | Completed | 515 | Sanofi-Aventis Administrative Office | 2008-11 – 2011-07 |
+| [NCT01766778](https://clinicaltrials.gov/study/NCT01766778) | Early add-on Vildagliptin in Patients With Type 2 Diabetes Inadequately Controlled by Metformin | Phase 4 | Completed | 117 | Novartis Investigative Site | 2013-05-13 – 2015-10-22 |
+| [NCT01269996](https://clinicaltrials.gov/study/NCT01269996) | JanUmet Before Insulin Lantus In Eastern Population Evaluation Program (JUBILEE) In Type 2 Diabetic Patients | Phase 4 | Completed | 71 | Department of Medicine & Therapeutics, Prince of Wales Hospital, The Chinese University of Hong Kong | 2011-05 – 2015-02 |
+| [NCT05988684](https://clinicaltrials.gov/study/NCT05988684) | Effect of Metformin on Carotid Atherosclerosis for Non-diabetic Patients With PsA (CAMPA Study) | Phase 4 | Completed | 24 | The Chinese University of Hong Kong | 2023-08-30 – 2025-09-30 |
+| [NCT00856284](https://clinicaltrials.gov/study/NCT00856284) | Efficacy and Safety of Alogliptin Plus Metformin Compared to Glipizide Plus Metformin in Patients With Type 2 Diabetes Mellitus | Phase 3 | Completed | 2639 | Kowloon · Wong Tai Sin · Pok Fu Lam | 2009-03 – 2012-10 |
+| [NCT00755287](https://clinicaltrials.gov/study/NCT00755287) | A Study of the Safety, Tolerability and Effect on Glycemic Control of Taspoglutide Versus Insulin Glargine in Insulin Naive Type 2 Diabetic Patients I… | Phase 3 | Completed | 1072 | Hong Kong | 2008-11 – 2010-12 |
+| [NCT00838903](https://clinicaltrials.gov/study/NCT00838903) | Efficacy and Safety of Albiglutide in Treatment of Type 2 Diabetes | Phase 3 | Completed | 1049 | GSK Investigational Site | 2009-02 – 2013-04 |
+| [NCT00261352](https://clinicaltrials.gov/study/NCT00261352) | GALLANT 14 Tesaglitazar vs. Metformin and Fenofibrate | Phase 3 | Terminated | 1000 | Research Site | 2005-03 – 2006-12 |
+| [NCT00313313](https://clinicaltrials.gov/study/NCT00313313) | A Study of Saxagliptin in Subjects With Type 2 Diabetes Who Have Inadequate Blood Sugar Control With Sulfonylureas | Phase 3 | Completed | 768 | Local Institution | 2006-04 – 2008-09 |
+| [NCT00839527](https://clinicaltrials.gov/study/NCT00839527) | A Study to Determine the Safety and Efficacy of Albiglutide in Subjects With Type 2 Diabetes | Phase 3 | Completed | 685 | GSK Investigational Site | 2009-02 – 2013-04 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 19 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-metformin-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表。以下列出 5 張主要許可證：
@@ -117,6 +142,34 @@ TxGNN 模型預測它可能對**典型僵人症候群 (Classic Stiff Person Synd
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-metformin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Metformin 在資料中有 116 項註冊，其中 114 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | metformin hydrochloride | 74 |
+| 有效成分組合（註冊名單原文） | metformin hydrochloride; vildagliptin | 11 |
+| 有效成分組合（註冊名單原文） | metformin hydrochloride; sitagliptin (as phosphate) | 7 |
+| 有效成分組合（註冊名單原文） | linagliptin; metformin hydrochloride | 6 |
+| 有效成分組合（註冊名單原文） | empagliflozin; metformin hydrochloride | 6 |
+| 有效成分組合（註冊名單原文） | metformin hydrochloride; saxagliptin (as hydrochloride) | 3 |
+| 有效成分組合（註冊名單原文） | 其餘 4 項 | 7 |
+| 註冊證持有商 | MERCK PHARMACEUTICAL (HK) LIMITED | 11 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 9 |
+| 註冊證持有商 | BOEHRINGER INGELHEIM (HK) LTD | 9 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 7 |
+| 註冊證持有商 | APT PHARMA LIMITED | 6 |
+| 註冊證持有商 | 其餘 39 項 | 72 |
+| 製劑類別 | 單一成分 | 74 |
+| 製劑類別 | 複方 | 40 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 114 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-metformin-1 -->
 
 ## 安全性考量
 
@@ -154,6 +207,8 @@ TxGNN 模型預測它可能對**典型僵人症候群 (Classic Stiff Person Synd
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效單方許可證（無已註銷）。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Metformin Hydrochloride Er (metformin hydrochloride) prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dca884d-ec44-496f-9eeb-31fd8fa3f574) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 114 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

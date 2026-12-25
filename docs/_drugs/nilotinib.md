@@ -82,6 +82,24 @@ Nilotinib 除了抑制 BCR-ABL1 之外，也會抑制 PDGFR-α/β 與 KIT。隆�
 
 ---
 
+<!-- review:begin hk-lt-20261225-nilotinib-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Nilotinib 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01735955](https://clinicaltrials.gov/study/NCT01735955) | Study to Allow Access to Nilotinib for Patients Who Are on Nilotinib Treatment in a Novartis-sponsored Study | Phase 4 | Completed | 57 | Novartis Investigative Site | 2013-03-29 – 2023-07-07 |
+| [NCT00471497](https://clinicaltrials.gov/study/NCT00471497) | A Study of Imatinib Versus Nilotinib in Adult Patients With Newly Diagnosed Philadelphia Chromosome Positive (Ph+) Chronic Myelogenous Leukemia in Chr… | Phase 3 | Completed | 846 | Novartis Investigative Site | 2007-07-31 – 2019-08-21 |
+| [NCT00785785](https://clinicaltrials.gov/study/NCT00785785) | A Study of Nilotinib Versus Imatinib in GIST Patients | Phase 3 | Completed | 644 | Novartis Investigative Site | 2009-03 – 2014-10 |
+| [NCT00109707](https://clinicaltrials.gov/study/NCT00109707) | A Study of Oral AMN107 in Adults With Chronic Myelogenous Leukemia (CML) or Other Hematologic Malignancies | Phase 1/2 | Completed | 507 | Novartis Investigative Site | 2005-04 – 2012-09 |
+| [NCT07493408](https://clinicaltrials.gov/study/NCT07493408) | Asciminib & Standard-of-Care Integration in Maintenance Therapy for POST Allogeneic Stem Cell Transplant (Allo-HSCT) of Patient With Ph+ B-ALL or Blas… | Phase 2 | Not Yet Recruiting | 45 | The University of Hong Kong | 2026-03-30 – 2037-12-31 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 5 項，表中列出 5 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-nilotinib-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -104,6 +122,24 @@ Nilotinib 除了抑制 BCR-ABL1 之外，也會抑制 PDGFR-α/β 與 KIT。隆�
 <!-- review:end hk-lic-20261201s-nilotinib-1 -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-nilotinib-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Nilotinib 在資料中有 6 項註冊，其中 6 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | nilotinib (as hydrochloride) | 6 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 2 |
+| 註冊證持有商 | HIND WING CO LTD | 2 |
+| 註冊證持有商 | CHEMILL PHARMA LIMITED | 2 |
+| 製劑類別 | 單一成分 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-nilotinib-1 -->
 
 ## 細胞毒性
 
@@ -157,6 +193,8 @@ Nilotinib 除了抑制 BCR-ABL1 之外，也會抑制 PDGFR-α/β 與 KIT。隆�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Cavhanza (nilotinib) prescribing information, Cycle Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98b197ea-bca4-427e-8737-97f70a3262bc) |
 | 2026-12-01 | 「兩張…狀態皆有效」→「上表所列均為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 5 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

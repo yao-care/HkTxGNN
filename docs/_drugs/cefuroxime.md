@@ -94,6 +94,30 @@ TxGNN 分數很高（0.9976），但這是以網路關係推算的預測結果�
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-cefuroxime-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Cefuroxime 在資料中有 26 項註冊，其中 26 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | cefuroxime (as axetil) | 18 |
+| 有效成分組合（註冊名單原文） | cefuroxime (as sodium) | 7 |
+| 有效成分組合（註冊名單原文） | cefuroxime (as sodium); glucose | 1 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 7 |
+| 註冊證持有商 | CEUTICAL TRADING COMPANY LIMITED | 3 |
+| 註冊證持有商 | LSB (HK) LIMITED | 2 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 2 |
+| 註冊證持有商 | HOVID LIMITED | 2 |
+| 註冊證持有商 | 其餘 9 項 | 10 |
+| 製劑類別 | 單一成分 | 25 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 26 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-cefuroxime-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：已查詢到 100 筆交互作用紀錄，其中列出的皆為中度，主要包括：
@@ -126,6 +150,7 @@ TxGNN 分數很高（0.9976），但這是以網路關係推算的預測結果�
 |------|------|------|------|
 | 2026-11-24 | 「香港目前有多張有效的 Cefuroxime 單一成分許可證，數量至少 20 張，」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: cefuroxime sodium prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a145288-733a-4966-b7ae-dc96eb103d8c) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 26 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

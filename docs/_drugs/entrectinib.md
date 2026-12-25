@@ -75,6 +75,23 @@ TxGNN 模型對 Entrectinib 沒有分數達 0.99 以上的候選適應症，因�
 |------|
 | 無 |
 
+<!-- review:begin hk-lt-20261225-entrectinib-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Entrectinib 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03178552](https://clinicaltrials.gov/study/NCT03178552) | A Study to Evaluate the Efficacy and Safety of Multiple Targeted Therapies as Treatments for Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2/3 | Active Not Recruiting | 1000 | Queen Mary Hospital · Prince of Wales Hosp | 2017-09-22 – 2027-06-30 |
+| [NCT04589845](https://clinicaltrials.gov/study/NCT04589845) | Tumor-agnostic Precision Immuno-oncology and Somatic Targeting Rational for You (TAPISTRY) Platform Study | Phase 2 | Active Not Recruiting | 920 | Hong Kong Children's Hospital · Prince of Wales Hospital | 2021-01-18 – 2032-09-25 |
+| [NCT02568267](https://clinicaltrials.gov/study/NCT02568267) | Basket Study of Entrectinib (RXDX-101) for the Treatment of Patients With Solid Tumors Harboring NTRK 1/2/3 (Trk A/B/C), ROS1, or ALK Gene Rearrangeme… | Phase 2 | Completed | 534 | Princess Margaret Hospital · The University of Hong Kong · Queen Elizabeth Hospital，另有 1 間 | 2015-11-19 – 2026-10-29 |
+| [NCT02650401](https://clinicaltrials.gov/study/NCT02650401) | Study Of Entrectinib (Rxdx-101) in Children and Adolescents With Locally Advanced Or Metastatic Solid Or Primary CNS Tumors And/Or Who Have No Satisfa… | Phase 1/2 | Active Not Recruiting | 69 | Hong Kong Children's Hospital | 2016-05-03 – 2027-06-30 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 4 項，表中列出 4 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-entrectinib-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -85,6 +102,22 @@ TxGNN 模型對 Entrectinib 沒有分數達 0.99 以上的候選適應症，因�
 | HK-66640 | ROZLYTREK CAPSULES 200MG | 單一成分 | ROCHE HONG KONG LIMITED | 有效 |
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-entrectinib-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Entrectinib 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | entrectinib | 2 |
+| 註冊證持有商 | ROCHE HONG KONG LIMITED | 2 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-entrectinib-1 -->
 
 ## 細胞毒性
 
@@ -120,6 +153,8 @@ Entrectinib 為抗腫瘤藥物，屬**標靶藥物**（TRK／ROS1／ALK 激酶�
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-12-01 | 「上市中（有效 2 張／共 2 張）」→「見上列『香港上市』與『許可證數』」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

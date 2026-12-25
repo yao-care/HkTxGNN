@@ -94,6 +94,27 @@ TxGNN 模型預測它可能對**點狀上皮角膜結膜炎 (Punctate Epithelial
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-fluconazole-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Fluconazole 在資料中有 40 項註冊，其中 36 項仍在現行名單，4 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | fluconazole | 36 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 6 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 4 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 3 |
+| 註冊證持有商 | STAR MEDICAL SUPPLIES LTD | 3 |
+| 註冊證持有商 | THE INTERNATIONAL MEDICAL COMPANY LIMITED | 2 |
+| 註冊證持有商 | 其餘 14 項 | 18 |
+| 製劑類別 | 單一成分 | 36 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 36 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-fluconazole-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自圖譜關聯，非仿單內容）：long QT 症候群、家族性 long QT 症候群、腎臟疾病、輸尿管積膿、肝臟疾病、膽囊疾病。
@@ -130,6 +151,7 @@ TxGNN 模型預測它可能對**點狀上皮角膜結膜炎 (Punctate Epithelial
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效的單一成分許可證，無已註銷者。」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Diflucan (fluconazole) prescribing information, Roerig](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f694c617-3383-416c-91b6-b94fda371204) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 36 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

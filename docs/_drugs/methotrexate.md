@@ -106,6 +106,28 @@ TxGNN 模型排名第一的預測是**肺母細胞瘤 (Pulmonary Blastoma)**（�
 | [22156656](https://pubmed.ncbi.nlm.nih.gov/22156656/) | 2011 | 先導研究 | Oncotarget | 小兒節律式四藥方案 |
 | [12376811](https://pubmed.ncbi.nlm.nih.gov/12376811/) | 2002 | 病例報告/系列 | Pediatr Nephrol | 高流量血液透析移除 methotrexate，用於高劑量輸注後腎毒性 |
 
+<!-- review:begin hk-lt-20261225-methotrexate-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Methotrexate 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00422227](https://clinicaltrials.gov/study/NCT00422227) | Study Comparing Etanercept With Usual DMARD Therapy in Subjects With Rheumatoid Arthritis in the Asia Pacific Region | Phase 4 | Completed | 300 | Hong Kong | 2007-06 – 2009-03 |
+| [NCT07486843](https://clinicaltrials.gov/study/NCT07486843) | Preventing Structural Damage in Early Psoriatic Arthritis | Phase 4 | Recruiting | 108 | The Chinese University of Hong Kong, Prince of Wales Hospital | 2026-03-16 – 2028-12-31 |
+| [NCT01007435](https://clinicaltrials.gov/study/NCT01007435) | A Study of Tocilizumab as Monotherapy and in Combination With Methotrexate Versus Methotrexate in Patients With Early Moderate to Severe Rheumatoid Ar… | Phase 3 | Completed | 1162 | QUEEN MARY HOSPITAL; Division of Rheumatology & Clinical Immunology · Pamela Youde Nethersole Eastern Hospital; Department of Medicine · Tuen Mun Hospital; Medicine & Geriatrics | 2009-10-31 – 2014-01-28 |
+| [NCT02706873](https://clinicaltrials.gov/study/NCT02706873) | A Study to Compare Upadacitinib (ABT-494) Monotherapy to Methotrexate (MTX) Monotherapy in Adults With Rheumatoid Arthritis (RA) Who Have Not Previous… | Phase 3 | Completed | 1002 | Queen Mary Hospital /ID# 143255 · Tuen Mun Hospital /ID# 143256 | 2016-02-23 – 2022-11-10 |
+| [NCT02105636](https://clinicaltrials.gov/study/NCT02105636) | Trial of Nivolumab vs Therapy of Investigator's Choice in Recurrent or Metastatic Head and Neck Carcinoma (CheckMate 141) | Phase 3 | Completed | 361 | Local Institution | 2014-05-29 – 2021-09-10 |
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | Hong Kong Children's Hospital | 2017-08-08 – 2034-09-30 |
+| [NCT01856478](https://clinicaltrials.gov/study/NCT01856478) | LUX-Head&Neck 3: Afatinib (BIBW2992) Versus Methotrexate for the Treatment of Recurrent and/or Metastatic Head and Neck Squamous Cell Cancer After Pla… | Phase 3 | Completed | 340 | Pamela Youde Nethersole Eastern Hospital · Queen Mary Hospital · Prince of Wales Hospital | 2013-06-07 – 2024-10-02 |
+| [NCT03286634](https://clinicaltrials.gov/study/NCT03286634) | ASIA Down Syndrome Acute Lymphoblastic Leukemia 2016 | Phase 2 | Active Not Recruiting | 60 | Prince of Wales Hospital | 2017-04-18 – 2033-03-31 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | Hong Kong Childrens Hospital | 2015-02-16 – 2024-06-28 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 9 項，表中列出 9 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-methotrexate-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -129,6 +151,28 @@ TxGNN 模型排名第一的預測是**肺母細胞瘤 (Pulmonary Blastoma)**（�
 > **查核更正（2026-11-24）**：原文為「共 8 張有效單一成分許可證」。已更正：衞生署藥物辦公室註冊藥劑製品名單（2026-11-13 版）另有 HK-69160 屬於本藥的現行註冊（2026-03 版名單之後新增），原本沒有收進本頁資料（2026-11-17 核對）。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261117-methotrexate-1 -->
+
+<!-- review:begin hk-lf-20261225-methotrexate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Methotrexate 在資料中有 9 項註冊，其中 9 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | methotrexate | 6 |
+| 有效成分組合（註冊名單原文） | methotrexate (as sodium) | 3 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 3 |
+| 註冊證持有商 | HEALTHCARE PHARMASCIENCE LIMITED | 2 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 1 |
+| 註冊證持有商 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 單一成分 | 9 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 9 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-methotrexate-1 -->
 
 ## 細胞毒性
 
@@ -172,6 +216,8 @@ TxGNN 模型排名第一的預測是**肺母細胞瘤 (Pulmonary Blastoma)**（�
 | 2026-11-24 | 「共 8 張有效單一成分許可證」→「含本藥成分的許可證皆為單一成分（張數見本頁快速總覽與「香港上」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-24 | 「8 張許可證（皆為單一成分）」→「見上列「許可證數」（皆為單一成分）」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 9 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 9 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -114,6 +114,26 @@ TxGNN 模型預測排名第一的新適應症為**膽固醇酯轉運蛋白缺乏
 | [25907504](https://pubmed.ncbi.nlm.nih.gov/25907504/) | 2015 | 系統性回顧 | Am J Cardiol | 他汀在 HIV 感染者的效用 |
 | [27941393](https://pubmed.ncbi.nlm.nih.gov/27941393/) | 2017 | 臨床研究 | AIDS | 先導研究，評估對 HIV 相關 COPD 肺功能的影響 |
 
+<!-- review:begin hk-lt-20261225-rosuvastatin-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Rosuvastatin 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00371501](https://clinicaltrials.gov/study/NCT00371501) | Aspirin and Statins for Prevention of Atherosclerosis and Arterial Thromboembolism in Systemic Lupus Erythematosus | Phase 4 | Completed | 72 | Tuen Mun Hospital | 2006-06 – 2009-12 |
+| [NCT05072405](https://clinicaltrials.gov/study/NCT05072405) | The Interaction of Herbs and Statins | Phase 4 | Completed | 38 | Chinese University of Hong Kong | 2013-01-11 – 2021-08-28 |
+| [NCT01763866](https://clinicaltrials.gov/study/NCT01763866) | LDL-C Assessment With PCSK9 Monoclonal Antibody Inhibition Combined With Statin Therapy-2 | Phase 3 | Completed | 2067 | Research Site | 2013-01-15 – 2013-12-04 |
+| [NCT00241488](https://clinicaltrials.gov/study/NCT00241488) | DISCOVERY Asia - Crestor in Type IIa and IIb Hypercholesteremia | Phase 3 | Completed | 1362 | New Territories | 2003-06 – 2007-02 |
+| [NCT06834932](https://clinicaltrials.gov/study/NCT06834932) | A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of AZD0780 in Participants With Dyslipidaemia | Phase 2/3 | Active Not Recruiting | 432 | Research Site | 2024-12-06 – 2027-02-22 |
+| [NCT07930507](https://clinicaltrials.gov/study/NCT07930507) | A Phase III Study to Assess the Effect of FDC Laroprovstat/Rosuvastatin Compared With Laroprovstat, Rosuvastatin, and Placebo on LDL-C in LLT-naïve Pa… | Phase 3 | Not Yet Recruiting | 204 | Research Site | 2026-12-21 – 2027-10-11 |
+| [NCT04176978](https://clinicaltrials.gov/study/NCT04176978) | PsA T2T Statin Trial on Carotid and Coronary Atherosclerosis | N/A | Withdrawn | 0 | Department of Medicine and Therapeutics | 2021-04-01 – 2022-12-31 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 7 項，表中列出 7 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-rosuvastatin-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表，以下列出部分許可證。本資料未收錄各許可證的劑型與核准適應症文字。
@@ -137,6 +157,27 @@ TxGNN 模型預測排名第一的新適應症為**膽固醇酯轉運蛋白缺乏
 上表列出其中 5 張（共 74 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-rosuvastatin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Rosuvastatin 在資料中有 74 項註冊，其中 74 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | rosuvastatin (as calcium) | 74 |
+| 註冊證持有商 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED | 5 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 5 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 4 |
+| 註冊證持有商 | MEDOCHEMIE (HONG KONG) LIMITED | 4 |
+| 註冊證持有商 | ASTRAZENECA HONG KONG LIMITED | 4 |
+| 註冊證持有商 | 其餘 23 項 | 52 |
+| 製劑類別 | 單一成分 | 74 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 74 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-rosuvastatin-1 -->
 
 ## 安全性考量
 
@@ -172,6 +213,8 @@ TxGNN 模型預測排名第一的新適應症為**膽固醇酯轉運蛋白缺乏
 |------|------|------|------|
 | 2026-11-24 | 「資料顯示至少有 20 張單一成分的有效許可證（清單可能不完整），以下列出 5 張」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Crestor (rosuvastatin) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=325a5d0e-9a72-4015-9fcd-1655fb504cee) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 74 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 7 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

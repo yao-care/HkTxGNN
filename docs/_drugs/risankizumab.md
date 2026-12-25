@@ -83,6 +83,21 @@ Phase 2 試驗 NCT03706040 的發表文獻（PMID 36588137）標題未顯示明�
 | [36939506](https://pubmed.ncbi.nlm.nih.gov/36939506/) | 2023 | 病例報告 | Ital J Dermatol Venereol | risankizumab 治療期間出現濕疹樣疹 |
 | [33185530](https://pubmed.ncbi.nlm.nih.gov/33185530/) | 2020 | 病例報告 | Eur J Dermatol | 乾癬患者在 risankizumab 治療期間出現濕疹樣疹 |
 
+<!-- review:begin hk-lt-20261225-risankizumab-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Risankizumab 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03105102](https://clinicaltrials.gov/study/NCT03105102) | A Study of the Efficacy and Safety of Risankizumab in Participants With Crohn's Disease | Phase 3 | Active Not Recruiting | 1336 | Queen Mary Hospital /ID# 163923 · Tuen Mun Hospital /ID# 163905 | 2018-04-09 – 2029-02 |
+| [NCT03105128](https://clinicaltrials.gov/study/NCT03105128) | A Study of the Efficacy and Safety of Risankizumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Completed | 931 | Queen Mary Hospital /ID# 163902 · Tuen Mun Hospital /ID# 163901 | 2017-05-10 – 2021-04-14 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-risankizumab-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -103,6 +118,22 @@ Phase 2 試驗 NCT03706040 的發表文獻（PMID 36588137）標題未顯示明�
 > **查核更正（2026-12-01）**：原文為「以上 4 張許可證均為單一成分製劑，持證商為 AbbVie Limited，狀態皆為有效。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-risankizumab-1 -->
+
+<!-- review:begin hk-lf-20261225-risankizumab-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Risankizumab 在資料中有 4 項註冊，其中 4 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | risankizumab | 4 |
+| 註冊證持有商 | ABBVIE LIMITED | 4 |
+| 製劑類別 | 單一成分 | 4 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 4 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-risankizumab-1 -->
 
 ## 安全性考量
 
@@ -137,6 +168,8 @@ Phase 2 試驗 NCT03706040 的發表文獻（PMID 36588137）標題未顯示明�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Skyrizi (risankizumab-rzaa) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858) |
 | 2026-12-01 | 「以上 4 張…狀態皆有效」→「上表所列均為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 4 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

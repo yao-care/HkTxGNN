@@ -79,6 +79,31 @@ TxGNN 模型預測它可能對**隆突性皮膚纖維肉瘤 (Dermatofibrosarcoma
 
 ---
 
+<!-- review:begin hk-lt-20261225-lapatinib-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Lapatinib 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00490139](https://clinicaltrials.gov/study/NCT00490139) | ALTTO (Adjuvant Lapatinib And/Or Trastuzumab Treatment Optimisation) Study; BIG 2-06/N063D | Phase 3 | Completed | 8381 | Novartis Investigative Site | 2007-05-16 – 2021-07-01 |
+| [NCT00374322](https://clinicaltrials.gov/study/NCT00374322) | Tykerb Evaluation After Chemotherapy (TEACH): Lapatinib Versus Placebo In Women With Early-Stage Breast Cancer | Phase 3 | Completed | 3166 | GSK Investigational Site | 2006-08 – 2013-07 |
+| [NCT00829166](https://clinicaltrials.gov/study/NCT00829166) | A Study of Trastuzumab Emtansine Versus Capecitabine + Lapatinib in Participants With HER2-positive Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 991 | Hong Kong | 2009-02 – 2015-09 |
+| [NCT00424255](https://clinicaltrials.gov/study/NCT00424255) | Study Of Adjuvant Lapatinib In High-Risk Head And Neck Cancer Subjects After Surgery | Phase 3 | Completed | 688 | GSK Investigational Site | 2006-12 – 2013-11 |
+| [NCT01808573](https://clinicaltrials.gov/study/NCT01808573) | A Study of Neratinib Plus Capecitabine Versus Lapatinib Plus Capecitabine in Patients With HER2+ Metastatic Breast Cancer Who Have Received Two or Mor… | Phase 3 | Completed | 621 | Prince of Wales Hospital · Queen Elizabeth Hospital, Department of Clinical Oncology · Queen Mary Hospital, Department of Clinical Oncology，另有 3 間 | 2013-03-29 – 2019-12-09 |
+| [NCT00680901](https://clinicaltrials.gov/study/NCT00680901) | LOGiC - Lapatinib Optimization Study in ErbB2 (HER2) Positive Gastric Cancer: A Phase III Global, Blinded Study Designed to Evaluate Clinical Endpoint… | Phase 3 | Completed | 545 | Novartis Investigative Site | 2008-06-04 – 2024-10-03 |
+| [NCT00553358](https://clinicaltrials.gov/study/NCT00553358) | Neo ALTTO (Neoadjuvant Lapatinib and/or Trastuzumab Treatment Optimisation) Study | Phase 3 | Completed | 455 | Novartis Investigative Site | 2008-01-05 – 2019-12-23 |
+| [NCT00281658](https://clinicaltrials.gov/study/NCT00281658) | Study In Women And Men With Metastatic Breast Cancer That Have Overexpression Of ErbB2 | Phase 3 | Completed | 444 | Novartis Investigative Site | 2006-01-02 – 2021-11-23 |
+| [NCT01160211](https://clinicaltrials.gov/study/NCT01160211) | A Study to Compare the Safety and Efficacy of an Aromatase Inhibitor in Combination With Lapatinib, Trastuzumab or Both for the Treatment of Hormone R… | Phase 3 | Completed | 369 | Novartis Investigative Site | 2011-05-05 – 2022-06-06 |
+| [NCT00508274](https://clinicaltrials.gov/study/NCT00508274) | Lapatinib +Capecitabine Treatment for Advanced Metastatic Breast Cancer in Women From China | Phase 3 | Terminated | 52 | Novartis Investigative Site | 2007-07-18 – 2020-07-01 |
+| [NCT00777101](https://clinicaltrials.gov/study/NCT00777101) | Study Evaluating Neratinib Versus Lapatinib Plus Capecitabine For ErbB2 Positive Advanced Breast Cancer | Phase 2 | Completed | 233 | Department of Clinical Oncology, Tuen Mun Hospital · Queen Mary Hospital · UNIMED Medical Institute, Comprehensive Centre for Breast Diseases | 2009-02-04 – 2018-06-03 |
+| [NCT02338245](https://clinicaltrials.gov/study/NCT02338245) | Study of ASLAN001 in Combination With Capecitabine in MBC That Has Failed on Prior Trastuzumab | Phase 2 | Completed | 200 | Hong Kong | 2014-12-29 – 2016-08-25 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 15 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-lapatinib-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -94,6 +119,24 @@ TxGNN 模型預測它可能對**隆突性皮膚纖維肉瘤 (Dermatofibrosarcoma
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-lapatinib-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Lapatinib 在資料中有 4 項註冊，其中 4 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | lapatinib (as tosilate) | 4 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 2 |
+| 註冊證持有商 | CHEMILL PHARMA LIMITED | 1 |
+| 註冊證持有商 | STADA PHARMACEUTICALS (ASIA) LIMITED | 1 |
+| 製劑類別 | 單一成分 | 4 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 4 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-lapatinib-1 -->
 
 ## 細胞毒性
 
@@ -138,11 +181,13 @@ Lapatinib 為抗腫瘤藥物（標靶藥物，EGFR/HER2 酪胺酸激酶抑制劑
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Tykerb (lapatinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee37f88-ec6a-4c30-b8aa-e2c71f93088c) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 4 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

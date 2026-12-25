@@ -90,6 +90,26 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效，目前有 
 
 ---
 
+<!-- review:begin hk-lt-20261225-regorafenib-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Regorafenib 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05425940](https://clinicaltrials.gov/study/NCT05425940) | Study of XL092 + Atezolizumab vs Regorafenib in Participants With Metastatic Colorectal Cancer | Phase 3 | Active Not Recruiting | 901 | Exelixis Clinical Site #25 · Exelixis Clinical Site #33 | 2022-09-07 – 2027-01-31 |
+| [NCT02788279](https://clinicaltrials.gov/study/NCT02788279) | A Study to Investigate Efficacy and Safety of Cobimetinib Plus Atezolizumab and Atezolizumab Monotherapy Versus Regorafenib in Participants With Metas… | Phase 3 | Completed | 363 | Queen Mary Hospital; Dept. of Clinical Oncology · Tuen Mun Hospital; Clinical Oncology · Prince of Wales Hosp; Dept. Of Clinical Onc | 2016-07-05 – 2018-12-26 |
+| [NCT01584830](https://clinicaltrials.gov/study/NCT01584830) | Asian Subjects With Metastatic Colorectal Cancer Treated With Regorafenib or Placebo After Failure of Standard Therapy | Phase 3 | Completed | 204 | Shatin · Hong Kong | 2012-04 – 2016-01 |
+| [NCT04777851](https://clinicaltrials.gov/study/NCT04777851) | Regorafenib-pembrolizumab vs. TACE/TARE in Intermediate Stage HCC Beyond Up-to-7 | Phase 3 | Terminated | 45 | Humanity and Health Clinical Trial Center | 2023-10-11 – 2026-02-26 |
+| [NCT02222207](https://clinicaltrials.gov/study/NCT02222207) | Regorafenib Eye Drops: Investigation of Efficacy and Safety in Neovascular Age Related Macular Degeneration | Phase 2 | Terminated | 52 | Hong Kong · Kowloon | 2014-10 – 2015-06 |
+| [NCT03899428](https://clinicaltrials.gov/study/NCT03899428) | Immune Checkpoint Therapy vs Target Therapy in Reducing Serum HBsAg Levels in Patients With HBsAg+ Advanced Stage HCC | Phase 2 | Recruiting | 30 | Humanity & Health Research Centre | 2019-05-02 – 2025-12-31 |
+| [NCT01096030](https://clinicaltrials.gov/study/NCT01096030) | Phase I Study of BAY73-4506 in Chinese Patients With Advanced, Refractory Solid Tumors | Phase 1 | Completed | 33 | Shatin · Hong Kong | 2010-07 – 2012-11 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 7 項，表中列出 7 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-regorafenib-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -101,6 +121,22 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效，目前有 
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-regorafenib-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Regorafenib 在資料中有 1 項註冊，其中 1 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | regorafenib | 1 |
+| 註冊證持有商 | BAYER HEALTHCARE LIMITED | 1 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 1 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-regorafenib-1 -->
 
 ## 細胞毒性
 
@@ -157,6 +193,8 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效，目前有 
 |------|------|------|------|
 | 2026-11-06 | 刪除「如腎細胞癌，已有 Phase 2 研究」 | 更正 | [HkTxGNN 方法論（預測的保留與排除規則）](https://hktxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Stivarga (regorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 1 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 7 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

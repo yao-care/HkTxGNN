@@ -102,6 +102,32 @@ SIV 是與 HIV 親緣相近的慢病毒，其蛋白酶與 HIV 蛋白酶有一定
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-darunavir-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Darunavir 在資料中有 17 項註冊，其中 17 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | darunavir | 8 |
+| 有效成分組合（註冊名單原文） | darunavir (as ethanolate) | 4 |
+| 有效成分組合（註冊名單原文） | darunavir (as propylene glycolate) | 3 |
+| 有效成分組合（註冊名單原文） | cobicistat; darunavir (as ethanolate) | 1 |
+| 有效成分組合（註冊名單原文） | cobicistat; darunavir (as ethanolate); emtricitabine; tenofovir alafenamide (as fumarate) | 1 |
+| 註冊證持有商 | JOHNSON & JOHNSON (HONG KONG) LTD. | 4 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 3 |
+| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 3 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 3 |
+| 註冊證持有商 | CHEMILL PHARMA LIMITED | 2 |
+| 註冊證持有商 | 其餘 1 項 | 2 |
+| 製劑類別 | 單一成分 | 15 |
+| 製劑類別 | 複方 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 17 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-darunavir-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯**（非仿單內容）：肝衰竭、肝病、膽囊疾病、高血糖、肝硬化、糖尿病、糖尿病酮酸中毒、慢性 C 型肝炎、C 型肝炎、慢性 B 型肝炎、高三酸甘油脂血症、血友病。
@@ -134,6 +160,7 @@ SIV 是與 HIV 親緣相近的慢病毒，其蛋白酶與 HIV 蛋白酶有一定
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f) |
 | 2026-11-24 | 「香港共有 17 張單一成分的有效許可證，以下列出 5 張主要許可證（資料中未提供」→「香港含本藥成分的許可證包括單一成分與複方製劑（張數與有效張數」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 17 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

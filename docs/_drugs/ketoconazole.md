@@ -119,6 +119,30 @@ TxGNN 模型預測它可能對**痤瘡 (Acne)** 有效，
 
 ---
 
+<!-- review:begin hk-lf-20261225-ketoconazole-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ketoconazole 在資料中有 52 項註冊，其中 52 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | ketoconazole | 31 |
+| 有效成分組合（註冊名單原文） | clobetasol propionate; ketoconazole; neomycin sulfate | 20 |
+| 有效成分組合（註冊名單原文） | clobetasol propionate; ketoconazole; neomycin (as sulfate) | 1 |
+| 註冊證持有商 | UNICORN LABORATORIES O/B AMERICAN UNICORN LABORATORIES LIMITED | 19 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 6 |
+| 註冊證持有商 | SYNMOSA BIOPHARMA (HONG KONG) COMPANY LIMITED | 3 |
+| 註冊證持有商 | HOVID LIMITED | 2 |
+| 註冊證持有商 | TAISHO PHARMACEUTICAL (HK) LTD | 2 |
+| 註冊證持有商 | 其餘 14 項 | 20 |
+| 製劑類別 | 單一成分 | 31 |
+| 製劑類別 | 複方 | 21 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 52 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ketoconazole-1 -->
+
 ## 安全性考量
 
 - **禁忌症（知識圖譜推論，非仿單內容）**：長 QT 症候群（含家族性）、尖端扭轉型心律不整、肝病、膽囊疾病、腎上腺皮質功能不全（Addison 病）、皮膚萎縮、微血管擴張、周邊血管疾病、胃酸缺乏症等。
@@ -154,6 +178,7 @@ TxGNN 模型預測它可能對**痤瘡 (Acne)** 有效，
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效許可證（皆為單一成分，無已註銷），產品以外用乳膏與洗髮水為」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 52 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

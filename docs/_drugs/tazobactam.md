@@ -93,6 +93,28 @@ TxGNN 深度學習模型針對 Tazobactam 產生的候選適應症，經追溯�
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-tazobactam-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Tazobactam 在資料中有 14 項註冊，其中 14 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | piperacillin (as sodium); tazobactam (as sodium) | 13 |
+| 有效成分組合（註冊名單原文） | ceftolozane (as sulfate); tazobactam (as sodium) | 1 |
+| 註冊證持有商 | JINDUN PHARMA (H.K.) LIMITED | 2 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 2 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 2 |
+| 註冊證持有商 | AUROBINDO PHARMA LIMITED | 2 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 2 |
+| 註冊證持有商 | 其餘 4 項 | 4 |
+| 製劑類別 | 複方 | 14 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 14 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-tazobactam-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（僅供參考，並非仿單文字）：腎臟疾病、輸尿管積膿、嗜中性白血球低下、顆粒球缺乏症、凝血疾病、困難梭狀芽孢桿菌結腸炎、新生兒壞死性小腸結腸炎、傳染性單核球增多症、慢性 EB 病毒感染症候群。
@@ -101,6 +123,18 @@ TxGNN 深度學習模型針對 Tazobactam 產生的候選適應症，經追溯�
 其他警語、禁忌症與藥物交互作用資料請參考原廠仿單。
 
 ---
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 14 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+
+<!-- review:end log -->
 
 ## 免責聲明
 

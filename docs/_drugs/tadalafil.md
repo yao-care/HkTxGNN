@@ -107,6 +107,27 @@ Ambras 症候群是罕見的遺傳性毛髮發育異常，與染色體重組影�
 
 ---
 
+<!-- review:begin hk-lf-20261225-tadalafil-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Tadalafil 在資料中有 55 項註冊，其中 54 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | tadalafil | 54 |
+| 註冊證持有商 | SINO PACIFIC PHARMA COMPANY LIMITED | 7 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 4 |
+| 註冊證持有商 | WILSON TRADING COMPANY LIMITED | 3 |
+| 註冊證持有商 | LSB (HK) LIMITED | 3 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 3 |
+| 註冊證持有商 | 其餘 19 項 | 34 |
+| 製劑類別 | 單一成分 | 54 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 54 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-tadalafil-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯（非仿單內容）**：肝衰竭、癲癇、主動脈瓣狹窄、低血壓、凝血疾病、急性冠心症、鐮狀細胞貧血、中風與腦血管疾病、心肌梗塞、血紅素病變、多發性骨髓瘤、陰莖異常勃起、Peyronie 病、聽力損失、白血病、肥厚型心肌病變等。
@@ -141,6 +162,7 @@ Ambras 症候群是罕見的遺傳性毛髮發育異常，與染色體重組影�
 |------|------|------|------|
 | 2026-11-24 | 「以下為已列出的前 5 張許可證（總數至少 20 張，清單可能不完整），均為單一成」→「以下為已列出的部分許可證（含本藥成分的許可證皆為單一成分；張」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Cialis (tadalafil) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 54 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

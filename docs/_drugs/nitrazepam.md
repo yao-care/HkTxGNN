@@ -106,6 +106,24 @@ Nitrazepam 是一種苯二氮平類（benzodiazepine）藥物，原本用於失�
 
 ---
 
+<!-- review:begin hk-lf-20261225-nitrazepam-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Nitrazepam 在資料中有 3 項註冊，其中 3 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | nitrazepam | 3 |
+| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 1 |
+| 註冊證持有商 | DCH AURIGA (HONG KONG) LIMITED - HEALTHCARE DIVISION | 1 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 1 |
+| 製劑類別 | 單一成分 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 3 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-nitrazepam-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：已查得 55 筆交互作用紀錄，但交互作用等級皆為未分級。部分紀錄包括 Morphine、Metformin、Bupropion、Metoclopramide、Omeprazole、Dexamethasone 等。其中與 Morphine 等中樞抑制劑併用，臨床上需特別留意。
@@ -127,6 +145,19 @@ Nitrazepam 是一種苯二氮平類（benzodiazepine）藥物，原本用於失�
 - 釐清是否存在真正有別於失眠與早期肌陣攣性腦病變的新適應症候選
 - 針對急性腦病變伴雙相痙攣的方向，蒐集是否有超越急性發作控制的疾病修飾證據
 - 若考慮老年或酒精相關族群，需先建立跌倒、認知與依賴風險的評估與監測計畫
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 3 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

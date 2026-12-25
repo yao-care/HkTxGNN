@@ -83,6 +83,31 @@ HIV 感染的患者可能出現血小板低下，包括 HIV 相關 ITP、免疫�
 | [28043314](https://pubmed.ncbi.nlm.nih.gov/28043314/) | 2016 | 病例報告 | J Coll Physicians Surg Pak | B 型肝炎導致巨球性貧血與嚴重血小板低下（未涉及 Eltrombopag 的直接證據） |
 | [32977702](https://pubmed.ncbi.nlm.nih.gov/32977702/) | 2020 | 體外篩選研究 | Viruses | 從 FDA 核准藥物庫中篩選 HIV-1 前病毒轉錄調節劑（前臨床，與 Eltrombopag 的關聯未確認） |
 
+<!-- review:begin hk-lt-20261225-eltrombopag-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Eltrombopag 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01098487](https://clinicaltrials.gov/study/NCT01098487) | A Longitudinal 2-year Bone Marrow Study of Eltrombopag in Previously Treated Adults, With Chronic Immune (Idiopathic) Thrombocytopenic Purpura (ITP) | Phase 4 | Completed | 167 | GSK Investigational Site | 2010-05 – 2014-05 |
+| [NCT01957176](https://clinicaltrials.gov/study/NCT01957176) | A Rollover Study to Provide Continued Treatment With Eltrombopag | Phase 4 | Completed | 22 | Novartis Investigative Site | 2013-10-15 – 2022-02-23 |
+| [NCT00516321](https://clinicaltrials.gov/study/NCT00516321) | Eltrombopag To Initiate And Maintain Interferon Antiviral Treatment To Subjects With Hepatitis C Related Liver Disease | Phase 3 | Completed | 687 | GSK Investigational Site | 2007-10 – 2011-05 |
+| [NCT02158936](https://clinicaltrials.gov/study/NCT02158936) | A Study of Eltrombopag or Placebo in Combination With Azacitidine in Subjects With International Prognostic Scoring System (IPSS) Intermediate-1, Inte… | Phase 3 | Terminated | 356 | Novartis Investigative Site | 2014-06-10 – 2016-04-30 |
+| [NCT00351468](https://clinicaltrials.gov/study/NCT00351468) | EXTEND (Eltrombopag Extended Dosing Study) | Phase 3 | Completed | 302 | Novartis Investigative Site | 2006-06 – 2015-07 |
+| [NCT00370331](https://clinicaltrials.gov/study/NCT00370331) | RAISE: Randomized Placebo-Controlled Idiopathic Thrombocytopenic Purpura (ITP) Study With Eltrombopag | Phase 3 | Completed | 197 | GSK Investigational Site | 2006-11 – 2008-07 |
+| [NCT01520909](https://clinicaltrials.gov/study/NCT01520909) | Study of a New Medication for Childhood Chronic Immune Thrombocytopenia (ITP), a Blood Disorder of Low Platelet Counts That Can Lead to Bruising Easil… | Phase 3 | Completed | 92 | GSK Investigational Site | 2012-03 – 2014-01 |
+| [NCT01440374](https://clinicaltrials.gov/study/NCT01440374) | A Three-part Study of Eltrombopag in Thrombocytopenic Subjects With Myelodysplastic Syndromes or Acute Myeloid Leukemia | Phase 2 | Completed | 162 | Novartis Investigative Site | 2011-09 – 2015-12 |
+| [NCT02998645](https://clinicaltrials.gov/study/NCT02998645) | Eltrombopag Combined With Cyclosporine as First Line Therapy in Patients With Severe Acquired Aplastic Anemia | Phase 2 | Completed | 54 | Novartis Investigative Site | 2017-05-11 – 2022-05-30 |
+| [NCT03830749](https://clinicaltrials.gov/study/NCT03830749) | Safety and Efficacy of Eltrombopag Plus Pulsed Dexamethasone for Subjects With Idiopathic Thrombocytopenic Purpura | Phase 2 | Completed | 53 | Humanity & Health Research Centre | 2018-07-01 – 2023-03-31 |
+| [NCT03025698](https://clinicaltrials.gov/study/NCT03025698) | A Phase II Dose-escalation Study Characterizing the PK of Eltrombopag in Pediatric Patients With Previously Untreated or Relapsed Severe Aplastic Anem… | Phase 2 | Completed | 51 | Novartis Investigative Site | 2017-09-30 – 2025-01-27 |
+| [NCT06479291](https://clinicaltrials.gov/study/NCT06479291) | The Efficacy and Safety of HCQ Plus TPO-RA in ANA Positive ITP | N/A | Recruiting | 126 | Health and Humanity Research Centre, Hongkong, China. | 2024-07 – 2026-12 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 13 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-eltrombopag-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -101,6 +126,22 @@ HIV 感染的患者可能出現血小板低下，包括 HIV 相關 ITP、免疫�
 > **查核更正（2026-12-01）**：原文為「兩張許可證的持有廠商皆為 Novartis Pharmaceuticals (HK) Limited，狀態皆為有效。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-eltrombopag-1 -->
+
+<!-- review:begin hk-lf-20261225-eltrombopag-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Eltrombopag 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | eltrombopag (as olamine) | 2 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 2 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-eltrombopag-1 -->
 
 ## 安全性考量
 
@@ -135,6 +176,8 @@ HIV 感染的患者可能出現血小板低下，包括 HIV 相關 ITP、免疫�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
 | 2026-12-01 | 「兩張…狀態皆有效」→ 只留持有廠商 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

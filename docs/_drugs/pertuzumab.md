@@ -70,6 +70,26 @@ TxGNN 模型預測它可能對**外胚間葉瘤 (Ectomesenchymoma)** 有效，
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-pertuzumab-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Pertuzumab 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | Queen Mary Hospital; Dept. of Clinical Oncology · Queen Mary Hospital; Surgery | 2011-11-08 – 2024-11-28 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | Princess Margaret Hospital; Oncology · Tuen Mun Hospital; Clinical Oncology · Queen Mary Hospital; Dept of Surgery | 2014-01-31 – 2021-06-04 |
+| [NCT01572038](https://clinicaltrials.gov/study/NCT01572038) | A Study of Pertuzumab in Combination With Trastuzumab (Herceptin) and a Taxane in First-Line Treatment in Participants With Human Epidermal Growth Fac… | Phase 3 | Completed | 1436 | Queen Elizabeth Hospital; Clinical Oncology | 2012-06-01 – 2019-09-20 |
+| [NCT00567190](https://clinicaltrials.gov/study/NCT00567190) | A Study to Evaluate Pertuzumab + Trastuzumab + Docetaxel vs. Placebo + Trastuzumab + Docetaxel in Previously Untreated HER2-Positive Metastatic Breast… | Phase 3 | Completed | 808 | Pamela Youde Nethersole Eastern Hospital; Clinical Oncology · Prince of Wales Hosp; Dept. Of Clinical Onc | 2008-02-12 – 2018-11-23 |
+| [NCT01026142](https://clinicaltrials.gov/study/NCT01026142) | A Study of a Combination of Trastuzumab and Capecitabine With or Without Pertuzumab in Patients With HER2-positive Metastatic Breast Cancer (PHEREXA) | Phase 3 | Completed | 452 | Queen Mary Hospital; Surgery · Queen Elizabeth Hospital; Clinical Oncology · Tuen Mun Hospital; Clinical Oncology | 2010-01-26 – 2017-08-07 |
+| [NCT00781612](https://clinicaltrials.gov/study/NCT00781612) | A Safety Extension Study of Trastuzumab Emtansine in Participants Previously Treated With Trastuzumab Emtansine Alone or in Combination With Other Ant… | Phase 2 | Active Not Recruiting | 378 | Queen Mary Hospital | 2008-10-16 – 2027-06-30 |
+| [NCT03674112](https://clinicaltrials.gov/study/NCT03674112) | A Study to Evaluate Patient Preference and Satisfaction of Subcutaneous Administration of the Fixed-Dose Combination of Pertuzumab and Trastuzumab in… | Phase 2 | Completed | 160 | Princess Margaret Hospital, Oncology; Department of Oncology · Prince of Wales Hosp; Dept. Of Clinical Onc | 2018-12-19 – 2022-10-12 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 7 項，表中列出 7 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-pertuzumab-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -89,6 +109,24 @@ TxGNN 模型預測它可能對**外胚間葉瘤 (Ectomesenchymoma)** 有效，
 > **查核更正（2026-12-01）**：原文為「以上三張許可證均為有效，持證商為 ROCHE HONG KONG LIMITED。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-pertuzumab-1 -->
+
+<!-- review:begin hk-lf-20261225-pertuzumab-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Pertuzumab 在資料中有 3 項註冊，其中 3 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | pertuzumab; trastuzumab | 2 |
+| 有效成分組合（註冊名單原文） | pertuzumab | 1 |
+| 註冊證持有商 | ROCHE HONG KONG LIMITED | 3 |
+| 製劑類別 | 複方 | 2 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 3 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-pertuzumab-1 -->
 
 ## 細胞毒性
 
@@ -124,6 +162,8 @@ Pertuzumab 屬標靶抗體藥物（非傳統細胞毒性化療藥物），用於
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Perjeta (pertuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff) |
 | 2026-12-01 | 「以上三張均有效」→ 只留持證商 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 3 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 7 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

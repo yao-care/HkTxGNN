@@ -77,6 +77,31 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效。
 | [41991999](https://pubmed.ncbi.nlm.nih.gov/41991999/) | 2026 | 前臨床 | Oncogene | XPO1 抑制劑 KPT-330 影響去分化型脂肪肉瘤轉錄調控（與 everolimus 無直接關聯） |
 | [29848686](https://pubmed.ncbi.nlm.nih.gov/29848686/) | 2018 | 前臨床 | Anticancer Res | Eribulin 與多種抗癌藥的組合前臨床活性（與 everolimus 無直接關聯） |
 
+<!-- review:begin hk-lt-20261225-everolimus-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Everolimus 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01046045](https://clinicaltrials.gov/study/NCT01046045) | Everolimus Rescue Immunosuppression in the Treatment of Chronic Allograft Dysfunction in Renal Transplant Recipients | Phase 4 | Completed | 17 | Prince of Wales Hospital | 2008-04 – 2013-06 |
+| [NCT04195750](https://clinicaltrials.gov/study/NCT04195750) | A Study of Belzutifan (MK-6482) Versus Everolimus in Participants With Advanced Renal Cell Carcinoma (MK-6482-005) | Phase 3 | Active Not Recruiting | 755 | Queen Mary Hospital ( Site 1051) · Prince of Wales Hospital ( Site 1050) · Queen Elizabeth Hospital. ( Site 1052)，另有 1 間 | 2020-02-27 – 2026-11-11 |
+| [NCT00790036](https://clinicaltrials.gov/study/NCT00790036) | Phase III Study of RAD001 Adjuvant Therapy in Poor Risk Patients With Diffuse Large B-Cell Lymphoma (DLBCL) of RAD001 Versus Matching Placebo After Pa… | Phase 3 | Completed | 742 | Novartis Investigative Site | 2009-07-24 – 2016-06-15 |
+| [NCT00863655](https://clinicaltrials.gov/study/NCT00863655) | Everolimus in Combination With Exemestane in the Treatment of Postmenopausal Women With Estrogen Receptor Positive Locally Advanced or Metastatic Brea… | Phase 3 | Completed | 724 | Novartis Investigative Site | 2009-06-03 – 2014-12-04 |
+| [NCT00876395](https://clinicaltrials.gov/study/NCT00876395) | Everolimus in Combination With Trastuzumab and Paclitaxel in the Treatment of HER2 Positive Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 719 | Novartis Investigative Site | 2009-09-10 – 2017-10-23 |
+| [NCT00879333](https://clinicaltrials.gov/study/NCT00879333) | Safety and Efficacy of RAD001 (Everolimus) Monotherapy Plus Best Supportive Care in Patients With Advanced Gastric Cancer (AGC) | Phase 3 | Completed | 656 | Novartis Investigative Site | 2009-07 – 2014-01 |
+| [NCT01035229](https://clinicaltrials.gov/study/NCT01035229) | Global Study Looking at the Combination of RAD001 Plus Best Supportive Care (BSC) and Placebo Plus BSC to Treat Patients With Advanced Hepatocellular… | Phase 3 | Completed | 546 | Novartis Investigative Site | 2010-04 – 2013-10 |
+| [NCT00903175](https://clinicaltrials.gov/study/NCT00903175) | Efficacy and Safety Comparison of RAD001 Versus Sunitinib in the First-line and Second-line Treatment of Patients With Metastatic Renal Cell Carcinoma | Phase 2 | Completed | 471 | Novartis Investigative Site | 2009-10 – 2015-05 |
+| [NCT00719264](https://clinicaltrials.gov/study/NCT00719264) | Safety and Efficacy of Bevacizumab Plus RAD001 Versus Interferon Alfa-2a and Bevacizumab for the First-line Treatment in Adult Patients With Kidney Ca… | Phase 2 | Completed | 365 | Novartis Investigative Site | 2008-11-12 – 2013-04-15 |
+| [NCT02258451](https://clinicaltrials.gov/study/NCT02258451) | Study of Radium-223 Dichloride in Combination With Exemestane and Everolimus Versus Placebo in Combination With Exemestane and Everolimus in Subjects… | Phase 2 | Completed | 283 | Chai Wan · Hong Kong · Kowloon | 2015-06-04 – 2022-10-28 |
+| [NCT01379521](https://clinicaltrials.gov/study/NCT01379521) | Safety and Efficacy of RAD001 + TACE in Localized Unresectable HCC | Phase 2 | Terminated | 65 | Novartis Investigative Site | 2011-06 – 2015-06 |
+| [NCT01857193](https://clinicaltrials.gov/study/NCT01857193) | Phase Ib Trial of LEE011 With Everolimus (RAD001) and Exemestane in the Treatment of Hormone Receptor Positive HER2 Negative Advanced Breast Cancer | Phase 1 | Completed | 132 | Novartis Investigative Site | 2013-09-06 – 2020-04-16 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 14 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-everolimus-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證皆為單一成分製劑，張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表。資料中未載明核准適應症文字與劑型，以下列出 5 張主要許可證：
@@ -100,6 +125,24 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效。
 上表列出其中 5 張（共 14 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-everolimus-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Everolimus 在資料中有 14 項註冊，其中 14 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | everolimus | 14 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 8 |
+| 註冊證持有商 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED | 3 |
+| 註冊證持有商 | DCH AURIGA (HONG KONG) LIMITED - HEALTHCARE DIVISION | 3 |
+| 製劑類別 | 單一成分 | 14 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 14 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-everolimus-1 -->
 
 ## 細胞毒性
 
@@ -145,6 +188,8 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效。
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
 | 2026-12-01 | 「14 張單一成分，皆有效」→「皆為單一成分」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 14 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

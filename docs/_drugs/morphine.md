@@ -80,6 +80,23 @@ TxGNN 模型預測它可能對**肌筋膜疼痛症候群 (myofascial pain syndro
 | [35066974](https://pubmed.ncbi.nlm.nih.gov/35066974/) | 2022 | Cohort | Pain Pract | 結構化伸展運動計畫對「遺留性疼痛」患者肌筋膜疼痛與鴉片類用量的影響 |
 | [21691691](https://pubmed.ncbi.nlm.nih.gov/21691691/) | 2011 | Cohort | Rev Assoc Med Bras | 56 位脊椎手術失敗疼痛症候群患者的治療描述 |
 
+<!-- review:begin hk-lt-20261225-morphine-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Morphine 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02790099](https://clinicaltrials.gov/study/NCT02790099) | Comparison of Surgical Rectus Sheath Block and Intrathecal Morphine | Phase 4 | Completed | 144 | Department of Obstetrics and Gynaecology, Queen Mary Hospital | 2014-09 – 2016-06 |
+| [NCT05913284](https://clinicaltrials.gov/study/NCT05913284) | Intravenous Methadone in Perioperative Acute and Chronic Management in Chinese Adult Cardiac Surgical Patients | Phase 3 | Completed | 86 | Prince of Wales Hospital | 2023-01-15 – 2024-12-10 |
+| [NCT06728371](https://clinicaltrials.gov/study/NCT06728371) | Intravenous Methadone for Sternotomy Pain Control in Cardiac Surgery | Phase 3 | Completed | 86 | Prince of Wales Hospital | 2024-03-01 – 2024-12-10 |
+| [NCT02773472](https://clinicaltrials.gov/study/NCT02773472) | Electroacupuncture for Laparoscopic/ Robotic Colorectal Surgery | N/A | Terminated | 70 | The University of Hong Kong | 2015-08 – 2020-03-24 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 4 項，表中列出 4 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-morphine-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -95,6 +112,27 @@ TxGNN 模型預測它可能對**肌筋膜疼痛症候群 (myofascial pain syndro
 上表列出其中 5 張（共 15 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-morphine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Morphine 在資料中有 15 項註冊，其中 15 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | morphine sulfate | 15 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 6 |
+| 註冊證持有商 | BRIGHT FUTURE PHARMACEUTICALS FACTORY O/B BRIGHT FUTURE PHARMACEUTICAL LABORATORIES LIMITED | 3 |
+| 註冊證持有商 | DKSH HONG KONG LIMITED | 2 |
+| 註冊證持有商 | MEKIM LTD | 2 |
+| 註冊證持有商 | DCH AURIGA (HONG KONG) LIMITED - UNIVERSAL DIVISION | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 單一成分 | 15 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 15 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-morphine-1 -->
 
 ## 安全性考量
 
@@ -120,11 +158,13 @@ TxGNN 模型預測它可能對**肌筋膜疼痛症候群 (myofascial pain syndro
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 15 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

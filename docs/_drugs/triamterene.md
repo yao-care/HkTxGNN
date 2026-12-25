@@ -90,6 +90,22 @@ Triamterene 一般被歸類為保鉀利尿劑（透過阻斷上皮鈉通道 ENaC
 
 <!-- review:end hk-lic-20261124d-triamterene-1 -->
 
+<!-- review:begin hk-lf-20261225-triamterene-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Triamterene 在資料中有 1 項註冊，其中 1 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | hydrochlorothiazide; triamterene | 1 |
+| 註冊證持有商 | HIND WING CO LTD | 1 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 1 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-triamterene-1 -->
+
 ## 安全性考量
 
 - **知識圖譜中記錄的禁忌關聯（非仿單內容）**：肝衰竭、腎臟疾病、無尿、胰臟炎、肝病、膽囊疾病、全身性紅斑性狼瘡、糖尿病（第 1 型與第 2 型）、糖尿病酮酸中毒、高尿酸血症、痛風、副甲狀腺機能亢進、肝昏迷、肝性腦病變、新生兒黃疸、高鈣血症、腎鈣質沉著症、腎結石、急性尿酸腎病變、葉酸缺乏性貧血、酸中毒與乳酸中毒等。
@@ -124,6 +140,7 @@ Triamterene 一般被歸類為保鉀利尿劑（透過阻斷上皮鈉通道 ENaC
 |------|------|------|------|
 | 2026-11-20 | "目前缺乏詳細的作用機轉資料。Triamterene 一般被歸類為保鉀利尿劑（透過阻斷上皮鈉通道 ENaC），可透過控制血壓與體液量間接影響高血壓相關疾病，但此機轉描述並非來自本報告所整理的資料欄位，需另行查證。" replaced with a sourced mechanism-of-action statement | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL585 (triamterene): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL585) |
 | 2026-11-24 | 「，但資料中分類為單一成分；」→「，註冊名單成分欄亦列為複方；」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 1 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

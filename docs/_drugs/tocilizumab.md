@@ -81,6 +81,25 @@ TxGNN 模型預測它可能對**僵直性脊椎炎 (ankylosing spondylitis)** �
 | [22450391](https://pubmed.ncbi.nlm.nih.gov/22450391/) | 2012 | 回顧 | Current Opinion in Rheumatology | TNF 抑制劑無效的僵直性脊椎炎之替代治療 |
 | [25488787](https://pubmed.ncbi.nlm.nih.gov/25488787/) | 2014 | 回顧 | Best Practice & Research Clinical Rheumatology | 脊椎關節炎 TNF-α 阻斷以外的治療 |
 
+<!-- review:begin hk-lt-20261225-tocilizumab-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Tocilizumab 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00720798](https://clinicaltrials.gov/study/NCT00720798) | An Extension Study of Tocilizumab (Myeloma Receptor Antibody [MRA]) in Patients Completing Treatment in Tocilizumab Core Studies | Phase 3 | Completed | 2067 | Hong Kong · Tuenmen | 2005-09 – 2013-04 |
+| [NCT01194414](https://clinicaltrials.gov/study/NCT01194414) | A Study to Compare Subcutaneous Versus Intravenous Administration of RoActemra/Actemra (Tocilizumab) in Participants With Moderate to Severe Active Rh… | Phase 3 | Completed | 1262 | Hong Kong | 2010-09 – 2013-08 |
+| [NCT00106574](https://clinicaltrials.gov/study/NCT00106574) | A Study to Assess the Effect of Tocilizumab + DMARD Therapy on Signs and Symptoms in Patients With Moderate to Severe Active Rheumatoid Arthritis | Phase 3 | Completed | 1220 | Hong Kong · Tuenmen | 2005-04 – 2007-12 |
+| [NCT01007435](https://clinicaltrials.gov/study/NCT01007435) | A Study of Tocilizumab as Monotherapy and in Combination With Methotrexate Versus Methotrexate in Patients With Early Moderate to Severe Rheumatoid Ar… | Phase 3 | Completed | 1162 | QUEEN MARY HOSPITAL; Division of Rheumatology & Clinical Immunology · Pamela Youde Nethersole Eastern Hospital; Department of Medicine · Tuen Mun Hospital; Medicine & Geriatrics | 2009-10-31 – 2014-01-28 |
+| [NCT00721123](https://clinicaltrials.gov/study/NCT00721123) | A Long-term Extension Study of Tocilizumab (Myeloma Receptor Antibody [MRA]) in Patients With Rheumatoid Arthritis | Phase 3 | Completed | 538 | Hong Kong · Tuenmen | 2005-08 – 2012-05 |
+| [NCT04338685](https://clinicaltrials.gov/study/NCT04338685) | A Study Evaluating Safety, Pharmacokinetics, Pharmacodynamics, And Clinical Activity Of RO7119929 (TLR7 Agonist) In Participants With Unresectable Adv… | Phase 1 | Completed | 55 | Queen Mary Hospital; Dept of Medicine | 2020-07-16 – 2023-01-09 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 6 項，表中列出 6 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-tocilizumab-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -93,6 +112,22 @@ TxGNN 模型預測它可能對**僵直性脊椎炎 (ankylosing spondylitis)** �
 | HK-59201 | ACTEMRA CONC FOR SOLUTION FOR INF 200MG/10ML | 單一成分 | ROCHE HONG KONG LIMITED | 有效 |
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-tocilizumab-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Tocilizumab 在資料中有 4 項註冊，其中 4 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | tocilizumab | 4 |
+| 註冊證持有商 | ROCHE HONG KONG LIMITED | 4 |
+| 製劑類別 | 單一成分 | 4 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 4 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-tocilizumab-1 -->
 
 ## 安全性考量
 
@@ -117,11 +152,13 @@ TxGNN 模型預測它可能對**僵直性脊椎炎 (ankylosing spondylitis)** �
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 4 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 6 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

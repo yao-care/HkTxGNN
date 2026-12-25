@@ -77,6 +77,20 @@ TxGNN 模型預測它可能對**失眠 (insomnia (disease))** 有效，
 | [32623439](https://pubmed.ncbi.nlm.nih.gov/32623439/) | 2020 | 動物實驗 | Med Sci Monit | 失眠大鼠模型中以 diazepam 作為對照，評估黃連素的效果 |
 | [31770357](https://pubmed.ncbi.nlm.nih.gov/31770357/) | 2019 | Review | Med Lett Drugs Ther | 大麻與大麻素藥物綜述 |
 
+<!-- review:begin hk-lt-20261225-diazepam-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Diazepam 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03246620](https://clinicaltrials.gov/study/NCT03246620) | Oral Olanzapine Versus Haloperidol or Diazepam | Phase 4 | Terminated | 12 | Queen Elizabeth Hospital | 2017-09-01 – 2018-06-01 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 1 項，表中列出 1 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-diazepam-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -100,6 +114,27 @@ TxGNN 模型預測它可能對**失眠 (insomnia (disease))** 有效，
 > **查核更正（2026-11-24）**：原文為「本地資料目前列出的許可證至少 20 張，皆為有效的單一成分許可證，此清單可能不完整。」。已更正：本頁資料原本只收錄部分註冊（最多 20 張），2026-11-17 依本站原本的收錄規則（成分對 DrugBank ID，單方、複方都收）對衞生署藥物辦公室註冊名單補齊本藥全部註冊；含本藥成分的許可證皆為單一成分，張數見本頁快速總覽與許可證表（2026-11-17 核對）。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)。
 
 <!-- review:end hk-lic-20261117-diazepam-1 -->
+
+<!-- review:begin hk-lf-20261225-diazepam-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Diazepam 在資料中有 25 項註冊，其中 25 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | diazepam | 25 |
+| 註冊證持有商 | SYNCO (H.K.) LIMITED | 4 |
+| 註冊證持有商 | UNICORN LABORATORIES O/B AMERICAN UNICORN LABORATORIES LIMITED | 3 |
+| 註冊證持有商 | STAR MEDICAL SUPPLIES LTD | 3 |
+| 註冊證持有商 | LUEN CHEONG HONG LTD | 3 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 3 |
+| 註冊證持有商 | 其餘 6 項 | 9 |
+| 製劑類別 | 單一成分 | 25 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 25 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-diazepam-1 -->
 
 ## 安全性考量
 
@@ -133,6 +168,8 @@ TxGNN 模型預測它可能對**失眠 (insomnia (disease))** 有效，
 |------|------|------|------|
 | 2026-11-24 | 「本地資料目前列出的許可證至少 20 張，皆為有效的單一成分許可證，此清單可能不完」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Valium (diazepam) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=260e2041-2bb3-482f-850e-b5d47a7bdbe6) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 25 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

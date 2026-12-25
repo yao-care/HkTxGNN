@@ -115,6 +115,26 @@ TxGNN 分數極高，很可能反映的是網路上與 ADHD 的鄰近性。現�
 
 ---
 
+<!-- review:begin hk-lf-20261225-atomoxetine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Atomoxetine 在資料中有 24 項註冊，其中 23 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | atomoxetine (as hydrochloride) | 23 |
+| 註冊證持有商 | HIND WING CO LTD | 7 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 5 |
+| 註冊證持有商 | CHEMILL PHARMA LIMITED | 4 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 4 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 3 |
+| 製劑類別 | 單一成分 | 23 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 23 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-atomoxetine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關疾病禁忌（非仿單原文）**：高血壓、姿勢性低血壓、多系統萎縮、姿勢性直立心搏過速症候群、癲癇、雙相情緒障礙、精神病性疾患（含思覺失調類）、肝臟疾病、膽囊疾病、冠狀動脈疾病、中風與腦血管疾病、心肌梗塞、心臟傳導疾病、猝死型心臟停止、Gilbert 症候群與高膽紅素血症、狹角型青光眼。
@@ -164,6 +184,7 @@ TxGNN 分數極高，很可能反映的是網路上與 ADHD 的鄰近性。現�
 |------|------|------|------|
 | 2026-11-24 | 「全部共 20 張許可證皆為有效的單方製劑，此處僅列出 5 張。」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Strattera (atomoxetine hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=309de576-c318-404a-bc15-660c2b1876fb) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 23 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

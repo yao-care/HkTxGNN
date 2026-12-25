@@ -74,6 +74,20 @@ TxGNN 模型預測它可能對**痤瘡 (acne (disease))** 有效，分數為 0.9
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-clotrimazole-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Clotrimazole 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01524432](https://clinicaltrials.gov/study/NCT01524432) | Hygienic Socks With Antifungal Agent-loaded Microcapsules for Patients With Tinea Pedis | Phase 1 | Completed | 42 | Institute of Textiles and Clothing, The Hong Kong Polytechnic University | 2012-01 – 2012-12 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 1 項，表中列出 1 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-clotrimazole-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -97,6 +111,34 @@ TxGNN 模型預測它可能對**痤瘡 (acne (disease))** 有效，分數為 0.9
 > **查核更正（2026-11-24）**：原文為「本報告所整理的資料顯示共 20 張有效許可證，皆為單一成分製劑，此處僅列出其中 5 張，清單可能不完整。」。已更正：本頁資料原本只收錄部分註冊（最多 20 張），2026-11-17 依本站原本的收錄規則（成分對 DrugBank ID，單方、複方都收）對衞生署藥物辦公室註冊名單補齊本藥全部註冊；含本藥成分的許可證包括單一成分與複方製劑，張數見本頁快速總覽與許可證表（2026-11-17 核對）。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)。
 
 <!-- review:end hk-lic-20261117-clotrimazole-1 -->
+
+<!-- review:begin hk-lf-20261225-clotrimazole-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Clotrimazole 在資料中有 397 項註冊，其中 395 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | clobetasol propionate; clotrimazole; neomycin sulfate; nystatin | 84 |
+| 有效成分組合（註冊名單原文） | clobetasol propionate; clotrimazole; diphenhydramine hydrochloride; neomycin sulfate | 82 |
+| 有效成分組合（註冊名單原文） | clotrimazole | 78 |
+| 有效成分組合（註冊名單原文） | clotrimazole; neomycin sulfate; nystatin; triamcinolone acetonide | 29 |
+| 有效成分組合（註冊名單原文） | betamethasone (as dipropionate); clotrimazole; gentamicin (as sulfate) | 25 |
+| 有效成分組合（註冊名單原文） | clobetasol propionate; clotrimazole; diphenhydramine hydrochloride; gentamicin sulfate | 18 |
+| 有效成分組合（註冊名單原文） | 其餘 17 項 | 79 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 145 |
+| 註冊證持有商 | MARCHING PHARMACEUTICAL LIMITED | 52 |
+| 註冊證持有商 | UNICORN LABORATORIES O/B AMERICAN UNICORN LABORATORIES LIMITED | 39 |
+| 註冊證持有商 | MEYER PHARMACEUTICALS LTD | 23 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 21 |
+| 註冊證持有商 | 其餘 41 項 | 115 |
+| 製劑類別 | 複方 | 317 |
+| 製劑類別 | 單一成分 | 78 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 395 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-clotrimazole-1 -->
 
 ## 安全性考量
 
@@ -127,6 +169,8 @@ TxGNN 模型預測它可能對**痤瘡 (acne (disease))** 有效，分數為 0.9
 |------|------|------|------|
 | 2026-11-24 | 「本報告所整理的資料顯示共 20 張有效許可證，皆為單一成分製劑，此處僅列出其中 」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: clotrimazole prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=980736aa-751a-4642-ab85-a309435fd02f) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 395 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

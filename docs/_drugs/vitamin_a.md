@@ -105,6 +105,20 @@ TxGNN 模型預測分數最高的新適應症是**先天性凝血酶原缺乏症
 
 ---
 
+<!-- review:begin hk-lt-20261225-vitamin_a-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Vitamin A 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04900415](https://clinicaltrials.gov/study/NCT04900415) | Olfactory and Neurosensory Rehabilitation in COVID-19-related Olfactory Dysfunction | Phase 2 | Unknown | 25 | Pamela Youde Nethersole Eastern Hospital · The University of Hong Kong, Queen Mary Hospital | 2020-07-22 – 2021-06-30 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 1 項，表中列出 1 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-vitamin_a-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -130,6 +144,33 @@ TxGNN 模型預測分數最高的新適應症是**先天性凝血酶原缺乏症
 <!-- review:end hk-lic-20261124d-vitamin_a-1 -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-vitamin_a-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Vitamin A 在資料中有 8 項註冊，其中 8 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | ergocalciferol; phytomenadione; vitamin A; vitamin E | 2 |
+| 有效成分組合（註冊名單原文） | colecalciferol; vitamin A | 1 |
+| 有效成分組合（註冊名單原文） | colecalciferol; vitamin A acetate; vitamin E acetate | 1 |
+| 有效成分組合（註冊名單原文） | diphenhydramine; ergocalciferol; triclocarban; vitamin A; zinc oxide | 1 |
+| 有效成分組合（註冊名單原文） | ascorbic acid; biotin; cocarboxylase tetrahydrate; colecalciferol; cyanocobalamin; folic acid; glycine; glycocholic acid; nicotinamide; pantothenic acid; pyridoxine hydrochloride; retinol (as palmitate); riboflavin; soya phosphatides; vitamin E (as dl-alpha tocopherol) | 1 |
+| 有效成分組合（註冊名單原文） | arginine hydrochloride; biotin; bisbentiamine; calcium glycerophosphate; calcium pantothenate; choline bitartrate; copper sulfate; cyanocobalamin; dextrin; ergocalciferol; folic acid; gelatin hydrolysate; histidine hydrochloride; isoleucine; leucine; lysine hydrochloride; magnesium sulfate; manganese sulfate; nicotinamide; phytomenadione; potassium chloride; potassium iodide; pyridoxine hydrochloride; riboflavin; rice bran oil; sodium ascorbate; sodium dihydrogen phosphate dihydrate; sodium ferrous citrate; threonine; tryptophan; valine; vitamin A; vitamin E (as tocoferil acetate); zinc sulfate | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 1 項 | 1 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 2 |
+| 註冊證持有商 | OTSUKA PHARMACEUTICAL (H.K.) LIMITED | 2 |
+| 註冊證持有商 | DCH AURIGA (HONG KONG) LIMITED - UNIVERSAL DIVISION | 1 |
+| 註冊證持有商 | WAI LUNG HONG AGRIBUSINESS LTD | 1 |
+| 註冊證持有商 | SATO PHARMACEUTICAL (HK) CO LTD | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 複方 | 8 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 8 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-vitamin_a-1 -->
 
 ## 安全性考量
 
@@ -167,6 +208,8 @@ TxGNN 模型預測分數最高的新適應症是**先天性凝血酶原缺乏症
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「（共 8 張，皆為有效單方）」→「（含本藥成分的許可證皆為複方，張數與狀態」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 8 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

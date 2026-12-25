@@ -94,6 +94,27 @@ Azathioprine 在香港的註冊張數與狀態見本頁快速總覽與上表；�
 
 <!-- review:end hk-lic-20261201s-azathioprine-1 -->
 
+<!-- review:begin hk-lf-20261225-azathioprine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Azathioprine 在資料中有 8 項註冊，其中 8 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | azathioprine | 8 |
+| 註冊證持有商 | ASPEN PHARMACARE ASIA LIMITED O/B ASPEN PHARMACARE ASIA LIMITED | 2 |
+| 註冊證持有商 | UNITED ITALIAN CORP (HK) LTD | 2 |
+| 註冊證持有商 | HIND WING CO LTD | 1 |
+| 註冊證持有商 | HEALTHCARE PHARMASCIENCE LIMITED | 1 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 單一成分 | 8 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 8 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-azathioprine-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：已完成交互作用查詢，共 100 筆紀錄。
@@ -126,6 +147,7 @@ Azathioprine 在香港的註冊張數與狀態見本頁快速總覽與上表；�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1542 (azathioprine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1542) |
 | 2026-12-01 | 「已上市、均有效、均單一成分」→ 指向快速總覽與表；單一成分保留 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 8 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

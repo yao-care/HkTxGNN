@@ -120,6 +120,27 @@ TxGNN 模型預測它可能對**阻塞性肺病 (Obstructive Lung Disease)** 有
 
 ---
 
+<!-- review:begin hk-lf-20261225-norepinephrine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Norepinephrine 在資料中有 8 項註冊，其中 8 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | noradrenaline (as bitartrate) | 8 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 2 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | MEKIM LTD | 1 |
+| 註冊證持有商 | THE INTERNATIONAL MEDICAL COMPANY LIMITED | 1 |
+| 註冊證持有商 | JACOBSON MARKETING LIMITED | 1 |
+| 註冊證持有商 | 其餘 2 項 | 2 |
+| 製劑類別 | 單一成分 | 8 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 8 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-norepinephrine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**：高血壓性疾病 (hypertensive disorder)、高血壓 (hypertension)、血栓性疾病 (thrombotic disease)。此為知識圖譜的藥物－疾病關係，並非仿單原文。
@@ -166,6 +187,7 @@ TxGNN 模型預測它可能對**阻塞性肺病 (Obstructive Lung Disease)** 有
 |------|------|------|------|
 | 2026-11-24 | 「共 7 張有效單方許可證」→「含本藥成分的許可證皆為單方，張數見本頁快速總覽」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Norepinephrine Bitartrate In Dextrose (norepinephrine bitartrate) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be3c6f4f-54fc-4cb3-a299-8a022515d396) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 8 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

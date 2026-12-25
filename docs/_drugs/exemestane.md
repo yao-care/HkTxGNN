@@ -83,6 +83,31 @@ TxGNN 模型預測它可能對**第 2 型抗凝血酶缺乏症 (antithrombin def
 | [31379370](https://pubmed.ncbi.nlm.nih.gov/31379370/) | 2019 | Review | Recenti Progressi in Medicina | LHRH 類似物在停經前乳癌治療中的現行角色 |
 | [28118723](https://pubmed.ncbi.nlm.nih.gov/28118723/) | 2016 | Review | Klinicka Onkologie | 停經後乳癌患者使用芳香環轉化酶抑制劑及副作用的處理 |
 
+<!-- review:begin hk-lt-20261225-exemestane-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Exemestane 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05514054](https://clinicaltrials.gov/study/NCT05514054) | A Study of Imlunestrant Versus Standard Endocrine Therapy in Participants With Early Breast Cancer | Phase 3 | Active Not Recruiting | 8000 | Queen Mary Hospital | 2022-10-04 – 2032-03 |
+| [NCT00038467](https://clinicaltrials.gov/study/NCT00038467) | Randomized Trial Of Exemestane Versus Continued Tamoxifen In Postmenopausal Women With Early Breast Cancer | Phase 3 | Completed | 4740 | Pfizer Investigational Site | 1998-02 – 2013-03 |
+| [NCT06492616](https://clinicaltrials.gov/study/NCT06492616) | A Study of Elacestrant Versus Standard Endocrine Therapy in Women and Men With ER+,HER2-, Early Breast Cancer With High Risk of Recurrence | Phase 3 | Active Not Recruiting | 4556 | Hong Kong Sanatorium & Hospital (HKSH) · Pamela Youde Nethersole Eastern Hospital · Queen Mary Hospital - Clinical Oncology，另有 1 間 | 2024-09-27 – 2032-10 |
+| [NCT04852887](https://clinicaltrials.gov/study/NCT04852887) | De-Escalation of Breast Radiation Trial for Hormone Sensitive, HER-2 Negative, Oncotype Recurrence Score Less Than or Equal to 18 Breast Cancer (DEBRA… | Phase 3 | Recruiting | 1670 | Pamela Youde Nethersole Eastern Hospital | 2021-06-23 – 2041-07 |
+| [NCT05827081](https://clinicaltrials.gov/study/NCT05827081) | Phase IIIb Study of Ribociclib + ET in Early Breast Cancer | Phase 3 | Active Not Recruiting | 1466 | Novartis Investigative Site | 2024-02-28 – 2030-09-20 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+| [NCT00863655](https://clinicaltrials.gov/study/NCT00863655) | Everolimus in Combination With Exemestane in the Treatment of Postmenopausal Women With Estrogen Receptor Positive Locally Advanced or Metastatic Brea… | Phase 3 | Completed | 724 | Novartis Investigative Site | 2009-06-03 – 2014-12-04 |
+| [NCT06016738](https://clinicaltrials.gov/study/NCT06016738) | OP-1250 (Palazestrant) vs. Standard of Care for the Treatment of ER+/HER2- Advanced Breast Cancer | Phase 3 | Active Not Recruiting | 510 | Clinical Trial Site · Clinical Trials Site | 2023-11-16 – 2028-02-29 |
+| [NCT02258451](https://clinicaltrials.gov/study/NCT02258451) | Study of Radium-223 Dichloride in Combination With Exemestane and Everolimus Versus Placebo in Combination With Exemestane and Everolimus in Subjects… | Phase 2 | Completed | 283 | Chai Wan · Hong Kong · Kowloon | 2015-06-04 – 2022-10-28 |
+| [NCT00793546](https://clinicaltrials.gov/study/NCT00793546) | Study Evaluating Bosutinib-Exemestane Combination Vs Exemestane Alone in Post Menopausal Women With Breast Cancer | Phase 2 | Terminated | 42 | Pfizer Investigational Site | 2009-02 – 2010-06 |
+| [NCT01857193](https://clinicaltrials.gov/study/NCT01857193) | Phase Ib Trial of LEE011 With Everolimus (RAD001) and Exemestane in the Treatment of Hormone Receptor Positive HER2 Negative Advanced Breast Cancer | Phase 1 | Completed | 132 | Novartis Investigative Site | 2013-09-06 – 2020-04-16 |
+| [NCT02077933](https://clinicaltrials.gov/study/NCT02077933) | Study of Safety and Efficacy of Alpelisib With Everolimus or Alpelisib With Everolimus and Exemestane in Advanced Breast Cancer Patients, Renal Cell C… | Phase 1 | Completed | 79 | Novartis Investigative Site | 2014-05-14 – 2019-04-12 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 12 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-exemestane-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -98,6 +123,27 @@ TxGNN 模型預測它可能對**第 2 型抗凝血酶缺乏症 (antithrombin def
 上表列出其中 5 張（共 6 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-exemestane-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Exemestane 在資料中有 6 項註冊，其中 6 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | exemestane | 6 |
+| 註冊證持有商 | LSB (HK) LIMITED | 1 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 1 |
+| 註冊證持有商 | STADA PHARMACEUTICALS (ASIA) LIMITED | 1 |
+| 註冊證持有商 | HIND WING CO LTD | 1 |
+| 註冊證持有商 | JACOBSON MARKETING LIMITED | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 單一成分 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-exemestane-1 -->
 
 ## 細胞毒性
 
@@ -135,11 +181,13 @@ Exemestane 為荷爾蒙（內分泌）療法的抗腫瘤藥物，並非傳統細
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Aromasin (exemestane) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cf066b7a-032a-416c-8d40-15ba581423e3) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

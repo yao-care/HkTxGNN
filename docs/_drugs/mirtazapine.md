@@ -94,6 +94,27 @@ Ohdo 症候群及其變異型是一種罕見的遺傳性疾病，常與 KAT6B �
 
 <!-- review:end hk-lic-20261117-mirtazapine-1 -->
 
+<!-- review:begin hk-lf-20261225-mirtazapine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Mirtazapine 在資料中有 20 項註冊，其中 18 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | mirtazapine | 18 |
+| 註冊證持有商 | SB PHARMA LIMITED | 4 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 4 |
+| 註冊證持有商 | ORGANON HONG KONG LIMITED | 2 |
+| 註冊證持有商 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED | 2 |
+| 註冊證持有商 | HIND WING CO LTD | 2 |
+| 註冊證持有商 | 其餘 2 項 | 4 |
+| 製劑類別 | 單一成分 | 18 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 18 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-mirtazapine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自知識圖譜關聯，非仿單文字）：癲癇、躁期雙極性情感障礙、肝病、膽囊疾病、嗜中性白血球低下、顆粒球缺乏症、姿位性低血壓、低血壓疾病、高三酸甘油脂血症、肥胖、中風及腦血管疾病、腦梗塞、心肌梗塞、冠狀動脈血栓、血紅素病變、腎功能不全、血清素症候群、藥物引起的靜坐不能，以及多系統萎縮症與姿勢性直立心搏過速症候群。
@@ -128,6 +149,7 @@ Ohdo 症候群及其變異型是一種罕見的遺傳性疾病，常與 KAT6B �
 |------|------|------|------|
 | 2026-12-01 | 「全部 20 張皆為有效的單方許可證，無已註銷者。」→「含本藥成分的許可證皆為單方，其中 HK-62247、HK-6」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Remeronsoltab (mirtazapine) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 18 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

@@ -80,6 +80,21 @@ TxGNN 模型預測它可能對**呼吸道畸形 (respiratory malformation)** 有
 | [34902004](https://pubmed.ncbi.nlm.nih.gov/34902004/) | 2022 | RCT（資料標示為回顧） | JAMA Pediatrics | 吸入型皮質類固醇單用或合併長效 β2 促效劑，用於早產兒童肺功能下降；非針對畸形 |
 | [20703071](https://pubmed.ncbi.nlm.nih.gov/20703071/) | 2010 | 個案報告 | Arerugi | 原發性纖毛運動不良症病例，曾被當作氣喘治療；非針對畸形 |
 
+<!-- review:begin hk-lt-20261225-salmeterol-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Salmeterol 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00268216](https://clinicaltrials.gov/study/NCT00268216) | Survival Of Subjects With Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 6228 | GSK Investigational Site | 2000-09 – 2005-11 |
+| [NCT01636076](https://clinicaltrials.gov/study/NCT01636076) | Efficacy and Safety of QMF149 vs. Salmeterol Xinafoate/Fluticasone Propionate in Patients With Chronic Obstructive Pulmonary Disease (COPD) | Phase 2 | Completed | 629 | Novartis Investigative Site | 2012-11 – 2013-09 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-salmeterol-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -103,6 +118,27 @@ TxGNN 模型預測它可能對**呼吸道畸形 (respiratory malformation)** 有
 <!-- review:end hk-lic-20261201s-salmeterol-1 -->
 
 以上僅列出前 5 張。
+
+<!-- review:begin hk-lf-20261225-salmeterol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Salmeterol 在資料中有 15 項註冊，其中 15 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | fluticasone propionate; salmeterol (as xinafoate) | 14 |
+| 有效成分組合（註冊名單原文） | salmeterol (as xinafoate) | 1 |
+| 註冊證持有商 | GLAXOSMITHKLINE LIMITED | 7 |
+| 註冊證持有商 | CONTROLLED MEDICATIONS LIMITED | 3 |
+| 註冊證持有商 | SIMCERE PHARMACEUTICAL GROUP LIMITED | 3 |
+| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 2 |
+| 製劑類別 | 複方 | 14 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 15 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-salmeterol-1 -->
 
 ## 安全性考量
 
@@ -137,6 +173,8 @@ TxGNN 模型預測它可能對**呼吸道畸形 (respiratory malformation)** 有
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4) |
 | 2026-12-01 | 「15 張有效，皆上市中」→ 刪除（保留「以上僅列出前 5 張」） | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 15 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

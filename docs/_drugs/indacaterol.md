@@ -70,6 +70,21 @@ NSIAD 是由血管加壓素 V2 受體 (AVPR2) 的功能獲得性突變所致，�
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-indacaterol-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Indacaterol 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02418468](https://clinicaltrials.gov/study/NCT02418468) | Effects of Indacaterol in Symptomatic COPD Patients With Low Risk of Exacerbations | Phase 4 | Completed | 24 | Novartis Investigative Site | 2015-04-28 – 2016-04-19 |
+| [NCT00794157](https://clinicaltrials.gov/study/NCT00794157) | Confirmatory Study of Indacaterol in Patients With Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 347 | Novartis Investigator Site | 2008-11 – 2009-10 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-indacaterol-1 -->
+
 ## 香港上市資訊
 
 以下僅列出單方 indacaterol 產品（ONBREZ BREEZHALER 吸入粉末），這幾張許可證仍在註冊名單上，持有人為 NOVARTIS PHARMACEUTICALS (HK) LIMITED。許可證資料未載明核准適應症文字。
@@ -100,6 +115,26 @@ NSIAD 是由血管加壓素 V2 受體 (AVPR2) 的功能獲得性突變所致，�
 > **查核更正（2026-11-17）**：原文為「（ATECTURA、ULTIBRO、ENERZAIR 系列）。」。已更正：HK-67120、HK-67122、HK-67121、HK-67209 已不列於衞生署藥物辦公室的註冊藥劑製品名單，網上藥物資料庫也查不到，已不是現行註冊（2026-11-17 核對）。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html)。
 
 <!-- review:end hk-lic-20261117-indacaterol-2 -->
+
+<!-- review:begin hk-lf-20261225-indacaterol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Indacaterol 在資料中有 13 項註冊，其中 9 項仍在現行名單，4 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | indacaterol (as maleate) | 4 |
+| 有效成分組合（註冊名單原文） | indacaterol (as acetate); mometasone furoate | 3 |
+| 有效成分組合（註冊名單原文） | glycopyrronium (as bromide); indacaterol (as maleate) | 1 |
+| 有效成分組合（註冊名單原文） | glycopyrronium (as bromide); indacaterol (as acetate); mometasone furoate | 1 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 9 |
+| 製劑類別 | 複方 | 5 |
+| 製劑類別 | 單一成分 | 4 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 9 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-indacaterol-1 -->
 
 ## 安全性考量
 
@@ -135,6 +170,8 @@ NSIAD 是由血管加壓素 V2 受體 (AVPR2) 的功能獲得性突變所致，�
 | 2026-11-17 | 「），均為有效許可證，持有人為」→「），這幾張許可證仍在註冊名單上，持有人為」 | 更正 | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-17 | 「（ATECTURA、ULTIBRO、ENERZAIR 系列）。」→「（ATECTURA、ULTIBRO、ENERZAIR 系列；其中 ATECTUR」 | 更正 | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 9 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

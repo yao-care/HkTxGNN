@@ -80,6 +80,20 @@ description: "Isotretinoin：預測新適應症為Malignant hypertensive renal d
 
 ---
 
+<!-- review:begin hk-lt-20261225-isotretinoin-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Isotretinoin 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04909515](https://clinicaltrials.gov/study/NCT04909515) | Naxitamab and Granulocyte-Macrophage Colony Stimulating Factor (GMCSF) and Isotretinoin for Consolidation of Patients With High-Risk Neuroblastoma in… | Phase 2 | Withdrawn | 0 | Hong Kong Children's Hospital | 2021-12-02 – 2027-04 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 1 項，表中列出 1 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-isotretinoin-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證皆為單一成分（張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表）。下表列出其中 5 張，資料中未提供劑型與核准適應症文字。
@@ -105,6 +119,27 @@ description: "Isotretinoin：預測新適應症為Malignant hypertensive renal d
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-isotretinoin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Isotretinoin 在資料中有 13 項註冊，其中 13 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | isotretinoin | 13 |
+| 註冊證持有商 | UNITED ITALIAN CORP (HK) LTD | 3 |
+| 註冊證持有商 | HEALTH ALLIANCE INTERNATIONAL CO LTD | 2 |
+| 註冊證持有商 | ZUELLIG PHARMA LIMITED | 2 |
+| 註冊證持有商 | DCH AURIGA (HONG KONG) LIMITED - HEALTHCARE DIVISION | 2 |
+| 註冊證持有商 | HIND WING CO LTD | 2 |
+| 註冊證持有商 | 其餘 1 項 | 2 |
+| 製劑類別 | 單一成分 | 13 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 13 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-isotretinoin-1 -->
 
 ## 安全性考量
 
@@ -149,6 +184,8 @@ description: "Isotretinoin：預測新適應症為Malignant hypertensive renal d
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee) |
 | 2026-12-01 | 「13 張有效（皆單一成分、無已註銷）」→「皆為單一成分」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 13 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -117,6 +117,29 @@ ChEMBL（EMBL-EBI）收錄的 Dihydrocodeine 作用機轉（非官方翻譯）�
 
 ---
 
+<!-- review:begin hk-lf-20261225-dihydrocodeine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Dihydrocodeine 在資料中有 11 項註冊，其中 11 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | chlorphenamine maleate; dihydrocodeine tartrate; guaifenesin; methylephedrine hydrochloride | 6 |
+| 有效成分組合（註冊名單原文） | dihydrocodeine tartrate | 4 |
+| 有效成分組合（註冊名單原文） | dihydrocodeine tartrate; paracetamol | 1 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 3 |
+| 註冊證持有商 | BRIGHT FUTURE PHARMACEUTICALS FACTORY O/B BRIGHT FUTURE PHARMACEUTICAL LABORATORIES LIMITED | 3 |
+| 註冊證持有商 | VAST RESOURCES PHARMACEUTICAL LTD | 2 |
+| 註冊證持有商 | HEALTHCARE PHARMASCIENCE LIMITED | 2 |
+| 註冊證持有商 | HANG LUNG TRADING (H.K.) CO | 1 |
+| 製劑類別 | 複方 | 7 |
+| 製劑類別 | 單一成分 | 4 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 11 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-dihydrocodeine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關疾病風險**（來自圖譜關聯，非仿單文字）：高血壓、肝衰竭、癲癇、慢性阻塞性肺病、腎臟疾病、胰臟炎、消化性潰瘍、發炎性腸病、糖尿病酮酸中毒、良性攝護腺肥大、甲狀腺功能低下、物質濫用／依賴、冠狀動脈疾病、心肌梗塞等。
@@ -153,6 +176,7 @@ ChEMBL（EMBL-EBI）收錄的 Dihydrocodeine 作用機轉（非官方翻譯）�
 |------|------|------|------|
 | 2026-11-24 | 「共 11 張有效單方許可證（上表僅列 5 張），無已註銷者。」→「香港含本藥成分的許可證包括單一成分與複方製劑，上表僅列部分；」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

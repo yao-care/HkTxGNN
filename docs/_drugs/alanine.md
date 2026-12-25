@@ -109,6 +109,31 @@ TxGNN 模型預測它可能對**胃輕癱 (Gastroparesis)** 有效，但目前**
 
 ---
 
+<!-- review:begin hk-lf-20261225-alanine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Alanine 在資料中有 26 項註冊，其中 26 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | alanine; arginine; calcium chloride; fish oil; glucose; glycine; histidine; isoleucine; leucine; lysine (as acetate); magnesium sulfate; methionine; olive oil, refined; phenylalanine; potassium chloride; proline; serine; sodium acetate; sodium glycerophosphate; soya oil; taurine; threonine; triglycerides medium-chain; tryptophan; tyrosine; valine; zinc sulfate | 3 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; calcium chloride dihydrate; glucose (as monohydrate); glutamic acid; glycine; histidine (as hydrochloride); isoleucine; leucine; lysine (as hydrochloride); magnesium acetate tetrahydrate; methionine; omega-3-acid triglycerides; phenylalanine; potassium acetate; proline; serine; sodium acetate trihydrate; sodium chloride; sodium dihydrogen phosphate dihydrate; sodium hydroxide; soya oil; threonine; triglycerides medium-chain; tryptophan; valine; zinc acetate dihydrate | 3 |
+| 有效成分組合（註冊名單原文） | alanine; arginine hydrochloride; cysteine hydrochloride monohydrate; glycine; histidine hydrochloride monohydrate; isoleucine; leucine; lysine hydrochloride; methionine; phenylalanine; proline; serine; threonine; tryptophan; valine | 2 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; calcium chloride dihydrate; glucose (as monohydrate); glutamic acid; glycine; histidine; isoleucine; leucine; lysine (as acetate); magnesium chloride hexahydrate; methionine; olive oil, refined; phenylalanine; potassium chloride; proline; serine; sodium acetate trihydrate; sodium glycerophosphate; soya oil; threonine; tryptophan; tyrosine; valine | 2 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; calcium chloride dihydrate; cysteine; glucose monohydrate; glutamic acid; glycine; histidine; isoleucine; leucine; lysine; magnesium acetate tetrahydrate; methionine; ornithine hydrochloride; phenylalanine; potassium acetate; proline; serine; sodium chloride; sodium glycerophosphate; soya oil and olive oil; taurine; threonine; tryptophan; tyrosine; valine | 2 |
+| 有效成分組合（註冊名單原文） | acetylcysteine; acetyltyrosine; alanine; arginine; glycine; histidine; isoleucine; leucine; lysine acetate; malic acid; methionine; phenylalanine; proline; serine; taurine; threonine; tryptophan; valine | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 13 項 | 13 |
+| 註冊證持有商 | B. BRAUN MEDICAL (HK) LTD | 9 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 8 |
+| 註冊證持有商 | BAXTER HEALTHCARE LIMITED | 6 |
+| 註冊證持有商 | OTSUKA PHARMACEUTICAL (H.K.) LIMITED | 3 |
+| 製劑類別 | 複方 | 26 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 26 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-alanine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的潛在禁忌疾病**（來自藥物－疾病關係推論，並非仿單內容）：腎臟疾病（含慢性腎病、末期腎衰竭）、高鈣血症相關疾病、腎結石與腎鈣化、磷代謝異常、心臟與心血管疾病、洋地黃中毒、心室顫動、苯酮尿症及其他苯丙胺酸代謝異常、結節病。
@@ -140,6 +165,7 @@ TxGNN 模型預測它可能對**胃輕癱 (Gastroparesis)** 有效，但目前**
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「本藥物在香港共有 20 張有效單一成分許可證，以下列出 5 張主要許可證（資料中」→「香港含本藥成分的許可證皆為複方，張數與有效張數見」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 26 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

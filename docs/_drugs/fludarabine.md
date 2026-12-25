@@ -95,6 +95,23 @@ TxGNN 模型預測它可能對**漿細胞骨髓瘤 (plasma cell myeloma)** 有�
 | [35046063](https://pubmed.ncbi.nlm.nih.gov/35046063/) | 2022 | 回顧 | Clin Cancer Res | FDA 對 ide-cel 的核准摘要 |
 | [41694366](https://pubmed.ncbi.nlm.nih.gov/41694366/) | 2026 | 回顧 | Front Immunol | 骨髓瘤 CAR-T 控制策略 |
 
+<!-- review:begin hk-lt-20261225-fludarabine-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Fludarabine 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05624554](https://clinicaltrials.gov/study/NCT05624554) | A Study of Nemtabrutinib vs Chemoimmunotherapy for Participants With Previously Untreated Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL… | Phase 3 | Active Not Recruiting | 300 | Queen Mary Hospital ( Site 2500) | 2023-03-16 – 2031-03-17 |
+| [NCT05477589](https://clinicaltrials.gov/study/NCT05477589) | Studying Conditioning Regimen In Pediatric Transplantation - AML , SCRIPT-AML | Phase 3 | Recruiting | 170 | Department of Pediatrics and Adolescent Medicine, Hong King Children's Hospital | 2022-06-07 – 2033-12-30 |
+| [NCT00562965](https://clinicaltrials.gov/study/NCT00562965) | Study Comparing Inotuzumab Ozogamicin In Combination With Rituximab Versus Defined Investigator's Choice In Follicular Non-Hodgkin's Lymphoma (NHL) | Phase 3 | Terminated | 29 | Prince of Wales Hospital · Queen Mary Hospital | 2007-11 – 2011-04 |
+| [NCT05653271](https://clinicaltrials.gov/study/NCT05653271) | ACE1831 in Adult Subjects With Relapsed/ Refractory CD20-expressing B-cell Malignancies | Phase 1 | Completed | 16 | Queen Mary Hospital | 2023-01-21 – 2026-03-31 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 4 項，表中列出 4 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-fludarabine-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -114,6 +131,24 @@ TxGNN 模型預測它可能對**漿細胞骨髓瘤 (plasma cell myeloma)** 有�
 > **查核更正（2026-12-01）**：原文為「本藥在香港共有 3 張單一成分有效許可證，目前無已取消者。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-fludarabine-1 -->
+
+<!-- review:begin hk-lf-20261225-fludarabine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Fludarabine 在資料中有 3 項註冊，其中 3 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | fludarabine phosphate | 3 |
+| 註冊證持有商 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED | 1 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 1 |
+| 註冊證持有商 | JINDUN PHARMA (H.K.) LIMITED | 1 |
+| 製劑類別 | 單一成分 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 3 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-fludarabine-1 -->
 
 ## 細胞毒性
 
@@ -158,6 +193,8 @@ TxGNN 模型預測它可能對**漿細胞骨髓瘤 (plasma cell myeloma)** 有�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
 | 2026-12-01 | 「3 張單一成分有效、無已取消」→「皆為單一成分」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 3 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

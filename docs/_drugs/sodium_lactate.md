@@ -88,6 +88,33 @@ TxGNN 模型預測它可能對**先天性凝血酶原缺乏症 (congenital proth
 
 乳酸鈉在香港的有效許可證皆為含乳酸鈉的複方製劑，產品類型包括乳酸林格氏液、哈特曼氏液及腹膜透析液。目前沒有單一成分製劑的許可證，因此這些複方許可證不能用來說明乳酸鈉單方的核准或上市情形。完整許可證清單請參閱本站由程式產生的許可證表。
 
+<!-- review:begin hk-lf-20261225-sodium_lactate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Sodium Lactate 在資料中有 46 項註冊，其中 46 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | calcium chloride dihydrate; glucose monohydrate; magnesium chloride hexahydrate; sodium chloride; sodium lactate | 18 |
+| 有效成分組合（註冊名單原文） | calcium chloride dihydrate; glucose; magnesium chloride hexahydrate; sodium chloride; sodium lactate | 16 |
+| 有效成分組合（註冊名單原文） | calcium chloride; potassium chloride; sodium chloride; sodium lactate | 8 |
+| 有效成分組合（註冊名單原文） | calcium chloride dihydrate; potassium chloride; sodium chloride; sodium lactate | 1 |
+| 有效成分組合（註冊名單原文） | calcium chloride; icodextrin; magnesium chloride; sodium chloride; sodium lactate | 1 |
+| 有效成分組合（註冊名單原文） | calcium chloride dihydrate; glucose monohydrate; potassium chloride; sodium chloride; sodium lactate | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 1 項 | 1 |
+| 註冊證持有商 | FRESENIUS MEDICAL CARE HONG KONG LIMITED | 18 |
+| 註冊證持有商 | VANTIVE HEALTHCARE LIMITED | 17 |
+| 註冊證持有商 | OTSUKA PHARMACEUTICAL (H.K.) LIMITED | 5 |
+| 註冊證持有商 | LUEN CHEONG HONG LTD | 2 |
+| 註冊證持有商 | B. BRAUN MEDICAL (HK) LTD | 2 |
+| 註冊證持有商 | 其餘 1 項 | 2 |
+| 製劑類別 | 複方 | 46 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 46 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-sodium_lactate-1 -->
+
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。
@@ -126,11 +153,12 @@ TxGNN 模型預測它可能對**先天性凝血酶原缺乏症 (congenital proth
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-12-22 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Potassium Chloride In Lactated Ringers And Dextrose (dextrose monohydrate, sodium chloride, sodium lactate, potassium chloride, calcium chloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05f326e6-10e4-4ceb-8a23-f53c592f00b8) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 46 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

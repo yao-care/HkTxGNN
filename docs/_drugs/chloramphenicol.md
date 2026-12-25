@@ -100,6 +100,32 @@ TxGNN 模型預測它可能對**瀰漫性硬皮症 (diffuse scleroderma)** 有�
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-chloramphenicol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Chloramphenicol 在資料中有 31 項註冊，其中 31 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | chloramphenicol | 18 |
+| 有效成分組合（註冊名單原文） | chloramphenicol; dexamethasone (as sodium phosphate) | 10 |
+| 有效成分組合（註冊名單原文） | chloramphenicol; docusate sodium; hydrocortisone; phenazone | 1 |
+| 有效成分組合（註冊名單原文） | chloramphenicol; diiodohydroxyquinoline; nystatin | 1 |
+| 有效成分組合（註冊名單原文） | chloramphenicol; dexamethasone sodium phosphate | 1 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 17 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 2 |
+| 註冊證持有商 | HEALTH ALLIANCE INTERNATIONAL CO LTD | 2 |
+| 註冊證持有商 | ASPEN PHARMACARE ASIA LIMITED O/B ASPEN PHARMACARE ASIA LIMITED | 2 |
+| 註冊證持有商 | ATLANTIC PHARMACEUTICAL LIMITED | 1 |
+| 註冊證持有商 | 其餘 7 項 | 7 |
+| 製劑類別 | 單一成分 | 18 |
+| 製劑類別 | 複方 | 13 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 31 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-chloramphenicol-1 -->
+
 ## 安全性考量
 
 - **血液毒性**：氯黴素已知有骨髓抑制毒性，這是用於慢性疾病的主要障礙。
@@ -135,6 +161,7 @@ TxGNN 模型預測它可能對**瀰漫性硬皮症 (diffuse scleroderma)** 有�
 |------|------|------|------|
 | 2026-11-24 | 「氯黴素在香港有 20 張有效的單一成分許可證，沒有已註銷者。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: chloramphenicol sodium succinate prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aed29594-211d-49ef-813f-131975a8d0e3) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 31 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

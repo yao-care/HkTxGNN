@@ -110,6 +110,34 @@ ChEMBL（EMBL-EBI）收錄的 Naphazoline 作用機轉（非官方翻譯）：�
 
 ---
 
+<!-- review:begin hk-lf-20261225-naphazoline-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Naphazoline 在資料中有 37 項註冊，其中 36 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | naphazoline hydrochloride | 8 |
+| 有效成分組合（註冊名單原文） | chlorphenamine maleate; naphazoline hydrochloride | 6 |
+| 有效成分組合（註冊名單原文） | cyanocobalamin; dipotassium glycyrrhizate; naphazoline hydrochloride; pyridoxine hydrochloride | 6 |
+| 有效成分組合（註冊名單原文） | naphazoline hydrochloride; pheniramine maleate | 3 |
+| 有效成分組合（註冊名單原文） | chlorphenamine maleate; naphazoline hydrochloride; pyridoxine hydrochloride | 2 |
+| 有效成分組合（註冊名單原文） | diphenhydramine hydrochloride; naphazoline hydrochloride | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 10 項 | 10 |
+| 註冊證持有商 | SATO PHARMACEUTICAL (HK) CO LTD | 9 |
+| 註冊證持有商 | SHERATON WORLDWIDE DRUGS CO LTD | 4 |
+| 註冊證持有商 | MENTHOLATUM (ASIA PACIFIC) LIMITED | 4 |
+| 註冊證持有商 | FORTUNE NATIONAL (HONG KONG) LIMITED | 3 |
+| 註冊證持有商 | ENG AN TRADING COMPANY LIMITED | 3 |
+| 註冊證持有商 | 其餘 11 項 | 13 |
+| 製劑類別 | 複方 | 28 |
+| 製劑類別 | 單一成分 | 8 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 36 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-naphazoline-1 -->
+
 ## 安全性考量
 
 - **禁忌症／需謹慎的疾病（來自知識圖譜的藥物－疾病禁忌關聯，非仿單內容）**：高血壓、高血糖、糖尿病、糖尿病酮酸中毒、閉角型青光眼（angle-closure glaucoma）、心血管疾病、心臟病、甲狀腺機能亢進、葛瑞夫茲氏症（Graves disease）、甲狀腺毒症、眼部感染性疾病、結膜炎。
@@ -144,6 +172,7 @@ ChEMBL（EMBL-EBI）收錄的 Naphazoline 作用機轉（非官方翻譯）：�
 |------|------|------|------|
 | 2026-11-24 | 「目前共有 20 張有效的單一成分許可證，皆未提供劑型與核准適應症文字。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 36 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

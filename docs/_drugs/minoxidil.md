@@ -110,6 +110,27 @@ ChEMBL（EMBL-EBI）收錄的 Minoxidil 作用機轉（非官方翻譯）：「�
 
 ---
 
+<!-- review:begin hk-lf-20261225-minoxidil-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Minoxidil 在資料中有 24 項註冊，其中 24 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | minoxidil | 24 |
+| 註冊證持有商 | WILSON TRADING COMPANY LIMITED | 5 |
+| 註冊證持有商 | JOHNSON & JOHNSON CONSUMER (HONG KONG) LIMITED | 5 |
+| 註冊證持有商 | GAILY PHARMACEUTICAL COMPANY LIMITED | 3 |
+| 註冊證持有商 | BRIGHT FUTURE PHARMACEUTICALS FACTORY O/B BRIGHT FUTURE PHARMACEUTICAL LABORATORIES LIMITED | 2 |
+| 註冊證持有商 | PRIMAL CHEMICAL CO LTD | 2 |
+| 註冊證持有商 | 其餘 6 項 | 7 |
+| 製劑類別 | 單一成分 | 24 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 24 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-minoxidil-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自 TxGNN 知識圖譜，非仿單文字）：心血管疾病、心肌梗塞、中風與腦血管疾患、姿勢性低血壓、腎臟疾病、嗜鉻細胞瘤、心包膜炎、心包積液與心包填塞、頭皮皮膚病變等。
@@ -153,6 +174,7 @@ ChEMBL（EMBL-EBI）收錄的 Minoxidil 作用機轉（非官方翻譯）：「�
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效的單一成分許可證，以下列出 5 張主要許可證（資料中未載明」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL802 (minoxidil): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL802) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 24 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

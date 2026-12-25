@@ -69,6 +69,25 @@ TxGNN 模型預測它可能對**自體免疫性卵巢炎 (Autoimmune Oophoritis)
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-insulin_degludec-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Insulin Degludec 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05218915](https://clinicaltrials.gov/study/NCT05218915) | Basal Plus GLP1-ra on Glycemic Variability in CKD | Phase 4 | Completed | 95 | Prince of Wales Hospital | 2022-01-28 – 2024-10-30 |
+| [NCT00972283](https://clinicaltrials.gov/study/NCT00972283) | Comparison of NN1250 With Insulin Glargine Plus Insulin Aspart With/Without Metformin and With/Without Pioglitazone in Type 2 Diabetes | Phase 3 | Completed | 1006 | Novo Nordisk Investigational Site | 2009-09-01 – 2010-10-28 |
+| [NCT03175120](https://clinicaltrials.gov/study/NCT03175120) | A Trial Comparing Insulin Degludec/Liraglutide and Insulin Degludec in Combination With Metformin in Chinese Subjects With Type 2 Diabetes Mellitus In… | Phase 3 | Completed | 453 | Novo Nordisk Investigational Site | 2017-05-26 – 2019-04-04 |
+| [NCT01059799](https://clinicaltrials.gov/study/NCT01059799) | Comparison of NN1250 Versus Insulin Glargine in Subjects With Type 2 Diabetes | Phase 3 | Completed | 435 | Novo Nordisk Investigational Site | 2010-02-01 – 2010-12-16 |
+| [NCT01059812](https://clinicaltrials.gov/study/NCT01059812) | A Pan Asian Trial Comparing Efficacy and Safety of NN5401 and Biphasic Insulin Aspart 30 in Type 2 Diabetes | Phase 3 | Completed | 424 | Novo Nordisk Investigational Site | 2010-02-01 – 2010-12-23 |
+| [NCT04588259](https://clinicaltrials.gov/study/NCT04588259) | Research Study to Compare a New Medicine "Fast-acting Insulin Aspart" to Another Medicine "Insulin Aspart" in Chinese People With Diabetes | Phase 3 | Completed | 331 | Master Centre for Hong Kong · Prince of Wales Hospital | 2020-10-09 – 2022-08-05 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 6 項，表中列出 6 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-insulin_degludec-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -92,6 +111,25 @@ TxGNN 模型預測它可能對**自體免疫性卵巢炎 (Autoimmune Oophoritis)
 > **查核更正（2026-11-24）**：原文為「許可證共 8 張」。已更正：衞生署藥物辦公室註冊藥劑製品名單（2026-11-13 版）另有 HK-69109 屬於本藥的現行註冊（2026-03 版名單之後新增），原本沒有收進本頁資料（2026-11-17 核對）。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261117-insulin_degludec-1 -->
+
+<!-- review:begin hk-lf-20261225-insulin_degludec-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Insulin Degludec 在資料中有 9 項註冊，其中 9 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | insulin degludec | 4 |
+| 有效成分組合（註冊名單原文） | insulin aspart; insulin degludec | 3 |
+| 有效成分組合（註冊名單原文） | insulin degludec; liraglutide | 2 |
+| 註冊證持有商 | NOVO NORDISK HONG KONG LIMITED | 9 |
+| 製劑類別 | 複方 | 5 |
+| 製劑類別 | 單一成分 | 4 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 9 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-insulin_degludec-1 -->
 
 ## 安全性考量
 
@@ -127,6 +165,8 @@ TxGNN 模型預測它可能對**自體免疫性卵巢炎 (Autoimmune Oophoritis)
 |------|------|------|------|
 | 2026-11-24 | 「許可證共 8 張」→「許可證張數見本頁快速總覽與「香港上市資訊」的許可證表」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 9 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 6 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

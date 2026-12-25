@@ -77,6 +77,29 @@ TxGNN 模型預測它可能對 **牙齦纖維瘤病 (Fibromatosis, Gingival)** �
 
 ---
 
+<!-- review:begin hk-lt-20261225-gefitinib-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Gefitinib 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00076388](https://clinicaltrials.gov/study/NCT00076388) | Iressa Versus Docetaxel (Taxotere) | Phase 3 | Completed | 1440 | Research Site | 2004-02 – 2007-10 |
+| [NCT00322452](https://clinicaltrials.gov/study/NCT00322452) | First Line IRESSA™ Versus Carboplatin/Paclitaxel in Asia | Phase 3 | Completed | 1329 | Research Site | 2006-03 – 2010-06 |
+| [NCT02411448](https://clinicaltrials.gov/study/NCT02411448) | A Study of Ramucirumab (LY3009806) in Combination With Erlotinib in Previously Untreated Participants With EGFR Mutation-Positive Metastatic NSCLC (RE… | Phase 3 | Active Not Recruiting | 545 | Queen Mary Hospital · Queen Elizabeth Hospital | 2015-05-06 – 2026-12 |
+| [NCT01774721](https://clinicaltrials.gov/study/NCT01774721) | ARCHER1050: A Study of Dacomitinib vs. Gefitinib in 1st-Line Treatment Of Advanced NSCLC. | Phase 3 | Completed | 452 | Hong Kong · Shatin | 2013-05-09 – 2022-01-27 |
+| [NCT01544179](https://clinicaltrials.gov/study/NCT01544179) | A Study of IRESSA Treatment Beyond Progression in Addition to Chemotherapy Versus Chemotherapy Alone | Phase 3 | Completed | 265 | Research Site | 2012-03-15 – 2019-11-20 |
+| [NCT01017874](https://clinicaltrials.gov/study/NCT01017874) | A Study of Alimta/Cisplatin/Gefitinib for Asian Non-smoking Participants With Non Small Cell Lung Cancer | Phase 3 | Completed | 236 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2009-11 – 2014-10 |
+| [NCT01466660](https://clinicaltrials.gov/study/NCT01466660) | LUX-Lung 7: A Phase IIb Trial of Afatinib(BIBW2992) Versus Gefitinib for the Treatment of 1st Line EGFR Mutation Positive Adenocarcinoma of the Lung | Phase 2 | Completed | 319 | Queen Mary Hospital · Prince of Wales Hospital | 2011-12-13 – 2019-04-12 |
+| [NCT01039948](https://clinicaltrials.gov/study/NCT01039948) | A Phase 1b/2 Study in Asian Subjects With Non-Small Cell Lung Cancer | Phase 1/2 | Completed | 203 | Investigational Site 1 | 2009-12 – 2013-08 |
+| [NCT00228488](https://clinicaltrials.gov/study/NCT00228488) | Effect of Iressa With/Without Concurrent Chemoradiotherapy on Tumor Gene Expression Profiles in Patients With Advanced Non-Nasopharyngeal Head and Nec… | Phase 2 | Completed | 60 | Hong Kong | 2004-06 – 2005-12 |
+| [NCT03333343](https://clinicaltrials.gov/study/NCT03333343) | Study of EGF816 in Combination With Selected Targeted Agents in EGFR-mutant NSCLC | Phase 1 | Active Not Recruiting | 105 | Novartis Investigative Site | 2018-01-29 – 2027-07-12 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 10 項，表中列出 10 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-gefitinib-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證皆為單方 gefitinib 製劑（品名皆標示 250 mg 錠劑；張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表），本次彙整資料未載明劑型與核准適應症文字。
@@ -104,6 +127,27 @@ TxGNN 模型預測它可能對 **牙齦纖維瘤病 (Fibromatosis, Gingival)** �
 （另有 6 張許可證未在此列出。）
 
 ---
+
+<!-- review:begin hk-lf-20261225-gefitinib-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Gefitinib 在資料中有 11 項註冊，其中 11 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | gefitinib | 11 |
+| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 1 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 1 |
+| 註冊證持有商 | CHEMILL PHARMA LIMITED | 1 |
+| 註冊證持有商 | STADA PHARMACEUTICALS (ASIA) LIMITED | 1 |
+| 註冊證持有商 | SB PHARMA LIMITED | 1 |
+| 註冊證持有商 | 其餘 6 項 | 6 |
+| 製劑類別 | 單一成分 | 11 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 11 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-gefitinib-1 -->
 
 ## 細胞毒性
 
@@ -154,6 +198,8 @@ gefitinib 屬標靶藥物（EGFR 酪胺酸激酶抑制劑），並非傳統細�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Iressa (gefitinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=827d60e8-7e07-41b7-c28b-49ef1c4a5a41) |
 | 2026-12-01 | 「11 張有效單方（250 mg 錠劑）」→「皆為單方（品名 250 mg 錠劑）」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 10 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

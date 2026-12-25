@@ -94,6 +94,22 @@ TxGNN 模型預測它可能對**貓後天免疫缺乏症候群 (feline acquired 
 
 <!-- review:end hk-lic-20261201s-atazanavir-1 -->
 
+<!-- review:begin hk-lf-20261225-atazanavir-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Atazanavir 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | atazanavir (as sulfate) | 2 |
+| 註冊證持有商 | HIND WING CO LTD | 2 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-atazanavir-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關係（非仿單內容）**：肝衰竭、肝臟疾病、膽囊疾病、高血糖、糖尿病、糖尿病酮酸中毒、慢性 C 型肝炎、C 型肝炎、慢性 B 型肝炎、血友病、高膽紅素血症、遺傳性高膽紅素血症、Gilbert 症候群、腎結石、急性尿酸腎病變、房室傳導阻滯、乳酸酸中毒。
@@ -127,6 +143,7 @@ TxGNN 模型預測它可能對**貓後天免疫缺乏症候群 (feline acquired 
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=165cff62-b284-4a27-a65d-9ec8a5bfcdd8) |
 | 2026-12-01 | 「兩張許可證皆為單一成分製劑，持有者為 HIND WING…」→「上表所列許可證皆為單一成分製劑，持有者為 HIND WI…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

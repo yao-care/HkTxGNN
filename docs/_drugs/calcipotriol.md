@@ -101,6 +101,29 @@ TxGNN 模型預測它可能對**脂漏性角化症 (Seborrheic Keratosis)** 有�
 
 <!-- review:end hk-lic-20261124b-calcipotriol-1 -->
 
+<!-- review:begin hk-lf-20261225-calcipotriol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Calcipotriol 在資料中有 13 項註冊，其中 13 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | betamethasone (as dipropionate); calcipotriol | 10 |
+| 有效成分組合（註冊名單原文） | calcipotriol | 3 |
+| 註冊證持有商 | DKSH HONG KONG LIMITED | 4 |
+| 註冊證持有商 | BRIGHT FUTURE PHARMACEUTICALS FACTORY O/B BRIGHT FUTURE PHARMACEUTICAL LABORATORIES LIMITED | 2 |
+| 註冊證持有商 | SINO PACIFIC PHARMA COMPANY LIMITED | 2 |
+| 註冊證持有商 | BRIGHT FUTURE PHARMACEUTICAL CO. LIMITED | 1 |
+| 註冊證持有商 | MEYER BPC PHARMACEUTICALS LIMITED | 1 |
+| 註冊證持有商 | 其餘 3 項 | 3 |
+| 製劑類別 | 複方 | 10 |
+| 製劑類別 | 單一成分 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 13 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-calcipotriol-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌相關疾病**（來自藥物－疾病關聯，非仿單內容）：高鈣血症、鈣代謝異常、腎鈣質沉著症、腎上腺皮質功能不全、皮膚萎縮、微血管擴張、周邊血管疾病、鈣化防禦症、魚鱗癬類疾病、Darier 病、點滴狀乾癬等。
@@ -133,6 +156,7 @@ TxGNN 模型預測它可能對**脂漏性角化症 (Seborrheic Keratosis)** 有�
 |------|------|------|------|
 | 2026-11-24 | 「共 13 張有效單方許可證，以上列出 5 張主要許可證。」→「香港含本藥成分的許可證包括單一成分與複方製劑，以上列出部分主」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 13 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

@@ -93,6 +93,31 @@ TxGNN 模型（深度學習）給出的分數很高（點狀上皮角結膜炎�
 
 <!-- review:end hk-lic-20261124b-trimethoprim-1 -->
 
+<!-- review:begin hk-lf-20261225-trimethoprim-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Trimethoprim 在資料中有 13 項註冊，其中 13 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | sulfamethoxazole; trimethoprim | 10 |
+| 有效成分組合（註冊名單原文） | trimethoprim | 1 |
+| 有效成分組合（註冊名單原文） | sulfadimethoxine sodium; trimethoprim | 1 |
+| 有效成分組合（註冊名單原文） | sulfadiazine; trimethoprim | 1 |
+| 註冊證持有商 | WAI LUNG HONG AGRIBUSINESS LTD | 2 |
+| 註冊證持有商 | HOVID LIMITED | 2 |
+| 註冊證持有商 | SINO-ASIA PHARMACEUTICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 1 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 1 |
+| 註冊證持有商 | 其餘 6 項 | 6 |
+| 製劑類別 | 複方 | 12 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 13 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-trimethoprim-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自知識圖譜關聯，非仿單文字）：紫質症（含遺傳性紫質症）、腎臟疾病、肝臟疾病、膽囊疾病、血小板低下、嗜中性白血球低下、顆粒球缺乏症、困難梭狀芽孢桿菌結腸炎、新生兒壞死性腸炎、G6PD 缺乏症、肝醣儲積症、胱胺酸尿症、半乳糖血症、葉酸缺乏性貧血。
@@ -131,6 +156,7 @@ TxGNN 模型（深度學習）給出的分數很高（點狀上皮角結膜炎�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: trimethoprim prescribing information, SQUARE PHARMACEUTICALS PLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e53ccf1b-315f-4454-824e-f69769908597) |
 | 2026-11-24 | 「目前共有 13 張有效許可證（皆為單一成分登記），此處僅列出 5 張。」→「目前含本藥成分的許可證包括單一成分與複方製劑（多為與 sul」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 13 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

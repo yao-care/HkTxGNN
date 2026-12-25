@@ -124,6 +124,31 @@ Cyproheptadine 長期被視為此病的標準或參考用藥。不過現行指�
 
 ---
 
+<!-- review:begin hk-lf-20261225-cyproheptadine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Cyproheptadine 在資料中有 17 項註冊，其中 17 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | cyproheptadine hydrochloride | 10 |
+| 有效成分組合（註冊名單原文） | cyanocobalamin; cyproheptadine hydrochloride; nicotinamide; pyridoxine (as hydrochloride); riboflavin; thiamine (as nitrate) | 4 |
+| 有效成分組合（註冊名單原文） | cyproheptadine hydrochloride; valerian | 2 |
+| 有效成分組合（註冊名單原文） | cyanocobalamin; cyproheptadine hydrochloride; nicotinamide; pyridoxine hydrochloride; riboflavin; thiamine nitrate | 1 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 5 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 3 |
+| 註冊證持有商 | CHRISTO PHARM LTD | 2 |
+| 註冊證持有商 | UNIVERSAL PHARMACEUTICAL LABORATORIES, LIMITED | 2 |
+| 註冊證持有商 | NEOCHEM PHARMACEUTICAL LABORATORIES LTD. | 1 |
+| 註冊證持有商 | 其餘 4 項 | 4 |
+| 製劑類別 | 單一成分 | 10 |
+| 製劑類別 | 複方 | 7 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 17 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-cyproheptadine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關疾病禁忌（非仿單原文）：** 高血壓、消化性潰瘍、良性前列腺增生、高眼壓、隅角閉鎖型青光眼、甲狀腺機能亢進（含葛瑞夫茲氏病、甲狀腺毒症）、膀胱頸阻塞。這與其抗膽鹼作用相符。
@@ -159,6 +184,7 @@ Cyproheptadine 長期被視為此病的標準或參考用藥。不過現行指�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Cyproheptadine Hydrochloride Solution (cyproheptadine hydrochloride) prescribing information, Method Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1acfd050-6c07-a269-e063-6394a90a77e8) |
 | 2026-11-24 | 「香港共有 17 張有效許可證，皆為單方製劑，無已取消者。」→「香港含本藥成分的許可證包括單一成分與複方製劑（張數與有效張數」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 17 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

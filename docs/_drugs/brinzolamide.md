@@ -86,6 +86,28 @@ TxGNN 模型針對 Brinzolamide 產生的候選適應症，經追溯來源後全
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-brinzolamide-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Brinzolamide 在資料中有 7 項註冊，其中 7 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | brinzolamide | 3 |
+| 有效成分組合（註冊名單原文） | brinzolamide; timolol (as maleate) | 3 |
+| 有效成分組合（註冊名單原文） | brimonidine tartrate; brinzolamide | 1 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 3 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 2 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 1 |
+| 註冊證持有商 | CHEMILL PHARMA LIMITED | 1 |
+| 製劑類別 | 複方 | 4 |
+| 製劑類別 | 單一成分 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 7 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-brinzolamide-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫共查得 32 筆潛在交互作用，但交互作用等級皆為「未知」。其中包括 Warfarin、Clopidogrel、Prednisone、Dexamethasone、Simvastatin、Omeprazole 等，實際臨床意義需進一步確認。
@@ -93,6 +115,18 @@ TxGNN 模型針對 Brinzolamide 產生的候選適應症，經追溯來源後全
 其餘安全性資訊（警語、禁忌症）請參考原廠仿單。
 
 ---
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 7 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+
+<!-- review:end log -->
 
 ## 免責聲明
 

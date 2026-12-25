@@ -127,6 +127,26 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，目前�
 
 ---
 
+<!-- review:begin hk-lf-20261225-lacosamide-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Lacosamide 在資料中有 14 項註冊，其中 14 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | lacosamide | 14 |
+| 註冊證持有商 | UCB PHARMA (HONG KONG) LIMITED | 6 |
+| 註冊證持有商 | CHEMILL PHARMA LIMITED | 3 |
+| 註冊證持有商 | JACOBSON MARKETING LIMITED | 2 |
+| 註冊證持有商 | SB PHARMA LIMITED | 2 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 1 |
+| 製劑類別 | 單一成分 | 14 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 14 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-lacosamide-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關疾病（非仿單文字）**：直立性低血壓、姿勢性心搏過速症候群、多系統萎縮、肝臟疾病、膽囊疾病、心房顫動、心房撲動、冠狀動脈疾病、心肌缺血、房室傳導阻滯、病竇症候群等。多數與心臟傳導及自主神經功能相關，須特別留意。
@@ -177,6 +197,7 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，目前�
 | 2026-11-24 | 「另有 7 張許可證為學名藥或其他品牌（LACOSAMIDE TABLETS、LA」→「另有學名藥或其他品牌（LACOSAMIDE TABLETS、」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Lacosamide Oral Solution (lacosamide) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b10986e-0809-b6d1-e063-6394a90a5738) |
 | 2026-12-01 | 「皆為有效單方製劑」→「皆為單方製劑」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 14 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

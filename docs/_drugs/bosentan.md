@@ -106,6 +106,27 @@ TxGNN 模型預測它可能對**類風濕性關節炎 (rheumatoid arthritis)** �
 
 <!-- review:end hk-lic-20261201s-bosentan-1 -->
 
+<!-- review:begin hk-lf-20261225-bosentan-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Bosentan 在資料中有 10 項註冊，其中 10 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | bosentan | 10 |
+| 註冊證持有商 | JACOBSON MARKETING LIMITED | 3 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 2 |
+| 註冊證持有商 | DCH AURIGA (HONG KONG) LIMITED - HEALTHCARE DIVISION | 2 |
+| 註冊證持有商 | SINO PACIFIC PHARMA COMPANY LIMITED | 1 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 單一成分 | 10 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 10 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-bosentan-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：已查詢到多項交互作用（共 100 筆），其中列出者多為中度，例如：Hydrocortisone、Dexamethasone、Betamethasone、Triamcinolone、Pioglitazone、Aprepitant、Metronidazole、Clarithromycin、Cimetidine、Cisapride 及數種降血糖藥（如 Canagliflozin、Dapagliflozin、Empagliflozin）。
@@ -136,6 +157,7 @@ TxGNN 模型預測它可能對**類風濕性關節炎 (rheumatoid arthritis)** �
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Tracleer (bosentan) prescribing information, Actelion Pharmaceuticals US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=749e42fb-2fe0-45dd-9268-b43bb3f4081c) |
 | 2026-12-01 | 「皆有效、已上市」→ 指向快速總覽與表；單方保留 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 10 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

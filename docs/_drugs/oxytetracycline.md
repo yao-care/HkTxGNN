@@ -90,6 +90,26 @@ ChEMBL（EMBL-EBI）收錄的 Oxytetracycline 作用機轉（非官方翻譯）�
 
 <!-- review:end hk-lic-20261124b-oxytetracycline-1 -->
 
+<!-- review:begin hk-lf-20261225-oxytetracycline-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Oxytetracycline 在資料中有 3 項註冊，其中 3 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | oxytetracycline | 1 |
+| 有效成分組合（註冊名單原文） | lignocaine; oxytetracycline hydrochloride | 1 |
+| 有效成分組合（註冊名單原文） | oxytetracycline (as hydrochloride); polymyxin B (as sulfate) | 1 |
+| 註冊證持有商 | WAI LUNG HONG AGRIBUSINESS LTD | 2 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 1 |
+| 製劑類別 | 複方 | 2 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 3 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-oxytetracycline-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯**（來自知識圖譜，非仿單文字）：腎臟疾病、腎衰竭、尿毒症、腎絲球腎炎、肝臟疾病、膽囊疾病、艱難梭菌結腸炎、G6PD 缺乏症、缺鉀症、心房顫動、房室傳導阻滯、阿-斯症候群、WPW 症候群、呼吸衰竭、新生兒壞死性腸炎等。
@@ -126,6 +146,7 @@ ChEMBL（EMBL-EBI）收錄的 Oxytetracycline 作用機轉（非官方翻譯）�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1517 (oxytetracycline): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1517) |
 | 2026-11-24 | 「三張許可證皆為單方，狀態有效。」→「上表許可證包括單一成分與複方製劑（OXTRA INJ (VE」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 3 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

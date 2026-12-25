@@ -102,6 +102,28 @@ Bupropion 的主要作用機轉是抑制去甲腎上腺素與多巴胺的再攝�
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-bupropion-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Bupropion 在資料中有 6 項註冊，其中 6 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | bupropion hydrochloride | 5 |
+| 有效成分組合（註冊名單原文） | bupropion hydrochloride; naltrexone hydrochloride | 1 |
+| 註冊證持有商 | GLAXOSMITHKLINE LIMITED | 2 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 1 |
+| 註冊證持有商 | SINO PACIFIC PHARMA COMPANY LIMITED | 1 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | INOVA PHARMACEUTICALS (HONG KONG) LIMITED | 1 |
+| 製劑類別 | 單一成分 | 5 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-bupropion-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：本次整理的資料顯示有大量交互作用紀錄，其中屬「嚴重 (Major)」等級者包括 fentanyl、lidocaine、dihydrocodeine、codeine、tramadol、methylphenidate、hydrocortisone、aldesleukin、alfentanil、amantadine 等；中度者包括 chlorpheniramine、nifedipine、alprazolam、ethanol、hydrochlorothiazide 等。
@@ -128,11 +150,12 @@ Bupropion 的主要作用機轉是抑制去甲腎上腺素與多巴胺的再攝�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Bupropion Hydrochloride Sr (bupropion hydrochloride) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dfb45438-1116-48f2-9bfe-776ebbf1e119) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

@@ -115,6 +115,30 @@ TxGNN 模型預測它可能對**慢性肺心症 (chronic pulmonary heart disease
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-metoprolol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Metoprolol 在資料中有 35 項註冊，其中 33 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | metoprolol tartrate | 20 |
+| 有效成分組合（註冊名單原文） | metoprolol tartrate (as metoprolol succinate) | 12 |
+| 有效成分組合（註冊名單原文） | felodipine; metoprolol tartrate | 1 |
+| 註冊證持有商 | ASTRAZENECA HONG KONG LIMITED | 6 |
+| 註冊證持有商 | CEUTICAL TRADING COMPANY LIMITED | 4 |
+| 註冊證持有商 | SINO PACIFIC PHARMA COMPANY LIMITED | 4 |
+| 註冊證持有商 | APT PHARMA LIMITED | 4 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 2 |
+| 註冊證持有商 | 其餘 9 項 | 13 |
+| 製劑類別 | 單一成分 | 32 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 33 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-metoprolol-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯**（非仿單內容）：焦慮症、胰臟炎、肝病、膽囊疾病、全身性紅斑狼瘡、乾癬、糖尿病與糖尿病酮酸中毒、低血壓、痛風、重症肌無力、嗜鉻細胞瘤等。
@@ -159,6 +183,7 @@ TxGNN 模型預測它可能對**慢性肺心症 (chronic pulmonary heart disease
 |------|------|------|------|
 | 2026-11-24 | 「以下為已列出的主要許可證（總數至少 20 張，清單可能不完整）。」→「以下為已列出的主要許可證（含本藥成分的許可證包括單一成分與複」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Toprol Xl (metoprolol succinate) prescribing information, Melinta Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=496ddfaa-7c9c-4888-b747-a210249b367a) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 33 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

@@ -99,6 +99,22 @@ ChEMBL（EMBL-EBI）收錄的 Moroctocog Alfa 作用機轉（非官方翻譯）�
 
 <!-- review:end hk-lic-20261201s-moroctocog_alfa-1 -->
 
+<!-- review:begin hk-lf-20261225-moroctocog_alfa-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Moroctocog Alfa 在資料中有 3 項註冊，其中 3 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | -; moroctocog alfa | 3 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 3 |
+| 製劑類別 | 單一成分 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 3 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-moroctocog_alfa-1 -->
+
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。目前針對藥物交互作用的查詢也未找到相關紀錄。
@@ -127,6 +143,7 @@ ChEMBL（EMBL-EBI）收錄的 Moroctocog Alfa 作用機轉（非官方翻譯）�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL2109137 (moroctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109137) |
 | 2026-12-01 | 「三張…狀態皆有效」→「上表所列均為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 3 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

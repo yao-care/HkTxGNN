@@ -79,6 +79,29 @@ TxGNN 模型預測它可能對**藥物引起的骨質疏鬆症 (Drug-induced Ost
 
 ---
 
+<!-- review:begin hk-lt-20261225-sacituzumab_govitecan-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Sacituzumab Govitecan 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04527991](https://clinicaltrials.gov/study/NCT04527991) | Study of Sacituzumab Govitecan Versus Physician's Choice of Treatment in Participants With Urothelial Cancer That Cannot Be Removed or Has Spread | Phase 3 | Completed | 711 | Prince of Wales Hospital · Queen Mary Hospital · Hong Kong United Oncology Centre | 2021-01-13 – 2025-07-04 |
+| [NCT05840211](https://clinicaltrials.gov/study/NCT05840211) | Study of Sacituzumab Govitecan Versus Treatment of Physician's Choice in Patients With Hormone Receptor-positive/Human Epidermal Growth Factor Recepto… | Phase 3 | Active Not Recruiting | 654 | Hong Kong Integrated Oncology Centre · Prince of Wales Hospital · Queen Mary Hospital | 2023-05-08 – 2028-04 |
+| [NCT06486441](https://clinicaltrials.gov/study/NCT06486441) | Study of Sacituzumab Govitecan Versus Treatment of Physician's Choice in Participants With Endometrial Cancer After Platinum-Based Chemotherapy and Im… | Phase 3 | Active Not Recruiting | 640 | Hong Kong Sanatorium & Hospital · Queen Mary Hospital · Prince of Wales Hospital | 2024-08-28 – 2029-06 |
+| [NCT05382299](https://clinicaltrials.gov/study/NCT05382299) | Study of Sacituzumab Govitecan-hziy Versus Treatment of Physician's Choice in Patients With Previously Untreated Locally Advanced Inoperable or Metast… | Phase 3 | Active Not Recruiting | 623 | Queen Mary Hospital · Tuen Mun Hospital | 2022-07-20 – 2028-07 |
+| [NCT05382286](https://clinicaltrials.gov/study/NCT05382286) | Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice and Pembrolizumab in Patients With Previously Untreated,… | Phase 3 | Active Not Recruiting | 443 | Department of Medicine, Queen Mary Hospital · Hong Kong Sanatorium and Hospital · Tuen Mun Hospital，另有 1 間 | 2022-07-25 – 2027-02 |
+| [NCT03964727](https://clinicaltrials.gov/study/NCT03964727) | Study of Sacituzumab Govitecan in Participants With Metastatic Solid Tumors | Phase 2 | Active Not Recruiting | 227 | Hong Kong Integrated Oncology Centre · Hong Kong Sanatorium & Hospital · Queen Mary Hospital，另有 2 間 | 2019-10-15 – 2027-12 |
+| [NCT05186974](https://clinicaltrials.gov/study/NCT05186974) | Study of Sacituzumab Govitecan Combinations in First-line Treatment of Participants With Advanced or Metastatic Non-Small-Cell Lung Cancer (NSCLC) | Phase 2 | Active Not Recruiting | 193 | Department of Clinical Oncology, The Chinese University of Hong Kong, Prince of Wales Hospital · Queen Elizabeth Hospital · Queen Mary Hospital，另有 1 間 | 2022-05-30 – 2027-03 |
+| [NCT05633667](https://clinicaltrials.gov/study/NCT05633667) | Study of Novel Treatment Combinations in Patients With Lung Cancer | Phase 2 | Active Not Recruiting | 192 | Queen Mary Hospital,Substudy-01 · Queen Mary Hospital,Substudy-02 · Queen Elizabeth Hospital,Substudy-01，另有 3 間 | 2023-03-16 – 2029-09 |
+| [NCT04958785](https://clinicaltrials.gov/study/NCT04958785) | Study of Magrolimab Combination Therapy in Patients With Non-Surgically Removable Locally Advanced or Metastatic Triple-Negative Breast Cancer | Phase 2 | Terminated | 92 | Queen Mary Hospital · Princess Margaret Hospital · Prince of Wales Hospital | 2021-12-14 – 2024-10-08 |
+| [NCT06055465](https://clinicaltrials.gov/study/NCT06055465) | Neoadjuvant Sacituzumab Govitecan Plus Pembrolizumab in Resectable Non-Small Cell Lung Cancer | Phase 2 | Active Not Recruiting | 37 | Department of Clinical Oncology, Prince of Wales Hospital · Department of Clinical Oncology, Queen Elizabeth Hospital · Department of Clinical Oncology, Tuen Mun Hospital，另有 1 間 | 2024-02-28 – 2029-12-30 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 10 項，表中列出 10 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-sacituzumab_govitecan-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -98,6 +121,22 @@ TxGNN 模型預測它可能對**藥物引起的骨質疏鬆症 (Drug-induced Ost
 <!-- review:end hk-lic-20261201s-sacituzumab_govitecan-1 -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-sacituzumab_govitecan-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Sacituzumab Govitecan 在資料中有 1 項註冊，其中 1 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | sacituzumab govitecan | 1 |
+| 註冊證持有商 | GILEAD SCIENCES HONG KONG LIMITED | 1 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 1 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-sacituzumab_govitecan-1 -->
 
 ## 細胞毒性
 
@@ -147,6 +186,8 @@ TxGNN 模型預測它可能對**藥物引起的骨質疏鬆症 (Drug-induced Ost
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Trodelvy (sacituzumab govitecan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d) |
 | 2026-12-01 | 「（單方，有效）。…」→「（單方，狀態見上表）。…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 1 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 10 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

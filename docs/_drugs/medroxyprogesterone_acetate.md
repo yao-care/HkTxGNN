@@ -104,6 +104,28 @@ TxGNN 模型預測它可能對**乳房纖維囊腫病 (breast fibrocystic diseas
 
 <!-- review:end hk-lic-20261117-medroxyprogesterone_acetate-1 -->
 
+<!-- review:begin hk-lf-20261225-medroxyprogesterone_acetate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Medroxyprogesterone Acetate 在資料中有 10 項註冊，其中 9 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | medroxyprogesterone acetate | 8 |
+| 有效成分組合（註冊名單原文） | estradiol cipionate; medroxyprogesterone acetate | 1 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 3 |
+| 註冊證持有商 | PRIMAL CHEMICAL CO LTD | 3 |
+| 註冊證持有商 | HIND WING CO LTD | 1 |
+| 註冊證持有商 | EUGENPHARM INTERNATIONAL LIMITED | 1 |
+| 註冊證持有商 | HITPHARM PHARMACEUTICAL CO LTD | 1 |
+| 製劑類別 | 單一成分 | 8 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 9 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-medroxyprogesterone_acetate-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：已查得 100 筆交互作用紀錄，以下為其中列為中度的主要項目：
@@ -139,6 +161,7 @@ TxGNN 模型預測它可能對**乳房纖維囊腫病 (breast fibrocystic diseas
 |------|------|------|------|
 | 2026-12-01 | 「本地共有 10 張單一成分許可證，皆為有效；」→「本地含本藥成分的許可證包括單一成分與複方製劑，其中 HK-6」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Depo-Provera (medroxyprogesterone acetate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=199cf13e-0859-4a73-9b45-e700d0cd1049) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 9 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

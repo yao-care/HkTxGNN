@@ -94,6 +94,34 @@ TxGNN 模型預測它可能對**鼻腔疾病 (nasal cavity disease)** 有效，�
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-pentoxyverine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Pentoxyverine 在資料中有 233 項註冊，其中 231 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; caffeine; chlorphenamine maleate; lysozyme hydrochloride; paracetamol; pentoxyverine citrate; phenylephrine hydrochloride | 46 |
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; caffeine; chlorphenamine maleate; lysozyme hydrochloride; paracetamol; pentoxyverine citrate; phenylephrine hydrochloride; salicylamide; thiamine hydrochloride | 29 |
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; caffeine; chlorphenamine maleate; lysozyme hydrochloride; paracetamol; pentoxyverine citrate; phenylephrine hydrochloride; salicylamide | 28 |
+| 有效成分組合（註冊名單原文） | chlorphenamine maleate; cocillana liquid extract; guaifenesin; pentoxyverine citrate; phenylephrine hydrochloride; senega liquid extract; squill liquid extract | 22 |
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; caffeine; chlorphenamine maleate; paracetamol; pentoxyverine citrate; phenylephrine hydrochloride | 17 |
+| 有效成分組合（註冊名單原文） | chlorphenamine maleate; guaifenesin; pentoxyverine citrate | 15 |
+| 有效成分組合（註冊名單原文） | 其餘 16 項 | 74 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 66 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 48 |
+| 註冊證持有商 | KAREN LABORATORIES O/B KAREN PHARMACEUTICAL CO LTD | 33 |
+| 註冊證持有商 | SYNCO (H.K.) LIMITED | 26 |
+| 註冊證持有商 | MEYER PHARMACEUTICALS LTD | 22 |
+| 註冊證持有商 | 其餘 7 項 | 36 |
+| 製劑類別 | 複方 | 229 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 231 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-pentoxyverine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯**（來源為知識圖譜，並非仿單文字）：高血壓、慢性阻塞性肺病、胰臟炎、消化性潰瘍、精神病性疾患（含思覺失調類）、糖尿病與糖尿病酮酸中毒、良性前列腺增生、橫紋肌溶解症、冠狀動脈疾病、心肌梗塞、眼壓過高、代謝性酸中毒、動脈硬化、心臟傳導疾病、心因性猝死、閉角型青光眼等。
@@ -128,6 +156,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (nasal cavity disease)** 有效，�
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「下表僅列出部分許可證（總數至少 20 張，清單可能不完整），均為單一成分製劑，狀」→「下表僅列出部分許可證（含本藥成分的許可證包括單一成分與複方製」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 231 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

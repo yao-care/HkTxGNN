@@ -84,6 +84,31 @@ TxGNN 模型預測它可能對**心包膜癌 (Pericardium Cancer)** 有效，目
 | [32787452](https://pubmed.ncbi.nlm.nih.gov/32787452/) | 2020 | 病例報告 | J Investig Med High Impact Case Rep | 以腹部症狀表現的惡性間皮瘤個案 |
 | [20035722](https://pubmed.ncbi.nlm.nih.gov/20035722/) | 2010 | 前臨床 | Biochem Biophys Res Commun | 間皮瘤細胞對 capecitabine 抗藥性的表觀遺傳機制；提及標準治療為 pemetrexed 加 cisplatin |
 
+<!-- review:begin hk-lt-20261225-pemetrexed-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Pemetrexed 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02486718](https://clinicaltrials.gov/study/NCT02486718) | Study to Assess Safety and Efficacy of Atezolizumab (MPDL3280A) Compared to Best Supportive Care Following Chemotherapy in Patients With Lung Cancer [… | Phase 3 | Completed | 1280 | Prince of Wales Hosp | 2015-10-31 – 2026-08-26 |
+| [NCT05555732](https://clinicaltrials.gov/study/NCT05555732) | Datopotamab Deruxtecan (Dato-DXd) and Pembrolizumab With or Without Platinum Chemotherapy in 1L Non-Small Cell Lung Cancer (TROPION-Lung07) | Phase 3 | Active Not Recruiting | 1233 | Tuen Mun Hospital · Prince of Wales Hospital / The Chinese University of Hong Kong · Queen Mary Hospital | 2023-01-11 – 2031-05-11 |
+| [NCT03164616](https://clinicaltrials.gov/study/NCT03164616) | Study of Durvalumab + Tremelimumab With Chemotherapy or Durvalumab With Chemotherapy or Chemotherapy Alone for Patients With Lung Cancer (POSEIDON). | Phase 3 | Active Not Recruiting | 1186 | Research Site | 2017-06-01 – 2027-11-15 |
+| [NCT05502237](https://clinicaltrials.gov/study/NCT05502237) | Zimberelimab and Domvanalimab in Combination With Chemotherapy Versus Pembrolizumab With Chemotherapy in Patients With Untreated Metastatic Non-Small… | Phase 3 | Active Not Recruiting | 1021 | Queen Elizabeth Hospital · Queen Mary Hospital · Prince of Wales Hospital | 2022-10-12 – 2029-01 |
+| [NCT03178552](https://clinicaltrials.gov/study/NCT03178552) | A Study to Evaluate the Efficacy and Safety of Multiple Targeted Therapies as Treatments for Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2/3 | Active Not Recruiting | 1000 | Queen Mary Hospital · Prince of Wales Hosp | 2017-09-22 – 2027-06-30 |
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | Queen Mary Hospital | 2019-02-28 – 2028-07-05 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT06312137](https://clinicaltrials.gov/study/NCT06312137) | A Study to Assess Efficacy and Safety of Pembrolizumab With or Without Sacituzumab Tirumotecan (MK- 2870) in Adult Participants With Resectable Non Sm… | Phase 3 | Recruiting | 780 | Queen Mary Hospital ( Site 3400) · Hong Kong United Oncology Centre ( Site 3403) · Queen Elizabeth Hospital ( Site 3402) | 2024-04-03 – 2034-10-23 |
+| [NCT04988295](https://clinicaltrials.gov/study/NCT04988295) | A Study of Amivantamab and Lazertinib in Combination With Platinum-Based Chemotherapy Compared With Platinum-Based Chemotherapy in Patients With Epide… | Phase 3 | Active Not Recruiting | 776 | Queen Mary Hospital | 2021-11-17 – 2028-07-03 |
+| [NCT06417814](https://clinicaltrials.gov/study/NCT06417814) | A Study to Investigate the Efficacy and Safety of Dato-DXd With or Without Osimertinib Compared With Platinum Based Doublet Chemotherapy in Participan… | Phase 3 | Active Not Recruiting | 768 | Research Site | 2024-10-04 – 2028-09-27 |
+| [NCT00806819](https://clinicaltrials.gov/study/NCT00806819) | Lume Lung 2 : BIBF 1120 Plus Pemetrexed Compared to Placebo Plus Pemetrexed in 2nd Line Nonsquamous NSCLC | Phase 3 | Completed | 718 | Boehringer Ingelheim Investigational Site | 2008-12 – 2015-12 |
+| [NCT00418886](https://clinicaltrials.gov/study/NCT00418886) | Efficacy Study Comparing ZD6474 in Combination With Pemetrexed and Pemetrexed Alone in 2nd Line NSCLC Patients | Phase 3 | Completed | 698 | Research Site | 2007-01 – 2023-02-14 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 48 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-pemetrexed-1 -->
+
 ## 香港上市資訊
 
 以下為部分主要許可證（香港含本藥成分的許可證皆為單一成分製劑，核准適應症文字未於資料中提供）：
@@ -107,6 +132,27 @@ TxGNN 模型預測它可能對**心包膜癌 (Pericardium Cancer)** 有效，目
 上表列出其中 5 張（共 17 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-pemetrexed-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Pemetrexed 在資料中有 17 項註冊，其中 17 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | pemetrexed (as disodium) | 17 |
+| 註冊證持有商 | ELI LILLY ASIA, INC. | 2 |
+| 註冊證持有商 | CHEMILLENNIUM INTERNATIONAL (HK) LIMITED | 2 |
+| 註冊證持有商 | GOLDEN BILLION HEALTH PRODUCTS LIMITED O/B GOLDEN BILLION HEALTH PRODUCTS LIMITED | 2 |
+| 註冊證持有商 | UNITED ITALIAN CORP (HK) LTD | 2 |
+| 註冊證持有商 | ADVAGEN (H.K.) LIMITED | 2 |
+| 註冊證持有商 | 其餘 5 項 | 7 |
+| 製劑類別 | 單一成分 | 17 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 17 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-pemetrexed-1 -->
 
 ## 細胞毒性
 
@@ -160,6 +206,8 @@ TxGNN 模型預測它可能對**心包膜癌 (Pericardium Cancer)** 有效，目
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
 | 2026-12-01 | 「共 17 張皆單一成分…列 5 張」→「部分主要許可證，皆為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 17 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

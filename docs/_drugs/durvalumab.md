@@ -67,6 +67,31 @@ TxGNN 模型預測它可能對**子宮韌帶腺癌**有效，但目前**沒有�
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-durvalumab-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Durvalumab 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT06112379](https://clinicaltrials.gov/study/NCT06112379) | A Phase III Randomised Study to Evaluate Dato-DXd and Durvalumab for Neoadjuvant/Adjuvant Treatment of Triple-Negative or Hormone Receptor-low/HER2-ne… | Phase 3 | Active Not Recruiting | 1902 | Research Site | 2023-11-14 – 2032-09-23 |
+| [NCT03298451](https://clinicaltrials.gov/study/NCT03298451) | Study of Durvalumab and Tremelimumab as First-line Treatment in Patients With Advanced Hepatocellular Carcinoma | Phase 3 | Active Not Recruiting | 1324 | Research Site | 2017-10-11 – 2027-12-31 |
+| [NCT03164616](https://clinicaltrials.gov/study/NCT03164616) | Study of Durvalumab + Tremelimumab With Chemotherapy or Durvalumab With Chemotherapy or Chemotherapy Alone for Patients With Lung Cancer (POSEIDON). | Phase 3 | Active Not Recruiting | 1186 | Research Site | 2017-06-01 – 2027-11-15 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT03847428](https://clinicaltrials.gov/study/NCT03847428) | Assess Efficacy and Safety of Durvalumab Alone or Combined With Bevacizumab in High Risk of Recurrence HCC Patients After Curative Treatment | Phase 3 | Completed | 908 | Research Site | 2019-04-29 – 2026-07-27 |
+| [NCT07361497](https://clinicaltrials.gov/study/NCT07361497) | A Study to Evaluate Pumitamig Versus Durvalumab Following Concurrent Chemoradiation Therapy in Participants With Unresectable Stage III Non-small Cell… | Phase 3 | Recruiting | 850 | Local Institution - 0457 · Queen Mary Hospital · Local Institution - 0764 | 2026-03-16 – 2034-01-13 |
+| [NCT04513925](https://clinicaltrials.gov/study/NCT04513925) | A Study of Atezolizumab and Tiragolumab Compared With Durvalumab in Participants With Locally Advanced, Unresectable Stage III Non-Small Cell Lung Can… | Phase 3 | Completed | 829 | Princess Margaret Hospital, Oncology · Queen Elizabeth Hospital · Pamela Youde Nethersole Eastern Hospital，另有 2 間 | 2020-08-24 – 2025-07-31 |
+| [NCT03875235](https://clinicaltrials.gov/study/NCT03875235) | Durvalumab or Placebo in Combination With Gemcitabine/Cisplatin in Patients With 1st Line Advanced Biliary Tract Cancer (TOPAZ-1) | Phase 3 | Active Not Recruiting | 810 | Research Site | 2019-04-16 – 2027-05-16 |
+| [NCT04269200](https://clinicaltrials.gov/study/NCT04269200) | Durvalumab With or Without Olaparib as Maintenance Therapy After First-Line Treatment of Advanced and Recurrent Endometrial Cancer | Phase 3 | Active Not Recruiting | 805 | Research Site | 2020-05-05 – 2027-04-01 |
+| [NCT05211895](https://clinicaltrials.gov/study/NCT05211895) | A Global Study to Assess the Effects of Durvalumab + Domvanalimab Following Concurrent Chemoradiation in Participants With Stage III Unresectable NSCL… | Phase 3 | Active Not Recruiting | 791 | Research Site | 2022-02-18 – 2027-09-08 |
+| [NCT03778957](https://clinicaltrials.gov/study/NCT03778957) | A Global Study to Evaluate Transarterial Chemoembolization (TACE) in Combination With Durvalumab and Bevacizumab Therapy in Patients With Locoregional… | Phase 3 | Active Not Recruiting | 724 | Research Site | 2018-11-30 – 2026-08-31 |
+| [NCT04960709](https://clinicaltrials.gov/study/NCT04960709) | Treatment Combination of Durvalumab, Tremelimumab and Enfortumab Vedotin or Durvalumab and Enfortumab Vedotin in Patients With Muscle Invasive Bladder… | Phase 3 | Active Not Recruiting | 712 | Research Site | 2021-08-05 – 2028-09-08 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 36 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-durvalumab-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -85,6 +110,22 @@ TxGNN 模型預測它可能對**子宮韌帶腺癌**有效，但目前**沒有�
 > **查核更正（2026-12-01）**：原文為「兩張皆為單一成分製劑，持證商為 ASTRAZENECA HONG KONG LIMITED，狀態有效。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-durvalumab-1 -->
+
+<!-- review:begin hk-lf-20261225-durvalumab-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Durvalumab 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | durvalumab | 2 |
+| 註冊證持有商 | ASTRAZENECA HONG KONG LIMITED | 2 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-durvalumab-1 -->
 
 ## 細胞毒性
 
@@ -131,6 +172,8 @@ TxGNN 模型預測它可能對**子宮韌帶腺癌**有效，但目前**沒有�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Imfinzi (durvalumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3) |
 | 2026-12-01 | 「兩張皆為單一成分製劑，持證商為 ASTRAZENECA …」→「上表所列許可證皆為單一成分製劑，持證商為 ASTRAZE…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

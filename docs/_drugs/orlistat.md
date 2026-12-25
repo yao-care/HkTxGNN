@@ -98,6 +98,27 @@ TxGNN 模型預測它可能對**高維生素症 (Hypervitaminosis)** 有效，
 
 <!-- review:end hk-lic-20261117-orlistat-1 -->
 
+<!-- review:begin hk-lf-20261225-orlistat-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Orlistat 在資料中有 13 項註冊，其中 13 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | orlistat | 13 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 4 |
+| 註冊證持有商 | LSB (HK) LIMITED | 2 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | DKSH HONG KONG LIMITED | 1 |
+| 註冊證持有商 | HEALTHCARE PHARMASCIENCE LIMITED | 1 |
+| 註冊證持有商 | 其餘 4 項 | 4 |
+| 製劑類別 | 單一成分 | 13 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 13 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-orlistat-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的潛在禁忌疾病**（非仿單內容）：肝衰竭、原發性高草酸尿症、神經性厭食症、神經性暴食症、維生素缺乏症、膽汁淤積（含良性復發性肝內膽汁淤積、家族性肝內膽汁淤積）、藥物性肝損傷。
@@ -132,6 +153,7 @@ TxGNN 模型預測它可能對**高維生素症 (Hypervitaminosis)** 有效，
 |------|------|------|------|
 | 2026-11-24 | 「本藥共有 12 張有效單方許可證」→「本藥的許可證皆為單方（張數見本頁快速總覽與「香港上市資訊」的」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Xenical (orlistat) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 13 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

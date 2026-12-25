@@ -83,6 +83,20 @@ TxGNN 模型預測它可能對**多毛症 (Hypertrichosis)** 有效，但目前*
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-ivabradine-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Ivabradine 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT07135258](https://clinicaltrials.gov/study/NCT07135258) | Atrial Fibrillation: In Search for the Optimal Target for Rate Control | Phase 4 | Not Yet Recruiting | 200 | Queen Mary Hospital | 2025-10-01 – 2027-10-01 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 1 項，表中列出 1 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-ivabradine-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證均為單一成分製劑（張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表）。資料中未載明劑型與核准適應症文字。
@@ -108,6 +122,27 @@ TxGNN 模型預測它可能對**多毛症 (Hypertrichosis)** 有效，但目前*
 <!-- licenses:end -->
 
 另有 5 張許可證（HK-68713、HK-68765、HK-68766、HK-68861、HK-68862），分別由 Chemill Pharma、SB Pharma 與 Sandoz Hong Kong 持有，此處僅列出前 5 張主要許可證。
+
+<!-- review:begin hk-lf-20261225-ivabradine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ivabradine 在資料中有 10 項註冊，其中 10 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | ivabradine (as hydrochloride) | 8 |
+| 有效成分組合（註冊名單原文） | ivabradine (as oxalate) | 2 |
+| 註冊證持有商 | SB PHARMA LIMITED | 2 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 2 |
+| 註冊證持有商 | CHEMILL PHARMA LIMITED | 2 |
+| 註冊證持有商 | SERVIER HONG KONG LIMITED | 2 |
+| 註冊證持有商 | JACOBSON MARKETING LIMITED | 2 |
+| 製劑類別 | 單一成分 | 10 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 10 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ivabradine-1 -->
 
 ## 安全性考量
 
@@ -141,6 +176,8 @@ TxGNN 模型預測它可能對**多毛症 (Hypertrichosis)** 有效，但目前*
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Corlanor (ivabradine) prescribing information, Amgen Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92018a65-38f6-45f7-91d4-a34921b81d0d) |
 | 2026-12-01 | 「已有 10 張有效許可證」→ 指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「下列 10 張均單一成分、有效」→「均為單一成分」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 10 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

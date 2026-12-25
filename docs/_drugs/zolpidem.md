@@ -120,6 +120,27 @@ Zolpidem 是 GABA-A 受體的正向異位調節劑，對含 α1 次單元的受�
 
 ---
 
+<!-- review:begin hk-lf-20261225-zolpidem-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Zolpidem 在資料中有 19 項註冊，其中 19 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | zolpidem tartrate | 19 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 3 |
+| 註冊證持有商 | HIGHBURY PHARMA (HK) LIMITED | 3 |
+| 註冊證持有商 | SANOFI HONG KONG LIMITED | 3 |
+| 註冊證持有商 | PHARMASON COMPANY LIMITED | 1 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 1 |
+| 註冊證持有商 | 其餘 8 項 | 8 |
+| 製劑類別 | 單一成分 | 19 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 19 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-zolpidem-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關疾病風險**（來自知識圖譜的藥物－疾病禁忌關聯，並非仿單文字）：焦慮症、神經症、輕度憂鬱症、肝病、膽囊疾病、阻塞性睡眠呼吸中止症、睡眠呼吸中止症候群、先天性中樞低通氣症候群、健忘症、逆行性失憶、物質相關疾患與物質濫用／依賴、注意力不足過動症。
@@ -156,6 +177,7 @@ Zolpidem 是 GABA-A 受體的正向異位調節劑，對含 α1 次單元的受�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Ambien (zolpidem tartrate) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=747949c5-2c91-4909-8a07-71b6826f8e97) |
 | 2026-12-01 | 「19 張有效單方，無已註銷」→「皆為單方」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 19 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

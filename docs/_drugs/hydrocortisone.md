@@ -79,6 +79,24 @@ TxGNN 模型預測它可能對**圓禿 (Alopecia Areata)** 有效，
 | [19289325](https://pubmed.ncbi.nlm.nih.gov/19289325/) | 2009 | 病例報告 | Endocr Pract | 自體免疫多腺體症候群第 3 型合併全禿，屬間接證據 |
 | [24326563](https://pubmed.ncbi.nlm.nih.gov/24326563/) | 2013 | 前臨床（小鼠） | J Investig Dermatol Symp Proc | 以 PTH 類似物治療小鼠圓禿，與 hydrocortisone 無直接關係 |
 
+<!-- review:begin hk-lt-20261225-hydrocortisone-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Hydrocortisone 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | Hong Kong Integrated Oncology Centre ( Site 0603) · Queen Mary Hospital ( Site 0602) | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Queen Mary Hospital ( Site 0727) · Prince of Wales Hospital ( Site 0730) | 2023-12-31 – 2030-03-29 |
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | Hong Kong Children's Hospital | 2017-08-08 – 2034-09-30 |
+| [NCT03286634](https://clinicaltrials.gov/study/NCT03286634) | ASIA Down Syndrome Acute Lymphoblastic Leukemia 2016 | Phase 2 | Active Not Recruiting | 60 | Prince of Wales Hospital | 2017-04-18 – 2033-03-31 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | Hong Kong Childrens Hospital | 2015-02-16 – 2024-06-28 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 5 項，表中列出 5 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-hydrocortisone-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表，以下為其中部分。許可證資料未載明核准適應症文字。
@@ -102,6 +120,34 @@ TxGNN 模型預測它可能對**圓禿 (Alopecia Areata)** 有效，
 上表列出其中 5 張（共 51 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-hydrocortisone-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Hydrocortisone 在資料中有 51 項註冊，其中 50 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | hydrocortisone | 16 |
+| 有效成分組合（註冊名單原文） | hydrocortisone; miconazole nitrate | 12 |
+| 有效成分組合（註冊名單原文） | cinchocaine hydrochloride; esculin; hydrocortisone (as acetate); neomycin (as sulfate) | 9 |
+| 有效成分組合（註冊名單原文） | hydrocortisone (as sodium succinate) | 4 |
+| 有效成分組合（註冊名單原文） | clotrimazole; hydrocortisone | 3 |
+| 有效成分組合（註冊名單原文） | hydrocortisone; neomycin sulfate | 2 |
+| 有效成分組合（註冊名單原文） | 其餘 4 項 | 4 |
+| 註冊證持有商 | WILSON TRADING COMPANY LIMITED | 9 |
+| 註冊證持有商 | TAISHO PHARMACEUTICAL (HK) LTD | 5 |
+| 註冊證持有商 | MARCHING PHARMACEUTICAL LIMITED | 5 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 4 |
+| 註冊證持有商 | WELL FAVOURED LTD | 2 |
+| 註冊證持有商 | 其餘 17 項 | 25 |
+| 製劑類別 | 複方 | 30 |
+| 製劑類別 | 單一成分 | 20 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 50 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-hydrocortisone-1 -->
 
 ## 安全性考量
 
@@ -137,6 +183,8 @@ TxGNN 模型預測它可能對**圓禿 (Alopecia Areata)** 有效，
 |------|------|------|------|
 | 2026-11-24 | 「目前資料列出至少 20 張單方許可證，以下為其中 5 張，清單可能不完整。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 50 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 5 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

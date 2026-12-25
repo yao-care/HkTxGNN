@@ -67,6 +67,28 @@ TxGNN 模型預測它可能對**牙齦纖維瘤病 (fibromatosis, gingival)** �
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-alectinib-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Alectinib 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03178552](https://clinicaltrials.gov/study/NCT03178552) | A Study to Evaluate the Efficacy and Safety of Multiple Targeted Therapies as Treatments for Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2/3 | Active Not Recruiting | 1000 | Queen Mary Hospital · Prince of Wales Hosp | 2017-09-22 – 2027-06-30 |
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | Queen Mary Hospital | 2019-02-28 – 2028-07-05 |
+| [NCT06765109](https://clinicaltrials.gov/study/NCT06765109) | Neladalkib (NVL-655) for TKI-naive Patients With Advanced ALK-Positive NSCLC | Phase 3 | Recruiting | 450 | Queen Mary Hospital Department of Medicine · Queen Elizabeth Hospital · Prince of Wales Hospital | 2025-07-17 – 2029-12 |
+| [NCT02075840](https://clinicaltrials.gov/study/NCT02075840) | A Study Comparing Alectinib With Crizotinib in Treatment-Naive Anaplastic Lymphoma Kinase-Positive Advanced Non-Small Cell Lung Cancer Participants | Phase 3 | Completed | 303 | Tuen Mun Hospital · Pamela Youde Nethersole Eastern Hospital · Princess Margaret Hospital，另有 2 間 | 2014-08-19 – 2025-04-28 |
+| [NCT03596866](https://clinicaltrials.gov/study/NCT03596866) | A Study of Brigatinib Compared to Alectinib in Adults With Non-Small-Cell Lung Cancer | Phase 3 | Completed | 248 | Pamela Youde Nethersole Eastern Hospital · Humanity and Health Research Centre · Queen Mary Hospital，另有 2 間 | 2019-04-19 – 2024-09-18 |
+| [NCT02604342](https://clinicaltrials.gov/study/NCT02604342) | Alectinib Versus Pemetrexed or Docetaxel in Anaplastic Lymphoma Kinase (ALK)-Positive Advanced Non-Small Cell Lung Cancer (NSCLC) Participants Previou… | Phase 3 | Completed | 119 | Queen Elizabeth Hospital; Clinical Oncology · Queen Mary Hospital; Dept. of Clinical Oncology | 2015-11-03 – 2018-08-13 |
+| [NCT03194893](https://clinicaltrials.gov/study/NCT03194893) | A Rollover Study of Alectinib in Patients With Anaplastic Lymphoma Kinase (ALK)-Positive or Rearranged During Transfection (RET)-Positive Cancer | Phase 3 | Completed | 50 | Queen Mary Hospital · Queen Elizabeth Hospital Department of Clinical Oncology | 2017-07-05 – 2025-09-18 |
+| [NCT04589845](https://clinicaltrials.gov/study/NCT04589845) | Tumor-agnostic Precision Immuno-oncology and Somatic Targeting Rational for You (TAPISTRY) Platform Study | Phase 2 | Active Not Recruiting | 920 | Hong Kong Children's Hospital · Prince of Wales Hospital | 2021-01-18 – 2032-09-25 |
+| [NCT02013219](https://clinicaltrials.gov/study/NCT02013219) | A Phase 1b Study of Atezolizumab in Combination With Erlotinib or Alectinib in Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 1 | Completed | 52 | The Chinese University of Hong Kong | 2014-04-03 – 2020-02-05 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 9 項，表中列出 9 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-alectinib-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -76,6 +98,22 @@ TxGNN 模型預測它可能對**牙齦纖維瘤病 (fibromatosis, gingival)** �
 | HK-64854 | ALECENSA CAPSULES 150MG | 單一成分 | ROCHE HONG KONG LIMITED | 有效 |
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-alectinib-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Alectinib 在資料中有 1 項註冊，其中 1 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | alectinib (as hydrochloride) | 1 |
+| 註冊證持有商 | ROCHE HONG KONG LIMITED | 1 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 1 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-alectinib-1 -->
 
 ## 細胞毒性
 
@@ -113,11 +151,13 @@ TxGNN 模型預測它可能對**牙齦纖維瘤病 (fibromatosis, gingival)** �
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Alecensa (alectinib hydrochloride) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 1 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 9 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

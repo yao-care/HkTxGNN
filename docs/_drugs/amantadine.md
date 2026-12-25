@@ -99,6 +99,27 @@ TxGNN 模型預測它可能對 **Rasmussen 亞急性腦炎 (Rasmussen subacute e
 
 ---
 
+<!-- review:begin hk-lf-20261225-amantadine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Amantadine 在資料中有 5 項註冊，其中 5 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | amantadine hydrochloride | 4 |
+| 有效成分組合（註冊名單原文） | amantadine sulfate | 1 |
+| 註冊證持有商 | HONGKONG WINHEALTH PHARMA GROUP CO. LIMITED | 1 |
+| 註冊證持有商 | YUNG SHIN CO LTD | 1 |
+| 註冊證持有商 | YAT SENG TRADING CO | 1 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 1 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 1 |
+| 製劑類別 | 單一成分 | 5 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 5 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-amantadine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自知識圖譜關聯，非仿單內容）：多系統萎縮、姿勢性姿態心搏過速症候群、姿態性低血壓、癲癇、腎臟病、膿輸尿管、充血性心衰竭、精神病性疾患、類精神分裂症、精神疾患、情感性精神分裂症、黑色素瘤、隅角閉鎖型青光眼、物質相關疾患／濫用依賴、異位性濕疹、皮膚炎。
@@ -128,11 +149,12 @@ TxGNN 模型預測它可能對 **Rasmussen 亞急性腦炎 (Rasmussen subacute e
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Gocovri (amantadine) prescribing information, Adamas Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82ff865f-78f3-4c94-b6a9-727a54944b28) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 5 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

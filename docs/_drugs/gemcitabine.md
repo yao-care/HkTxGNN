@@ -79,6 +79,31 @@ TxGNN 模型預測它可能對**直腸黏液腺癌 (Rectum Mucinous Adenocarcino
 
 ---
 
+<!-- review:begin hk-lt-20261225-gemcitabine-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Gemcitabine 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03071822](https://clinicaltrials.gov/study/NCT03071822) | Combination Chemotherapy Including Cisplatin, Ifosfamide, Gemcitabine, L-asparaginase, Etoposide and Dexamethasone as Treatment of Newly Diagnosed and… | Phase 4 | Unknown | 50 | The University of Hong Kong | 2017-02-24 – 2022-02-28 |
+| [NCT02486718](https://clinicaltrials.gov/study/NCT02486718) | Study to Assess Safety and Efficacy of Atezolizumab (MPDL3280A) Compared to Best Supportive Care Following Chemotherapy in Patients With Lung Cancer [… | Phase 3 | Completed | 1280 | Prince of Wales Hosp | 2015-10-31 – 2026-08-26 |
+| [NCT02807636](https://clinicaltrials.gov/study/NCT02807636) | Study of Atezolizumab as Monotherapy and in Combination With Platinum-Based Chemotherapy in Participants With Untreated Locally Advanced or Metastatic… | Phase 3 | Completed | 1213 | Princess Margaret Hospital · Queen Elizabeth Hospital · Queen Mary Hospital，另有 1 間 | 2016-06-30 – 2024-02-12 |
+| [NCT03164616](https://clinicaltrials.gov/study/NCT03164616) | Study of Durvalumab + Tremelimumab With Chemotherapy or Durvalumab With Chemotherapy or Chemotherapy Alone for Patients With Lung Cancer (POSEIDON). | Phase 3 | Active Not Recruiting | 1186 | Research Site | 2017-06-01 – 2027-11-15 |
+| [NCT04003636](https://clinicaltrials.gov/study/NCT04003636) | Pembrolizumab (MK-3475) Plus Gemcitabine/Cisplatin Versus Placebo Plus Gemcitabine/Cisplatin for First-Line Advanced and/or Unresectable Biliary Tract… | Phase 3 | Completed | 1069 | Pamela Youde Nethersole Eastern Hospital ( Site 0857) · Prince of Wales Hospital ( Site 0855) · Princess Margaret Hospital. ( Site 0856)，另有 2 間 | 2019-09-24 – 2025-04-01 |
+| [NCT00806923](https://clinicaltrials.gov/study/NCT00806923) | A Study of Avastin (Bevacizumab) in Patients With Non-Squamous Non-Small Cell Lung Cancer (NSCLC) | Phase 3 | Completed | 1044 | Hong Kong | 2005-02 – 2011-02 |
+| [NCT03178552](https://clinicaltrials.gov/study/NCT03178552) | A Study to Evaluate the Efficacy and Safety of Multiple Targeted Therapies as Treatments for Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2/3 | Active Not Recruiting | 1000 | Queen Mary Hospital · Prince of Wales Hosp | 2017-09-22 – 2027-06-30 |
+| [NCT06841354](https://clinicaltrials.gov/study/NCT06841354) | A Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) as Monotherapy and in Combination With Pembrolizumab (MK-3475) in Participants With Triple-Negat… | Phase 3 | Recruiting | 1000 | Queen Mary Hospital ( Site 6000) · Prince of Wales Hospital ( Site 6001) | 2025-03-16 – 2030-05-18 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT02135042](https://clinicaltrials.gov/study/NCT02135042) | Individualized Treatment in Treating Patients With Stage II-IVB Nasopharyngeal Cancer Based on EBV DNA | Phase 2/3 | Active Not Recruiting | 924 | Pamela Youde Nethersole Eastern Hospital · Chinese University of Hong Kong-Prince of Wales Hospital | 2014-07-01 – 2034-01-01 |
+| [NCT07491445](https://clinicaltrials.gov/study/NCT07491445) | Study of Daraxonrasib and Daraxonrasib + GnP as First-line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma | Phase 3 | Recruiting | 900 | Princess Margaret Hospital · The Chinese University of Hong Kong · The University of Hong Kong, Department of Clinical Oncology | 2026-03-09 – 2029-03 |
+| [NCT01964430](https://clinicaltrials.gov/study/NCT01964430) | Nab-paclitaxel and Gemcitabine vs Gemcitabine Alone as Adjuvant Therapy for Patients With Resected Pancreatic Cancer (the "Apact" Study) | Phase 3 | Completed | 866 | Local Institution - 601 · Queen Mary Hospital · Tuen Mun Hospital，另有 2 間 | 2014-03-28 – 2022-06-30 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 51 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-gemcitabine-1 -->
+
 ## 香港上市資訊
 
 以下列出 5 張主要許可證：
@@ -98,6 +123,27 @@ TxGNN 模型預測它可能對**直腸黏液腺癌 (Rectum Mucinous Adenocarcino
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-gemcitabine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Gemcitabine 在資料中有 20 項註冊，其中 18 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | gemcitabine (as hydrochloride) | 18 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 2 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 2 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 2 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 2 |
+| 註冊證持有商 | CAMBER PHARMACEUTICALS HONG KONG LIMITED | 2 |
+| 註冊證持有商 | 其餘 4 項 | 8 |
+| 製劑類別 | 單一成分 | 18 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 18 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-gemcitabine-1 -->
 
 ## 細胞毒性
 
@@ -145,11 +191,13 @@ TxGNN 模型預測它可能對**直腸黏液腺癌 (Rectum Mucinous Adenocarcino
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 18 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

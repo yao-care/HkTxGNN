@@ -81,6 +81,28 @@ TxGNN 模型（深度學習）給出的高分（0.9982）可能反映模型從�
 
 ---
 
+<!-- review:begin hk-lt-20261225-evolocumab-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Evolocumab 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01764633](https://clinicaltrials.gov/study/NCT01764633) | Further Cardiovascular Outcomes Research With PCSK9 Inhibition in Subjects With Elevated Risk | Phase 3 | Completed | 27564 | Research Site | 2013-02-08 – 2016-11-11 |
+| [NCT01854918](https://clinicaltrials.gov/study/NCT01854918) | Open-label Extension Study of Evolocumab (AMG 145) in Adults With Hyperlipidemia and Mixed Dyslipidemia | Phase 3 | Completed | 3681 | Research Site | 2013-04-23 – 2018-05-31 |
+| [NCT01763866](https://clinicaltrials.gov/study/NCT01763866) | LDL-C Assessment With PCSK9 Monoclonal Antibody Inhibition Combined With Statin Therapy-2 | Phase 3 | Completed | 2067 | Research Site | 2013-01-15 – 2013-12-04 |
+| [NCT02207634](https://clinicaltrials.gov/study/NCT02207634) | Evaluating PCSK9 Binding antiBody Influence oN coGnitive HeAlth in High cardiovascUlar Risk Subjects | Phase 3 | Completed | 1974 | Research Site | 2014-09-10 – 2016-11-11 |
+| [NCT01763918](https://clinicaltrials.gov/study/NCT01763918) | Reduction of LDL-C With PCSK9 Inhibition in Heterozygous Familial Hypercholesterolemia Disorder Study-2 | Phase 3 | Completed | 331 | Research Site | 2013-02-07 – 2013-12-19 |
+| [NCT01763905](https://clinicaltrials.gov/study/NCT01763905) | Goal Achievement After Utilizing an Anti-PCSK9 Antibody in Statin Intolerant Subjects -2 | Phase 3 | Completed | 307 | Research Site | 2013-01-24 – 2013-11-19 |
+| [NCT01624142](https://clinicaltrials.gov/study/NCT01624142) | Trial Assessing Long Term USe of PCSK9 Inhibition in Subjects With Genetic LDL Disorders | Phase 2/3 | Completed | 300 | Research Site | 2012-06-01 – 2018-05-11 |
+| [NCT01588496](https://clinicaltrials.gov/study/NCT01588496) | Trial Evaluating PCSK9 Antibody in Subjects With LDL Receptor Abnormalities | Phase 2/3 | Completed | 58 | Research Site | 2012-04-05 – 2014-01-31 |
+| [NCT01439880](https://clinicaltrials.gov/study/NCT01439880) | Open Label Study of Long Term Evaluation Against LDL-C Trial | Phase 2 | Completed | 1324 | Research Site | 2011-10-07 – 2018-06-20 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 9 項，表中列出 9 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-evolocumab-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -101,6 +123,22 @@ TxGNN 模型（深度學習）給出的高分（0.9982）可能反映模型從�
 <!-- review:end hk-lic-20261201s-evolocumab-1 -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-evolocumab-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Evolocumab 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | evolocumab | 2 |
+| 註冊證持有商 | AMGEN HONG KONG LIMITED | 2 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-evolocumab-1 -->
 
 ## 安全性考量
 
@@ -134,6 +172,8 @@ TxGNN 模型（深度學習）給出的高分（0.9982）可能反映模型從�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Repatha (evolocumab) prescribing information, Amgen USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e) |
 | 2026-12-01 | 「兩張許可證皆由 AMGEN HONG KONG LIMI…」→「上表所列許可證皆由 AMGEN HONG KONG LI…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 9 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

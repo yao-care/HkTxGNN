@@ -101,6 +101,24 @@ ADHD 與不寧腿症候群（知識圖譜中記錄的 ropinirole 使用方向）
 
 <!-- review:end hk-lic-20261201s-ropinirole-1 -->
 
+<!-- review:begin hk-lf-20261225-ropinirole-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ropinirole 在資料中有 9 項註冊，其中 9 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | ropinirole (as hydrochloride) | 9 |
+| 註冊證持有商 | GLAXOSMITHKLINE LIMITED | 3 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 3 |
+| 註冊證持有商 | SINO PACIFIC PHARMA COMPANY LIMITED | 3 |
+| 製劑類別 | 單一成分 | 9 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 9 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ropinirole-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯**（非仿單內容）：多系統萎縮、姿勢性姿態心搏過速症候群、姿勢性低血壓、藥物誘發運動困難、肝衰竭、精神病性疾患、類精神分裂症、精神疾患、情感性精神分裂症、低血壓性疾患。
@@ -138,6 +156,7 @@ ADHD 與不寧腿症候群（知識圖譜中記錄的 ropinirole 使用方向）
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: ropinirole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9ba4108-7095-4771-840e-bf1e08b5f4da) |
 | 2026-12-01 | 「9 張單一成分皆有效，列 5 張」→ 刪除 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 9 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

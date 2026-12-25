@@ -83,6 +83,23 @@ TxGNN 的高分較可能反映模型中與 B 型肝炎在特徵上的相近，�
 | [24797262](https://pubmed.ncbi.nlm.nih.gov/24797262/) | 2014 | Cohort | Viral Immunology | 停用抗病毒治療後 HBeAg 血清轉換相關細胞激素（B 型肝炎） |
 | [31572002](https://pubmed.ncbi.nlm.nih.gov/31572002/) | 2019 | Cohort | Cancer Management and Research | 核苷（酸）類似物對 HBV 相關小肝癌存活的影響 |
 
+<!-- review:begin hk-lt-20261225-adefovir_dipivoxil-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Adefovir Dipivoxil 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02598063](https://clinicaltrials.gov/study/NCT02598063) | A Study to Evaluate Efficacy and Safety of Peginterferon Alfa-2a (Pegasys) and Adeforvir Dipivoxil (ADV) in Participants With Lamivudine-Resistant Hep… | Phase 4 | Completed | 255 | Hong Kong | 2005-10 – 2009-04 |
+| [NCT00347009](https://clinicaltrials.gov/study/NCT00347009) | Adefovir Dipivoxil For The Treatment Of Patients With Chronic Hepatitis B Related Advanced Fibrosis Or Cirrhosis | Phase 4 | Completed | 155 | GSK Investigational Site | 2005-05 – 2009-09 |
+| [NCT00376259](https://clinicaltrials.gov/study/NCT00376259) | Study of Combination Therapy With LdT Plus Adefovir Versus Adefovir Alone | Phase 3 | Terminated | 43 | Pok Fu Lam | 2007-01 |
+| [NCT01353742](https://clinicaltrials.gov/study/NCT01353742) | Lamivudine and Adefovir Dipivoxil Fixed Dose Combination | Phase 1 | Completed | 40 | GSK Investigational Site | 2011-02-21 – 2011-04-12 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 4 項，表中列出 4 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-adefovir_dipivoxil-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -101,6 +118,23 @@ TxGNN 的高分較可能反映模型中與 B 型肝炎在特徵上的相近，�
 > **查核更正（2026-12-01）**：原文為「本地資料中兩張許可證皆為單一成分製劑，目前均為有效狀態。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-adefovir_dipivoxil-1 -->
+
+<!-- review:begin hk-lf-20261225-adefovir_dipivoxil-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Adefovir Dipivoxil 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | adefovir dipivoxil | 2 |
+| 註冊證持有商 | SINO PACIFIC PHARMA COMPANY LIMITED | 1 |
+| 註冊證持有商 | HIND WING CO LTD | 1 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-adefovir_dipivoxil-1 -->
 
 ## 安全性考量
 
@@ -132,6 +166,8 @@ TxGNN 的高分較可能反映模型中與 B 型肝炎在特徵上的相近，�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: adefovir dipivoxil prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=08e07fae-3191-b6a3-c894-d3a8cc53923f) |
 | 2026-12-01 | 「兩張皆單一成分、均有效」→「上表所列皆為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

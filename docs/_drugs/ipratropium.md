@@ -130,6 +130,27 @@ Ipratropium 是吸入型抗膽鹼支氣管擴張劑，原本用於慢性阻塞�
 
 ---
 
+<!-- review:begin hk-lf-20261225-ipratropium-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ipratropium 在資料中有 7 項註冊，其中 7 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | ipratropium bromide | 6 |
+| 有效成分組合（註冊名單原文） | ipratropium bromide; salbutamol (as sulfate) | 1 |
+| 註冊證持有商 | BOEHRINGER INGELHEIM (HK) LTD | 4 |
+| 註冊證持有商 | WINGS PHARMACEUTICAL LTD | 1 |
+| 註冊證持有商 | MEKIM LTD | 1 |
+| 註冊證持有商 | CONTROLLED MEDICATIONS LIMITED | 1 |
+| 製劑類別 | 單一成分 | 6 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 7 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ipratropium-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌或需謹慎疾病**：高血壓、長 QT 症候群、癲癇、低血鉀、糖尿病與酮酸中毒、良性攝護腺增生、高眼壓、閉角型青光眼、代謝性酸中毒、心搏停止、心臟傳導疾病、甲狀腺功能亢進、膀胱頸阻塞、心肌缺血與冠狀動脈疾病等。此資料來自知識圖譜，並非仿單文字。
@@ -187,6 +208,7 @@ Ipratropium 是吸入型抗膽鹼支氣管擴張劑，原本用於慢性阻塞�
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Atrovent Hfa (ipratropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=170e98ef-5560-4068-be7d-e649068eb884) |
 | 2026-11-24 | 「（共 7 張有效許可證，皆為單方；其餘 2 張為 HK-51066 IPRAVE」→「（含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「且香港已有 7 張有效許可證」→ 註冊情況指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 7 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

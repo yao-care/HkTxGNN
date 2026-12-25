@@ -107,6 +107,23 @@ TxGNN 模型預測它可能對**嚴重非增殖性糖尿病視網膜病變 (Seve
 
 ---
 
+<!-- review:begin hk-lf-20261225-zinc_chloride-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Zinc Chloride 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | copper chloride; manganese chloride; potassium iodide; sodium fluoride; sodium selenite; zinc chloride | 1 |
+| 有效成分組合（註冊名單原文） | chromic chloride; copper chloride; ferric chloride; manganese chloride; potassium iodide; sodium fluoride; sodium molybdate; sodium selenite; zinc chloride | 1 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 2 |
+| 製劑類別 | 複方 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-zinc_chloride-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫共記錄 76 項交互作用，多數為輕度。較值得注意的是中度交互作用，包括 Tetracycline、Minocycline、Levofloxacin（鋅可能降低這些藥物的吸收）。輕度交互作用包括多種皮質類固醇（Hydrocortisone、Prednisone、Dexamethasone 等）及免疫抑制劑／生物製劑（Azathioprine、Adalimumab、Abatacept 等）。
@@ -142,6 +159,7 @@ TxGNN 模型預測它可能對**嚴重非增殖性糖尿病視網膜病變 (Seve
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: zinc sulfate prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49698d00-f44b-4b1f-ae34-6b9067911757) |
 | 2026-11-24 | 「兩張許可證皆為單一成分、有效狀態，持有者為 Fresenius Kabi Hon」→「上表許可證皆為複方（微量元素輸注用濃縮液），持有者為 Fre」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-24 | 「在香港以單一成分許可證上市，」→「在香港以含本藥成分的複方許可證上市，」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

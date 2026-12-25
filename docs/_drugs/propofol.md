@@ -87,6 +87,25 @@ Propofol 是 GABA-A 受體的正向別構調節劑。增強 GABA 抑制作用，
 | [27454834](https://pubmed.ncbi.nlm.nih.gov/27454834/) | 2016 | Review | Expert Rev Neurother | 說明 propofol 用於超難治型偏頭痛的藥物特性 |
 | [10759925](https://pubmed.ncbi.nlm.nih.gov/10759925/) | 2000 | 臨床報告 | Headache | 門診頭痛中心使用靜脈 propofol 治療難治型偏頭痛的經驗 |
 
+<!-- review:begin hk-lt-20261225-propofol-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Propofol 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02287181](https://clinicaltrials.gov/study/NCT02287181) | A Phase IV Study Investigating the Effects of Remifentanil Concentrations on Propofol Requirements for Loss of Consciousness, Response to Painful Stim… | Phase 4 | Completed | 100 | Queen Mary Hospital | 2015-02 – 2015-08 |
+| [NCT04475705](https://clinicaltrials.gov/study/NCT04475705) | Propofol vs Sevo for Paediatric Tumor Surgery | Phase 4 | Recruiting | 100 | Hong Kong Children's Hospital | 2021-01-11 – 2028-07 |
+| [NCT03058341](https://clinicaltrials.gov/study/NCT03058341) | Effect of Total Intravenous Anaesthesia With Propofol on Postoperative Pain After Bilateral Third Molar Surgery | Phase 4 | Completed | 96 | The University of Hong Kong | 2016-12-23 – 2018-03-30 |
+| [NCT03597997](https://clinicaltrials.gov/study/NCT03597997) | Effects of TIVA With Propofol Versus Inhalational Anaesthesia on Postoperative Pain After Hepatectomy | Phase 4 | Completed | 90 | Queen Mary Hospital · The University of Hong Kong | 2018-08-27 – 2021-12-01 |
+| [NCT04002271](https://clinicaltrials.gov/study/NCT04002271) | Total Knee Replacement TIVA With Robotic Arm Assisted | Phase 4 | Withdrawn | 0 | Queen Mary Hospital · The University of Hong Kong | 2020-07-22 – 2024-05-31 |
+| [NCT04540666](https://clinicaltrials.gov/study/NCT04540666) | VR Sedation in Third Molar Surgery | N/A | Unknown | 40 | Queen Mary Hospital | 2020-09-01 – 2024-09-30 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 6 項，表中列出 6 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-propofol-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -100,6 +119,24 @@ Propofol 是 GABA-A 受體的正向別構調節劑。增強 GABA 抑制作用，
 | HK-49677 | PROPOFOL-LIPURO INJ 1% | 單一成分 | B. BRAUN MEDICAL (HK) LTD | 有效 |
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-propofol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Propofol 在資料中有 5 項註冊，其中 5 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | propofol | 5 |
+| 註冊證持有商 | B. BRAUN MEDICAL (HK) LTD | 3 |
+| 註冊證持有商 | ASPEN PHARMACARE ASIA LIMITED O/B ASPEN PHARMACARE ASIA LIMITED | 1 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 1 |
+| 製劑類別 | 單一成分 | 5 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 5 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-propofol-1 -->
 
 ## 安全性考量
 
@@ -139,11 +176,13 @@ Propofol 是 GABA-A 受體的正向別構調節劑。增強 GABA 抑制作用，
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Diprivan (propofol) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3105799-a4b6-f3f4-e6e2-b2b29bbdb538) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 5 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 6 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

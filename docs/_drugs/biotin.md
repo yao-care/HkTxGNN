@@ -104,6 +104,29 @@ TxGNN 模型（深度學習）的高分可能反映模型在相關疾病之間�
 
 ---
 
+<!-- review:begin hk-lf-20261225-biotin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Biotin 在資料中有 5 項註冊，其中 5 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | DL-methionine; biotin; chlorphenamine maleate; nicotinamide; pyridoxine hydrochloride; riboflavin | 1 |
+| 有效成分組合（註冊名單原文） | biotin; cyanocobalamin; folic acid; nicotinamide; pyridoxine hydrochloride; riboflavin sodium phosphate; sodium ascorbate; sodium pantothenate; thiamine nitrate | 1 |
+| 有效成分組合（註冊名單原文） | ascorbic acid; biotin; cocarboxylase tetrahydrate; colecalciferol; cyanocobalamin; folic acid; glycine; glycocholic acid; nicotinamide; pantothenic acid; pyridoxine hydrochloride; retinol (as palmitate); riboflavin; soya phosphatides; vitamin E (as dl-alpha tocopherol) | 1 |
+| 有效成分組合（註冊名單原文） | arginine hydrochloride; biotin; bisbentiamine; calcium glycerophosphate; calcium pantothenate; choline bitartrate; copper sulfate; cyanocobalamin; dextrin; ergocalciferol; folic acid; gelatin hydrolysate; histidine hydrochloride; isoleucine; leucine; lysine hydrochloride; magnesium sulfate; manganese sulfate; nicotinamide; phytomenadione; potassium chloride; potassium iodide; pyridoxine hydrochloride; riboflavin; rice bran oil; sodium ascorbate; sodium dihydrogen phosphate dihydrate; sodium ferrous citrate; threonine; tryptophan; valine; vitamin A; vitamin E (as tocoferil acetate); zinc sulfate | 1 |
+| 有效成分組合（註冊名單原文） | arginine (as hydrochloride); biotin; calcium glycerophosphate; calcium pantothenate; choline bitartrate; colecalciferol; copper sulfate pentahydrate; cyanocobalamin; dextrin; folic acid; gelatin hydrolysate; histidine hydrochloride; isoleucine; leucine; lysine hydrochloride; magnesium sulphate heptahydrate; manganese sulfate monohydrate; nicotinic acid; phytomenadione; potassium acetate; potassium chloride; potassium dihydrogen phosphate; potassium iodide; pyridoxine hydrochloride; riboflavin; rice bran oil; sodium ascorbate; sodium ferrous citrate; thiamine hydrochloride; threonine; tryptophan; valine; vitamin A; vitamin E (as dl-alpha tocoferil acetate); zinc sulfate heptahydrate | 1 |
+| 註冊證持有商 | OTSUKA PHARMACEUTICAL (H.K.) LIMITED | 2 |
+| 註冊證持有商 | WILCOME PHARMACEUTICAL CO LTD | 1 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 1 |
+| 註冊證持有商 | BAXTER HEALTHCARE LIMITED | 1 |
+| 製劑類別 | 複方 | 5 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 5 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-biotin-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自知識圖譜關聯，並非仿單內容，僅供參考）：腎臟病、腎結石、急性尿酸腎病變、高鈣血症、副甲狀腺功能亢進、纖維性骨炎、腎鈣質沉著症、磷代謝疾病、類肉瘤病、輸尿管積膿、便秘、溶骨性骨轉移病灶。
@@ -126,6 +149,19 @@ TxGNN 模型（深度學習）的高分可能反映模型在相關疾病之間�
 - 針對生物素與功能性消化不良進行系統性文獻回顧，確認是否存在直接證據
 - 確認給藥途徑與劑型是否適合此新適應症（目前香港許可證多為注射劑與複方營養產品）
 - 若有初步證據，再設計小型探索性臨床研究
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 5 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

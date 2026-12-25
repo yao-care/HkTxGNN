@@ -111,6 +111,33 @@ TxGNN 模型預測它可能對**室中隔動脈瘤 (Interventricular Septum Aneu
 
 ---
 
+<!-- review:begin hk-lf-20261225-thymol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Thymol 在資料中有 15 項註冊，其中 15 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | borneol; camphor; menthol; methyl salicylate; thymol | 4 |
+| 有效成分組合（註冊名單原文） | camphor; chlorphenamine maleate; menthol; methyl salicylate; nonivamide; thymol | 3 |
+| 有效成分組合（註冊名單原文） | acriflavinium chloride; allantoin; lignocaine hydrochloride; thymol | 2 |
+| 有效成分組合（註冊名單原文） | camphor; chlorphenamine maleate; levomenthol; methyl salicylate; nonivamide; thymol | 2 |
+| 有效成分組合（註冊名單原文） | allantoin; aminoacridine hydrochloride; lignocaine hydrochloride; thymol | 1 |
+| 有效成分組合（註冊名單原文） | camphor; menthol; methyl salicylate; nonivamide; thymol | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 2 項 | 2 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 3 |
+| 註冊證持有商 | MEYER PHARMACEUTICALS LTD | 2 |
+| 註冊證持有商 | MEDIPHARMA LTD | 2 |
+| 註冊證持有商 | EUGENPHARM INTERNATIONAL LIMITED | 2 |
+| 註冊證持有商 | KOBAYASHI PHARMACEUTICAL (HONG KONG) COMPANY LIMITED | 2 |
+| 註冊證持有商 | 其餘 3 項 | 4 |
+| 製劑類別 | 複方 | 15 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 15 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-thymol-1 -->
+
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。
@@ -141,6 +168,7 @@ TxGNN 模型預測它可能對**室中隔動脈瘤 (Interventricular Septum Aneu
 |------|------|------|------|
 | 2026-11-24 | 「等單方製劑上市，」→「等複方製劑上市，」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-24 | 「（共 15 張，皆為有效單方許可證）」→「（含本藥成分的許可證皆為複方，張數與狀態」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 15 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

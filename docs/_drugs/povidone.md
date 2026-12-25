@@ -104,6 +104,30 @@ TxGNN 模型預測它可能對**先天性魚鱗癬樣紅皮症 (Congenital Ichth
 
 ---
 
+<!-- review:begin hk-lf-20261225-povidone-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Povidone 在資料中有 5 項註冊，其中 5 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | povidone | 1 |
+| 有效成分組合（註冊名單原文） | polyvinyl alcohol; povidone | 1 |
+| 有效成分組合（註冊名單原文） | naphazoline hydrochloride; povidone | 1 |
+| 有效成分組合（註冊名單原文） | polyvinyl alcohol; povidone; tetryzoline hydrochloride | 1 |
+| 有效成分組合（註冊名單原文） | polyvinyl alcohol; povidone; sodium chloride | 1 |
+| 註冊證持有商 | ZUELLIG PHARMA LIMITED | 2 |
+| 註冊證持有商 | WELL FAVOURED LTD | 1 |
+| 註冊證持有商 | HITPHARM PHARMACEUTICAL CO LTD | 1 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 1 |
+| 製劑類別 | 複方 | 4 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 5 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-povidone-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關疾病（非仿單內容）**：知識圖譜中，Povidone 與下列疾病存在禁忌關聯：癲癇、肝病、膽囊疾病、呼吸衰竭、房室分離、房室傳導阻滯、心臟傳導阻滯。這些關聯並非來自仿單，臨床意義需另行查證，且可能與全身性給藥而非眼用滴劑有關。
@@ -137,6 +161,7 @@ TxGNN 模型預測它可能對**先天性魚鱗癬樣紅皮症 (Congenital Ichth
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「以上 5 張均為有效的單方許可證，」→「上表許可證包括單一成分與複方製劑，」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 5 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

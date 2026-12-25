@@ -79,6 +79,21 @@ TxGNN 模型的首位預測為罕見的骨骼發育異常症候群，但這些�
 | [9890680](https://pubmed.ncbi.nlm.nih.gov/9890680/) | 1998 | 回顧（兒童毒性） | Clin Rheumatol | 描述兒童風濕科病人抗風濕與消炎藥的長期毒性 |
 | [2185374](https://pubmed.ncbi.nlm.nih.gov/2185374/) | 1990 | 藥物治療概述 | Kinderarztliche Praxis | 介紹幼年慢性關節炎藥物治療，含 piroxicam |
 
+<!-- review:begin hk-lt-20261225-piroxicam-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Piroxicam 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT06727734](https://clinicaltrials.gov/study/NCT06727734) | Levonorgestrel-piroxicam Versus Ulipristal Acetate for Emergency Contraception | Phase 3 | Recruiting | 980 | The Family Planning Association of Hong Kong | 2025-01-18 – 2027-10 |
+| [NCT03614494](https://clinicaltrials.gov/study/NCT03614494) | Piroxicam and Levonorgestrel Co-treatment for Emergency Contraception | Phase 2/3 | Completed | 860 | Queen Mary Hospital · The Family Planning Association of Hong Kong | 2018-08-20 – 2022-10-05 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-piroxicam-1 -->
+
 ## 香港上市資訊
 
 下表為資料中列出的主要許可證（含本藥成分的許可證皆為單一成分；張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表），資料未載明核准適應症文字與劑型：
@@ -110,6 +125,27 @@ TxGNN 模型的首位預測為罕見的骨骼發育異常症候群，但這些�
 > **查核更正（2026-11-24）**：原文為「所有已列許可證皆為單一成分製劑、狀態有效。」。措辭調整：原句講的是上表列出的許可證（確實都是單一成分、現行註冊），不是本藥全部許可證；本藥全部張數與有效張數見快速總覽。依據：[HkTxGNN 許可證事實層（衞生署藥劑製品註冊名單 DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-wording-20261124-piroxicam-1 -->
+
+<!-- review:begin hk-lf-20261225-piroxicam-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Piroxicam 在資料中有 53 項註冊，其中 52 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | piroxicam | 52 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 8 |
+| 註冊證持有商 | WILSON TRADING COMPANY LIMITED | 6 |
+| 註冊證持有商 | HITPHARM PHARMACEUTICAL CO LTD | 5 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 4 |
+| 註冊證持有商 | CHRISTO PHARM LTD | 3 |
+| 註冊證持有商 | 其餘 18 項 | 26 |
+| 製劑類別 | 單一成分 | 52 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 52 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-piroxicam-1 -->
 
 ## 安全性考量
 
@@ -146,6 +182,8 @@ TxGNN 模型的首位預測為罕見的骨骼發育異常症候群，但這些�
 | 2026-11-24 | 「下表為資料中列出的主要許可證（共至少 20 張，清單可能不完整），資料未載明核准」→「下表為資料中列出的主要許可證（含本藥成分的許可證皆為單一成分」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: piroxicam prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41425352-2a59-43ef-bccc-f8cc69e72be4) |
 | 2026-11-24 | 「所有已列許可證皆為單一成分製劑、狀態有效。」→「上表所列許可證皆為單一成分製劑，狀態見表中「狀態」欄。」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [HkTxGNN 許可證事實層（衞生署藥劑製品註冊名單 DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 52 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -109,6 +109,24 @@ TxGNN 模型預測分數最高的是**三叉神經腫瘤 (trigeminal nerve neopl
 
 <!-- review:end hk-lic-20261201s-phenytoin-1 -->
 
+<!-- review:begin hk-lf-20261225-phenytoin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Phenytoin 在資料中有 5 項註冊，其中 5 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | phenytoin sodium | 4 |
+| 有效成分組合（註冊名單原文） | phenytoin | 1 |
+| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 4 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 1 |
+| 製劑類別 | 單一成分 | 5 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 5 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-phenytoin-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關係**（非仿單內容）：長 QT 症候群、尖端扭轉型心室頻脈、肝衰竭、肝病、腎臟病、紫質症、血小板減少、嗜中性白血球減少、顆粒性白血球缺乏症、全身性紅斑狼瘡、糖尿病與酮酸中毒、高血糖、低血壓、肝性腦病變、阻塞性睡眠呼吸中止症等。
@@ -143,6 +161,7 @@ TxGNN 模型預測分數最高的是**三叉神經腫瘤 (trigeminal nerve neopl
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Extended Phenytoin Sodium (phenytoin sodium) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=363cd347-d25e-42b9-9ce7-30642f3cb353) |
 | 2026-12-01 | 「5 張均單一成分、有效」→「上表所列均為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 5 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

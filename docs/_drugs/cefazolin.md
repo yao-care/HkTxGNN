@@ -73,6 +73,21 @@ TxGNN 模型預測它可能對**感染性中耳炎 (infectious otitis media)** �
 | [39567876](https://pubmed.ncbi.nlm.nih.gov/39567876/) | 2025 | 病例報告/系列 | Ann Otol Rhinol Laryngol | 兒童 Gradenigo 症候群（中耳炎併發症）使用 ceftazidime 加 cefazolin 經驗性治療，無法單獨評估 cefazolin 的作用 |
 | [3742953](https://pubmed.ncbi.nlm.nih.gov/3742953/) | 1986 | Review | Clin Pharm | Stevens-Johnson 症候群的處置回顧；病例曾因中耳炎使用抗生素，與 cefazolin 療效無直接關聯 |
 
+<!-- review:begin hk-lt-20261225-cefazolin-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Cefazolin 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02593201](https://clinicaltrials.gov/study/NCT02593201) | The Efficacy of Prolonged Antibiotic Therapy for the Prevention of Relapsing Peritonitis in Peritoneal Dialysis Patients With High Dialysis Effluent B… | Phase 4 | Completed | 358 | Department of Medicine & Therapeutics, Prince of Wales Hospital | 2016-02-26 – 2019-06-30 |
+| [NCT03675854](https://clinicaltrials.gov/study/NCT03675854) | Defining the Optimal Duration of Treatment for "Low-Risk" Peritoneal Dialysis-Related Peritonitis | Phase 4 | Withdrawn | 0 | Department of Medicine & Therapeutics, Prince of Wales Hospital | 2019-01-01 – 2019-09-30 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-cefazolin-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -84,6 +99,24 @@ TxGNN 模型預測它可能對**感染性中耳炎 (infectious otitis media)** �
 | HK-47264 | CEFAZOLIN SODIUM FOR INJ 1G | 單一成分 | THE UNITED LABORATORIES LTD | 有效 |
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-cefazolin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Cefazolin 在資料中有 3 項註冊，其中 3 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | cefazolin (as sodium) | 3 |
+| 註冊證持有商 | KAI YUEN PHARMACEUTICAL CO | 1 |
+| 註冊證持有商 | YUNG SHIN CO LTD | 1 |
+| 註冊證持有商 | THE UNITED LABORATORIES LTD | 1 |
+| 製劑類別 | 單一成分 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 3 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-cefazolin-1 -->
 
 ## 安全性考量
 
@@ -109,11 +142,13 @@ TxGNN 模型預測它可能對**感染性中耳炎 (infectious otitis media)** �
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 3 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

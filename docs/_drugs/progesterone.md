@@ -82,6 +82,21 @@ TxGNN 模型預測它可能對**乳房纖維囊腫病 (breast fibrocystic diseas
 | [7788004](https://pubmed.ncbi.nlm.nih.gov/7788004/) | 1995 | Cohort | Eur J Endocrinol | 檢視甲狀腺荷爾蒙在纖維囊腫病的角色 |
 | [28598826](https://pubmed.ncbi.nlm.nih.gov/28598826/) | 2017 | 隨機對照 | Breast Dis | 評估 metformin（非黃體素）對纖維囊腫變化的影響 |
 
+<!-- review:begin hk-lt-20261225-progesterone-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Progesterone 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02491437](https://clinicaltrials.gov/study/NCT02491437) | A Study Comparing the Efficacy, Safety and Tolerability of Oral Dydrogesterone 30 mg Daily Versus Crinone 8% Intravaginal Progesterone Gel 90 mg Daily… | Phase 3 | Completed | 1034 | Queen Mary Hospital | 2015-07 – 2017-05 |
+| [NCT03540225](https://clinicaltrials.gov/study/NCT03540225) | Vaginal Progesterone for the Prevention of Preterm Birth in Twins | Phase 3 | Withdrawn | 0 | Kwong Wah Hospital · Prince of Wales Hospital · Princess Margaret Hospital，另有 1 間 | 2020-04 – 2022-12 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-progesterone-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -105,6 +120,26 @@ TxGNN 模型預測它可能對**乳房纖維囊腫病 (breast fibrocystic diseas
 > **查核更正（2026-11-24）**：原文為「目前香港共有 9 張有效的單一成分許可證」。已更正：衞生署藥物辦公室註冊藥劑製品名單（2026-11-13 版）另有 HK-69288 屬於本藥的現行註冊（2026-03 版名單之後新增），原本沒有收進本頁資料（2026-11-17 核對）。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261117-progesterone-1 -->
+
+<!-- review:begin hk-lf-20261225-progesterone-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Progesterone 在資料中有 10 項註冊，其中 10 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | progesterone | 10 |
+| 註冊證持有商 | BESINS HEALTHCARE CHINA INVESTMENTS LIMITED | 4 |
+| 註冊證持有商 | FERRING PHARMACEUTICALS LTD | 2 |
+| 註冊證持有商 | HANG LUNG TRADING (H.K.) CO | 2 |
+| 註冊證持有商 | MERCK PHARMACEUTICAL (HK) LIMITED | 1 |
+| 註冊證持有商 | ZUELLIG PHARMA LIMITED | 1 |
+| 製劑類別 | 單一成分 | 10 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 10 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-progesterone-1 -->
 
 ## 安全性考量
 
@@ -135,6 +170,8 @@ TxGNN 模型預測它可能對**乳房纖維囊腫病 (breast fibrocystic diseas
 |------|------|------|------|
 | 2026-11-24 | 「目前香港共有 9 張有效的單一成分許可證」→「目前香港含本藥成分的許可證皆為單一成分（張數見本頁快速總覽與」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 10 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

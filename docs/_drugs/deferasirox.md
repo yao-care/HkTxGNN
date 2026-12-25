@@ -73,6 +73,21 @@ TxGNN 模型預測它可能對 **HIV 感染 (HIV infectious disease)** 有效，
 | [34550543](https://pubmed.ncbi.nlm.nih.gov/34550543/) | 2021 | 前臨床／機轉研究 | Journal of Neurovirology | 內溶酶體鐵可增加 Tat 寡聚化與 β-catenin 表現，限制 Tat 介導的 HIV-1 LTR 轉錄活化 |
 | [16529348](https://pubmed.ncbi.nlm.nih.gov/16529348/) | 2006 | Review | Journal of the American Pharmacists Association | 新藥概述（含 deferasirox），無 HIV 特異性證據 |
 
+<!-- review:begin hk-lt-20261225-deferasirox-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Deferasirox 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00171821](https://clinicaltrials.gov/study/NCT00171821) | A Study Assessing the Efficacy and Safety of Deferasirox in Patients With Transfusion-dependent Iron Overload | Phase 3 | Completed | 1784 | Novartis Investigative Site | 2005-04 – 2010-07 |
+| [NCT00940602](https://clinicaltrials.gov/study/NCT00940602) | Myelodysplastic Syndromes (MDS) Event Free Survival With Iron Chelation Therapy Study | Phase 2 | Completed | 225 | Novartis Investigative Site | 2010-03-22 – 2018-02-27 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-deferasirox-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -96,6 +111,23 @@ TxGNN 模型預測它可能對 **HIV 感染 (HIV infectious disease)** 有效，
 > **查核更正（2026-12-01）**：原文為「（本藥共有 7 張有效許可證，」。已更正：HK-64787、HK-64785 已不列於衞生署藥物辦公室的註冊藥劑製品名單，網上藥物資料庫也查不到，已不是現行註冊（2026-11-17 核對）。 2026-12-01 更新：拿掉寫死的許可證張數與狀態字樣，最新情況見本頁快速總覽與許可證表。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html)。
 
 <!-- review:end hk-lic-20261117-deferasirox-1 -->
+
+<!-- review:begin hk-lf-20261225-deferasirox-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Deferasirox 在資料中有 7 項註冊，其中 5 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | deferasirox | 5 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 3 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 2 |
+| 製劑類別 | 單一成分 | 5 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 5 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-deferasirox-1 -->
 
 ## 安全性考量
 
@@ -133,6 +165,8 @@ TxGNN 模型預測它可能對 **HIV 感染 (HIV infectious disease)** 有效，
 |------|------|------|------|
 | 2026-12-01 | 「（本藥共有 7 張有效許可證，」→「（本藥的許可證中 HK-64787、HK-64785 已註銷」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Exjade (deferasirox) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3495a70c-870c-4968-940e-8baea152cf85) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 5 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

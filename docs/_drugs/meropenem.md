@@ -83,6 +83,20 @@ TxGNN 模型預測它可能對**細菌性關節炎 (bacterial arthritis)** 有�
 | [37713001](https://pubmed.ncbi.nlm.nih.gov/37713001/) | 2024 | 抗藥性監測 | Eur J Orthop Surg Traumatol | 開發中國家成人非脊椎骨科感染的經驗性抗生素選擇 |
 | [33857030](https://pubmed.ncbi.nlm.nih.gov/33857030/) | 2021 | 體外研究 | J Bone Joint Surg Am | meropenem 等抗生素在骨水泥中的熱穩定性與釋放動力學 |
 
+<!-- review:begin hk-lt-20261225-meropenem-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Meropenem 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05393505](https://clinicaltrials.gov/study/NCT05393505) | Fast-track Blood Test for Suspected Fever by Deficiency of a Kind of White Blood Cells As Main Defense Against Infection | Phase 4 | Unknown | 344 | Queen Mary Hospital | 2022-10-24 – 2025-06-30 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 1 項，表中列出 1 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-meropenem-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -106,6 +120,29 @@ TxGNN 模型預測它可能對**細菌性關節炎 (bacterial arthritis)** 有�
 > **查核更正（2026-11-24）**：原文為「目前共有 16 張許可證，全部有效」。已更正：衞生署藥物辦公室註冊藥劑製品名單（2026-11-13 版）另有 HK-69011、HK-69012 屬於本藥的現行註冊（2026-03 版名單之後新增），原本沒有收進本頁資料（2026-11-17 核對）。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261117-meropenem-1 -->
+
+<!-- review:begin hk-lf-20261225-meropenem-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Meropenem 在資料中有 18 項註冊，其中 18 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | meropenem | 17 |
+| 有效成分組合（註冊名單原文） | meropenem; vaborbactam | 1 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 2 |
+| 註冊證持有商 | JINDUN PHARMA (H.K.) LIMITED | 2 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 2 |
+| 註冊證持有商 | UNITED ITALIAN CORP (HK) LTD | 2 |
+| 註冊證持有商 | AUROBINDO PHARMA LIMITED | 2 |
+| 註冊證持有商 | 其餘 5 項 | 8 |
+| 製劑類別 | 單一成分 | 17 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 18 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-meropenem-1 -->
 
 ## 安全性考量
 
@@ -137,6 +174,8 @@ TxGNN 模型預測它可能對**細菌性關節炎 (bacterial arthritis)** 有�
 |------|------|------|------|
 | 2026-11-24 | 「目前共有 16 張許可證，全部有效」→「目前含本藥成分的許可證張數與有效張數見本頁快速總」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: meropenem prescribing information, Civica, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0075b72-c3cc-f844-e053-2a95a90a417f) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 18 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -83,6 +83,25 @@ TxGNN 的高分（0.9982）僅是計算預測。唯一連結的文獻是另一�
 
 ---
 
+<!-- review:begin hk-lt-20261225-dabigatran_etexilate-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Dabigatran Etexilate 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04045093](https://clinicaltrials.gov/study/NCT04045093) | Dabigatran for Mitral Stenosis Atrial Fibrillation | Phase 4 | Suspended | 370 | The University of Hong Kong / Queen Mary Hospital | 2020-10-22 – 2027-09-30 |
+| [NCT00262600](https://clinicaltrials.gov/study/NCT00262600) | Randomized Evaluation of Long Term Anticoagulant Therapy (RE-LY) With Dabigatran Etexilate | Phase 3 | Completed | 18113 | 1160.26.1001 Boehringer Ingelheim Investigational Site · 1160.26.1002 Boehringer Ingelheim Investigational Site · 1160.26.1003 Boehringer Ingelheim Investigational Site，另有 1 間 | 2005-12 |
+| [NCT00808067](https://clinicaltrials.gov/study/NCT00808067) | RELY-ABLE Long Term Multi-center Extension of Dabigatran Treatment in Patients With Atrial Fibrillation Who Completed RE-LY Trial | Phase 3 | Completed | 5897 | 1160.71.1003 Boehringer Ingelheim Investigational Site · 1160.71.1004 Boehringer Ingelheim Investigational Site | 2008-11 – 2012-12 |
+| [NCT02239120](https://clinicaltrials.gov/study/NCT02239120) | Dabigatran Etexilate for Secondary Stroke Prevention in Patients With Embolic Stroke of Undetermined Source (RE-SPECT ESUS) | Phase 3 | Completed | 5390 | Prince of Wales Hospital · Pamela Youde Nethersole Eastern Hospital · Queen Mary Hospital | 2014-11-27 – 2018-08-14 |
+| [NCT02164864](https://clinicaltrials.gov/study/NCT02164864) | Evaluation of Dual Therapy With Dabigatran vs. Triple Therapy With Warfarin in Patients With AF That Undergo a PCI With Stenting (REDUAL-PCI) | Phase 3 | Completed | 2725 | Prince of Wales Hosp, Dept of Med & Therapeutics · Princess Margaret Hospital · Queen Elizabeth Hospital，另有 1 間 | 2014-07-22 – 2017-06-05 |
+| [NCT03240120](https://clinicaltrials.gov/study/NCT03240120) | A Study of Dabigatran Etexilate as Primary Treatment of Malignancy Associated Venous Thromboembolism | Phase 3 | Unknown | 99 | The University of Hong Kong | 2017-09-01 – 2021-12-31 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 6 項，表中列出 6 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-dabigatran_etexilate-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -108,6 +127,23 @@ TxGNN 的高分（0.9982）僅是計算預測。唯一連結的文獻是另一�
 <!-- review:end hk-lic-20261201s-dabigatran_etexilate-1 -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-dabigatran_etexilate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Dabigatran Etexilate 在資料中有 6 項註冊，其中 6 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | dabigatran etexilate (as mesilate) | 6 |
+| 註冊證持有商 | BOEHRINGER INGELHEIM (HK) LTD | 3 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 3 |
+| 製劑類別 | 單一成分 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-dabigatran_etexilate-1 -->
 
 ## 安全性考量
 
@@ -141,6 +177,8 @@ TxGNN 的高分（0.9982）僅是計算預測。唯一連結的文獻是另一�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Dabigatran (dabigatran etexilate) prescribing information, AvPAK](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39ac558a-b375-f3c1-e063-6394a90aa901) |
 | 2026-12-01 | 「另有 HK-68585，共 6 張有效」→「上表未列的另有 HK-68585」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 6 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

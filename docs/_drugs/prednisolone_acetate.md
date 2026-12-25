@@ -103,6 +103,31 @@ TxGNN 模型預測它可能對**結膜濾泡增生症 (Conjunctival Folliculosis
 | [21434554](https://pubmed.ncbi.nlm.nih.gov/21434554/) | 2011 | 個案報告 | Indian J Tuberc | 原發性結膜結核被誤診為過敏性結膜炎，使用 1% prednisolone acetate 後無改善 |
 | [12931748](https://pubmed.ncbi.nlm.nih.gov/12931748/) | 2003 | 世代研究 | Asian Pac J Allergy Immunol | 泰國春季角結膜炎的臨床特徵與治療結果，嚴重病例使用局部類固醇 |
 
+<!-- review:begin hk-lt-20261225-prednisolone_acetate-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Prednisolone Acetate 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03082092](https://clinicaltrials.gov/study/NCT03082092) | Pre-operative Intravenous Steroid in Total Knee Replacement for Pain Relief and Recovery | Phase 4 | Completed | 60 | Queen Elizabeth Hospital | 2017-06-01 – 2019-06-01 |
+| [NCT06472219](https://clinicaltrials.gov/study/NCT06472219) | PREDICATE Trial For Respiratory Tract Infections | Phase 3 | Recruiting | 1300 | Queen Mary Hospital | 2024-12-23 – 2028-12-08 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | Princess Margaret Hospital ( Site 3202) · Queen Mary Hospital ( Site 3201) | 2025-01-27 – 2032-03-29 |
+| [NCT01724021](https://clinicaltrials.gov/study/NCT01724021) | A Study of Participant Preference With Subcutaneous Versus Intravenous MabThera/Rituxan in Participants With CD20+ Diffuse Large B-Cell Lymphoma or CD… | Phase 3 | Completed | 743 | Hong Kong | 2012-12 – 2015-01 |
+| [NCT00430677](https://clinicaltrials.gov/study/NCT00430677) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 2/3 | Terminated | 423 | Local Institution | 2007-06 – 2011-08 |
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | Hong Kong Children's Hospital | 2017-08-08 – 2034-09-30 |
+| [NCT06143891](https://clinicaltrials.gov/study/NCT06143891) | A Study to Test an Oral Medicine, Belumosudil, in Combination With Corticosteroids in Participants at Least 12 Years of Age With Newly Diagnosed Chron… | Phase 3 | Active Not Recruiting | 260 | Investigational Site Number : 3440001 | 2024-01-23 – 2028-09-29 |
+| [NCT03902912](https://clinicaltrials.gov/study/NCT03902912) | Effect of Prednisolone Treatment on Uterine Natural Killer Cells | Phase 3 | Recruiting | 84 | The Chinese University of Hong Kong | 2019-07-30 – 2028-04-30 |
+| [NCT00562965](https://clinicaltrials.gov/study/NCT00562965) | Study Comparing Inotuzumab Ozogamicin In Combination With Rituximab Versus Defined Investigator's Choice In Follicular Non-Hodgkin's Lymphoma (NHL) | Phase 3 | Terminated | 29 | Prince of Wales Hospital · Queen Mary Hospital | 2007-11 – 2011-04 |
+| [NCT07190300](https://clinicaltrials.gov/study/NCT07190300) | TulmiSTAR-02: A Phase I/II Open-label Study of Tulmimetostat in Combination With Darolutamide vs. Darolutamide, and Tulmimetostat With Abiraterone in… | Phase 1/2 | Recruiting | 181 | Novartis Investigative Site | 2026-01-13 – 2032-08-02 |
+| [NCT03286634](https://clinicaltrials.gov/study/NCT03286634) | ASIA Down Syndrome Acute Lymphoblastic Leukemia 2016 | Phase 2 | Active Not Recruiting | 60 | Prince of Wales Hospital | 2017-04-18 – 2033-03-31 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 15 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-prednisolone_acetate-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -115,6 +140,27 @@ TxGNN 模型預測它可能對**結膜濾泡增生症 (Conjunctival Folliculosis
 | HK-67882 | SUROLAN EAR DROPS AND CUTANEOUS SUSPENSION (VET) | 複方 | DCH AURIGA (HONG KONG) LIMITED - UNIVERSAL DIVISION | 有效 |
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-prednisolone_acetate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Prednisolone Acetate 在資料中有 4 項註冊，其中 4 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | prednisolone acetate | 2 |
+| 有效成分組合（註冊名單原文） | miconazole nitrate; polymyxin B sulfate; prednisolone acetate | 2 |
+| 註冊證持有商 | ALLERGAN HONG KONG LIMITED | 1 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 1 |
+| 註冊證持有商 | ALFAMEDIC LIMITED | 1 |
+| 註冊證持有商 | DCH AURIGA (HONG KONG) LIMITED - UNIVERSAL DIVISION | 1 |
+| 製劑類別 | 單一成分 | 2 |
+| 製劑類別 | 複方 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 4 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-prednisolone_acetate-1 -->
 
 ## 安全性考量
 
@@ -142,11 +188,13 @@ TxGNN 模型預測它可能對**結膜濾泡增生症 (Conjunctival Folliculosis
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 4 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

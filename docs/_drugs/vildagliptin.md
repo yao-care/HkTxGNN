@@ -70,6 +70,23 @@ ChEMBL（EMBL-EBI）收錄的 Vildagliptin 作用機轉（非官方翻譯）：�
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-vildagliptin-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Vildagliptin 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01528254](https://clinicaltrials.gov/study/NCT01528254) | VERIFY:A Study to Compare Combination Regimen With Vildagliptin & Metformin Versus Metformin in Treatment-naïve Patients With Type 2 Diabetes Mellitus | Phase 4 | Completed | 2004 | Novartis Investigative Site | 2012-03-30 – 2019-04-04 |
+| [NCT01766778](https://clinicaltrials.gov/study/NCT01766778) | Early add-on Vildagliptin in Patients With Type 2 Diabetes Inadequately Controlled by Metformin | Phase 4 | Completed | 117 | Novartis Investigative Site | 2013-05-13 – 2015-10-22 |
+| [NCT05102149](https://clinicaltrials.gov/study/NCT05102149) | Study to Evaluate the Safety and Efficacy of PB-201 in Treatment-naive Patients With Type 2 Diabetes Mellitus | Phase 3 | Unknown | 672 | The Chinese University of Hong Kong, Prince of Wales Hospital · The University of Hong Kong, Queen Mary Hospital | 2021-09-30 – 2025-04 |
+| [NCT01224366](https://clinicaltrials.gov/study/NCT01224366) | Efficacy and Safety of Vildagliptin as add-on Therapy to Insulin in Patients With Type 2 Diabetes Mellitus | Phase 3 | Completed | 448 | Novartis Investigative Site #1 · Novartis Investigative Site #2 | 2010-09 – 2011-10 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 4 項，表中列出 4 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-vildagliptin-1 -->
+
 ## 香港上市資訊
 
 本藥於香港的許可證包括單一成分製劑與 GALVUS MET 等與 metformin 的複方（張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表）。以下列出 5 張主要許可證（許可證資料未載明核准適應症文字及劑型）：
@@ -93,6 +110,29 @@ ChEMBL（EMBL-EBI）收錄的 Vildagliptin 作用機轉（非官方翻譯）：�
 上表列出其中 5 張（共 22 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-vildagliptin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Vildagliptin 在資料中有 22 項註冊，其中 22 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | vildagliptin | 11 |
+| 有效成分組合（註冊名單原文） | metformin hydrochloride; vildagliptin | 11 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 11 |
+| 註冊證持有商 | APT PHARMA LIMITED | 2 |
+| 註冊證持有商 | STADA PHARMACEUTICALS (ASIA) LIMITED | 2 |
+| 註冊證持有商 | CHEMILL PHARMA LIMITED | 1 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 1 |
+| 註冊證持有商 | 其餘 5 項 | 5 |
+| 製劑類別 | 單一成分 | 11 |
+| 製劑類別 | 複方 | 11 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 22 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-vildagliptin-1 -->
 
 ## 安全性考量
 
@@ -124,6 +164,8 @@ ChEMBL（EMBL-EBI）收錄的 Vildagliptin 作用機轉（非官方翻譯）：�
 |------|------|------|------|
 | 2026-11-24 | 「本藥於香港共有 19 張有效許可證，均為單一成分登記」→「本藥於香港的許可證包括單一成分製劑與 GALVUS MET 」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL142703 (vildagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142703) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 22 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

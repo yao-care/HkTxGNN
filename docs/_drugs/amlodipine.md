@@ -70,6 +70,21 @@ TxGNN 模型預測它可能對**腦幹梗塞 (brain stem infarction)** 有效，
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-amlodipine-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Amlodipine 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00143234](https://clinicaltrials.gov/study/NCT00143234) | Amlodipine/Atorvastatin Combination to Reduce the Health Risk of High Blood Pressure and High Cholesterol Levels | Phase 3 | Completed | 1825 | Pfizer Investigational Site | 2004-05 – 2005-07 |
+| [NCT07458880](https://clinicaltrials.gov/study/NCT07458880) | Triple Antihypertensive Medication After Intracerebral Hemorrhage for Blood Pressure Control | N/A | Recruiting | 140 | Princess Margaret Hospital · Queen Mary Hospital · Ruttonjee Hospital，另有 1 間 | 2026-03-01 – 2030-06-30 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-amlodipine-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表。以下僅列出部分主要許可證，許可證記錄中未載明核准適應症文字。
@@ -99,6 +114,34 @@ TxGNN 模型預測它可能對**腦幹梗塞 (brain stem infarction)** 有效，
 上表列出其中 5 張（共 146 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-amlodipine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Amlodipine 在資料中有 146 項註冊，其中 141 項仍在現行名單，5 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | amlodipine (as besilate) | 76 |
+| 有效成分組合（註冊名單原文） | amlodipine (as besilate); valsartan | 18 |
+| 有效成分組合（註冊名單原文） | amlodipine (as besilate); atorvastatin (as calcium) | 15 |
+| 有效成分組合（註冊名單原文） | amlodipine (as besilate); hydrochlorothiazide; valsartan | 6 |
+| 有效成分組合（註冊名單原文） | amlodipine (as besilate); telmisartan | 6 |
+| 有效成分組合（註冊名單原文） | amlodipine (as besilate); olmesartan medoxomil | 4 |
+| 有效成分組合（註冊名單原文） | 其餘 6 項 | 16 |
+| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 13 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 12 |
+| 註冊證持有商 | HIND WING CO LTD | 8 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 7 |
+| 註冊證持有商 | SERVIER HONG KONG LIMITED | 7 |
+| 註冊證持有商 | 其餘 39 項 | 94 |
+| 製劑類別 | 單一成分 | 81 |
+| 製劑類別 | 複方 | 60 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 141 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-amlodipine-1 -->
 
 ## 安全性考量
 
@@ -131,6 +174,8 @@ TxGNN 模型預測它可能對**腦幹梗塞 (brain stem infarction)** 有效，
 | 2026-11-24 | 「本地資料顯示 amlodipine 單一成分許可證目前均為有效狀態（有效 20 」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-24 | 「以下僅列出部分主要許可證，清單可能並不完整；許可證記錄中未載明核准適應症文字。」→「以下僅列出部分主要許可證，許可證記錄中未載明核准適應症文字。」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Sdamlo (amlodipine) prescribing information, Pangea Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=886a7f97-60a4-4206-a6c7-5206069ed487) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 141 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

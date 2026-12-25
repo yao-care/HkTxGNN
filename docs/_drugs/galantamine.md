@@ -130,6 +130,24 @@ Galantamine 是一種用於阿茲海默症的藥物。TxGNN 模型預測它可�
 
 ---
 
+<!-- review:begin hk-lf-20261225-galantamine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Galantamine 在資料中有 9 項註冊，其中 9 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | galantamine (as hydrobromide) | 9 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 3 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 3 |
+| 註冊證持有商 | JOHNSON & JOHNSON (HONG KONG) LTD. | 3 |
+| 製劑類別 | 單一成分 | 9 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 9 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-galantamine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯**（非仿單內容）：家族性長 QT 症候群、肝衰竭、癲癇、慢性阻塞性肺病、腎臟疾病、肝臟疾病、膽囊疾病、消化性潰瘍、氣喘、膀胱頸阻塞、十二指腸潰瘍、房室傳導阻滯等。
@@ -167,6 +185,7 @@ Galantamine 是一種用於阿茲海默症的藥物。TxGNN 模型預測它可�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: galantamine prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=261889d3-41c8-4655-98f7-41317778e7a1) |
 | 2026-12-01 | 「共 9 張有效單一成分，列 5 張」→「皆為單一成分」；其餘許可證號保留 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 9 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

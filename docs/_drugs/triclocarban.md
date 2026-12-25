@@ -92,6 +92,24 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，但目�
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-triclocarban-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Triclocarban 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | menthol; triclocarban | 1 |
+| 有效成分組合（註冊名單原文） | diphenhydramine; ergocalciferol; triclocarban; vitamin A; zinc oxide | 1 |
+| 註冊證持有商 | CHIU FAT TRADING COMPANY LIMITED | 1 |
+| 註冊證持有商 | SATO PHARMACEUTICAL (HK) CO LTD | 1 |
+| 製劑類別 | 複方 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-triclocarban-1 -->
+
 ## 安全性考量
 
 - **內分泌相關疑慮**：體外研究曾報告 Triclocarban 可放大睪固酮誘導的雄激素受體訊號，若考慮系統性使用，需特別評估內分泌干擾風險。
@@ -121,6 +139,7 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，但目�
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「Triclocarban 是一種抗菌成分，歷史上常用於肥皂等外用產品，香港目前有」→「Triclocarban 是一種抗菌成分，歷史上常用於肥皂等」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

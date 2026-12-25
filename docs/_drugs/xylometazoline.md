@@ -114,6 +114,27 @@ ChEMBL（EMBL-EBI）收錄的 Xylometazoline 作用機轉（非官方翻譯）�
 
 ---
 
+<!-- review:begin hk-lf-20261225-xylometazoline-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Xylometazoline 在資料中有 16 項註冊，其中 16 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | xylometazoline hydrochloride | 16 |
+| 註冊證持有商 | WILSON TRADING COMPANY LIMITED | 6 |
+| 註冊證持有商 | HALEON HONG KONG LIMITED | 5 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 2 |
+| 註冊證持有商 | RICH PLAN INTERNATIONAL LTD | 1 |
+| 註冊證持有商 | SYNMOSA BIOPHARMA (HONG KONG) COMPANY LIMITED | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 單一成分 | 16 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 16 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-xylometazoline-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關疾病（禁忌）**：高血壓、糖尿病、糖尿病酮酸中毒、心臟病、心血管疾病、甲狀腺機能亢進、葛瑞夫茲氏病、甲狀腺毒症（此為知識圖譜的藥物—疾病關聯，並非仿單文字）
@@ -158,6 +179,7 @@ ChEMBL（EMBL-EBI）收錄的 Xylometazoline 作用機轉（非官方翻譯）�
 | 2026-12-01 | 「16 張有效單方，列 5 張」→「皆為單方，列部分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「已有 16 張許可證在市」→ 註冊情況指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 16 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

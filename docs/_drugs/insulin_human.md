@@ -93,6 +93,31 @@ TxGNN 模型預測它可能對**自體免疫性卵巢炎 (Autoimmune Oophoritis)
 
 ---
 
+<!-- review:begin hk-lt-20261225-insulin_human-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Insulin Human 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00751114](https://clinicaltrials.gov/study/NCT00751114) | Evaluation of Insulin Glargine Versus Sitagliptin in Insulin-naive Patients | Phase 4 | Completed | 515 | Sanofi-Aventis Administrative Office | 2008-11 – 2011-07 |
+| [NCT02582242](https://clinicaltrials.gov/study/NCT02582242) | Comparing Efficacy and Safety of Thrice Daily Versus Twice Daily NovoMix® 30 (Biphasic Insulin Aspart 30) in Subjects With Type 2 Diabetes Inadequatel… | Phase 4 | Completed | 437 | Novo Nordisk Investigational Site | 2015-10-19 – 2017-04-18 |
+| [NCT03760991](https://clinicaltrials.gov/study/NCT03760991) | Evaluation of the Efficacy and Safety of Insulin Glargine 300 U/mL in Patients With Type 2 Diabetes Mellitus Uncontrolled on Other Kinds of Insulin | Phase 4 | Completed | 372 | investigational site HONG KONG | 2018-12-18 – 2020-09-23 |
+| [NCT00605111](https://clinicaltrials.gov/study/NCT00605111) | Efficacy and Safety of Biphasic Insulin Aspart 30 in Subjects With Type 2 Diabetes | Phase 4 | Completed | 193 | Novo Nordisk Investigational Site | 2003-12 – 2004-10 |
+| [NCT05218915](https://clinicaltrials.gov/study/NCT05218915) | Basal Plus GLP1-ra on Glycemic Variability in CKD | Phase 4 | Completed | 95 | Prince of Wales Hospital | 2022-01-28 – 2024-10-30 |
+| [NCT01269996](https://clinicaltrials.gov/study/NCT01269996) | JanUmet Before Insulin Lantus In Eastern Population Evaluation Program (JUBILEE) In Type 2 Diabetic Patients | Phase 4 | Completed | 71 | Department of Medicine & Therapeutics, Prince of Wales Hospital, The Chinese University of Hong Kong | 2011-05 – 2015-02 |
+| [NCT03389490](https://clinicaltrials.gov/study/NCT03389490) | Toujeo Versus NPH Self-titration Study | Phase 4 | Completed | 50 | Prince of Wales Hospital | 2018-01-01 – 2020-05-01 |
+| [NCT00437489](https://clinicaltrials.gov/study/NCT00437489) | A Clinical Trial Comparing The Efficacy And Safety Of 2 Different Initial Dose Prescriptions For Exubera. | Phase 4 | Terminated | 49 | Pfizer Investigational Site | 2007-06 – 2007-12 |
+| [NCT00755287](https://clinicaltrials.gov/study/NCT00755287) | A Study of the Safety, Tolerability and Effect on Glycemic Control of Taspoglutide Versus Insulin Glargine in Insulin Naive Type 2 Diabetic Patients I… | Phase 3 | Completed | 1072 | Hong Kong | 2008-11 – 2010-12 |
+| [NCT00972283](https://clinicaltrials.gov/study/NCT00972283) | Comparison of NN1250 With Insulin Glargine Plus Insulin Aspart With/Without Metformin and With/Without Pioglitazone in Type 2 Diabetes | Phase 3 | Completed | 1006 | Novo Nordisk Investigational Site | 2009-09-01 – 2010-10-28 |
+| [NCT00331604](https://clinicaltrials.gov/study/NCT00331604) | Safety and Efficacy of Inhaled Insulin in Type 2 Diabetes | Phase 3 | Terminated | 618 | Novo Nordisk Investigational Site | 2006-08-31 – 2008-05-05 |
+| [NCT00976391](https://clinicaltrials.gov/study/NCT00976391) | A Study to Determine the Safety and Efficacy of Albiglutide Administered in Combination With Insulin Glargine | Phase 3 | Completed | 586 | GSK Investigational Site | 2009-09 – 2012-05 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 22 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-insulin_human-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證包括單一成分與複方製劑（張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表；下表列出部分，許可證資料中未載明劑型與核准適應症文字）：
@@ -126,6 +151,26 @@ TxGNN 模型預測它可能對**自體免疫性卵巢炎 (Autoimmune Oophoritis)
 <!-- review:end hk-lic-20261201s-insulin_human-1 -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-insulin_human-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Insulin Human 在資料中有 18 項註冊，其中 18 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | insulin human | 9 |
+| 有效成分組合（註冊名單原文） | insulin human; insulin isophane human | 9 |
+| 註冊證持有商 | NOVO NORDISK HONG KONG LIMITED | 10 |
+| 註冊證持有商 | KEEN HEALTH LIMITED | 4 |
+| 註冊證持有商 | ELI LILLY ASIA, INC. | 4 |
+| 製劑類別 | 單一成分 | 9 |
+| 製劑類別 | 複方 | 9 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 18 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-insulin_human-1 -->
 
 ## 安全性考量
 
@@ -166,6 +211,8 @@ TxGNN 模型預測它可能對**自體免疫性卵巢炎 (Autoimmune Oophoritis)
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Humulin R U-500 Kwikpen (insulin human) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b60e8dd0-1d48-4dc9-87fd-e14675255e8c) |
 | 2026-11-24 | 「香港共有 18 張有效的單一成分許可證（完整清單如下，許可證資料中未載明劑型與核」→「香港含本藥成分的許可證包括單一成分與複方製劑（張數與有效張數」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「另有 13 張…同樣有效」→「上表未列的另包含…等系列」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 18 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

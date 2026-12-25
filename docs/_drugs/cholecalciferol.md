@@ -68,6 +68,21 @@ ChEMBL（EMBL-EBI）收錄的 Cholecalciferol 作用機轉（非官方翻譯）�
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-cholecalciferol-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Cholecalciferol 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03142620](https://clinicaltrials.gov/study/NCT03142620) | Effect of Vitamin D on Drug Resistant Helicobacter Pylori (HP) Eradication Study | Phase 3 | Unknown | 96 | Prince of Wales Hospital | 2015-03 – 2017-12 |
+| [NCT02451787](https://clinicaltrials.gov/study/NCT02451787) | The 'Hidden' Biological Impact of Vitamin D Deficiency: a Biomarker Study; Part 2 | Phase 2 | Completed | 27 | The Hong Kong Polytechnic University | 2015-12 – 2016-07 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-cholecalciferol-1 -->
+
 ## 香港上市資訊
 
 含本藥成分的許可證張數與狀態見本頁快速總覽與下表。下表僅列出單一成分的主要產品；其餘許可證多為複方或其他用途產品（例如與 alendronate 的複方、綜合維生素、動物用注射劑），不能用來描述單一成分膽鈣化醇的核准狀態，故不列入。各許可證的劑型與核准適應症文字在資料中均為空白。
@@ -91,6 +106,33 @@ ChEMBL（EMBL-EBI）收錄的 Cholecalciferol 作用機轉（非官方翻譯）�
 上表列出其中 5 張（共 13 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-cholecalciferol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Cholecalciferol 在資料中有 13 項註冊，其中 13 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | colecalciferol | 5 |
+| 有效成分組合（註冊名單原文） | alendronic acid (as alendronate sodium); colecalciferol | 4 |
+| 有效成分組合（註冊名單原文） | colecalciferol; vitamin A | 1 |
+| 有效成分組合（註冊名單原文） | colecalciferol; vitamin A acetate; vitamin E acetate | 1 |
+| 有效成分組合（註冊名單原文） | ascorbic acid; biotin; cocarboxylase tetrahydrate; colecalciferol; cyanocobalamin; folic acid; glycine; glycocholic acid; nicotinamide; pantothenic acid; pyridoxine hydrochloride; retinol (as palmitate); riboflavin; soya phosphatides; vitamin E (as dl-alpha tocopherol) | 1 |
+| 有效成分組合（註冊名單原文） | arginine (as hydrochloride); biotin; calcium glycerophosphate; calcium pantothenate; choline bitartrate; colecalciferol; copper sulfate pentahydrate; cyanocobalamin; dextrin; folic acid; gelatin hydrolysate; histidine hydrochloride; isoleucine; leucine; lysine hydrochloride; magnesium sulphate heptahydrate; manganese sulfate monohydrate; nicotinic acid; phytomenadione; potassium acetate; potassium chloride; potassium dihydrogen phosphate; potassium iodide; pyridoxine hydrochloride; riboflavin; rice bran oil; sodium ascorbate; sodium ferrous citrate; thiamine hydrochloride; threonine; tryptophan; valine; vitamin A; vitamin E (as dl-alpha tocoferil acetate); zinc sulfate heptahydrate | 1 |
+| 註冊證持有商 | GALEPHAR HK LIMITED | 4 |
+| 註冊證持有商 | HIND WING CO LTD | 2 |
+| 註冊證持有商 | ORGANON HONG KONG LIMITED | 2 |
+| 註冊證持有商 | VITA GREEN PHARMACEUTICAL (H.K.) LIMITED | 1 |
+| 註冊證持有商 | DCH AURIGA (HONG KONG) LIMITED - UNIVERSAL DIVISION | 1 |
+| 註冊證持有商 | 其餘 3 項 | 3 |
+| 製劑類別 | 複方 | 8 |
+| 製劑類別 | 單一成分 | 5 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 13 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-cholecalciferol-1 -->
 
 ## 安全性考量
 
@@ -130,6 +172,8 @@ ChEMBL（EMBL-EBI）收錄的 Cholecalciferol 作用機轉（非官方翻譯）�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
 | 2026-12-01 | 「共有 13 張有效許可證」→ 指向快速總覽與表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 13 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

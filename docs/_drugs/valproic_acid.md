@@ -137,6 +137,22 @@ TxGNN 模型預測分數最高的新適應症是**三叉神經腫瘤 (Trigeminal
 
 ---
 
+<!-- review:begin hk-lf-20261225-valproic_acid-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Valproic Acid 在資料中有 3 項註冊，其中 3 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | sodium valproate; valproic acid | 3 |
+| 註冊證持有商 | SANOFI HONG KONG LIMITED | 3 |
+| 製劑類別 | 複方 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 3 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-valproic_acid-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自藥物與疾病關聯資料，並非仿單文字）：焦慮症、神經官能症、輕鬱症、肝病、腎病、胰臟炎、膽囊疾病、血液疾病、血小板低下、紫質症（含遺傳性紫質症與紫質代謝疾病）、尿素循環障礙相關疾病（胺甲醯磷酸合成酶 I 缺乏症、高精胺酸血症、瓜胺酸血症）、認知障礙、輸尿管積膿。
@@ -177,6 +193,7 @@ TxGNN 模型預測分數最高的新適應症是**三叉神經腫瘤 (Trigeminal
 | 2026-11-24 | 「持有的單一成分製劑，」→「持有的複方製劑，」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「狀態均為有效」→ 刪除 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「三張許可證皆為 SANOFI…」→「上表所列許可證皆為 SANOFI…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 3 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

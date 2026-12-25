@@ -118,6 +118,27 @@ TxGNN 模型（深度學習）給出的高分（0.9934）可能反映模型從�
 
 ---
 
+<!-- review:begin hk-lf-20261225-itraconazole-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Itraconazole 在資料中有 20 項註冊，其中 19 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | itraconazole | 19 |
+| 註冊證持有商 | HIND WING CO LTD | 2 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 2 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | SB PHARMA LIMITED | 1 |
+| 註冊證持有商 | HEALTH ALLIANCE INTERNATIONAL CO LTD | 1 |
+| 註冊證持有商 | 其餘 12 項 | 12 |
+| 製劑類別 | 單一成分 | 19 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 19 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-itraconazole-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關疾病風險**（來自知識圖譜的禁忌關聯，非仿單文字）：
@@ -157,6 +178,7 @@ TxGNN 模型（深度學習）給出的高分（0.9934）可能反映模型從�
 |------|------|------|------|
 | 2026-12-01 | 「香港共有 19 張有效許可證，皆為單一成分製劑，無已註銷者。」→「香港含本藥成分的許可證皆為單一成分製劑，其中 HK-5648」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Sporanox (itraconazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4d555fa-787c-40fb-bb7d-b0d4f7318fd0) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 19 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

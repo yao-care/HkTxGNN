@@ -70,6 +70,20 @@ TxGNN 模型針對 Niacin 所產出的候選，經追溯來源後全部屬於已
 |------|
 | 無 |
 
+<!-- review:begin hk-lt-20261225-niacin-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Niacin 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT06991712](https://clinicaltrials.gov/study/NCT06991712) | Comparisons of NAD Precursors for Neuroenhancement in Glaucoma Patients | Phase 2 | Recruiting | 138 | HKU Eye Centre | 2025-05-19 – 2026-12-31 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 1 項，表中列出 1 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-niacin-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -81,6 +95,22 @@ TxGNN 模型針對 Niacin 所產出的候選，經追溯來源後全部屬於已
 | HK-54177 | AMINOLEBAN ORAL POWDER | 複方 | OTSUKA PHARMACEUTICAL (H.K.) LIMITED | 有效 |
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-niacin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Niacin 在資料中有 3 項註冊，其中 1 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | arginine (as hydrochloride); biotin; calcium glycerophosphate; calcium pantothenate; choline bitartrate; colecalciferol; copper sulfate pentahydrate; cyanocobalamin; dextrin; folic acid; gelatin hydrolysate; histidine hydrochloride; isoleucine; leucine; lysine hydrochloride; magnesium sulphate heptahydrate; manganese sulfate monohydrate; nicotinic acid; phytomenadione; potassium acetate; potassium chloride; potassium dihydrogen phosphate; potassium iodide; pyridoxine hydrochloride; riboflavin; rice bran oil; sodium ascorbate; sodium ferrous citrate; thiamine hydrochloride; threonine; tryptophan; valine; vitamin A; vitamin E (as dl-alpha tocoferil acetate); zinc sulfate heptahydrate | 1 |
+| 註冊證持有商 | OTSUKA PHARMACEUTICAL (H.K.) LIMITED | 1 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 1 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-niacin-1 -->
 
 ## 安全性考量
 
@@ -100,6 +130,8 @@ TxGNN 模型針對 Niacin 所產出的候選，經追溯來源後全部屬於已
 |------|------|------|------|
 | 2026-11-17 | 「HK-60373 &#124; NIASPAN EXTENDED-RELEASE TAB 」→「HK-60373 &#124; NIASPAN EXTENDED-RELEASE TAB 」 | 已由程式產生的許可證表取代（原為更正） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-17 | 「HK-60374 &#124; NIASPAN EXTENDED-RELEASE TAB 」→「HK-60374 &#124; NIASPAN EXTENDED-RELEASE TAB 」 | 已由程式產生的許可證表取代（原為更正） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 1 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

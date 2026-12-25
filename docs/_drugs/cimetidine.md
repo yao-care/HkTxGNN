@@ -103,6 +103,27 @@ TxGNN 模型預測它可能對**消化性潰瘍穿孔 (peptic ulcer perforation)
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-cimetidine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Cimetidine 在資料中有 85 項註冊，其中 81 項仍在現行名單，4 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | cimetidine | 81 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 20 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 14 |
+| 註冊證持有商 | HITPHARM PHARMACEUTICAL CO LTD | 5 |
+| 註冊證持有商 | APT PHARMA LIMITED | 4 |
+| 註冊證持有商 | UNICORN LABORATORIES O/B AMERICAN UNICORN LABORATORIES LIMITED | 3 |
+| 註冊證持有商 | 其餘 24 項 | 35 |
+| 製劑類別 | 單一成分 | 81 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 81 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-cimetidine-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：已查詢到多項交互作用，其中中度者包括 Paclitaxel、Fentanyl、Acalabrutinib、Lidocaine、Acebutolol、Dihydrocodeine、Codeine、Tramadol、Nifedipine、Alfentanil；輕度者包括 Dolutegravir、Zidovudine、Acetaminophen、Ibuprofen 等。
@@ -132,6 +153,7 @@ TxGNN 模型預測它可能對**消化性潰瘍穿孔 (peptic ulcer perforation)
 |------|------|------|------|
 | 2026-11-24 | 「香港共有至少 20 張有效許可證，皆為單一成分製劑，以下為其中 5 張（清單可能」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: cimetidine prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=06c0a509-026f-44e0-9975-a94a8de51d43) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 81 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

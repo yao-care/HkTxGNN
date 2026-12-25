@@ -113,6 +113,29 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 
 ---
 
+<!-- review:begin hk-lf-20261225-oxymetazoline-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Oxymetazoline 在資料中有 13 項註冊，其中 13 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | oxymetazoline hydrochloride | 12 |
+| 有效成分組合（註冊名單原文） | betamethasone sodium phosphate; chlorphenamine maleate; oxymetazoline hydrochloride | 1 |
+| 註冊證持有商 | TAISHO PHARMACEUTICAL (HK) LTD | 4 |
+| 註冊證持有商 | WILSON TRADING COMPANY LIMITED | 3 |
+| 註冊證持有商 | ASPEN PHARMACARE ASIA LIMITED O/B ASPEN PHARMACARE ASIA LIMITED | 1 |
+| 註冊證持有商 | LSB (HK) LIMITED | 1 |
+| 註冊證持有商 | KOTRA PHARMA (HONG KONG) COMPANY | 1 |
+| 註冊證持有商 | 其餘 3 項 | 3 |
+| 製劑類別 | 單一成分 | 12 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 13 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-oxymetazoline-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**：高血壓、糖尿病（含酮酸中毒）、良性前列腺增生、心臟病／心血管疾病／冠狀動脈疾病、狹角（閉角）青光眼、甲狀腺機能亢進（Graves 病、甲狀腺毒症）、眼部感染性疾病／結膜炎、動脈硬化／粥樣硬化、視覺障礙／失明。此來源為知識圖譜關聯，並非仿單原文。
@@ -149,6 +172,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Rhofade (oxymetazoline hydrochloride) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34298db6-647d-480d-88a8-dc53258a5164) |
 | 2026-11-24 | 「目前共有 13 張有效單一成分許可證（無已註銷者），以下列出 5 張主要許可證。」→「目前香港含本藥成分的許可證包括單一成分與複方製劑（張數與有效」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 13 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

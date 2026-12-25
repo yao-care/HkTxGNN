@@ -93,6 +93,23 @@ TxGNN 模型（深度學習）給出的高分（0.9949）來自模型本身，�
 
 ---
 
+<!-- review:begin hk-lt-20261225-folic_acid-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Folic Acid 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00806819](https://clinicaltrials.gov/study/NCT00806819) | Lume Lung 2 : BIBF 1120 Plus Pemetrexed Compared to Placebo Plus Pemetrexed in 2nd Line Nonsquamous NSCLC | Phase 3 | Completed | 718 | Boehringer Ingelheim Investigational Site | 2008-12 – 2015-12 |
+| [NCT00097669](https://clinicaltrials.gov/study/NCT00097669) | VITATOPS: A Study of VITAmins TO Prevent Stroke | N/A | Completed | 8164 | Queen Mary Hospital · Prince of Wales Hospital | 1998-11 – 2009-06 |
+| [NCT07377071](https://clinicaltrials.gov/study/NCT07377071) | Folate Treatment to Reduce Death Risk in the Year After Infection-Related Acute Kidney Injury | Early Phase 1 | Not Yet Recruiting | 382 | Queen Mary Hospital | 2026-04-01 – 2029-03-31 |
+| [NCT07013136](https://clinicaltrials.gov/study/NCT07013136) | Feasibility Test of Folic Acid on Acute Kidney Injury | Early Phase 1 | Not Yet Recruiting | 90 | Queen Mary Hospital | 2025-10-01 – 2027-09-30 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 4 項，表中列出 4 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-folic_acid-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -118,6 +135,34 @@ TxGNN 模型（深度學習）給出的高分（0.9949）來自模型本身，�
 <!-- review:end hk-lic-20261124b-folic_acid-1 -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-folic_acid-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Folic Acid 在資料中有 11 項註冊，其中 11 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | folic acid | 5 |
+| 有效成分組合（註冊名單原文） | folic acid; iron (as ferrous sulfate) | 1 |
+| 有效成分組合（註冊名單原文） | biotin; cyanocobalamin; folic acid; nicotinamide; pyridoxine hydrochloride; riboflavin sodium phosphate; sodium ascorbate; sodium pantothenate; thiamine nitrate | 1 |
+| 有效成分組合（註冊名單原文） | ascorbic acid; calcium pantothenate; cyanocobalamin; docusate sodium; ferrous fumarate; folic acid; lysine hydrochloride; nicotinamide; pyridoxine hydrochloride; riboflavin; thiamine hydrochloride | 1 |
+| 有效成分組合（註冊名單原文） | ascorbic acid; biotin; cocarboxylase tetrahydrate; colecalciferol; cyanocobalamin; folic acid; glycine; glycocholic acid; nicotinamide; pantothenic acid; pyridoxine hydrochloride; retinol (as palmitate); riboflavin; soya phosphatides; vitamin E (as dl-alpha tocopherol) | 1 |
+| 有效成分組合（註冊名單原文） | arginine hydrochloride; biotin; bisbentiamine; calcium glycerophosphate; calcium pantothenate; choline bitartrate; copper sulfate; cyanocobalamin; dextrin; ergocalciferol; folic acid; gelatin hydrolysate; histidine hydrochloride; isoleucine; leucine; lysine hydrochloride; magnesium sulfate; manganese sulfate; nicotinamide; phytomenadione; potassium chloride; potassium iodide; pyridoxine hydrochloride; riboflavin; rice bran oil; sodium ascorbate; sodium dihydrogen phosphate dihydrate; sodium ferrous citrate; threonine; tryptophan; valine; vitamin A; vitamin E (as tocoferil acetate); zinc sulfate | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 1 項 | 1 |
+| 註冊證持有商 | CNW FAR EAST LIMITED | 2 |
+| 註冊證持有商 | OTSUKA PHARMACEUTICAL (H.K.) LIMITED | 2 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 1 |
+| 註冊證持有商 | CHRISTO PHARM LTD | 1 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 1 |
+| 註冊證持有商 | 其餘 4 項 | 4 |
+| 製劑類別 | 複方 | 6 |
+| 製劑類別 | 單一成分 | 5 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 11 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-folic_acid-1 -->
 
 ## 安全性考量
 
@@ -152,6 +197,8 @@ TxGNN 模型（深度學習）給出的高分（0.9949）來自模型本身，�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Quiofic (folic acid) prescribing information, Solubiomix, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b868b314-591d-458b-be82-2bcd0b73cce1) |
 | 2026-11-24 | 「另有 6 張單方許可證（共 11 張，皆為有效）：」→「另有以下複方許可證（張數與有效張數見本頁快速總覽」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

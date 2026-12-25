@@ -113,6 +113,24 @@ TxGNN 模型預測它可能對**血栓性疾病 (Thrombotic Disease)** 有效，
 
 ---
 
+<!-- review:begin hk-lf-20261225-theophylline-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Theophylline 在資料中有 8 項註冊，其中 8 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | theophylline | 8 |
+| 註冊證持有商 | INOVA PHARMACEUTICALS (HONG KONG) LIMITED | 5 |
+| 註冊證持有商 | PRIMAL CHEMICAL CO LTD | 2 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 1 |
+| 製劑類別 | 單一成分 | 8 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 8 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-theophylline-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯**（來自知識圖譜，並非仿單文字）：高血壓、肝衰竭、癲癇、焦慮症、紫質症、腎臟疾病、肝臟疾病、膽囊疾病、血小板低下、甲狀腺功能低下、消化性潰瘍、開角型青光眼、精神病性疾患、糖尿病及酮酸中毒、良性攝護腺增生、嗜中性球低下與顆粒球缺乏症等。
@@ -163,6 +181,7 @@ Theophylline 治療濃度範圍狹窄，濃度過高有毒性，且許多交互�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Theo-24 (theophylline anhydrous) prescribing information, ENDO USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7a108fa0-c230-475f-be93-6f864b98a410) |
 | 2026-12-01 | 「8 張有效單方，列 5 張」→ 刪除 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 8 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

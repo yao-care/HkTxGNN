@@ -84,6 +84,22 @@ TxGNN 模型預測它可能對**強迫症 (Obsessive-Compulsive Disorder)** 有�
 | [3571943](https://pubmed.ncbi.nlm.nih.gov/3571943/) | 1986 | 開放性前導研究 | Int Clin Psychopharmacol | 11 位患者合併 trazodone 與色胺酸，效果不理想，部分患者耐受性差 |
 | [6703152](https://pubmed.ncbi.nlm.nih.gov/6703152/) | 1984 | 病例報告 | Am J Psychiatry | 強迫症使用 trazodone 的病例報告 |
 
+<!-- review:begin hk-lt-20261225-trazodone-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Trazodone 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05209035](https://clinicaltrials.gov/study/NCT05209035) | Evaluation of Trazodone in OSA-MCI | Phase 4 | Active Not Recruiting | 134 | The Chinese University of Hong Kong | 2022-05-10 – 2026-02-28 |
+| [NCT02785601](https://clinicaltrials.gov/study/NCT02785601) | PK Study of Diet Effect of Trazodone Hydrochloride Prolonged-Released Tablets in Healthy Chinese | Phase 1 | Completed | 15 | Prince of Wales Hospital | 2017-05-01 – 2018-01-04 |
+| [NCT02785614](https://clinicaltrials.gov/study/NCT02785614) | PK Study of Multi-dose Trazodone Hydrochloride Prolonged-released Tablets in Healthy Chinese | Phase 1 | Completed | 12 | Phase I Clinical Trial Centre, Chinese University of Hong Kong | 2017-05-01 – 2018-01-04 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 3 項，表中列出 3 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-trazodone-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -107,6 +123,27 @@ TxGNN 模型預測它可能對**強迫症 (Obsessive-Compulsive Disorder)** 有�
 > **查核更正（2026-12-01）**：原文為「另有 6 張單一成分許可證（共 11 張，皆有效、無註銷），包含 PMS-TRAZODONE（50/75/100 mg）、JECETRAZO、TRITCOPRESS、TRAZOPRESS 等品項。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-trazodone-1 -->
+
+<!-- review:begin hk-lf-20261225-trazodone-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Trazodone 在資料中有 11 項註冊，其中 11 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | trazodone hydrochloride | 11 |
+| 註冊證持有商 | LEE'S PHARMACEUTICAL (H.K) LIMITED | 3 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 3 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 2 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 1 |
+| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 單一成分 | 11 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 11 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-trazodone-1 -->
 
 ## 安全性考量
 
@@ -142,6 +179,8 @@ TxGNN 模型預測它可能對**強迫症 (Obsessive-Compulsive Disorder)** 有�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: trazodone hydrochloride prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e861818-6e7b-fe6d-e063-6294a90a7768) |
 | 2026-12-01 | 「另有 6 張（共 11 張，皆有效、無註銷）」→「上表未列的另有…等品項」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 3 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

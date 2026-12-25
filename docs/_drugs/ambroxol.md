@@ -97,6 +97,27 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-ambroxol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ambroxol 在資料中有 45 項註冊，其中 45 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | ambroxol hydrochloride | 45 |
+| 註冊證持有商 | BRIGHT FUTURE PHARMACEUTICALS FACTORY O/B BRIGHT FUTURE PHARMACEUTICAL LABORATORIES LIMITED | 4 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 3 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 3 |
+| 註冊證持有商 | CHRISTO PHARM LTD | 2 |
+| 註冊證持有商 | STAR MEDICAL SUPPLIES LTD | 2 |
+| 註冊證持有商 | 其餘 26 項 | 31 |
+| 製劑類別 | 單一成分 | 45 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 45 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ambroxol-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫查詢到 1 筆藥理學層面的交互作用，對象為 glucosylceramidase beta (GBA1)。Ambroxol 在細胞內（酸性溶酶體環境）可提高 GCase 酵素活性，在無細胞、中性 pH 環境下則呈抑制作用。此為藥理標靶資訊，未標示臨床嚴重程度。
@@ -129,6 +150,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「本藥在香港共有 20 張有效的單一成分許可證，以下列出 5 張主要許可證（資料中」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 45 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

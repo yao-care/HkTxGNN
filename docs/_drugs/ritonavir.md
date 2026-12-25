@@ -79,6 +79,21 @@ SIV 與 HIV 同屬慢病毒（lentivirus），其蛋白酶高度相似，因此�
 | [34903055](https://pubmed.ncbi.nlm.nih.gov/34903055/) | 2021 | 動物／回顧 | mBio | 慢病毒在腦部可於有效 ART 下持續存在 |
 | [17350308](https://pubmed.ncbi.nlm.nih.gov/17350308/) | 2007 | 動物研究 | Microbes Infect | 建構帶有 HIV-1 蛋白酶基因的 SHIV，可用於蛋白酶抑制劑體內療效試驗 |
 
+<!-- review:begin hk-lt-20261225-ritonavir-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Ritonavir 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00931463](https://clinicaltrials.gov/study/NCT00931463) | A Trial of 2 Options for Second Line Combination Antiretroviral Therapy Following Virological Failure of a Standard Non-nucleoside Reverse Transcripta… | Phase 4 | Completed | 558 | Queen Elizabeth Hospital | 2009-09 – 2013-08 |
+| [NCT04276688](https://clinicaltrials.gov/study/NCT04276688) | Lopinavir/ Ritonavir, Ribavirin and IFN-beta Combination for nCoV Treatment | Phase 2 | Completed | 127 | University of Hong Kong, Queen Mary Hospital | 2020-02-10 – 2020-03-31 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-ritonavir-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -102,6 +117,30 @@ SIV 與 HIV 同屬慢病毒（lentivirus），其蛋白酶高度相似，因此�
 > **查核更正（2026-12-01）**：原文為「本次資料共列出 10 張許可證，皆為有效狀態，」。已更正：HK-48165 已不列於衞生署藥物辦公室的註冊藥劑製品名單，網上藥物資料庫也查不到，已不是現行註冊（2026-11-17 核對）。 2026-12-01 更新：拿掉寫死的許可證張數與狀態字樣，最新情況見本頁快速總覽與許可證表。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html)。
 
 <!-- review:end hk-lic-20261117-ritonavir-1 -->
+
+<!-- review:begin hk-lf-20261225-ritonavir-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ritonavir 在資料中有 10 項註冊，其中 9 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | lopinavir; ritonavir | 5 |
+| 有效成分組合（註冊名單原文） | ritonavir | 2 |
+| 有效成分組合（註冊名單原文） | nirmatrelvir; ritonavir | 2 |
+| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 2 |
+| 註冊證持有商 | ABBVIE LIMITED | 2 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 2 |
+| 註冊證持有商 | CHEMILL PHARMA LIMITED | 1 |
+| 註冊證持有商 | CONTROLLED MEDICATIONS LIMITED | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 複方 | 7 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 9 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ritonavir-1 -->
 
 ## 安全性考量
 
@@ -136,6 +175,8 @@ SIV 與 HIV 同屬慢病毒（lentivirus），其蛋白酶高度相似，因此�
 |------|------|------|------|
 | 2026-12-01 | 「本次資料共列出 10 張許可證，皆為有效狀態，」→「本次資料列出的許可證中 HK-48165（KALETRA O」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Norvir (ritonavir) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2849298e-de6e-47bb-8194-56e075b33fc3) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 9 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

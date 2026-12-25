@@ -99,6 +99,34 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，�
 
 <!-- review:end hk-lic-20261117-ephedrine-1 -->
 
+<!-- review:begin hk-lf-20261225-ephedrine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ephedrine 在資料中有 416 項註冊，其中 402 項仍在現行名單，14 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | codeine phosphate; ephedrine hydrochloride; promethazine hydrochloride | 179 |
+| 有效成分組合（註冊名單原文） | chlorphenamine maleate; cocillana liquid extract; codeine phosphate; ephedrine hydrochloride; senega liquid extract; squill liquid extract | 42 |
+| 有效成分組合（註冊名單原文） | chlorphenamine maleate; codeine phosphate; ephedrine hydrochloride | 22 |
+| 有效成分組合（註冊名單原文） | dextromethorphan hydrobromide; ephedrine hydrochloride; promethazine hydrochloride | 20 |
+| 有效成分組合（註冊名單原文） | ammonium chloride; chlorphenamine maleate; codeine phosphate; ephedrine hydrochloride | 20 |
+| 有效成分組合（註冊名單原文） | ammonium chloride; chlorphenamine maleate; ephedrine hydrochloride; ethylmorphine hydrochloride; ipecacuanha liquid extract | 14 |
+| 有效成分組合（註冊名單原文） | 其餘 42 項 | 105 |
+| 註冊證持有商 | ADVANCE PHARMACEUTICAL COMPANY LIMITED | 82 |
+| 註冊證持有商 | MARCHING PHARMACEUTICAL LIMITED | 72 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 64 |
+| 註冊證持有商 | LOYAL ADVANCE LIMITED | 32 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 29 |
+| 註冊證持有商 | 其餘 21 項 | 123 |
+| 製劑類別 | 複方 | 393 |
+| 製劑類別 | 單一成分 | 9 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 402 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ephedrine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來源為知識圖譜關聯，非仿單文字）：高血壓、充血性心衰竭、肝衰竭、肝病、腎病、癲癇、慢性阻塞性肺病、消化性潰瘍、胃潰瘍、焦慮症、精神疾病（含思覺失調類）、紫質症、甲狀腺功能低下、開角型青光眼、發炎性腸道疾病、胰臟炎、膽囊疾病、血小板低下等。
@@ -133,6 +161,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，�
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效的單方許可證，包含注射劑、滴鼻劑、錠劑及咳嗽糖漿等多種產品」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Emerphed Pfs (ephedrine sulfate) prescribing information, Nexus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14601778-93ac-43ec-b66b-5a942317133f) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 402 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

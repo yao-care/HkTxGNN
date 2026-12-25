@@ -119,6 +119,34 @@ TxGNN 模型預測它可能對**胃部疾病 (Stomach Disease)** 有效，但這
 
 ---
 
+<!-- review:begin hk-lf-20261225-magnesium_hydroxide-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Magnesium Hydroxide 在資料中有 66 項註冊，其中 66 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | dried aluminium hydroxide gel; magnesium hydroxide; simeticone | 33 |
+| 有效成分組合（註冊名單原文） | dried aluminium hydroxide; magnesium hydroxide; simeticone | 10 |
+| 有效成分組合（註冊名單原文） | dimeticone; dried aluminium hydroxide gel; magnesium hydroxide | 8 |
+| 有效成分組合（註冊名單原文） | dried aluminium hydroxide gel; magnesium hydroxide; oxethazaine | 5 |
+| 有效成分組合（註冊名單原文） | aluminium hydroxide; magnesium hydroxide; simeticone | 3 |
+| 有效成分組合（註冊名單原文） | magnesium hydroxide | 2 |
+| 有效成分組合（註冊名單原文） | 其餘 5 項 | 5 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 19 |
+| 註冊證持有商 | ADVANCE PHARMACEUTICAL COMPANY LIMITED | 7 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 5 |
+| 註冊證持有商 | CHRISTO PHARM LTD | 4 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 3 |
+| 註冊證持有商 | 其餘 23 項 | 28 |
+| 製劑類別 | 複方 | 64 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 66 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-magnesium_hydroxide-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌疾病（非仿單內容）**：腎臟疾病、腎功能不全、肝病、膽囊疾病、高血鈣、腎結石、腎鈣化、磷代謝異常、低磷血症、腹瀉、闌尾炎、腸道阻塞（糞便嵌塞）、痔瘡、胃癌相關疾病等。
@@ -154,6 +182,7 @@ TxGNN 模型預測它可能對**胃部疾病 (Stomach Disease)** 有效，但這
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「下列為資料中列出的部分許可證（共至少 20 張，清單可能不完整），均為單方製劑。」→「下列為資料中列出的部分許可證（含本藥成分的許可證包括單一成分」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 66 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

@@ -86,6 +86,20 @@ Gimeracil 是 S-1 複方（tegafur／gimeracil／oteracil）的成分之一，�
 | [18630468](https://pubmed.ncbi.nlm.nih.gov/18630468/) | 2008 | 病例報告 | Anticancer Res | S-1＋CPT-11 用於結腸癌肝轉移，達到並維持完全緩解 |
 | [29394831](https://pubmed.ncbi.nlm.nih.gov/29394831/) | 2017 | 病例報告 | Gan To Kagaku Ryoho | SOX＋panitumumab 降階化療後，對不可切除大腸直腸癌肝轉移施行兩階段肝切除 |
 
+<!-- review:begin hk-lt-20261225-gimeracil-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Gimeracil 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT06109779](https://clinicaltrials.gov/study/NCT06109779) | Rilvegostomig + Chemotherapy as Adjuvant Therapy for Biliary Tract Cancer After Resection (ARTEMIDE-Biliary01) | Phase 3 | Active Not Recruiting | 760 | Research Site | 2023-12-04 – 2030-05-03 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 1 項，表中列出 1 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-gimeracil-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -98,6 +112,23 @@ Gimeracil 是 S-1 複方（tegafur／gimeracil／oteracil）的成分之一，�
 | HK-61182 | TS-ONE 20 CAP | 複方 | DKSH HONG KONG LIMITED | 有效 |
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-gimeracil-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Gimeracil 在資料中有 4 項註冊，其中 4 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | gimeracil; oteracil potassium; tegafur | 4 |
+| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 2 |
+| 註冊證持有商 | DKSH HONG KONG LIMITED | 2 |
+| 製劑類別 | 複方 | 4 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 4 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-gimeracil-1 -->
 
 ## 細胞毒性
 
@@ -133,6 +164,20 @@ Gimeracil 本身不是細胞毒性成分，但它屬於 S-1（氟嘧啶類）複
 - 制定血液毒性、手足症候群等不良反應的監測計畫
 
 **其他預測適應症（排名 2–7）：** 盲腸絨毛狀腺瘤、結腸脂肪瘤、盲腸神經內分泌腫瘤 G1、結腸淋巴管瘤、結腸平滑肌瘤皆無相關證據，證據等級為 L5，建議 Hold。直腸乙狀結腸交界處腫瘤僅能由大腸直腸癌試驗間接推論，並無針對該疾病的研究，證據等級同樣視為 L5，宜併入大腸直腸癌適應症一併評估。
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 4 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

@@ -74,6 +74,29 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (liposarcoma)** 有效，
 |------|-----|------|------|---------|
 | [41770651](https://pubmed.ncbi.nlm.nih.gov/41770651/) | 2026 | Phase 1 試驗 | American Journal of Clinical Oncology | 評估 Cabozantinib 併用放射治療作為肢體軟組織肉瘤的術前治療之安全性 |
 
+<!-- review:begin hk-lt-20261225-cabozantinib-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Cabozantinib 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | Queen Mary Hospital | 2019-02-28 – 2028-07-05 |
+| [NCT07227402](https://clinicaltrials.gov/study/NCT07227402) | A Clinical Study of Belzutifan and Zanzalintinib in People With Recurrent Kidney Cancer Following Adjuvant Therapy (MK-6482-033) | Phase 3 | Recruiting | 904 | Prince of Wales Hospital ( Site 2200) · Queen Mary Hospital ( Site 2201) | 2025-11-26 – 2033-03-21 |
+| [NCT03937219](https://clinicaltrials.gov/study/NCT03937219) | Study of Cabozantinib in Combination With Nivolumab and Ipilimumab in Patients With Previously Untreated Advanced or Metastatic Renal Cell Carcinoma | Phase 3 | Active Not Recruiting | 855 | Exelixis Clinical Site #28 · Exelixis Clinical Site #136 · Exelixis Clinical Site #111 | 2019-06-25 – 2027-01-31 |
+| [NCT03755791](https://clinicaltrials.gov/study/NCT03755791) | Study of Cabozantinib in Combination With Atezolizumab Versus Sorafenib in Participants With Advanced Hepatocellular Carcinoma (HCC) Who Have Not Rece… | Phase 3 | Active Not Recruiting | 837 | Exelixis Clinical Site #146 · Exelixis Clinical Site #42 · Exelixis Clinical Site #9 | 2018-06-10 – 2026-07-31 |
+| [NCT01908426](https://clinicaltrials.gov/study/NCT01908426) | Study of Cabozantinib (XL184) vs Placebo in Subjects With Hepatocellular Carcinoma Who Have Received Prior Sorafenib | Phase 3 | Completed | 707 | Hong Kong | 2013-09-26 – 2021-01-12 |
+| [NCT03690388](https://clinicaltrials.gov/study/NCT03690388) | A Study of Cabozantinib Compared With Placebo in Subjects With Radioiodine-refractory Differentiated Thyroid Cancer Who Have Progressed After Prior Va… | Phase 3 | Active Not Recruiting | 187 | Exelixis Clinical Site #28 | 2018-10-05 – 2027-07-31 |
+| [NCT03899155](https://clinicaltrials.gov/study/NCT03899155) | Pan Tumor Rollover Study | Phase 2 | Recruiting | 1500 | Queen Mary Hospital | 2019-08-09 – 2029-08-25 |
+| [NCT01658878](https://clinicaltrials.gov/study/NCT01658878) | An Immuno-therapy Study to Evaluate the Effectiveness, Safety and Tolerability of Nivolumab or Nivolumab in Combination With Other Agents in Patients… | Phase 1/2 | Completed | 657 | Local Institution - 0005 · Local Institution - 0006 | 2012-10-30 – 2024-11-12 |
+| [NCT03899428](https://clinicaltrials.gov/study/NCT03899428) | Immune Checkpoint Therapy vs Target Therapy in Reducing Serum HBsAg Levels in Patients With HBsAg+ Advanced Stage HCC | Phase 2 | Recruiting | 30 | Humanity & Health Research Centre | 2019-05-02 – 2025-12-31 |
+| [NCT04588051](https://clinicaltrials.gov/study/NCT04588051) | Cabozantinib in Hepatocellular Carcinoma | Phase 2 | Active Not Recruiting | 20 | Department of Clinical Oncology, Prince of Wales Hospital | 2020-11-01 – 2028-12-31 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 10 項，表中列出 10 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-cabozantinib-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -85,6 +108,22 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (liposarcoma)** 有效，
 | HK-65655 | CABOMETYX TABLETS 60MG | 單一成分 | BEAUFOUR IPSEN INTERNATIONAL (HONG KONG) LIMITED | 有效 |
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-cabozantinib-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Cabozantinib 在資料中有 3 項註冊，其中 3 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | cabozantinib (as s-malate) | 3 |
+| 註冊證持有商 | BEAUFOUR IPSEN INTERNATIONAL (HONG KONG) LIMITED | 3 |
+| 製劑類別 | 單一成分 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 3 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-cabozantinib-1 -->
 
 ## 細胞毒性
 
@@ -122,11 +161,13 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (liposarcoma)** 有效，
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Cabometyx (cabozantinib) prescribing information, Exelixis, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 3 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 10 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

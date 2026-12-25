@@ -93,6 +93,23 @@ ChEMBL（EMBL-EBI）收錄的 Imiquimod 作用機轉（非官方翻譯）：「�
 
 ---
 
+<!-- review:begin hk-lt-20261225-imiquimod-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Imiquimod 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04143451](https://clinicaltrials.gov/study/NCT04143451) | Intradermal Influenza Vaccine With Topical Imiquimod in Elderly and Chronic Illness Patients | Phase 3 | Unknown | 4000 | University of Hong Kong, Queen Mary Hospital | 2019-10-23 – 2023-03-31 |
+| [NCT03307902](https://clinicaltrials.gov/study/NCT03307902) | ID HBV Vaccination With Imiquimod in OBI | Phase 2/3 | Completed | 120 | University of Hong Kong | 2016-10-01 – 2019-07-31 |
+| [NCT02621112](https://clinicaltrials.gov/study/NCT02621112) | HBV Vaccine in Renal Failure Patients | Phase 2/3 | Completed | 94 | University of Hong Kong, Queen Mary Hospital | 2016-01 – 2019-03 |
+| [NCT01508884](https://clinicaltrials.gov/study/NCT01508884) | Intradermal Trivalent Influenza Vaccine With Imiquimod | N/A | Completed | 93 | The University of Hong Kong, Queen Mary Hospital | 2012-01 – 2012-12 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 4 項，表中列出 4 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-imiquimod-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -105,6 +122,23 @@ ChEMBL（EMBL-EBI）收錄的 Imiquimod 作用機轉（非官方翻譯）：「�
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-imiquimod-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Imiquimod 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | imiquimod | 2 |
+| 註冊證持有商 | INOVA PHARMACEUTICALS (HONG KONG) LIMITED | 1 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 1 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-imiquimod-1 -->
 
 ## 安全性考量
 
@@ -151,6 +185,8 @@ ChEMBL（EMBL-EBI）收錄的 Imiquimod 作用機轉（非官方翻譯）：「�
 |------|------|------|------|
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-12-01 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
 | 2026-12-01 | 「香港已有 2 張有效許可證」→ 註冊情況指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

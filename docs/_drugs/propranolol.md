@@ -107,6 +107,27 @@ TxGNN 模型預測它可能對**遠端肌病變，Tateyama 型 (distal myopathy,
 
 ---
 
+<!-- review:begin hk-lf-20261225-propranolol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Propranolol 在資料中有 17 項註冊，其中 17 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | propranolol hydrochloride | 17 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 4 |
+| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 3 |
+| 註冊證持有商 | NATURAL HEALTH RESOURCES COMPANY LIMITED | 2 |
+| 註冊證持有商 | HEALTHCARE PHARMASCIENCE LIMITED | 2 |
+| 註冊證持有商 | KAI YUEN PHARMACEUTICAL CO | 1 |
+| 註冊證持有商 | 其餘 5 項 | 5 |
+| 製劑類別 | 單一成分 | 17 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 17 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-propranolol-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自知識圖譜關聯，非仿單文字）：支氣管炎、肝臟疾病、腎臟疾病、胰臟炎、糖尿病與糖尿病酮酸中毒、痛風、重症肌無力、肌病變與骨骼肌疾病、家族性週期性麻痺、全身性紅斑狼瘡、肝性腦病變、無尿症、高血鈣症等。
@@ -143,6 +164,7 @@ TxGNN 模型預測它可能對**遠端肌病變，Tateyama 型 (distal myopathy,
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Inderal Xl (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac196ff5-9215-402b-bc57-69aa87f8bade) |
 | 2026-12-01 | 「（共 17 張有效…列 5 張）」→ 刪除 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 17 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

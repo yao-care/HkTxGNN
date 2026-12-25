@@ -96,6 +96,32 @@ TxGNN 模型預測它可能對**頭皮單純性毛髮稀少症 (hypotrichosis si
 
 <!-- review:end hk-lic-20261117-sennosides-1 -->
 
+<!-- review:begin hk-lf-20261225-sennosides-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Sennosides 在資料中有 11 項註冊，其中 11 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | sennosides | 6 |
+| 有效成分組合（註冊名單原文） | bisacodyl; calcium sennoside | 2 |
+| 有效成分組合（註冊名單原文） | bisacodyl; sennosides | 1 |
+| 有效成分組合（註冊名單原文） | bisacodyl; sennosides (as calcium sennosides) | 1 |
+| 有效成分組合（註冊名單原文） | bisacodyl; docusate sodium; sennosides | 1 |
+| 註冊證持有商 | VAST RESOURCES PHARMACEUTICAL LTD | 4 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 3 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 1 |
+| 註冊證持有商 | KAERU PHARMACEUTICAL (HK) LIMITED | 1 |
+| 註冊證持有商 | ZUELLIG PHARMA LIMITED | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 單一成分 | 6 |
+| 製劑類別 | 複方 | 5 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 11 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-sennosides-1 -->
+
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。
@@ -123,6 +149,7 @@ TxGNN 模型預測它可能對**頭皮單純性毛髮稀少症 (hypotrichosis si
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「共 9 張許可證，皆為單一成分且有效；此處僅列出 5 張。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

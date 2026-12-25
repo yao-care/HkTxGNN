@@ -69,6 +69,31 @@ TxGNN 模型預測它可能對**手足搐搦性白內障 (tetanic cataract)** �
 
 目前無直接針對手足搐搦性白內障的文獻。
 
+<!-- review:begin hk-lt-20261225-ranibizumab-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Ranibizumab 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01846273](https://clinicaltrials.gov/study/NCT01846273) | Visual Outcome in Patients With Symptomatic Macular Polypoidal Choroidal Vasculopathy (PCV) Treated With Either Ranibizumab as Monotherapy or Combined… | Phase 4 | Completed | 321 | Novartis Investigative Site | 2013-08-07 – 2017-03-02 |
+| [NCT00674323](https://clinicaltrials.gov/study/NCT00674323) | Efficacy and Safety of Verteporfin Added to Ranibizumab in the Treatment of Symptomatic Macular Polypoidal Choroidal Vasculopathy | Phase 4 | Completed | 61 | Novartis Investigative Site | 2008-04 |
+| [NCT02462928](https://clinicaltrials.gov/study/NCT02462928) | A Safety and Efficacy Study of Abicipar Pegol in Participants With Neovascular Age-related Macular Degeneration | Phase 3 | Completed | 939 | The University of Hong Kong · The Chinese University of Hong Kong Hongkong eye hospital | 2015-06-25 – 2019-06-19 |
+| [NCT01922102](https://clinicaltrials.gov/study/NCT01922102) | Efficacy and Safety of Ranibizumab 0.5 vs Verteporfin PDT in Patients With Visual Impairment Due to Choroidal Neovascularization Secondary to Patholog… | Phase 3 | Completed | 457 | Novartis Investigative Site | 2013-09-11 – 2016-09-14 |
+| [NCT00989989](https://clinicaltrials.gov/study/NCT00989989) | Efficacy and Safety of Ranibizumab (Intravitreal Injections) in Patients With Visual Impairment Due to Diabetic Macular Edema | Phase 3 | Completed | 396 | Novartis Investigative Site | 2009-09 – 2011-08 |
+| [NCT01976338](https://clinicaltrials.gov/study/NCT01976338) | Ranibizumab Intravitreal Injections Versus Sham Control in Patients With Branch Retinal Vein Occlusion (BRVO) | Phase 3 | Completed | 283 | Novartis Investigative Site | 2013-11-12 – 2016-03-28 |
+| [NCT06176352](https://clinicaltrials.gov/study/NCT06176352) | A Study to Evaluate the Efficacy and Safety of Faricimab in Patients With Choroidal Neovascularization Secondary to Pathologic Myopia | Phase 3 | Completed | 280 | The University of Hong Kong · Hong Kong Eye Hospital | 2024-03-06 – 2026-05-22 |
+| [NCT01217944](https://clinicaltrials.gov/study/NCT01217944) | Efficacy and Safety of Ranibizumab in Patients With Visual Impairment Due to Choroidal Neovascularization Secondary to Pathologic Myopia | Phase 3 | Completed | 277 | Novartis Investigative Site | 2010-10 – 2012-08 |
+| [NCT01976312](https://clinicaltrials.gov/study/NCT01976312) | Ranibizumab Intravitreal Injections Versus Sham Control in Patients With Central Retinal Vein Occlusion (CRVO) | Phase 3 | Completed | 252 | Novartis Investigative Site | 2013-11-12 – 2016-03-14 |
+| [NCT05126966](https://clinicaltrials.gov/study/NCT05126966) | A Study Of The Effectiveness And Safety Of A 36-Week Refill Regimen For The Port Delivery System With Ranibizumab Vs Aflibercept Treat & Extend In Sub… | Phase 3 | Withdrawn | 0 | Queen Mary Hospital; Department of Ophthalmology · Hong Kong Eye Hospital; CUHK Eye Centre | 2023-12-29 – 2026-01-30 |
+| [NCT00713518](https://clinicaltrials.gov/study/NCT00713518) | Phase II Open Label Multicenter Study For Age Related Macular Degeneration Comparing PF-04523655 Versus Lucentis In The Treatment Of Subjects With CNV… | Phase 2 | Completed | 152 | Pfizer Investigational Site | 2009-11 – 2011-07 |
+| [NCT02222207](https://clinicaltrials.gov/study/NCT02222207) | Regorafenib Eye Drops: Investigation of Efficacy and Safety in Neovascular Age Related Macular Degeneration | Phase 2 | Terminated | 52 | Hong Kong · Kowloon | 2014-10 – 2015-06 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 12 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-ranibizumab-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -88,6 +113,22 @@ TxGNN 模型預測它可能對**手足搐搦性白內障 (tetanic cataract)** �
 > **查核更正（2026-12-01）**：原文為「三張許可證皆為單一成分製劑，持有者為 Novartis Pharmaceuticals (HK) Limited，狀態皆為有效。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-ranibizumab-1 -->
+
+<!-- review:begin hk-lf-20261225-ranibizumab-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ranibizumab 在資料中有 3 項註冊，其中 3 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | ranibizumab | 3 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 3 |
+| 製劑類別 | 單一成分 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 3 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ranibizumab-1 -->
 
 ## 安全性考量
 
@@ -121,6 +162,8 @@ TxGNN 模型預測它可能對**手足搐搦性白內障 (tetanic cataract)** �
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Nufymco (ranibizumab-leyk) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05ed75bc-ae21-480b-9be4-cbc51689dd8a) |
 | 2026-12-01 | 「三張…狀態皆有效」→「上表所列皆為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 3 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

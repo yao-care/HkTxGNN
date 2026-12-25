@@ -71,6 +71,24 @@ TxGNN 模型預測它可能對**瀰漫性硬皮症 (Diffuse Scleroderma)** 有�
 |------|-----|------|------|---------|
 | [31541072](https://pubmed.ncbi.nlm.nih.gov/31541072/) | 2019 | 病例報告 | The American Journal of Case Reports | 一名 56 歲男性出現伴隨敗血症與嗜酸性白血球增多的瀰漫性剝脫性皮疹（紅皮症），並非硬皮症，與本預測無直接關聯 |
 
+<!-- review:begin hk-lt-20261225-vancomycin-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Vancomycin 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00084266](https://clinicaltrials.gov/study/NCT00084266) | Nosocomial Pneumonia With Suspected Or Proven Methicillin-Resistant Staphylococcus Aureus (MRSA) | Phase 4 | Completed | 1225 | Pfizer Investigational Site | 2004-10 – 2010-03 |
+| [NCT02926846](https://clinicaltrials.gov/study/NCT02926846) | IV Antibiotics With Lavage for Severe PD Peritonitis | Phase 4 | Completed | 46 | Alice Ho Miu Ling Nethersole Hospital | 2014-03 – 2018-01 |
+| [NCT01499277](https://clinicaltrials.gov/study/NCT01499277) | Evaluation of Ceftaroline Fosamil Versus Vancomycin Plus Aztreonam in the Treatment of Patients With Skin Infections | Phase 3 | Completed | 802 | Research Site | 2012-05 – 2015-01 |
+| [NCT03839914](https://clinicaltrials.gov/study/NCT03839914) | Evaluating the Efficacy and Safety of Intra-wound Vancomycin Powder in High Risk Patients | N/A | Active Not Recruiting | 76 | Queen Mary Hospital | 2020-08-01 – 2027-06-30 |
+| [NCT02570477](https://clinicaltrials.gov/study/NCT02570477) | FMT for Moderate to Severe CDI: A Randomised Study With Concurrent Stool Microbiota Assessment | N/A | Unknown | 30 | Prince of Wales Hospital | 2015-01 – 2024-12 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 5 項，表中列出 5 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-vancomycin-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -94,6 +112,27 @@ TxGNN 模型預測它可能對**瀰漫性硬皮症 (Diffuse Scleroderma)** 有�
 > **查核更正（2026-12-01）**：原文為「本藥共 7 張單一成分許可證，上表僅列出前 5 張。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-vancomycin-1 -->
+
+<!-- review:begin hk-lf-20261225-vancomycin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Vancomycin 在資料中有 7 項註冊，其中 6 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | vancomycin (as hydrochloride) | 6 |
+| 註冊證持有商 | HANG LUNG TRADING (H.K.) CO | 1 |
+| 註冊證持有商 | HIND WING CO LTD | 1 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 1 |
+| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 1 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 單一成分 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-vancomycin-1 -->
 
 ## 安全性考量
 
@@ -127,6 +166,8 @@ TxGNN 模型預測它可能對**瀰漫性硬皮症 (Diffuse Scleroderma)** 有�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560) |
 | 2026-12-01 | 「共 7 張單一成分，列前 5 張」→「皆為單一成分，列部分」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 5 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

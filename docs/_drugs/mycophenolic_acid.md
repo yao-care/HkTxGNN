@@ -100,6 +100,26 @@ TxGNN 模型預測它可能對**血紅素病變 (hemoglobinopathy)** 有效。
 
 <!-- review:end hk-lic-20261201s-mycophenolic_acid-1 -->
 
+<!-- review:begin hk-lf-20261225-mycophenolic_acid-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Mycophenolic Acid 在資料中有 12 項註冊，其中 12 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | mycophenolic acid (as mycophenolate sodium) | 12 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 4 |
+| 註冊證持有商 | HIND WING CO LTD | 2 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 2 |
+| 註冊證持有商 | DCH AURIGA (HONG KONG) LIMITED - HEALTHCARE DIVISION | 2 |
+| 註冊證持有商 | HOVID LIMITED | 2 |
+| 製劑類別 | 單一成分 | 12 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 12 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-mycophenolic_acid-1 -->
+
 ## 安全性考量
 
 **藥物交互作用**（共查得 100 筆，以下列出部分）：
@@ -134,6 +154,7 @@ TxGNN 模型預測它可能對**血紅素病變 (hemoglobinopathy)** 有效。
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Myfortic (mycophenolic acid) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eed26501-890d-4ff6-88e7-6dbea4726e53) |
 | 2026-12-01 | 「12 張有效單方中的 5 張」→「部分單方許可證」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 12 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

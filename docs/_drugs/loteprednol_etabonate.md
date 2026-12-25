@@ -105,6 +105,22 @@ TxGNN 模型預測它可能對**結膜濾泡增生症 (conjunctival folliculosis
 
 <!-- review:end hk-lic-20261201s-loteprednol_etabonate-1 -->
 
+<!-- review:begin hk-lf-20261225-loteprednol_etabonate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Loteprednol Etabonate 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | loteprednol etabonate | 2 |
+| 註冊證持有商 | BAUSCH & LOMB (HK) LTD | 2 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-loteprednol_etabonate-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯**（非仿單內容）：高眼壓、青光眼、單純疱疹病毒角膜炎、眼部黴菌感染、病毒性眼部感染、眼部結核、眼部帶狀疱疹。
@@ -137,6 +153,7 @@ TxGNN 模型預測它可能對**結膜濾泡增生症 (conjunctival folliculosis
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Lotemax Sm (loteprednol etabonate) prescribing information, Bausch & Lomb Incorporated](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6f9477b5-699f-4d3b-b9a6-0cc238266237) |
 | 2026-12-01 | 「兩張皆為單一成分製劑，持證商為 Bausch & Lom…」→「上表所列許可證皆為單一成分製劑，持證商為 Bausch …」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

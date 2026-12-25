@@ -92,6 +92,20 @@ TxGNN 模型預測它可能對**馬尾症候群 (Cauda Equina Syndrome)** 有效
 | [39063020](https://pubmed.ncbi.nlm.nih.gov/39063020/) | 2024 | Case report | Int J Mol Sci | 一例慢性疲勞症候群患者對酪胺酸羥化酶抑制劑 AMPT 有反應（與酪胺酸補充作用相反） |
 | [19169471](https://pubmed.ncbi.nlm.nih.gov/19169471/) | 2008 | Case report | Arq Bras Endocrinol Metabol | 甲狀腺素受體 β E449X 突變合併自體免疫甲狀腺疾病 |
 
+<!-- review:begin hk-lt-20261225-tyrosine-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Tyrosine 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05497453](https://clinicaltrials.gov/study/NCT05497453) | A Phase 1/2 Study to Evaluate OTX-2002 in Patients with Hepatocellular Carcinoma and Other Solid Tumor Types Known for Association with the MYC Oncoge… | Phase 1/2 | Terminated | 24 | Prince of Wales Hospital · Queen Mary Hospital | 2022-08-19 – 2024-11-21 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 1 項，表中列出 1 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-tyrosine-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -115,6 +129,31 @@ TxGNN 模型預測它可能對**馬尾症候群 (Cauda Equina Syndrome)** 有效
 > **查核更正（2026-11-24）**：原文為「以上為 16 張有效單一成分許可證中的 5 張，」。已更正：依衞生署藥物辦公室註冊名單的成分欄（activeIng，以「;」分隔），原句的單一成分／複方說法跟註冊名單不符（事實層原本以「;;」切成分，每張都算成單一成分；2026-11-24 起依本站成分欄切分）。張數見本頁快速總覽與許可證表（2026-11-24 核對）。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261124d-tyrosine-1 -->
+
+<!-- review:begin hk-lf-20261225-tyrosine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Tyrosine 在資料中有 16 項註冊，其中 16 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | alanine; arginine; calcium chloride; fish oil; glucose; glycine; histidine; isoleucine; leucine; lysine (as acetate); magnesium sulfate; methionine; olive oil, refined; phenylalanine; potassium chloride; proline; serine; sodium acetate; sodium glycerophosphate; soya oil; taurine; threonine; triglycerides medium-chain; tryptophan; tyrosine; valine; zinc sulfate | 3 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; calcium chloride dihydrate; glucose (as monohydrate); glutamic acid; glycine; histidine; isoleucine; leucine; lysine (as acetate); magnesium chloride hexahydrate; methionine; olive oil, refined; phenylalanine; potassium chloride; proline; serine; sodium acetate trihydrate; sodium glycerophosphate; soya oil; threonine; tryptophan; tyrosine; valine | 2 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; calcium chloride dihydrate; cysteine; glucose monohydrate; glutamic acid; glycine; histidine; isoleucine; leucine; lysine; magnesium acetate tetrahydrate; methionine; ornithine hydrochloride; phenylalanine; potassium acetate; proline; serine; sodium chloride; sodium glycerophosphate; soya oil and olive oil; taurine; threonine; tryptophan; tyrosine; valine | 2 |
+| 有效成分組合（註冊名單原文） | calcium 2-oxo-3-phenylpropionate; calcium 3-methyl-2-oxobutyrate; calcium 3-methyl-2-oxovalerate; calcium 4-methly-2-oxovalerate; calcium DL-2-hydroxy-4methyl-thiobutyrate; histidine; lysine (as acetate); threonine; tryptophan; tyrosine | 1 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; cysteine; glutamic acid; glycine; histidine; isoleucine; leucine; lysine; methionine; phenylalanine; proline; serine; taurine; threonine; tryptophan; tyrosine; valine | 1 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; fish oil; glucose (as monohydrate); glycine; histidine; isoleucine; leucine; lysine (as acetate); methionine; olive oil; phenylalanine; proline; serine; soya oil; taurine; threonine; triglycerides medium-chain; tryptophan; tyrosine; valine | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 6 項 | 6 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 8 |
+| 註冊證持有商 | BAXTER HEALTHCARE LIMITED | 6 |
+| 註冊證持有商 | B. BRAUN MEDICAL (HK) LTD | 1 |
+| 註冊證持有商 | OTSUKA PHARMACEUTICAL (H.K.) LIMITED | 1 |
+| 製劑類別 | 複方 | 16 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 16 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-tyrosine-1 -->
 
 ## 安全性考量
 
@@ -144,6 +183,8 @@ TxGNN 模型預測它可能對**馬尾症候群 (Cauda Equina Syndrome)** 有效
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「以上為 16 張有效單一成分許可證中的 」→「以上為含本藥成分許可證（皆為複方，張數見」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 16 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

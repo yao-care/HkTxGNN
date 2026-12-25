@@ -70,6 +70,23 @@ TxGNN 模型預測它可能對**變異型心絞痛 (Prinzmetal angina)** 有效�
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-telmisartan-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Telmisartan 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00153101](https://clinicaltrials.gov/study/NCT00153101) | Effectiveness and Safety of Ramipril Alone Compared With Telmisartan Alone and in Combination With Ramipril in Patients at High Risk for Cardiovascula… | Phase 4 | Completed | 31546 | 502.373.0676 Boehringer Ingelheim Investigational Site · 502.373.0677 Boehringer Ingelheim Investigational Site · 502.373.0680 Boehringer Ingelheim Investigational Site，另有 2 間 | 2001-11 |
+| [NCT00316095](https://clinicaltrials.gov/study/NCT00316095) | Combination of Telmisartan and Simvastatin in the Treatment of Hypertension and Hypercholesterolemia | Phase 3 | Completed | 1695 | Boehringer Ingelheim Investigational Site | 2006-04 – 2007-08 |
+| [NCT00239369](https://clinicaltrials.gov/study/NCT00239369) | Telmisartan80/HCTZ25 Versus Telmisartan80/HCTZ12.5 in Hypertension Not Responding to Telmisartan80/HCTZ12.5 | Phase 3 | Completed | 713 | Boehringer Ingelheim Investigational Site | 2005-10 – 2006-08 |
+| [NCT00267943](https://clinicaltrials.gov/study/NCT00267943) | Open-label Follow-up Trial of Fixed Dose Combination of Telmisartan + Hydrochlorothiazide in Hypertensive Patients | Phase 3 | Completed | 639 | Boehringer Ingelheim Investigational Site | 2006-01 – 2007-01 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 4 項，表中列出 4 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-telmisartan-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表。以下列出 5 張單方製劑的主要許可證，仿單適應症文字與劑型欄位資料缺漏。
@@ -95,6 +112,30 @@ TxGNN 模型預測它可能對**變異型心絞痛 (Prinzmetal angina)** 有效�
 <!-- licenses:end -->
 
 清單中另有含 telmisartan 的複方製劑（如 TWYNSTA、Telmisartan Plus HCT），其資料不用於描述單方藥物的核准狀況。
+
+<!-- review:begin hk-lf-20261225-telmisartan-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Telmisartan 在資料中有 31 項註冊，其中 31 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | telmisartan | 18 |
+| 有效成分組合（註冊名單原文） | hydrochlorothiazide; telmisartan | 7 |
+| 有效成分組合（註冊名單原文） | amlodipine (as besilate); telmisartan | 6 |
+| 註冊證持有商 | BOEHRINGER INGELHEIM (HK) LTD | 8 |
+| 註冊證持有商 | JACOBSON MARKETING LIMITED | 5 |
+| 註冊證持有商 | CONTROLLED MEDICATIONS LIMITED | 2 |
+| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 2 |
+| 註冊證持有商 | HOVID LIMITED | 2 |
+| 註冊證持有商 | 其餘 6 項 | 12 |
+| 製劑類別 | 單一成分 | 18 |
+| 製劑類別 | 複方 | 13 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 31 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-telmisartan-1 -->
 
 ## 安全性考量
 
@@ -128,6 +169,8 @@ TxGNN 模型預測它可能對**變異型心絞痛 (Prinzmetal angina)** 有效�
 |------|------|------|------|
 | 2026-11-24 | 「本次彙整的許可證清單共 20 張，可能並非全部。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: telmisartan prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 31 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

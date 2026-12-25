@@ -96,6 +96,24 @@ TxGNN 模型預測它可能對**常染色體顯性家族性血尿－視網膜小
 
 <!-- review:end hk-lic-20261201s-levocarnitine-2 -->
 
+<!-- review:begin hk-lf-20261225-levocarnitine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Levocarnitine 在資料中有 4 項註冊，其中 4 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | levocarnitine | 4 |
+| 註冊證持有商 | LEE'S PHARMACEUTICAL (H.K) LIMITED | 2 |
+| 註冊證持有商 | SINO-ASIA PHARMACEUTICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 1 |
+| 製劑類別 | 單一成分 | 4 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 4 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-levocarnitine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯**（來自知識圖譜，並非仿單文字）：癲癇、腎臟疾病、膿尿輸尿管、肝臟疾病、膽囊疾病、低血壓疾病、凝血疾病、膽汁淤積、良性復發性肝內膽汁淤積、家族性肝內膽汁淤積。
@@ -136,6 +154,7 @@ TxGNN 模型預測它可能對**常染色體顯性家族性血尿－視網膜小
 |------|------|------|------|
 | 2026-12-01 | 「目前有 4 張有效單一成分」→「皆為單一成分」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「以上 4 張均有效單一成分」→「上表所列均為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 4 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

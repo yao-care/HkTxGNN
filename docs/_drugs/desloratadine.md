@@ -120,6 +120,29 @@ Desloratadine 是選擇性的周邊 H1 受體反向促效劑。寒冷性蕁麻�
 
 ---
 
+<!-- review:begin hk-lf-20261225-desloratadine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Desloratadine 在資料中有 15 項註冊，其中 15 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | desloratadine | 14 |
+| 有效成分組合（註冊名單原文） | desloratadine; pseudoephedrine sulfate | 1 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 3 |
+| 註冊證持有商 | BAYER HEALTHCARE LIMITED | 3 |
+| 註冊證持有商 | CONTROLLED MEDICATIONS LIMITED | 1 |
+| 註冊證持有商 | HEALTH ALLIANCE INTERNATIONAL CO LTD | 1 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | 其餘 6 項 | 6 |
+| 製劑類別 | 單一成分 | 14 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 15 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-desloratadine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌或需謹慎疾病**（來自藥物－疾病關聯，非仿單文字）：高血壓、腎臟疾病、肝臟疾病、膽囊疾病、糖尿病及酮酸中毒、良性攝護腺增生、冠狀動脈疾病與動脈硬化、閉角型青光眼、甲狀腺功能亢進（含 Graves 病）。其中部分可能與複方製劑（如含擬交感神經成分的 D-12 緩釋錠）有關，需對照實際仿單。
@@ -165,6 +188,7 @@ Desloratadine 是選擇性的周邊 H1 受體反向促效劑。寒冷性蕁麻�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Desloratadine Oral Solution (desloratadine) prescribing information, INA Pharmaceutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41d5e0d4-6188-847b-e063-6294a90a2e2f) |
 | 2026-11-24 | 「目前共有 15 張有效許可證，皆為單方製劑，無已註銷者。」→「目前含本藥成分的許可證包括單一成分與複方製劑（AERIUS 」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 15 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

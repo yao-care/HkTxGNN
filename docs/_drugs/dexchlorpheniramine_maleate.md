@@ -95,6 +95,34 @@ TxGNN 模型預測它可能對**急性間歇性紫質症 (Acute Intermittent Por
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-dexchlorpheniramine_maleate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Dexchlorpheniramine Maleate 在資料中有 103 項註冊，其中 103 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | dexchlorpheniramine maleate | 27 |
+| 有效成分組合（註冊名單原文） | betamethasone; dexchlorpheniramine maleate | 21 |
+| 有效成分組合（註冊名單原文） | cocillana liquid extract; dexchlorpheniramine maleate; noscapine; senega liquid extract; squill liquid extract | 20 |
+| 有效成分組合（註冊名單原文） | betamethasone; dexchlorpheniramine maleate; phenylephrine hydrochloride | 12 |
+| 有效成分組合（註冊名單原文） | betamethasone; dexchlorpheniramine maleate; phenylephrine hydrochloride; thiamine hydrochloride | 7 |
+| 有效成分組合（註冊名單原文） | dexchlorpheniramine maleate; guaifenesin; noscapine | 5 |
+| 有效成分組合（註冊名單原文） | 其餘 8 項 | 11 |
+| 註冊證持有商 | ADVANCE PHARMACEUTICAL COMPANY LIMITED | 26 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 18 |
+| 註冊證持有商 | SYNCO (H.K.) LIMITED | 15 |
+| 註冊證持有商 | MEYER PHARMACEUTICALS LTD | 9 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 6 |
+| 註冊證持有商 | 其餘 17 項 | 29 |
+| 製劑類別 | 複方 | 76 |
+| 製劑類別 | 單一成分 | 27 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 103 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-dexchlorpheniramine_maleate-1 -->
+
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。
@@ -124,6 +152,7 @@ TxGNN 模型預測它可能對**急性間歇性紫質症 (Acute Intermittent Por
 |------|------|------|------|
 | 2026-11-24 | 「下表列出 5 張許可證（共 20 張，皆為有效的單方製劑）。」→「下表列出部分許可證（含本藥成分的許可證包括單一成分與複方製劑」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Corphena (dexchlorpheniramine maleate) prescribing information, BluCrest Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4694616b-4ef4-28a4-e063-6394a90ac5f6) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 103 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

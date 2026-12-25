@@ -68,6 +68,23 @@ Brivaracetam 是一種抗癲癇藥物。TxGNN 模型預測它可能對 **β-酮�
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-brivaracetam-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Brivaracetam 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00175916](https://clinicaltrials.gov/study/NCT00175916) | Follow-up Trial to Evaluate Long-term Safety and Efficacy of Brivaracetam in Subjects Suffering From Epilepsy | Phase 3 | Completed | 853 | 649 · 650 | 2005-09 – 2019-05 |
+| [NCT01261325](https://clinicaltrials.gov/study/NCT01261325) | Brivaracetam Efficacy and Safety Study in Subjects With Partial Onset Seizures | Phase 3 | Completed | 768 | 701 · 700 | 2010-12 – 2014-05 |
+| [NCT01339559](https://clinicaltrials.gov/study/NCT01339559) | Brivaracetam Safety and Efficacy Follow-up Study in Subjects With Epilepsy | Phase 3 | Completed | 767 | 700 · 701 | 2011-05-11 – 2019-04-18 |
+| [NCT00504881](https://clinicaltrials.gov/study/NCT00504881) | Brivaracetam as add-on Treatment in Adolescents and Adults Suffering From Epilepsy | Phase 3 | Completed | 480 | Hong Kong | 2007-10 – 2008-12 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 4 項，表中列出 4 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-brivaracetam-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -89,6 +106,22 @@ Brivaracetam 是一種抗癲癇藥物。TxGNN 模型預測它可能對 **β-酮�
 > **查核更正（2026-12-01）**：原文為「目前 6 張許可證皆為有效的單一成分製劑，上表僅列出其中 5 張。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-brivaracetam-1 -->
+
+<!-- review:begin hk-lf-20261225-brivaracetam-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Brivaracetam 在資料中有 6 項註冊，其中 6 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | brivaracetam | 6 |
+| 註冊證持有商 | UCB PHARMA (HONG KONG) LIMITED | 6 |
+| 製劑類別 | 單一成分 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-brivaracetam-1 -->
 
 ## 安全性考量
 
@@ -122,6 +155,8 @@ Brivaracetam 是一種抗癲癇藥物。TxGNN 模型預測它可能對 **β-酮�
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Briviact (brivaracetam) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cf2f439-0e97-443e-8e33-25ecef616f6c) |
 | 2026-11-20 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [DailyMed: Briviact (brivaracetam) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cf2f439-0e97-443e-8e33-25ecef616f6c) |
 | 2026-12-01 | 「6 張皆有效單一成分，列 5 張」→ 刪除 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

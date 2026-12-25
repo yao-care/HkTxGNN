@@ -97,6 +97,34 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 
 從品名可見，產品包含錠劑（15 mg、30 mg）、糖漿、酏劑與口服溶液。
 
+<!-- review:begin hk-lf-20261225-dextromethorphan-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Dextromethorphan 在資料中有 129 項註冊，其中 128 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | dextromethorphan hydrobromide | 44 |
+| 有效成分組合（註冊名單原文） | dextromethorphan hydrobromide; ephedrine hydrochloride; promethazine hydrochloride | 20 |
+| 有效成分組合（註冊名單原文） | dextromethorphan hydrobromide; guaifenesin | 11 |
+| 有效成分組合（註冊名單原文） | ammonium chloride; chlorphenamine maleate; dextromethorphan hydrobromide | 5 |
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; caffeine; carbinoxamine maleate; dextromethorphan hydrobromide; ephedrine hydrochloride; papaverine hydrochloride | 3 |
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; dextromethorphan hydrobromide | 3 |
+| 有效成分組合（註冊名單原文） | 其餘 28 項 | 42 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 15 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 14 |
+| 註冊證持有商 | UNICORN LABORATORIES O/B AMERICAN UNICORN LABORATORIES LIMITED | 8 |
+| 註冊證持有商 | MARCHING PHARMACEUTICAL LIMITED | 8 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 7 |
+| 註冊證持有商 | 其餘 36 項 | 76 |
+| 製劑類別 | 複方 | 84 |
+| 製劑類別 | 單一成分 | 44 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 128 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-dextromethorphan-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（非仿單內容）：高血壓、長 QT 症候群、尖端扭轉型心室頻脈、肝衰竭、肝病、癲癇、慢性阻塞性肺病、支氣管炎、腎臟病、胃潰瘍／消化性潰瘍、胰臟炎、糖尿病（含酮酸中毒）、甲狀腺功能低下、腎上腺皮質功能不足、良性攝護腺增生、血小板低下等。這些來自模型圖譜，需與仿單核對。
@@ -130,6 +158,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 |------|------|------|------|
 | 2026-11-24 | 「以下為資料中的 20 張許可證（皆為有效、單一成分），列出其中 5 張。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Auvelity (dextromethorphan hydrobromide, bupropion hydrochloride) prescribing information, Axsome Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 128 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

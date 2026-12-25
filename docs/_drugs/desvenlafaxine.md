@@ -116,6 +116,26 @@ TxGNN 模型（深度學習）的高分可能反映模型學到的相關精神�
 
 ---
 
+<!-- review:begin hk-lf-20261225-desvenlafaxine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Desvenlafaxine 在資料中有 9 項註冊，其中 9 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | desvenlafaxine (as succinate) | 7 |
+| 有效成分組合（註冊名單原文） | desvenlafaxine | 2 |
+| 註冊證持有商 | HIND WING CO LTD | 3 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 3 |
+| 註冊證持有商 | SYNCO (H.K.) LIMITED | 2 |
+| 註冊證持有商 | CHEMILL PHARMA LIMITED | 1 |
+| 製劑類別 | 單一成分 | 9 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 9 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-desvenlafaxine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（非仿單文字，僅供參考）：高血壓、癲癇、雙極性疾患、肝病、腎功能不全、閉角型青光眼、心血管疾病、腦血管疾病、血液凝固疾病、高三酸甘油脂血症、膽囊疾病、抗利尿激素分泌不當症候群、抗精神病藥惡性症候群、血清素症候群、間質性肺病。
@@ -152,6 +172,7 @@ TxGNN 模型（深度學習）的高分可能反映模型學到的相關精神�
 |------|------|------|------|
 | 2026-12-01 | 「共 7 張，皆為有效的單方許可證」→「皆為單方許可證（張數與有效張數見本頁快速總覽與「」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Pristiq Extended-Release (desvenlafaxine succinate) prescribing information, Wyeth Pharmaceuticals LLC, a subsidiary of Pfizer Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 9 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

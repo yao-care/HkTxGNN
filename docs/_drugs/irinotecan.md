@@ -107,6 +107,31 @@ Irinotecan 是 SN-38 的前驅藥物，SN-38 為拓樸異構酶 I 抑制劑，�
 
 ---
 
+<!-- review:begin hk-lt-20261225-irinotecan-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Irinotecan 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00063141](https://clinicaltrials.gov/study/NCT00063141) | Study of Irinotecan and Cetuximab Versus Irinotecan as Second-Line Treatment in Patients With Metastatic, EGFR-Positive Colorectal Cancer | Phase 3 | Completed | 1302 | ImClone Investigational Site | 2003-04 – 2007-10 |
+| [NCT02753127](https://clinicaltrials.gov/study/NCT02753127) | A Study of Napabucasin (BBI-608) in Combination With FOLFIRI in Adult Patients With Previously Treated Metastatic Colorectal Cancer | Phase 3 | Completed | 1253 | Pamela Youde Nethersole Eastern Hospital · Queen Mary Hospital | 2016-06 – 2021-05-12 |
+| [NCT00154102](https://clinicaltrials.gov/study/NCT00154102) | Cetuximab Combined With Irinotecan in First-line Therapy for Metastatic Colorectal Cancer (CRYSTAL) | Phase 3 | Completed | 1221 | Research Site | 2004-05 – 2011-03 |
+| [NCT00457691](https://clinicaltrials.gov/study/NCT00457691) | Study Of FOLFIRI Chemotherapy With Or Without Sunitinib In Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 768 | Pfizer Investigational Site | 2007-06 – 2010-03 |
+| [NCT06750094](https://clinicaltrials.gov/study/NCT06750094) | A Study of Amivantamab and FOLFIRI Versus Cetuximab/Bevacizumab and FOLFIRI in Participants With KRAS/NRAS and BRAF Wild-type Colorectal Cancer Who Ha… | Phase 3 | Recruiting | 700 | Queen Mary Hospital · Prince Of Wales Hospital | 2024-12-12 – 2029-04-13 |
+| [NCT06346392](https://clinicaltrials.gov/study/NCT06346392) | AZD0901 Compared With Investigator's Choice of Therapy in Participants With Second- or Later-line Advanced or Metastatic Gastric or Gastroesophageal J… | Phase 3 | Active Not Recruiting | 594 | Research Site | 2024-03-04 – 2026-10-14 |
+| [NCT03098030](https://clinicaltrials.gov/study/NCT03098030) | Dinutuximab and Irinotecan Versus Irinotecan to Treat Subjects With Relapsed or Refractory Small Cell Lung Cancer | Phase 2/3 | Completed | 483 | Princess Margaret Hospital · Queen Elizabeth Hospital · Queen Mary Hospital | 2017-06-01 – 2020-03-26 |
+| [NCT06356311](https://clinicaltrials.gov/study/NCT06356311) | A Study to Evaluate Sacituzumab Tirumotecan (MK-2870) in Advanced/Metastatic Gastroesophageal Adenocarcinoma (MK-2870-015) | Phase 3 | Active Not Recruiting | 473 | Queen Mary Hospital ( Site 3100) · Prince of Wales Hospital ( Site 3102) · Queen Elizabeth Hospital ( Site 3101) | 2024-05-03 – 2027-05-06 |
+| [NCT00143403](https://clinicaltrials.gov/study/NCT00143403) | Comparing Irinotecan and 5 FU/FA To 5-FU/FA After Resection Of Liver Metastases For Colorectal Cancer | Phase 3 | Completed | 321 | Pfizer Investigational Site | 2001-12 – 2009-09 |
+| [NCT05330429](https://clinicaltrials.gov/study/NCT05330429) | Study of Magrolimab Given Together With FOLFIRI/Bevacizumab (BEV) in Participants With Previously Treated Advanced Inoperable Metastatic Colorectal Ca… | Phase 2 | Terminated | 77 | Hong Kong Integrated Oncology Centre · Queen Mary Hospital | 2022-07-08 – 2024-06-26 |
+| [NCT00635323](https://clinicaltrials.gov/study/NCT00635323) | Safety And Efficacy Of Irinotecan Plus Capecitabine As First-Line Treatment In Asian Subjects With Hepatocellular Carcinoma | Phase 2 | Completed | 73 | Pfizer Investigational Site | 2002-11 – 2005-05 |
+| [NCT01558869](https://clinicaltrials.gov/study/NCT01558869) | Xeloxiri as First-line Treatment in Patients With Advanced Unresectable Pancreatic Adenocarcinoma | Phase 2 | Completed | 37 | Queen Mary Hospital, The University of Hong Kong | 2012-04 – 2016-12 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 15 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-irinotecan-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證皆為單方注射濃縮液（張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表）。以下列出 5 張主要許可證，許可證資料中未提供劑型與核准適應症文字。
@@ -132,6 +157,28 @@ Irinotecan 是 SN-38 的前驅藥物，SN-38 為拓樸異構酶 I 抑制劑，�
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-irinotecan-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Irinotecan 在資料中有 16 項註冊，其中 16 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | irinotecan hydrochloride | 15 |
+| 有效成分組合（註冊名單原文） | irinotecan (as sucrosofate) | 1 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 3 |
+| 註冊證持有商 | JINDUN PHARMA (H.K.) LIMITED | 2 |
+| 註冊證持有商 | JANCO HEALTHCARE LIMITED | 2 |
+| 註冊證持有商 | CONTROLLED MEDICATIONS LIMITED | 2 |
+| 註冊證持有商 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED | 2 |
+| 註冊證持有商 | 其餘 3 項 | 5 |
+| 製劑類別 | 單一成分 | 16 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 16 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-irinotecan-1 -->
 
 ## 細胞毒性
 
@@ -184,6 +231,8 @@ Irinotecan 是 SN-38 的前驅藥物，SN-38 為拓樸異構酶 I 抑制劑，�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Camptosar (irinotecan hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e518dfc6-7e93-4fee-a66c-51e1ab71c056) |
 | 2026-12-01 | 「16 張有效，皆單方注射濃縮液」→「皆為單方注射濃縮液」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 16 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

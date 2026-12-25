@@ -129,6 +129,27 @@ Duloxetine 在香港的許可證皆為單方（HK-53843、HK-53844 已註銷；�
 
 ---
 
+<!-- review:begin hk-lf-20261225-duloxetine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Duloxetine 在資料中有 20 項註冊，其中 18 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | duloxetine (as hydrochloride) | 18 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 4 |
+| 註冊證持有商 | CONTROLLED MEDICATIONS LIMITED | 2 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 2 |
+| 註冊證持有商 | LSB (HK) LIMITED | 2 |
+| 註冊證持有商 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED | 2 |
+| 註冊證持有商 | 其餘 3 項 | 6 |
+| 製劑類別 | 單一成分 | 18 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 18 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-duloxetine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關禁忌疾病：** 高血壓、姿勢性低血壓、癲癇、雙相情緒障礙、肝病（含肝硬化、脂肪肝、肝炎）、膽囊疾病、高血糖、凝血疾病、物質濫用/依賴、狹角型青光眼、抗精神病藥惡性症候群、抗利尿激素分泌不當症候群、血清素症候群等。此資料來自知識圖譜，並非仿單內容。
@@ -168,6 +189,7 @@ Duloxetine 在香港的許可證皆為單方（HK-53843、HK-53844 已註銷；�
 |------|------|------|------|
 | 2026-11-24 | 「Duloxetine 在香港共有 20 張有效許可證（皆為單方，無已註銷者）。」→「Duloxetine 在香港的許可證皆為單方（HK-5384」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 18 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

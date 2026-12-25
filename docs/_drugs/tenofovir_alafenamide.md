@@ -89,6 +89,22 @@ SIV 與 SHIV（猴／人類嵌合免疫缺陷病毒）和 HIV 同樣依賴逆轉
 
 ---
 
+<!-- review:begin hk-lt-20261225-tenofovir_alafenamide-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Tenofovir Alafenamide 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03356834](https://clinicaltrials.gov/study/NCT03356834) | Change of Renal Function and Bone Mineral Density in CHB Patients Switch From TDF to TAF vs. Maintaining TDF | Phase 4 | Completed | 575 | Humanity and Health GI and Liver Centre | 2017-12-01 – 2024-10-31 |
+| [NCT04891770](https://clinicaltrials.gov/study/NCT04891770) | Study to Evaluate the Safety and Efficacy of Selgantolimod (SLGN)-Containing Combination Therapies for the Treatment of Chronic Hepatitis B (CHB) | Phase 2 | Completed | 103 | Princess Margaret Hospital (Hong Kong) · Queen Mary Hospital · Prince of Wales Hospital，另有 1 間 | 2021-08-14 – 2024-07-19 |
+| [NCT04059198](https://clinicaltrials.gov/study/NCT04059198) | Evaluating the Safety and Efficacy of Inarigivir in Non-cirrhotic Treatment Naive Subjects Infected With Hepatitis B Virus | Phase 2 | Terminated | 5 | Queen Mary Hospital · Prince of Wales Hospital | 2019-10-10 – 2020-04-02 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 3 項，表中列出 3 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-tenofovir_alafenamide-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -112,6 +128,28 @@ SIV 與 SHIV（猴／人類嵌合免疫缺陷病毒）和 HIV 同樣依賴逆轉
 <!-- review:end hk-lic-20261201s-tenofovir_alafenamide-1 -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-tenofovir_alafenamide-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Tenofovir Alafenamide 在資料中有 7 項註冊，其中 7 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | emtricitabine; tenofovir alafenamide (as fumarate) | 2 |
+| 有效成分組合（註冊名單原文） | emtricitabine; rilpivirine (as hydrochloride); tenofovir alafenamide (as fumarate) | 2 |
+| 有效成分組合（註冊名單原文） | tenofovir alafenamide (as fumarate) | 1 |
+| 有效成分組合（註冊名單原文） | bictegravir (as sodium); emtricitabine; tenofovir alafenamide (as fumarate) | 1 |
+| 有效成分組合（註冊名單原文） | cobicistat; darunavir (as ethanolate); emtricitabine; tenofovir alafenamide (as fumarate) | 1 |
+| 註冊證持有商 | GILEAD SCIENCES HONG KONG LIMITED | 4 |
+| 註冊證持有商 | JOHNSON & JOHNSON (HONG KONG) LTD. | 3 |
+| 製劑類別 | 複方 | 6 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 7 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-tenofovir_alafenamide-1 -->
 
 ## 安全性考量
 
@@ -145,6 +183,8 @@ SIV 與 SHIV（猴／人類嵌合免疫缺陷病毒）和 HIV 同樣依賴逆轉
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
 | 2026-12-01 | 「（共 7 張有效，列 5 張）」→ 刪除 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 7 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 3 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

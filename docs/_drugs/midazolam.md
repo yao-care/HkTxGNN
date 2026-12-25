@@ -82,6 +82,22 @@ TxGNN 模型預測它可能對**失眠 (Insomnia)** 有效，
 
 另有數篇文獻（如 lemborexant、zolpidem 動物研究、COVID-19 臨終症狀及個案報告）與 midazolam 治療失眠關聯有限，未列入。
 
+<!-- review:begin hk-lt-20261225-midazolam-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Midazolam 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02380118](https://clinicaltrials.gov/study/NCT02380118) | IM Olanzapine Versus Haloperidol or Midazolam | Phase 4 | Terminated | 167 | Pamela Youde Nethersole Eastern Hospital · Prince of Wales Hospital · Queen Mary Hospital，另有 3 間 | 2014-12 – 2019-09 |
+| [NCT05208047](https://clinicaltrials.gov/study/NCT05208047) | (Peak) A Phase 3 Randomized Trial of Bezuclastinib (CGT9486)+Sunitinib vs. Sunitinib in Participants With Gastrointestinal Stromal Tumors | Phase 3 | Recruiting | 482 | Humanity & Health Clinical Trial Centre · Hong Kong United Oncology Centre · Prince of Wales Hospital | 2022-04-14 – 2030-01 |
+| [NCT02952924](https://clinicaltrials.gov/study/NCT02952924) | A Study to Investigate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of Single and Multiple Doses of RO7049389 in Healthy Volunteers… | Phase 1 | Completed | 192 | The University of Hong Kong; Queen Mary Hospital · Prince of Wales Hospital | 2016-12-14 – 2022-03-16 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 3 項，表中列出 3 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-midazolam-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -111,6 +127,26 @@ TxGNN 模型預測它可能對**失眠 (Insomnia)** 有效，
 > **查核更正（2026-12-01）**：原文為「，皆為單方且有效。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-midazolam-1 -->
+
+<!-- review:begin hk-lf-20261225-midazolam-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Midazolam 在資料中有 13 項註冊，其中 13 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | midazolam (as hydrochloride) | 9 |
+| 有效成分組合（註冊名單原文） | midazolam | 3 |
+| 有效成分組合（註冊名單原文） | midazolam (as maleate) | 1 |
+| 註冊證持有商 | MEKIM LTD | 6 |
+| 註冊證持有商 | DKSH HONG KONG LIMITED | 4 |
+| 註冊證持有商 | JACOBSON MARKETING LIMITED | 3 |
+| 製劑類別 | 單一成分 | 13 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 13 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-midazolam-1 -->
 
 ## 安全性考量
 
@@ -144,6 +180,8 @@ TxGNN 模型預測它可能對**失眠 (Insomnia)** 有效，
 | 2026-12-01 | 「另有 4 張有效許可證（含 DORMICUM TABLET 15MG 口服錠劑）」→「另有其他有效許可證（含 DORMICUM TABLET 15」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
 | 2026-12-01 | 「皆為單方且有效」→「皆為單方製劑」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 13 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 3 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

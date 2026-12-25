@@ -114,6 +114,33 @@ TxGNN 模型預測它可能對**不寧腿症候群 (Restless Legs Syndrome)** �
 
 ---
 
+<!-- review:begin hk-lf-20261225-tryptophan-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Tryptophan 在資料中有 37 項註冊，其中 37 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | arginine hydrochloride; glycine; histidine hydrochloride; isoleucine; leucine; lysine hydrochloride; methionine; phenylalanine; sorbitol; threonine; tryptophan; valine | 4 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; calcium chloride; fish oil; glucose; glycine; histidine; isoleucine; leucine; lysine (as acetate); magnesium sulfate; methionine; olive oil, refined; phenylalanine; potassium chloride; proline; serine; sodium acetate; sodium glycerophosphate; soya oil; taurine; threonine; triglycerides medium-chain; tryptophan; tyrosine; valine; zinc sulfate | 3 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; calcium chloride dihydrate; glucose (as monohydrate); glutamic acid; glycine; histidine (as hydrochloride); isoleucine; leucine; lysine (as hydrochloride); magnesium acetate tetrahydrate; methionine; omega-3-acid triglycerides; phenylalanine; potassium acetate; proline; serine; sodium acetate trihydrate; sodium chloride; sodium dihydrogen phosphate dihydrate; sodium hydroxide; soya oil; threonine; triglycerides medium-chain; tryptophan; valine; zinc acetate dihydrate | 3 |
+| 有效成分組合（註冊名單原文） | arginine hydrochloride; glycine; histidine hydrochloride dihydrate; isoleucine; leucine; lysine hydrochloride dihydrate; methionine; phenylalanine; sorbitol; threonine; tryptophan; valine | 2 |
+| 有效成分組合（註冊名單原文） | alanine; arginine hydrochloride; cysteine hydrochloride monohydrate; glycine; histidine hydrochloride monohydrate; isoleucine; leucine; lysine hydrochloride; methionine; phenylalanine; proline; serine; threonine; tryptophan; valine | 2 |
+| 有效成分組合（註冊名單原文） | alanine; arginine; aspartic acid; calcium chloride dihydrate; glucose (as monohydrate); glutamic acid; glycine; histidine; isoleucine; leucine; lysine (as acetate); magnesium chloride hexahydrate; methionine; olive oil, refined; phenylalanine; potassium chloride; proline; serine; sodium acetate trihydrate; sodium glycerophosphate; soya oil; threonine; tryptophan; tyrosine; valine | 2 |
+| 有效成分組合（註冊名單原文） | 其餘 20 項 | 21 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 9 |
+| 註冊證持有商 | B. BRAUN MEDICAL (HK) LTD | 9 |
+| 註冊證持有商 | OTSUKA PHARMACEUTICAL (H.K.) LIMITED | 8 |
+| 註冊證持有商 | BAXTER HEALTHCARE LIMITED | 6 |
+| 註冊證持有商 | FALKAN MEDICAL LIMITED | 4 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 複方 | 37 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 37 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-tryptophan-1 -->
+
 ## 安全性考量
 
 - **知識圖譜中記錄的禁忌關聯**（來自知識圖譜，非仿單內容）：自體免疫疾病、全身性紅斑狼瘡、焦慮症、精神官能症、輕鬱症、思覺失調症、苯丙酮尿症、苯丙胺酸代謝異常、嗜伊紅血球增多肌痛症候群。其中嗜伊紅血球增多肌痛症候群與歷史上受污染的 L-色胺酸產品有關。
@@ -149,6 +176,7 @@ TxGNN 模型預測它可能對**不寧腿症候群 (Restless Legs Syndrome)** �
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「以下為目前列出的部分許可證（總數至少 20 張，清單可能不完整）。」→「以下為目前列出的部分許可證（含本藥成分的許可證皆為複方；張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 37 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

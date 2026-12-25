@@ -93,6 +93,24 @@ TxGNN 模型預測它可能對**毛髮過多症 (hypertrichosis (disease))** 有
 
 <!-- review:end hk-lic-20261201s-triptorelin-1 -->
 
+<!-- review:begin hk-lf-20261225-triptorelin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Triptorelin 在資料中有 5 項註冊，其中 5 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | triptorelin (as acetate) | 3 |
+| 有效成分組合（註冊名單原文） | triptorelin (as embonate) | 2 |
+| 註冊證持有商 | BEAUFOUR IPSEN INTERNATIONAL (HONG KONG) LIMITED | 3 |
+| 註冊證持有商 | FERRING PHARMACEUTICALS LTD | 2 |
+| 製劑類別 | 單一成分 | 5 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 5 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-triptorelin-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：已查詢到 100 筆交互作用紀錄，其中列出的項目多為中度等級，主要包括降血糖藥物（如 acarbose、metformin、pioglitazone、canagliflozin、dapagliflozin、empagliflozin、glimepiride、alogliptin、saxagliptin、albiglutide、dulaglutide、chlorpropamide）、腸胃藥物（famotidine、loperamide、bisacodyl）、clarithromycin、palonosetron 等。**dolasetron** 為重大（Major）等級，需特別留意。
@@ -123,6 +141,7 @@ TxGNN 模型預測它可能對**毛髮過多症 (hypertrichosis (disease))** 有
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Trelstar (triptorelin pamoate) prescribing information, Verity Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b84d62-a369-a4b7-5c41-dd1f553a18f3) |
 | 2026-12-01 | 「5 張單一成分均有效」→「上表所列均為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 5 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

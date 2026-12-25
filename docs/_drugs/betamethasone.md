@@ -72,6 +72,21 @@ TxGNN 模型預測它可能對**黏液性禿髮 (alopecia mucinosa)** 有效，�
 |------|-----|------|------|---------|
 | [14164963](https://pubmed.ncbi.nlm.nih.gov/14164963/) | 1964 | 病例系列／回顧 | Archives of dermatology | 報告 3 例毛囊黏液變性（黏液性禿髮）並回顧治療方式，無摘要可供進一步判讀 |
 
+<!-- review:begin hk-lt-20261225-betamethasone-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Betamethasone 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT06140186](https://clinicaltrials.gov/study/NCT06140186) | Efficacy and Safety of Timolol for TKI Induced Paronychia | Phase 3 | Unknown | 40 | Queen Mary Hospital | 2023-04-01 – 2024-03-31 |
+| [NCT06643416](https://clinicaltrials.gov/study/NCT06643416) | Efficacy and Safety of Add-on Timolol for EGFR-TKI and ALK-TKI Induced Paronychia | Phase 3 | Unknown | 40 | Queen Mary Hospital | 2024-10-09 – 2025-12-31 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-betamethasone-1 -->
+
 ## 香港上市資訊
 
 本藥在香港目前為已上市狀態。下表列出其中部分許可證，香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表。資料庫中未記錄這些許可證的核准適應症與劑型文字。
@@ -95,6 +110,34 @@ TxGNN 模型預測它可能對**黏液性禿髮 (alopecia mucinosa)** 有效，�
 上表列出其中 5 張（共 241 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-betamethasone-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Betamethasone 在資料中有 241 項註冊，其中 238 項仍在現行名單，3 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | betamethasone (as dipropionate); clotrimazole; gentamicin (as sulfate) | 25 |
+| 有效成分組合（註冊名單原文） | betamethasone; dexchlorpheniramine maleate | 21 |
+| 有效成分組合（註冊名單原文） | betamethasone valerate; clioquinol; gentamicin sulfate; tolnaftate | 20 |
+| 有效成分組合（註冊名單原文） | betamethasone dipropionate; clotrimazole; gentamicin sulfate | 15 |
+| 有效成分組合（註冊名單原文） | betamethasone (as valerate) | 14 |
+| 有效成分組合（註冊名單原文） | betamethasone valerate; lignocaine hydrochloride; phenylephrine hydrochloride | 13 |
+| 有效成分組合（註冊名單原文） | 其餘 34 項 | 130 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 58 |
+| 註冊證持有商 | MEYER PHARMACEUTICALS LTD | 22 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 15 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 14 |
+| 註冊證持有商 | ADVANCE PHARMACEUTICAL COMPANY LIMITED | 11 |
+| 註冊證持有商 | 其餘 40 項 | 118 |
+| 製劑類別 | 複方 | 202 |
+| 製劑類別 | 單一成分 | 36 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 238 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-betamethasone-1 -->
 
 ## 安全性考量
 
@@ -129,6 +172,8 @@ TxGNN 模型預測它可能對**黏液性禿髮 (alopecia mucinosa)** 有效，�
 |------|------|------|------|
 | 2026-11-24 | 「下表列出其中 5 張單一成分許可證，完整清單可能不止於此。」→「下表列出其中部分許可證，香港含本藥成分的許可證包括單一成分與」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk）](https://www.drugoffice.gov.hk/eps/do/en/doc/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 238 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

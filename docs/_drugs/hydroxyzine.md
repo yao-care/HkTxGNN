@@ -104,6 +104,27 @@ Hydroxyzine 是第一代 H1 受體拮抗劑，原本用於異位性皮膚炎、�
 
 <!-- review:end hk-lic-20261201s-hydroxyzine-1 -->
 
+<!-- review:begin hk-lf-20261225-hydroxyzine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Hydroxyzine 在資料中有 11 項註冊，其中 11 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | hydroxyzine hydrochloride | 11 |
+| 註冊證持有商 | NATURAL HEALTH RESOURCES COMPANY LIMITED | 2 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 2 |
+| 註冊證持有商 | HIND WING CO LTD | 2 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 2 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 1 |
+| 註冊證持有商 | 其餘 2 項 | 2 |
+| 製劑類別 | 單一成分 | 11 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 11 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-hydroxyzine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（非仿單文字）：高血壓、癲癇、肝病、膽囊疾病、甲狀腺功能低下或亢進、消化性潰瘍、開角型與閉角型青光眼、精神疾病、糖尿病、良性前列腺增生、物質濫用或依賴、冠狀動脈疾病、心肌梗塞、心臟傳導疾病、心臟猝死及其他心血管疾病。
@@ -141,6 +162,7 @@ Hydroxyzine 是第一代 H1 受體拮抗劑，原本用於異位性皮膚炎、�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: hydroxyzine hydrochloride prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a3e389f-391d-4f37-9e34-ce3c6f5fe8c1) |
 | 2026-12-01 | 「11 張有效中的 5 張，均單方，無已註銷」→「上表列部分；皆為單方」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

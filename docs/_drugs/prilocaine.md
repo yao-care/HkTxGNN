@@ -91,6 +91,27 @@ TxGNN 模型預測它可能對**乳頭狀結膜炎**有效，但目前**沒有�
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-prilocaine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Prilocaine 在資料中有 13 項註冊，其中 13 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | lignocaine; prilocaine | 13 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 2 |
+| 註冊證持有商 | BRIGHT FUTURE PHARMACEUTICALS FACTORY O/B BRIGHT FUTURE PHARMACEUTICAL LABORATORIES LIMITED | 1 |
+| 註冊證持有商 | MEYER BPC PHARMACEUTICALS LIMITED | 1 |
+| 註冊證持有商 | BOWLIN HOLDING (HK) CO., LIMITED | 1 |
+| 註冊證持有商 | LAFARGE CO., LIMITED | 1 |
+| 註冊證持有商 | 其餘 7 項 | 7 |
+| 製劑類別 | 複方 | 13 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 13 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-prilocaine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯**（來自圖譜的藥物與疾病關係，並非仿單文字）：高血壓、癲癇、腎臟疾病、肝臟疾病、糖尿病、冠狀動脈疾病、心肌梗塞、心臟傳導疾病、房室傳導阻滯、呼吸衰竭、閉角型青光眼、重症肌無力、丁醯膽鹼酯酶缺乏、甲狀腺機能亢進等。
@@ -139,6 +160,7 @@ TxGNN 模型預測它可能對**乳頭狀結膜炎**有效，但目前**沒有�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Citanest Plain (prilocaine hydrochloride) prescribing information, Dentsply Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41) |
 | 2026-12-01 | 「共 13 張相關許可證，列 5 張」→ 指向快速總覽與表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 13 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

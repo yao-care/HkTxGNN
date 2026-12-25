@@ -112,6 +112,29 @@ ChEMBL（EMBL-EBI）收錄的 Diosmin 作用機轉（非官方翻譯）：「不
 
 ---
 
+<!-- review:begin hk-lf-20261225-diosmin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Diosmin 在資料中有 18 項註冊，其中 18 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | diosmin; hesperidin | 17 |
+| 有效成分組合（註冊名單原文） | diosmin | 1 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 6 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 3 |
+| 註冊證持有商 | DELTAPHARM LIMITED | 2 |
+| 註冊證持有商 | SERVIER HONG KONG LIMITED | 2 |
+| 註冊證持有商 | SB PHARMA LIMITED | 1 |
+| 註冊證持有商 | 其餘 4 項 | 4 |
+| 製劑類別 | 複方 | 17 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 18 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-diosmin-1 -->
+
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。
@@ -144,6 +167,7 @@ ChEMBL（EMBL-EBI）收錄的 Diosmin 作用機轉（非官方翻譯）：「不
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL231884 (diosmin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL231884) |
 | 2026-11-24 | 「本藥目前共有 18 張有效的單方許可證，以下列出 5 張主要許可證（資料中未提供」→「本藥含本藥成分的許可證包括單一成分與複方製劑（張數與有效張數」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「已有 18 張有效許可證」→ 指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 18 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

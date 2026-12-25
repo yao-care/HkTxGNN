@@ -97,6 +97,31 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 
 <!-- review:end hk-lic-20261124b-tetryzoline-1 -->
 
+<!-- review:begin hk-lf-20261225-tetryzoline-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Tetryzoline 在資料中有 6 項註冊，其中 6 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | tetryzoline hydrochloride | 2 |
+| 有效成分組合（註冊名單原文） | antazoline phosphate; tetryzoline hydrochloride | 1 |
+| 有效成分組合（註冊名單原文） | antazoline hydrochloride; tetryzoline hydrochloride | 1 |
+| 有效成分組合（註冊名單原文） | polyvinyl alcohol; povidone; tetryzoline hydrochloride | 1 |
+| 有效成分組合（註冊名單原文） | azulene sodium sulfonate; chlorphenamine maleate; chondroitin sulfate sodium; dipotassium glycyrrhizate; tetryzoline hydrochloride | 1 |
+| 註冊證持有商 | ZUELLIG PHARMA LIMITED | 2 |
+| 註冊證持有商 | FP HEALTHCARE LIMITED | 1 |
+| 註冊證持有商 | REICH PHARM LIMITED | 1 |
+| 註冊證持有商 | NIDOWAY INVESTMENT LTD | 1 |
+| 註冊證持有商 | SATO PHARMACEUTICAL (HK) CO LTD | 1 |
+| 製劑類別 | 複方 | 4 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-tetryzoline-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的潛在禁忌疾病**（來自 TxGNN 知識圖譜的藥物－疾病關聯，並非仿單內容）：糖尿病、糖尿病酮酸中毒、心血管疾病、心臟病、甲狀腺機能亢進、Graves 病、甲狀腺毒症。
@@ -128,6 +153,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 6 張有效的單方許可證，上表列出其中 5 張。」→「香港含本藥成分的許可證包括單一成分與複方製劑，上表列出其中部」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

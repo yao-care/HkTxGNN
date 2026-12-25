@@ -87,6 +87,33 @@ Allantoin 在香港目前有上市產品，下表僅列出部分許可證，完�
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-allantoin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Allantoin 在資料中有 21 項註冊，其中 21 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | allantoin; pyridoxine hydrochloride; taurine | 5 |
+| 有效成分組合（註冊名單原文） | allantoin; enoxolone; lignocaine hydrochloride; mepyramine maleate; tolnaftate | 3 |
+| 有效成分組合（註冊名單原文） | allantoin; heparin sodium; onion extract | 2 |
+| 有效成分組合（註冊名單原文） | allantoin; cepae extract; heparin sodium | 2 |
+| 有效成分組合（註冊名單原文） | acriflavinium chloride; allantoin; lignocaine hydrochloride; thymol | 2 |
+| 有效成分組合（註冊名單原文） | allantoin; chlorhexidine gluconate | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 6 項 | 6 |
+| 註冊證持有商 | MING TAI PHARMACEUTICALS COMPANY O/B SURE BRILLIANT INDUSTRIAL LIMITED | 5 |
+| 註冊證持有商 | MARCHING PHARMACEUTICAL LIMITED | 3 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 2 |
+| 註冊證持有商 | MEYER PHARMACEUTICALS LTD | 2 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 1 |
+| 註冊證持有商 | 其餘 8 項 | 8 |
+| 製劑類別 | 複方 | 21 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 21 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-allantoin-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：目前查無相關的交互作用記錄。
@@ -105,6 +132,19 @@ Allantoin 在香港目前有上市產品，下表僅列出部分許可證，完�
 - 進行系統性文獻檢索，確認是否有任何前臨床研究
 - 評估眼用或其他可到達視網膜的給藥途徑是否可行
 - 取得香港仿單的警語與禁忌資訊，完成基本安全性評估
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|------|------|------|------|
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 21 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

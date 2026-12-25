@@ -90,6 +90,26 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效，
 | [36890471](https://pubmed.ncbi.nlm.nih.gov/36890471/) | 2023 | 試驗設計 | BMC Cancer | JCOG1802：Trabectedin、Eribulin、Pazopanib 於晚期軟組織肉瘤二線治療的隨機 Phase 2 |
 | [37298520](https://pubmed.ncbi.nlm.nih.gov/37298520/) | 2023 | Review | Int J Mol Sci | 免疫治療時代的去分化脂肪肉瘤治療 |
 
+<!-- review:begin hk-lt-20261225-pazopanib-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Pazopanib 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00866697](https://clinicaltrials.gov/study/NCT00866697) | Efficacy and Safety of Pazopanib Monotherapy After First Line Chemotherapy in Ovarian, Fallopian Tube, or Primary Peritoneal Cancer | Phase 3 | Completed | 940 | Novartis Investigative Site | 2009-05-26 – 2017-08-24 |
+| [NCT00334282](https://clinicaltrials.gov/study/NCT00334282) | Safety and Efficacy of GW786034 (Pazopanib) In Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 435 | GSK Investigational Site | 2006-04 – 2014-12 |
+| [NCT00558103](https://clinicaltrials.gov/study/NCT00558103) | Pazopanib Plus Lapatinib Compared To Lapatinib Alone In Subjects With Inflammatory Breast Cancer | Phase 2 | Completed | 163 | GSK Investigational Site | 2007-12 – 2011-12 |
+| [NCT01227928](https://clinicaltrials.gov/study/NCT01227928) | Efficacy and Safety of Pazopanib Monotherapy After First-line Chemotherapy in Ovarian, Fallopian Tube, or Primary Peritoneal Cancer in Asian Women | Phase 2 | Completed | 145 | GSK Investigational Site | 2010-09 – 2014-01 |
+| [NCT01340794](https://clinicaltrials.gov/study/NCT01340794) | Pazopanib Hydrochloride in Treating Patients With Advanced or Progressive Malignant Pheochromocytoma or Paraganglioma | Phase 2 | Terminated | 7 | Chinese University of Hong Kong-Prince of Wales Hospital | 2011-05 – 2014-11 |
+| [NCT00370513](https://clinicaltrials.gov/study/NCT00370513) | A Phase I Study of Pazopanib in Adult Patients With Liver Cancer | Phase 1 | Completed | 28 | GSK Investigational Site | 2006-12-06 – 2009-04-08 |
+| [NCT03275558](https://clinicaltrials.gov/study/NCT03275558) | Clinical Trial of the Use of the Nasal Spray of Patients With Recurrence of Glioblastoma | Phase 1 | Withdrawn | 0 | The Hong Kong Cancer Institute | 2018-07-17 – 2018-07-17 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 7 項，表中列出 7 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-pazopanib-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -113,6 +133,26 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效，
 > **查核更正（2026-12-01）**：原文為「以上 5 張均為單一成分、有效狀態的許可證。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-pazopanib-1 -->
+
+<!-- review:begin hk-lf-20261225-pazopanib-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Pazopanib 在資料中有 6 項註冊，其中 6 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | pazopanib (as hydrochloride) | 6 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 2 |
+| 註冊證持有商 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED | 1 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 1 |
+| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 1 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 1 |
+| 製劑類別 | 單一成分 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-pazopanib-1 -->
 
 ## 細胞毒性
 
@@ -174,6 +214,8 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效，
 | 2026-11-24 | 「香港已有 5 張有效單一成分許可證」→「香港已有有效的單一成分許可證（張數見本頁快速總覽與「香港上市」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Votrient (pazopanib hydrochloride) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7) |
 | 2026-12-01 | 「以上 5 張均單一成分、有效」→「上表所列均為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 7 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

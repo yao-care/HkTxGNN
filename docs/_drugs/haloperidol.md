@@ -67,6 +67,21 @@ TxGNN 模型預測它可能對**伴有岩藻醣化缺陷的先天性糖基化異
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-haloperidol-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Haloperidol 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02380118](https://clinicaltrials.gov/study/NCT02380118) | IM Olanzapine Versus Haloperidol or Midazolam | Phase 4 | Terminated | 167 | Pamela Youde Nethersole Eastern Hospital · Prince of Wales Hospital · Queen Mary Hospital，另有 3 間 | 2014-12 – 2019-09 |
+| [NCT03246620](https://clinicaltrials.gov/study/NCT03246620) | Oral Olanzapine Versus Haloperidol or Diazepam | Phase 4 | Terminated | 12 | Queen Elizabeth Hospital | 2017-09-01 – 2018-06-01 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-haloperidol-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證皆為單一成分製劑（張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表）。以下列出部分主要許可證：
@@ -90,6 +105,28 @@ TxGNN 模型預測它可能對**伴有岩藻醣化缺陷的先天性糖基化異
 上表列出其中 5 張（共 18 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-haloperidol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Haloperidol 在資料中有 18 項註冊，其中 18 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | haloperidol | 16 |
+| 有效成分組合（註冊名單原文） | haloperidol (as decanoate) | 2 |
+| 註冊證持有商 | HIND WING CO LTD | 8 |
+| 註冊證持有商 | APT PHARMA LIMITED | 2 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 2 |
+| 註冊證持有商 | SINO PACIFIC PHARMA COMPANY LIMITED | 2 |
+| 註冊證持有商 | AMDIPHARM MERCURY (HONG KONG) LIMITED | 1 |
+| 註冊證持有商 | 其餘 3 項 | 3 |
+| 製劑類別 | 單一成分 | 18 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 18 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-haloperidol-1 -->
 
 ## 安全性考量
 
@@ -119,6 +156,8 @@ TxGNN 模型預測它可能對**伴有岩藻醣化缺陷的先天性糖基化異
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: haloperidol decanoate prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d011250-a517-4c27-8ce3-d59d441ea61c) |
 | 2026-12-01 | 「18 張有效單一成分，皆上市中」→「皆為單一成分」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 18 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

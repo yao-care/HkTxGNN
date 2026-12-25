@@ -70,6 +70,21 @@ TxGNN 模型預測它可能對**萎縮性蚓狀皮膚病 (atrophoderma vermicula
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-acetylsalicylic_acid-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Acetylsalicylic Acid 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01994720](https://clinicaltrials.gov/study/NCT01994720) | [SOCRATES -Acute Stroke Or Transient IsChaemic Attack TReated With Aspirin or Ticagrelor and Patient OutcomES] | Phase 3 | Completed | 13307 | Research Site | 2014-01-07 – 2016-03-02 |
+| [NCT00496769](https://clinicaltrials.gov/study/NCT00496769) | A Phase III Study of Apixaban in Patients With Atrial Fibrillation | Phase 3 | Completed | 6421 | Local Institution | 2007-08-31 – 2017-05-25 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-acetylsalicylic_acid-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表。以下列出 5 張主要許可證，許可證資料中未記載核准適應症文字。
@@ -93,6 +108,31 @@ TxGNN 模型預測它可能對**萎縮性蚓狀皮膚病 (atrophoderma vermicula
 上表列出其中 5 張（共 14 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-acetylsalicylic_acid-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Acetylsalicylic Acid 在資料中有 14 項註冊，其中 14 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | aspirin | 10 |
+| 有效成分組合（註冊名單原文） | aspirin; glycine | 2 |
+| 有效成分組合（註冊名單原文） | aspirin; clopidogrel (as bisulfate) | 1 |
+| 有效成分組合（註冊名單原文） | aspirin; caffeine | 1 |
+| 註冊證持有商 | YUNG SHIN CO LTD | 2 |
+| 註冊證持有商 | SYNCO (H.K.) LIMITED | 2 |
+| 註冊證持有商 | CHRISTO PHARM LTD | 1 |
+| 註冊證持有商 | LSB (HK) LIMITED | 1 |
+| 註冊證持有商 | CNW (HK) LTD | 1 |
+| 註冊證持有商 | 其餘 7 項 | 7 |
+| 製劑類別 | 單一成分 | 10 |
+| 製劑類別 | 複方 | 4 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 14 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-acetylsalicylic_acid-1 -->
 
 ## 安全性考量
 
@@ -127,6 +167,8 @@ TxGNN 模型預測它可能對**萎縮性蚓狀皮膚病 (atrophoderma vermicula
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Aspirin And Extended - Release Dipyridamole Capsules, 25 Mg / 200 Mg (aspirin and extended - release dipyridamole) prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6e652e1-b2e4-47ba-bed2-c5e902f8b8f1) |
 | 2026-11-24 | 「香港共有 14 張有效的單一成分許可證，皆為上市狀態，目前無已註銷者。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 14 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

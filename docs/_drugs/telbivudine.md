@@ -79,6 +79,24 @@ C 型肝炎病毒 (HCV) 靠 RNA 依賴性 RNA 聚合酶 (NS5B) 複製，telbivud
 | [21999649](https://pubmed.ncbi.nlm.nih.gov/21999649/) | 2011 | Review | Paediatr Drugs | 兒童慢性肝病的內科處置 |
 | [23697556](https://pubmed.ncbi.nlm.nih.gov/23697556/) | 2013 | Cohort | J Interferon Cytokine Res | 慢性 B 型肝炎患者接受 telbivudine 治療期間，血清 IL-37 與 HBeAg 血清轉換的關係（研究對象為 HBV，非 HCV） |
 
+<!-- review:begin hk-lt-20261225-telbivudine-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Telbivudine 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03778567](https://clinicaltrials.gov/study/NCT03778567) | Renoprotective Effects of Telbivudine in Chronic Hepatitis B | Phase 4 | Completed | 31 | Department of Medicine, The University of Hong Kong, Queen Mary Hospital | 2013-08-01 – 2018-05-31 |
+| [NCT00142298](https://clinicaltrials.gov/study/NCT00142298) | Telbivudine in Adults Previously Treated in Idenix-Sponsored Telbivudine Studies | Phase 3 | Completed | 1869 | Novartis Investigational Site | 2005-03 – 2009-11 |
+| [NCT00376259](https://clinicaltrials.gov/study/NCT00376259) | Study of Combination Therapy With LdT Plus Adefovir Versus Adefovir Alone | Phase 3 | Terminated | 43 | Pok Fu Lam | 2007-01 |
+| [NCT00128544](https://clinicaltrials.gov/study/NCT00128544) | Telbivudine Versus the Combination of Telbivudine and Valtorcitabine in Patients With Chronic Hepatitis B | Phase 2 | Completed | 130 | Pokfulam | 2005-05 – 2007-05 |
+| [NCT02049736](https://clinicaltrials.gov/study/NCT02049736) | Effect of Telbivudine on Renal Function and Proteinuria in Patients With CHB & Chronic Renal Diseases | N/A | Withdrawn | 0 | Cheng Suen Man Shook Hepatitis Center, Institute of Digestive Disease, The Chinese University of Hong Kong, Prince of Wales Hospital | 2013-12 – 2015-06 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 5 項，表中列出 5 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-telbivudine-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -88,6 +106,22 @@ C 型肝炎病毒 (HCV) 靠 RNA 依賴性 RNA 聚合酶 (NS5B) 複製，telbivud
 | HK-55624 | SEBIVO TAB 600MG | 單一成分 | VIATRIS HEALTHCARE HONG KONG LIMITED | 有效 |
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-telbivudine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Telbivudine 在資料中有 1 項註冊，其中 1 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | telbivudine | 1 |
+| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 1 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 1 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-telbivudine-1 -->
 
 ## 安全性考量
 
@@ -125,11 +159,13 @@ C 型肝炎病毒 (HCV) 靠 RNA 依賴性 RNA 聚合酶 (NS5B) 複製，telbivud
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL374731 (telbivudine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL374731) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 1 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 5 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

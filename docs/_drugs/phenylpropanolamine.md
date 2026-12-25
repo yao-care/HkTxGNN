@@ -111,6 +111,34 @@ ChEMBL（EMBL-EBI）收錄的 Phenylpropanolamine 作用機轉（非官方翻譯
 
 ---
 
+<!-- review:begin hk-lf-20261225-phenylpropanolamine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Phenylpropanolamine 在資料中有 34 項註冊，其中 34 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | brompheniramine maleate; phenylephrine hydrochloride; phenylpropanolamine hydrochloride | 18 |
+| 有效成分組合（註冊名單原文） | chlorphenamine maleate; phenylephrine hydrochloride; phenylpropanolamine hydrochloride | 4 |
+| 有效成分組合（註冊名單原文） | caffeine; chlorphenamine maleate; paracetamol; phenylephrine hydrochloride; phenylpropanolamine hydrochloride; salicylamide | 2 |
+| 有效成分組合（註冊名單原文） | chlorphenamine maleate; dextromethorphan hydrobromide; guaifenesin; phenylpropanolamine hydrochloride | 2 |
+| 有效成分組合（註冊名單原文） | phenylpropanolamine (as hydrochloride) | 1 |
+| 有效成分組合（註冊名單原文） | chlorphenamine maleate; phenylpropanolamine hydrochloride | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 6 項 | 6 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 9 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 5 |
+| 註冊證持有商 | MARCHING PHARMACEUTICAL LIMITED | 4 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 3 |
+| 註冊證持有商 | UNIVERSAL PHARMACEUTICAL LABORATORIES, LIMITED | 3 |
+| 註冊證持有商 | 其餘 8 項 | 10 |
+| 製劑類別 | 複方 | 33 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 34 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-phenylpropanolamine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜中的禁忌疾病**（非仿單內容）：高血壓、肝衰竭、癲癇、失眠、慢性阻塞性肺病、腎臟病、胰臟炎、肝病、膽囊疾病、血小板低下、甲狀腺功能低下、消化性潰瘍、發炎性腸病、良性攝護腺增生、痛風、鐮狀細胞貧血、血友病、威爾森氏症等。
@@ -147,6 +175,7 @@ ChEMBL（EMBL-EBI）收錄的 Phenylpropanolamine 作用機轉（非官方翻譯
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效的單一成分許可證，以下列出 5 張。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1201535 (phenylpropanolamine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201535) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 34 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

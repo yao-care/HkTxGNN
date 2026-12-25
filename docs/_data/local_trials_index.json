@@ -1,0 +1,7055 @@
+{
+ "meta": {
+  "country": "Hong Kong",
+  "query": "AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL AND AREA[InterventionName]\"<drug>\"",
+  "source": "ClinicalTrials.gov API v2",
+  "built": "2026-12-25",
+  "note": "每頁依 front matter monitor_inn 查 CTG 國別篩選；trials＝本國有試驗機構的 NCT 清單（空＝本國沒有登記試驗）"
+ },
+ "pages": {
+  "abacavir": {
+   "drug": "ABACAVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "abatacept": {
+   "drug": "ABATACEPT",
+   "trials": [
+    "NCT01714817",
+    "NCT00430677"
+   ],
+   "checked": "2026-12-25"
+  },
+  "abemaciclib": {
+   "drug": "Abemaciclib",
+   "trials": [
+    "NCT03155997",
+    "NCT06065748",
+    "NCT06380751"
+   ],
+   "checked": "2026-12-25"
+  },
+  "acarbose": {
+   "drug": "ACARBOSE",
+   "trials": [
+    "NCT00829660"
+   ],
+   "checked": "2026-12-25"
+  },
+  "acemetacin": {
+   "drug": "Acemetacin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "acetaminophen": {
+   "drug": "Acetaminophen",
+   "trials": [
+    "NCT00942565",
+    "NCT05340582",
+    "NCT07785609",
+    "NCT03562780"
+   ],
+   "checked": "2026-12-25"
+  },
+  "acetazolamide": {
+   "drug": "ACETAZOLAMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "acetic_acid": {
+   "drug": "ACETIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "acetylcysteine": {
+   "drug": "ACETYLCYSTEINE",
+   "trials": [
+    "NCT03900988",
+    "NCT05706402"
+   ],
+   "checked": "2026-12-25"
+  },
+  "acetylsalicylic_acid": {
+   "drug": "acetylsalicylic acid",
+   "trials": [
+    "NCT01994720",
+    "NCT00496769"
+   ],
+   "checked": "2026-12-25"
+  },
+  "acitretin": {
+   "drug": "ACITRETIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "acyclovir": {
+   "drug": "acyclovir",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "adalimumab": {
+   "drug": "ADALIMUMAB",
+   "trials": [
+    "NCT02092467",
+    "NCT02889796",
+    "NCT03104400",
+    "NCT02629159",
+    "NCT02497469",
+    "NCT02163759"
+   ],
+   "checked": "2026-12-25"
+  },
+  "adapalene": {
+   "drug": "ADAPALENE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "adefovir_dipivoxil": {
+   "drug": "ADEFOVIR DIPIVOXIL",
+   "trials": [
+    "NCT02598063",
+    "NCT00347009",
+    "NCT00376259",
+    "NCT01353742"
+   ],
+   "checked": "2026-12-25"
+  },
+  "adenosine": {
+   "drug": "ADENOSINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "adrenaline": {
+   "drug": "Epinephrine",
+   "trials": [
+    "NCT04032119",
+    "NCT07785609",
+    "NCT03216395",
+    "NCT04773405"
+   ],
+   "checked": "2026-12-25"
+  },
+  "aflibercept": {
+   "drug": "Aflibercept",
+   "trials": [
+    "NCT02120950",
+    "NCT05710471",
+    "NCT00519285",
+    "NCT03577899",
+    "NCT03622593",
+    "NCT00532155",
+    "NCT04740931",
+    "NCT03823300",
+    "NCT04270747",
+    "NCT04740905",
+    "NCT03802630",
+    "NCT01783886",
+    "NCT06422507",
+    "NCT01661270",
+    "NCT04004208",
+    "NCT05126966"
+   ],
+   "checked": "2026-12-25"
+  },
+  "agomelatine": {
+   "drug": "AGOMELATINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "alanine": {
+   "drug": "ALANINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "albutrepenonacog_alfa": {
+   "drug": "ALBUTREPENONACOG ALFA",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "alectinib": {
+   "drug": "ALECTINIB",
+   "trials": [
+    "NCT03178552",
+    "NCT03768063",
+    "NCT06765109",
+    "NCT02075840",
+    "NCT03596866",
+    "NCT02604342",
+    "NCT03194893",
+    "NCT04589845",
+    "NCT02013219"
+   ],
+   "checked": "2026-12-25"
+  },
+  "alfacalcidol": {
+   "drug": "ALFACALCIDOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "alfentanil": {
+   "drug": "ALFENTANIL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "alfuzosin": {
+   "drug": "Alfuzosin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "alglucosidase_alfa": {
+   "drug": "ALGLUCOSIDASE ALFA",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "alirocumab": {
+   "drug": "Alirocumab",
+   "trials": [
+    "NCT01663402"
+   ],
+   "checked": "2026-12-25"
+  },
+  "aliskiren": {
+   "drug": "ALISKIREN",
+   "trials": [
+    "NCT00870493"
+   ],
+   "checked": "2026-12-25"
+  },
+  "allantoin": {
+   "drug": "ALLANTOIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "allopurinol": {
+   "drug": "ALLOPURINOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "alpelisib": {
+   "drug": "Alpelisib",
+   "trials": [
+    "NCT02437318",
+    "NCT01923168",
+    "NCT04589650",
+    "NCT01602315",
+    "NCT02077933",
+    "NCT02058381"
+   ],
+   "checked": "2026-12-25"
+  },
+  "alprazolam": {
+   "drug": "ALPRAZOLAM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "alprostadil": {
+   "drug": "Alprostadil",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "alteplase": {
+   "drug": "ALTEPLASE",
+   "trials": [
+    "NCT00148460",
+    "NCT05766124",
+    "NCT06241677"
+   ],
+   "checked": "2026-12-25"
+  },
+  "alverine": {
+   "drug": "Alverine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "amantadine": {
+   "drug": "Amantadine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ambrisentan": {
+   "drug": "AMBRISENTAN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ambroxol": {
+   "drug": "Ambroxol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "amikacin": {
+   "drug": "AMIKACIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "amiloride": {
+   "drug": "Amiloride",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "aminobenzoic_acid": {
+   "drug": "AMINOBENZOIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "aminocaproic_acid": {
+   "drug": "AMINOCAPROIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "aminophylline": {
+   "drug": "AMINOPHYLLINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "amiodarone": {
+   "drug": "Amiodarone",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "amlodipine": {
+   "drug": "AMLODIPINE",
+   "trials": [
+    "NCT00143234",
+    "NCT07458880"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ammonium_chloride": {
+   "drug": "AMMONIUM CHLORIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "amorolfine": {
+   "drug": "Amorolfine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "amoxicillin": {
+   "drug": "AMOXICILLIN",
+   "trials": [
+    "NCT00656747",
+    "NCT05393505",
+    "NCT03142620"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ampicillin": {
+   "drug": "AMPICILLIN",
+   "trials": [
+    "NCT00368537"
+   ],
+   "checked": "2026-12-25"
+  },
+  "amylmetacresol": {
+   "drug": "AMYLMETACRESOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "anagrelide": {
+   "drug": "ANAGRELIDE",
+   "trials": [
+    "NCT06079879",
+    "NCT04285086"
+   ],
+   "checked": "2026-12-25"
+  },
+  "anastrozole": {
+   "drug": "Anastrozole",
+   "trials": [
+    "NCT05161195",
+    "NCT05514054",
+    "NCT06492616",
+    "NCT06380751",
+    "NCT02278120",
+    "NCT06016738",
+    "NCT00022672"
+   ],
+   "checked": "2026-12-25"
+  },
+  "andexanet_alfa": {
+   "drug": "ANDEXANET ALFA",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "anidulafungin": {
+   "drug": "Anidulafungin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "anifrolumab": {
+   "drug": "Anifrolumab",
+   "trials": [
+    "NCT04931563"
+   ],
+   "checked": "2026-12-25"
+  },
+  "antazoline": {
+   "drug": "Antazoline",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "apixaban": {
+   "drug": "Apixaban",
+   "trials": [
+    "NCT00412984",
+    "NCT00457002",
+    "NCT00496769",
+    "NCT00643201",
+    "NCT00633893"
+   ],
+   "checked": "2026-12-25"
+  },
+  "apomorphine": {
+   "drug": "Apomorphine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "aprepitant": {
+   "drug": "APREPITANT",
+   "trials": [
+    "NCT03079219",
+    "NCT00169572"
+   ],
+   "checked": "2026-12-25"
+  },
+  "arginine": {
+   "drug": "ARGININE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "aripiprazole": {
+   "drug": "ARIPIPRAZOLE",
+   "trials": [
+    "NCT00484471",
+    "NCT03485417"
+   ],
+   "checked": "2026-12-25"
+  },
+  "arsenic_trioxide": {
+   "drug": "ARSENIC TRIOXIDE",
+   "trials": [
+    "NCT04687176",
+    "NCT03624270",
+    "NCT04689815",
+    "NCT06778187",
+    "NCT06882031"
+   ],
+   "checked": "2026-12-25"
+  },
+  "articaine": {
+   "drug": "Articaine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ascorbic_acid": {
+   "drug": "ASCORBIC ACID",
+   "trials": [
+    "NCT03624270"
+   ],
+   "checked": "2026-12-25"
+  },
+  "asfotase_alfa": {
+   "drug": "Asfotase alfa",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "aspartic_acid": {
+   "drug": "ASPARTIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "atazanavir": {
+   "drug": "ATAZANAVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "atenolol": {
+   "drug": "ATENOLOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "atezolizumab": {
+   "drug": "Atezolizumab",
+   "trials": [
+    "NCT03498716",
+    "NCT02486718",
+    "NCT06921785",
+    "NCT02807636",
+    "NCT04873362",
+    "NCT03178552",
+    "NCT03768063",
+    "NCT02425891",
+    "NCT05425940",
+    "NCT03755791",
+    "NCT04513925",
+    "NCT04660344",
+    "NCT05904886",
+    "NCT07472517",
+    "NCT04102098",
+    "NCT01810913",
+    "NCT03434379",
+    "NCT04619797",
+    "NCT04540211",
+    "NCT07195695",
+    "NCT02788279",
+    "NCT04177108",
+    "NCT07293468",
+    "NCT04589845",
+    "NCT02031458",
+    "NCT00781612",
+    "NCT04677504",
+    "NCT03647956",
+    "NCT06823375",
+    "NCT06551142",
+    "NCT02013219"
+   ],
+   "checked": "2026-12-25"
+  },
+  "atomoxetine": {
+   "drug": "ATOMOXETINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "atorvastatin": {
+   "drug": "ATORVASTATIN",
+   "trials": [
+    "NCT01763866",
+    "NCT00143234",
+    "NCT03956368",
+    "NCT03625089"
+   ],
+   "checked": "2026-12-25"
+  },
+  "atosiban": {
+   "drug": "ATOSIBAN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "atrasentan": {
+   "drug": "ATRASENTAN",
+   "trials": [
+    "NCT04573478"
+   ],
+   "checked": "2026-12-25"
+  },
+  "atropine": {
+   "drug": "Atropine",
+   "trials": [
+    "NCT04923841",
+    "NCT06358755",
+    "NCT02955927",
+    "NCT06282848",
+    "NCT03374306"
+   ],
+   "checked": "2026-12-25"
+  },
+  "avapritinib": {
+   "drug": "Avapritinib",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "avatrombopag": {
+   "drug": "Avatrombopag",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "avelumab": {
+   "drug": "Avelumab",
+   "trials": [
+    "NCT02718417",
+    "NCT02603432",
+    "NCT02580058",
+    "NCT04562441",
+    "NCT03826589"
+   ],
+   "checked": "2026-12-25"
+  },
+  "avibactam": {
+   "drug": "Avibactam",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "axitinib": {
+   "drug": "Axitinib",
+   "trials": [
+    "NCT01599754",
+    "NCT01210495",
+    "NCT01352728",
+    "NCT01249547",
+    "NCT04562441",
+    "NCT03826589",
+    "NCT03275558"
+   ],
+   "checked": "2026-12-25"
+  },
+  "azathioprine": {
+   "drug": "AZATHIOPRINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "azithromycin": {
+   "drug": "AZITHROMYCIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "aztreonam": {
+   "drug": "AZTREONAM",
+   "trials": [
+    "NCT01499277"
+   ],
+   "checked": "2026-12-25"
+  },
+  "bacitracin": {
+   "drug": "BACITRACIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "baclofen": {
+   "drug": "BACLOFEN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "baricitinib": {
+   "drug": "BARICITINIB",
+   "trials": [
+    "NCT05955066"
+   ],
+   "checked": "2026-12-25"
+  },
+  "basiliximab": {
+   "drug": "Basiliximab",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "beclomethasone_dipropionate": {
+   "drug": "BECLOMETHASONE DIPROPIONATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "bedaquiline": {
+   "drug": "Bedaquiline",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "belimumab": {
+   "drug": "BELIMUMAB",
+   "trials": [
+    "NCT01705977",
+    "NCT00424476",
+    "NCT00712933",
+    "NCT01639339"
+   ],
+   "checked": "2026-12-25"
+  },
+  "bempedoic_acid": {
+   "drug": "Bempedoic acid",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "benazepril": {
+   "drug": "Benazepril",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "bendamustine": {
+   "drug": "Bendamustine",
+   "trials": [
+    "NCT01724021",
+    "NCT02972840",
+    "NCT02626455",
+    "NCT01077518",
+    "NCT02970318",
+    "NCT05624554",
+    "NCT05139017"
+   ],
+   "checked": "2026-12-25"
+  },
+  "benralizumab": {
+   "drug": "BENRALIZUMAB",
+   "trials": [
+    "NCT06750289",
+    "NCT03928262"
+   ],
+   "checked": "2026-12-25"
+  },
+  "benzatropine": {
+   "drug": "benzatropine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "benzbromarone": {
+   "drug": "BENZBROMARONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "benzocaine": {
+   "drug": "BENZOCAINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "benzoic_acid": {
+   "drug": "BENZOIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "benzoin": {
+   "drug": "Benzoin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "benzoyl_peroxide": {
+   "drug": "BENZOYL PEROXIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "benzydamine": {
+   "drug": "Benzydamine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "benzyl_alcohol": {
+   "drug": "BENZYL ALCOHOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "benzylpenicillin": {
+   "drug": "BENZYLPENICILLIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "berberine": {
+   "drug": "Berberine",
+   "trials": [
+    "NCT02983188",
+    "NCT06782646",
+    "NCT03770325"
+   ],
+   "checked": "2026-12-25"
+  },
+  "betahistine": {
+   "drug": "Betahistine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "betamethasone": {
+   "drug": "BETAMETHASONE",
+   "trials": [
+    "NCT06140186",
+    "NCT06643416"
+   ],
+   "checked": "2026-12-25"
+  },
+  "betaxolol": {
+   "drug": "Betaxolol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "bevacizumab": {
+   "drug": "Bevacizumab",
+   "trials": [
+    "NCT00451906",
+    "NCT00625898",
+    "NCT00528567",
+    "NCT00448591",
+    "NCT00069095",
+    "NCT02753127",
+    "NCT06921785",
+    "NCT00257608",
+    "NCT00806923",
+    "NCT01239732",
+    "NCT07549412",
+    "NCT03178552",
+    "NCT03768063",
+    "NCT00943826",
+    "NCT03847428",
+    "NCT00631371",
+    "NCT00486759",
+    "NCT03778957",
+    "NCT06750094",
+    "NCT05904886",
+    "NCT04102098",
+    "NCT03434379",
+    "NCT06997497",
+    "NCT06252649",
+    "NCT00929240",
+    "NCT07293468",
+    "NCT03899155",
+    "NCT02519348",
+    "NCT00719264",
+    "NCT00700180",
+    "NCT05775159",
+    "NCT04952753",
+    "NCT06023862",
+    "NCT04677504",
+    "NCT05337137",
+    "NCT05330429",
+    "NCT06679985",
+    "NCT02013830",
+    "NCT03647956",
+    "NCT06823375",
+    "NCT01005329",
+    "NCT00576199",
+    "NCT06551142",
+    "NCT06292286"
+   ],
+   "checked": "2026-12-25"
+  },
+  "bexarotene": {
+   "drug": "BEXAROTENE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "bicalutamide": {
+   "drug": "BICALUTAMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "bictegravir": {
+   "drug": "BICTEGRAVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "bimatoprost": {
+   "drug": "BIMATOPROST",
+   "trials": [
+    "NCT02247804",
+    "NCT03891446"
+   ],
+   "checked": "2026-12-25"
+  },
+  "biotin": {
+   "drug": "BIOTIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "bisoprolol": {
+   "drug": "Bisoprolol",
+   "trials": [
+    "NCT02398929"
+   ],
+   "checked": "2026-12-25"
+  },
+  "bleomycin": {
+   "drug": "BLEOMYCIN",
+   "trials": [
+    "NCT01712490"
+   ],
+   "checked": "2026-12-25"
+  },
+  "bosentan": {
+   "drug": "BOSENTAN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "brentuximab_vedotin": {
+   "drug": "BRENTUXIMAB VEDOTIN",
+   "trials": [
+    "NCT01712490"
+   ],
+   "checked": "2026-12-25"
+  },
+  "brigatinib": {
+   "drug": "BRIGATINIB",
+   "trials": [
+    "NCT02737501",
+    "NCT03596866",
+    "NCT03535740"
+   ],
+   "checked": "2026-12-25"
+  },
+  "brinzolamide": {
+   "drug": "Brinzolamide",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "brivaracetam": {
+   "drug": "BRIVARACETAM",
+   "trials": [
+    "NCT00175916",
+    "NCT01261325",
+    "NCT01339559",
+    "NCT00504881"
+   ],
+   "checked": "2026-12-25"
+  },
+  "brodalumab": {
+   "drug": "Brodalumab",
+   "trials": [
+    "NCT01902290"
+   ],
+   "checked": "2026-12-25"
+  },
+  "brolucizumab": {
+   "drug": "BROLUCIZUMAB",
+   "trials": [
+    "NCT05710471",
+    "NCT03802630"
+   ],
+   "checked": "2026-12-25"
+  },
+  "bromazepam": {
+   "drug": "BROMAZEPAM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "bromocriptine": {
+   "drug": "BROMOCRIPTINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "brompheniramine": {
+   "drug": "Brompheniramine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "budesonide": {
+   "drug": "BUDESONIDE",
+   "trials": [
+    "NCT01397890",
+    "NCT06471257"
+   ],
+   "checked": "2026-12-25"
+  },
+  "bupivacaine": {
+   "drug": "Bupivacaine",
+   "trials": [
+    "NCT02790099",
+    "NCT04003506",
+    "NCT05118399",
+    "NCT04928664",
+    "NCT06740214",
+    "NCT06235606",
+    "NCT05084573",
+    "NCT07665762"
+   ],
+   "checked": "2026-12-25"
+  },
+  "buprenorphine": {
+   "drug": "BUPRENORPHINE",
+   "trials": [
+    "NCT01961271"
+   ],
+   "checked": "2026-12-25"
+  },
+  "bupropion": {
+   "drug": "Bupropion",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cabazitaxel": {
+   "drug": "Cabazitaxel",
+   "trials": [
+    "NCT06691984"
+   ],
+   "checked": "2026-12-25"
+  },
+  "cabergoline": {
+   "drug": "CABERGOLINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cabotegravir": {
+   "drug": "CABOTEGRAVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cabozantinib": {
+   "drug": "Cabozantinib",
+   "trials": [
+    "NCT03768063",
+    "NCT07227402",
+    "NCT03937219",
+    "NCT03755791",
+    "NCT01908426",
+    "NCT03690388",
+    "NCT03899155",
+    "NCT01658878",
+    "NCT03899428",
+    "NCT04588051"
+   ],
+   "checked": "2026-12-25"
+  },
+  "caffeine": {
+   "drug": "CAFFEINE",
+   "trials": [
+    "NCT03294967",
+    "NCT05427565"
+   ],
+   "checked": "2026-12-25"
+  },
+  "calcifediol": {
+   "drug": "CALCIFEDIOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "calcipotriol": {
+   "drug": "CALCIPOTRIOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "calcitriol": {
+   "drug": "CALCITRIOL",
+   "trials": [
+    "NCT00319761"
+   ],
+   "checked": "2026-12-25"
+  },
+  "calcium_glycerophosphate": {
+   "drug": "CALCIUM GLYCEROPHOSPHATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "calcium_lactate": {
+   "drug": "CALCIUM LACTATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "camphor": {
+   "drug": "Camphor",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "canakinumab": {
+   "drug": "CANAKINUMAB",
+   "trials": [
+    "NCT03447769",
+    "NCT03631199",
+    "NCT03064854",
+    "NCT03742349"
+   ],
+   "checked": "2026-12-25"
+  },
+  "candesartan_cilexetil": {
+   "drug": "CANDESARTAN CILEXETIL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "capecitabine": {
+   "drug": "CAPECITABINE",
+   "trials": [
+    "NCT06966700",
+    "NCT00069095",
+    "NCT02872116",
+    "NCT06112379",
+    "NCT00069121",
+    "NCT03675737",
+    "NCT06393374",
+    "NCT06312176",
+    "NCT05568095",
+    "NCT07060807",
+    "NCT00829166",
+    "NCT00678535",
+    "NCT04662710",
+    "NCT06764875",
+    "NCT06109779",
+    "NCT05840211",
+    "NCT01808573",
+    "NCT00680901",
+    "NCT06018337",
+    "NCT00373113",
+    "NCT01026142",
+    "NCT02563054",
+    "NCT00929240",
+    "NCT03093870",
+    "NCT00508274",
+    "NCT03899155",
+    "NCT00777101",
+    "NCT02338245",
+    "NCT00741260",
+    "NCT00635323",
+    "NCT07690787",
+    "NCT02716766",
+    "NCT02013830",
+    "NCT02608073",
+    "NCT01941641",
+    "NCT01558869",
+    "NCT00959946",
+    "NCT03146377",
+    "NCT03578874",
+    "NCT02648425",
+    "NCT04281576"
+   ],
+   "checked": "2026-12-25"
+  },
+  "capmatinib": {
+   "drug": "Capmatinib",
+   "trials": [
+    "NCT02795429",
+    "NCT04139317",
+    "NCT01737827",
+    "NCT03742349"
+   ],
+   "checked": "2026-12-25"
+  },
+  "captopril": {
+   "drug": "CAPTOPRIL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "carbamazepine": {
+   "drug": "CARBAMAZEPINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "carbenoxolone": {
+   "drug": "Carbenoxolone",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "carbetocin": {
+   "drug": "CARBETOCIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "carbimazole": {
+   "drug": "CARBIMAZOLE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "carbinoxamine": {
+   "drug": "Carbinoxamine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "carbocisteine": {
+   "drug": "CARBOCISTEINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "carboplatin": {
+   "drug": "CARBOPLATIN",
+   "trials": [
+    "NCT01358877",
+    "NCT00625898",
+    "NCT00021255",
+    "NCT06966700",
+    "NCT06112379",
+    "NCT01450761",
+    "NCT00322452",
+    "NCT01285609",
+    "NCT00662597",
+    "NCT05555732",
+    "NCT02807636",
+    "NCT03164616",
+    "NCT00849667",
+    "NCT01239732",
+    "NCT05502237",
+    "NCT01493505",
+    "NCT03178552",
+    "NCT06841354",
+    "NCT02718417",
+    "NCT02542293",
+    "NCT00300885",
+    "NCT00254891",
+    "NCT04269200",
+    "NCT06312137",
+    "NCT04988295",
+    "NCT06417814",
+    "NCT00596830",
+    "NCT03631199",
+    "NCT07472517",
+    "NCT01506856",
+    "NCT06875310",
+    "NCT06103864",
+    "NCT05382299",
+    "NCT06793215",
+    "NCT07063745",
+    "NCT04619797",
+    "NCT03515837",
+    "NCT05048797",
+    "NCT00883779",
+    "NCT06452277",
+    "NCT05382286",
+    "NCT06151574",
+    "NCT07544654",
+    "NCT02864251",
+    "NCT04129502",
+    "NCT07005128",
+    "NCT05261399",
+    "NCT04194944",
+    "NCT00980954",
+    "NCT01639001",
+    "NCT06564844",
+    "NCT06706076",
+    "NCT05410145",
+    "NCT00700180",
+    "NCT07492680",
+    "NCT04854499",
+    "NCT05186974",
+    "NCT05633667",
+    "NCT04736173",
+    "NCT06029270",
+    "NCT01998919",
+    "NCT06667908",
+    "NCT07023484",
+    "NCT02435680",
+    "NCT04989322",
+    "NCT03647956",
+    "NCT01005329",
+    "NCT07022535",
+    "NCT06551142",
+    "NCT03064854",
+    "NCT06333951",
+    "NCT06292286"
+   ],
+   "checked": "2026-12-25"
+  },
+  "carfilzomib": {
+   "drug": "CARFILZOMIB",
+   "trials": [
+    "NCT05552976",
+    "NCT03140943",
+    "NCT02303821"
+   ],
+   "checked": "2026-12-25"
+  },
+  "carisoprodol": {
+   "drug": "CARISOPRODOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "carteolol": {
+   "drug": "Carteolol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "carvedilol": {
+   "drug": "CARVEDILOL",
+   "trials": [
+    "NCT06449339"
+   ],
+   "checked": "2026-12-25"
+  },
+  "caspofungin": {
+   "drug": "CASPOFUNGIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cefazolin": {
+   "drug": "CEFAZOLIN",
+   "trials": [
+    "NCT02593201",
+    "NCT03675854"
+   ],
+   "checked": "2026-12-25"
+  },
+  "cefditoren": {
+   "drug": "Cefditoren",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cefoperazone": {
+   "drug": "CEFOPERAZONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cefpodoxime": {
+   "drug": "Cefpodoxime",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ceftaroline_fosamil": {
+   "drug": "Ceftaroline Fosamil",
+   "trials": [
+    "NCT01499277"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ceftazidime": {
+   "drug": "CEFTAZIDIME",
+   "trials": [
+    "NCT02593201"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ceftolozane": {
+   "drug": "CEFTOLOZANE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ceftriaxone": {
+   "drug": "CEFTRIAXONE",
+   "trials": [
+    "NCT00230971",
+    "NCT00769171"
+   ],
+   "checked": "2026-12-25"
+  },
+  "cefuroxime": {
+   "drug": "CEFUROXIME",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "celecoxib": {
+   "drug": "CELECOXIB",
+   "trials": [
+    "NCT00346216",
+    "NCT00141102",
+    "NCT00141193",
+    "NCT02108366",
+    "NCT00585312",
+    "NCT00135018"
+   ],
+   "checked": "2026-12-25"
+  },
+  "certolizumab_pegol": {
+   "drug": "CERTOLIZUMAB PEGOL",
+   "trials": [
+    "NCT00160524"
+   ],
+   "checked": "2026-12-25"
+  },
+  "cetirizine": {
+   "drug": "Cetirizine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cetrorelix": {
+   "drug": "CETRORELIX",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cetuximab": {
+   "drug": "Cetuximab",
+   "trials": [
+    "NCT00148798",
+    "NCT00063141",
+    "NCT00154102",
+    "NCT01001377",
+    "NCT00678535",
+    "NCT06750094",
+    "NCT01810913",
+    "NCT06997497",
+    "NCT04793958",
+    "NCT02105636",
+    "NCT05786924",
+    "NCT05410145",
+    "NCT00439517",
+    "NCT01602315",
+    "NCT07252739",
+    "NCT07286149",
+    "NCT01832467",
+    "NCT06551142"
+   ],
+   "checked": "2026-12-25"
+  },
+  "chenodeoxycholic_acid": {
+   "drug": "CHENODEOXYCHOLIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "chlorambucil": {
+   "drug": "CHLORAMBUCIL",
+   "trials": [
+    "NCT01010061",
+    "NCT01998880",
+    "NCT02053610",
+    "NCT00003617"
+   ],
+   "checked": "2026-12-25"
+  },
+  "chloramphenicol": {
+   "drug": "CHLORAMPHENICOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "chlordiazepoxide": {
+   "drug": "CHLORDIAZEPOXIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "chlorobutanol": {
+   "drug": "Chlorobutanol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "chlorpromazine": {
+   "drug": "Chlorpromazine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "chlortetracycline": {
+   "drug": "Chlortetracycline",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "chlorthalidone": {
+   "drug": "CHLORTHALIDONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "chlorzoxazone": {
+   "drug": "Chlorzoxazone",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cholecalciferol": {
+   "drug": "cholecalciferol",
+   "trials": [
+    "NCT03142620",
+    "NCT02451787"
+   ],
+   "checked": "2026-12-25"
+  },
+  "choline_salicylate": {
+   "drug": "Choline salicylate",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ciclesonide": {
+   "drug": "CICLESONIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cidofovir": {
+   "drug": "CIDOFOVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cilastatin": {
+   "drug": "CILASTATIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cimetidine": {
+   "drug": "CIMETIDINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cinchocaine": {
+   "drug": "Cinchocaine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ciprofloxacin": {
+   "drug": "CIPROFLOXACIN",
+   "trials": [
+    "NCT02106832"
+   ],
+   "checked": "2026-12-25"
+  },
+  "cisatracurium": {
+   "drug": "Cisatracurium",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "citalopram": {
+   "drug": "CITALOPRAM",
+   "trials": [
+    "NCT02153567"
+   ],
+   "checked": "2026-12-25"
+  },
+  "citric_acid": {
+   "drug": "CITRIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cladribine": {
+   "drug": "CLADRIBINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clarithromycin": {
+   "drug": "CLARITHROMYCIN",
+   "trials": [
+    "NCT03824847",
+    "NCT00003617",
+    "NCT03142620",
+    "NCT03238612",
+    "NCT04658277"
+   ],
+   "checked": "2026-12-25"
+  },
+  "clavulanic_acid": {
+   "drug": "CLAVULANIC ACID",
+   "trials": [
+    "NCT00656747"
+   ],
+   "checked": "2026-12-25"
+  },
+  "clemastine": {
+   "drug": "CLEMASTINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clidinium": {
+   "drug": "Clidinium",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clindamycin": {
+   "drug": "CLINDAMYCIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clioquinol": {
+   "drug": "CLIOQUINOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clobazam": {
+   "drug": "Clobazam",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clobetasol": {
+   "drug": "CLOBETASOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clobetasol_propionate": {
+   "drug": "CLOBETASOL PROPIONATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clobetasone": {
+   "drug": "Clobetasone",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clobetasone_butyrate": {
+   "drug": "Clobetasone",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clofarabine": {
+   "drug": "CLOFARABINE",
+   "trials": [
+    "NCT05477589",
+    "NCT02686593"
+   ],
+   "checked": "2026-12-25"
+  },
+  "clofedanol": {
+   "drug": "Clofedanol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clomifene": {
+   "drug": "Clomifene",
+   "trials": [
+    "NCT02647424"
+   ],
+   "checked": "2026-12-25"
+  },
+  "clomipramine": {
+   "drug": "Clomipramine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clonazepam": {
+   "drug": "CLONAZEPAM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "clopidogrel": {
+   "drug": "CLOPIDOGREL",
+   "trials": [
+    "NCT00153062",
+    "NCT00130039",
+    "NCT01994941",
+    "NCT00391872",
+    "NCT00050817",
+    "NCT00249873",
+    "NCT00243178",
+    "NCT02164864",
+    "NCT00396877",
+    "NCT03766581"
+   ],
+   "checked": "2026-12-25"
+  },
+  "clotrimazole": {
+   "drug": "CLOTRIMAZOLE",
+   "trials": [
+    "NCT01524432"
+   ],
+   "checked": "2026-12-25"
+  },
+  "clozapine": {
+   "drug": "CLOZAPINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cobicistat": {
+   "drug": "COBICISTAT",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cocaine": {
+   "drug": "Cocaine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "codeine": {
+   "drug": "CODEINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "colchicine": {
+   "drug": "COLCHICINE",
+   "trials": [
+    "NCT03310125",
+    "NCT05503225"
+   ],
+   "checked": "2026-12-25"
+  },
+  "colistin": {
+   "drug": "COLISTIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "conjugated_estrogens": {
+   "drug": "Conjugated estrogens",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "corifollitropin_alfa": {
+   "drug": "Corifollitropin alfa",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "crizotinib": {
+   "drug": "CRIZOTINIB",
+   "trials": [
+    "NCT02075840",
+    "NCT03052608",
+    "NCT02767804",
+    "NCT02737501",
+    "NCT01639001",
+    "NCT03194893",
+    "NCT01970865"
+   ],
+   "checked": "2026-12-25"
+  },
+  "cyanocobalamin": {
+   "drug": "CYANOCOBALAMIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cyclopentolate": {
+   "drug": "Cyclopentolate",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cyclophosphamide": {
+   "drug": "CYCLOPHOSPHAMIDE",
+   "trials": [
+    "NCT01358877",
+    "NCT00625898",
+    "NCT00312208",
+    "NCT00021255",
+    "NCT06966700",
+    "NCT03498716",
+    "NCT06112379",
+    "NCT01966471",
+    "NCT00409188",
+    "NCT01287741",
+    "NCT06717347",
+    "NCT01724021",
+    "NCT00950300",
+    "NCT02626455",
+    "NCT04109066",
+    "NCT03007147",
+    "NCT05624554",
+    "NCT01015443",
+    "NCT05477589",
+    "NCT00562965",
+    "NCT03286634",
+    "NCT02303821",
+    "NCT01055496",
+    "NCT05653271"
+   ],
+   "checked": "2026-12-25"
+  },
+  "cycloserine": {
+   "drug": "CYCLOSERINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cyclosporine": {
+   "drug": "cyclosporine",
+   "trials": [
+    "NCT02998645"
+   ],
+   "checked": "2026-12-25"
+  },
+  "cyproheptadine": {
+   "drug": "Cyproheptadine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cyproterone_acetate": {
+   "drug": "CYPROTERONE ACETATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "cysteine": {
+   "drug": "CYSTEINE",
+   "trials": [
+    "NCT03900988"
+   ],
+   "checked": "2026-12-25"
+  },
+  "cytarabine": {
+   "drug": "CYTARABINE",
+   "trials": [
+    "NCT03007147",
+    "NCT04778397",
+    "NCT03286634",
+    "NCT02303821"
+   ],
+   "checked": "2026-12-25"
+  },
+  "dabigatran_etexilate": {
+   "drug": "DABIGATRAN ETEXILATE",
+   "trials": [
+    "NCT04045093",
+    "NCT00262600",
+    "NCT00808067",
+    "NCT02239120",
+    "NCT02164864",
+    "NCT03240120"
+   ],
+   "checked": "2026-12-25"
+  },
+  "dacarbazine": {
+   "drug": "DACARBAZINE",
+   "trials": [
+    "NCT01712490"
+   ],
+   "checked": "2026-12-25"
+  },
+  "danazol": {
+   "drug": "DANAZOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dapoxetine": {
+   "drug": "DAPOXETINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "daptomycin": {
+   "drug": "DAPTOMYCIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "darolutamide": {
+   "drug": "Darolutamide",
+   "trials": [
+    "NCT07711002",
+    "NCT07450599",
+    "NCT07190300"
+   ],
+   "checked": "2026-12-25"
+  },
+  "darunavir": {
+   "drug": "DARUNAVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dasatinib": {
+   "drug": "DASATINIB",
+   "trials": [
+    "NCT06855810",
+    "NCT07493408"
+   ],
+   "checked": "2026-12-25"
+  },
+  "daunorubicin": {
+   "drug": "Daunorubicin",
+   "trials": [
+    "NCT03007147",
+    "NCT04778397",
+    "NCT03286634",
+    "NCT02303821"
+   ],
+   "checked": "2026-12-25"
+  },
+  "decitabine": {
+   "drug": "DECITABINE",
+   "trials": [
+    "NCT03080766"
+   ],
+   "checked": "2026-12-25"
+  },
+  "deferasirox": {
+   "drug": "DEFERASIROX",
+   "trials": [
+    "NCT00171821",
+    "NCT00940602"
+   ],
+   "checked": "2026-12-25"
+  },
+  "deferiprone": {
+   "drug": "DEFERIPRONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "degarelix": {
+   "drug": "DEGARELIX",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "delamanid": {
+   "drug": "Delamanid",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "demeclocycline": {
+   "drug": "Demeclocycline",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "denosumab": {
+   "drug": "DENOSUMAB",
+   "trials": [
+    "NCT07757373",
+    "NCT01770106",
+    "NCT01077154",
+    "NCT01345019",
+    "NCT04034199"
+   ],
+   "checked": "2026-12-25"
+  },
+  "deoxycholic_acid": {
+   "drug": "DEOXYCHOLIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "desloratadine": {
+   "drug": "DESLORATADINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "desmopressin": {
+   "drug": "Desmopressin",
+   "trials": [
+    "NCT01530451"
+   ],
+   "checked": "2026-12-25"
+  },
+  "desogestrel": {
+   "drug": "DESOGESTREL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "desonide": {
+   "drug": "DESONIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "desoximetasone": {
+   "drug": "DESOXIMETASONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "desvenlafaxine": {
+   "drug": "DESVENLAFAXINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dexamethasone": {
+   "drug": "DEXAMETHASONE",
+   "trials": [
+    "NCT03901768",
+    "NCT02767882",
+    "NCT05129085",
+    "NCT03071822",
+    "NCT00366834",
+    "NCT06136650",
+    "NCT06136624",
+    "NCT00532155",
+    "NCT01023308",
+    "NCT03033511",
+    "NCT00806819",
+    "NCT00113607",
+    "NCT00168298",
+    "NCT05552976",
+    "NCT05066997",
+    "NCT03007147",
+    "NCT02021240",
+    "NCT03079219",
+    "NCT07665762",
+    "NCT03623087",
+    "NCT00562965",
+    "NCT00104403",
+    "NCT00169572",
+    "NCT07785609",
+    "NCT03140943",
+    "NCT03143036",
+    "NCT05732883",
+    "NCT02303821",
+    "NCT06479317",
+    "NCT01055496",
+    "NCT04902638",
+    "NCT03995004",
+    "NCT01645930"
+   ],
+   "checked": "2026-12-25"
+  },
+  "dexchlorpheniramine_maleate": {
+   "drug": "DEXCHLORPHENIRAMINE MALEATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dexketoprofen": {
+   "drug": "Dexketoprofen",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dexlansoprazole": {
+   "drug": "DEXLANSOPRAZOLE",
+   "trials": [
+    "NCT02351960"
+   ],
+   "checked": "2026-12-25"
+  },
+  "dexmedetomidine": {
+   "drug": "DEXMEDETOMIDINE",
+   "trials": [
+    "NCT02459509",
+    "NCT01065701",
+    "NCT06235606",
+    "NCT03323593",
+    "NCT01132794"
+   ],
+   "checked": "2026-12-25"
+  },
+  "dexpanthenol": {
+   "drug": "DEXPANTHENOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dexrazoxane": {
+   "drug": "DEXRAZOXANE",
+   "trials": [
+    "NCT03007147"
+   ],
+   "checked": "2026-12-25"
+  },
+  "dextromethorphan": {
+   "drug": "Dextromethorphan",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "diazepam": {
+   "drug": "DIAZEPAM",
+   "trials": [
+    "NCT03246620"
+   ],
+   "checked": "2026-12-25"
+  },
+  "dichlorobenzyl_alcohol": {
+   "drug": "DICHLOROBENZYL ALCOHOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "diclofenac": {
+   "drug": "Diclofenac",
+   "trials": [
+    "NCT00141102",
+    "NCT00650598",
+    "NCT04056845"
+   ],
+   "checked": "2026-12-25"
+  },
+  "dienogest": {
+   "drug": "DIENOGEST",
+   "trials": [
+    "NCT02385448"
+   ],
+   "checked": "2026-12-25"
+  },
+  "digoxin": {
+   "drug": "DIGOXIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dihydrocodeine": {
+   "drug": "Dihydrocodeine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "diiodohydroxyquinoline": {
+   "drug": "Diiodohydroxyquinoline",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "diltiazem": {
+   "drug": "Diltiazem",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dimenhydrinate": {
+   "drug": "DIMENHYDRINATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "diosmin": {
+   "drug": "DIOSMIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "diphenhydramine": {
+   "drug": "DIPHENHYDRAMINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "diphenylpyraline": {
+   "drug": "Diphenylpyraline",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dipyridamole": {
+   "drug": "DIPYRIDAMOLE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "distigmine": {
+   "drug": "Distigmine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dl-methionine": {
+   "drug": "Methionine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dobutamine": {
+   "drug": "DOBUTAMINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "docetaxel": {
+   "drug": "DOCETAXEL",
+   "trials": [
+    "NCT01358877",
+    "NCT00625898",
+    "NCT00312208",
+    "NCT00021255",
+    "NCT01966471",
+    "NCT00076388",
+    "NCT06925737",
+    "NCT01572038",
+    "NCT02486718",
+    "NCT00519285",
+    "NCT04100018",
+    "NCT03178552",
+    "NCT00532155",
+    "NCT00567190",
+    "NCT04527991",
+    "NCT06881784",
+    "NCT01810913",
+    "NCT04656652",
+    "NCT00950300",
+    "NCT05450692",
+    "NCT06346392",
+    "NCT01673867",
+    "NCT06074588",
+    "NCT01454934",
+    "NCT02613507",
+    "NCT06356311",
+    "NCT04685135",
+    "NCT02105636",
+    "NCT00932893",
+    "NCT02973789",
+    "NCT01828112",
+    "NCT02604342",
+    "NCT05264896",
+    "NCT05132075",
+    "NCT00781612",
+    "NCT05094336",
+    "NCT04854499",
+    "NCT05633667",
+    "NCT00436293",
+    "NCT01646125",
+    "NCT00263016",
+    "NCT01266512",
+    "NCT01822613"
+   ],
+   "checked": "2026-12-25"
+  },
+  "docusate": {
+   "drug": "Docusate",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dolutegravir": {
+   "drug": "DOLUTEGRAVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "domperidone": {
+   "drug": "DOMPERIDONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "donepezil": {
+   "drug": "Donepezil",
+   "trials": [
+    "NCT00895895"
+   ],
+   "checked": "2026-12-25"
+  },
+  "doravirine": {
+   "drug": "DORAVIRINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dorzolamide": {
+   "drug": "DORZOLAMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "doxazosin": {
+   "drug": "DOXAZOSIN",
+   "trials": [
+    "NCT03043612"
+   ],
+   "checked": "2026-12-25"
+  },
+  "doxorubicin": {
+   "drug": "Doxorubicin",
+   "trials": [
+    "NCT01358877",
+    "NCT00312208",
+    "NCT00021255",
+    "NCT06966700",
+    "NCT03498716",
+    "NCT06112379",
+    "NCT01966471",
+    "NCT01287741",
+    "NCT01712490",
+    "NCT06312176",
+    "NCT06717347",
+    "NCT07060807",
+    "NCT06486441",
+    "NCT02626455",
+    "NCT05218499",
+    "NCT03007147",
+    "NCT06023862",
+    "NCT00108953",
+    "NCT07517419",
+    "NCT06815575",
+    "NCT06292286",
+    "NCT00988195"
+   ],
+   "checked": "2026-12-25"
+  },
+  "doxycycline": {
+   "drug": "DOXYCYCLINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "doxylamine": {
+   "drug": "Doxylamine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dronedarone": {
+   "drug": "DRONEDARONE",
+   "trials": [
+    "NCT00174785",
+    "NCT01151137",
+    "NCT06096337"
+   ],
+   "checked": "2026-12-25"
+  },
+  "duloxetine": {
+   "drug": "DULOXETINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "dupilumab": {
+   "drug": "DUPILUMAB",
+   "trials": [
+    "NCT02277769"
+   ],
+   "checked": "2026-12-25"
+  },
+  "durvalumab": {
+   "drug": "Durvalumab",
+   "trials": [
+    "NCT06112379",
+    "NCT03298451",
+    "NCT03164616",
+    "NCT02542293",
+    "NCT03847428",
+    "NCT07361497",
+    "NCT04513925",
+    "NCT03875235",
+    "NCT04269200",
+    "NCT05211895",
+    "NCT03778957",
+    "NCT04960709",
+    "NCT06103864",
+    "NCT06467357",
+    "NCT02352948",
+    "NCT05450692",
+    "NCT06211036",
+    "NCT03706690",
+    "NCT07195695",
+    "NCT07005128",
+    "NCT05043090",
+    "NCT05883644",
+    "NCT04385368",
+    "NCT04642469",
+    "NCT02519348",
+    "NCT03822351",
+    "NCT06667908",
+    "NCT04447612",
+    "NCT07081633",
+    "NCT04913480",
+    "NCT04988945",
+    "NCT03899428",
+    "NCT05809869",
+    "NCT06245291",
+    "NCT06551142",
+    "NCT04521686"
+   ],
+   "checked": "2026-12-25"
+  },
+  "dutasteride": {
+   "drug": "DUTASTERIDE",
+   "trials": [
+    "NCT02014584"
+   ],
+   "checked": "2026-12-25"
+  },
+  "econazole": {
+   "drug": "Econazole",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "eculizumab": {
+   "drug": "ECULIZUMAB",
+   "trials": [
+    "NCT04432584",
+    "NCT01892345",
+    "NCT02003144"
+   ],
+   "checked": "2026-12-25"
+  },
+  "efavirenz": {
+   "drug": "EFAVIRENZ",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "efmoroctocog_alfa": {
+   "drug": "EFMOROCTOCOG ALFA",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "eftrenonacog_alfa": {
+   "drug": "EFTRENONACOG ALFA",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "eletriptan": {
+   "drug": "ELETRIPTAN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "elosulfase_alfa": {
+   "drug": "ELOSULFASE ALFA",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "eltrombopag": {
+   "drug": "ELTROMBOPAG",
+   "trials": [
+    "NCT01098487",
+    "NCT01957176",
+    "NCT00516321",
+    "NCT02158936",
+    "NCT00351468",
+    "NCT00370331",
+    "NCT01520909",
+    "NCT01440374",
+    "NCT02998645",
+    "NCT03830749",
+    "NCT03025698",
+    "NCT06479291",
+    "NCT00903422"
+   ],
+   "checked": "2026-12-25"
+  },
+  "emedastine": {
+   "drug": "Emedastine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "emicizumab": {
+   "drug": "EMICIZUMAB",
+   "trials": [
+    "NCT03315455"
+   ],
+   "checked": "2026-12-25"
+  },
+  "empagliflozin": {
+   "drug": "EMPAGLIFLOZIN",
+   "trials": [
+    "NCT05147090",
+    "NCT04642261",
+    "NCT07064473",
+    "NCT01131676",
+    "NCT01167881",
+    "NCT01164501",
+    "NCT05556044",
+    "NCT07065357",
+    "NCT05182840",
+    "NCT06483074",
+    "NCT04541797",
+    "NCT06473844"
+   ],
+   "checked": "2026-12-25"
+  },
+  "emtricitabine": {
+   "drug": "EMTRICITABINE",
+   "trials": [
+    "NCT00272779"
+   ],
+   "checked": "2026-12-25"
+  },
+  "enfortumab_vedotin": {
+   "drug": "Enfortumab vedotin",
+   "trials": [
+    "NCT04960709"
+   ],
+   "checked": "2026-12-25"
+  },
+  "enoxaparin": {
+   "drug": "Enoxaparin",
+   "trials": [
+    "NCT00622648",
+    "NCT00077792",
+    "NCT00571649",
+    "NCT00457002",
+    "NCT00643201",
+    "NCT00439777",
+    "NCT00440193"
+   ],
+   "checked": "2026-12-25"
+  },
+  "enrofloxacin": {
+   "drug": "ENROFLOXACIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "entacapone": {
+   "drug": "ENTACAPONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "entecavir": {
+   "drug": "ENTECAVIR",
+   "trials": [
+    "NCT00614471",
+    "NCT00410202",
+    "NCT00065507",
+    "NCT00096785",
+    "NCT01204762",
+    "NCT01217632",
+    "NCT04398134",
+    "NCT02065336",
+    "NCT03109730",
+    "NCT02391805",
+    "NCT04465916",
+    "NCT04365933",
+    "NCT04536337",
+    "NCT04199819",
+    "NCT01918631"
+   ],
+   "checked": "2026-12-25"
+  },
+  "entrectinib": {
+   "drug": "Entrectinib",
+   "trials": [
+    "NCT03178552",
+    "NCT04589845",
+    "NCT02568267",
+    "NCT02650401"
+   ],
+   "checked": "2026-12-25"
+  },
+  "enzalutamide": {
+   "drug": "ENZALUTAMIDE",
+   "trials": [
+    "NCT02003924",
+    "NCT07711002",
+    "NCT06136650",
+    "NCT06136624",
+    "NCT03768063",
+    "NCT06691984",
+    "NCT02294461",
+    "NCT04409288",
+    "NCT03899155",
+    "NCT02960022",
+    "NCT02528643",
+    "NCT02204072"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ephedrine": {
+   "drug": "Ephedrine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "epinephrine": {
+   "drug": "Epinephrine",
+   "trials": [
+    "NCT04032119",
+    "NCT07785609",
+    "NCT03216395",
+    "NCT04773405"
+   ],
+   "checked": "2026-12-25"
+  },
+  "epirubicin": {
+   "drug": "Epirubicin",
+   "trials": [
+    "NCT01358877",
+    "NCT00625898",
+    "NCT06966700",
+    "NCT03498716",
+    "NCT06112379",
+    "NCT01966471",
+    "NCT00950300",
+    "NCT03286634"
+   ],
+   "checked": "2026-12-25"
+  },
+  "eplerenone": {
+   "drug": "EPLERENONE",
+   "trials": [
+    "NCT00232180"
+   ],
+   "checked": "2026-12-25"
+  },
+  "eptinezumab": {
+   "drug": "Eptinezumab",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "erdafitinib": {
+   "drug": "Erdafitinib",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "erenumab": {
+   "drug": "Erenumab",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ergocalciferol": {
+   "drug": "ERGOCALCIFEROL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ergometrine": {
+   "drug": "Ergometrine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "eribulin": {
+   "drug": "ERIBULIN",
+   "trials": [
+    "NCT01454934",
+    "NCT01104155"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ertapenem": {
+   "drug": "ERTAPENEM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "erythromycin": {
+   "drug": "ERYTHROMYCIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "esculin": {
+   "drug": "ESCULIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "esketamine": {
+   "drug": "ESKETAMINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "esomeprazole": {
+   "drug": "ESOMEPRAZOLE",
+   "trials": [
+    "NCT00951431",
+    "NCT01349413",
+    "NCT00251979",
+    "NCT00251966",
+    "NCT00401752",
+    "NCT03142620",
+    "NCT02840929"
+   ],
+   "checked": "2026-12-25"
+  },
+  "estradiol_valerate": {
+   "drug": "ESTRADIOL VALERATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "estriol": {
+   "drug": "ESTRIOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "etanercept": {
+   "drug": "ETANERCEPT",
+   "trials": [
+    "NCT02092467",
+    "NCT00422227",
+    "NCT01783015",
+    "NCT01241591"
+   ],
+   "checked": "2026-12-25"
+  },
+  "etelcalcetide": {
+   "drug": "ETELCALCETIDE",
+   "trials": [
+    "NCT03299244"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ethambutol": {
+   "drug": "Ethambutol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ethanol": {
+   "drug": "ETHANOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ethinylestradiol": {
+   "drug": "ethinylestradiol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ethosuximide": {
+   "drug": "ETHOSUXIMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ethyl_chloride": {
+   "drug": "Ethyl chloride",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "etodolac": {
+   "drug": "ETODOLAC",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "etofenamate": {
+   "drug": "ETOFENAMATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "etonogestrel": {
+   "drug": "ETONOGESTREL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "etoposide": {
+   "drug": "ETOPOSIDE",
+   "trials": [
+    "NCT03071822",
+    "NCT01450761",
+    "NCT07472517",
+    "NCT07544654",
+    "NCT03007147",
+    "NCT07005128",
+    "NCT03623087",
+    "NCT06564844",
+    "NCT04154189"
+   ],
+   "checked": "2026-12-25"
+  },
+  "etoricoxib": {
+   "drug": "Etoricoxib",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "etravirine": {
+   "drug": "ETRAVIRINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "eucalyptus_oil": {
+   "drug": "Eucalyptus Oil",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "everolimus": {
+   "drug": "EVEROLIMUS",
+   "trials": [
+    "NCT01046045",
+    "NCT04195750",
+    "NCT00790036",
+    "NCT00863655",
+    "NCT00876395",
+    "NCT00879333",
+    "NCT01035229",
+    "NCT00903175",
+    "NCT00719264",
+    "NCT02258451",
+    "NCT01379521",
+    "NCT01857193",
+    "NCT02077933",
+    "NCT01854606"
+   ],
+   "checked": "2026-12-25"
+  },
+  "evocalcet": {
+   "drug": "EVOCALCET",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "evolocumab": {
+   "drug": "Evolocumab",
+   "trials": [
+    "NCT01764633",
+    "NCT01854918",
+    "NCT01763866",
+    "NCT02207634",
+    "NCT01763918",
+    "NCT01763905",
+    "NCT01624142",
+    "NCT01588496",
+    "NCT01439880"
+   ],
+   "checked": "2026-12-25"
+  },
+  "exemestane": {
+   "drug": "EXEMESTANE",
+   "trials": [
+    "NCT05514054",
+    "NCT00038467",
+    "NCT06492616",
+    "NCT04852887",
+    "NCT05827081",
+    "NCT06380751",
+    "NCT00863655",
+    "NCT06016738",
+    "NCT02258451",
+    "NCT00793546",
+    "NCT01857193",
+    "NCT02077933"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ezetimibe": {
+   "drug": "EZETIMIBE",
+   "trials": [
+    "NCT05613400",
+    "NCT01763866",
+    "NCT01763905"
+   ],
+   "checked": "2026-12-25"
+  },
+  "famciclovir": {
+   "drug": "FAMCICLOVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "famotidine": {
+   "drug": "FAMOTIDINE",
+   "trials": [
+    "NCT01408186"
+   ],
+   "checked": "2026-12-25"
+  },
+  "febuxostat": {
+   "drug": "FEBUXOSTAT",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "felbinac": {
+   "drug": "FELBINAC",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "felodipine": {
+   "drug": "FELODIPINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fenbendazole": {
+   "drug": "Fenbendazole",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fenfluramine": {
+   "drug": "FENFLURAMINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fenofibrate": {
+   "drug": "FENOFIBRATE",
+   "trials": [
+    "NCT00261352",
+    "NCT01320345"
+   ],
+   "checked": "2026-12-25"
+  },
+  "fentanyl": {
+   "drug": "FENTANYL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ferric_sulfate": {
+   "drug": "Ferric Sulfate",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ferrous_fumarate": {
+   "drug": "FERROUS FUMARATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ferrous_gluconate": {
+   "drug": "FERROUS GLUCONATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ferrous_sulfate_anhydrous": {
+   "drug": "Ferrous sulfate anhydrous",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fexofenadine": {
+   "drug": "Fexofenadine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "filgrastim": {
+   "drug": "FILGRASTIM",
+   "trials": [
+    "NCT03007147"
+   ],
+   "checked": "2026-12-25"
+  },
+  "finasteride": {
+   "drug": "FINASTERIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "flavoxate": {
+   "drug": "Flavoxate",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "flecainide": {
+   "drug": "Flecainide",
+   "trials": [
+    "NCT06096337"
+   ],
+   "checked": "2026-12-25"
+  },
+  "flubendazole": {
+   "drug": "Flubendazole",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "flucloxacillin": {
+   "drug": "Flucloxacillin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fluconazole": {
+   "drug": "FLUCONAZOLE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fludarabine": {
+   "drug": "Fludarabine",
+   "trials": [
+    "NCT05624554",
+    "NCT05477589",
+    "NCT00562965",
+    "NCT05653271"
+   ],
+   "checked": "2026-12-25"
+  },
+  "fludrocortisone": {
+   "drug": "Fludrocortisone",
+   "trials": [
+    "NCT06136650",
+    "NCT06136624",
+    "NCT07451886",
+    "NCT05440851"
+   ],
+   "checked": "2026-12-25"
+  },
+  "flunarizine": {
+   "drug": "Flunarizine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "flunitrazepam": {
+   "drug": "FLUNITRAZEPAM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fluocinolone_acetonide": {
+   "drug": "FLUOCINOLONE ACETONIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fluorescein": {
+   "drug": "Fluorescein",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fluorometholone": {
+   "drug": "FLUOROMETHOLONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fluorouracil": {
+   "drug": "Fluorouracil",
+   "trials": [
+    "NCT01358877",
+    "NCT00625898",
+    "NCT00069095",
+    "NCT02872116",
+    "NCT00069121",
+    "NCT01966471",
+    "NCT03675737",
+    "NCT02753127",
+    "NCT00154102",
+    "NCT05568095",
+    "NCT03143153",
+    "NCT02135042",
+    "NCT06764875",
+    "NCT00457691",
+    "NCT03189719",
+    "NCT06750094",
+    "NCT00950300",
+    "NCT01662869",
+    "NCT06997497",
+    "NCT02563054",
+    "NCT00006479",
+    "NCT03899155",
+    "NCT01896531",
+    "NCT05330429",
+    "NCT02648425"
+   ],
+   "checked": "2026-12-25"
+  },
+  "fluoxetine": {
+   "drug": "FLUOXETINE",
+   "trials": [
+    "NCT01174394",
+    "NCT01479920"
+   ],
+   "checked": "2026-12-25"
+  },
+  "flupentixol": {
+   "drug": "flupentixol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fluphenazine": {
+   "drug": "fluphenazine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "flurbiprofen": {
+   "drug": "FLURBIPROFEN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "flutamide": {
+   "drug": "FLUTAMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fluticasone_furoate": {
+   "drug": "FLUTICASONE FUROATE",
+   "trials": [
+    "NCT02164513",
+    "NCT00268216"
+   ],
+   "checked": "2026-12-25"
+  },
+  "fluvoxamine": {
+   "drug": "Fluvoxamine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "folic_acid": {
+   "drug": "FOLIC ACID",
+   "trials": [
+    "NCT00806819",
+    "NCT00097669",
+    "NCT07377071",
+    "NCT07013136"
+   ],
+   "checked": "2026-12-25"
+  },
+  "formoterol": {
+   "drug": "Formoterol",
+   "trials": [
+    "NCT01397890",
+    "NCT00796653",
+    "NCT00793624"
+   ],
+   "checked": "2026-12-25"
+  },
+  "fosaprepitant": {
+   "drug": "FOSAPREPITANT",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fosfomycin": {
+   "drug": "FOSFOMYCIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "framycetin": {
+   "drug": "Framycetin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fremanezumab": {
+   "drug": "FREMANEZUMAB",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "fulvestrant": {
+   "drug": "FULVESTRANT",
+   "trials": [
+    "NCT05161195",
+    "NCT06065748",
+    "NCT06380751",
+    "NCT02437318",
+    "NCT06982521",
+    "NCT06016738",
+    "NCT04191499",
+    "NCT01437566",
+    "NCT06784193",
+    "NCT02333370"
+   ],
+   "checked": "2026-12-25"
+  },
+  "fusidic_acid": {
+   "drug": "FUSIDIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "gadobenic_acid": {
+   "drug": "Gadobenic acid",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "galantamine": {
+   "drug": "GALANTAMINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "galcanezumab": {
+   "drug": "GALCANEZUMAB",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ganirelix": {
+   "drug": "GANIRELIX",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "gefitinib": {
+   "drug": "GEFITINIB",
+   "trials": [
+    "NCT00076388",
+    "NCT00322452",
+    "NCT02411448",
+    "NCT01774721",
+    "NCT01544179",
+    "NCT01017874",
+    "NCT01466660",
+    "NCT01039948",
+    "NCT00228488",
+    "NCT03333343"
+   ],
+   "checked": "2026-12-25"
+  },
+  "gemcitabine": {
+   "drug": "GEMCITABINE",
+   "trials": [
+    "NCT03071822",
+    "NCT02486718",
+    "NCT02807636",
+    "NCT03164616",
+    "NCT04003636",
+    "NCT00806923",
+    "NCT03178552",
+    "NCT06841354",
+    "NCT02542293",
+    "NCT02135042",
+    "NCT07491445",
+    "NCT01964430",
+    "NCT00254904",
+    "NCT01231347",
+    "NCT06312137",
+    "NCT06109779",
+    "NCT06319820",
+    "NCT00471146",
+    "NCT06103864",
+    "NCT05382299",
+    "NCT06467357",
+    "NCT02352948",
+    "NCT03377491",
+    "NCT00026338",
+    "NCT01454934",
+    "NCT07076121",
+    "NCT00883779",
+    "NCT05382286",
+    "NCT02043288",
+    "NCT05139017",
+    "NCT00370890",
+    "NCT03623087",
+    "NCT04093362",
+    "NCT00652366",
+    "NCT05775159",
+    "NCT07492680",
+    "NCT06023862",
+    "NCT04677504",
+    "NCT06029270",
+    "NCT01998919",
+    "NCT04447612",
+    "NCT07129772",
+    "NCT02435680",
+    "NCT00436800",
+    "NCT00077415",
+    "NCT06257017",
+    "NCT04521686",
+    "NCT06360354",
+    "NCT03064854",
+    "NCT01055496",
+    "NCT06292286"
+   ],
+   "checked": "2026-12-25"
+  },
+  "gemfibrozil": {
+   "drug": "GEMFIBROZIL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "gilteritinib": {
+   "drug": "GILTERITINIB",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "gimeracil": {
+   "drug": "GIMERACIL",
+   "trials": [
+    "NCT06109779"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ginseng": {
+   "drug": "GINSENG",
+   "trials": [
+    "NCT07932600"
+   ],
+   "checked": "2026-12-25"
+  },
+  "glecaprevir": {
+   "drug": "GLECAPREVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "glimepiride": {
+   "drug": "GLIMEPIRIDE",
+   "trials": [
+    "NCT01243424",
+    "NCT01481116",
+    "NCT00622284",
+    "NCT01167881",
+    "NCT00838903",
+    "NCT00839527"
+   ],
+   "checked": "2026-12-25"
+  },
+  "glucagon": {
+   "drug": "GLUCAGON",
+   "trials": [
+    "NCT06807970"
+   ],
+   "checked": "2026-12-25"
+  },
+  "glutamic_acid": {
+   "drug": "GLUTAMIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "glutathione": {
+   "drug": "Glutathione",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "glycine": {
+   "drug": "GLYCINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "glycocholic_acid": {
+   "drug": "Glycocholic acid",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "glycyrrhizic_acid": {
+   "drug": "Glycyrrhizic acid",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "golimumab": {
+   "drug": "GOLIMUMAB",
+   "trials": [
+    "NCT01718951"
+   ],
+   "checked": "2026-12-25"
+  },
+  "goserelin": {
+   "drug": "GOSERELIN",
+   "trials": [
+    "NCT05161195",
+    "NCT02941926",
+    "NCT05827081",
+    "NCT02278120",
+    "NCT02333370"
+   ],
+   "checked": "2026-12-25"
+  },
+  "granisetron": {
+   "drug": "GRANISETRON",
+   "trials": [
+    "NCT05075876"
+   ],
+   "checked": "2026-12-25"
+  },
+  "griseofulvin": {
+   "drug": "GRISEOFULVIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "guaiacol": {
+   "drug": "GUAIACOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "guaifenesin": {
+   "drug": "GUAIFENESIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "guselkumab": {
+   "drug": "GUSELKUMAB",
+   "trials": [
+    "NCT04929210"
+   ],
+   "checked": "2026-12-25"
+  },
+  "halometasone": {
+   "drug": "HALOMETASONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "haloperidol": {
+   "drug": "HALOPERIDOL",
+   "trials": [
+    "NCT02380118",
+    "NCT03246620"
+   ],
+   "checked": "2026-12-25"
+  },
+  "hemin": {
+   "drug": "Hemin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "heparin": {
+   "drug": "HEPARIN",
+   "trials": [
+    "NCT02957877"
+   ],
+   "checked": "2026-12-25"
+  },
+  "hesperidin": {
+   "drug": "Hesperidin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "hexachlorophene": {
+   "drug": "HEXACHLOROPHENE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "histidine": {
+   "drug": "HISTIDINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "homatropine": {
+   "drug": "Homatropine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "homatropine_methylbromide": {
+   "drug": "HOMATROPINE METHYLBROMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "human_c1-esterase_inhibitor": {
+   "drug": "HUMAN C1-ESTERASE INHIBITOR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "human_immunoglobulin_g": {
+   "drug": "Human immunoglobulin G",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "hyaluronidase": {
+   "drug": "Hyaluronidase",
+   "trials": [
+    "NCT07734740"
+   ],
+   "checked": "2026-12-25"
+  },
+  "hydrocortisone": {
+   "drug": "HYDROCORTISONE",
+   "trials": [
+    "NCT06136650",
+    "NCT06136624",
+    "NCT03007147",
+    "NCT03286634",
+    "NCT02303821"
+   ],
+   "checked": "2026-12-25"
+  },
+  "hydrocortisone_acetate": {
+   "drug": "HYDROCORTISONE ACETATE",
+   "trials": [
+    "NCT06136650",
+    "NCT06136624",
+    "NCT03007147",
+    "NCT03286634",
+    "NCT02303821"
+   ],
+   "checked": "2026-12-25"
+  },
+  "hydroquinone": {
+   "drug": "HYDROQUINONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "hydroxocobalamin": {
+   "drug": "HYDROXOCOBALAMIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "hydroxyurea": {
+   "drug": "HYDROXYUREA",
+   "trials": [
+    "NCT06456346"
+   ],
+   "checked": "2026-12-25"
+  },
+  "hydroxyzine": {
+   "drug": "Hydroxyzine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ibritumomab_tiuxetan": {
+   "drug": "IBRITUMOMAB TIUXETAN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ibuprofen": {
+   "drug": "IBUPROFEN",
+   "trials": [
+    "NCT00346216",
+    "NCT00528658",
+    "NCT05340582"
+   ],
+   "checked": "2026-12-25"
+  },
+  "icatibant": {
+   "drug": "ICATIBANT",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "icosapent_ethyl": {
+   "drug": "ICOSAPENT ETHYL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "idarucizumab": {
+   "drug": "Idarucizumab",
+   "trials": [
+    "NCT02104947"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ifosfamide": {
+   "drug": "IFOSFAMIDE",
+   "trials": [
+    "NCT03071822",
+    "NCT03007147",
+    "NCT03623087",
+    "NCT04154189"
+   ],
+   "checked": "2026-12-25"
+  },
+  "iloprost": {
+   "drug": "ILOPROST",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "imatinib": {
+   "drug": "Imatinib",
+   "trials": [
+    "NCT01742299",
+    "NCT00471497",
+    "NCT00785785",
+    "NCT00574873",
+    "NCT03007147",
+    "NCT01650805",
+    "NCT00372567",
+    "NCT07493408",
+    "NCT03241199"
+   ],
+   "checked": "2026-12-25"
+  },
+  "imidacloprid": {
+   "drug": "IMIDACLOPRID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "imidapril": {
+   "drug": "Imidapril",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "imiglucerase": {
+   "drug": "Imiglucerase",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "imipenem": {
+   "drug": "IMIPENEM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "imipramine": {
+   "drug": "Imipramine",
+   "trials": [
+    "NCT00164775"
+   ],
+   "checked": "2026-12-25"
+  },
+  "imiquimod": {
+   "drug": "Imiquimod",
+   "trials": [
+    "NCT04143451",
+    "NCT03307902",
+    "NCT02621112",
+    "NCT01508884"
+   ],
+   "checked": "2026-12-25"
+  },
+  "inclisiran": {
+   "drug": "Inclisiran",
+   "trials": [
+    "NCT05739383",
+    "NCT07102628",
+    "NCT06813911",
+    "NCT03851705"
+   ],
+   "checked": "2026-12-25"
+  },
+  "indacaterol": {
+   "drug": "INDACATEROL",
+   "trials": [
+    "NCT02418468",
+    "NCT00794157"
+   ],
+   "checked": "2026-12-25"
+  },
+  "indomethacin": {
+   "drug": "INDOMETHACIN",
+   "trials": [
+    "NCT03713879"
+   ],
+   "checked": "2026-12-25"
+  },
+  "insulin_aspart": {
+   "drug": "INSULIN ASPART",
+   "trials": [
+    "NCT02582242",
+    "NCT00605111",
+    "NCT00972283",
+    "NCT00331604",
+    "NCT01059812",
+    "NCT00600626",
+    "NCT04588259",
+    "NCT04698018"
+   ],
+   "checked": "2026-12-25"
+  },
+  "insulin_degludec": {
+   "drug": "INSULIN DEGLUDEC",
+   "trials": [
+    "NCT05218915",
+    "NCT00972283",
+    "NCT03175120",
+    "NCT01059799",
+    "NCT01059812",
+    "NCT04588259"
+   ],
+   "checked": "2026-12-25"
+  },
+  "insulin_detemir": {
+   "drug": "INSULIN DETEMIR",
+   "trials": [
+    "NCT00331604"
+   ],
+   "checked": "2026-12-25"
+  },
+  "insulin_glargine": {
+   "drug": "INSULIN GLARGINE",
+   "trials": [
+    "NCT00751114",
+    "NCT03760991",
+    "NCT01269996",
+    "NCT03389490",
+    "NCT00755287",
+    "NCT00972283",
+    "NCT00976391",
+    "NCT01059799",
+    "NCT01051011",
+    "NCT00851903"
+   ],
+   "checked": "2026-12-25"
+  },
+  "insulin_glulisine": {
+   "drug": "INSULIN GLULISINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "insulin_human": {
+   "drug": "INSULIN HUMAN",
+   "trials": [
+    "NCT00751114",
+    "NCT02582242",
+    "NCT03760991",
+    "NCT00605111",
+    "NCT05218915",
+    "NCT01269996",
+    "NCT03389490",
+    "NCT00437489",
+    "NCT00755287",
+    "NCT00972283",
+    "NCT00331604",
+    "NCT00976391",
+    "NCT03175120",
+    "NCT01059799",
+    "NCT01059812",
+    "NCT00600626",
+    "NCT01051011",
+    "NCT04588259",
+    "NCT00157339",
+    "NCT00569400",
+    "NCT01562561",
+    "NCT00851903"
+   ],
+   "checked": "2026-12-25"
+  },
+  "insulin_lispro": {
+   "drug": "INSULIN LISPRO",
+   "trials": [
+    "NCT00976391"
+   ],
+   "checked": "2026-12-25"
+  },
+  "interferon_beta-1b": {
+   "drug": "INTERFERON BETA-1B",
+   "trials": [
+    "NCT04276688",
+    "NCT04647695",
+    "NCT04494399",
+    "NCT04350281"
+   ],
+   "checked": "2026-12-25"
+  },
+  "iodixanol": {
+   "drug": "Iodixanol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "iohexol": {
+   "drug": "Iohexol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "iopromide": {
+   "drug": "Iopromide",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ioversol": {
+   "drug": "Ioversol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ipilimumab": {
+   "drug": "IPILIMUMAB",
+   "trials": [
+    "NCT02872116",
+    "NCT01450761",
+    "NCT01285609",
+    "NCT03143153",
+    "NCT02538666",
+    "NCT03937219",
+    "NCT04039607",
+    "NCT02864251",
+    "NCT04340193",
+    "NCT03899155",
+    "NCT01658878",
+    "NCT03130959",
+    "NCT01585987"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ipratropium": {
+   "drug": "Ipratropium",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "irbesartan": {
+   "drug": "IRBESARTAN",
+   "trials": [
+    "NCT00500604",
+    "NCT00249795",
+    "NCT03762850",
+    "NCT03493685"
+   ],
+   "checked": "2026-12-25"
+  },
+  "irinotecan": {
+   "drug": "IRINOTECAN",
+   "trials": [
+    "NCT00063141",
+    "NCT02753127",
+    "NCT00154102",
+    "NCT00457691",
+    "NCT06750094",
+    "NCT06346392",
+    "NCT03098030",
+    "NCT06356311",
+    "NCT00143403",
+    "NCT05330429",
+    "NCT00635323",
+    "NCT01558869",
+    "NCT03146377",
+    "NCT04560166",
+    "NCT01822613"
+   ],
+   "checked": "2026-12-25"
+  },
+  "iron": {
+   "drug": "IRON",
+   "trials": [
+    "NCT02876835",
+    "NCT03565354",
+    "NCT01414075",
+    "NCT03610230"
+   ],
+   "checked": "2026-12-25"
+  },
+  "isoflurane": {
+   "drug": "ISOFLURANE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "isoleucine": {
+   "drug": "ISOLEUCINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "isoniazid": {
+   "drug": "ISONIAZID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "isosorbide_dinitrate": {
+   "drug": "ISOSORBIDE DINITRATE",
+   "trials": [
+    "NCT02649998"
+   ],
+   "checked": "2026-12-25"
+  },
+  "isosorbide_mononitrate": {
+   "drug": "ISOSORBIDE MONONITRATE",
+   "trials": [
+    "NCT02649998"
+   ],
+   "checked": "2026-12-25"
+  },
+  "isotretinoin": {
+   "drug": "ISOTRETINOIN",
+   "trials": [
+    "NCT04909515"
+   ],
+   "checked": "2026-12-25"
+  },
+  "itraconazole": {
+   "drug": "ITRACONAZOLE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ivabradine": {
+   "drug": "IVABRADINE",
+   "trials": [
+    "NCT07135258"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ivermectin": {
+   "drug": "Ivermectin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ivosidenib": {
+   "drug": "IVOSIDENIB",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ketamine": {
+   "drug": "KETAMINE",
+   "trials": [
+    "NCT02729805",
+    "NCT02021240"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ketoconazole": {
+   "drug": "KETOCONAZOLE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ketoprofen": {
+   "drug": "KETOPROFEN",
+   "trials": [
+    "NCT05584046"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ketorolac": {
+   "drug": "ketorolac",
+   "trials": [
+    "NCT07006168",
+    "NCT04618497"
+   ],
+   "checked": "2026-12-25"
+  },
+  "labetalol": {
+   "drug": "Labetalol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lacosamide": {
+   "drug": "Lacosamide",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lactic_acid": {
+   "drug": "Lactic acid",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lactose": {
+   "drug": "Lactose",
+   "trials": [
+    "NCT01320345"
+   ],
+   "checked": "2026-12-25"
+  },
+  "lactulose": {
+   "drug": "LACTULOSE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lamivudine": {
+   "drug": "LAMIVUDINE",
+   "trials": [
+    "NCT02598063",
+    "NCT00410202",
+    "NCT00140725",
+    "NCT01353742"
+   ],
+   "checked": "2026-12-25"
+  },
+  "lamotrigine": {
+   "drug": "LAMOTRIGINE",
+   "trials": [
+    "NCT00137709",
+    "NCT00280059",
+    "NCT01357902"
+   ],
+   "checked": "2026-12-25"
+  },
+  "lanadelumab": {
+   "drug": "Lanadelumab",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lanreotide": {
+   "drug": "LANREOTIDE",
+   "trials": [
+    "NCT00234572"
+   ],
+   "checked": "2026-12-25"
+  },
+  "lansoprazole": {
+   "drug": "LANSOPRAZOLE",
+   "trials": [
+    "NCT02351960"
+   ],
+   "checked": "2026-12-25"
+  },
+  "lapatinib": {
+   "drug": "LAPATINIB",
+   "trials": [
+    "NCT00490139",
+    "NCT00374322",
+    "NCT00829166",
+    "NCT00424255",
+    "NCT01808573",
+    "NCT00680901",
+    "NCT00553358",
+    "NCT00281658",
+    "NCT01160211",
+    "NCT00508274",
+    "NCT00777101",
+    "NCT02338245",
+    "NCT00558103",
+    "NCT00089999",
+    "NCT02213042"
+   ],
+   "checked": "2026-12-25"
+  },
+  "laronidase": {
+   "drug": "LARONIDASE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "larotrectinib": {
+   "drug": "Larotrectinib",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "latanoprost": {
+   "drug": "LATANOPROST",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "latanoprostene_bunod": {
+   "drug": "LATANOPROSTENE BUNOD",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "leflunomide": {
+   "drug": "LEFLUNOMIDE",
+   "trials": [
+    "NCT00422227",
+    "NCT00637819"
+   ],
+   "checked": "2026-12-25"
+  },
+  "lemborexant": {
+   "drug": "Lemborexant",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lenalidomide": {
+   "drug": "LENALIDOMIDE",
+   "trials": [
+    "NCT05827016",
+    "NCT01645930"
+   ],
+   "checked": "2026-12-25"
+  },
+  "lenvatinib": {
+   "drug": "Lenvatinib",
+   "trials": [
+    "NCT03486873",
+    "NCT01761266",
+    "NCT04662710",
+    "NCT04949256",
+    "NCT04039607",
+    "NCT04246177",
+    "NCT05775159",
+    "NCT03516981",
+    "NCT07081633",
+    "NCT04154189",
+    "NCT04989322",
+    "NCT03899428",
+    "NCT05873244",
+    "NCT01877083"
+   ],
+   "checked": "2026-12-25"
+  },
+  "letermovir": {
+   "drug": "LETERMOVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "letrozole": {
+   "drug": "LETROZOLE",
+   "trials": [
+    "NCT05161195",
+    "NCT05514054",
+    "NCT06492616",
+    "NCT02941926",
+    "NCT04852887",
+    "NCT05827081",
+    "NCT00171340",
+    "NCT07085767",
+    "NCT04546009",
+    "NCT06380751",
+    "NCT02278120",
+    "NCT06016738",
+    "NCT02297438",
+    "NCT04341545",
+    "NCT00880009",
+    "NCT05487092",
+    "NCT02333370",
+    "NCT01475318",
+    "NCT02647424"
+   ],
+   "checked": "2026-12-25"
+  },
+  "levetiracetam": {
+   "drug": "LEVETIRACETAM",
+   "trials": [
+    "NCT00160654"
+   ],
+   "checked": "2026-12-25"
+  },
+  "levobupivacaine": {
+   "drug": "LEVOBUPIVACAINE",
+   "trials": [
+    "NCT01158586",
+    "NCT04397484",
+    "NCT04773405",
+    "NCT04941664"
+   ],
+   "checked": "2026-12-25"
+  },
+  "levocarnitine": {
+   "drug": "LEVOCARNITINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "levocetirizine": {
+   "drug": "Levocetirizine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "levodopa": {
+   "drug": "LEVODOPA",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "levofloxacin": {
+   "drug": "LEVOFLOXACIN",
+   "trials": [
+    "NCT05393505"
+   ],
+   "checked": "2026-12-25"
+  },
+  "levonorgestrel": {
+   "drug": "LEVONORGESTREL",
+   "trials": [
+    "NCT06727734",
+    "NCT03614494"
+   ],
+   "checked": "2026-12-25"
+  },
+  "levothyroxine": {
+   "drug": "Levothyroxine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lidocaine": {
+   "drug": "Lidocaine",
+   "trials": [
+    "NCT03597776",
+    "NCT04397484",
+    "NCT05072314",
+    "NCT04773405"
+   ],
+   "checked": "2026-12-25"
+  },
+  "lignocaine": {
+   "drug": "Lidocaine",
+   "trials": [
+    "NCT03597776",
+    "NCT04397484",
+    "NCT05072314",
+    "NCT04773405"
+   ],
+   "checked": "2026-12-25"
+  },
+  "linaclotide": {
+   "drug": "LINACLOTIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lincomycin": {
+   "drug": "LINCOMYCIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lindane": {
+   "drug": "Lindane",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lisinopril": {
+   "drug": "LISINOPRIL",
+   "trials": [
+    "NCT02358642"
+   ],
+   "checked": "2026-12-25"
+  },
+  "lithium_carbonate": {
+   "drug": "LITHIUM CARBONATE",
+   "trials": [
+    "NCT01046786"
+   ],
+   "checked": "2026-12-25"
+  },
+  "lonoctocog_alfa": {
+   "drug": "LONOCTOCOG ALFA",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "loperamide": {
+   "drug": "Loperamide",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lopinavir": {
+   "drug": "LOPINAVIR",
+   "trials": [
+    "NCT00931463",
+    "NCT04276688"
+   ],
+   "checked": "2026-12-25"
+  },
+  "lorazepam": {
+   "drug": "LORAZEPAM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lorlatinib": {
+   "drug": "LORLATINIB",
+   "trials": [
+    "NCT03052608"
+   ],
+   "checked": "2026-12-25"
+  },
+  "losartan": {
+   "drug": "Losartan",
+   "trials": [
+    "NCT00284128"
+   ],
+   "checked": "2026-12-25"
+  },
+  "loteprednol_etabonate": {
+   "drug": "LOTEPREDNOL ETABONATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lovastatin": {
+   "drug": "LOVASTATIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "loxapine": {
+   "drug": "LOXAPINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lurasidone": {
+   "drug": "Lurasidone",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "lurbinectedin": {
+   "drug": "Lurbinectedin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "magnesium_carbonate": {
+   "drug": "MAGNESIUM CARBONATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "magnesium_hydroxide": {
+   "drug": "MAGNESIUM HYDROXIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "magnesium_sulfate": {
+   "drug": "MAGNESIUM SULFATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "magnesium_trisilicate": {
+   "drug": "MAGNESIUM TRISILICATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "mannitol": {
+   "drug": "MANNITOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "maraviroc": {
+   "drug": "Maraviroc",
+   "trials": [
+    "NCT07668505",
+    "NCT00426660"
+   ],
+   "checked": "2026-12-25"
+  },
+  "mebendazole": {
+   "drug": "Mebendazole",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "mecobalamin": {
+   "drug": "MECOBALAMIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "medroxyprogesterone_acetate": {
+   "drug": "MEDROXYPROGESTERONE ACETATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "mefenamic_acid": {
+   "drug": "MEFENAMIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "megestrol_acetate": {
+   "drug": "MEGESTROL ACETATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "meloxicam": {
+   "drug": "MELOXICAM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "melphalan": {
+   "drug": "MELPHALAN",
+   "trials": [
+    "NCT03217812",
+    "NCT05477589"
+   ],
+   "checked": "2026-12-25"
+  },
+  "memantine": {
+   "drug": "Memantine",
+   "trials": [
+    "NCT04588246"
+   ],
+   "checked": "2026-12-25"
+  },
+  "mepivacaine": {
+   "drug": "Mepivacaine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "mepolizumab": {
+   "drug": "MEPOLIZUMAB",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "mepyramine": {
+   "drug": "Mepyramine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "mercaptopurine": {
+   "drug": "MERCAPTOPURINE",
+   "trials": [
+    "NCT03007147",
+    "NCT03286634",
+    "NCT02303821"
+   ],
+   "checked": "2026-12-25"
+  },
+  "meropenem": {
+   "drug": "MEROPENEM",
+   "trials": [
+    "NCT05393505"
+   ],
+   "checked": "2026-12-25"
+  },
+  "mesalazine": {
+   "drug": "MESALAZINE",
+   "trials": [
+    "NCT02537210"
+   ],
+   "checked": "2026-12-25"
+  },
+  "metformin": {
+   "drug": "Metformin",
+   "trials": [
+    "NCT01528254",
+    "NCT01438814",
+    "NCT00751114",
+    "NCT01766778",
+    "NCT01269996",
+    "NCT05988684",
+    "NCT00856284",
+    "NCT00755287",
+    "NCT00838903",
+    "NCT00261352",
+    "NCT00313313",
+    "NCT00839527",
+    "NCT01289119",
+    "NCT01169779",
+    "NCT01051011",
+    "NCT00851903",
+    "NCT05426044",
+    "NCT07065591",
+    "NCT05628584"
+   ],
+   "checked": "2026-12-25"
+  },
+  "methadone": {
+   "drug": "Methadone",
+   "trials": [
+    "NCT05913284",
+    "NCT06728371"
+   ],
+   "checked": "2026-12-25"
+  },
+  "methionine": {
+   "drug": "Methionine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "methotrexate": {
+   "drug": "METHOTREXATE",
+   "trials": [
+    "NCT00422227",
+    "NCT07486843",
+    "NCT01007435",
+    "NCT02706873",
+    "NCT02105636",
+    "NCT03007147",
+    "NCT01856478",
+    "NCT03286634",
+    "NCT02303821"
+   ],
+   "checked": "2026-12-25"
+  },
+  "methoxsalen": {
+   "drug": "METHOXSALEN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "methoxy_polyethylene_glycol-epoetin_beta": {
+   "drug": "METHOXY POLYETHYLENE GLYCOL-EPOETIN BETA",
+   "trials": [
+    "NCT00559273",
+    "NCT00442793",
+    "NCT00327535",
+    "NCT07854561"
+   ],
+   "checked": "2026-12-25"
+  },
+  "methylene_blue": {
+   "drug": "METHYLENE BLUE",
+   "trials": [
+    "NCT07835932"
+   ],
+   "checked": "2026-12-25"
+  },
+  "methylphenidate": {
+   "drug": "Methylphenidate",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "methylprednisolone": {
+   "drug": "METHYLPREDNISOLONE",
+   "trials": [
+    "NCT03082092",
+    "NCT06717347",
+    "NCT03007147",
+    "NCT01046786",
+    "NCT01560052"
+   ],
+   "checked": "2026-12-25"
+  },
+  "metoclopramide": {
+   "drug": "METOCLOPRAMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "metoprolol": {
+   "drug": "Metoprolol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "metronidazole": {
+   "drug": "Metronidazole",
+   "trials": [
+    "NCT00230971",
+    "NCT00769171"
+   ],
+   "checked": "2026-12-25"
+  },
+  "metyrapone": {
+   "drug": "METYRAPONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "mianserin": {
+   "drug": "Mianserin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "micafungin": {
+   "drug": "MICAFUNGIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "miconazole": {
+   "drug": "Miconazole",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "midazolam": {
+   "drug": "MIDAZOLAM",
+   "trials": [
+    "NCT02380118",
+    "NCT05208047",
+    "NCT02952924"
+   ],
+   "checked": "2026-12-25"
+  },
+  "midecamycin": {
+   "drug": "Midecamycin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "midodrine": {
+   "drug": "Midodrine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "milnacipran": {
+   "drug": "Milnacipran",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "milrinone": {
+   "drug": "MILRINONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "minocycline": {
+   "drug": "MINOCYCLINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "minoxidil": {
+   "drug": "MINOXIDIL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "mirtazapine": {
+   "drug": "MIRTAZAPINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "misoprostol": {
+   "drug": "MISOPROSTOL",
+   "trials": [
+    "NCT03675672",
+    "NCT01156688",
+    "NCT01199159",
+    "NCT01475318"
+   ],
+   "checked": "2026-12-25"
+  },
+  "mitomycin": {
+   "drug": "MITOMYCIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "mitoxantrone": {
+   "drug": "MITOXANTRONE",
+   "trials": [
+    "NCT01828489",
+    "NCT00562965",
+    "NCT02686593",
+    "NCT02303821"
+   ],
+   "checked": "2026-12-25"
+  },
+  "moclobemide": {
+   "drug": "MOCLOBEMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "monensin": {
+   "drug": "Monensin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "montelukast": {
+   "drug": "MONTELUKAST",
+   "trials": [
+    "NCT04762472"
+   ],
+   "checked": "2026-12-25"
+  },
+  "moroctocog_alfa": {
+   "drug": "MOROCTOCOG ALFA",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "morphine": {
+   "drug": "Morphine",
+   "trials": [
+    "NCT02790099",
+    "NCT05913284",
+    "NCT06728371",
+    "NCT02773472"
+   ],
+   "checked": "2026-12-25"
+  },
+  "moxifloxacin": {
+   "drug": "MOXIFLOXACIN",
+   "trials": [
+    "NCT00656747",
+    "NCT00769171"
+   ],
+   "checked": "2026-12-25"
+  },
+  "mupirocin": {
+   "drug": "Mupirocin",
+   "trials": [
+    "NCT00751374"
+   ],
+   "checked": "2026-12-25"
+  },
+  "mycophenolate_mofetil": {
+   "drug": "MYCOPHENOLATE MOFETIL",
+   "trials": [
+    "NCT01363752",
+    "NCT01714817",
+    "NCT00430677",
+    "NCT02630628",
+    "NCT01499355",
+    "NCT01930890"
+   ],
+   "checked": "2026-12-25"
+  },
+  "mycophenolic_acid": {
+   "drug": "MYCOPHENOLIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "naftidrofuryl": {
+   "drug": "naftidrofuryl",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "naftifine": {
+   "drug": "Naftifine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "naphazoline": {
+   "drug": "Naphazoline",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "naproxen": {
+   "drug": "NAPROXEN",
+   "trials": [
+    "NCT00346216"
+   ],
+   "checked": "2026-12-25"
+  },
+  "natalizumab": {
+   "drug": "NATALIZUMAB",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "natamycin": {
+   "drug": "NATAMYCIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "nebivolol": {
+   "drug": "NEBIVOLOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "nepafenac": {
+   "drug": "NEPAFENAC",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "neratinib": {
+   "drug": "Neratinib",
+   "trials": [
+    "NCT00878709",
+    "NCT01808573",
+    "NCT00915018",
+    "NCT00777101",
+    "NCT00741260",
+    "NCT01111825",
+    "NCT00706030"
+   ],
+   "checked": "2026-12-25"
+  },
+  "netarsudil": {
+   "drug": "Netarsudil",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "nevirapine": {
+   "drug": "NEVIRAPINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "niacin": {
+   "drug": "Niacin",
+   "trials": [
+    "NCT06991712"
+   ],
+   "checked": "2026-12-25"
+  },
+  "nicardipine": {
+   "drug": "Nicardipine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "nicergoline": {
+   "drug": "NICERGOLINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "nicotinic_acid": {
+   "drug": "Nicotinic Acid",
+   "trials": [
+    "NCT06991712"
+   ],
+   "checked": "2026-12-25"
+  },
+  "nilotinib": {
+   "drug": "NILOTINIB",
+   "trials": [
+    "NCT01735955",
+    "NCT00471497",
+    "NCT00785785",
+    "NCT00109707",
+    "NCT07493408"
+   ],
+   "checked": "2026-12-25"
+  },
+  "nimodipine": {
+   "drug": "NIMODIPINE",
+   "trials": [
+    "NCT02790632"
+   ],
+   "checked": "2026-12-25"
+  },
+  "nintedanib": {
+   "drug": "Nintedanib",
+   "trials": [
+    "NCT02149108",
+    "NCT00806819"
+   ],
+   "checked": "2026-12-25"
+  },
+  "niraparib": {
+   "drug": "Niraparib",
+   "trials": [
+    "NCT03768063",
+    "NCT04284852"
+   ],
+   "checked": "2026-12-25"
+  },
+  "nitrazepam": {
+   "drug": "NITRAZEPAM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "nitrofurantoin": {
+   "drug": "NITROFURANTOIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "nitroglycerin": {
+   "drug": "nitroglycerin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "nitroprusside": {
+   "drug": "nitroprusside",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "nonivamide": {
+   "drug": "Nonivamide",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "noradrenaline": {
+   "drug": "Norepinephrine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "norepinephrine": {
+   "drug": "Norepinephrine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "norethisterone": {
+   "drug": "NORETHISTERONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "norfloxacin": {
+   "drug": "NORFLOXACIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "nortriptyline": {
+   "drug": "NORTRIPTYLINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "nystatin": {
+   "drug": "NYSTATIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "obinutuzumab": {
+   "drug": "Obinutuzumab",
+   "trials": [
+    "NCT01287741",
+    "NCT01010061",
+    "NCT01998880",
+    "NCT02053610",
+    "NCT06090539",
+    "NCT07107490",
+    "NCT05653271"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ocrelizumab": {
+   "drug": "OCRELIZUMAB",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "octreotide": {
+   "drug": "OCTREOTIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ofatumumab": {
+   "drug": "OFATUMUMAB",
+   "trials": [
+    "NCT01077518"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ofloxacin": {
+   "drug": "OFLOXACIN",
+   "trials": [
+    "NCT05393505"
+   ],
+   "checked": "2026-12-25"
+  },
+  "olanzapine": {
+   "drug": "OLANZAPINE",
+   "trials": [
+    "NCT02380118",
+    "NCT03246620",
+    "NCT03079219",
+    "NCT00770744",
+    "NCT07455955"
+   ],
+   "checked": "2026-12-25"
+  },
+  "olaparib": {
+   "drug": "Olaparib",
+   "trials": [
+    "NCT03486873",
+    "NCT06966700",
+    "NCT06112379",
+    "NCT04269200",
+    "NCT05320757"
+   ],
+   "checked": "2026-12-25"
+  },
+  "olmesartan": {
+   "drug": "olmesartan",
+   "trials": [
+    "NCT01785472",
+    "NCT01615198",
+    "NCT00139698"
+   ],
+   "checked": "2026-12-25"
+  },
+  "olodaterol": {
+   "drug": "OLODATEROL",
+   "trials": [
+    "NCT02296138",
+    "NCT00796653",
+    "NCT00793624"
+   ],
+   "checked": "2026-12-25"
+  },
+  "olopatadine": {
+   "drug": "OLOPATADINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "omalizumab": {
+   "drug": "OMALIZUMAB",
+   "trials": [
+    "NCT07816328"
+   ],
+   "checked": "2026-12-25"
+  },
+  "omeprazole": {
+   "drug": "OMEPRAZOLE",
+   "trials": [
+    "NCT00141102",
+    "NCT00003617"
+   ],
+   "checked": "2026-12-25"
+  },
+  "orlistat": {
+   "drug": "ORLISTAT",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "orphenadrine": {
+   "drug": "Orphenadrine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "oteracil": {
+   "drug": "Oteracil",
+   "trials": [
+    "NCT06109779"
+   ],
+   "checked": "2026-12-25"
+  },
+  "oxaliplatin": {
+   "drug": "OXALIPLATIN",
+   "trials": [
+    "NCT00263055",
+    "NCT00069095",
+    "NCT02872116",
+    "NCT00069121",
+    "NCT03675737",
+    "NCT05568095",
+    "NCT04662710",
+    "NCT04949256",
+    "NCT06764875",
+    "NCT04210115",
+    "NCT01662869",
+    "NCT00680901",
+    "NCT06997497",
+    "NCT05139017",
+    "NCT05264896",
+    "NCT00006479",
+    "NCT03899155",
+    "NCT01896531",
+    "NCT02716766",
+    "NCT00363831",
+    "NCT00436800",
+    "NCT01558869",
+    "NCT03146377",
+    "NCT03578874",
+    "NCT04281576"
+   ],
+   "checked": "2026-12-25"
+  },
+  "oxcarbazepine": {
+   "drug": "OXCARBAZEPINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "oxybutynin": {
+   "drug": "Oxybutynin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "oxymetazoline": {
+   "drug": "Oxymetazoline",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "oxytetracycline": {
+   "drug": "OXYTETRACYCLINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ozanimod": {
+   "drug": "Ozanimod",
+   "trials": [
+    "NCT03467958",
+    "NCT03440385",
+    "NCT03464097"
+   ],
+   "checked": "2026-12-25"
+  },
+  "paclitaxel": {
+   "drug": "PACLITAXEL",
+   "trials": [
+    "NCT01358877",
+    "NCT06966700",
+    "NCT03498716",
+    "NCT06112379",
+    "NCT01966471",
+    "NCT01572038",
+    "NCT00322452",
+    "NCT06312176",
+    "NCT01285609",
+    "NCT00662597",
+    "NCT01239732",
+    "NCT05502237",
+    "NCT01493505",
+    "NCT03768063",
+    "NCT06841354",
+    "NCT07060807",
+    "NCT02718417",
+    "NCT02542293",
+    "NCT00300885",
+    "NCT02135042",
+    "NCT01204749",
+    "NCT02425891",
+    "NCT07491445",
+    "NCT01964430",
+    "NCT04949256",
+    "NCT00254891",
+    "NCT04269200",
+    "NCT06312137",
+    "NCT00876395",
+    "NCT04527991",
+    "NCT00596830",
+    "NCT03631199",
+    "NCT01506856",
+    "NCT05840211",
+    "NCT06486441",
+    "NCT06103864",
+    "NCT05382299",
+    "NCT06346392",
+    "NCT07063745",
+    "NCT03377491",
+    "NCT06018337",
+    "NCT04109066",
+    "NCT04704934",
+    "NCT04338399",
+    "NCT06356311",
+    "NCT07076121",
+    "NCT04540211",
+    "NCT00553358",
+    "NCT00281658",
+    "NCT05382286",
+    "NCT01572727",
+    "NCT04177108",
+    "NCT00980954",
+    "NCT00915018",
+    "NCT00781612",
+    "NCT07492680",
+    "NCT06023862",
+    "NCT05633667",
+    "NCT04736173",
+    "NCT06667908",
+    "NCT07023484",
+    "NCT00445458",
+    "NCT04958785",
+    "NCT01271725",
+    "NCT07690787",
+    "NCT01005329",
+    "NCT07022535",
+    "NCT06360354",
+    "NCT03064854",
+    "NCT05562089",
+    "NCT06333951",
+    "NCT01822613",
+    "NCT06292286"
+   ],
+   "checked": "2026-12-25"
+  },
+  "palbociclib": {
+   "drug": "Palbociclib",
+   "trials": [
+    "NCT06065748",
+    "NCT04546009",
+    "NCT06380751",
+    "NCT02297438",
+    "NCT04191499",
+    "NCT03969121"
+   ],
+   "checked": "2026-12-25"
+  },
+  "paliperidone": {
+   "drug": "PALIPERIDONE",
+   "trials": [
+    "NCT01051531",
+    "NCT03485417"
+   ],
+   "checked": "2026-12-25"
+  },
+  "palivizumab": {
+   "drug": "PALIVIZUMAB",
+   "trials": [
+    "NCT04938830"
+   ],
+   "checked": "2026-12-25"
+  },
+  "palmitic_acid": {
+   "drug": "Palmitic Acid",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "palonosetron": {
+   "drug": "PALONOSETRON",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "panitumumab": {
+   "drug": "PANITUMUMAB",
+   "trials": [
+    "NCT01001377",
+    "NCT06252649",
+    "NCT05786924"
+   ],
+   "checked": "2026-12-25"
+  },
+  "pantoprazole": {
+   "drug": "PANTOPRAZOLE",
+   "trials": [
+    "NCT00312806"
+   ],
+   "checked": "2026-12-25"
+  },
+  "pantothenic_acid": {
+   "drug": "PANTOTHENIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "papain": {
+   "drug": "Papain",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "papaverine": {
+   "drug": "Papaverine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "paracetamol": {
+   "drug": "Paracetamol",
+   "trials": [
+    "NCT00528658",
+    "NCT03562780"
+   ],
+   "checked": "2026-12-25"
+  },
+  "parecoxib": {
+   "drug": "PARECOXIB",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "paroxetine": {
+   "drug": "PAROXETINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pazopanib": {
+   "drug": "PAZOPANIB",
+   "trials": [
+    "NCT00866697",
+    "NCT00334282",
+    "NCT00558103",
+    "NCT01227928",
+    "NCT01340794",
+    "NCT00370513",
+    "NCT03275558"
+   ],
+   "checked": "2026-12-25"
+  },
+  "pegaspargase": {
+   "drug": "PEGASPARGASE",
+   "trials": [
+    "NCT03007147"
+   ],
+   "checked": "2026-12-25"
+  },
+  "pegfilgrastim": {
+   "drug": "PEGFILGRASTIM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "peginterferon_alfa-2a": {
+   "drug": "PEGINTERFERON ALFA-2A",
+   "trials": [
+    "NCT00435825",
+    "NCT00927082",
+    "NCT02598063",
+    "NCT00614471",
+    "NCT01318694",
+    "NCT01616524",
+    "NCT03109730",
+    "NCT02573025",
+    "NCT07389044"
+   ],
+   "checked": "2026-12-25"
+  },
+  "pembrolizumab": {
+   "drug": "PEMBROLIZUMAB",
+   "trials": [
+    "NCT03486873",
+    "NCT06966700",
+    "NCT06112379",
+    "NCT03675737",
+    "NCT06393374",
+    "NCT06312176",
+    "NCT04738487",
+    "NCT05555732",
+    "NCT04003636",
+    "NCT05502237",
+    "NCT03768063",
+    "NCT06841354",
+    "NCT03867084",
+    "NCT04662710",
+    "NCT04949256",
+    "NCT06764875",
+    "NCT06312137",
+    "NCT05920356",
+    "NCT03189719",
+    "NCT05215340",
+    "NCT04210115",
+    "NCT06899126",
+    "NCT03631199",
+    "NCT06875310",
+    "NCT04613596",
+    "NCT06103864",
+    "NCT06793215",
+    "NCT07063745",
+    "NCT04619797",
+    "NCT03515837",
+    "NCT04246177",
+    "NCT05048797",
+    "NCT03062358",
+    "NCT06452277",
+    "NCT05382286",
+    "NCT06151574",
+    "NCT07195695",
+    "NCT07541170",
+    "NCT03631706",
+    "NCT04194944",
+    "NCT06472076",
+    "NCT04777851",
+    "NCT03899155",
+    "NCT05786924",
+    "NCT05410145",
+    "NCT03674567",
+    "NCT03516981",
+    "NCT06747585",
+    "NCT04854499",
+    "NCT05186974",
+    "NCT04521413",
+    "NCT04736173",
+    "NCT07252739",
+    "NCT07811193",
+    "NCT04139317",
+    "NCT07129772",
+    "NCT04989322",
+    "NCT03734809",
+    "NCT06055465",
+    "NCT03021057",
+    "NCT03419481",
+    "NCT06054477",
+    "NCT02875132",
+    "NCT06551142",
+    "NCT03319940",
+    "NCT05544929",
+    "NCT03948763",
+    "NCT06333951",
+    "NCT05166577",
+    "NCT04513067"
+   ],
+   "checked": "2026-12-25"
+  },
+  "pemetrexed": {
+   "drug": "PEMETREXED",
+   "trials": [
+    "NCT02486718",
+    "NCT05555732",
+    "NCT03164616",
+    "NCT05502237",
+    "NCT03178552",
+    "NCT03768063",
+    "NCT02542293",
+    "NCT06312137",
+    "NCT04988295",
+    "NCT06417814",
+    "NCT00806819",
+    "NCT00418886",
+    "NCT06899126",
+    "NCT03631199",
+    "NCT06875310",
+    "NCT06793215",
+    "NCT07063745",
+    "NCT06074588",
+    "NCT04619797",
+    "NCT01454934",
+    "NCT03515837",
+    "NCT05048797",
+    "NCT06452277",
+    "NCT06151574",
+    "NCT02864251",
+    "NCT04129502",
+    "NCT00932893",
+    "NCT00949650",
+    "NCT05261399",
+    "NCT01544179",
+    "NCT04194944",
+    "NCT01017874",
+    "NCT01828112",
+    "NCT01639001",
+    "NCT02604342",
+    "NCT06564844",
+    "NCT03899155",
+    "NCT06706076",
+    "NCT05410145",
+    "NCT07492680",
+    "NCT00550173",
+    "NCT05633667",
+    "NCT04736173",
+    "NCT01646125",
+    "NCT04989322",
+    "NCT03647956",
+    "NCT03064854",
+    "NCT06333951"
+   ],
+   "checked": "2026-12-25"
+  },
+  "pemigatinib": {
+   "drug": "Pemigatinib",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "penciclovir": {
+   "drug": "Penciclovir",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pentobarbital": {
+   "drug": "Pentobarbital",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pentosan_polysulfate": {
+   "drug": "Pentosan polysulfate",
+   "trials": [
+    "NCT06917404"
+   ],
+   "checked": "2026-12-25"
+  },
+  "pentoxyverine": {
+   "drug": "Pentoxyverine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "peppermint_oil": {
+   "drug": "Peppermint oil",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "perampanel": {
+   "drug": "PERAMPANEL",
+   "trials": [
+    "NCT00735397",
+    "NCT00700310"
+   ],
+   "checked": "2026-12-25"
+  },
+  "periciazine": {
+   "drug": "periciazine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "perindopril": {
+   "drug": "perindopril",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pertuzumab": {
+   "drug": "PERTUZUMAB",
+   "trials": [
+    "NCT01358877",
+    "NCT01966471",
+    "NCT01572038",
+    "NCT00567190",
+    "NCT01026142",
+    "NCT00781612",
+    "NCT03674112"
+   ],
+   "checked": "2026-12-25"
+  },
+  "phenazopyridine": {
+   "drug": "Phenazopyridine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pheniramine": {
+   "drug": "Pheniramine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "phenobarbital": {
+   "drug": "PHENOBARBITAL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "phenol": {
+   "drug": "PHENOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "phenoxymethylpenicillin": {
+   "drug": "PHENOXYMETHYLPENICILLIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "phentermine": {
+   "drug": "PHENTERMINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "phenylalanine": {
+   "drug": "PHENYLALANINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "phenylephrine": {
+   "drug": "PHENYLEPHRINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "phenylpropanolamine": {
+   "drug": "PHENYLPROPANOLAMINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "phenytoin": {
+   "drug": "PHENYTOIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pibrentasvir": {
+   "drug": "PIBRENTASVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pilocarpine": {
+   "drug": "Pilocarpine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pimecrolimus": {
+   "drug": "PIMECROLIMUS",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pimozide": {
+   "drug": "PIMOZIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pinazepam": {
+   "drug": "PINAZEPAM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pioglitazone": {
+   "drug": "PIOGLITAZONE",
+   "trials": [
+    "NCT00745225",
+    "NCT00839527",
+    "NCT01289119",
+    "NCT01043029",
+    "NCT00745914"
+   ],
+   "checked": "2026-12-25"
+  },
+  "pipemidic_acid": {
+   "drug": "PIPEMIDIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pipenzolate": {
+   "drug": "Pipenzolate",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "piperacillin": {
+   "drug": "PIPERACILLIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pirfenidone": {
+   "drug": "Pirfenidone",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "piroxicam": {
+   "drug": "PIROXICAM",
+   "trials": [
+    "NCT06727734",
+    "NCT03614494"
+   ],
+   "checked": "2026-12-25"
+  },
+  "pitolisant": {
+   "drug": "PITOLISANT",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "plerixafor": {
+   "drug": "PLERIXAFOR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "polatuzumab_vedotin": {
+   "drug": "POLATUZUMAB VEDOTIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "polymyxin_b": {
+   "drug": "POLYMYXIN B",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "polysorbate_80": {
+   "drug": "POLYSORBATE 80",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "polyvinyl_alcohol": {
+   "drug": "POLYVINYL ALCOHOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ponatinib": {
+   "drug": "PONATINIB",
+   "trials": [
+    "NCT01650805",
+    "NCT02467270"
+   ],
+   "checked": "2026-12-25"
+  },
+  "posaconazole": {
+   "drug": "POSACONAZOLE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "potassium_acetate": {
+   "drug": "POTASSIUM ACETATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "potassium_bicarbonate": {
+   "drug": "POTASSIUM BICARBONATE",
+   "trials": [
+    "NCT00284128",
+    "NCT03142620"
+   ],
+   "checked": "2026-12-25"
+  },
+  "potassium_chloride": {
+   "drug": "POTASSIUM CHLORIDE",
+   "trials": [
+    "NCT00284128",
+    "NCT03142620"
+   ],
+   "checked": "2026-12-25"
+  },
+  "potassium_citrate": {
+   "drug": "POTASSIUM CITRATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "potassium_iodide": {
+   "drug": "POTASSIUM IODIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "povidone": {
+   "drug": "POVIDONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pramipexole": {
+   "drug": "Pramipexole",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "prasterone": {
+   "drug": "PRASTERONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "prasugrel": {
+   "drug": "Prasugrel",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pravastatin": {
+   "drug": "Pravastatin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "prednisolone": {
+   "drug": "PREDNISOLONE",
+   "trials": [
+    "NCT03082092",
+    "NCT06472219",
+    "NCT00519285",
+    "NCT06717347",
+    "NCT01724021",
+    "NCT00430677",
+    "NCT03007147",
+    "NCT06143891",
+    "NCT03902912",
+    "NCT00562965",
+    "NCT07190300",
+    "NCT03286634",
+    "NCT01046786",
+    "NCT01560052",
+    "NCT04870359"
+   ],
+   "checked": "2026-12-25"
+  },
+  "prednisolone_acetate": {
+   "drug": "PREDNISOLONE ACETATE",
+   "trials": [
+    "NCT03082092",
+    "NCT06472219",
+    "NCT00519285",
+    "NCT06717347",
+    "NCT01724021",
+    "NCT00430677",
+    "NCT03007147",
+    "NCT06143891",
+    "NCT03902912",
+    "NCT00562965",
+    "NCT07190300",
+    "NCT03286634",
+    "NCT01046786",
+    "NCT01560052",
+    "NCT04870359"
+   ],
+   "checked": "2026-12-25"
+  },
+  "prednisone": {
+   "drug": "PREDNISONE",
+   "trials": [
+    "NCT01193244",
+    "NCT06925737",
+    "NCT01287741",
+    "NCT06136650",
+    "NCT06136624",
+    "NCT00519285",
+    "NCT06717347",
+    "NCT04100018",
+    "NCT01724021",
+    "NCT01714817",
+    "NCT02626455",
+    "NCT00430677",
+    "NCT06143891",
+    "NCT03217812",
+    "NCT00562965",
+    "NCT02960022",
+    "NCT07190300",
+    "NCT00938587",
+    "NCT06479304",
+    "NCT01055496"
+   ],
+   "checked": "2026-12-25"
+  },
+  "pregabalin": {
+   "drug": "PREGABALIN",
+   "trials": [
+    "NCT00313820",
+    "NCT01270828",
+    "NCT00280059",
+    "NCT00468845",
+    "NCT01262677",
+    "NCT00407745",
+    "NCT00524030",
+    "NCT00596466"
+   ],
+   "checked": "2026-12-25"
+  },
+  "pretomanid": {
+   "drug": "Pretomanid",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "prilocaine": {
+   "drug": "PRILOCAINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "probenecid": {
+   "drug": "PROBENECID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "procaine": {
+   "drug": "Procaine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "procaine_benzylpenicillin": {
+   "drug": "PROCAINE BENZYLPENICILLIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "procarbazine": {
+   "drug": "PROCARBAZINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "prochlorperazine": {
+   "drug": "Prochlorperazine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "progesterone": {
+   "drug": "PROGESTERONE",
+   "trials": [
+    "NCT02491437",
+    "NCT03540225"
+   ],
+   "checked": "2026-12-25"
+  },
+  "propafenone": {
+   "drug": "Propafenone",
+   "trials": [
+    "NCT06096337"
+   ],
+   "checked": "2026-12-25"
+  },
+  "propofol": {
+   "drug": "PROPOFOL",
+   "trials": [
+    "NCT02287181",
+    "NCT04475705",
+    "NCT03058341",
+    "NCT03597997",
+    "NCT04002271",
+    "NCT04540666"
+   ],
+   "checked": "2026-12-25"
+  },
+  "propranolol": {
+   "drug": "Propranolol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "propylene_glycol": {
+   "drug": "PROPYLENE GLYCOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "propylthiouracil": {
+   "drug": "PROPYLTHIOURACIL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "prucalopride": {
+   "drug": "Prucalopride",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "prulifloxacin": {
+   "drug": "PRULIFLOXACIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pseudoephedrine": {
+   "drug": "Pseudoephedrine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pyrazinamide": {
+   "drug": "PYRAZINAMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "pyridostigmine": {
+   "drug": "Pyridostigmine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "quetiapine": {
+   "drug": "QUETIAPINE",
+   "trials": [
+    "NCT00334035",
+    "NCT00640601"
+   ],
+   "checked": "2026-12-25"
+  },
+  "rabeprazole": {
+   "drug": "Rabeprazole",
+   "trials": [
+    "NCT01408186"
+   ],
+   "checked": "2026-12-25"
+  },
+  "raloxifene": {
+   "drug": "Raloxifene",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "raltegravir": {
+   "drug": "RALTEGRAVIR",
+   "trials": [
+    "NCT00931463"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ramipril": {
+   "drug": "RAMIPRIL",
+   "trials": [
+    "NCT00153101",
+    "NCT00437463",
+    "NCT01225445"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ramucirumab": {
+   "drug": "Ramucirumab",
+   "trials": [
+    "NCT06346392",
+    "NCT01140347",
+    "NCT02411448",
+    "NCT04704934",
+    "NCT02435433"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ranibizumab": {
+   "drug": "RANIBIZUMAB",
+   "trials": [
+    "NCT01846273",
+    "NCT00674323",
+    "NCT02462928",
+    "NCT01922102",
+    "NCT00989989",
+    "NCT01976338",
+    "NCT06176352",
+    "NCT01217944",
+    "NCT01976312",
+    "NCT05126966",
+    "NCT00713518",
+    "NCT02222207"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ranitidine": {
+   "drug": "RANITIDINE",
+   "trials": [
+    "NCT00401752"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ranolazine": {
+   "drug": "RANOLAZINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "rasagiline": {
+   "drug": "RASAGILINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "rasburicase": {
+   "drug": "RASBURICASE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ravulizumab": {
+   "drug": "RAVULIZUMAB",
+   "trials": [
+    "NCT06291376",
+    "NCT05746559"
+   ],
+   "checked": "2026-12-25"
+  },
+  "regadenoson": {
+   "drug": "REGADENOSON",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "regorafenib": {
+   "drug": "Regorafenib",
+   "trials": [
+    "NCT05425940",
+    "NCT02788279",
+    "NCT01584830",
+    "NCT04777851",
+    "NCT02222207",
+    "NCT03899428",
+    "NCT01096030"
+   ],
+   "checked": "2026-12-25"
+  },
+  "remdesivir": {
+   "drug": "Remdesivir",
+   "trials": [
+    "NCT04292899",
+    "NCT04292730",
+    "NCT04647695"
+   ],
+   "checked": "2026-12-25"
+  },
+  "reserpine": {
+   "drug": "Reserpine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "resorcinol": {
+   "drug": "RESORCINOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "retinol": {
+   "drug": "Vitamin A",
+   "trials": [
+    "NCT04900415"
+   ],
+   "checked": "2026-12-25"
+  },
+  "revefenacin": {
+   "drug": "REVEFENACIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ribavirin": {
+   "drug": "RIBAVIRIN",
+   "trials": [
+    "NCT01318694",
+    "NCT01616524",
+    "NCT01447394",
+    "NCT04276688",
+    "NCT04494399"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ribociclib": {
+   "drug": "RIBOCICLIB",
+   "trials": [
+    "NCT05161195",
+    "NCT02941926",
+    "NCT05827081",
+    "NCT06065748",
+    "NCT07085767",
+    "NCT06380751",
+    "NCT02278120",
+    "NCT01857193",
+    "NCT04000529",
+    "NCT03333343"
+   ],
+   "checked": "2026-12-25"
+  },
+  "rifabutin": {
+   "drug": "RIFABUTIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "rifampicin": {
+   "drug": "RIFAMPICIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "rifaximin": {
+   "drug": "RIFAXIMIN",
+   "trials": [
+    "NCT03962283"
+   ],
+   "checked": "2026-12-25"
+  },
+  "rilpivirine": {
+   "drug": "RILPIVIRINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "riluzole": {
+   "drug": "RILUZOLE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "rimegepant": {
+   "drug": "RIMEGEPANT",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ripretinib": {
+   "drug": "Ripretinib",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "risankizumab": {
+   "drug": "RISANKIZUMAB",
+   "trials": [
+    "NCT03105102",
+    "NCT03105128"
+   ],
+   "checked": "2026-12-25"
+  },
+  "risdiplam": {
+   "drug": "Risdiplam",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "risperidone": {
+   "drug": "RISPERIDONE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ritonavir": {
+   "drug": "RITONAVIR",
+   "trials": [
+    "NCT00931463",
+    "NCT04276688"
+   ],
+   "checked": "2026-12-25"
+  },
+  "rivaroxaban": {
+   "drug": "RIVAROXABAN",
+   "trials": [
+    "NCT04258488",
+    "NCT00403767",
+    "NCT00571649",
+    "NCT00439777",
+    "NCT00440193",
+    "NCT00439725",
+    "NCT02234843"
+   ],
+   "checked": "2026-12-25"
+  },
+  "rivastigmine": {
+   "drug": "RIVASTIGMINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "rocuronium": {
+   "drug": "Rocuronium",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "romiplostim": {
+   "drug": "ROMIPLOSTIM",
+   "trials": [
+    "NCT07854561"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ropeginterferon_alfa-2b": {
+   "drug": "ROPEGINTERFERON ALFA-2B",
+   "trials": [
+    "NCT04285086",
+    "NCT06468033",
+    "NCT04988815",
+    "NCT06770842"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ropinirole": {
+   "drug": "ROPINIROLE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ropivacaine": {
+   "drug": "Ropivacaine",
+   "trials": [
+    "NCT07006168"
+   ],
+   "checked": "2026-12-25"
+  },
+  "rosuvastatin": {
+   "drug": "ROSUVASTATIN",
+   "trials": [
+    "NCT00371501",
+    "NCT05072405",
+    "NCT01763866",
+    "NCT00241488",
+    "NCT06834932",
+    "NCT07930507",
+    "NCT04176978"
+   ],
+   "checked": "2026-12-25"
+  },
+  "rotigotine": {
+   "drug": "ROTIGOTINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "roxadustat": {
+   "drug": "ROXADUSTAT",
+   "trials": [
+    "NCT01750190",
+    "NCT01414075"
+   ],
+   "checked": "2026-12-25"
+  },
+  "roxithromycin": {
+   "drug": "Roxithromycin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "rufinamide": {
+   "drug": "RUFINAMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ruxolitinib": {
+   "drug": "RUXOLITINIB",
+   "trials": [
+    "NCT04603495",
+    "NCT06079879",
+    "NCT02913261",
+    "NCT02598297",
+    "NCT06719024"
+   ],
+   "checked": "2026-12-25"
+  },
+  "sacituzumab_govitecan": {
+   "drug": "Sacituzumab govitecan",
+   "trials": [
+    "NCT04527991",
+    "NCT05840211",
+    "NCT06486441",
+    "NCT05382299",
+    "NCT05382286",
+    "NCT03964727",
+    "NCT05186974",
+    "NCT05633667",
+    "NCT04958785",
+    "NCT06055465"
+   ],
+   "checked": "2026-12-25"
+  },
+  "sacubitril": {
+   "drug": "SACUBITRIL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "safinamide": {
+   "drug": "SAFINAMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "salbutamol": {
+   "drug": "SALBUTAMOL",
+   "trials": [
+    "NCT01313494"
+   ],
+   "checked": "2026-12-25"
+  },
+  "salicylamide": {
+   "drug": "SALICYLAMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "salicylic_acid": {
+   "drug": "Salicylic acid",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "salmeterol": {
+   "drug": "SALMETEROL",
+   "trials": [
+    "NCT00268216",
+    "NCT01636076"
+   ],
+   "checked": "2026-12-25"
+  },
+  "sebelipase_alfa": {
+   "drug": "Sebelipase alfa",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "selegiline": {
+   "drug": "Selegiline",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "selenium": {
+   "drug": "SELENIUM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "selinexor": {
+   "drug": "SELINEXOR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "selpercatinib": {
+   "drug": "SELPERCATINIB",
+   "trials": [
+    "NCT04194944",
+    "NCT04819100"
+   ],
+   "checked": "2026-12-25"
+  },
+  "selumetinib": {
+   "drug": "Selumetinib",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sennosides": {
+   "drug": "SENNOSIDES",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "serine": {
+   "drug": "SERINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sertaconazole": {
+   "drug": "Sertaconazole",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sertraline": {
+   "drug": "SERTRALINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sevoflurane": {
+   "drug": "SEVOFLURANE",
+   "trials": [
+    "NCT04475705",
+    "NCT03058341",
+    "NCT03597997",
+    "NCT04002271"
+   ],
+   "checked": "2026-12-25"
+  },
+  "silodosin": {
+   "drug": "SILODOSIN",
+   "trials": [
+    "NCT05570084"
+   ],
+   "checked": "2026-12-25"
+  },
+  "siltuximab": {
+   "drug": "Siltuximab",
+   "trials": [
+    "NCT01024036",
+    "NCT01400503"
+   ],
+   "checked": "2026-12-25"
+  },
+  "silver": {
+   "drug": "Silver",
+   "trials": [
+    "NCT04075474"
+   ],
+   "checked": "2026-12-25"
+  },
+  "simvastatin": {
+   "drug": "SIMVASTATIN",
+   "trials": [
+    "NCT05613400",
+    "NCT05072405",
+    "NCT01763866",
+    "NCT00316095"
+   ],
+   "checked": "2026-12-25"
+  },
+  "siponimod": {
+   "drug": "Siponimod",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sirolimus": {
+   "drug": "SIROLIMUS",
+   "trials": [
+    "NCT01363752",
+    "NCT00631371",
+    "NCT03901001",
+    "NCT01111825",
+    "NCT01251458",
+    "NCT05548023"
+   ],
+   "checked": "2026-12-25"
+  },
+  "sodium_acetate": {
+   "drug": "SODIUM ACETATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sodium_carbonate": {
+   "drug": "Sodium carbonate",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sodium_citrate": {
+   "drug": "SODIUM CITRATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sodium_fluoride": {
+   "drug": "SODIUM FLUORIDE",
+   "trials": [
+    "NCT04075474",
+    "NCT04163354"
+   ],
+   "checked": "2026-12-25"
+  },
+  "sodium_lactate": {
+   "drug": "Sodium acetate",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sodium_sulfate": {
+   "drug": "SODIUM SULFATE",
+   "trials": [
+    "NCT03995004"
+   ],
+   "checked": "2026-12-25"
+  },
+  "sodium_tetradecyl_sulfate": {
+   "drug": "Sodium tetradecyl sulfate",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sofosbuvir": {
+   "drug": "SOFOSBUVIR",
+   "trials": [
+    "NCT02021643"
+   ],
+   "checked": "2026-12-25"
+  },
+  "solriamfetol": {
+   "drug": "SOLRIAMFETOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sorafenib": {
+   "drug": "SORAFENIB",
+   "trials": [
+    "NCT00858871",
+    "NCT03298451",
+    "NCT00692770",
+    "NCT00699374",
+    "NCT01009593",
+    "NCT01761266",
+    "NCT00300885",
+    "NCT03755791",
+    "NCT02576509",
+    "NCT00901901",
+    "NCT04039607",
+    "NCT00863746",
+    "NCT03434379",
+    "NCT03764293",
+    "NCT02562755",
+    "NCT00625378",
+    "NCT01730937",
+    "NCT01658878",
+    "NCT00791778",
+    "NCT01232296",
+    "NCT02178358",
+    "NCT00108953",
+    "NCT01204177",
+    "NCT04000737",
+    "NCT06309485",
+    "NCT02716766",
+    "NCT03622541",
+    "NCT03899428",
+    "NCT05873244",
+    "NCT03578874",
+    "NCT00862082",
+    "NCT01915602",
+    "NCT03170895",
+    "NCT02988440",
+    "NCT01897038"
+   ],
+   "checked": "2026-12-25"
+  },
+  "sorbitol": {
+   "drug": "SORBITOL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sotalol": {
+   "drug": "Sotalol",
+   "trials": [
+    "NCT06096337"
+   ],
+   "checked": "2026-12-25"
+  },
+  "sotatercept": {
+   "drug": "Sotatercept",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "spectinomycin": {
+   "drug": "SPECTINOMYCIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "spironolactone": {
+   "drug": "SPIRONOLACTONE",
+   "trials": [
+    "NCT05754684"
+   ],
+   "checked": "2026-12-25"
+  },
+  "stannous_fluoride": {
+   "drug": "STANNOUS FLUORIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "stavudine": {
+   "drug": "STAVUDINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "streptomycin": {
+   "drug": "STREPTOMYCIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sucralfate": {
+   "drug": "SUCRALFATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sulbactam": {
+   "drug": "SULBACTAM",
+   "trials": [
+    "NCT00368537"
+   ],
+   "checked": "2026-12-25"
+  },
+  "sulfadiazine": {
+   "drug": "SULFADIAZINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sulfamethoxazole": {
+   "drug": "SULFAMETHOXAZOLE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sulfasalazine": {
+   "drug": "SULFASALAZINE",
+   "trials": [
+    "NCT00422227"
+   ],
+   "checked": "2026-12-25"
+  },
+  "sulpiride": {
+   "drug": "SULPIRIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sultamicillin": {
+   "drug": "Sultamicillin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sumatriptan": {
+   "drug": "Sumatriptan",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "sunitinib": {
+   "drug": "SUNITINIB",
+   "trials": [
+    "NCT00699374",
+    "NCT03768063",
+    "NCT00457392",
+    "NCT00457691",
+    "NCT00373113",
+    "NCT05208047",
+    "NCT05678673",
+    "NCT05043090",
+    "NCT00372567",
+    "NCT03899155",
+    "NCT00903175",
+    "NCT00226811",
+    "NCT00428220",
+    "NCT03275558"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tacrolimus": {
+   "drug": "TACROLIMUS",
+   "trials": [
+    "NCT00125307",
+    "NCT01206569",
+    "NCT02630628"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tadalafil": {
+   "drug": "TADALAFIL",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tagraxofusp": {
+   "drug": "Tagraxofusp",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tamoxifen": {
+   "drug": "Tamoxifen",
+   "trials": [
+    "NCT05161195",
+    "NCT05514054",
+    "NCT00038467",
+    "NCT06492616",
+    "NCT04852887",
+    "NCT02278120",
+    "NCT00003424",
+    "NCT02333370"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tamsulosin": {
+   "drug": "Tamsulosin",
+   "trials": [
+    "NCT05570084"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tazemetostat": {
+   "drug": "Tazemetostat",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tazobactam": {
+   "drug": "Tazobactam",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tegafur": {
+   "drug": "TEGAFUR",
+   "trials": [
+    "NCT06109779"
+   ],
+   "checked": "2026-12-25"
+  },
+  "telbivudine": {
+   "drug": "TELBIVUDINE",
+   "trials": [
+    "NCT03778567",
+    "NCT00142298",
+    "NCT00376259",
+    "NCT00128544",
+    "NCT02049736"
+   ],
+   "checked": "2026-12-25"
+  },
+  "telmisartan": {
+   "drug": "TELMISARTAN",
+   "trials": [
+    "NCT00153101",
+    "NCT00316095",
+    "NCT00239369",
+    "NCT00267943"
+   ],
+   "checked": "2026-12-25"
+  },
+  "temozolomide": {
+   "drug": "TEMOZOLOMIDE",
+   "trials": [
+    "NCT00943826",
+    "NCT02573324",
+    "NCT03899155",
+    "NCT07492680",
+    "NCT04560166"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tenecteplase": {
+   "drug": "TENECTEPLASE",
+   "trials": [
+    "NCT00148460",
+    "NCT06241677"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tenofovir_alafenamide": {
+   "drug": "TENOFOVIR ALAFENAMIDE",
+   "trials": [
+    "NCT03356834",
+    "NCT04891770",
+    "NCT04059198"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tenofovir_disoproxil": {
+   "drug": "TENOFOVIR DISOPROXIL",
+   "trials": [
+    "NCT03356834",
+    "NCT00410202",
+    "NCT00507507",
+    "NCT04891770",
+    "NCT02751996",
+    "NCT03109730",
+    "NCT02391805",
+    "NCT04465916",
+    "NCT04059198",
+    "NCT01728935",
+    "NCT01918631"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tenoxicam": {
+   "drug": "TENOXICAM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "teprotumumab": {
+   "drug": "Teprotumumab",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "terazosin": {
+   "drug": "TERAZOSIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "terbutaline": {
+   "drug": "Terbutaline",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "teriflunomide": {
+   "drug": "Teriflunomide",
+   "trials": [
+    "NCT06372145",
+    "NCT06141473",
+    "NCT04338022",
+    "NCT05147220",
+    "NCT04410978",
+    "NCT04586010"
+   ],
+   "checked": "2026-12-25"
+  },
+  "teriparatide": {
+   "drug": "TERIPARATIDE",
+   "trials": [
+    "NCT01343004",
+    "NCT01473589",
+    "NCT00471237",
+    "NCT03770338"
+   ],
+   "checked": "2026-12-25"
+  },
+  "terlipressin": {
+   "drug": "Terlipressin",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tetracaine": {
+   "drug": "TETRACAINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tetracycline": {
+   "drug": "TETRACYCLINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tetryzoline": {
+   "drug": "Tetryzoline",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "theophylline": {
+   "drug": "THEOPHYLLINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "thiamine": {
+   "drug": "THIAMINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "threonine": {
+   "drug": "THREONINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "thymol": {
+   "drug": "Thymol",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "thyrotropin_alfa": {
+   "drug": "Thyrotropin alfa",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ticagrelor": {
+   "drug": "TICAGRELOR",
+   "trials": [
+    "NCT01994941",
+    "NCT01991795",
+    "NCT00391872",
+    "NCT01994720",
+    "NCT03354429",
+    "NCT02164864"
+   ],
+   "checked": "2026-12-25"
+  },
+  "ticarcillin": {
+   "drug": "TICARCILLIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tildrakizumab": {
+   "drug": "TILDRAKIZUMAB",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tiletamine": {
+   "drug": "TILETAMINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tioconazole": {
+   "drug": "TIOCONAZOLE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tiotropium": {
+   "drug": "TIOTROPIUM",
+   "trials": [
+    "NCT01397890",
+    "NCT02296138",
+    "NCT00144339",
+    "NCT00387088"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tipiracil": {
+   "drug": "TIPIRACIL",
+   "trials": [
+    "NCT07549412",
+    "NCT06356311"
+   ],
+   "checked": "2026-12-25"
+  },
+  "titanium_dioxide": {
+   "drug": "Titanium dioxide",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tizanidine": {
+   "drug": "TIZANIDINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tobramycin": {
+   "drug": "TOBRAMYCIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tocilizumab": {
+   "drug": "TOCILIZUMAB",
+   "trials": [
+    "NCT00720798",
+    "NCT01194414",
+    "NCT00106574",
+    "NCT01007435",
+    "NCT00721123",
+    "NCT04338685"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tolfenamic_acid": {
+   "drug": "TOLFENAMIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tolperisone": {
+   "drug": "Tolperisone",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tolvaptan": {
+   "drug": "Tolvaptan",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "topiramate": {
+   "drug": "TOPIRAMATE",
+   "trials": [
+    "NCT00153699"
+   ],
+   "checked": "2026-12-25"
+  },
+  "topotecan": {
+   "drug": "TOPOTECAN",
+   "trials": [
+    "NCT03098030"
+   ],
+   "checked": "2026-12-25"
+  },
+  "trabectedin": {
+   "drug": "TRABECTEDIN",
+   "trials": [
+    "NCT00113607",
+    "NCT04979442"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tramadol": {
+   "drug": "Tramadol",
+   "trials": [
+    "NCT00942565"
+   ],
+   "checked": "2026-12-25"
+  },
+  "trametinib": {
+   "drug": "TRAMETINIB",
+   "trials": [
+    "NCT03899155",
+    "NCT05786924",
+    "NCT02083354",
+    "NCT03333343"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tranexamic_acid": {
+   "drug": "TRANEXAMIC ACID",
+   "trials": [
+    "NCT04290884",
+    "NCT02825719",
+    "NCT03505723",
+    "NCT03044184",
+    "NCT07734740",
+    "NCT07365150"
+   ],
+   "checked": "2026-12-25"
+  },
+  "trastuzumab": {
+   "drug": "TRASTUZUMAB",
+   "trials": [
+    "NCT00490139",
+    "NCT01358877",
+    "NCT00625898",
+    "NCT01702571",
+    "NCT01966471",
+    "NCT01772472",
+    "NCT01572038",
+    "NCT04873362",
+    "NCT07060807",
+    "NCT00829166",
+    "NCT06764875",
+    "NCT00567190",
+    "NCT00876395",
+    "NCT06899126",
+    "NCT06467357",
+    "NCT00950300",
+    "NCT03529110",
+    "NCT04704934",
+    "NCT00553358",
+    "NCT05048797",
+    "NCT01026142",
+    "NCT01160211",
+    "NCT00022672",
+    "NCT04589845",
+    "NCT00915018",
+    "NCT00781612",
+    "NCT03674112",
+    "NCT02213042",
+    "NCT04281576"
+   ],
+   "checked": "2026-12-25"
+  },
+  "trastuzumab_deruxtecan": {
+   "drug": "TRASTUZUMAB DERUXTECAN",
+   "trials": [
+    "NCT07060807",
+    "NCT06764875",
+    "NCT06899126",
+    "NCT06467357",
+    "NCT03529110",
+    "NCT04704934",
+    "NCT05048797"
+   ],
+   "checked": "2026-12-25"
+  },
+  "trastuzumab_emtansine": {
+   "drug": "Trastuzumab Emtansine",
+   "trials": [
+    "NCT01702571",
+    "NCT01966471",
+    "NCT04622319",
+    "NCT01772472",
+    "NCT04873362",
+    "NCT00829166",
+    "NCT03529110",
+    "NCT04589845",
+    "NCT00781612"
+   ],
+   "checked": "2026-12-25"
+  },
+  "travoprost": {
+   "drug": "TRAVOPROST",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "trazodone": {
+   "drug": "Trazodone",
+   "trials": [
+    "NCT05209035",
+    "NCT02785601",
+    "NCT02785614"
+   ],
+   "checked": "2026-12-25"
+  },
+  "tretinoin": {
+   "drug": "TRETINOIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "triamcinolone": {
+   "drug": "Triamcinolone",
+   "trials": [
+    "NCT03901768",
+    "NCT07006168"
+   ],
+   "checked": "2026-12-25"
+  },
+  "triamcinolone_acetonide": {
+   "drug": "Triamcinolone",
+   "trials": [
+    "NCT03901768",
+    "NCT07006168"
+   ],
+   "checked": "2026-12-25"
+  },
+  "triamterene": {
+   "drug": "TRIAMTERENE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "triazolam": {
+   "drug": "Triazolam",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "triclocarban": {
+   "drug": "Triclocarban",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "trifarotene": {
+   "drug": "Trifarotene",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "trifluoperazine": {
+   "drug": "TRIFLUOPERAZINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "trimebutine": {
+   "drug": "Trimebutine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "trimethoprim": {
+   "drug": "TRIMETHOPRIM",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "triprolidine": {
+   "drug": "Triprolidine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "triptorelin": {
+   "drug": "TRIPTORELIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tropicamide": {
+   "drug": "TROPICAMIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tropisetron": {
+   "drug": "TROPISETRON",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tryptophan": {
+   "drug": "TRYPTOPHAN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "tyrosine": {
+   "drug": "Tyrosine",
+   "trials": [
+    "NCT05497453"
+   ],
+   "checked": "2026-12-25"
+  },
+  "upadacitinib": {
+   "drug": "UPADACITINIB",
+   "trials": [
+    "NCT03104400",
+    "NCT02629159",
+    "NCT03568318",
+    "NCT02706873",
+    "NCT03345823",
+    "NCT02675426",
+    "NCT03345836",
+    "NCT03345849"
+   ],
+   "checked": "2026-12-25"
+  },
+  "uracil": {
+   "drug": "Uracil",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ursodeoxycholic_acid": {
+   "drug": "URSODEOXYCHOLIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ustekinumab": {
+   "drug": "USTEKINUMAB",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "valine": {
+   "drug": "Valine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "valproic_acid": {
+   "drug": "VALPROIC ACID",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "valsartan": {
+   "drug": "VALSARTAN",
+   "trials": [
+    "NCT00500604",
+    "NCT05269615",
+    "NCT00097786",
+    "NCT01681576",
+    "NCT07458880"
+   ],
+   "checked": "2026-12-25"
+  },
+  "vancomycin": {
+   "drug": "VANCOMYCIN",
+   "trials": [
+    "NCT00084266",
+    "NCT02926846",
+    "NCT01499277",
+    "NCT03839914",
+    "NCT02570477"
+   ],
+   "checked": "2026-12-25"
+  },
+  "vandetanib": {
+   "drug": "VANDETANIB",
+   "trials": [
+    "NCT00364351",
+    "NCT00404924",
+    "NCT00418886"
+   ],
+   "checked": "2026-12-25"
+  },
+  "varenicline": {
+   "drug": "VARENICLINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "vasopressin": {
+   "drug": "VASOPRESSIN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "velpatasvir": {
+   "drug": "VELPATASVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "venetoclax": {
+   "drug": "VENETOCLAX",
+   "trials": [
+    "NCT06764238",
+    "NCT03768063",
+    "NCT06855810",
+    "NCT06852222",
+    "NCT05079230",
+    "NCT04778397",
+    "NCT02980731",
+    "NCT03844048",
+    "NCT05155709"
+   ],
+   "checked": "2026-12-25"
+  },
+  "verapamil": {
+   "drug": "Verapamil",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "vernakalant": {
+   "drug": "Vernakalant",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "verteporfin": {
+   "drug": "VERTEPORFIN",
+   "trials": [
+    "NCT01846273",
+    "NCT00674323",
+    "NCT01922102",
+    "NCT01217944"
+   ],
+   "checked": "2026-12-25"
+  },
+  "vilanterol": {
+   "drug": "VILANTEROL",
+   "trials": [
+    "NCT02164513"
+   ],
+   "checked": "2026-12-25"
+  },
+  "vildagliptin": {
+   "drug": "VILDAGLIPTIN",
+   "trials": [
+    "NCT01528254",
+    "NCT01766778",
+    "NCT05102149",
+    "NCT01224366"
+   ],
+   "checked": "2026-12-25"
+  },
+  "vinblastine": {
+   "drug": "Vinblastine",
+   "trials": [
+    "NCT01712490"
+   ],
+   "checked": "2026-12-25"
+  },
+  "vincristine": {
+   "drug": "Vincristine",
+   "trials": [
+    "NCT01287741",
+    "NCT06717347",
+    "NCT01724021",
+    "NCT02626455",
+    "NCT03007147",
+    "NCT00562965",
+    "NCT03286634",
+    "NCT02303821",
+    "NCT01055496"
+   ],
+   "checked": "2026-12-25"
+  },
+  "vinorelbine": {
+   "drug": "VINORELBINE",
+   "trials": [
+    "NCT00148798",
+    "NCT02486718",
+    "NCT02352948",
+    "NCT01454934",
+    "NCT06564844",
+    "NCT00706030",
+    "NCT01271725",
+    "NCT01325428"
+   ],
+   "checked": "2026-12-25"
+  },
+  "vitamin_a": {
+   "drug": "Vitamin A",
+   "trials": [
+    "NCT04900415"
+   ],
+   "checked": "2026-12-25"
+  },
+  "vitamin_e": {
+   "drug": "VITAMIN E",
+   "trials": [
+    "NCT03294967"
+   ],
+   "checked": "2026-12-25"
+  },
+  "vonoprazan": {
+   "drug": "VONOPRAZAN",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "vortioxetine": {
+   "drug": "VORTIOXETINE",
+   "trials": [
+    "NCT01255787",
+    "NCT03485274"
+   ],
+   "checked": "2026-12-25"
+  },
+  "voxilaprevir": {
+   "drug": "VOXILAPREVIR",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "warfarin": {
+   "drug": "Warfarin",
+   "trials": [
+    "NCT04258488",
+    "NCT04045093",
+    "NCT00412984",
+    "NCT00262600",
+    "NCT00403767",
+    "NCT00643201",
+    "NCT02164864",
+    "NCT00448214"
+   ],
+   "checked": "2026-12-25"
+  },
+  "xylazine": {
+   "drug": "XYLAZINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "xylometazoline": {
+   "drug": "Xylometazoline",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "yohimbine": {
+   "drug": "Yohimbine",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "zanamivir": {
+   "drug": "ZANAMIVIR",
+   "trials": [
+    "NCT01231620",
+    "NCT00979667",
+    "NCT01014988"
+   ],
+   "checked": "2026-12-25"
+  },
+  "zanubrutinib": {
+   "drug": "ZANUBRUTINIB",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "zidovudine": {
+   "drug": "ZIDOVUDINE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "zinc_acetate": {
+   "drug": "Zinc acetate",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "zinc_chloride": {
+   "drug": "ZINC CHLORIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "zinc_gluconate": {
+   "drug": "Zinc gluconate",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "zinc_oxide": {
+   "drug": "ZINC OXIDE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "zinc_sulfate": {
+   "drug": "ZINC SULFATE",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "ziprasidone": {
+   "drug": "Ziprasidone",
+   "trials": [
+    "NCT00280566"
+   ],
+   "checked": "2026-12-25"
+  },
+  "zolazepam": {
+   "drug": "Zolazepam",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "zolmitriptan": {
+   "drug": "Zolmitriptan",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "zolpidem": {
+   "drug": "Zolpidem",
+   "trials": [],
+   "checked": "2026-12-25"
+  },
+  "zuclopenthixol": {
+   "drug": "zuclopenthixol",
+   "trials": [],
+   "checked": "2026-12-25"
+  }
+ }
+}

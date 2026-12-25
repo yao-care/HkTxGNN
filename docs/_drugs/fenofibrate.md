@@ -76,6 +76,21 @@ TxGNN 模型預測它可能對**膽固醇酯轉運蛋白缺乏症 (Cholesterol-e
 
 以上文獻皆未直接研究膽固醇酯轉運蛋白缺乏症的患者或治療效果。
 
+<!-- review:begin hk-lt-20261225-fenofibrate-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Fenofibrate 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00261352](https://clinicaltrials.gov/study/NCT00261352) | GALLANT 14 Tesaglitazar vs. Metformin and Fenofibrate | Phase 3 | Terminated | 1000 | Research Site | 2005-03 – 2006-12 |
+| [NCT01320345](https://clinicaltrials.gov/study/NCT01320345) | The Fenofibrate And Microvascular Events in Type 1 Diabetes Eye. | Phase 3 | Active Not Recruiting | 412 | Prince of Wales Hospital | 2016-11-03 – 2026-12 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-fenofibrate-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -99,6 +114,30 @@ TxGNN 模型預測它可能對**膽固醇酯轉運蛋白缺乏症 (Cholesterol-e
 > **查核更正（2026-11-24）**：原文為「其餘共 19 張」。已更正：衞生署藥物辦公室註冊藥劑製品名單（2026-11-13 版）另有 HK-69066 屬於本藥的現行註冊（2026-03 版名單之後新增），原本沒有收進本頁資料（2026-11-17 核對）。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261117-fenofibrate-1 -->
+
+<!-- review:begin hk-lf-20261225-fenofibrate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Fenofibrate 在資料中有 20 項註冊，其中 20 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | fenofibrate | 17 |
+| 有效成分組合（註冊名單原文） | fenofibrate; simvastatin | 2 |
+| 有效成分組合（註冊名單原文） | fenofibrate; pravastatin sodium | 1 |
+| 註冊證持有商 | ABBOTT LAB LTD | 5 |
+| 註冊證持有商 | HEALTH ALLIANCE INTERNATIONAL CO LTD | 3 |
+| 註冊證持有商 | HIND WING CO LTD | 3 |
+| 註冊證持有商 | SYNMOSA BIOPHARMA (HONG KONG) COMPANY LIMITED | 3 |
+| 註冊證持有商 | CHARIOT PHARMA LIMITED | 2 |
+| 註冊證持有商 | 其餘 4 項 | 4 |
+| 製劑類別 | 單一成分 | 17 |
+| 製劑類別 | 複方 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 20 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-fenofibrate-1 -->
 
 ## 安全性考量
 
@@ -133,6 +172,8 @@ TxGNN 模型預測它可能對**膽固醇酯轉運蛋白缺乏症 (Cholesterol-e
 |------|------|------|------|
 | 2026-11-24 | 「其餘共 19 張」→「張數與有效張數見本頁快速總覽與「香港上市資訊」的」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Antara (fenofibrate) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=24790a18-0291-4b88-a724-acac43b616ce) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 20 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

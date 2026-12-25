@@ -94,6 +94,34 @@ TxGNN 模型預測它可能對**胃十二指腸炎 (gastroduodenitis)** 有效�
 
 <!-- review:end hk-lic-20261124b-magnesium_carbonate-1 -->
 
+<!-- review:begin hk-lf-20261225-magnesium_carbonate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Magnesium Carbonate 在資料中有 10 項註冊，其中 10 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | magnesium carbonate; magnesium trisilicate; sodium bicarbonate | 2 |
+| 有效成分組合（註冊名單原文） | dried aluminium hydroxide; magnesium carbonate; oxethazaine | 2 |
+| 有效成分組合（註冊名單原文） | magnesium carbonate | 1 |
+| 有效成分組合（註冊名單原文） | magnesium carbonate; ubidecarenone; vitamin E (as d-alpha tocopherol) | 1 |
+| 有效成分組合（註冊名單原文） | bismuth subnitrate; frangula bark; magnesium carbonate; sodium bicarbonate | 1 |
+| 有效成分組合（註冊名單原文） | aluminium hydroxide; calcium carbonate; magnesium carbonate; oxethazaine | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 2 項 | 2 |
+| 註冊證持有商 | STANDARD CHEMICAL CORPORATION LIMITED | 1 |
+| 註冊證持有商 | CHRISTO PHARM LTD | 1 |
+| 註冊證持有商 | MEDIPHARMA LTD | 1 |
+| 註冊證持有商 | INNEX BIO-TECH LIMITED | 1 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 1 |
+| 註冊證持有商 | 其餘 5 項 | 5 |
+| 製劑類別 | 複方 | 9 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 10 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-magnesium_carbonate-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯**（非仿單內容）：肝衰竭、腎臟疾病、肝性腦病變、卟啉症、高鈣血症、腎鈣質沉著症、血小板減少、嗜中性白血球減少、顆粒球缺乏症、腹瀉等。
@@ -127,6 +155,7 @@ TxGNN 模型預測它可能對**胃十二指腸炎 (gastroduodenitis)** 有效�
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「共 10 張有效單方許可證，以上僅列出前 5 張。」→「香港含本藥成分的許可證包括單一成分與複方製劑，以上僅列出部分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 10 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

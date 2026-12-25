@@ -105,6 +105,27 @@ TxGNN 模型預測它可能對 **Ambras 型先天性全身性多毛症 (Ambras t
 
 ---
 
+<!-- review:begin hk-lf-20261225-alfuzosin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Alfuzosin 在資料中有 7 項註冊，其中 7 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | alfuzosin hydrochloride | 7 |
+| 註冊證持有商 | SANOFI HONG KONG LIMITED | 2 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 1 |
+| 註冊證持有商 | HIND WING CO LTD | 1 |
+| 註冊證持有商 | ZENFIELDS (H.K.) LIMITED | 1 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 單一成分 | 7 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 7 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-alfuzosin-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來源為知識圖譜，非仿單內容）：多系統萎縮、姿勢性直立心搏過速症候群、姿勢性低血壓、長 QT 症候群（含家族性）、尖端扭轉型心室頻脈、肝衰竭、肝病、膽囊疾病、低血壓疾患、術中虹膜鬆弛症候群 (IFIS)。
@@ -143,6 +164,7 @@ TxGNN 模型預測它可能對 **Ambras 型先天性全身性多毛症 (Ambras t
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Uroxatral (alfuzosin hcl) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9fc7f119-f36b-44cf-945d-940160f3afe3) |
 | 2026-12-01 | 「共 7 張有效、上表列 5 張」→ 刪除（表下程式說明句已列） | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 7 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

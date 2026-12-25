@@ -74,6 +74,21 @@ TxGNN 模型預測它可能對**黏蛋白性禿髮 (alopecia mucinosa)** 有效�
 | [23968145](https://pubmed.ncbi.nlm.nih.gov/23968145/) | 2014 | 個案報告 | International Journal of Dermatology | 以 bexarotene 凝膠成功治療持續性特發性毛囊性黏蛋白沉積症，未涉及 triamcinolone |
 | [14170262](https://pubmed.ncbi.nlm.nih.gov/14170262/) | 1964 | 個案報告 | Hifuka Kiyo. Acta Dermatologica | Pinkus 型黏蛋白性禿髮的日文描述性個案，無摘要可供歸納療效 |
 
+<!-- review:begin hk-lt-20261225-triamcinolone_acetonide-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Triamcinolone Acetonide 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03901768](https://clinicaltrials.gov/study/NCT03901768) | Effects of Combined Topical and Systemic Steroid Administrations on Better Early Postoperative Pain Management in Total Knee Arthroplasty | Phase 4 | Unknown | 180 | Department of Orthopaedics and Traumatology, The University of Hong Kong | 2018-04-26 – 2021-01-01 |
+| [NCT07006168](https://clinicaltrials.gov/study/NCT07006168) | Effects Of Intra-Operative Intra-Articular Cocktail Injection In Patella Open Reduction And Internal Fixation | Phase 4 | Recruiting | 56 | Queen Mary Hospital, The University of Hong Kong | 2024-11-01 – 2027-07-31 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 2 項，表中列出 2 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-triamcinolone_acetonide-1 -->
+
 ## 香港上市資訊
 
 下表僅列出單一成分製劑許可證（共 152 張許可證，其中 32 張為單一成分、152 張為複方；皆為有效狀態）。許可證文件中未記錄核准適應症文字。
@@ -91,6 +106,34 @@ TxGNN 模型預測它可能對**黏蛋白性禿髮 (alopecia mucinosa)** 有效�
 上表列出其中 5 張（共 152 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-triamcinolone_acetonide-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Triamcinolone Acetonide 在資料中有 152 項註冊，其中 152 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | triamcinolone acetonide | 32 |
+| 有效成分組合（註冊名單原文） | clotrimazole; neomycin sulfate; nystatin; triamcinolone acetonide | 29 |
+| 有效成分組合（註冊名單原文） | diphenhydramine hydrochloride; miconazole nitrate; neomycin sulfate; triamcinolone acetonide | 20 |
+| 有效成分組合（註冊名單原文） | diphenhydramine hydrochloride; neomycin sulfate; sulfadiazine; triamcinolone acetonide | 15 |
+| 有效成分組合（註冊名單原文） | econazole nitrate; triamcinolone acetonide | 9 |
+| 有效成分組合（註冊名單原文） | mepyramine maleate; neomycin sulfate; sulfadiazine; triamcinolone acetonide | 7 |
+| 有效成分組合（註冊名單原文） | 其餘 18 項 | 40 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 38 |
+| 註冊證持有商 | UNICORN LABORATORIES O/B AMERICAN UNICORN LABORATORIES LIMITED | 23 |
+| 註冊證持有商 | MARCHING PHARMACEUTICAL LIMITED | 19 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 9 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 8 |
+| 註冊證持有商 | 其餘 22 項 | 55 |
+| 製劑類別 | 複方 | 120 |
+| 製劑類別 | 單一成分 | 32 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 152 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-triamcinolone_acetonide-1 -->
 
 ## 安全性考量
 
@@ -113,12 +156,14 @@ TxGNN 模型預測它可能對**黏蛋白性禿髮 (alopecia mucinosa)** 有效�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-12-22 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
 | 2026-12-22 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 152 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

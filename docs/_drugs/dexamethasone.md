@@ -69,6 +69,31 @@ TxGNN 模型預測它可能對**黏液性禿髮 (alopecia mucinosa)** 有效。
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-dexamethasone-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Dexamethasone 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03901768](https://clinicaltrials.gov/study/NCT03901768) | Effects of Combined Topical and Systemic Steroid Administrations on Better Early Postoperative Pain Management in Total Knee Arthroplasty | Phase 4 | Unknown | 180 | Department of Orthopaedics and Traumatology, The University of Hong Kong | 2018-04-26 – 2021-01-01 |
+| [NCT02767882](https://clinicaltrials.gov/study/NCT02767882) | Dexamethasone in Pain Control After Total Knee Replacement | Phase 4 | Completed | 138 | Queen Mary Hospital | 2016-05-01 – 2020-12-31 |
+| [NCT05129085](https://clinicaltrials.gov/study/NCT05129085) | Transforaminal Epidural Platelet Rich Plasma Versus Epidural Steroid Injection for Lumbosacral Radicular Pain | Phase 4 | Unknown | 70 | The University of Hong Kong | 2021-03-01 – 2024-12 |
+| [NCT03071822](https://clinicaltrials.gov/study/NCT03071822) | Combination Chemotherapy Including Cisplatin, Ifosfamide, Gemcitabine, L-asparaginase, Etoposide and Dexamethasone as Treatment of Newly Diagnosed and… | Phase 4 | Unknown | 50 | The University of Hong Kong | 2017-02-24 – 2022-02-28 |
+| [NCT00366834](https://clinicaltrials.gov/study/NCT00366834) | Intravenous And Oral Casopitant (GW679769) For The Prevention Of Chemotherapy Induced Nausea And Vomiting | Phase 3 | Completed | 1840 | GSK Investigational Site | 2006-07 – 2009-10 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | Hong Kong Integrated Oncology Centre ( Site 0603) · Queen Mary Hospital ( Site 0602) | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Queen Mary Hospital ( Site 0727) · Prince of Wales Hospital ( Site 0730) | 2023-12-31 – 2030-03-29 |
+| [NCT00532155](https://clinicaltrials.gov/study/NCT00532155) | A Study of Aflibercept Versus Placebo in Patients With Second-Line Docetaxel for Locally Advanced or Metastatic Non-Small-Cell Lung Cancer | Phase 3 | Completed | 913 | Sanofi-Aventis Administrative Office | 2007-09 – 2011-10 |
+| [NCT01023308](https://clinicaltrials.gov/study/NCT01023308) | Panobinostat or Placebo With Bortezomib and Dexamethasone in Patients With Relapsed Multiple Myeloma | Phase 3 | Completed | 767 | Novartis Investigative Site | 2009-12-21 – 2015-07-30 |
+| [NCT03033511](https://clinicaltrials.gov/study/NCT03033511) | A Study of Rovalpituzumab Tesirine as Maintenance Therapy Following First- Line Platinum-Based Chemotherapy in Participants With Extensive Stage Small… | Phase 3 | Terminated | 748 | Queen Elizabeth Hospital /ID# 159565 · Princess Margaret Hospital /ID# 162810 · Tuen Mun Hospital /ID# 162435 | 2017-02-07 – 2019-11-20 |
+| [NCT00806819](https://clinicaltrials.gov/study/NCT00806819) | Lume Lung 2 : BIBF 1120 Plus Pemetrexed Compared to Placebo Plus Pemetrexed in 2nd Line Nonsquamous NSCLC | Phase 3 | Completed | 718 | Boehringer Ingelheim Investigational Site | 2008-12 – 2015-12 |
+| [NCT00113607](https://clinicaltrials.gov/study/NCT00113607) | An Efficacy and Safety Study for Yondelis (Trabectedin) in Patients With Advanced Relapsed Ovarian Cancer | Phase 3 | Completed | 672 | Chai Wan · Hong Kong · Shatin | 2005-04 – 2010-11 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 33 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-dexamethasone-1 -->
+
 ## 香港上市資訊
 
 香港市場上有 Dexamethasone 單一成分製劑，包含口服錠劑與注射劑。以下列出部分主要許可證，香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表。
@@ -98,6 +123,34 @@ TxGNN 模型預測它可能對**黏液性禿髮 (alopecia mucinosa)** 有效。
 上表列出其中 5 張（共 101 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-dexamethasone-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Dexamethasone 在資料中有 101 項註冊，其中 100 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | dexamethasone | 52 |
+| 有效成分組合（註冊名單原文） | chloramphenicol; dexamethasone (as sodium phosphate) | 10 |
+| 有效成分組合（註冊名單原文） | dexamethasone phosphate (as sodium) | 8 |
+| 有效成分組合（註冊名單原文） | dexamethasone; tobramycin | 6 |
+| 有效成分組合（註冊名單原文） | dexamethasone phosphate (as sodium); neomycin (as sulfate) | 5 |
+| 有效成分組合（註冊名單原文） | dexamethasone sodium phosphate | 4 |
+| 有效成分組合（註冊名單原文） | 其餘 12 項 | 15 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 27 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 10 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 6 |
+| 註冊證持有商 | STAR MEDICAL SUPPLIES LTD | 5 |
+| 註冊證持有商 | SYNCO (H.K.) LIMITED | 5 |
+| 註冊證持有商 | 其餘 34 項 | 47 |
+| 製劑類別 | 單一成分 | 66 |
+| 製劑類別 | 複方 | 34 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 100 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-dexamethasone-1 -->
 
 ## 安全性考量
 
@@ -142,6 +195,8 @@ TxGNN 模型預測它可能對**黏液性禿髮 (alopecia mucinosa)** 有效。
 | 2026-11-24 | 「香港市場上有 Dexamethasone 單一成分製劑，包含口服錠劑與注射劑，許」→「香港市場上有 Dexamethasone 單一成分製劑，包含」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-24 | 「以下列出 5 張主要許可證，名單可能不完整。」→「以下列出部分主要許可證，香港含本藥成分的許可證包括單一成分與」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 100 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -92,6 +92,26 @@ Bendamustine 是烷化劑，並帶有類嘌呤的結構，可造成 DNA 交聯�
 | [41132246](https://pubmed.ncbi.nlm.nih.gov/41132246/) | 2025 | 指引 | HemaSphere | EHA-EU MCL 網絡診療指引 |
 | [26755518](https://pubmed.ncbi.nlm.nih.gov/26755518/) | 2016 | Review | J Clin Oncol | 被套細胞淋巴瘤綜述，提及 bendamustine 在年長患者的角色 |
 
+<!-- review:begin hk-lt-20261225-bendamustine-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Bendamustine 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01724021](https://clinicaltrials.gov/study/NCT01724021) | A Study of Participant Preference With Subcutaneous Versus Intravenous MabThera/Rituxan in Participants With CD20+ Diffuse Large B-Cell Lymphoma or CD… | Phase 3 | Completed | 743 | Hong Kong | 2012-12 – 2015-01 |
+| [NCT02972840](https://clinicaltrials.gov/study/NCT02972840) | A Study of BR Alone Versus in Combination With Acalabrutinib in Subjects With Previously Untreated MCL | Phase 3 | Active Not Recruiting | 635 | Research Site | 2017-04-05 – 2027-02-15 |
+| [NCT02626455](https://clinicaltrials.gov/study/NCT02626455) | Study of Copanlisib in Combination With Standard Immunochemotherapy in Relapsed Indolent Non-Hodgkin's Lymphoma (iNHL) | Phase 3 | Terminated | 551 | Prince of Wales Hospital | 2016-01-06 – 2023-11-10 |
+| [NCT01077518](https://clinicaltrials.gov/study/NCT01077518) | Ofatumumab Bendamustine Combination Compared With Bendamustine Monotherapy in Indolent B-cell NHL Unresponsive to Rituxtherapy | Phase 3 | Terminated | 346 | Novartis Investigative Site | 2010-08-26 – 2018-12-26 |
+| [NCT02970318](https://clinicaltrials.gov/study/NCT02970318) | A Study of Acalabrutinib vs Investigator's Choice of Idelalisib Plus Rituximab or Bendamustine Plus Rituximab in R/R CLL | Phase 3 | Active Not Recruiting | 310 | Research Site | 2017-02-02 – 2027-10-01 |
+| [NCT05624554](https://clinicaltrials.gov/study/NCT05624554) | A Study of Nemtabrutinib vs Chemoimmunotherapy for Participants With Previously Untreated Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL… | Phase 3 | Active Not Recruiting | 300 | Queen Mary Hospital ( Site 2500) | 2023-03-16 – 2031-03-17 |
+| [NCT05139017](https://clinicaltrials.gov/study/NCT05139017) | A Study of Zilovertamab Vedotin (MK-2140) in Combination With Standard of Care in Participants With Relapsed or Refractory Diffuse Large B-Cell Lympho… | Phase 2/3 | Recruiting | 290 | Queen Mary Hospital ( Site 3100) · Princess Margaret Hospital ( Site 3101) | 2022-01-14 – 2027-09-24 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 7 項，表中列出 7 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-bendamustine-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -107,6 +127,27 @@ Bendamustine 是烷化劑，並帶有類嘌呤的結構，可造成 DNA 交聯�
 上表列出其中 5 張（共 9 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-bendamustine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Bendamustine 在資料中有 9 項註冊，其中 9 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | bendamustine hydrochloride | 9 |
+| 註冊證持有商 | ORIENT EUROPHARMA CO. LTD | 2 |
+| 註冊證持有商 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED | 2 |
+| 註冊證持有商 | ADVAGEN (H.K.) LIMITED | 2 |
+| 註冊證持有商 | FRESENIUS KABI HONG KONG LIMITED | 1 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 1 |
+| 註冊證持有商 | 其餘 1 項 | 1 |
+| 製劑類別 | 單一成分 | 9 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 9 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-bendamustine-1 -->
 
 ## 細胞毒性
 
@@ -146,11 +187,13 @@ Bendamustine 是烷化劑，並帶有類嘌呤的結構，可造成 DNA 交聯�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Vivimusta (bendamustine hydrochloride) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bf0e08b3-50ab-48e0-a52b-89c04787a75f) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 9 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 7 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

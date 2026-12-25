@@ -99,6 +99,25 @@ ChEMBL（EMBL-EBI）收錄的 Sulpiride 作用機轉（非官方翻譯）：「�
 
 <!-- review:end hk-lic-20261201s-sulpiride-1 -->
 
+<!-- review:begin hk-lf-20261225-sulpiride-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Sulpiride 在資料中有 6 項註冊，其中 6 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | sulpiride | 6 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 3 |
+| 註冊證持有商 | LSB (HK) LIMITED | 1 |
+| 註冊證持有商 | STAR MEDICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | VAST RESOURCES PHARMACEUTICAL LTD | 1 |
+| 製劑類別 | 單一成分 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-sulpiride-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用／藥理標的**：本次資料僅列出藥理標的，未列出藥物間的交互作用，包括 D2 受體、D3 受體，以及碳酸酐酶 1、7、12。
@@ -128,6 +147,7 @@ ChEMBL（EMBL-EBI）收錄的 Sulpiride 作用機轉（非官方翻譯）：「�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL26 (sulpiride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL26) |
 | 2026-12-01 | 「6 張皆單一成分且有效」→「皆為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

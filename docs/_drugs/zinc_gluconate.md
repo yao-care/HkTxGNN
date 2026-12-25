@@ -100,6 +100,24 @@ TxGNN 模型預測它可能對**早產兒貧血 (Anemia of Prematurity)** 有效
 
 ---
 
+<!-- review:begin hk-lf-20261225-zinc_gluconate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Zinc Gluconate 在資料中有 2 項註冊，其中 2 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | copper gluconate; manganese gluconate; potassium iodide; sodium selenite; zinc gluconate | 1 |
+| 有效成分組合（註冊名單原文） | chromic chloride; copper gluconate; ferrous gluconate; manganese gluconate; potassium iodide; sodium fluoride; sodium molybdate; sodium selenite; zinc gluconate | 1 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | BAXTER HEALTHCARE LIMITED | 1 |
+| 製劑類別 | 複方 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-zinc_gluconate-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自知識圖譜的藥物－疾病禁忌關聯，非仿單內容）：高血壓、類風濕性關節炎、全身性紅斑性狼瘡、多發性硬化症、過敏性鼻炎、血液凝固疾病、鐮刀型貧血、原發性高草酸尿症、遺傳性血色素沉著症、含鐵血黃素沉著症、鐵代謝疾病、威爾森氏症、腹瀉性疾病、氣喘、HIV／AIDS、白血病等。
@@ -136,6 +154,7 @@ TxGNN 模型預測它可能對**早產兒貧血 (Anemia of Prematurity)** 有效
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: zinc sulfate prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49698d00-f44b-4b1f-ae34-6b9067911757) |
 | 2026-11-24 | 「兩者皆為單方、有效的輸注用濃縮液（」→「兩者皆為複方的微量元素輸注用濃縮液（」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

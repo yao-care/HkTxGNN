@@ -133,6 +133,27 @@ TxGNN 模型預測它可能對**注意力不足過動症 (ADHD)** 有效（分�
 
 <!-- review:end hk-lic-20261201s-baclofen-2 -->
 
+<!-- review:begin hk-lf-20261225-baclofen-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Baclofen 在資料中有 12 項註冊，其中 12 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | baclofen | 12 |
+| 註冊證持有商 | MEKIM LTD | 4 |
+| 註冊證持有商 | ZUELLIG PHARMA LIMITED | 2 |
+| 註冊證持有商 | BRIGHT FUTURE PHARMACEUTICALS FACTORY O/B BRIGHT FUTURE PHARMACEUTICAL LABORATORIES LIMITED | 2 |
+| 註冊證持有商 | APT PHARMA LIMITED | 1 |
+| 註冊證持有商 | NATURAL HEALTH RESOURCES COMPANY LIMITED | 1 |
+| 註冊證持有商 | 其餘 2 項 | 2 |
+| 製劑類別 | 單一成分 | 12 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 12 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-baclofen-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病（非仿單內容）：** 癲癇、腎臟疾病、精神疾患（含思覺失調症、思覺失調情感性疾患）、腦血管疾患與腦中風、自律神經疾患（含自律神經反射異常）、膀胱頸部疾病等。
@@ -165,6 +186,7 @@ TxGNN 模型預測它可能對**注意力不足過動症 (ADHD)** 有效（分�
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Lyvispah (baclofen) prescribing information, Anvi Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b13c40d-a109-f838-e063-6294a90aecf2) |
 | 2026-12-01 | 「有 12 張有效許可證」→ 指向快速總覽與許可證表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「共 12 張有效單一成分，列 5 張」→ 刪除 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 12 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

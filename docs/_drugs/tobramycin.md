@@ -102,6 +102,30 @@ TxGNN 模型預測它可能對**暴露性角膜炎 (Exposure Keratitis)** 有效
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-tobramycin-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Tobramycin 在資料中有 15 項註冊，其中 15 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | tobramycin | 8 |
+| 有效成分組合（註冊名單原文） | dexamethasone; tobramycin | 6 |
+| 有效成分組合（註冊名單原文） | tobramycin (as sulfate) | 1 |
+| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 4 |
+| 註冊證持有商 | HEALTHCARE PHARMASCIENCE LIMITED | 2 |
+| 註冊證持有商 | LSB (HK) LIMITED | 2 |
+| 註冊證持有商 | VAST RESOURCES PHARMACEUTICAL LTD | 1 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 1 |
+| 註冊證持有商 | 其餘 5 項 | 5 |
+| 製劑類別 | 單一成分 | 9 |
+| 製劑類別 | 複方 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 15 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-tobramycin-1 -->
+
 ## 安全性考量
 
 - **知識圖譜記錄的禁忌關聯（非仿單文字）**：腎臟疾病、重症肌無力與神經肌肉接合部疾病、帕金森氏症、青光眼與高眼壓、單純皰疹病毒角膜炎、黴菌或病毒性眼部感染、困難梭狀芽孢桿菌結腸炎等。
@@ -136,6 +160,7 @@ TxGNN 模型預測它可能對**暴露性角膜炎 (Exposure Keratitis)** 有效
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
 | 2026-11-24 | 「香港共有 15 張有效許可證，皆為單一成分登記，以下列出 5 張主要許可證（完整」→「香港含本藥成分的許可證包括單一成分與複方製劑（含與 dexa」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 15 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

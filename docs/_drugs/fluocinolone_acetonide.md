@@ -101,6 +101,34 @@ Fluocinolone Acetonide 是一種強效局部皮質類固醇，原本用於濕疹
 
 其餘多為不同濃度的乳膏產品（0.005%、0.0125%、0.025%）。
 
+<!-- review:begin hk-lf-20261225-fluocinolone_acetonide-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Fluocinolone Acetonide 在資料中有 40 項註冊，其中 40 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | fluocinolone acetonide | 18 |
+| 有效成分組合（註冊名單原文） | fluocinolone acetonide; neomycin sulfate | 13 |
+| 有效成分組合（註冊名單原文） | clotrimazole; fluocinolone acetonide; neomycin sulfate | 3 |
+| 有效成分組合（註冊名單原文） | fluocinolone acetonide; hydroquinone; tretinoin | 2 |
+| 有效成分組合（註冊名單原文） | fluocinolone acetonide; miconazole nitrate | 1 |
+| 有效成分組合（註冊名單原文） | fluocinolone acetonide; miconazole nitrate; neomycin sulfate | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 2 項 | 2 |
+| 註冊證持有商 | MARCHING PHARMACEUTICAL LIMITED | 13 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 11 |
+| 註冊證持有商 | CHRISTO PHARM LTD | 4 |
+| 註冊證持有商 | UNICORN LABORATORIES O/B AMERICAN UNICORN LABORATORIES LIMITED | 2 |
+| 註冊證持有商 | ATLANTIC PHARMACEUTICAL LIMITED | 2 |
+| 註冊證持有商 | 其餘 7 項 | 8 |
+| 製劑類別 | 複方 | 22 |
+| 製劑類別 | 單一成分 | 18 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 40 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-fluocinolone_acetonide-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（非仿單內容）：曬傷、單純皰疹病毒角膜炎、單純皰疹感染、腎上腺皮質功能不全、愛迪生氏症、青光眼、皮膚萎縮、微血管擴張、遺傳性出血性微血管擴張症、周邊血管疾病、間歇性跛行、周邊動脈疾病、膝狀神經節帶狀皰疹、異位性皮膚炎、皮膚炎、眼部黴菌感染、眼結核、黴菌性角膜潰瘍。
@@ -134,6 +162,7 @@ Fluocinolone Acetonide 是一種強效局部皮質類固醇，原本用於濕疹
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效單一成分許可證，皆為有效狀態。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Derma-Smoothe/Fs (fluocinolone acetonide) prescribing information, Royal Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=113e167a-a9fe-440e-9446-d6d87963ef46) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 40 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

@@ -119,6 +119,28 @@ TxGNN 模型預測它可能對**胃潰瘍 (Gastric Ulcer)** 有效，目前有 *
 
 ---
 
+<!-- review:begin hk-lf-20261225-metoclopramide-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Metoclopramide 在資料中有 19 項註冊，其中 17 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | metoclopramide hydrochloride | 16 |
+| 有效成分組合（註冊名單原文） | metoclopramide (as hydrochloride) | 1 |
+| 註冊證持有商 | SYNCO (H.K.) LIMITED | 3 |
+| 註冊證持有商 | HEALTHCARE PHARMASCIENCE LIMITED | 2 |
+| 註冊證持有商 | UNICORN LABORATORIES O/B AMERICAN UNICORN LABORATORIES LIMITED | 2 |
+| 註冊證持有商 | SWISS PHARMACEUTICAL (HK) COMPANY LIMITED | 2 |
+| 註冊證持有商 | SANOFI HONG KONG LIMITED | 1 |
+| 註冊證持有商 | 其餘 7 項 | 7 |
+| 製劑類別 | 單一成分 | 17 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 17 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-metoclopramide-1 -->
+
 ## 安全性考量
 
 **禁忌症（來自知識圖譜的藥物—疾病禁忌關聯，非仿單文字）：**
@@ -160,6 +182,7 @@ TxGNN 模型預測它可能對**胃潰瘍 (Gastric Ulcer)** 有效，目前有 *
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 19 張有效的單方許可證，」→「香港含本藥成分的許可證皆為單方（HK-47468、HK-47」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Reglan (metoclopramide hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 17 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

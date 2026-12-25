@@ -122,6 +122,27 @@ PLA2G6 相關神經退化症的臨床表現可包含肌張力異常合併類帕�
 
 <!-- review:end hk-lic-20261201s-entacapone-1 -->
 
+<!-- review:begin hk-lf-20261225-entacapone-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Entacapone 在資料中有 10 項註冊，其中 10 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | carbidopa; entacapone; levodopa | 8 |
+| 有效成分組合（註冊名單原文） | entacapone | 2 |
+| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 4 |
+| 註冊證持有商 | TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED | 3 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 2 |
+| 註冊證持有商 | CHEMILLENNIUM INTERNATIONAL (HK) LIMITED | 1 |
+| 製劑類別 | 複方 | 8 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 10 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-entacapone-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病（非仿單文字）**：多重系統萎縮、姿勢性姿態心搏過速症候群、姿勢性低血壓、藥物誘發異動症、癲癇、胃潰瘍／消化性潰瘍、焦慮症、精神疾病（含思覺失調類）、腎臟疾病、肝臟疾病、膽囊疾病、開角型及閉角型青光眼、糖尿病及酮酸中毒、黑色素瘤、心肌梗塞、冠狀動脈血栓、血紅素病變、腹瀉性疾病、心臟猝死、心臟傳導疾病等。
@@ -155,6 +176,7 @@ PLA2G6 相關神經退化症的臨床表現可包含肌張力異常合併類帕�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: entacapone prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee02a04a-4b42-4cfa-8d9d-b1459c0ee9fd) |
 | 2026-12-01 | 「另有 5 張有效（共 10 張，皆有效）」→「上表未列的另包含…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 10 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

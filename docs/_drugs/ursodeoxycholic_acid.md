@@ -94,6 +94,29 @@ TxGNN 分數（0.9986）只是模型預測，不能視為臨床證據。
 
 <!-- review:end hk-lic-20261124b-ursodeoxycholic_acid-1 -->
 
+<!-- review:begin hk-lf-20261225-ursodeoxycholic_acid-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ursodeoxycholic Acid 在資料中有 13 項註冊，其中 13 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | ursodeoxycholic acid | 11 |
+| 有效成分組合（註冊名單原文） | agarwood; borneol; ginseng; oriental bezoar; snake bile; ursodeoxycholic acid | 2 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 4 |
+| 註冊證持有商 | A. MENARINI HONG KONG LIMITED | 2 |
+| 註冊證持有商 | MAN HING MEDICINE TRADERS | 2 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 1 |
+| 註冊證持有商 | CHEMILLENNIUM INTERNATIONAL (HK) LIMITED | 1 |
+| 註冊證持有商 | 其餘 3 項 | 3 |
+| 製劑類別 | 單一成分 | 11 |
+| 製劑類別 | 複方 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 13 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ursodeoxycholic_acid-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：已查得 100 筆交互作用紀錄，以下為部分範例：
@@ -125,6 +148,7 @@ TxGNN 分數（0.9986）只是模型預測，不能視為臨床證據。
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「本藥在香港共有 13 張有效單方許可證，上表僅列出 5 張主要許可證。」→「本藥在香港的許可證包括單一成分與複方製劑（張數與有效張數見本」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 13 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

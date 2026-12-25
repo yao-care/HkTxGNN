@@ -98,6 +98,33 @@ TxGNN 模型預測它可能對**惡性高血壓腎病變 (Malignant Hypertensive
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-perindopril-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Perindopril 在資料中有 16 項註冊，其中 16 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | perindopril erbumine | 7 |
+| 有效成分組合（註冊名單原文） | amlodipine (as besilate); perindopril arginine | 3 |
+| 有效成分組合（註冊名單原文） | indapamide; perindopril arginine | 2 |
+| 有效成分組合（註冊名單原文） | amlodipine (as besilate); indapamide; perindopril arginine | 2 |
+| 有效成分組合（註冊名單原文） | perindopril arginine | 1 |
+| 有效成分組合（註冊名單原文） | indapamide; perindopril erbumine | 1 |
+| 註冊證持有商 | SERVIER HONG KONG LIMITED | 8 |
+| 註冊證持有商 | SYNCO (H.K.) LIMITED | 2 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 2 |
+| 註冊證持有商 | HEALTHCARE PHARMASCIENCE LIMITED | 1 |
+| 註冊證持有商 | FP HEALTHCARE LIMITED | 1 |
+| 註冊證持有商 | 其餘 2 項 | 2 |
+| 製劑類別 | 單一成分 | 8 |
+| 製劑類別 | 複方 | 8 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 16 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-perindopril-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**：腎臟疾病、肝臟疾病、膽囊疾病、血管性水腫（含後天性、遺傳性及 RAAS 阻斷劑誘發型）、嗜中性白血球低下、顆粒球缺乏症、低血壓、結締組織疾病、骨與軟骨疾病、腎動脈阻塞、輸尿管積膿。這些來自知識圖譜，並非仿單內容。
@@ -131,6 +158,7 @@ TxGNN 模型預測它可能對**惡性高血壓腎病變 (Malignant Hypertensive
 |------|------|------|------|
 | 2026-12-01 | 「共 16 張有效，列 5 張」→ 指向快速總覽與表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 16 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

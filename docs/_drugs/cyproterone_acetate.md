@@ -117,6 +117,28 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，但目�
 
 ---
 
+<!-- review:begin hk-lf-20261225-cyproterone_acetate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Cyproterone Acetate 在資料中有 6 項註冊，其中 6 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | cyproterone acetate; ethinyloestradiol | 4 |
+| 有效成分組合（註冊名單原文） | cyproterone acetate | 2 |
+| 註冊證持有商 | UNITED ITALIAN CORP (HK) LTD | 2 |
+| 註冊證持有商 | HIND WING CO LTD | 1 |
+| 註冊證持有商 | AMDIPHARM MERCURY (HONG KONG) LIMITED | 1 |
+| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | BAYER HEALTHCARE LIMITED | 1 |
+| 製劑類別 | 複方 | 4 |
+| 製劑類別 | 單一成分 | 2 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-cyproterone_acetate-1 -->
+
 ## 細胞毒性
 
 Cyproterone Acetate 在前列腺癌中作為抗雄性素荷爾蒙治療，並非傳統細胞毒性化療藥物。本次預測的新適應症亦非腫瘤，因此不適用細胞毒性評估。
@@ -157,6 +179,7 @@ Cyproterone Acetate 在前列腺癌中作為抗雄性素荷爾蒙治療，並非
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「（另有 HK-50283 ESTELLE-35 TAB，共 6 張有效許可證，皆」→「（另有 HK-50283 ESTELLE-35 TAB；含本」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

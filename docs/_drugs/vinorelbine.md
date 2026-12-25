@@ -83,6 +83,27 @@ TxGNN 模型預測它可能對**尤文氏肉瘤 (Ewing sarcoma)** 有效，
 | [26260582](https://pubmed.ncbi.nlm.nih.gov/26260582/) | 2016 | 前臨床 | International Journal of Cancer | PLK1 抑制劑與含 vinorelbine 的微管干擾藥物在尤文氏肉瘤細胞中協同誘導凋亡 |
 | [36451163](https://pubmed.ncbi.nlm.nih.gov/36451163/) | 2022 | 病例報告 | BMC Urology | 腎臟骨外尤文氏肉瘤病例，與 vinorelbine 療效關聯有限 |
 
+<!-- review:begin hk-lt-20261225-vinorelbine-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Vinorelbine 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00148798](https://clinicaltrials.gov/study/NCT00148798) | Study of Cisplatin/Vinorelbine +/- Cetuximab as First-line Treatment of Advanced Non Small Cell Lung Cancer (FLEX) | Phase 3 | Completed | 1861 | Research Site | 2004-10 – 2012-05 |
+| [NCT02486718](https://clinicaltrials.gov/study/NCT02486718) | Study to Assess Safety and Efficacy of Atezolizumab (MPDL3280A) Compared to Best Supportive Care Following Chemotherapy in Patients With Lung Cancer [… | Phase 3 | Completed | 1280 | Prince of Wales Hosp | 2015-10-31 – 2026-08-26 |
+| [NCT02352948](https://clinicaltrials.gov/study/NCT02352948) | A Global Study to Assess the Effects of MEDI4736 (Durvalumab), Given as Monotherapy or in Combination With Tremelimumab Determined by PD-L1 Expression… | Phase 3 | Completed | 597 | Research Site | 2015-01-13 – 2023-08-30 |
+| [NCT01454934](https://clinicaltrials.gov/study/NCT01454934) | A Randomized, Open-label, Multicenter, Phase 3 Study to Compare the Efficacy and Safety of Eribulin With Treatment of Physician's Choice in Subjects W… | Phase 3 | Completed | 540 | Hong Kong | 2011-12-09 – 2016-05-02 |
+| [NCT06564844](https://clinicaltrials.gov/study/NCT06564844) | A Phase III, Randomised Study of Adjuvant Dato-DXd in Combination With Rilvegostomig or Rilvegostomig Monotherapy Versus Standard of Care, Following C… | Phase 3 | Active Not Recruiting | 25 | Research Site | 2024-10-15 – 2027-03-31 |
+| [NCT00706030](https://clinicaltrials.gov/study/NCT00706030) | Study Evaluating Neratinib (HKI-272) In Combination With Vinorelbine In Subjects With Solid Tumors And Metastatic Breast Cancer | Phase 1/2 | Completed | 92 | Queen Mary Hospital · UNIMED Medical Institute | 2008-04-29 – 2018-06-07 |
+| [NCT01271725](https://clinicaltrials.gov/study/NCT01271725) | LUX-Breast 2; Afatinib in HER2 (Human Epidermal Growth Factor Receptor)-Treatment Failures | Phase 2 | Completed | 74 | Queen Mary Hospital · Prince of Wales Hospital | 2011-05-24 – 2017-03-13 |
+| [NCT01325428](https://clinicaltrials.gov/study/NCT01325428) | Afatinib (BIBW2992) in HER2 (Human Epidermal Growth Factor Receptor 2)-Overexpressing Inflammatory Breast Cancer | Phase 2 | Completed | 26 | 1200.89.85201 Boehringer Ingelheim Investigational Site | 2011-08 – 2014-11 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 8 項，表中列出 8 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-vinorelbine-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -106,6 +127,24 @@ TxGNN 模型預測它可能對**尤文氏肉瘤 (Ewing sarcoma)** 有效，
 > **查核更正（2026-12-01）**：原文為「另有 HK-56212（NAVELBINE CAP 20MG），共 6 張單一成分許可證，皆為有效狀態。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-vinorelbine-1 -->
+
+<!-- review:begin hk-lf-20261225-vinorelbine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Vinorelbine 在資料中有 6 項註冊，其中 5 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | vinorelbine (as tartrate) | 5 |
+| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 2 |
+| 註冊證持有商 | PIERRE FABRE DERMO-COSMETIQUE HONG-KONG LIMITED | 2 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 1 |
+| 製劑類別 | 單一成分 | 5 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 5 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-vinorelbine-1 -->
 
 ## 細胞毒性
 
@@ -149,6 +188,8 @@ TxGNN 模型預測它可能對**尤文氏肉瘤 (Ewing sarcoma)** 有效，
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397) |
 | 2026-12-01 | 「另有 HK-56212，共 6 張…皆有效」→「上表未列的另有 HK-56212；皆單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 5 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 8 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

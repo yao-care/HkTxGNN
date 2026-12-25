@@ -70,6 +70,31 @@ TxGNN 模型預測它可能對**內斜視 (esotropia)** 有效，
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-aflibercept-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Aflibercept 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02120950](https://clinicaltrials.gov/study/NCT02120950) | Aflibercept in Polypoidal Choroidal Vasculopathy | Phase 4 | Completed | 333 | Hong Kong · Kowloon | 2014-05-29 – 2017-07-07 |
+| [NCT05710471](https://clinicaltrials.gov/study/NCT05710471) | Treatment of Recalcitrant Neovascular AMD Using Brolocizumab With Immediate T&E | Phase 4 | Completed | 30 | Grantham Hospital | 2022-07-25 – 2023-08-30 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT03577899](https://clinicaltrials.gov/study/NCT03577899) | Efficacy and Safety Trial of Conbercept Intravitreal Injection for Neovascular AMD (PANDA-1) | Phase 3 | Terminated | 1157 | Kanghong Investigative Site in Hong Kong · Kanghong Investigative Site | 2018-09-25 – 2021-05-19 |
+| [NCT03622593](https://clinicaltrials.gov/study/NCT03622593) | A Study to Evaluate the Efficacy and Safety of Faricimab (RO6867461) in Participants With Diabetic Macular Edema | Phase 3 | Completed | 951 | The University of Hong Kong · Hong Kong Eye Hospital | 2018-10-09 – 2023-05-31 |
+| [NCT00532155](https://clinicaltrials.gov/study/NCT00532155) | A Study of Aflibercept Versus Placebo in Patients With Second-Line Docetaxel for Locally Advanced or Metastatic Non-Small-Cell Lung Cancer | Phase 3 | Completed | 913 | Sanofi-Aventis Administrative Office | 2007-09 – 2011-10 |
+| [NCT04740931](https://clinicaltrials.gov/study/NCT04740931) | A Study to Evaluate the Efficacy and Safety of Faricimab in Participants With Macular Edema Secondary to Central Retinal or Hemiretinal Vein Occlusion | Phase 3 | Completed | 729 | Queen Mary Hospital; Department of Ophthalmology · Hong Kong Eye Hospital; CUHK Eye Centre | 2021-03-02 – 2023-07-12 |
+| [NCT03823300](https://clinicaltrials.gov/study/NCT03823300) | A Study to Evaluate the Efficacy and Safety of Faricimab in Participants With Neovascular Age-Related Macular Degeneration (LUCERNE) | Phase 3 | Completed | 658 | The University of Hong Kong · Hong Kong Eye Hospital | 2019-03-11 – 2022-01-07 |
+| [NCT04270747](https://clinicaltrials.gov/study/NCT04270747) | A Study to Understand Effectiveness and Safety of ABP 938 Compared to Aflibercept (Eylea®) in Patients Suffering With Neovascular Age-related Macular… | Phase 3 | Completed | 576 | The University of Hong Kong - Department of Ophthalmology · Prince of Wales Hospital - Department of Ophthalmology and Visual Sciences | 2020-06-22 – 2023-01-30 |
+| [NCT04740905](https://clinicaltrials.gov/study/NCT04740905) | A Study to Evaluate the Efficacy and Safety of Faricimab in Participants With Macular Edema Secondary to Branch Retinal Vein Occlusion | Phase 3 | Completed | 553 | Queen Mary Hospital; Department of Ophthalmology · Hong Kong Eye Hospital; CUHK Eye Centre | 2021-03-02 – 2023-06-12 |
+| [NCT03802630](https://clinicaltrials.gov/study/NCT03802630) | Assessing the Efficacy and Safety of Brolucizumab Versus Aflibercept in Patients With Visual Impairment Due to Macular Edema Secondary to Branch Retin… | Phase 3 | Terminated | 450 | Novartis Investigative Site | 2019-07-02 – 2021-07-26 |
+| [NCT01783886](https://clinicaltrials.gov/study/NCT01783886) | Efficacy and Safety of VEGF Trap Eye in Diabetic Macular Edema (DME) With Central Involvement | Phase 3 | Completed | 381 | Hong Kong · Kowloon | 2013-02 – 2015-03 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 16 項，表中列出 12 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-aflibercept-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -85,6 +110,24 @@ TxGNN 模型預測它可能對**內斜視 (esotropia)** 有效，
 上表列出其中 5 張（共 7 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-aflibercept-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Aflibercept 在資料中有 7 項註冊，其中 7 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | aflibercept | 7 |
+| 註冊證持有商 | BAYER HEALTHCARE LIMITED | 4 |
+| 註冊證持有商 | AMGEN HONG KONG LIMITED | 2 |
+| 註冊證持有商 | SANOFI HONG KONG LIMITED | 1 |
+| 製劑類別 | 單一成分 | 7 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 7 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-aflibercept-1 -->
 
 ## 安全性考量
 
@@ -112,11 +155,13 @@ TxGNN 模型預測它可能對**內斜視 (esotropia)** 有效，
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁的查核紀錄：內容已對照衞生署藥物辦公室的藥劑製品註冊資料。更正只限基本事實，模型預測、證據等級與結論未有改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Pavblu (aflibercept-ayyh) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 7 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

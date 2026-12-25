@@ -94,6 +94,29 @@ ChEMBL（EMBL-EBI）收錄的 Fexofenadine 作用機轉（非官方翻譯）：�
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-fexofenadine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Fexofenadine 在資料中有 39 項註冊，其中 39 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | fexofenadine hydrochloride | 38 |
+| 有效成分組合（註冊名單原文） | fexofenadine hydrochloride; pseudoephedrine hydrochloride | 1 |
+| 註冊證持有商 | WELLDONE PHARMACEUTICALS LIMITED | 6 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 4 |
+| 註冊證持有商 | ZUELLIG PHARMA LIMITED | 4 |
+| 註冊證持有商 | HEALTH ALLIANCE INTERNATIONAL CO LTD | 2 |
+| 註冊證持有商 | R. MANSTIEN (AUSTRALIA) LIMITED | 2 |
+| 註冊證持有商 | 其餘 12 項 | 21 |
+| 製劑類別 | 單一成分 | 38 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 39 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-fexofenadine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關禁忌疾病**（來自藥物與疾病關聯資料，非仿單原文，需以仿單核實）：高血壓、腎臟疾病、糖尿病與糖尿病酮酸中毒、良性前列腺增生、冠狀動脈疾病與動脈硬化、閉鎖角青光眼、甲狀腺功能亢進（含葛瑞夫茲氏病）。
@@ -129,6 +152,7 @@ ChEMBL（EMBL-EBI）收錄的 Fexofenadine 作用機轉（非官方翻譯）：�
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效的單一成分許可證，皆為錠劑，目前資料未載明劑型與核准適應症」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 39 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

@@ -111,6 +111,34 @@ TxGNN 深度學習模型（分數 ≥ 0.99）為 Brompheniramine 產生的候選
 
 <!-- review:end hk-lic-20261117-brompheniramine-1 -->
 
+<!-- review:begin hk-lf-20261225-brompheniramine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Brompheniramine 在資料中有 93 項註冊，其中 92 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | brompheniramine maleate; phenylephrine hydrochloride; phenylpropanolamine hydrochloride | 18 |
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; brompheniramine maleate; caffeine; paracetamol; phenylephrine hydrochloride; salicylamide | 16 |
+| 有效成分組合（註冊名單原文） | brompheniramine maleate; phenylephrine hydrochloride | 15 |
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; brompheniramine maleate; caffeine; paracetamol; pentoxyverine citrate; phenylephrine hydrochloride; thiamine hydrochloride | 7 |
+| 有效成分組合（註冊名單原文） | brompheniramine maleate | 6 |
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; brompheniramine maleate; caffeine; paracetamol; phenylephrine hydrochloride | 6 |
+| 有效成分組合（註冊名單原文） | 其餘 13 項 | 24 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 18 |
+| 註冊證持有商 | ADVANCE PHARMACEUTICAL COMPANY LIMITED | 12 |
+| 註冊證持有商 | APT PHARMA LIMITED | 12 |
+| 註冊證持有商 | CHRISTO PHARM LTD | 6 |
+| 註冊證持有商 | MEYER PHARMACEUTICALS LTD | 6 |
+| 註冊證持有商 | 其餘 14 項 | 38 |
+| 製劑類別 | 複方 | 86 |
+| 製劑類別 | 單一成分 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 92 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-brompheniramine-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關禁忌疾病**（來自知識圖譜，並非仿單內容）：高血壓、肝衰竭、癲癇、慢性阻塞性肺病 (COPD)、胃潰瘍／消化性潰瘍、腎臟疾病、胰臟炎、肝病、膽囊疾病、甲狀腺功能低下、發炎性腸道疾病、糖尿病及酮酸中毒、良性前列腺增生、低血壓、物質濫用／依賴、冠狀動脈疾病、心肌梗塞、血紅素病變、困難梭狀芽孢桿菌結腸炎、壞死性腸炎、高眼壓等。
@@ -132,6 +160,7 @@ TxGNN 深度學習模型（分數 ≥ 0.99）為 Brompheniramine 產生的候選
 |------|------|------|------|
 | 2026-11-17 | 「HK-47462 &#124; DIMETAPP ELIXIR &#124;  &#124; 有效」→「HK-47462 &#124; DIMETAPP ELIXIR &#124;  &#124; 已註銷」 | 已由程式產生的許可證表取代（原為更正） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-24 | 「資料只收錄部分許可證，清單可能不完整。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 92 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

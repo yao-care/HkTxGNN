@@ -121,6 +121,33 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效。
 
 ---
 
+<!-- review:begin hk-lf-20261225-camphor-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Camphor 在資料中有 77 項註冊，其中 77 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | camphor; eucalyptus oil; menthol; methyl salicylate | 8 |
+| 有效成分組合（註冊名單原文） | camphor; menthol; phenol; salicylic acid | 5 |
+| 有效成分組合（註冊名單原文） | camphor; menthol; methyl salicylate | 4 |
+| 有效成分組合（註冊名單原文） | calamine; camphor; diphenhydramine hydrochloride; menthol; zinc oxide | 4 |
+| 有效成分組合（註冊名單原文） | borneol; camphor; menthol; methyl salicylate; thymol | 4 |
+| 有效成分組合（註冊名單原文） | camphor; eucalyptus oil; menthol | 3 |
+| 有效成分組合（註冊名單原文） | 其餘 40 項 | 49 |
+| 註冊證持有商 | MEYER PHARMACEUTICALS LTD | 11 |
+| 註冊證持有商 | MARCHING PHARMACEUTICAL LIMITED | 5 |
+| 註冊證持有商 | MENTHOLATUM (ASIA PACIFIC) LIMITED | 4 |
+| 註冊證持有商 | HAW PAR BROTHERS INTERNATIONAL (H K) LTD | 4 |
+| 註冊證持有商 | HISAMITSU PHARMACEUTICAL (HONG KONG) CO., LIMITED | 4 |
+| 註冊證持有商 | 其餘 32 項 | 49 |
+| 製劑類別 | 複方 | 77 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 77 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-camphor-1 -->
+
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。
@@ -157,6 +184,7 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效。
 |------|------|------|------|
 | 2026-11-24 | 「Camphor 是多種外用軟膏、藥膏、膏藥與藥油的成分，在香港有 20 張有效許」→「Camphor 是多種外用軟膏、藥膏、膏藥與藥油的成分，香港」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-24 | 「以上列出 5 張主要許可證，共 20 張有效單一成分許可證，無已註銷者。」→「以上列出部分主要許可證，香港含本藥成分的許可證皆為複方，張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 77 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

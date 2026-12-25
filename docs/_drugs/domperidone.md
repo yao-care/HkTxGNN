@@ -106,6 +106,28 @@ NSIAD 是由血管加壓素 V2 受體 (AVPR2) 的功能獲得性突變所致，�
 
 ---
 
+<!-- review:begin hk-lf-20261225-domperidone-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Domperidone 在資料中有 41 項註冊，其中 41 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | domperidone | 30 |
+| 有效成分組合（註冊名單原文） | domperidone (as maleate) | 11 |
+| 註冊證持有商 | HEALTHCARE PHARMASCIENCE LIMITED | 3 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 2 |
+| 註冊證持有商 | JULIUS CHEN & COMPANY (HK) LIMITED | 2 |
+| 註冊證持有商 | APT PHARMA LIMITED | 2 |
+| 註冊證持有商 | KAI YUEN PHARMACEUTICAL CO | 2 |
+| 註冊證持有商 | 其餘 22 項 | 30 |
+| 製劑類別 | 單一成分 | 41 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 41 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-domperidone-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自知識圖譜的藥物－疾病禁忌關係，非仿單文字）：長 QT 症候群、家族性長 QT 症候群、尖端扭轉型心室頻脈 (torsades de pointes)、肝臟疾病、膽囊疾病。
@@ -141,6 +163,7 @@ NSIAD 是由血管加壓素 V2 受體 (AVPR2) 的功能獲得性突變所致，�
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效單方許可證，以下列出 5 張代表性許可證（資料中未提供劑型」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL219916 (domperidone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL219916) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 41 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

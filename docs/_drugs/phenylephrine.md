@@ -97,6 +97,34 @@ TxGNN 模型預測它可能對**鼻腔疾病 (nasal cavity disease)** 有效。
 
 完整許可證清單與張數由系統依本地許可證資料另行產生。
 
+<!-- review:begin hk-lf-20261225-phenylephrine-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Phenylephrine 在資料中有 561 項註冊，其中 558 項仍在現行名單，3 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; caffeine; chlorphenamine maleate; lysozyme hydrochloride; noscapine; paracetamol; phenylephrine hydrochloride | 57 |
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; caffeine; chlorphenamine maleate; lysozyme hydrochloride; paracetamol; pentoxyverine citrate; phenylephrine hydrochloride | 46 |
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; caffeine; chlorphenamine maleate; paracetamol; phenylephrine hydrochloride | 39 |
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; caffeine; chlorphenamine maleate; lysozyme hydrochloride; paracetamol; pentoxyverine citrate; phenylephrine hydrochloride; salicylamide; thiamine hydrochloride | 29 |
+| 有效成分組合（註冊名單原文） | bromhexine hydrochloride; caffeine; chlorphenamine maleate; lysozyme hydrochloride; paracetamol; pentoxyverine citrate; phenylephrine hydrochloride; salicylamide | 28 |
+| 有效成分組合（註冊名單原文） | chlorphenamine maleate; paracetamol; phenylephrine hydrochloride | 24 |
+| 有效成分組合（註冊名單原文） | 其餘 67 項 | 335 |
+| 註冊證持有商 | EUROPHARM LAB CO LTD | 121 |
+| 註冊證持有商 | VICKMANS LABORATORIES LTD | 88 |
+| 註冊證持有商 | KAREN LABORATORIES O/B KAREN PHARMACEUTICAL CO LTD | 69 |
+| 註冊證持有商 | UNICORN LABORATORIES O/B AMERICAN UNICORN LABORATORIES LIMITED | 45 |
+| 註冊證持有商 | APT PHARMA LIMITED | 23 |
+| 註冊證持有商 | 其餘 39 項 | 212 |
+| 製劑類別 | 複方 | 542 |
+| 製劑類別 | 單一成分 | 16 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 558 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-phenylephrine-1 -->
+
 ## 安全性考量
 
 - **機轉相關風險**：系統性 α1 促效作用可能使血壓上升，高血壓或心血管疾病病人使用時需特別留意。
@@ -132,6 +160,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (nasal cavity disease)** 有效。
 |------|------|------|------|
 | 2026-11-24 | 「共 20 張有效許可證（皆為單方），此處僅列出與鼻腔及感冒用途最相關的 5 張。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 報告重新產生後已無此錯誤（2026-12-22：報告 2026-12-22 重產，原句已不在頁面。；原為更正（2026-11-24 修訂，前版保留於紀錄）） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 報告重新產生後已無此錯誤（2026-12-22：報告 2026-12-22 重產，原句已不在頁面。；原為「缺乏作用機轉資料」句改為附出處的節錄） | [DailyMed: Biorphen (phenylephrine hydrochloride) prescribing information, Dr. Reddy's Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2f715e4e-b269-b935-d2c9-003cb29770be) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 558 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

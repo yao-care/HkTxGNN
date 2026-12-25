@@ -72,6 +72,29 @@ TxGNN 模型預測它可能對 **HIV 感染（HIV infectious disease）** 有效
 | [42430506](https://pubmed.ncbi.nlm.nih.gov/42430506/) | 2026 | 前臨床／體外機轉研究 | JCI insight | 評估雌激素與 Fulvestrant 對 CD4+ T 細胞 ERα 的影響，以及 HIV 潛伏逆轉劑對 ER 路徑的作用 |
 | [40343334](https://pubmed.ncbi.nlm.nih.gov/40343334/) | 2025 | 跨組學世代分析（研究對象為 HTLV-1，非 HIV） | Research square | 以系統生物學分析 HTLV-1 相關脊髓病變的疾病機轉與治療標靶，與 HIV 僅間接相關 |
 
+<!-- review:begin hk-lt-20261225-fulvestrant-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Fulvestrant 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT06065748](https://clinicaltrials.gov/study/NCT06065748) | A Study to Evaluate Efficacy and Safety of Giredestrant Compared With Fulvestrant (Plus a CDK4/6 Inhibitor), in Participants With ER-Positive, HER2-Ne… | Phase 3 | Active Not Recruiting | 1050 | Queen Mary Hospital | 2023-12-11 – 2029-02-12 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+| [NCT02437318](https://clinicaltrials.gov/study/NCT02437318) | Study Assessing the Efficacy and Safety of Alpelisib Plus Fulvestrant in Men and Postmenopausal Women With Advanced Breast Cancer Which Progressed on… | Phase 3 | Completed | 572 | Novartis Investigative Site | 2015-07-23 – 2023-06-09 |
+| [NCT06982521](https://clinicaltrials.gov/study/NCT06982521) | Phase 3 Study of RLY-2608 + Fulvestrant vs Capivasertib + Fulvestrant as Treatment for Locally Advanced or Metastatic PIK3CA-mutant HR+/HER2- Breast C… | Phase 3 | Recruiting | 540 | Gleneagles Hospital Hong Kong · Hong Kong United Oncology Centre · Queen Mary Hospital | 2025-08-26 – 2031-12-31 |
+| [NCT06016738](https://clinicaltrials.gov/study/NCT06016738) | OP-1250 (Palazestrant) vs. Standard of Care for the Treatment of ER+/HER2- Advanced Breast Cancer | Phase 3 | Active Not Recruiting | 510 | Clinical Trial Site · Clinical Trials Site | 2023-11-16 – 2028-02-29 |
+| [NCT04191499](https://clinicaltrials.gov/study/NCT04191499) | A Study Evaluating the Efficacy and Safety of Inavolisib + Palbociclib + Fulvestrant vs Placebo + Palbociclib + Fulvestrant in Participants With PIK3C… | Phase 2/3 | Active Not Recruiting | 325 | Queen Mary Hospital | 2020-01-29 – 2027-11-15 |
+| [NCT01437566](https://clinicaltrials.gov/study/NCT01437566) | Study of GDC-0941 or GDC-0980 With Fulvestrant Versus Fulvestrant in Advanced or Metastatic Breast Cancer in Participants Resistant to Aromatase Inhib… | Phase 2 | Completed | 318 | Hong Kong · Pokfulam | 2011-10 – 2016-04 |
+| [NCT06784193](https://clinicaltrials.gov/study/NCT06784193) | Phase 1 Study of OP-3136 in Advanced or Metastatic Solid Tumors | Phase 1 | Recruiting | 180 | Queen Mary Hospital | 2024-12-16 – 2027-08-30 |
+| [NCT02333370](https://clinicaltrials.gov/study/NCT02333370) | A Phase Ib Dose Escalation Study of the Combination of LEE011 With Letrozole and Dose Expansion of LEE011 With Hormonal Therapy for the Treatment of P… | Phase 1 | Completed | 88 | Novartis Investigative Site | 2015-02-04 – 2022-09-29 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 10 項，表中列出 10 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-fulvestrant-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -95,6 +118,27 @@ TxGNN 模型預測它可能對 **HIV 感染（HIV infectious disease）** 有效
 > **查核更正（2026-12-01）**：原文為「另有 3 張有效許可證（HK-68330、HK-67537、HK-66730），此處僅列出前 5 張。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-fulvestrant-1 -->
+
+<!-- review:begin hk-lf-20261225-fulvestrant-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Fulvestrant 在資料中有 9 項註冊，其中 9 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | fulvestrant | 9 |
+| 註冊證持有商 | EVER NEURO PHARMA (ASIA) LIMITED | 1 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 1 |
+| 註冊證持有商 | CHEMILLENNIUM INTERNATIONAL (HK) LIMITED | 1 |
+| 註冊證持有商 | HOVID LIMITED | 1 |
+| 註冊證持有商 | ASTRAZENECA HONG KONG LIMITED | 1 |
+| 註冊證持有商 | 其餘 4 項 | 4 |
+| 製劑類別 | 單一成分 | 9 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 9 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-fulvestrant-1 -->
 
 ## 細胞毒性
 
@@ -131,6 +175,8 @@ Fulvestrant 為荷爾蒙（內分泌）治療藥物，並非傳統細胞毒性�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
 | 2026-12-01 | 「另有 3 張有效許可證…」→「上表未列的另有…等」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 9 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 10 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

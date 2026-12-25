@@ -118,6 +118,28 @@ Isoniazid 是具殺菌作用的抗分枝桿菌藥物，一般認為其作用是�
 
 ---
 
+<!-- review:begin hk-lf-20261225-isoniazid-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Isoniazid 在資料中有 6 項註冊，其中 6 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | isoniazid | 3 |
+| 有效成分組合（註冊名單原文） | isoniazid; rifampicin | 2 |
+| 有效成分組合（註冊名單原文） | isoniazid; pyrazinamide; rifampicin | 1 |
+| 註冊證持有商 | SANOFI HONG KONG LIMITED | 3 |
+| 註冊證持有商 | DRUG PROCUREMENT & CLINIC SERVICE DIVISION OF THE DRUG OFFICE, DEPARTMENT OF HEALTH | 1 |
+| 註冊證持有商 | UNICORN LABORATORIES O/B AMERICAN UNICORN LABORATORIES LIMITED | 1 |
+| 註冊證持有商 | ATLANTIC PHARMACEUTICAL LIMITED | 1 |
+| 製劑類別 | 單一成分 | 3 |
+| 製劑類別 | 複方 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 6 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-isoniazid-1 -->
+
 ## 安全性考量
 
 - **禁忌症（知識圖譜資料，非仿單內容）**：肝衰竭、急性肝衰竭、肝病、肝炎、遺傳性紫質症／紫質症、膽囊疾病、糖尿病、糖尿病酮酸中毒、痛風、周邊神經疾病／周邊神經病變、物質濫用／依賴、慢乙醯化者。
@@ -155,6 +177,7 @@ Isoniazid 是具殺菌作用的抗分枝桿菌藥物，一般認為其作用是�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: isoniazid prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dab7b7b-a3a9-47ef-b423-134bc6970d8b) |
 | 2026-12-01 | 「另有 HK-26892，合計 6 張有效」→「上表未列的另有 HK-26892」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

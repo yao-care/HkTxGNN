@@ -79,6 +79,30 @@ TxGNN 模型預測排名第一的新適應症為**貓後天免疫缺乏症候群
 - **猿猴免疫缺乏病毒感染**（排名第 2，分數 0.9995）：有多篇獼猴 SIV/SHIV 暴露前預防研究，顯示 TDF 單用或與 Emtricitabine 併用可提供部分保護，但這些屬動物資料，支持的是原有 HIV 方向，並非新的人類適應症。
 - **伴隨共濟失調步態、無語言與皮質白質減少的神經發展障礙**（分數 0.9995）與**已過時的家族性複合型高脂血症**（分數 0.9960）：無臨床試驗、無文獻，亦無已知機轉關聯，僅為模型計算結果；後者的疾病術語已被本體論標為過時，不宜視為可行動的適應症。
 
+<!-- review:begin hk-lt-20261225-tenofovir_disoproxil-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Tenofovir Disoproxil 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03356834](https://clinicaltrials.gov/study/NCT03356834) | Change of Renal Function and Bone Mineral Density in CHB Patients Switch From TDF to TAF vs. Maintaining TDF | Phase 4 | Completed | 575 | Humanity and Health GI and Liver Centre | 2017-12-01 – 2024-10-31 |
+| [NCT00410202](https://clinicaltrials.gov/study/NCT00410202) | Entecavir Plus Adefovir Combination Therapy Versus Entecavir Monotherapy vs Therapy With Adefovir Plus Lamivudine for Chronic Hepatitis B Infected Sub… | Phase 3 | Completed | 629 | Local Institution | 2008-03 – 2012-07 |
+| [NCT00507507](https://clinicaltrials.gov/study/NCT00507507) | A Study to Compare Tenofovir DF Versus the Combination of Emtricitabine Plus Tenofovir DF for the Treatment of Chronic Hepatitis B in Patients With No… | Phase 2 | Completed | 126 | Pokfulam · Shatin · Tai Po | 2007-09 – 2012-08 |
+| [NCT04891770](https://clinicaltrials.gov/study/NCT04891770) | Study to Evaluate the Safety and Efficacy of Selgantolimod (SLGN)-Containing Combination Therapies for the Treatment of Chronic Hepatitis B (CHB) | Phase 2 | Completed | 103 | Princess Margaret Hospital (Hong Kong) · Queen Mary Hospital · Prince of Wales Hospital，另有 1 間 | 2021-08-14 – 2024-07-19 |
+| [NCT02751996](https://clinicaltrials.gov/study/NCT02751996) | A Study Evaluating the Safety, Pharmacokinetics, and Antiviral Efficacy of SB 9200 in Subjects Infected With Chronic HBV | Phase 2 | Completed | 80 | Spring Bank Pharma Research site | 2016-05 – 2020-02-10 |
+| [NCT03109730](https://clinicaltrials.gov/study/NCT03109730) | Phase 1b/2a Study of ABI-H0731 in Patients With Chronic Hepatitis B | Phase 1/2 | Completed | 38 | University of Hong Kong | 2017-06-15 – 2018-06-12 |
+| [NCT02391805](https://clinicaltrials.gov/study/NCT02391805) | A Study of Treatment With RO6864018 in Virologically Suppressed Participants With Chronic Hepatitis B Virus (HBV) Infection | Phase 2 | Completed | 31 | Queen Mary Hospital · Prince of Wales Hospital; Special Medical Clinic | 2015-05-17 – 2017-10-16 |
+| [NCT04465916](https://clinicaltrials.gov/study/NCT04465916) | Study of EYP001a to Assess Its Safety and Anti-viral Effect in CHB Patients in Combination With NA (ETV or TD) | Phase 2 | Terminated | 26 | ENYO PHARMA Investigative site HK01 | 2020-05-12 – 2021-11-25 |
+| [NCT04059198](https://clinicaltrials.gov/study/NCT04059198) | Evaluating the Safety and Efficacy of Inarigivir in Non-cirrhotic Treatment Naive Subjects Infected With Hepatitis B Virus | Phase 2 | Terminated | 5 | Queen Mary Hospital · Prince of Wales Hospital | 2019-10-10 – 2020-04-02 |
+| [NCT01728935](https://clinicaltrials.gov/study/NCT01728935) | Tenofovir in Asian Chronic Hepatitis B Patients | N/A | Completed | 141 | Department of Medicine, The University of Hong Kong, Queen Mary Hospital | 2008-04 – 2013-03 |
+| [NCT01918631](https://clinicaltrials.gov/study/NCT01918631) | A Randomized Controlled Trial on the Efficacy of Tenofovir Disoproxil Fumarate (TDF)-Switch Therapy in Chronic Hepatitis B Patients With Incomplete Re… | N/A | Completed | 36 | Prince of Wales Hospital | 2013-08 – 2017-01-31 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 11 項，表中列出 11 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-tenofovir_disoproxil-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表。許可證資料未載明核准適應症與劑型。以下列出 5 張主要許可證：
@@ -102,6 +126,33 @@ TxGNN 模型預測排名第一的新適應症為**貓後天免疫缺乏症候群
 上表列出其中 5 張（共 26 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-tenofovir_disoproxil-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Tenofovir Disoproxil 在資料中有 26 項註冊，其中 26 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | tenofovir disoproxil fumarate | 15 |
+| 有效成分組合（註冊名單原文） | emtricitabine; tenofovir disoproxil fumarate | 6 |
+| 有效成分組合（註冊名單原文） | efavirenz; emtricitabine; tenofovir disoproxil fumarate | 2 |
+| 有效成分組合（註冊名單原文） | tenofovir disoproxil (as succinate) | 1 |
+| 有效成分組合（註冊名單原文） | doravirine; lamivudine; tenofovir disoproxil fumarate | 1 |
+| 有效成分組合（註冊名單原文） | emtricitabine; tenofovir disoproxil (as succinate) | 1 |
+| 註冊證持有商 | GILEAD SCIENCES HONG KONG LIMITED | 4 |
+| 註冊證持有商 | JACOBSON MARKETING LIMITED | 2 |
+| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 2 |
+| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 2 |
+| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 2 |
+| 註冊證持有商 | 其餘 13 項 | 14 |
+| 製劑類別 | 單一成分 | 16 |
+| 製劑類別 | 複方 | 10 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 26 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-tenofovir_disoproxil-1 -->
 
 ## 安全性考量
 
@@ -134,6 +185,8 @@ TxGNN 模型預測排名第一的新適應症為**貓後天免疫缺乏症候群
 |------|------|------|------|
 | 2026-11-24 | 「已整理的許可證共 20 張，皆為單一成分、有效狀態，實際總數至少 20 張，清單」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Viread (tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 26 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 11 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

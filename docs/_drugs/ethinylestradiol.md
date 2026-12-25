@@ -105,6 +105,33 @@ ChEMBL（EMBL-EBI）收錄的 Ethinylestradiol 作用機轉（非官方翻譯）
 
 ---
 
+<!-- review:begin hk-lf-20261225-ethinylestradiol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ethinylestradiol 在資料中有 18 項註冊，其中 18 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | ethinyloestradiol; levonorgestrel | 4 |
+| 有效成分組合（註冊名單原文） | cyproterone acetate; ethinyloestradiol | 4 |
+| 有效成分組合（註冊名單原文） | drospirenone; ethinyloestradiol | 3 |
+| 有效成分組合（註冊名單原文） | desogestrel; ethinyloestradiol | 3 |
+| 有效成分組合（註冊名單原文） | drospirenone; ethinyloestradiol; lactose | 2 |
+| 有效成分組合（註冊名單原文） | ethinyloestradiol; gestodene | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 1 項 | 1 |
+| 註冊證持有商 | BAYER HEALTHCARE LIMITED | 5 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 3 |
+| 註冊證持有商 | MEKIM LTD | 2 |
+| 註冊證持有商 | UNITED ITALIAN CORP (HK) LTD | 2 |
+| 註冊證持有商 | ORGANON HONG KONG LIMITED | 2 |
+| 註冊證持有商 | 其餘 4 項 | 4 |
+| 製劑類別 | 複方 | 18 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 18 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-ethinylestradiol-1 -->
+
 ## 安全性考量
 
 - **知識圖譜所列禁忌疾病**（來自藥物－疾病禁忌關聯，非仿單文字）：高血壓、癲癇、焦慮症、卟啉症、腎臟疾病、肝臟疾病、膽囊疾病、高血糖、充血性心衰竭、腎上腺皮質功能不全（Addison 病）、甲狀腺功能低下、全身性紅斑狼瘡、氣喘、糖尿病（含酮酸中毒）、良性攝護腺增生、高鈣血症等。
@@ -142,6 +169,7 @@ ChEMBL（EMBL-EBI）收錄的 Ethinylestradiol 作用機轉（非官方翻譯）
 |------|------|------|------|
 | 2026-12-01 | 「香港共有 18 張有效的單方許可證，以下列出 5 張主要許可證（許可證資料中未提」→「香港含本藥成分的許可證皆為複方（張數與有效張數見」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-12-01 修訂，前版保留於紀錄） | [ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 18 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

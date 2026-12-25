@@ -81,6 +81,28 @@ TxGNN 模型預測它可能對**心臟纖維肉瘤 (Heart Fibrosarcoma)** 有效
 
 ---
 
+<!-- review:begin hk-lt-20261225-imatinib-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Imatinib 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01742299](https://clinicaltrials.gov/study/NCT01742299) | Study to Allow Access to Imatinib for Patients Who Are on Imatinib Treatment in a Novartis-sponsored Study and Are Benefiting From the Treatment as Ju… | Phase 4 | Completed | 155 | Novartis Investigative Site | 2013-03-26 – 2026-04-20 |
+| [NCT00471497](https://clinicaltrials.gov/study/NCT00471497) | A Study of Imatinib Versus Nilotinib in Adult Patients With Newly Diagnosed Philadelphia Chromosome Positive (Ph+) Chronic Myelogenous Leukemia in Chr… | Phase 3 | Completed | 846 | Novartis Investigative Site | 2007-07-31 – 2019-08-21 |
+| [NCT00785785](https://clinicaltrials.gov/study/NCT00785785) | A Study of Nilotinib Versus Imatinib in GIST Patients | Phase 3 | Completed | 644 | Novartis Investigative Site | 2009-03 – 2014-10 |
+| [NCT00574873](https://clinicaltrials.gov/study/NCT00574873) | Compare Bosutinib To Imatinib In Subjects With Newly Diagnosed Chronic Phase Philadelphia Chromosome Positive CML | Phase 3 | Completed | 502 | Prince Of Wales Hospital | 2008-02-05 – 2015-05-27 |
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | Hong Kong Children's Hospital | 2017-08-08 – 2034-09-30 |
+| [NCT01650805](https://clinicaltrials.gov/study/NCT01650805) | Ponatinib in Newly Diagnosed Chronic Myeloid Leukemia (CML) (EPIC) | Phase 3 | Terminated | 307 | Prince of Wales Hospital, Site #974 · Queen Mary Hospital, Site #973 | 2012-06 – 2013-10 |
+| [NCT00372567](https://clinicaltrials.gov/study/NCT00372567) | Safety And Effectiveness Of Daily Dosing With Sunitinib Or Imatinib In Patients With Gastrointestinal Stromal Tumors | Phase 3 | Terminated | 69 | Pfizer Investigational Site | 2007-06 – 2009-11 |
+| [NCT07493408](https://clinicaltrials.gov/study/NCT07493408) | Asciminib & Standard-of-Care Integration in Maintenance Therapy for POST Allogeneic Stem Cell Transplant (Allo-HSCT) of Patient With Ph+ B-ALL or Blas… | Phase 2 | Not Yet Recruiting | 45 | The University of Hong Kong | 2026-03-30 – 2037-12-31 |
+| [NCT03241199](https://clinicaltrials.gov/study/NCT03241199) | The Efficacy and Safety of Induction-Maintenance Protocol for Patients With Chronic Myelogenous Leukaemia | Phase 2 | Unknown | 15 | The University of Hong Kong | 2017-08-01 – 2021-01-01 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 9 項，表中列出 9 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-imatinib-1 -->
+
 ## 香港上市資訊
 
 香港含本藥成分的許可證皆為單一成分（無複方；張數與狀態見本頁快速總覽與「香港上市資訊」的許可證表），以下列出部分主要許可證。資料中未提供劑型與核准適應症文字。
@@ -106,6 +128,27 @@ TxGNN 模型預測它可能對**心臟纖維肉瘤 (Heart Fibrosarcoma)** 有效
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin hk-lf-20261225-imatinib-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Imatinib 在資料中有 18 項註冊，其中 18 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | imatinib (as mesilate) | 18 |
+| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 2 |
+| 註冊證持有商 | DKSH HONG KONG LIMITED | 2 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 2 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 2 |
+| 註冊證持有商 | SINO PACIFIC PHARMA COMPANY LIMITED | 2 |
+| 註冊證持有商 | 其餘 6 項 | 8 |
+| 製劑類別 | 單一成分 | 18 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 18 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-imatinib-1 -->
 
 ## 細胞毒性
 
@@ -159,6 +202,8 @@ TxGNN 模型預測它可能對**心臟纖維肉瘤 (Heart Fibrosarcoma)** 有效
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b) |
 | 2026-12-01 | 「18 張有效單一成分（無複方、無已註銷）」→「皆為單一成分（無複方）」＋指向表 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 18 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 9 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

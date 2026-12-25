@@ -69,6 +69,27 @@ TxGNN 模型（深度學習）的分數雖高 (0.9992)，但該分數可能反�
 
 目前無相關文獻。
 
+<!-- review:begin hk-lt-20261225-insulin_aspart-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Insulin Aspart 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02582242](https://clinicaltrials.gov/study/NCT02582242) | Comparing Efficacy and Safety of Thrice Daily Versus Twice Daily NovoMix® 30 (Biphasic Insulin Aspart 30) in Subjects With Type 2 Diabetes Inadequatel… | Phase 4 | Completed | 437 | Novo Nordisk Investigational Site | 2015-10-19 – 2017-04-18 |
+| [NCT00605111](https://clinicaltrials.gov/study/NCT00605111) | Efficacy and Safety of Biphasic Insulin Aspart 30 in Subjects With Type 2 Diabetes | Phase 4 | Completed | 193 | Novo Nordisk Investigational Site | 2003-12 – 2004-10 |
+| [NCT00972283](https://clinicaltrials.gov/study/NCT00972283) | Comparison of NN1250 With Insulin Glargine Plus Insulin Aspart With/Without Metformin and With/Without Pioglitazone in Type 2 Diabetes | Phase 3 | Completed | 1006 | Novo Nordisk Investigational Site | 2009-09-01 – 2010-10-28 |
+| [NCT00331604](https://clinicaltrials.gov/study/NCT00331604) | Safety and Efficacy of Inhaled Insulin in Type 2 Diabetes | Phase 3 | Terminated | 618 | Novo Nordisk Investigational Site | 2006-08-31 – 2008-05-05 |
+| [NCT01059812](https://clinicaltrials.gov/study/NCT01059812) | A Pan Asian Trial Comparing Efficacy and Safety of NN5401 and Biphasic Insulin Aspart 30 in Type 2 Diabetes | Phase 3 | Completed | 424 | Novo Nordisk Investigational Site | 2010-02-01 – 2010-12-23 |
+| [NCT00600626](https://clinicaltrials.gov/study/NCT00600626) | Basal Bolus of Insulin Aspart Including Insulin NPH and Biphasic Insulin Aspart in Type 2 Diabetes | Phase 3 | Completed | 394 | Novo Nordisk Investigational Site | 2004-01 – 2004-07 |
+| [NCT04588259](https://clinicaltrials.gov/study/NCT04588259) | Research Study to Compare a New Medicine "Fast-acting Insulin Aspart" to Another Medicine "Insulin Aspart" in Chinese People With Diabetes | Phase 3 | Completed | 331 | Master Centre for Hong Kong · Prince of Wales Hospital | 2020-10-09 – 2022-08-05 |
+| [NCT04698018](https://clinicaltrials.gov/study/NCT04698018) | A Research Study to Look at How Faster Aspart Works in Chinese People With Type 1 Diabetes or Type 2 Diabetes | Phase 1 | Completed | 23 | Phase 1 Clinical Trial Centre | 2021-04-20 – 2022-07-22 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 8 項，表中列出 8 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-insulin_aspart-1 -->
+
 ## 香港上市資訊
 
 資料顯示香港含本藥成分的許可證包括單一成分與複方製劑（張數與有效張數見本頁快速總覽與「香港上市資訊」的許可證表）。以下列出 5 張主要許可證（許可證資料未提供劑型與核准適應症文字）：
@@ -92,6 +113,26 @@ TxGNN 模型（深度學習）的分數雖高 (0.9992)，但該分數可能反�
 上表列出其中 5 張（共 14 張）。
 
 <!-- licenses:end -->
+
+<!-- review:begin hk-lf-20261225-insulin_aspart-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Insulin Aspart 在資料中有 14 項註冊，其中 14 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | insulin aspart | 8 |
+| 有效成分組合（註冊名單原文） | insulin aspart; insulin degludec | 3 |
+| 有效成分組合（註冊名單原文） | insulin aspart; insulin aspart protamine | 3 |
+| 註冊證持有商 | NOVO NORDISK HONG KONG LIMITED | 13 |
+| 註冊證持有商 | PRIMEDICA LIMITED | 1 |
+| 製劑類別 | 單一成分 | 8 |
+| 製劑類別 | 複方 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 14 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-insulin_aspart-1 -->
 
 ## 安全性考量
 
@@ -134,6 +175,8 @@ TxGNN 模型（深度學習）的分數雖高 (0.9992)，但該分數可能反�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Novolog Mix 70/30 (insulin aspart) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66da64f7-ca50-47d2-95fa-de37005eef85) |
 | 2026-11-24 | 「資料顯示香港共有 14 張有效的單一成分許可證，皆為有效狀態。」→「資料顯示香港含本藥成分的許可證包括單一成分與複方製劑（張數與」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 14 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 8 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

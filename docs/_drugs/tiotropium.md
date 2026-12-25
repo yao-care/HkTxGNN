@@ -84,6 +84,23 @@ TxGNN 模型預測它可能對**呼吸道畸形 (respiratory malformation)** 有
 | [40850565](https://pubmed.ncbi.nlm.nih.gov/40850565/) | 2025 | 前臨床／機轉研究 | Chemico-Biological Interactions | 小鼠接觸有機磷神經毒劑後，膽鹼訊號失調導致呼吸功能障礙的機轉 |
 | [33787023](https://pubmed.ncbi.nlm.nih.gov/33787023/) | 2021 | 個案報告 | Rev Fac Cienc Med (Córdoba) | 漏斗胸年輕患者感染 COVID-19，肺功能改變可能使病情加重 |
 
+<!-- review:begin hk-lt-20261225-tiotropium-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Tiotropium 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01397890](https://clinicaltrials.gov/study/NCT01397890) | Efficacy and Tolerability of Symbicort as an add-on Treatment to Spiriva Compare With Spiriva Alone in Patients With Severe Chronic Obstructive Pulmon… | Phase 4 | Completed | 793 | Research Site | 2011-07 – 2013-06 |
+| [NCT02296138](https://clinicaltrials.gov/study/NCT02296138) | Comparing the Efficacy of Tiotropium + Olodaterol (5/5 µg) Fixed Dose Combination (FDC) Over Tiotropium 5µg in Reducing Moderate to Severe Exacerbatio… | Phase 3 | Completed | 7903 | 1237.19.85201 Boehringer Ingelheim Investigational Site · 1237.19.85202 Boehringer Ingelheim Investigational Site · 1237.19.85203 Boehringer Ingelheim Investigational Site | 2015-01-13 – 2017-03-29 |
+| [NCT00144339](https://clinicaltrials.gov/study/NCT00144339) | Evaluation of the Long- Term Effects of Spiriva on Lung Function in COPD Patients | Phase 3 | Completed | 5993 | 205.235.1401 Boehringer Ingelheim Investigational Site · 205.235.1403 Boehringer Ingelheim Investigational Site · 205.235.1402 Boehringer Ingelheim Investigational Site，另有 1 間 | 2002-12 |
+| [NCT00387088](https://clinicaltrials.gov/study/NCT00387088) | Tiotropium / Respimat One Year Study in COPD. | Phase 3 | Completed | 3991 | 205.372.85203 Boehringer Ingelheim Investigational Site · 205.372.85201 Boehringer Ingelheim Investigational Site | 2006-09 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 4 項，表中列出 4 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-tiotropium-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -102,6 +119,24 @@ TxGNN 模型預測它可能對**呼吸道畸形 (respiratory malformation)** 有
 > **查核更正（2026-12-01）**：原文為「目前 4 張許可證皆為有效狀態。」。已更正：原句寫死許可證張數或狀態，衞生署藥物辦公室的註冊名單每週更新，這類說法會隨之過時，因此改為不寫死張數與狀態（2026-12-01 查核）；最新張數與各許可證狀態見本頁快速總覽與「香港上市資訊」的許可證表。依據：[衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)。
 
 <!-- review:end hk-lic-20261201s-tiotropium-1 -->
+
+<!-- review:begin hk-lf-20261225-tiotropium-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Tiotropium 在資料中有 4 項註冊，其中 4 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | tiotropium (as bromide) | 3 |
+| 有效成分組合（註冊名單原文） | olodaterol (as hydrochloride); tiotropium (as bromide) | 1 |
+| 註冊證持有商 | BOEHRINGER INGELHEIM (HK) LTD | 4 |
+| 製劑類別 | 單一成分 | 3 |
+| 製劑類別 | 複方 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 4 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-tiotropium-1 -->
 
 ## 安全性考量
 
@@ -145,6 +180,8 @@ TxGNN 模型預測它可能對**呼吸道畸形 (respiratory malformation)** 有
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
 | 2026-12-01 | 「目前 4 張皆有效」→ 刪除 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 4 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

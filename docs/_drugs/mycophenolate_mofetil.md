@@ -86,6 +86,25 @@ Mycophenolate Mofetil 的活性代謝物 mycophenolic acid 會抑制 IMPDH，使
 | [20840478](https://pubmed.ncbi.nlm.nih.gov/20840478/) | 2010 | 回溯性研究 | Am J Transplant | 27 名 HIV 感染者腎臟移植，免疫抑制方案含 MMF |
 | [19112763](https://pubmed.ncbi.nlm.nih.gov/19112763/) | 2008 | 病例報告 | J Drugs Dermatol | HIV 患者的乾癬與乾癬性關節炎以 MMF 治療，安全且有效 |
 
+<!-- review:begin hk-lt-20261225-mycophenolate_mofetil-1 -->
+
+## 在香港登記的臨床試驗
+
+下表列出 ClinicalTrials.gov 上以 Mycophenolate Mofetil 為介入措施、而且至少有一個試驗機構在香港的介入性臨床試驗。這張表跟本頁「臨床試驗證據」一節不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是「本藥在香港有沒有登記試驗」。試驗名稱與機構名稱照登記資料原文，沒有翻譯。試驗有登記不等於療效已經確立，也不會改變本頁的證據等級或建議。
+
+| 登記號 | 試驗名稱 | 試驗分期 | 狀態 | 收案人數 | 香港的試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01363752](https://clinicaltrials.gov/study/NCT01363752) | A Study Looking at Kidney Function in Kidney Transplant Recipients Who Are Taking Anti-rejection Medication Including Tacrolimus and With or Without S… | Phase 4 | Completed | 853 | 5441 | 2011-03-08 – 2013-09-18 |
+| [NCT01714817](https://clinicaltrials.gov/study/NCT01714817) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 3 | Terminated | 695 | Local Institution | 2013-01-22 – 2018-05-30 |
+| [NCT00430677](https://clinicaltrials.gov/study/NCT00430677) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 2/3 | Terminated | 423 | Local Institution | 2007-06 – 2011-08 |
+| [NCT02630628](https://clinicaltrials.gov/study/NCT02630628) | Efficacy and Safety of Tacrolimus Versus Mycophenolate in Lupus Nephritis | Phase 3 | Completed | 130 | The University of Hong Kong | 2015-12-05 – 2024-12-27 |
+| [NCT01499355](https://clinicaltrials.gov/study/NCT01499355) | BIIB023 Proof-of-Concept Study in Participants With Lupus Nephritis | Phase 2 | Terminated | 276 | Research Site | 2012-07 – 2015-12 |
+| [NCT01930890](https://clinicaltrials.gov/study/NCT01930890) | BIIB023 Long-Term Extension Study in Subjects With Lupus Nephritis | Phase 2 | Terminated | 87 | Research Site | 2013-11 – 2016-01 |
+
+資料來源：ClinicalTrials.gov（篩選條件 AREA[LocationCountry]Hong Kong AND AREA[StudyType]INTERVENTIONAL），共 6 項，表中列出 6 項，依試驗分期與收案人數排序。查核日期：2026-12-25
+
+<!-- review:end hk-lt-20261225-mycophenolate_mofetil-1 -->
+
 ## 香港上市資訊
 
 <!-- licenses:begin -->
@@ -109,6 +128,27 @@ Mycophenolate Mofetil 的活性代謝物 mycophenolic acid 會抑制 IMPDH，使
 > **查核更正（2026-11-24）**：原文為「本次整理至少有 20 張有效的單一成分許可證，清單可能不完整。」。已更正：本頁資料原本只收錄部分註冊（最多 20 張），2026-11-17 依本站原本的收錄規則（成分對 DrugBank ID，單方、複方都收）對衞生署藥物辦公室註冊名單補齊本藥全部註冊；含本藥成分的許可證皆為單一成分，張數見本頁快速總覽與許可證表（2026-11-17 核對）。依據：[衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)。
 
 <!-- review:end hk-lic-20261117-mycophenolate_mofetil-1 -->
+
+<!-- review:begin hk-lf-20261225-mycophenolate_mofetil-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Mycophenolate Mofetil 在資料中有 22 項註冊，其中 21 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | mycophenolate mofetil | 21 |
+| 註冊證持有商 | ROCHE HONG KONG LIMITED | 4 |
+| 註冊證持有商 | CHEMILLENNIUM INTERNATIONAL (HK) LIMITED | 3 |
+| 註冊證持有商 | HIND WING CO LTD | 2 |
+| 註冊證持有商 | HOVID LIMITED | 2 |
+| 註冊證持有商 | I & C (HONG KONG) LIMITED | 2 |
+| 註冊證持有商 | 其餘 5 項 | 8 |
+| 製劑類別 | 單一成分 | 21 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 21 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-mycophenolate_mofetil-1 -->
 
 ## 安全性考量
 
@@ -140,6 +180,8 @@ Mycophenolate Mofetil 的活性代謝物 mycophenolic acid 會抑制 IMPDH，使
 |------|------|------|------|
 | 2026-11-24 | 「本次整理至少有 20 張有效的單一成分許可證，清單可能不完整。」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 21 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2026-12-25 | 在香港登記的臨床試驗 6 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

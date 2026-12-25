@@ -91,6 +91,34 @@ TxGNN 模型預測它可能對**慢性萎縮性肢端皮膚炎 (Acrodermatitis C
 
 <!-- licenses:end -->
 
+<!-- review:begin hk-lf-20261225-phenol-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Phenol 在資料中有 21 項註冊，其中 21 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | camphor; menthol; phenol; salicylic acid | 5 |
+| 有效成分組合（註冊名單原文） | phenol; salicylic acid | 3 |
+| 有效成分組合（註冊名單原文） | benzoic acid; menthol; phenol; salicylic acid | 2 |
+| 有效成分組合（註冊名單原文） | benzoic acid; camphor; menthol; phenol; salicylic acid | 2 |
+| 有效成分組合（註冊名單原文） | benzoic acid; borneol; menthol; phenol; salicylic acid | 2 |
+| 有效成分組合（註冊名單原文） | phenol | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 6 項 | 6 |
+| 註冊證持有商 | MEYER PHARMACEUTICALS LTD | 7 |
+| 註冊證持有商 | MARCHING PHARMACEUTICAL LIMITED | 5 |
+| 註冊證持有商 | ADVANCE PHARMACEUTICAL COMPANY LIMITED | 3 |
+| 註冊證持有商 | VANTONE MEDICAL SUPPLIES CO LTD | 1 |
+| 註冊證持有商 | MEDIPHARMA LTD | 1 |
+| 註冊證持有商 | 其餘 4 項 | 4 |
+| 製劑類別 | 複方 | 20 |
+| 製劑類別 | 單一成分 | 1 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 21 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-phenol-1 -->
+
 ## 安全性考量
 
 - **知識圖譜中記錄的禁忌關聯**（非仿單內容）：癲癇、肝病、膽囊疾病、糖尿病、糖尿病酮酸中毒、嗜中性白血球低下、顆粒球缺乏症、心臟傳導疾病、呼吸衰竭、周邊血管疾病、消化性潰瘍、癌症、淋巴瘤、疱疹與巨細胞病毒感染等。
@@ -121,6 +149,7 @@ TxGNN 模型預測它可能對**慢性萎縮性肢端皮膚炎 (Acrodermatitis C
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-11-24 | 「以下為資料中列出的部分許可證（共至少 20 張，皆為單一成分、有效狀態；資料未提」→「以下為資料中列出的部分許可證（含本藥成分的許可證包括單一成分」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 21 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

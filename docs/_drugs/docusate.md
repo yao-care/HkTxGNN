@@ -106,6 +106,34 @@ Plummer-Vinson 症候群的特徵是缺鐵性貧血合併吞嚥困難與食道�
 
 ---
 
+<!-- review:begin hk-lf-20261225-docusate-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Docusate 在資料中有 10 項註冊，其中 10 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | docusate sodium | 3 |
+| 有效成分組合（註冊名單原文） | ascorbic acid; docusate sodium | 2 |
+| 有效成分組合（註冊名單原文） | docusate sodium; sennoside B | 1 |
+| 有效成分組合（註冊名單原文） | bisacodyl; docusate sodium; pyridoxine hydrochloride | 1 |
+| 有效成分組合（註冊名單原文） | bisacodyl; docusate sodium; sennosides | 1 |
+| 有效成分組合（註冊名單原文） | chloramphenicol; docusate sodium; hydrocortisone; phenazone | 1 |
+| 有效成分組合（註冊名單原文） | 其餘 1 項 | 1 |
+| 註冊證持有商 | TRENTON-BOMA LTD | 2 |
+| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 2 |
+| 註冊證持有商 | NATIONAL PHARMACEUTICAL CO LTD | 2 |
+| 註冊證持有商 | ASPEN PHARMACARE ASIA LIMITED O/B ASPEN PHARMACARE ASIA LIMITED | 1 |
+| 註冊證持有商 | SATO PHARMACEUTICAL (HK) CO LTD | 1 |
+| 註冊證持有商 | 其餘 2 項 | 2 |
+| 製劑類別 | 複方 | 7 |
+| 製劑類別 | 單一成分 | 3 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 10 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-docusate-1 -->
+
 ## 安全性考量
 
 - **圖譜標示的禁忌疾病**（來自知識圖譜，非仿單內容）：消化性潰瘍、鉀缺乏症、鐮狀細胞貧血、遺傳性胎兒血紅素持續存在症、原發性高草酸尿症、遺傳性血色素沉著症、含鐵血黃素沉積症、鐵代謝疾病、Wilson 病、潰瘍性結腸炎、發炎性腸道疾病、溶血性貧血、闌尾炎、慢性萎縮性胃炎、Leber 遺傳性視神經病變、腸胃炎。
@@ -142,6 +170,7 @@ Plummer-Vinson 症候群的特徵是缺鐵性貧血合併吞嚥困難與食道�
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1477036 (docusate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1477036) |
 | 2026-12-01 | 「共 10 張有效，列前 5 張」→ 刪除 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 10 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 

@@ -73,6 +73,31 @@ evidence_level: N/A
 
 ---
 
+<!-- review:begin hk-lf-20261225-norethisterone-1 -->
+
+## 香港註冊資料的事實摘要
+
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Norethisterone 在資料中有 12 項註冊，其中 12 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+
+| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
+|------|------|------|
+| 有效成分組合（註冊名單原文） | estradiol; norethisterone acetate | 6 |
+| 有效成分組合（註冊名單原文） | norethisterone (as acetate) | 2 |
+| 有效成分組合（註冊名單原文） | norethisterone acetate | 2 |
+| 有效成分組合（註冊名單原文） | norethisterone | 2 |
+| 註冊證持有商 | NOVO NORDISK HONG KONG LIMITED | 4 |
+| 註冊證持有商 | SYNMOSA BIOPHARMA (HONG KONG) COMPANY LIMITED | 3 |
+| 註冊證持有商 | PRIMAL CHEMICAL CO LTD | 1 |
+| 註冊證持有商 | STAR MEDICAL SUPPLIES LTD | 1 |
+| 註冊證持有商 | HITPHARM PHARMACEUTICAL CO LTD | 1 |
+| 註冊證持有商 | 其餘 2 項 | 2 |
+| 製劑類別 | 單一成分 | 6 |
+| 製劑類別 | 複方 | 6 |
+
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 12 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+
+<!-- review:end hk-lf-20261225-norethisterone-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自藥物－疾病關聯資料，並非仿單原文）：高血壓、癲癇、焦慮症、卟啉症、腎臟疾病、肝臟疾病、膽囊疾病、高血糖／糖尿病、高三酸甘油脂血症、高鈣血症、甲狀腺功能低下、系統性紅斑狼瘡、氣喘、女性乳癌等。
@@ -95,6 +120,7 @@ evidence_level: N/A
 | 查核日期 | 項目 | 處理 | 依據 |
 |------|------|------|------|
 | 2026-12-01 | 「另有 7 張有效…均有效」→「上表未列的另含…」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
+| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 12 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 
