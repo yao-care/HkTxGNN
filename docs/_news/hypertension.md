@@ -3,9 +3,9 @@ layout: default
 title: "高血壓 (hypertension) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "高血壓 (hypertension) 的相關健康新聞報導。10 則新聞、7 個相關藥物。"
+description: "高血壓 (hypertension) 的相關健康新聞報導。11 則新聞、7 個相關藥物。"
 permalink: /news/hypertension/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # 高血壓 (hypertension) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="高血壓 (hypertension) 有什麼相關新聞？">
-<strong>高血壓 (hypertension)</strong> 目前有 <strong>10 則</strong>相關新聞報導，7 個相關藥物。
+<strong>高血壓 (hypertension)</strong> 目前有 <strong>11 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [高血壓控制率僅14%！史瓦帝尼缺心臟科醫師 北醫附醫16醫跨海接力救心](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TaEwzbmRiMUgtMW80UmhHdmktNk15SWJNd1ZxUjFkOHMxVENfT1ZlSDItSWRteFdGcHdVUHVfLVNtVnhtckQ4UVNBOE5xcE5u0gFWQVVfeXFMT1FiRC1HeTdud3Z3dXAzVnFLenVaSVBhOWZkMWFUNHVWNERIa2pzUXhhUnRlTFZfb1Axb2QyZGs1eElINDVyek4xcV9oTmpxbkN4cTFBOFE?oc=5)
+
+2026-12-24
+
+來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TaEwzbmRiMUgtMW80UmhHdmktNk15SWJNd1ZxUjFkOHMxVENfT1ZlSDItSWRteFdGcHdVUHVfLVNtVnhtckQ4UVNBOE5xcE5u0gFWQVVfeXFMT1FiRC1HeTdud3Z3dXAzVnFLenVaSVBhOWZkMWFUNHVWNERIa2pzUXhhUnRlTFZfb1Axb2QyZGs1eElINDVyek4xcV9oTmpxbkN4cTFBOFE?oc=5)
+
+---
 
 ### [三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管](https://news.google.com/rss/articles/CBMiqgNBVV95cUxQNHBKc00tdTZ4OTdvTzQxNWtzcktzTUJYRGpPeVIwYXVfdjUzV3hrNnE1MVFSenFKMXUzUlgwVXpyRVM1elJWT0lVRk9xQ3R5dUhhV1lUOWJXdC1GOHZwNVFUR2dDNjJHQkJtWW9pek1FcWFYdXdScmRJbzYwLXVxUlhhUVU1ZzBjS29JNm1OM2R5ZEl0WUFWaFNEVGVkMXlYMTZ0dUpXMlNBd1JFQWZxVGhBc0tTWklkaHVNeVpQemNHTnFPeXppdXlpQnpZcmZDZG9LU2pTczZsbjlTZ3hPR1poalJlekNwWkJKZHhBWDhVZkZCUzdTX1BiTjZaX09KUDItZE4ydTlwSTd6TXk3VXVDd1IweC0xaXNucXRPb1Bfa3h4cy0xWURCcjU0VHV1RXc5MWNVMXRaTUlmS2JQVWFWcDdiY1JhdnkzeFhuV2tBSjJjSkRHa0RxbzZ0S3BoaVctNUpLUXdvYUJDTUxwbHNiNVpLNThaQldKUng1Y1dPVDlSNm5qWjFJUmlRbFFkYzRULVhDbmFoNnp0REtGMHdsOU1NX2ptbWc?oc=5)
 

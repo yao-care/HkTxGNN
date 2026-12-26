@@ -74,6 +74,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [乳癌康復者心血管風險恐遭嚴重低估 研究指現行預測模型失準近半 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPRFQ5OXdXWnk1bmlkcjJUMEtYRDdPakp6MV9EWmlEOVJYMldVaFZBSmRkYjNlOUlEdXNicE51QjBlOE0yeHBXa2g5Um15QjVCTHJfTFN0dnptM1c4VzJQY05WU3ZDV2NQVUpDQjN2dEl6QTRxNWNuQjNlYTRMSHplbjdQYi1ybFhSdkNqV3hremp1aHBTSjlndjBxMEVwa09CYVZNMnJSVXl6blVBblpzU0NQVHc0MnNPRXRqNGhpM0VQbWR6V1lLbVFzMS1ibnlBbFYtb2k4Qy1TWll2MWpURXRnWExucFNMTm1FYmxXbV96UjVDX2txSGtjZWczTnMzRnctazZaaWUwYzZkT1oyUHRuRTlPVmdrR1lsejFGNDhqV1p6alhoMERuc21IeHhKckNXQUMyOGJxTmFFTV9oZ1ZMRGQ5NVhxYk5ldVhGNklHc1RINnc4MUo4YVpHblhhUmxMUnFVbUpOdWJWdGltOGN5amotdHRhVV9QZzZRdWNuRVctaTVfUllPel9QbmZmSEZPd1dyLU1zSHdWYklHZUNUNDQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPRFQ5OXdXWnk1bmlkcjJUMEtYRDdPakp6MV9EWmlEOVJYMldVaFZBSmRkYjNlOUlEdXNicE51QjBlOE0yeHBXa2g5Um15QjVCTHJfTFN0dnptM1c4VzJQY05WU3ZDV2NQVUpDQjN2dEl6QTRxNWNuQjNlYTRMSHplbjdQYi1ybFhSdkNqV3hremp1aHBTSjlndjBxMEVwa09CYVZNMnJSVXl6blVBblpzU0NQVHc0MnNPRXRqNGhpM0VQbWR6V1lLbVFzMS1ibnlBbFYtb2k4Qy1TWll2MWpURXRnWExucFNMTm1FYmxXbV96UjVDX2txSGtjZWczTnMzRnctazZaaWUwYzZkT1oyUHRuRTlPVmdrR1lsejFGNDhqV1p6alhoMERuc21IeHhKckNXQUMyOGJxTmFFTV9oZ1ZMRGQ5NVhxYk5ldVhGNklHc1RINnc4MUo4YVpHblhhUmxMUnFVbUpOdWJWdGltOGN5amotdHRhVV9QZzZRdWNuRVctaTVfUllPel9QbmZmSEZPd1dyLU1zSHdWYklHZUNUNDQ?oc=5)
+
+---
+
 ### [乳癌迎標靶新時代 抗體藥物複合體改寫微量表現治療策略 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOcFc5N2Z1ajl4bkltUnRfX000ekVWZFdKc0JiLXYzNWdPVUZkQjVoRGgwZWlvaWVTVWtlbF9vN0RXYlpJUGZrTFd5TDdlazlvVHhNMzRBZ2lnUk1SQ3Y3Unkta0tVanlaektvM1JwZ3RMZDdYRm14WW03dXE3TWtnY245Z2NOUkxSYUVRaC1DbzZ0Yl9lUnpRemtBR1B3TkYxMjRYbHBuQTRnakNITF84LXNKUFFTN1VUeHdTdkNHSWJ2OFFYSWFYLW9fdURwUFNiQjZFNEQ3bWlXckpDRTI2eDJZVFBSb1Z5bzZvYVIyUlN6Wl8xSXAyTE9PRl93X2RDMERjVzJoSjUwWmNuY2NPQ3ZHcmx0cU1CSjAzWXBOcnd6YmZqY1R3MDdxdVpiWUVEOVQtbmhfb1NWMHFlbk5kVWJOdjNqeWl1ODR6a2trdE1jaDRXS1pPVHVPREhfX2YwNk54b1lUTERIZ1VZc09RQ05PdjE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">乳癌</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxNa1ZvQzJXaGh5a2pqWEQwdlFrVkJLTk1PdDkweFRqMmNOdFd1aTIxVDdjR25yVXUySDlpUjZIbldxcGw1Y1FRNHdWc2g3d2RkTmJHZmtYd0l0QlVPWGJrMXFQU19DZzZlWC1zb1ByMWt0ZHZvWG56YTJnZnBYUDhkaFpPVWJveEVXVlF6a3lJZWhnOGlBbWU0enJYUEZ3V0p1a2t3UGpseVJ3anlRTXBXaHktQmlBbXZwQWZwNGpQUnNYczNKNVJkbWpTS1N1bDNhWWpBQzRPZWN6SVMyM1pWX1IyaWRZbGNlRDZRX0FzQ0NnQW04N245cmMzVno5dnAwWThMR1BFV182cEU4MUt5NGZLbGVrSFI2VVpzV18tX2pqd2ZfbWJBcUwxRjZQcC1Rd1VyS2J3dGxDM21oVEtVLVY5bHYtdzhXYS1NNWMzc0F1bzl6WndOMkRPcFdGb2hQdGxZbkt1Q1I1OGtad0lOaGdiLWdBaDQ?oc=5)
-
----
-
-### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMDdWWDJ6V1hYMWVLQ0h1TmZPYWJpbUdjd253MEVuV2w1b0N5U0VpZVN4bUQwS25IdmktS1ppWk10V3dDYnNiRV9EMW9FZ1BCVl9VanJJUmZfcFRteEtiMnRYUQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [Now 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMDdWWDJ6V1hYMWVLQ0h1TmZPYWJpbUdjd253MEVuV2w1b0N5U0VpZVN4bUQwS25IdmktS1ppWk10V3dDYnNiRV9EMW9FZ1BCVl9VanJJUmZfcFRteEtiMnRYUQ?oc=5)
 
 ---
 

@@ -59,6 +59,46 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [平安夜心臟最怕「6事」！心梗發生率增37% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XYURyeUZJb0xJS2R1RnEwTEp1d3BKNkptSzdaRExiS0p3bG9QRFpOd3l5R09DcjZkNE0tbmhfUm9BU3BFaEFVRVFhYWtWbVRxbGI4R0paNFRiSUNC?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XYURyeUZJb0xJS2R1RnEwTEp1d3BKNkptSzdaRExiS0p3bG9QRFpOd3l5R09DcjZkNE0tbmhfUm9BU3BFaEFVRVFhYWtWbVRxbGI4R0paNFRiSUNC?oc=5)
+
+---
+
+### [高血壓控制率僅14%！史瓦帝尼缺心臟科醫師 北醫附醫16醫跨海接力救心](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TaEwzbmRiMUgtMW80UmhHdmktNk15SWJNd1ZxUjFkOHMxVENfT1ZlSDItSWRteFdGcHdVUHVfLVNtVnhtckQ4UVNBOE5xcE5u0gFWQVVfeXFMT1FiRC1HeTdud3Z3dXAzVnFLenVaSVBhOWZkMWFUNHVWNERIa2pzUXhhUnRlTFZfb1Axb2QyZGs1eElINDVyek4xcV9oTmpxbkN4cTFBOFE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TaEwzbmRiMUgtMW80UmhHdmktNk15SWJNd1ZxUjFkOHMxVENfT1ZlSDItSWRteFdGcHdVUHVfLVNtVnhtckQ4UVNBOE5xcE5u0gFWQVVfeXFMT1FiRC1HeTdud3Z3dXAzVnFLenVaSVBhOWZkMWFUNHVWNERIa2pzUXhhUnRlTFZfb1Axb2QyZGs1eElINDVyek4xcV9oTmpxbkN4cTFBOFE?oc=5)
+
+---
+
+### [健康網》知名製片施柏全疑心肌梗塞 享年50歲 演藝圈震驚 | 自由電子報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEcUxyMkFjQm9NMTVuRWRoYVpYUklodjBXSGsyVEpnNmRLNEFJSGl1dmZpNnFBSnpBeFdUVkRXVTJaU1phRTI0bWRpQXdOWmxDUU50YjN3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEcUxyMkFjQm9NMTVuRWRoYVpYUklodjBXSGsyVEpnNmRLNEFJSGl1dmZpNnFBSnpBeFdUVkRXVTJaU1phRTI0bWRpQXdOWmxDUU50YjN3?oc=5)
+
+---
+
+### [夠鐘放假︱打工仔長期不放假心臟病發率高8倍專家建議每年請假頻率](https://news.google.com/rss/articles/CBMi0wNBVV95cUxNaGpVamgxeDlFNlJpbl9MTVZNUFhlcUdIcG4tYlZQRWI0eklESlhMX0MyMFp6WHNLZGh4c1UtbFdVYldXTGNfOEwyXzNHNV9xcUJNR19GZF95Y2FXZ05QZll4NWFXM3oyeFdmR1Frdm1zYUhZQVBDcHRjY1M4X1ZEQzQwdk92cWpZSFppRkhkNWZPRjgyN2JpRUpQcW9HMDF2TnlHU2hLZ28ySUFpUFdUU2pvUVNMSGFCcUZGMUxqN3JKMERWMjlxNHc3Q1lCMTl0SnZzZDB5TDloVmk2cTU1WTVsYzJaRHNmQWswNVNuNnpxVjlNbWI2eEg4VUdybXFRNXd5cHlfQ0c3QjNIM1JSZG02YnFoeWV6VDE4QnRhTW53eFp5VHBCX2lYOUVWUm5jZTM2VmVCZ242b3lsUXpsS1ZsZDR1WWQxVVEwd2FuUUxOY3FUUnFYNV9rNDVuSGNDc0hPdjVUNmxBeFRISm9PSWtRN212SGtvNWRLZ0hMX2V1aE54RVBxYndIUHBQaVlXdDduMlhnclRmNFczQTYxT0ltSi1TS200T2FuYm5ReU1hV1ZXbWFYYVdsRXphUkNZRzZaQ0p5NWtlY0s2NlprenVlcw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">心臟病發</span>
+
+<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi0wNBVV95cUxNaGpVamgxeDlFNlJpbl9MTVZNUFhlcUdIcG4tYlZQRWI0eklESlhMX0MyMFp6WHNLZGh4c1UtbFdVYldXTGNfOEwyXzNHNV9xcUJNR19GZF95Y2FXZ05QZll4NWFXM3oyeFdmR1Frdm1zYUhZQVBDcHRjY1M4X1ZEQzQwdk92cWpZSFppRkhkNWZPRjgyN2JpRUpQcW9HMDF2TnlHU2hLZ28ySUFpUFdUU2pvUVNMSGFCcUZGMUxqN3JKMERWMjlxNHc3Q1lCMTl0SnZzZDB5TDloVmk2cTU1WTVsYzJaRHNmQWswNVNuNnpxVjlNbWI2eEg4VUdybXFRNXd5cHlfQ0c3QjNIM1JSZG02YnFoeWV6VDE4QnRhTW53eFp5VHBCX2lYOUVWUm5jZTM2VmVCZ242b3lsUXpsS1ZsZDR1WWQxVVEwd2FuUUxOY3FUUnFYNV9rNDVuSGNDc0hPdjVUNmxBeFRISm9PSWtRN212SGtvNWRLZ0hMX2V1aE54RVBxYndIUHBQaVlXdDduMlhnclRmNFczQTYxT0ltSi1TS200T2FuYm5ReU1hV1ZXbWFYYVdsRXphUkNZRzZaQ0p5NWtlY0s2NlprenVlcw?oc=5)
+
+---
+
 ### [三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管](https://news.google.com/rss/articles/CBMiqgNBVV95cUxQNHBKc00tdTZ4OTdvTzQxNWtzcktzTUJYRGpPeVIwYXVfdjUzV3hrNnE1MVFSenFKMXUzUlgwVXpyRVM1elJWT0lVRk9xQ3R5dUhhV1lUOWJXdC1GOHZwNVFUR2dDNjJHQkJtWW9pek1FcWFYdXdScmRJbzYwLXVxUlhhUVU1ZzBjS29JNm1OM2R5ZEl0WUFWaFNEVGVkMXlYMTZ0dUpXMlNBd1JFQWZxVGhBc0tTWklkaHVNeVpQemNHTnFPeXppdXlpQnpZcmZDZG9LU2pTczZsbjlTZ3hPR1poalJlekNwWkJKZHhBWDhVZkZCUzdTX1BiTjZaX09KUDItZE4ydTlwSTd6TXk3VXVDd1IweC0xaXNucXRPb1Bfa3h4cy0xWURCcjU0VHV1RXc5MWNVMXRaTUlmS2JQVWFWcDdiY1JhdnkzeFhuV2tBSjJjSkRHa0RxbzZ0S3BoaVctNUpLUXdvYUJDTUxwbHNiNVpLNThaQldKUng1Y1dPVDlSNm5qWjFJUmlRbFFkYzRULVhDbmFoNnp0REtGMHdsOU1NX2ptbWc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">高血壓</span>
@@ -496,46 +536,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [healthyD](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOS2N5TWpfbVhVWGFiWURUdnF5MFVtNnVhVTNGYjI3UnJDdDItb1hzTUs1ZmN2VXpSbUxGb01yUW9DSXdTTnFHZjVySEplbGNGVjF4bGhwa09TR3lKN0JVVV9HZjdmQk90Qm94a1psVEtoMFQ4S3NpbHY1bWUzeGxVNGhnZ0xUZnpqcDdfS2FDSThXX1QtWnQ1SGlDZmFFU2FiRkFxMjVZY0haeEdCaEJnSHc1NHZ3ZXo1b1hGM0tqQTJBRUdOcUJNVm1HZnJES0VvM3B2NGhZT3ZfR3VSSVU0NXV2Qnp6MTIxcFByRjBmWFVMSkhTNXVVV1JZVUlFNTVfQ0ZQWXpfU2pqbWlZcFI1RC1xakxxT0RiOUg2UVVMODcyMXlIdGtUYlBqWTQ1OVltRVphOVVVRXVnUXRVT0Y4WDh5SnNxOGw3blExZ0FkOWZnWk0?oc=5)
-
----
-
-### [聖誕節、尾牙聚餐小心心肌梗塞！胸悶、冒冷汗別當成吃太飽，醫教急救與自保關鍵- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ25wdGROLTNIQXB1aThCck51UzczUEIyTERWNTByLUZVYWJzUmtoX2tsNzlKQkJ2Z0Z5RnQtVDFLT3FxZl94RHEzOW53NmV5MlNTMXhuTTEzSnBCQkc4RkRCMEFFN3otc3h2cGwzQ0dQU0FnYm56ZmlFZlFZYTllbUlDOFI2ZzlqWFlvREYtNXF0Zw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ25wdGROLTNIQXB1aThCck51UzczUEIyTERWNTByLUZVYWJzUmtoX2tsNzlKQkJ2Z0Z5RnQtVDFLT3FxZl94RHEzOW53NmV5MlNTMXhuTTEzSnBCQkc4RkRCMEFFN3otc3h2cGwzQ0dQU0FnYm56ZmlFZlFZYTllbUlDOFI2ZzlqWFlvREYtNXF0Zw?oc=5)
-
----
-
-### [食品包裝污染物與高血壓、糖尿病及心血管疾病相關 - 新聞與統計](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
-
-2026-12-08 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
-
----
-
-### [女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTjI5dUlXSndKSWtGS3BWdXFfX0Rub2N4cUozZUhIRVpBRXo5WUp6NnBCc2lidzZTdVlhLXBZeEttWDJpR3JMbTJfTENmMkVSVWN5QVluT0YyN2Z1bFdwRTRuenJTbmpmV3QzUU02S0pOQXMyZWZjOHJZZkhnY2FhUjJtbw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTjI5dUlXSndKSWtGS3BWdXFfX0Rub2N4cUozZUhIRVpBRXo5WUp6NnBCc2lidzZTdVlhLXBZeEttWDJpR3JMbTJfTENmMkVSVWN5QVluT0YyN2Z1bFdwRTRuenJTbmpmV3QzUU02S0pOQXMyZWZjOHJZZkhnY2FhUjJtbw?oc=5)
-
----
-
-### [女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
 
 ---
 

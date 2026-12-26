@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Nitrofurantoin 有什麼相關新聞？">
-<strong>Nitrofurantoin</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Nitrofurantoin</strong> 目前有 <strong>35 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（34 則）
+## 相關新聞（35 則）
 
 ### [SpaceX遭控逼80小時工時、拒合理調整 致24歲關節炎技術員輕生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [自由時報](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+---
+
+### [痛風｜打邊爐飲酒後腳趾公半夜刺痛？先分清痛風還是感染 - etnet 經濟通](https://news.google.com/rss/articles/CBMikgNBVV95cUxOWHpxRXdqT25UVkpwQm5vVFBwSWlKQ25ZSlh4UE50eFE5QS1LNEc2WWFzLTlsM3gyWnBBVXVsekhmRktUY09XMFhRLVRKMEd2T3kwbTdYTWVsNlZtRzZFOTVfSWY0Z3ZCU2xRQWprNVFnZG5jN1BuYnVXSnFBOWlPSWRKX1pZUDlRajc0ZkZWTEgwTmMzdTB4M2lpQnpZdlNZcFVyb1did0Z2UTR4c1JKblBtQUVZYk5NM1pLWWJzQ3RTdFNvdUNtVlBXX1gtS1htb1hob0xtTUFNYWRpY3VvZjdIQ1ExS0tVZWl5SXZSV2Z6UjBjQS1fM0Yycndta1UxNkhyNUV6dEo2WEZHOGlDa1lfNFN3OGpUeF9ZZTNmZjYwbElRNjJaOC1MU1I3aHpJLUd0LWdOV19rVUFZM1ZRT3ZlQnlrR0hNcng4YV9ZaDM2SzRXbV9vV2FwcjZ4UkwzOG53ZUlqQkZUNVR5M3lRYWJQVnNyc21pSm40d29rLVN0a21VMF9YQjFLQW5McjcydVE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMikgNBVV95cUxOWHpxRXdqT25UVkpwQm5vVFBwSWlKQ25ZSlh4UE50eFE5QS1LNEc2WWFzLTlsM3gyWnBBVXVsekhmRktUY09XMFhRLVRKMEd2T3kwbTdYTWVsNlZtRzZFOTVfSWY0Z3ZCU2xRQWprNVFnZG5jN1BuYnVXSnFBOWlPSWRKX1pZUDlRajc0ZkZWTEgwTmMzdTB4M2lpQnpZdlNZcFVyb1did0Z2UTR4c1JKblBtQUVZYk5NM1pLWWJzQ3RTdFNvdUNtVlBXX1gtS1htb1hob0xtTUFNYWRpY3VvZjdIQ1ExS0tVZWl5SXZSV2Z6UjBjQS1fM0Yycndta1UxNkhyNUV6dEo2WEZHOGlDa1lfNFN3OGpUeF9ZZTNmZjYwbElRNjJaOC1MU1I3aHpJLUd0LWdOV19rVUFZM1ZRT3ZlQnlrR0hNcng4YV9ZaDM2SzRXbV9vV2FwcjZ4UkwzOG53ZUlqQkZUNVR5M3lRYWJQVnNyc21pSm40d29rLVN0a21VMF9YQjFLQW5McjcydVE?oc=5)
 
 ---
 

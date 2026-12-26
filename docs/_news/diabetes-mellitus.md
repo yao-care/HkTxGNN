@@ -3,7 +3,7 @@ layout: default
 title: "糖尿病 (diabetes mellitus) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。24 則新聞、14 個相關藥物。"
+description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。27 則新聞、14 個相關藥物。"
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="糖尿病 (diabetes mellitus) 有什麼相關新聞？">
-<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>24 則</strong>相關新聞報導，14 個相關藥物。
+<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>27 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,37 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（24 則）
+## 相關新聞（27 則）
 
 ### [印度職場女性糖尿病風險攀升 18至30歲逾兩成亮紅燈 - LIFE 生活網](https://news.google.com/rss/articles/CBMiygJBVV95cUxNYnA1RUxfY0Z3MEdVR3E2aHUtYmU0bTR1X2xvemxrMVVod1RlenB1anh4RnZ0bTI4NUtXTDNIYUhrcVlXaXhGZEhkOGM2eDN2VmFRSW81NG9XdnhYbXYzVmRaOXFRc3ZHZHFORllMSHV5aTdnVDJDbGRWSVB0ZHpORThMbUF1UWxMdEg5TmE4TWZ1Mm1kWks3Q0tQdkthdDUzaDJHTmRIcnZSWVdYTElwQjJHdGFGZ2hKYW45bGF0SHZjZlNDYzVfa283MlVVcVM0V1FiYVg3djBBNElOTGg2Nk1nMnBULXN0OGVVT0FDR3VCdHk1WjE4SmZiTjlhaWl3WTdEeEhid0FHVFJiRUxROVN0YjU1SDJzekgzRjdROXBCX1hDM1ZFaGFIX2ZTZlU5LTV6MUo1Zm04ckNyOVA1bWhmdlhuQTVOUXc?oc=5)
 
 2026-12-22
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiygJBVV95cUxNYnA1RUxfY0Z3MEdVR3E2aHUtYmU0bTR1X2xvemxrMVVod1RlenB1anh4RnZ0bTI4NUtXTDNIYUhrcVlXaXhGZEhkOGM2eDN2VmFRSW81NG9XdnhYbXYzVmRaOXFRc3ZHZHFORllMSHV5aTdnVDJDbGRWSVB0ZHpORThMbUF1UWxMdEg5TmE4TWZ1Mm1kWks3Q0tQdkthdDUzaDJHTmRIcnZSWVdYTElwQjJHdGFGZ2hKYW45bGF0SHZjZlNDYzVfa283MlVVcVM0V1FiYVg3djBBNElOTGg2Nk1nMnBULXN0OGVVT0FDR3VCdHk1WjE4SmZiTjlhaWl3WTdEeEhid0FHVFJiRUxROVN0YjU1SDJzekgzRjdROXBCX1hDM1ZFaGFIX2ZTZlU5LTV6MUo1Zm04ckNyOVA1bWhmdlhuQTVOUXc?oc=5)
+
+---
+
+### [糖尿病恐影響男性性功能 新營醫院引 進低能量震波治療](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9haGpVZFAtZ29VTXo5T3JsTlBPY2dCVExCNUhMS2Fud01XaHJCYTlEcS1ldkRRNzJNcC1sTkY1dlVfVFNGZkRkYTJHdWJ0aGcyX2c?oc=5)
+
+2026-12-22
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9haGpVZFAtZ29VTXo5T3JsTlBPY2dCVExCNUhMS2Fud01XaHJCYTlEcS1ldkRRNzJNcC1sTkY1dlVfVFNGZkRkYTJHdWJ0aGcyX2c?oc=5)
+
+---
+
+### [糖化血色素破8％要注意！醫揭糖尿病釀勃起障礙警訊](https://news.google.com/rss/articles/CBMibkFVX3lxTE40aURtU09HVnU3a0tETkpwOUlYWG5XaWhQYUlZRFpxVDlSZTY4cy1kMjVLV0IxZlVtRUlpOVJwdU9HVUVYMlBoYlpPYmt0R2NrUlZCVnRRbXRWWjdRQktqN2VlQm8xSV9aVWZBMWRR?oc=5)
+
+2026-12-21
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE40aURtU09HVnU3a0tETkpwOUlYWG5XaWhQYUlZRFpxVDlSZTY4cy1kMjVLV0IxZlVtRUlpOVJwdU9HVUVYMlBoYlpPYmt0R2NrUlZCVnRRbXRWWjdRQktqN2VlQm8xSV9aVWZBMWRR?oc=5)
+
+---
+
+### [糖尿病前期能逆轉！國健署教5招自救2.2萬人恢復正常- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE1CaWxta09VX3dZbThiMWpjTUVqSTl6WVJwaEJROXpXMk9XWWxLeTh0eVlJcklWTU85dDM0SkpQcXV1VU50NWZNXzZ3b1E5clRYRWF5VmR0SjRGc3JpamxFZjEwUm9uXzFTQVVXVGdR?oc=5)
+
+2026-12-20
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1CaWxta09VX3dZbThiMWpjTUVqSTl6WVJwaEJROXpXMk9XWWxLeTh0eVlJcklWTU85dDM0SkpQcXV1VU50NWZNXzZ3b1E5clRYRWF5VmR0SjRGc3JpamxFZjEwUm9uXzFTQVVXVGdR?oc=5)
 
 ---
 

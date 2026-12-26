@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Carbocisteine 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Carbocisteine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Carbocisteine 有什麼相關新聞？">
-<strong>Carbocisteine</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Carbocisteine</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
+
+### [痛風｜打邊爐飲酒後腳趾公半夜刺痛？先分清痛風還是感染 - etnet 經濟通](https://news.google.com/rss/articles/CBMikgNBVV95cUxOWHpxRXdqT25UVkpwQm5vVFBwSWlKQ25ZSlh4UE50eFE5QS1LNEc2WWFzLTlsM3gyWnBBVXVsekhmRktUY09XMFhRLVRKMEd2T3kwbTdYTWVsNlZtRzZFOTVfSWY0Z3ZCU2xRQWprNVFnZG5jN1BuYnVXSnFBOWlPSWRKX1pZUDlRajc0ZkZWTEgwTmMzdTB4M2lpQnpZdlNZcFVyb1did0Z2UTR4c1JKblBtQUVZYk5NM1pLWWJzQ3RTdFNvdUNtVlBXX1gtS1htb1hob0xtTUFNYWRpY3VvZjdIQ1ExS0tVZWl5SXZSV2Z6UjBjQS1fM0Yycndta1UxNkhyNUV6dEo2WEZHOGlDa1lfNFN3OGpUeF9ZZTNmZjYwbElRNjJaOC1MU1I3aHpJLUd0LWdOV19rVUFZM1ZRT3ZlQnlrR0hNcng4YV9ZaDM2SzRXbV9vV2FwcjZ4UkwzOG53ZUlqQkZUNVR5M3lRYWJQVnNyc21pSm40d29rLVN0a21VMF9YQjFLQW5McjcydVE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMikgNBVV95cUxOWHpxRXdqT25UVkpwQm5vVFBwSWlKQ25ZSlh4UE50eFE5QS1LNEc2WWFzLTlsM3gyWnBBVXVsekhmRktUY09XMFhRLVRKMEd2T3kwbTdYTWVsNlZtRzZFOTVfSWY0Z3ZCU2xRQWprNVFnZG5jN1BuYnVXSnFBOWlPSWRKX1pZUDlRajc0ZkZWTEgwTmMzdTB4M2lpQnpZdlNZcFVyb1did0Z2UTR4c1JKblBtQUVZYk5NM1pLWWJzQ3RTdFNvdUNtVlBXX1gtS1htb1hob0xtTUFNYWRpY3VvZjdIQ1ExS0tVZWl5SXZSV2Z6UjBjQS1fM0Yycndta1UxNkhyNUV6dEo2WEZHOGlDa1lfNFN3OGpUeF9ZZTNmZjYwbElRNjJaOC1MU1I3aHpJLUd0LWdOV19rVUFZM1ZRT3ZlQnlrR0hNcng4YV9ZaDM2SzRXbV9vV2FwcjZ4UkwzOG53ZUlqQkZUNVR5M3lRYWJQVnNyc21pSm40d29rLVN0a21VMF9YQjFLQW5McjcydVE?oc=5)
+
+---
 
 ### [痛風員工餐︱武漢食肆「福食」好豪華 鮑魚海參大閘蟹任食](https://news.google.com/rss/articles/CBMilwNBVV95cUxPc2Q4MlJKZUJ6bUZnWTBWU3k5XzZsZVF5ZWhCTTF1MUF3b0szWmxtUmltakR5Q3JBTVJNbnZrQmlneUNyY1R2M0NwS0stUjNtVENvRGhrVTc0b0tQMkpsaXJ1ZkFjOWI1UElDWGRtVmV5ZWU4RklNU2JyanBoczllUHN1MFlXdk9LcU1rM2laVWphVlE1M3BkbnUyalpuMXVqYk81bzMwd0JqbnlLSHg4SUNPWGI1eDJZQl9PN0lVOEJ1VFY2WTNZb3NiOG9LZHN2VFl4Vk5FakRpaGtpSzVDZjd3QUFFR19xV3JwUVVrUjF0a1NDSWdFRkpQSUpsSXh1bzY0VnBkaUxRUnRickl3X3JWbml2Qlo2UVVoeUV2dGRlTUVfVVljNkR0c1Ftc3BXXzlON0luMk5EVC1aa0tuQVZHYUFSYVZXSlZWSG9WNUtSTHNYYml1LVU1OUo0VWlJUGEwaUNEdWJOZEFvTjJlQzMxa3c5bV9VNzMwNlNDbGdfNXJfMU5xVHQ4cVJwWnF3Vk1YOC15d9IBjAFBVV95cUxPczZud1pqR2dzdGpFQ3NvTGctcDJIaFI4Z09xcGR0WGVsNW1CZnlZV3hGVkswaW1hZkhTbXV3X1VXU1Q0OUpqSG5CNUhkRTgxSkh2T0wzTE1wbkdESThpMjNTdkNJazVaTHBEQ2JZZC1vVEZwTFQ2dE10bENjczhPUmdIWGxEX1h3c2xJeg?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Aliskiren 有什麼相關新聞？">
-<strong>Aliskiren</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Aliskiren</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/aliskiren/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [高血壓控制率僅14%！史瓦帝尼缺心臟科醫師 北醫附醫16醫跨海接力救心](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TaEwzbmRiMUgtMW80UmhHdmktNk15SWJNd1ZxUjFkOHMxVENfT1ZlSDItSWRteFdGcHdVUHVfLVNtVnhtckQ4UVNBOE5xcE5u0gFWQVVfeXFMT1FiRC1HeTdud3Z3dXAzVnFLenVaSVBhOWZkMWFUNHVWNERIa2pzUXhhUnRlTFZfb1Axb2QyZGs1eElINDVyek4xcV9oTmpxbkN4cTFBOFE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TaEwzbmRiMUgtMW80UmhHdmktNk15SWJNd1ZxUjFkOHMxVENfT1ZlSDItSWRteFdGcHdVUHVfLVNtVnhtckQ4UVNBOE5xcE5u0gFWQVVfeXFMT1FiRC1HeTdud3Z3dXAzVnFLenVaSVBhOWZkMWFUNHVWNERIa2pzUXhhUnRlTFZfb1Axb2QyZGs1eElINDVyek4xcV9oTmpxbkN4cTFBOFE?oc=5)
+
+---
 
 ### [三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管](https://news.google.com/rss/articles/CBMiqgNBVV95cUxQNHBKc00tdTZ4OTdvTzQxNWtzcktzTUJYRGpPeVIwYXVfdjUzV3hrNnE1MVFSenFKMXUzUlgwVXpyRVM1elJWT0lVRk9xQ3R5dUhhV1lUOWJXdC1GOHZwNVFUR2dDNjJHQkJtWW9pek1FcWFYdXdScmRJbzYwLXVxUlhhUVU1ZzBjS29JNm1OM2R5ZEl0WUFWaFNEVGVkMXlYMTZ0dUpXMlNBd1JFQWZxVGhBc0tTWklkaHVNeVpQemNHTnFPeXppdXlpQnpZcmZDZG9LU2pTczZsbjlTZ3hPR1poalJlekNwWkJKZHhBWDhVZkZCUzdTX1BiTjZaX09KUDItZE4ydTlwSTd6TXk3VXVDd1IweC0xaXNucXRPb1Bfa3h4cy0xWURCcjU0VHV1RXc5MWNVMXRaTUlmS2JQVWFWcDdiY1JhdnkzeFhuV2tBSjJjSkRHa0RxbzZ0S3BoaVctNUpLUXdvYUJDTUxwbHNiNVpLNThaQldKUng1Y1dPVDlSNm5qWjFJUmlRbFFkYzRULVhDbmFoNnp0REtGMHdsOU1NX2ptbWc?oc=5)
 

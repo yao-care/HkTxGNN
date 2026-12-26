@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Tadalafil 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/tadalafil/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Tadalafil 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Tadalafil 有什麼相關新聞？">
-<strong>Tadalafil</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Tadalafil</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/tadalafil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
+
+### [糖化血色素破8％要注意！醫揭糖尿病釀勃起障礙警訊](https://news.google.com/rss/articles/CBMibkFVX3lxTE40aURtU09HVnU3a0tETkpwOUlYWG5XaWhQYUlZRFpxVDlSZTY4cy1kMjVLV0IxZlVtRUlpOVJwdU9HVUVYMlBoYlpPYmt0R2NrUlZCVnRRbXRWWjdRQktqN2VlQm8xSV9aVWZBMWRR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「勃起障礙」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE40aURtU09HVnU3a0tETkpwOUlYWG5XaWhQYUlZRFpxVDlSZTY4cy1kMjVLV0IxZlVtRUlpOVJwdU9HVUVYMlBoYlpPYmt0R2NrUlZCVnRRbXRWWjdRQktqN2VlQm8xSV9aVWZBMWRR?oc=5)
+
+---
 
 ### [跨越千里送礼物陪吃圣诞餐 沙巴青年义工送爱多毛症养女 - 暖势力 - 最新文章 - Sin Chew](https://news.google.com/rss/articles/CBMid0FVX3lxTFAya0M0bkJ2ejFRY0s5Y09wa1FjVGprdFlxOFNSTldFR0xKanNHczlSakVjeDZnZV8zQkRCTnZYb3NrV3lRM2hGV0JUeTNlcXpIWTE1dEhuZUpYbEdkZ1llMElNVnVVOTlpLWpDNjBBWjRsQ2FVdktV?oc=5)
 

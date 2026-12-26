@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Camphor 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/camphor/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Camphor 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Camphor 有什麼相關新聞？">
-<strong>Camphor</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Camphor</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [糖化血色素破8％要注意！醫揭糖尿病釀勃起障礙警訊](https://news.google.com/rss/articles/CBMibkFVX3lxTE40aURtU09HVnU3a0tETkpwOUlYWG5XaWhQYUlZRFpxVDlSZTY4cy1kMjVLV0IxZlVtRUlpOVJwdU9HVUVYMlBoYlpPYmt0R2NrUlZCVnRRbXRWWjdRQktqN2VlQm8xSV9aVWZBMWRR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「勃起障礙」→ 預測適應症「勃起功能障礙 (Erectile Dysfunction) (erectile dysfunction (disease))」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE40aURtU09HVnU3a0tETkpwOUlYWG5XaWhQYUlZRFpxVDlSZTY4cy1kMjVLV0IxZlVtRUlpOVJwdU9HVUVYMlBoYlpPYmt0R2NrUlZCVnRRbXRWWjdRQktqN2VlQm8xSV9aVWZBMWRR?oc=5)
+
+---
 
 ### [2376 技嘉 - 早說了！柳下惠陽痿機率比技嘉高1萬倍....... - 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uSEpyZFVLVmtacGxrd3B2SEFfSDc3V01Ld095RnJnY1RwcllfRmNiRldZcmJHN2lBS3ZmQl9QSXN1YUNyVnp0QkV4NHppbFMzM0tCaHZvekU?oc=5)
 

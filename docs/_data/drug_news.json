@@ -15,12 +15,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Acarbose 相關新聞",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 24
+      "count": 27
     }
   ],
   "/drugs/acetazolamide/": [
@@ -145,12 +145,12 @@
     {
       "url": "/news/aliskiren/",
       "title": "Aliskiren 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cerebrovascular-disorder/",
@@ -162,12 +162,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/alprazolam/": [
@@ -251,12 +251,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "Amiodarone 相關新聞",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -362,12 +362,12 @@
     {
       "url": "/news/articaine/",
       "title": "Articaine 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/atazanavir/": [
@@ -396,7 +396,7 @@
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/atomoxetine/": [
@@ -669,12 +669,12 @@
     {
       "url": "/news/bosentan/",
       "title": "Bosentan 相關新聞",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -802,12 +802,12 @@
     {
       "url": "/news/camphor/",
       "title": "Camphor 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/erectile-dysfunction/",
-      "title": "陽痿 (erectile dysfunction) 相關新聞",
-      "count": 11
+      "title": "勃起障礙 (erectile dysfunction) 相關新聞",
+      "count": 12
     }
   ],
   "/drugs/capecitabine/": [
@@ -838,12 +838,12 @@
     {
       "url": "/news/carbocisteine/",
       "title": "Carbocisteine 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/carboplatin/": [
@@ -908,12 +908,12 @@
     {
       "url": "/news/cefoperazone/",
       "title": "Cefoperazone 相關新聞",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1049,12 +1049,12 @@
     {
       "url": "/news/chlorobutanol/",
       "title": "Chlorobutanol 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/erectile-dysfunction/",
-      "title": "陽痿 (erectile dysfunction) 相關新聞",
-      "count": 11
+      "title": "勃起障礙 (erectile dysfunction) 相關新聞",
+      "count": 12
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1451,12 +1451,12 @@
     {
       "url": "/news/colchicine/",
       "title": "Colchicine 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/colistin/": [
@@ -1587,12 +1587,12 @@
     {
       "url": "/news/daptomycin/",
       "title": "Daptomycin 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1814,6 +1814,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
       "count": 2
+    }
+  ],
+  "/drugs/dienogest/": [
+    {
+      "url": "/news/dienogest/",
+      "title": "Dienogest 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/endometriosis/",
+      "title": "子宮內膜異位症 (endometriosis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/dihydrocodeine/": [
@@ -2098,12 +2110,12 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Empagliflozin 相關新聞",
-      "count": 28
+      "count": 31
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -2132,7 +2144,7 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/heart-failure/",
@@ -2334,13 +2346,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -2404,12 +2416,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Felodipine 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/fenbendazole/": [
@@ -2825,12 +2837,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Glimepiride 相關新聞",
-      "count": 28
+      "count": 31
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -3336,12 +3348,12 @@
     {
       "url": "/news/labetalol/",
       "title": "Labetalol 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/lacosamide/": [
@@ -3515,12 +3527,12 @@
     {
       "url": "/news/levocarnitine/",
       "title": "Levocarnitine 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3886,12 +3898,12 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin 相關新聞",
-      "count": 28
+      "count": 31
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -4210,12 +4222,12 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4789,12 +4801,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone 相關新聞",
-      "count": 28
+      "count": 31
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
@@ -5061,7 +5073,7 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/heart-failure/",
@@ -5102,12 +5114,12 @@
     {
       "url": "/news/ranibizumab/",
       "title": "Ranibizumab 相關新聞",
-      "count": 25
+      "count": 28
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -5354,12 +5366,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Rivaroxaban 相關新聞",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -5791,12 +5803,12 @@
     {
       "url": "/news/tadalafil/",
       "title": "Tadalafil 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/erectile-dysfunction/",
-      "title": "陽痿 (erectile dysfunction) 相關新聞",
-      "count": 11
+      "title": "勃起障礙 (erectile dysfunction) 相關新聞",
+      "count": 12
     },
     {
       "url": "/news/hypertrichosis/",
@@ -5876,7 +5888,7 @@
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cerebral-infarction/",
@@ -6265,12 +6277,12 @@
     {
       "url": "/news/triamterene/",
       "title": "Triamterene 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/trifarotene/": [
@@ -6364,12 +6376,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Valsartan 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/vancomycin/": [
@@ -6463,12 +6475,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin 相關新聞",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 24
+      "count": 27
     }
   ],
   "/drugs/vinblastine/": [

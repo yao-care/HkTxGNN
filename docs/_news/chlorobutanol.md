@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Chlorobutanol 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/chlorobutanol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Chlorobutanol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Chlorobutanol 有什麼相關新聞？">
-<strong>Chlorobutanol</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Chlorobutanol</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/chlorobutanol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
+
+### [糖化血色素破8％要注意！醫揭糖尿病釀勃起障礙警訊](https://news.google.com/rss/articles/CBMibkFVX3lxTE40aURtU09HVnU3a0tETkpwOUlYWG5XaWhQYUlZRFpxVDlSZTY4cy1kMjVLV0IxZlVtRUlpOVJwdU9HVUVYMlBoYlpPYmt0R2NrUlZCVnRRbXRWWjdRQktqN2VlQm8xSV9aVWZBMWRR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「勃起障礙」→ 預測適應症「勃起功能障礙 (Erectile Dysfunction) (erectile dysfunction (disease))」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE40aURtU09HVnU3a0tETkpwOUlYWG5XaWhQYUlZRFpxVDlSZTY4cy1kMjVLV0IxZlVtRUlpOVJwdU9HVUVYMlBoYlpPYmt0R2NrUlZCVnRRbXRWWjdRQktqN2VlQm8xSV9aVWZBMWRR?oc=5)
+
+---
 
 ### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
 
