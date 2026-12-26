@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ifosfamide 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Ifosfamide 相關新聞
@@ -43,6 +43,56 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 相關新聞（50 則）
+
+### [討論牆 | 台大公衛研究 女患思覺失調 乳癌子宮頸癌篩檢率低 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE51LVNWeUJfWlB1Y2VRMWF5RmtHcFBMaHB0bkRlSkw3eXpvcnQ2aWp6RC00UUdyRE55aEw2d2lTQUNaRElIMlZMcHBuUFFPcWNXdWFUNGRHSUhhT2plQV81UThGYW0?oc=5)
+
+2026-12-25 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">思覺失調</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE51LVNWeUJfWlB1Y2VRMWF5RmtHcFBMaHB0bkRlSkw3eXpvcnQ2aWp6RC00UUdyRE55aEw2d2lTQUNaRElIMlZMcHBuUFFPcWNXdWFUNGRHSUhhT2plQV81UThGYW0?oc=5)
+
+---
+
+### [健康不平等 特定族群女性乳癌、子宮頸癌篩檢率低](https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0lSMTZxMi1JSlFwQnBwakpHN0J3c1BvX2dld1BNUGhwN0pFODBDMU5UeTloRVNFSXlvU3QxSHlpbmNrSmdRMV9VOGZ4dEgwNXBsLUFadlRPdkltLXZUUDhTUmQwWVRpSTdIVlVITjZXWkt0RHVoTDBhM0Vrb1c3aGJ30gFiQVVfeXFMTnU3NktMcTZ4TmhwMFdOSXRwdWttc1RQTjNvaXpBUGxPNjY3SUlvd1ZMZ3lIdjctSDRaYnQyc0RDWFVBdWdnUVlObEMxNkVVN1h5ajdOWGFwcW9Sb3E2RjNWVXc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">女性乳癌</span>
+
+<span class="news-basis">對應：「女性乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0lSMTZxMi1JSlFwQnBwakpHN0J3c1BvX2dld1BNUGhwN0pFODBDMU5UeTloRVNFSXlvU3QxSHlpbmNrSmdRMV9VOGZ4dEgwNXBsLUFadlRPdkltLXZUUDhTUmQwWVRpSTdIVlVITjZXWkt0RHVoTDBhM0Vrb1c3aGJ30gFiQVVfeXFMTnU3NktMcTZ4TmhwMFdOSXRwdWttc1RQTjNvaXpBUGxPNjY3SUlvd1ZMZ3lIdjctSDRaYnQyc0RDWFVBdWdnUVlObEMxNkVVN1h5ajdOWGFwcW9Sb3E2RjNWVXc?oc=5)
+
+---
+
+### [聖誕節回不了家的孩子 兒子罹血癌讓他化身聖誕老公公、送禮一送就是24年 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xMVVNcUZjUlVrbjJRdmZXYy16VkVxZGdjRFE4TVF3V3ZnUWxkeS1rM08wVFFWSEF0ZURZX3dtcFhqeDQtNGlCcjhGQzd0MnBfSkxucVFPRDQwdUV1MEdkeDZqZGZaUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xMVVNcUZjUlVrbjJRdmZXYy16VkVxZGdjRFE4TVF3V3ZnUWxkeS1rM08wVFFWSEF0ZURZX3dtcFhqeDQtNGlCcjhGQzd0MnBfSkxucVFPRDQwdUV1MEdkeDZqZGZaUQ?oc=5)
+
+---
+
+### [台大公衛研究 女患思覺失調 乳癌子宮頸癌篩檢率低](https://news.google.com/rss/articles/CBMiUkFVX3lxTE93a0pSQ2JGbDllcTdwQ1o4MVFBcHV3MlVfZWxFVEp1SDdaandINHF5cUYxSGNrZzMtdTFxV1NkRnAxTk56RS1wSHhTWHZESjQ3c2c?oc=5)
+
+2026-12-24 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">思覺失調</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE93a0pSQ2JGbDllcTdwQ1o4MVFBcHV3MlVfZWxFVEp1SDdaandINHF5cUYxSGNrZzMtdTFxV1NkRnAxTk56RS1wSHhTWHZESjQ3c2c?oc=5)
+
+---
+
+### [血癌｜人造草場藏致癌微粒！15歲少年患白血病背痛暴瘦疑踢10年中招近300足球員同患癌守龍最高危- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMikAVBVV95cUxPVTZnRU5paUVfQlFsaURPZDBRLWpqTC1zTGJ6TVY4MkxoYnlCa3Y4UkljYWxQWXREcVZCdzhvQnRVUnU2eUpWMTNSckE3VVBtYU1IaTRLRDd2ZnJ6M2g4T3dycG1DVGhtckJnVVNLMl9IWDBhRXNXampvOGx5enV3S1k2SmFDTTdUMFNYRzdqLWFlQVY3WS1PUkRBNzhfRlRNdXd0bVl4aWNRY2UwMnFpS0JNblVVRWlTeTFQRjVDcmxiQUJiSW9JTjc1YS1xSmpzbXY0V2pJRmpYd1FqNGMxTGY2SkwtdXZlc01oM1N0b2hKZ3FmelM0MnZ0MGdaOWxGbUVTemJrMlZ2U0xmWl93T3VZeFRJVUdjWTN5N0FQeVM2QUgwN0Z6THcyRG85YVhPT0g4bnlWZjJIemxaVmZpam9TTlI1cHBrdmtVMHMzc2YxTUVoSDRtaEM4ZnlvMWFoVjRuNzRrQUNjeDZjYVBNdkRFbXY1RlVjeXFNMlRjUEgyM2hfRGVTMC1TeU5ZdXl5UGJuMUFUWUtIYlN0QjJjMlBKODFOZGs3ZzljdXQ4eDNQNlVyN1piSE1JMUs1ZWtNbGdlX25oSkFzVVhmM1B6RFVGODU0dHFxT0w4QnQyaWx2Tzlod0hhSVFObWRSRzNkTzYzd1lDNloxOEVqYnNQS1hSTXBmWXlSdnBxSWc0bWYwaGZNQjU5U19FOTlSbm5zajBGbG1HS3VSZHQ3ckM0elBDUEVIR0kwY0Jad1lRQnNoZE1oRmpVd0ZBTkhURnNRem5HM204T01iekZTTmNnOXBKTFgtZHRGbHRGUUlSTVlWenUtbVhKUWZWSmVnbXJYanM2djlPYUNHS1EwYnBiMg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMikAVBVV95cUxPVTZnRU5paUVfQlFsaURPZDBRLWpqTC1zTGJ6TVY4MkxoYnlCa3Y4UkljYWxQWXREcVZCdzhvQnRVUnU2eUpWMTNSckE3VVBtYU1IaTRLRDd2ZnJ6M2g4T3dycG1DVGhtckJnVVNLMl9IWDBhRXNXampvOGx5enV3S1k2SmFDTTdUMFNYRzdqLWFlQVY3WS1PUkRBNzhfRlRNdXd0bVl4aWNRY2UwMnFpS0JNblVVRWlTeTFQRjVDcmxiQUJiSW9JTjc1YS1xSmpzbXY0V2pJRmpYd1FqNGMxTGY2SkwtdXZlc01oM1N0b2hKZ3FmelM0MnZ0MGdaOWxGbUVTemJrMlZ2U0xmWl93T3VZeFRJVUdjWTN5N0FQeVM2QUgwN0Z6THcyRG85YVhPT0g4bnlWZjJIemxaVmZpam9TTlI1cHBrdmtVMHMzc2YxTUVoSDRtaEM4ZnlvMWFoVjRuNzRrQUNjeDZjYVBNdkRFbXY1RlVjeXFNMlRjUEgyM2hfRGVTMC1TeU5ZdXl5UGJuMUFUWUtIYlN0QjJjMlBKODFOZGs3ZzljdXQ4eDNQNlVyN1piSE1JMUs1ZWtNbGdlX25oSkFzVVhmM1B6RFVGODU0dHFxT0w4QnQyaWx2Tzlod0hhSVFObWRSRzNkTzYzd1lDNloxOEVqYnNQS1hSTXBmWXlSdnBxSWc0bWYwaGZNQjU5U19FOTlSbm5zajBGbG1HS3VSZHQ3ckM0elBDUEVIR0kwY0Jad1lRQnNoZE1oRmpVd0ZBTkhURnNRem5HM204T01iekZTTmNnOXBKTFgtZHRGbHRGUUlSTVlWenUtbVhKUWZWSmVnbXJYanM2djlPYUNHS1EwYnBiMg?oc=5)
+
+---
 
 ### [乳癌迎標靶新時代 抗體藥物複合體改寫微量表現治療策略 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOcFc5N2Z1ajl4bkltUnRfX000ekVWZFdKc0JiLXYzNWdPVUZkQjVoRGgwZWlvaWVTVWtlbF9vN0RXYlpJUGZrTFd5TDdlazlvVHhNMzRBZ2lnUk1SQ3Y3Unkta0tVanlaektvM1JwZ3RMZDdYRm14WW03dXE3TWtnY245Z2NOUkxSYUVRaC1DbzZ0Yl9lUnpRemtBR1B3TkYxMjRYbHBuQTRnakNITF84LXNKUFFTN1VUeHdTdkNHSWJ2OFFYSWFYLW9fdURwUFNiQjZFNEQ3bWlXckpDRTI2eDJZVFBSb1Z5bzZvYVIyUlN6Wl8xSXAyTE9PRl93X2RDMERjVzJoSjUwWmNuY2NPQ3ZHcmx0cU1CSjAzWXBOcnd6YmZqY1R3MDdxdVpiWUVEOVQtbmhfb1NWMHFlbk5kVWJOdjNqeWl1ODR6a2trdE1jaDRXS1pPVHVPREhfX2YwNk54b1lUTERIZ1VZc09RQ05PdjE?oc=5)
 
@@ -201,6 +251,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxNaW9HZVVBbnZvTHBIQmFDZHNpc1QtRkdneHl3cGVuMC10bWV5NVJFOUxmV1huSnNFeFEyWW0zSVQxMGtMS2drM2NGZnhpcDBSaXJlZU95U19pWlNJckxlaERlVGpXQWdmaWxLV1hoeEUyTmpPckZPQzIwR2FyNkluOV9UVW1PalU0aU5rWWRJRkEtS3VpNk5ldHFWLXhzOUhaYndIY2lzX1RVOW1CTDVITlBZOF9GYUQ1SHIybzFtM2hqS25JcjZPc25MQzZwekZxejFyd2pmdGx1STJuV0tKekswR0tMcF9BRll4NXNEUWtYY3JyLUY2cDVkVkxrVUxFRzFrNWZUb203d0JIN1JRZHlleFp2ZGlTd0llQVIycVhLdDdsamt0elhnWUNTcE5xTi1RWGE2WE5TN0hkUUxiX1BpSWw0T0puRGxqOGlORzZVVTdHQ2VfQW5rNWdvUHBoTGg3QlFLd0Q4TFNXd1pHS0tHUm5LZw?oc=5)
+
+---
+
+### [興櫃：仁新*(6696)急性白血病LBS-007一/二期臨床試驗設計變更，獲食藥署核准](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZEJYdkhxRUpDX3RwT2RDSjJSdUt4MWRuMVpmWHdZSzRiZVdGZWJsYTFKakRpb3ZPR1h3NVRJMGpQQUdMQ0dVbkZFallKNGgzYkhoU19ETzdkbmwzWTVyNnRzb1hKUEdGenZRWjJHWklaZkluWGlTZm8zUjh3LW5PTzZNWWdLX3RX?oc=5)
+
+2026-12-21 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZEJYdkhxRUpDX3RwT2RDSjJSdUt4MWRuMVpmWHdZSzRiZVdGZWJsYTFKakRpb3ZPR1h3NVRJMGpQQUdMQ0dVbkZFallKNGgzYkhoU19ETzdkbmwzWTVyNnRzb1hKUEdGenZRWjJHWklaZkluWGlTZm8zUjh3LW5PTzZNWWdLX3RX?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxOaGxHdFBwN1dJNlJwcXNGUXBEb2dEMHBXS3JPVkpVZ3o4eXdGb0NSa3JDU0ozU2toMDBPbDJEVlZpT3NHM29RTHFfRmJXTHBfRzRJQWhhM190TUxjeENCRkp3Q2RhVlpSVE9mWHVMOUhrSVZacnV6UEtmTkxkMzdMaXAxWE51MU1mUlhfaUJFSkxOeFF2SXBhXzBILUctbDVPVUF6cjhjRDdWSUc1Y2drUjZXQXdBdW1hV0Ita2FvMWFaWW5BNzV2ZGEwOVV5NWgtbFJjMkJRN21aNFVXb2EzWGc0RXJSeVotUXk2SW5TRVJDbGVma2F2SVVaU0xkYklxX2RreHdxNU0xQ0RNVWpTTTB2Rkt3X25HNGg0SHViSEY4UlpYX3VaRUt1Z3lSWk5fdVMzUXhBcnZYU0RKUUNNbmZpTGtMVmVvOGZqM3E4VV8yUGVDOWI3el95d1B6MlNoTnJucHlEQzhzN2JBS00yN05lcG1Dd0tkYlR5THh4bWtKX1VsTnEtVm5kZjZ5bXM?oc=5)
-
----
-
-### [乳癌治療︱乳癌術後仍可能復發 輔助治療有助降低復發風險](https://news.google.com/rss/articles/CBMilgNBVV95cUxObTg1NEU5WkdVMEk5VVNwdlozQkpudzQ5Q0lqYXZ3ZXFXaXE5YnFiVWZoai1nUUdGTEtsQzVZQmFQWVZLZ2FhNllTVzZYNFUtZ2t6bTBjMnltWmlHSFJxY1AtcnFhalhiQUxkZE1WM1p0WGZzdmVNZ1NSamdQeDg1aENkamxncUFXRE1UQjZkSXdGRm5oTjRpWDlZYkxFeUpqZk9GSU0wVUxJYXk2NDBFV016OXFaQ2JPb24zNzV3MlpoMXoxSzFJMGp2UmdfaTN0WjVLSUhMRmxUdTktNzZsc3FuSzAycC14RTNzanJVU1V6V0xIdUtOeGZLVTdUV1JuZFBlVXNtSHh1dHlDZHgwWHhnYlljTktuTmpkRFQ0aVh3bV84d2UxeEMzUV9xSEVobGRXdzJjU0NNTHltTzVsYjlqOHJhV0g1Z1lrTnFLZWpTM3BMVjdud2FrMzd0TjY2NVRDUWI4c2ZPdUdLRjRqUVlMREQ5WTliQnVvTEhMbmd0TnNSZ1UydWxZM0pKUDVmZTRuOUpB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMilgNBVV95cUxObTg1NEU5WkdVMEk5VVNwdlozQkpudzQ5Q0lqYXZ3ZXFXaXE5YnFiVWZoai1nUUdGTEtsQzVZQmFQWVZLZ2FhNllTVzZYNFUtZ2t6bTBjMnltWmlHSFJxY1AtcnFhalhiQUxkZE1WM1p0WGZzdmVNZ1NSamdQeDg1aENkamxncUFXRE1UQjZkSXdGRm5oTjRpWDlZYkxFeUpqZk9GSU0wVUxJYXk2NDBFV016OXFaQ2JPb24zNzV3MlpoMXoxSzFJMGp2UmdfaTN0WjVLSUhMRmxUdTktNzZsc3FuSzAycC14RTNzanJVU1V6V0xIdUtOeGZLVTdUV1JuZFBlVXNtSHh1dHlDZHgwWHhnYlljTktuTmpkRFQ0aVh3bV84d2UxeEMzUV9xSEVobGRXdzJjU0NNTHltTzVsYjlqOHJhV0g1Z1lrTnFLZWpTM3BMVjdud2FrMzd0TjY2NVRDUWI4c2ZPdUdLRjRqUVlMREQ5WTliQnVvTEhMbmd0TnNSZ1UydWxZM0pKUDVmZTRuOUpB?oc=5)
-
----
-
-### [【即時新聞】Incyte(INCY)血癌新療法試驗數據亮眼，獲華爾街肯定帶動股價上揚-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUW9RZ1B6UEx5UEtrMnJha2VCWF9ZSm1jRWwzOTVqZnJma3p1RjhfRk5FWnBYd3dEclNxcjJnRjRNS1F0RUJGTVZpcGRGM04wZy1rcHdicmdhci1uSXNVMnhwSnNJdFU2NWFfbVFZazlyamVja2xuYjFsY3pycFFmdWQyVQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUW9RZ1B6UEx5UEtrMnJha2VCWF9ZSm1jRWwzOTVqZnJma3p1RjhfRk5FWnBYd3dEclNxcjJnRjRNS1F0RUJGTVZpcGRGM04wZy1rcHdicmdhci1uSXNVMnhwSnNJdFU2NWFfbVFZazlyamVja2xuYjFsY3pycFFmdWQyVQ?oc=5)
-
----
-
-### [動不動瘀青、發燒是白血病前兆？4 大急性血癌症狀與自測指南](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [Heho健康](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
-
----
-
-### [中年婦摸到硬塊…卻診乳癌！「1作法」維持5個月 2.7公分腫瘤消失了](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FS1czdzZMQVBtM0RfTzZDRWpNVVR5RnpFbWZDOXZ1YzdneGpxNlo2SHhUeXBFeXlyNGlKY1Fhb1dheXpDY3pSMFJJSlE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FS1czdzZMQVBtM0RfTzZDRWpNVVR5RnpFbWZDOXZ1YzdneGpxNlo2SHhUeXBFeXlyNGlKY1Fhb1dheXpDY3pSMFJJSlE?oc=5)
-
----
-
-### [DNA甲基化結合機器學習 新工具數小時分類急性白血病 - PChome Online 新聞](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTZCVEFBbHVMRUgtZjN4M2pkU2lYOFZheldHTzZyNnNnV1VtTGxCWnFxSWdNZFk0WlVkQWh0cm5kYzVlbm5HQWx0MTdOQnBWVFhKTXZjeWhZYkZDYXdDSW1KV2VlNHBEZWxHTWREd2d2MWl6YVJGdXFlSlV6SXAwemMtbEV6S0E?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTZCVEFBbHVMRUgtZjN4M2pkU2lYOFZheldHTzZyNnNnV1VtTGxCWnFxSWdNZFk0WlVkQWh0cm5kYzVlbm5HQWx0MTdOQnBWVFhKTXZjeWhZYkZDYXdDSW1KV2VlNHBEZWxHTWREd2d2MWl6YVJGdXFlSlV6SXAwemMtbEV6S0E?oc=5)
-
----
-
-### [白血病三合一標靶療法報捷 無法化療患者兩年存活率逼近七成 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxQak15dUlLb05kSGVEd1NidHZleHZSRkJhTXRJU3dqUnJWaTdSZk9QRGVCR2Q1Qm14WXY2dkFMdk1DODAzb0FMaG9tb2V5SWtDT1dNdFFiT0stWF8tRktTemVtWmEwSWpwM1pIVlBhbGQ4aVRyUjBmZldkRXhiMTVLMGh1TmF2YnBleVlJZVhfekx6bDJzUm5JZmx2blNISXhDV0tZZDZfMkx6WDFJS0xFQUp5Y2syYzVZUGRGWXE4akVHUlFVeU1lbm1OM2x6LWMwazFIOTk0bmY0aWtEbEpZaVJNSGxUcU8yWjRUdGVmRkx1azBlXzBGRTdPUVE5RjJraUFKMUY5ZlNSbHZjUXdOa0U5ZE5hSml5a19xNVdsMnNYZVA5U1Y3Wno4UEdKRkF5RFpjYnBWblUxSEt3Y3M5VG1SRUV0czZyV3MwRnQxdFEyTEpmUGs1X2VNSGpPdmY0cWRScF9hblkzc3ZxZE9qVWFKUHhDdkloWkI5TkFNSnNmd2o0MmNoSm52RTk?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxQak15dUlLb05kSGVEd1NidHZleHZSRkJhTXRJU3dqUnJWaTdSZk9QRGVCR2Q1Qm14WXY2dkFMdk1DODAzb0FMaG9tb2V5SWtDT1dNdFFiT0stWF8tRktTemVtWmEwSWpwM1pIVlBhbGQ4aVRyUjBmZldkRXhiMTVLMGh1TmF2YnBleVlJZVhfekx6bDJzUm5JZmx2blNISXhDV0tZZDZfMkx6WDFJS0xFQUp5Y2syYzVZUGRGWXE4akVHUlFVeU1lbm1OM2x6LWMwazFIOTk0bmY0aWtEbEpZaVJNSGxUcU8yWjRUdGVmRkx1azBlXzBGRTdPUVE5RjJraUFKMUY5ZlNSbHZjUXdOa0U5ZE5hSml5a19xNVdsMnNYZVA5U1Y3Wno4UEdKRkF5RFpjYnBWblUxSEt3Y3M5VG1SRUV0czZyV3MwRnQxdFEyTEpmUGs1X2VNSGpPdmY0cWRScF9hblkzc3ZxZE9qVWFKUHhDdkloWkI5TkFNSnNmd2o0MmNoSm52RTk?oc=5)
 
 ---
 

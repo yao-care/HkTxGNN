@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Prednisone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/prednisone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Prednisone 相關新聞
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 相關新聞（50 則）
+
+### [聖誕節回不了家的孩子 兒子罹血癌讓他化身聖誕老公公、送禮一送就是24年 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xMVVNcUZjUlVrbjJRdmZXYy16VkVxZGdjRFE4TVF3V3ZnUWxkeS1rM08wVFFWSEF0ZURZX3dtcFhqeDQtNGlCcjhGQzd0MnBfSkxucVFPRDQwdUV1MEdkeDZqZGZaUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xMVVNcUZjUlVrbjJRdmZXYy16VkVxZGdjRFE4TVF3V3ZnUWxkeS1rM08wVFFWSEF0ZURZX3dtcFhqeDQtNGlCcjhGQzd0MnBfSkxucVFPRDQwdUV1MEdkeDZqZGZaUQ?oc=5)
+
+---
+
+### [血癌｜人造草場藏致癌微粒！15歲少年患白血病背痛暴瘦疑踢10年中招近300足球員同患癌守龍最高危- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMikAVBVV95cUxPVTZnRU5paUVfQlFsaURPZDBRLWpqTC1zTGJ6TVY4MkxoYnlCa3Y4UkljYWxQWXREcVZCdzhvQnRVUnU2eUpWMTNSckE3VVBtYU1IaTRLRDd2ZnJ6M2g4T3dycG1DVGhtckJnVVNLMl9IWDBhRXNXampvOGx5enV3S1k2SmFDTTdUMFNYRzdqLWFlQVY3WS1PUkRBNzhfRlRNdXd0bVl4aWNRY2UwMnFpS0JNblVVRWlTeTFQRjVDcmxiQUJiSW9JTjc1YS1xSmpzbXY0V2pJRmpYd1FqNGMxTGY2SkwtdXZlc01oM1N0b2hKZ3FmelM0MnZ0MGdaOWxGbUVTemJrMlZ2U0xmWl93T3VZeFRJVUdjWTN5N0FQeVM2QUgwN0Z6THcyRG85YVhPT0g4bnlWZjJIemxaVmZpam9TTlI1cHBrdmtVMHMzc2YxTUVoSDRtaEM4ZnlvMWFoVjRuNzRrQUNjeDZjYVBNdkRFbXY1RlVjeXFNMlRjUEgyM2hfRGVTMC1TeU5ZdXl5UGJuMUFUWUtIYlN0QjJjMlBKODFOZGs3ZzljdXQ4eDNQNlVyN1piSE1JMUs1ZWtNbGdlX25oSkFzVVhmM1B6RFVGODU0dHFxT0w4QnQyaWx2Tzlod0hhSVFObWRSRzNkTzYzd1lDNloxOEVqYnNQS1hSTXBmWXlSdnBxSWc0bWYwaGZNQjU5U19FOTlSbm5zajBGbG1HS3VSZHQ3ckM0elBDUEVIR0kwY0Jad1lRQnNoZE1oRmpVd0ZBTkhURnNRem5HM204T01iekZTTmNnOXBKTFgtZHRGbHRGUUlSTVlWenUtbVhKUWZWSmVnbXJYanM2djlPYUNHS1EwYnBiMg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMikAVBVV95cUxPVTZnRU5paUVfQlFsaURPZDBRLWpqTC1zTGJ6TVY4MkxoYnlCa3Y4UkljYWxQWXREcVZCdzhvQnRVUnU2eUpWMTNSckE3VVBtYU1IaTRLRDd2ZnJ6M2g4T3dycG1DVGhtckJnVVNLMl9IWDBhRXNXampvOGx5enV3S1k2SmFDTTdUMFNYRzdqLWFlQVY3WS1PUkRBNzhfRlRNdXd0bVl4aWNRY2UwMnFpS0JNblVVRWlTeTFQRjVDcmxiQUJiSW9JTjc1YS1xSmpzbXY0V2pJRmpYd1FqNGMxTGY2SkwtdXZlc01oM1N0b2hKZ3FmelM0MnZ0MGdaOWxGbUVTemJrMlZ2U0xmWl93T3VZeFRJVUdjWTN5N0FQeVM2QUgwN0Z6THcyRG85YVhPT0g4bnlWZjJIemxaVmZpam9TTlI1cHBrdmtVMHMzc2YxTUVoSDRtaEM4ZnlvMWFoVjRuNzRrQUNjeDZjYVBNdkRFbXY1RlVjeXFNMlRjUEgyM2hfRGVTMC1TeU5ZdXl5UGJuMUFUWUtIYlN0QjJjMlBKODFOZGs3ZzljdXQ4eDNQNlVyN1piSE1JMUs1ZWtNbGdlX25oSkFzVVhmM1B6RFVGODU0dHFxT0w4QnQyaWx2Tzlod0hhSVFObWRSRzNkTzYzd1lDNloxOEVqYnNQS1hSTXBmWXlSdnBxSWc0bWYwaGZNQjU5U19FOTlSbm5zajBGbG1HS3VSZHQ3ckM0elBDUEVIR0kwY0Jad1lRQnNoZE1oRmpVd0ZBTkhURnNRem5HM204T01iekZTTmNnOXBKTFgtZHRGbHRGUUlSTVlWenUtbVhKUWZWSmVnbXJYanM2djlPYUNHS1EwYnBiMg?oc=5)
+
+---
 
 ### [圓禿是免疫病 口服標靶藥助逆轉](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5aW1XUTFFOEJGSjNQOTduWE1feHNVV2dQNHM4Q1dYS1B1NUs1Z04xeG1iN2Q4b05JUGNSTWRDR2J2cGtiZTU1VDVfWURBZUN0amc?oc=5)
 
@@ -170,6 +190,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「圓禿」→ 預測適應症「斑禿 (alopecia areata)」（L5）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcW9WTTA4Mzg2NmcwMlF4OEZFNlY4ZjRWZ3djZEZQbjRHRDM3Ymp3VWphTmNXUE9tRGNQRFp3WEZYUGtGRFlSSk5Kd1VuaTFkc1RhY3hQcHJhcXAtMW9OWGF1SHRrMzJaNnBsamVQRm9jbF9lb3g1UUxCT3dwU3I2Q3FJMkpFSnRQZS1Pa1Vlaw?oc=5)
+
+---
+
+### [興櫃：仁新*(6696)急性白血病LBS-007一/二期臨床試驗設計變更，獲食藥署核准](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZEJYdkhxRUpDX3RwT2RDSjJSdUt4MWRuMVpmWHdZSzRiZVdGZWJsYTFKakRpb3ZPR1h3NVRJMGpQQUdMQ0dVbkZFallKNGgzYkhoU19ETzdkbmwzWTVyNnRzb1hKUEdGenZRWjJHWklaZkluWGlTZm8zUjh3LW5PTzZNWWdLX3RX?oc=5)
+
+2026-12-21 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZEJYdkhxRUpDX3RwT2RDSjJSdUt4MWRuMVpmWHdZSzRiZVdGZWJsYTFKakRpb3ZPR1h3NVRJMGpQQUdMQ0dVbkZFallKNGgzYkhoU19ETzdkbmwzWTVyNnRzb1hKUEdGenZRWjJHWklaZkluWGlTZm8zUjh3LW5PTzZNWWdLX3RX?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「白血病」→ 原適應症</span>
 
 來源: [AAstocks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2kyY0FqOHNTaHFZWGwxRF9wX0pxY0R6TWFvNkRhNEp6MHJxNnpSdC1nSlZqbThKaW9EMk1OYUtHLThabDBKM0kxYm5ndURRNDhqdExnWDZCbG9ZRzZJTzNFUExtUngwWUZPRk5XZEpyOWtRbFRtczVhc1IxakF3ZmYxak52SlotdVVIUFdnWWdYb2Z3RXByVllzSjd5X0tnZjlhQ21nTVA?oc=5)
-
----
-
-### [穩交女友爸媽竟逼娶越配！還祭「1扯蛋條件」 他壓力大到鬼剃頭 醫傻眼：八點檔都不敢這樣演](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5a08xYmlSWEVZVFBLeEVoTVB1SjRvdnB6R1UyV0lhekN0S2tROEI0LWxJZXhLQVpya0RVUE5SWWNtVDQyUE1kZURrdVhlTUpqdnRV?oc=5)
-
-2026-12-08 <span class="news-indication-tag">鬼剃頭</span>
-
-<span class="news-basis">對應：「鬼剃頭」→ 預測適應症「斑禿 (alopecia areata)」（L5）</span>
-
-來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5a08xYmlSWEVZVFBLeEVoTVB1SjRvdnB6R1UyV0lhekN0S2tROEI0LWxJZXhLQVpya0RVUE5SWWNtVDQyUE1kZURrdVhlTUpqdnRV?oc=5)
-
----
-
-### [美准血癌藥治狼瘡 76.7%病情改善](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GZjduN2hQVDNSZS02QkYyVkllM21PVUY4OGg3cW96dUtDLW1KUVZPczFjUjZaTFRVdGNzTURwc21fQk1EdTNodlBSUUVkdkFDckE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GZjduN2hQVDNSZS02QkYyVkllM21PVUY4OGg3cW96dUtDLW1KUVZPczFjUjZaTFRVdGNzTURwc21fQk1EdTNodlBSUUVkdkFDckE?oc=5)
-
----
-
-### [獨居伯急性白血病路倒獲社工一路陪伴 家屬捐物資盼遺愛人間](https://news.google.com/rss/articles/CBMifkFVX3lxTFBleUJ5UlBIcHdmZE14SU9VRlYwYzJYVlQ3UEo3YmV4cldyN3YzRWkyRFBVbWx6MFY3QVdyTzIwR09waDVyMUJLZlJQTUIxdlBFckd0c2pFQU44RGlScGljSllCTjZ5azV3TTUxX1BCazNkYS03SEYzbUx3Q3oyQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBleUJ5UlBIcHdmZE14SU9VRlYwYzJYVlQ3UEo3YmV4cldyN3YzRWkyRFBVbWx6MFY3QVdyTzIwR09waDVyMUJLZlJQTUIxdlBFckd0c2pFQU44RGlScGljSllCTjZ5azV3TTUxX1BCazNkYS03SEYzbUx3Q3oyQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Trazodone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/trazodone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Trazodone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Trazodone 有什麼相關新聞？">
-<strong>Trazodone</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Trazodone</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
+
+### [「格雷總裁」首談容貌焦慮！飽受「身體畸形恐懼症」折磨26年：終放下](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CTDlKaGhJeEJzWHF4MnFnMkVRcGVscWJRcGwyZVN2MFJaTUs2THRGbmhTQXJHSDdlVk5aOHdBSk1IVnVHQnlMZnl2MWhhXzcwRTV2RGotd3JZQdIBX0FVX3lxTE80UVdKZHpuQXlZTjR5ak50N1podFhETGl2XzgzUjh3dVBRUDdSZzdPOUxOQkdzUXRWSy1WOWZ2Z3BJUHJiMV92VUw0WXloaWNGMHdUaG9JLWlhRFQxbHpN?oc=5)
+
+2026-12-22 <span class="news-indication-tag">恐懼症</span>
+
+<span class="news-basis">對應：「恐懼症」→ 預測適應症「phobic disorder」（L5）</span>
+
+來源: [噓！星聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CTDlKaGhJeEJzWHF4MnFnMkVRcGVscWJRcGwyZVN2MFJaTUs2THRGbmhTQXJHSDdlVk5aOHdBSk1IVnVHQnlMZnl2MWhhXzcwRTV2RGotd3JZQdIBX0FVX3lxTE80UVdKZHpuQXlZTjR5ak50N1podFhETGl2XzgzUjh3dVBRUDdSZzdPOUxOQkdzUXRWSy1WOWZ2Z3BJUHJiMV92VUw0WXloaWNGMHdUaG9JLWlhRFQxbHpN?oc=5)
+
+---
 
 ### [【梅花專論】陸委會持續打壓雙城論壇是統戰恐懼症 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxQdjlkVHRmbXp4Q0ZzNTBtN1M4YmxwdzVnanprSWhiU3RIeDh4bXRJTGFZTWFaMGxkZUFFcG5XSUdkN2sySUVQU1hJaDF6cUdwY2dfZkZ6bUc1ZTdFaDZWdjBUeFN0V1ZyLTVUbHJWdml2ZldZM19CdmVRWDdQNENTNUVwTzd6STBGOF9DbUZTSmFsWXc0b0Y0YmNFNHRVMklLOE5iSERzVkQwLWZycVg4dTJrRV9mN21pRGtmR0RHSHl1WDlBR1E1bDNPOVROTml4elFKM09ESDFpZi1FS3NfM3NxZjllWnp4M0lXWmgtSk1DQTBqeWFHUDhyLVhqQ0VoZG5pS3hjNG1HZ2s5Nk1BLW5XeEJod2VSd3dicmpDQWItd2kwZ3ZacWJvZFpNTjdHQWtVU1dKenUyTWtqMTRHaUlwSlY?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ribavirin 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/ribavirin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Ribavirin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Ribavirin 有什麼相關新聞？">
-<strong>Ribavirin</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ribavirin</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/ribavirin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [2026 年醫學突破：首款針對轉移性胰腺癌的療法及慢性乙型肝炎功能性治療出現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSDJ0VmRTeWROVUluZ2c5c25tX1RKQlRjNnduQkVGbnZLdm5UUjJhOTVWWE5MYTJYV3NJaHo0dWwwUzRTdlFhZ0xGZ3ZEMmRIdlVPWWZDX2QtOVhETHJ5aEkxc0tha2dDMU9lQkNB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">慢性乙型肝炎</span>
+
+<span class="news-basis">對應：「慢性乙型肝炎」→ 預測適應症「慢性 B 型肝炎 (chronic hepatitis B virus infection)」（L1）</span>
+
+來源: [TechRitual](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSDJ0VmRTeWROVUluZ2c5c25tX1RKQlRjNnduQkVGbnZLdm5UUjJhOTVWWE5MYTJYV3NJaHo0dWwwUzRTdlFhZ0xGZ3ZEMmRIdlVPWWZDX2QtOVhETHJ5aEkxc0tha2dDMU9lQkNB?oc=5)
+
+---
 
 ### [2026 年醫學突破：首款針對轉移性胰腺癌的療法及慢性乙型肝炎功能性治療出現](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzZVp6cXB5N2NYRnQzNFJ4enZ2TW5kZVkyVVhzeVZyeTY5N05KNnNpVkJ1ZXgxdlhoX0NRcEZQV2dTUDFnX3FjYjROWHIyaHdzMU1MX09kNWs4Mll3V0VHajR4NHMzVzlIdnl0SFd3?oc=5)
 

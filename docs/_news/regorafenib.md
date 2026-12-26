@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Regorafenib 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Regorafenib 相關新聞
@@ -42,6 +42,36 @@ last_modified_at: 2026-12-25
 
 ## 相關新聞（50 則）
 
+### [深圳男子拔牙後疼痛持續 檢查揭患下頜骨惡性腫瘤](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUR0V3hyYzd0NkxPdjhrVHN3eXdSTnBVb1RMeEVoQkpTbVc1cW5iaEFHQkhwX1ctMDJtU0ZRZjBwejVFbjBMektVbGxCckN3ZlhqYWxiODVnZHp0M2NPMllvejBnUjM5aWRmX2k1aksxZzR6U2VJbmJoU3FUVTBFbHI1WFUyNENwOThMbUZjT0RrQzZHQmN3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">惡性腫瘤</span>
+
+<span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [Singtaousa](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUR0V3hyYzd0NkxPdjhrVHN3eXdSTnBVb1RMeEVoQkpTbVc1cW5iaEFHQkhwX1ctMDJtU0ZRZjBwejVFbjBMektVbGxCckN3ZlhqYWxiODVnZHp0M2NPMllvejBnUjM5aWRmX2k1aksxZzR6U2VJbmJoU3FUVTBFbHI1WFUyNENwOThMbUZjT0RrQzZHQmN3?oc=5)
+
+---
+
+### [癌症篩檢漏掉了誰？台大研究：思覺失調症女性子宮頸抹片率僅3成4](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TY3VybzdzLXU0amhTbXVaNjg0aC1qRHhSX2lZUFc1OENzclZEdnhzYzhFcnIzZndvaE83MlZwa3ZpUnRsMWRIalk2dkEtSEk0UFBrUEJOS3k?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">思覺失調症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TY3VybzdzLXU0amhTbXVaNjg0aC1qRHhSX2lZUFc1OENzclZEdnhzYzhFcnIzZndvaE83MlZwa3ZpUnRsMWRIalk2dkEtSEk0UFBrUEJOS3k?oc=5)
+
+---
+
+### [台大公衛研究：思覺失調女性癌症篩檢率低](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzVUN2UnNMUzRvNHJXWExTUVRNblJfUjBDdEhLd2R0NDZRbGFpd2Z4UGdRUGt4X1ZhNWVXTXNIaWlSZmVnc1FJOFZ2QTNNQ2RianE3X3RVMmVEcU9rbHZ5dzFRUFc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">思覺失調</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzVUN2UnNMUzRvNHJXWExTUVRNblJfUjBDdEhLd2R0NDZRbGFpd2Z4UGdRUGt4X1ZhNWVXTXNIaWlSZmVnc1FJOFZ2QTNNQ2RianE3X3RVMmVEcU9rbHZ5dzFRUFc?oc=5)
+
+---
+
 ### [健康不能只看BMI 研究：腹部脂肪或削弱肺部抵禦癌症能力](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05M2VPeVV3OEFOa05tQ1F5WFItdVQwLTRoMUttbU93Z0RIRDlBMXBfRVJfZFFqTFZvQUxhLXZ2QWxwODNtc2cwekxtQlBHdmtnTEJoaXBsVThza2xlMWJuWDJhank?oc=5)
 
 2026-12-24 <span class="news-indication-tag">癌症</span>
@@ -49,6 +79,36 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05M2VPeVV3OEFOa05tQ1F5WFItdVQwLTRoMUttbU93Z0RIRDlBMXBfRVJfZFFqTFZvQUxhLXZ2QWxwODNtc2cwekxtQlBHdmtnTEJoaXBsVThza2xlMWJuWDJhank?oc=5)
+
+---
+
+### [癌篩隱形障礙 台大公衛：思覺失調女性癌症篩檢率低 - Rti 中央廣播電臺](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lRmJCdG16X3FpRTh5bUZQTGFfRFNvM2YxaXQ0clU1RkFPNFQwRnczSG0yS1VJWkdwZzlKTWZLUm81dkcydVlxNHl0S0JyckRKWDNjdUhSXzE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">思覺失調</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [Rti 中央廣播電臺](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lRmJCdG16X3FpRTh5bUZQTGFfRFNvM2YxaXQ0clU1RkFPNFQwRnczSG0yS1VJWkdwZzlKTWZLUm81dkcydVlxNHl0S0JyckRKWDNjdUhSXzE?oc=5)
+
+---
+
+### [兩年前健檢「微小鈣化」沒追蹤！43歲女乳房腫脹 就醫驚：已成4公分惡性腫瘤 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE03WWNVX2hWWmx2WUQ2S2tlM2hVSUVic01QQ2t0REtldmtFX09WZk9OaS1YaGcySzZtNVhMOXA3Zk1wcHM3c2tOdW9BVGRJbnNNeGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">惡性腫瘤</span>
+
+<span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE03WWNVX2hWWmx2WUQ2S2tlM2hVSUVic01QQ2t0REtldmtFX09WZk9OaS1YaGcySzZtNVhMOXA3Zk1wcHM3c2tOdW9BVGRJbnNNeGc?oc=5)
+
+---
+
+### [ESMO更新原發部位不明癌症指引 建議初診納入次世代基因定序 - LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxOTEZ4dzZqSW54YVdwNDZtSjBycVQtNnhaa0RPcFZweGhPVzRjZFBVMEZ5Z29ubzcwb0VXVVRKVFV0WVZ2WWJzWHFOUzY2SG5vOTFRbWRsZXllRjZhREFxRDdKWVhNcFJjSElvSTdONXRBUWhHN2p5SHBCNGRuSExEMFJhOElGMXlHMHhIXzdjQWF1c3d5U0s3clJfUEpVUGhabmktdFQxOXBSZGVrYlVfMDJIWFM3Vll3cHhDLWx4ekhmSHdxVEtPVi1pRElta015a01rMEREZzROU0J5c1h5V3NfWUJXTHhQaW54RjdpT080LUt2aTVWdWRKQU11bjdaZk1MMWtfLVpkMnE4czBsUE5NNDdobXZXYkJXUDdMR3JHd21nQ1dXSzZwNThQd09GUE5sdnUzcEtpb2VNUjFobUxlVXc5ZHZMQkRlN1JEYXItNVZqdDJmS09qTGZ5QVBWdjd3M2t2djUwNVdNODJocWRoNUdLU3A1ckE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxOTEZ4dzZqSW54YVdwNDZtSjBycVQtNnhaa0RPcFZweGhPVzRjZFBVMEZ5Z29ubzcwb0VXVVRKVFV0WVZ2WWJzWHFOUzY2SG5vOTFRbWRsZXllRjZhREFxRDdKWVhNcFJjSElvSTdONXRBUWhHN2p5SHBCNGRuSExEMFJhOElGMXlHMHhIXzdjQWF1c3d5U0s3clJfUEpVUGhabmktdFQxOXBSZGVrYlVfMDJIWFM3Vll3cHhDLWx4ekhmSHdxVEtPVi1pRElta015a01rMEREZzROU0J5c1h5V3NfWUJXTHhQaW54RjdpT080LUt2aTVWdWRKQU11bjdaZk1MMWtfLVpkMnE4czBsUE5NNDdobXZXYkJXUDdMR3JHd21nQ1dXSzZwNThQd09GUE5sdnUzcEtpb2VNUjFobUxlVXc5ZHZMQkRlN1JEYXItNVZqdDJmS09qTGZ5QVBWdjd3M2t2djUwNVdNODJocWRoNUdLU3A1ckE?oc=5)
 
 ---
 
@@ -485,66 +545,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
 
 來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE5BTFlyQXdWNmZFbWxSSkcyNlBXWG5Od2pkMlB2dF9LeUNoanFZcTJNQmJhUnJmRHJzY24yNkswcXotS1FKQ1dBOGRiWDQ3NVdMd2tMSmhwM0ljamR4SHNPclV3SHBYczdKYjZaeXY4UThJbWhFM0E?oc=5) · [記者爆料網](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HZ252ZGVnQ2hiQXF6MW1yT052WE1IeFQ0bXZ5S2lNdUluaG9Nem5jSkhiUUYxdVZFbXBaZzJkMHlHdmtVU184SE5yc2k2QQ?oc=5)
-
----
-
-### [美股異動｜mRNA癌症疫苗再傳捷報，Moderna飆升超21%，年內已累升超800%](https://news.google.com/rss/articles/CBMia0FVX3lxTFB5MUV5TVl1dXhLenE4S3UwM2dMSXJVSHZJYy1kX05QSk1nMzgyVlgtaVZLWFdCZVZPZjZ4cERFMWFUbHk5WXhQUGlGNXl0SE5JQXJVZ1JrWUotOEUwYktlZU9FLWYyZXRyOVU0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
-
-來源: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB5MUV5TVl1dXhLenE4S3UwM2dMSXJVSHZJYy1kX05QSk1nMzgyVlgtaVZLWFdCZVZPZjZ4cERFMWFUbHk5WXhQUGlGNXl0SE5JQXJVZ1JrWUotOEUwYktlZU9FLWYyZXRyOVU0?oc=5)
-
----
-
-### [Moderna及默克癌症疫苗於試驗中達到中期療效目標財經新聞Financial News](https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXNmaHotRHcxUkJHbGdsYl9UUFk5MEJLVHNxdEh3Y0h1QXRQVnpfNmN2WXAzZDF6VThOZTFkM0xGMklERU1YbFNwVzlTd2swZnM4Wl9YWHJNVkZjX016ajYxUkh0TkJuRlJPNk13bDZkc0pUSEdZN0ttamxiSzB5WG93dE8tZw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXNmaHotRHcxUkJHbGdsYl9UUFk5MEJLVHNxdEh3Y0h1QXRQVnpfNmN2WXAzZDF6VThOZTFkM0xGMklERU1YbFNwVzlTd2swZnM4Wl9YWHJNVkZjX016ajYxUkh0TkJuRlJPNk13bDZkc0pUSEdZN0ttamxiSzB5WG93dE8tZw?oc=5) · [AAstocks](https://news.google.com/rss/articles/CBMib0FVX3lxTE54N3p5RTFNSXdlZ0FISWN0dFRPNnoxOVhVUmFyOXk4Q1A3UU9FRk51MUoxTXJ6OXVDOWhLTldyX210UTVnWi1TcFFKVDN2RWF1T3RyVjFpMHhBczJKMVVXbk1jdXNJcHhQZ1VneG1yMA?oc=5)
-
----
-
-### [膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
-
----
-
-### [中年婦摸到硬塊…確診乳癌！「1作法」維持5個月　2.7公分腫瘤消失了](https://news.google.com/rss/articles/CBMiSEFVX3lxTE54WDJoMTB5Z1BrYkhtZUptV3dXQ3gyNHdJSE1ya2Rfa2R0eGVCc21UaHVwTG9vX0dVSFFicVZ1RGlmWVBwdUtVUtIBTEFVX3lxTE1JcWF3azZHUG1Bd3RaNDBzbkVQY25IS3JXLTlVSEpPdmpfSnJXSEdwdW9ldUl3enJyRnNYV2RwVHRwUzVLS0xnbk5TYVg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE54WDJoMTB5Z1BrYkhtZUptV3dXQ3gyNHdJSE1ya2Rfa2R0eGVCc21UaHVwTG9vX0dVSFFicVZ1RGlmWVBwdUtVUtIBTEFVX3lxTE1JcWF3azZHUG1Bd3RaNDBzbkVQY25IS3JXLTlVSEpPdmpfSnJXSEdwdW9ldUl3enJyRnNYV2RwVHRwUzVLS0xnbk5TYVg?oc=5)
-
----
-
-### [肝癌症狀︱40歲男急性肝衰竭康復肝指數正常卻現1痛症 確診晚期肝癌半年離世](https://news.google.com/rss/articles/CBMi7gNBVV95cUxQMnNBaXVPSmNKcG50QUpUcnUtLVpPSnRaTWdZM0Fpa1p5TEFBVWpSLXFLTXA2UnVuTENZY3pqcWpRTUJTWFEwOTl2N2NXQTdHT1dHLWlWSmVHRkdLQUVYM2dwZkRUR3ppcGVfZlEtd0JULW1fUDVuNlBUbnFsdFhxb0x5dENBcmM4S0FJVWhCUTZLQ0RHb3JQQ2RsWjIzRkRraU8tZWd1YzJKZnV5bkMzal9MZ2JKa0ZzbjhiN25iS0NhWWlrLWUtWVdBcUNXc2tvNXczSlZmSWRLZTNhZzJVbTRTVG51Q2FmeVdLVnpIRHBvbGpkWWowNXBhQTU3a3ZwRHg1ZFhRZ1Uxc2EwN0FsaDRBQ3N4aG92ck12V3FvcDY3eExHWEJaeHBJU0ZOY0o5MVFoeDdqc3JjeU5HcEt6UXBCT1A2cGdqQVE4Z0ROY3g0cndUS2JDaGU5cVU0cF9JZHlFa1BzZGptanZFWGJGZVJKc2lRYUdQWWJQWUhUU1dqZ3U2WWo4UWkzbUlaX3paekhPaTIwWjVTTGxLendHR1hBOWZ2dF8zNUJLbnF2enlseVl6Qm84ZVVDY28ycFdCcjBKZ0lCamZaVTZ6c2hSS0xmeWJzV0Z1M2NrWUw4RkdfekV3Z3RWVzlYdlJwQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi7gNBVV95cUxQMnNBaXVPSmNKcG50QUpUcnUtLVpPSnRaTWdZM0Fpa1p5TEFBVWpSLXFLTXA2UnVuTENZY3pqcWpRTUJTWFEwOTl2N2NXQTdHT1dHLWlWSmVHRkdLQUVYM2dwZkRUR3ppcGVfZlEtd0JULW1fUDVuNlBUbnFsdFhxb0x5dENBcmM4S0FJVWhCUTZLQ0RHb3JQQ2RsWjIzRkRraU8tZWd1YzJKZnV5bkMzal9MZ2JKa0ZzbjhiN25iS0NhWWlrLWUtWVdBcUNXc2tvNXczSlZmSWRLZTNhZzJVbTRTVG51Q2FmeVdLVnpIRHBvbGpkWWowNXBhQTU3a3ZwRHg1ZFhRZ1Uxc2EwN0FsaDRBQ3N4aG92ck12V3FvcDY3eExHWEJaeHBJU0ZOY0o5MVFoeDdqc3JjeU5HcEt6UXBCT1A2cGdqQVE4Z0ROY3g0cndUS2JDaGU5cVU0cF9JZHlFa1BzZGptanZFWGJGZVJKc2lRYUdQWWJQWUhUU1dqZ3U2WWo4UWkzbUlaX3paekhPaTIwWjVTTGxLendHR1hBOWZ2dF8zNUJLbnF2enlseVl6Qm84ZVVDY28ycFdCcjBKZ0lCamZaVTZ6c2hSS0xmeWJzV0Z1M2NrWUw4RkdfekV3Z3RWVzlYdlJwQQ?oc=5)
-
----
-
-### [癌症新藥健保給付攻健康台灣接軌國際從晚期到早期完善肺癌精準治療拼圖| 特別企劃](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwSVVicC1FNGkxaGxSVWxPdGJiYzJWVFd4aW9wSkdNOGZjTXNQMTVhTm53VG5EazFtWC16MnZVYlU4VlMybDBFRw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
-
-來源: [Newtalk新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwSVVicC1FNGkxaGxSVWxPdGJiYzJWVFd4aW9wSkdNOGZjTXNQMTVhTm53VG5EazFtWC16MnZVYlU4VlMybDBFRw?oc=5)
 
 ---
 

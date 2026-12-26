@@ -3,9 +3,9 @@ layout: default
 title: "肺炎 (pneumonia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肺炎 (pneumonia) 的相關健康新聞報導。15 則新聞、9 個相關藥物。"
+description: "肺炎 (pneumonia) 的相關健康新聞報導。16 則新聞、9 個相關藥物。"
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # 肺炎 (pneumonia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="肺炎 (pneumonia) 有什麼相關新聞？">
-<strong>肺炎 (pneumonia)</strong> 目前有 <strong>15 則</strong>相關新聞報導，9 個相關藥物。
+<strong>肺炎 (pneumonia)</strong> 目前有 <strong>16 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
+
+### [染肺炎黴漿菌 男童高燒久咳 好發5至15歲](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
+
+2026-12-26
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
+
+---
 
 ### [「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
 

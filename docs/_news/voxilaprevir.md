@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Voxilaprevir 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/voxilaprevir/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Voxilaprevir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Voxilaprevir 有什麼相關新聞？">
-<strong>Voxilaprevir</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Voxilaprevir</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（23 則）
+
+### [免費檢查｜油尖旺流動宣傳車1月巡迴7地點合資格市民免費做乙型肝炎篩查！即睇檢查地點+時間 - UHK 港生活](https://news.google.com/rss/articles/CBMivARBVV95cUxQdTJDWERnTVRCS1dmd2dGZTlHZUx1bmJWRTdCMlpTUVlwcl9VZmFHQS1CU2VnYVRQaEJfU2NuY3B3bUQ3Y050RmlSSWcza01xMTVXcWh2RDNyTHFUWllDQ3gtM3RIcHpBcmhDb1RucTBPcU1wMDNPX3hGYzlrVzdFT184bVNNX2MtdzY0UzdfQ1R3azVLV0RvTHQydEl5X1dIRVpmNU9DY29PcFo3M1VTODA1bnZKSDJ3VHoyWUVuLTNmZHZFVl9iWVdMU0VjdW9fMGJWN0hjZl9lQnFGU3o0cGRkUl92VjlzOE83QmxXdUN6MXlRaU5fMFU3ZnhUYVdEeGk1VC15SV9mN0FvVlNwdXhzMDVXWE5saFhSeGg2eHY4RFZsLUpRd3FublBOSlJsSFhiU1JvRFdvczc1X0VLWWdLRFdZbmtQRzAxb1JNb05uNzhUOU5Zc0s2VG00SURZWld4RjhZUWpUaEFFUWlSQnRjOE5jZmpJYkN1aFgySEhvMnhaZlY2TGNObDQwRkVCMUFja1hKT3hXVk5EM2Y5R3l2RXhrdzRSTEJhUWNSVUlSaV9EeTBQMTZCRWg0RUJnRGxWLUgtY190eHdRZHFqWU9UdU9QNUlsYVhvaDlsTTA0LWwyT0dVcmd0QzNNSHNxSThCVzlPd3RHdDBRWEpINUJOYm9fbnpiSjYtNGhrZG56V05sSDlOWnhkbGRxdUlBc2FrMkwtNTFONzBCdTBfWXNzcUl6LWN4cUVLWg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">乙型肝炎</span>
+
+<span class="news-basis">對應：「乙型肝炎」→ 預測適應症「B 型肝炎病毒感染 (hepatitis B virus infection)」（L5）</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMivARBVV95cUxQdTJDWERnTVRCS1dmd2dGZTlHZUx1bmJWRTdCMlpTUVlwcl9VZmFHQS1CU2VnYVRQaEJfU2NuY3B3bUQ3Y050RmlSSWcza01xMTVXcWh2RDNyTHFUWllDQ3gtM3RIcHpBcmhDb1RucTBPcU1wMDNPX3hGYzlrVzdFT184bVNNX2MtdzY0UzdfQ1R3azVLV0RvTHQydEl5X1dIRVpmNU9DY29PcFo3M1VTODA1bnZKSDJ3VHoyWUVuLTNmZHZFVl9iWVdMU0VjdW9fMGJWN0hjZl9lQnFGU3o0cGRkUl92VjlzOE83QmxXdUN6MXlRaU5fMFU3ZnhUYVdEeGk1VC15SV9mN0FvVlNwdXhzMDVXWE5saFhSeGg2eHY4RFZsLUpRd3FublBOSlJsSFhiU1JvRFdvczc1X0VLWWdLRFdZbmtQRzAxb1JNb05uNzhUOU5Zc0s2VG00SURZWld4RjhZUWpUaEFFUWlSQnRjOE5jZmpJYkN1aFgySEhvMnhaZlY2TGNObDQwRkVCMUFja1hKT3hXVk5EM2Y5R3l2RXhrdzRSTEJhUWNSVUlSaV9EeTBQMTZCRWg0RUJnRGxWLUgtY190eHdRZHFqWU9UdU9QNUlsYVhvaDlsTTA0LWwyT0dVcmd0QzNNSHNxSThCVzlPd3RHdDBRWEpINUJOYm9fbnpiSjYtNGhrZG56V05sSDlOWnhkbGRxdUlBc2FrMkwtNTFONzBCdTBfWXNzcUl6LWN4cUVLWg?oc=5)
+
+---
+
+### [2026 年醫學突破：首款針對轉移性胰腺癌的療法及慢性乙型肝炎功能性治療出現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSDJ0VmRTeWROVUluZ2c5c25tX1RKQlRjNnduQkVGbnZLdm5UUjJhOTVWWE5MYTJYV3NJaHo0dWwwUzRTdlFhZ0xGZ3ZEMmRIdlVPWWZDX2QtOVhETHJ5aEkxc0tha2dDMU9lQkNB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">慢性乙型肝炎</span>
+
+<span class="news-basis">對應：「慢性乙型肝炎」→ 預測適應症「慢性 B 型肝炎 (chronic hepatitis B virus infection)」（L5）</span>
+
+來源: [TechRitual](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSDJ0VmRTeWROVUluZ2c5c25tX1RKQlRjNnduQkVGbnZLdm5UUjJhOTVWWE5MYTJYV3NJaHo0dWwwUzRTdlFhZ0xGZ3ZEMmRIdlVPWWZDX2QtOVhETHJ5aEkxc0tha2dDMU9lQkNB?oc=5)
+
+---
 
 ### [2026 年醫學突破：首款針對轉移性胰腺癌的療法及慢性乙型肝炎功能性治療出現](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzZVp6cXB5N2NYRnQzNFJ4enZ2TW5kZVkyVVhzeVZyeTY5N05KNnNpVkJ1ZXgxdlhoX0NRcEZQV2dTUDFnX3FjYjROWHIyaHdzMU1MX09kNWs4Mll3V0VHajR4NHMzVzlIdnl0SFd3?oc=5)
 

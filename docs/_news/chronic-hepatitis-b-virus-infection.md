@@ -3,9 +3,9 @@ layout: default
 title: "慢性乙型肝炎 (chronic hepatitis b virus infection) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "慢性乙型肝炎 (chronic hepatitis b virus infection) 的相關健康新聞報導。3 則新聞、3 個相關藥物。"
+description: "慢性乙型肝炎 (chronic hepatitis b virus infection) 的相關健康新聞報導。4 則新聞、3 個相關藥物。"
 permalink: /news/chronic-hepatitis-b-virus-infection/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # 慢性乙型肝炎 (chronic hepatitis b virus infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="慢性乙型肝炎 (chronic hepatitis b virus infection) 有什麼相關新聞？">
-<strong>慢性乙型肝炎 (chronic hepatitis b virus infection)</strong> 目前有 <strong>3 則</strong>相關新聞報導，3 個相關藥物。
+<strong>慢性乙型肝炎 (chronic hepatitis b virus infection)</strong> 目前有 <strong>4 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [2026 年醫學突破：首款針對轉移性胰腺癌的療法及慢性乙型肝炎功能性治療出現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSDJ0VmRTeWROVUluZ2c5c25tX1RKQlRjNnduQkVGbnZLdm5UUjJhOTVWWE5MYTJYV3NJaHo0dWwwUzRTdlFhZ0xGZ3ZEMmRIdlVPWWZDX2QtOVhETHJ5aEkxc0tha2dDMU9lQkNB?oc=5)
+
+2026-12-20
+
+來源: [TechRitual](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSDJ0VmRTeWROVUluZ2c5c25tX1RKQlRjNnduQkVGbnZLdm5UUjJhOTVWWE5MYTJYV3NJaHo0dWwwUzRTdlFhZ0xGZ3ZEMmRIdlVPWWZDX2QtOVhETHJ5aEkxc0tha2dDMU9lQkNB?oc=5)
+
+---
 
 ### [2026 年醫學突破：首款針對轉移性胰腺癌的療法及慢性乙型肝炎功能性治療出現](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzZVp6cXB5N2NYRnQzNFJ4enZ2TW5kZVkyVVhzeVZyeTY5N05KNnNpVkJ1ZXgxdlhoX0NRcEZQV2dTUDFnX3FjYjROWHIyaHdzMU1MX09kNWs4Mll3V0VHajR4NHMzVzlIdnl0SFd3?oc=5)
 
