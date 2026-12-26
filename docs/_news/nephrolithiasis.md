@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腎結石 (nephrolithiasis) 相關新聞"
+title: "腎石 (nephrolithiasis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。3 則新聞、1 個相關藥物。"
+description: "腎石 (nephrolithiasis) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
-# 腎結石 (nephrolithiasis) 相關新聞
+# 腎石 (nephrolithiasis) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腎結石 (nephrolithiasis) 有什麼相關新聞？">
-<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>3 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="腎石 (nephrolithiasis) 有什麼相關新聞？">
+<strong>腎石 (nephrolithiasis)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腎結石」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腎石」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,21 +30,29 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [日日飲綠色蔬菜湯/綠拿鐵排毒？醫生警告：飲錯隨時生腎石＋關節痛 - U Food](https://news.google.com/rss/articles/CBMirANBVV95cUxQOGJ1alg5WHVhcTVIOURyajFYWGQ2R0RTTlEtQVhaZ1hQaGZkXzhZd2pmc3gxNURycHBsZ1dCcXB4b0hZd1ZYd2c1TnhNdms2d0MyNkVUcWR3WkZubEJNeHRoVGlXbHh1RUdzR2RPUlZjUEFTaVFwMUZPbENsbG9ib3N5MVJhWHVCdG5ONjZ6UlliNDZBZkdTSHZoRmkxNi1nUHJkZURwMnJlOXdtRU9tUk5xWVJ1clFHaXNQbWZON1BpRE5obXZtUGlTYXRSUmx4c0dhRDJxVU00RGZfWndPd3FjRUtUdFpUZUlqQU92X1AwcHUzM0RqenlBQ2N4dmk5Wk5mWDdRVFpta2FQSG9LX1BWQ2lSNHJUWldoaXRmZUdvVXJkR0VnY1ZvaS0zbWlQVk9IcXBPU1otWG43QUN0Rm9QN1pyU2FJUVZQdmstU3dqbHh6ZTJQXzNaN3MzTWx2Y3ByN05tVm43M2JKOWFZZFVjLWlxb2ZrclZZWWJwYV81Y1UxU0xaMmw4bG5ubEFFLTF2SXFlR2RPZmxHMEtfQS1ONTJ3V2ZWYV9nZA?oc=5)
+
+2026-12-26
+
+來源: [U Food](https://news.google.com/rss/articles/CBMirANBVV95cUxQOGJ1alg5WHVhcTVIOURyajFYWGQ2R0RTTlEtQVhaZ1hQaGZkXzhZd2pmc3gxNURycHBsZ1dCcXB4b0hZd1ZYd2c1TnhNdms2d0MyNkVUcWR3WkZubEJNeHRoVGlXbHh1RUdzR2RPUlZjUEFTaVFwMUZPbENsbG9ib3N5MVJhWHVCdG5ONjZ6UlliNDZBZkdTSHZoRmkxNi1nUHJkZURwMnJlOXdtRU9tUk5xWVJ1clFHaXNQbWZON1BpRE5obXZtUGlTYXRSUmx4c0dhRDJxVU00RGZfWndPd3FjRUtUdFpUZUlqQU92X1AwcHUzM0RqenlBQ2N4dmk5Wk5mWDdRVFpta2FQSG9LX1BWQ2lSNHJUWldoaXRmZUdvVXJkR0VnY1ZvaS0zbWlQVk9IcXBPU1otWG43QUN0Rm9QN1pyU2FJUVZQdmstU3dqbHh6ZTJQXzNaN3MzTWx2Y3ByN05tVm43M2JKOWFZZFVjLWlxb2ZrclZZWWJwYV81Y1UxU0xaMmw4bG5ubEFFLTF2SXFlR2RPZmxHMEtfQS1ONTJ3V2ZWYV9nZA?oc=5)
+
+---
+
+### [温嵐因腎結石感染住進ICU！ 31萬人研究：延遲引流僅2天，死亡風險增近3成](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQUVENHlaSmpxeFNXQVVZWDQ1U2k3bXRwSzhEeVVIdW5sQUNIc2MtYWhreU9ydHBhVWtmazhHN0xlSS1WdFZtc2hoSXZfUjM3UHc?oc=5)
+
+2026-12-22
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQUVENHlaSmpxeFNXQVVZWDQ1U2k3bXRwSzhEeVVIdW5sQUNIc2MtYWhreU9ydHBhVWtmazhHN0xlSS1WdFZtc2hoSXZfUjM3UHc?oc=5)
+
+---
 
 ### [SonoMotion免麻醉超音波碎腎結石募資7600萬美元 首批系統進美國醫院](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wa0otcVhYR25PdF9hdk5wNVVXTHNKU25pUWFQVUJjTnBYOWY2VWlWY185bXBtUGxSU1NiNDI4dU9MNGF4LXRJS19pRFRqbzhnWWc?oc=5)
 
 2026-12-12
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wa0otcVhYR25PdF9hdk5wNVVXTHNKU25pUWFQVUJjTnBYOWY2VWlWY185bXBtUGxSU1NiNDI4dU9MNGF4LXRJS19pRFRqbzhnWWc?oc=5) · [品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2T2Nwa3VlblZIeWJ2VFpWa0wxVkh1MHEwdnRJWG1ac3E1VE4wVDBmNmY0ZkRyN1lULW9pSkxvbDZiaDJ5eHp6VHFiMUFMS00?oc=5)
-
----
-
-### [日日飲綠色蔬菜湯/綠拿鐵排毒？醫生警告：飲錯隨時生腎石＋關節痛 - U Food](https://news.google.com/rss/articles/CBMirANBVV95cUxQOGJ1alg5WHVhcTVIOURyajFYWGQ2R0RTTlEtQVhaZ1hQaGZkXzhZd2pmc3gxNURycHBsZ1dCcXB4b0hZd1ZYd2c1TnhNdms2d0MyNkVUcWR3WkZubEJNeHRoVGlXbHh1RUdzR2RPUlZjUEFTaVFwMUZPbENsbG9ib3N5MVJhWHVCdG5ONjZ6UlliNDZBZkdTSHZoRmkxNi1nUHJkZURwMnJlOXdtRU9tUk5xWVJ1clFHaXNQbWZON1BpRE5obXZtUGlTYXRSUmx4c0dhRDJxVU00RGZfWndPd3FjRUtUdFpUZUlqQU92X1AwcHUzM0RqenlBQ2N4dmk5Wk5mWDdRVFpta2FQSG9LX1BWQ2lSNHJUWldoaXRmZUdvVXJkR0VnY1ZvaS0zbWlQVk9IcXBPU1otWG43QUN0Rm9QN1pyU2FJUVZQdmstU3dqbHh6ZTJQXzNaN3MzTWx2Y3ByN05tVm43M2JKOWFZZFVjLWlxb2ZrclZZWWJwYV81Y1UxU0xaMmw4bG5ubEFFLTF2SXFlR2RPZmxHMEtfQS1ONTJ3V2ZWYV9nZA?oc=5)
-
-2026-12-11
-
-來源: [U Food](https://news.google.com/rss/articles/CBMirANBVV95cUxQOGJ1alg5WHVhcTVIOURyajFYWGQ2R0RTTlEtQVhaZ1hQaGZkXzhZd2pmc3gxNURycHBsZ1dCcXB4b0hZd1ZYd2c1TnhNdms2d0MyNkVUcWR3WkZubEJNeHRoVGlXbHh1RUdzR2RPUlZjUEFTaVFwMUZPbENsbG9ib3N5MVJhWHVCdG5ONjZ6UlliNDZBZkdTSHZoRmkxNi1nUHJkZURwMnJlOXdtRU9tUk5xWVJ1clFHaXNQbWZON1BpRE5obXZtUGlTYXRSUmx4c0dhRDJxVU00RGZfWndPd3FjRUtUdFpUZUlqQU92X1AwcHUzM0RqenlBQ2N4dmk5Wk5mWDdRVFpta2FQSG9LX1BWQ2lSNHJUWldoaXRmZUdvVXJkR0VnY1ZvaS0zbWlQVk9IcXBPU1otWG43QUN0Rm9QN1pyU2FJUVZQdmstU3dqbHh6ZTJQXzNaN3MzTWx2Y3ByN05tVm43M2JKOWFZZFVjLWlxb2ZrclZZWWJwYV81Y1UxU0xaMmw4bG5ubEFFLTF2SXFlR2RPZmxHMEtfQS1ONTJ3V2ZWYV9nZA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cabozantinib 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Cabozantinib 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Cabozantinib 有什麼相關新聞？">
-<strong>Cabozantinib</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Cabozantinib</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
+
+### [美時製藥(1795)首項505(b)(2)口服癌症新藥Cabozantinib（LP757）獲美國FDA核准](https://news.google.com/rss/articles/CBMib0FVX3lxTE9LWi1ScHYyQ1B1QU1nX2xZbWMzQ2pyMWxSd2ZiUWdScnVJM19tN3hnRXJSVlZ4VEtuWERaM2YtVUZOMWtkLUdmU09MS2NSQUEwVmRUYXJTRVJGdjVKck1hdldrM0VGb1EzbllDU3psRQ?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Cabozantinib</span> <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「cabozantinib」→ 新聞提到本藥</span>
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMib0FVX3lxTE9LWi1ScHYyQ1B1QU1nX2xZbWMzQ2pyMWxSd2ZiUWdScnVJM19tN3hnRXJSVlZ4VEtuWERaM2YtVUZOMWtkLUdmU09MS2NSQUEwVmRUYXJTRVJGdjVKck1hdldrM0VGb1EzbllDU3psRQ?oc=5)
+
+---
 
 ### [漸凍症患者自稱用 Neuralink 發迷因幣！開盤幾秒被狙擊、跌掉 89%](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkpIODI4Z1AydUtSUXRjZm15SnBHaDZWNDNqUXJTQ1dnSmxXQTZ1WV9NRG5fZ3R3cG52YWcwLUo3aktweG9ueDM3S05TN0tmaWhJcVZUWXFwSWlhbndZNTZTMmF5bXI2RTRLWXJudVVjOXVuNnZUc1J0aEYtbmJsbWw1MG5uQlRvNkVXTm1KMkpKQU8xT091eUJDZGlDdG9qanNqRWJn?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cinchocaine 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/cinchocaine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Cinchocaine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Cinchocaine 有什麼相關新聞？">
-<strong>Cinchocaine</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cinchocaine</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/cinchocaine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [濕疹不靠搽藥戒口？專家教全套控炎飲食法！牛皮癬/鼻敏感/異位性皮膚炎都關事 - U Food](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPRzhjLTJhMHY3R05XYXBDLUo3eXJ6eHVqM2g3c0hZV3h2UzBNWDV0dmZWeG5TUDkta3FxX0R0bWRHLTRjNHdETVhBRi0xX1VuM0lxdHFxbFhfSmxVc1ZBQ2hSb1JlWG5XODE5N1E0dENoQWRlbGY5by1CN3RVbkRUN2doZ3llcE0xUUI0b3FXdnRSNFBEN1NWd3pHZXZnU3ZwRkZXNloycEtfNklNeFNMMnExbUk5TGdkQU9idXRzUEMyc3h5MFhWNkdvd2xCeldPSk1ZQWItMW5PVU9BRkh3LXNfLW1Sc1I1TWhmcU9vMGpBS3NGZ3BBRHlVdDZ6TzBNSnA1VkQtYUZONTlVQW5hRC13RXlpYkczYzNNclhIYkZOdW5JOE9NeGlrTkdpQ2tIWVNOXzFuUlpRc0tlYmhzMGpFSkRGcnVIRnhhbHN3cTNGY1BRR2k5Z2tjUHJOYTdubEdVenpfdEZGOVRVdEJsU1N1eVFqLW4tMkZpQ0pYSjdjWnpiQ09DbVdwUGluTkkxQWZjWHpsdFByQTlSTHp5RFF6UU1YamFVWG1fanp3UXdlZzBXdmJ1TndxeXVDamVxSWVnV0prOWNvdWp6X2NkcGdsNVNHc0dFandreDdpZkQ0RGVRX2pOOGR2WjFLYVVNclVnUVZSYS1tVDFKcFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">牛皮癬</span> <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [U Food](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPRzhjLTJhMHY3R05XYXBDLUo3eXJ6eHVqM2g3c0hZV3h2UzBNWDV0dmZWeG5TUDkta3FxX0R0bWRHLTRjNHdETVhBRi0xX1VuM0lxdHFxbFhfSmxVc1ZBQ2hSb1JlWG5XODE5N1E0dENoQWRlbGY5by1CN3RVbkRUN2doZ3llcE0xUUI0b3FXdnRSNFBEN1NWd3pHZXZnU3ZwRkZXNloycEtfNklNeFNMMnExbUk5TGdkQU9idXRzUEMyc3h5MFhWNkdvd2xCeldPSk1ZQWItMW5PVU9BRkh3LXNfLW1Sc1I1TWhmcU9vMGpBS3NGZ3BBRHlVdDZ6TzBNSnA1VkQtYUZONTlVQW5hRC13RXlpYkczYzNNclhIYkZOdW5JOE9NeGlrTkdpQ2tIWVNOXzFuUlpRc0tlYmhzMGpFSkRGcnVIRnhhbHN3cTNGY1BRR2k5Z2tjUHJOYTdubEdVenpfdEZGOVRVdEJsU1N1eVFqLW4tMkZpQ0pYSjdjWnpiQ09DbVdwUGluTkkxQWZjWHpsdFByQTlSTHp5RFF6UU1YamFVWG1fanp3UXdlZzBXdmJ1TndxeXVDamVxSWVnV0prOWNvdWp6X2NkcGdsNVNHc0dFandreDdpZkQ0RGVRX2pOOGR2WjFLYVVNclVnUVZSYS1tVDFKcFE?oc=5)
+
+---
 
 ### [討論牆 | 治療異位性皮膚炎不只要有效、還要快速！醫解析 3 大機轉，精準打破惡性循環 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tMUNhMy1Na1YxMjNoeDd6WHQ1MnlZYjZIa3RKNGdrcGppNmlic3JGQ1NkZmJmbWVURzg3bFJUczdGY2tnX0lvTHczeXVQSGMwTjJ1SzlTdjB4Q2RqVWNrM0tydlo?oc=5)
 

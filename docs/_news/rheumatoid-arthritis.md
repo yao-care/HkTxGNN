@@ -3,9 +3,9 @@ layout: default
 title: "關節炎 (rheumatoid arthritis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "關節炎 (rheumatoid arthritis) 的相關健康新聞報導。14 則新聞、46 個相關藥物。"
+description: "關節炎 (rheumatoid arthritis) 的相關健康新聞報導。15 則新聞、46 個相關藥物。"
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # 關節炎 (rheumatoid arthritis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="關節炎 (rheumatoid arthritis) 有什麼相關新聞？">
-<strong>關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>14 則</strong>相關新聞報導，46 個相關藥物。
+<strong>關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>15 則</strong>相關新聞報導，46 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -79,7 +79,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
+
+### [SpaceX遭控逼80小時工時、拒合理調整 致24歲關節炎技術員輕生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+2026-12-24
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+---
 
 ### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
 

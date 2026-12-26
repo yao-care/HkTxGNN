@@ -3,9 +3,9 @@ layout: default
 title: "腦梗塞 (cerebral infarction) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "腦梗塞 (cerebral infarction) 的相關健康新聞報導。1 則新聞、2 個相關藥物。"
+description: "腦梗塞 (cerebral infarction) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
 permalink: /news/cerebral-infarction/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-26
 ---
 
 # 腦梗塞 (cerebral infarction) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="腦梗塞 (cerebral infarction) 有什麼相關新聞？">
-<strong>腦梗塞 (cerebral infarction)</strong> 目前有 <strong>1 則</strong>相關新聞報導，2 個相關藥物。
+<strong>腦梗塞 (cerebral infarction)</strong> 目前有 <strong>2 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [蘭嶼男腦梗塞黑鷹跨海馳援送醫 醫：注意天氣變化|新創臺灣](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XZHNZT3pSdFdmYXFUaUZBcmVyZW9kQ2Zlam9sOGN6NUdJZVVTZDFDTDZSVllLTHBRdldOTjI5bDZNbjMyQzZxT3ZEQQ?oc=5)
+
+2026-12-21
+
+來源: [僑新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XZHNZT3pSdFdmYXFUaUZBcmVyZW9kQ2Zlam9sOGN6NUdJZVVTZDFDTDZSVllLTHBRdldOTjI5bDZNbjMyQzZxT3ZEQQ?oc=5)
+
+---
 
 ### [伊達腦梗塞後復工！森公美子一句話促成回歸！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlZzVmLVl3ejkxRnV1Q0ZSMkRra2ZKdzBzdnBEdUVfMTRhYnFJODJoOV9lQ0UwWllHOUdERlB0eDlTdlJHbnFGSGNOcm8?oc=5)
 

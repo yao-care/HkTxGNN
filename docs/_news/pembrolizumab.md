@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pembrolizumab 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Pembrolizumab 相關新聞
@@ -140,6 +140,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqTGUxNnhDVFZNb01tdDRnWllGZEhiMklSSXZHRnRhN0Q3cTViWllONW1JWTJaX0I1T0Z3NEhCZHUwRGJ5WE51UnkzU0hXWXhlX1FuMUJRMDM5YVlzNEpIcXBCNkJkYllHbWpMc0F3TQ?oc=5)
+
+---
+
+### [黑色素瘤復發風險降逾四成 FDA優先審查默克與莫德納mRNA癌症疫苗 - LIFE 生活網](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSThKNmZQSTF1NktTZ2VfWE5PaXFwNDlmSl85NVhwUmU3T2phMDVYaVR6a0J2eUR4WndXeC12bUlRTEJrYm05UG0xWmVGUndZb1dwbDNJSVZTOVlpMjV6dDAtY2FtLVUwb2lRRnJQR0haZVJLVDJwdzBNeUpoX1JBZ1BwOGFlNFVZeUh3UnF2U0dkd1VmSmxiWEVVTlRUZjdMb2dSSWJid0FfeUVjNkk5eU93Tk1BXzJGMS1yM09IamxzVEhkOXZaa2FEWG1vY09lRGZtVTB1NXRKWVhYZndNa3dmQnFudHJLZ2h1eDlvZFJIUmhnSDMyUXVxWkVDY18tSFBQd1VySWFmN0tMcjNpZkxrbmRBVDlNZGNJOG9oQTBYSVYxTVY3TXc0N1Q2YUd0YVJmcVNSemhZNUgyckFUVDZlU3dUZjRNdWdONFNQNVNrSlVhRVg3X0p3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">黑色素瘤</span>
+
+<span class="news-basis">對應：「黑色素瘤」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSThKNmZQSTF1NktTZ2VfWE5PaXFwNDlmSl85NVhwUmU3T2phMDVYaVR6a0J2eUR4WndXeC12bUlRTEJrYm05UG0xWmVGUndZb1dwbDNJSVZTOVlpMjV6dDAtY2FtLVUwb2lRRnJQR0haZVJLVDJwdzBNeUpoX1JBZ1BwOGFlNFVZeUh3UnF2U0dkd1VmSmxiWEVVTlRUZjdMb2dSSWJid0FfeUVjNkk5eU93Tk1BXzJGMS1yM09IamxzVEhkOXZaa2FEWG1vY09lRGZtVTB1NXRKWVhYZndNa3dmQnFudHJLZ2h1eDlvZFJIUmhnSDMyUXVxWkVDY18tSFBQd1VySWFmN0tMcjNpZkxrbmRBVDlNZGNJOG9oQTBYSVYxTVY3TXc0N1Q2YUd0YVJmcVNSemhZNUgyckFUVDZlU3dUZjRNdWdONFNQNVNrSlVhRVg3X0p3?oc=5)
 
 ---
 
@@ -536,16 +546,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [Now 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMDdWWDJ6V1hYMWVLQ0h1TmZPYWJpbUdjd253MEVuV2w1b0N5U0VpZVN4bUQwS25IdmktS1ppWk10V3dDYnNiRV9EMW9FZ1BCVl9VanJJUmZfcFRteEtiMnRYUQ?oc=5)
-
----
-
-### [康寧傑瑞製藥：JSKN016治療非小細胞肺癌臨床數據於國際會議發表](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5dnZrVGFKT3N6cWRPM0JrY3otY1phVER1X3dMTy12VGQ0bWNjSldWWVRfVC13SWN5U2RRcUlvUXBBQWtNczRGSXFPYjBWZk1HcWdHSzROZjNYNm5BdkhqN0dCb2ZnSTk1RVNnYnNwTzg5cG8?oc=5)
-
-2026-12-07 <span class="news-indication-tag">非小細胞肺癌</span>
-
-<span class="news-basis">對應：「非小細胞肺癌」→ 原適應症</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5dnZrVGFKT3N6cWRPM0JrY3otY1phVER1X3dMTy12VGQ0bWNjSldWWVRfVC13SWN5U2RRcUlvUXBBQWtNczRGSXFPYjBWZk1HcWdHSzROZjNYNm5BdkhqN0dCb2ZnSTk1RVNnYnNwTzg5cG8?oc=5)
 
 ---
 

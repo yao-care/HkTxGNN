@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Acarbose 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/acarbose/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Acarbose 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Acarbose 有什麼相關新聞？">
-<strong>Acarbose</strong> 目前有 <strong>25 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Acarbose</strong> 目前有 <strong>24 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（25 則）
+## 相關新聞（24 則）
 
 ### [印度職場女性糖尿病風險攀升 18至30歲逾兩成亮紅燈 - LIFE 生活網](https://news.google.com/rss/articles/CBMiygJBVV95cUxNYnA1RUxfY0Z3MEdVR3E2aHUtYmU0bTR1X2xvemxrMVVod1RlenB1anh4RnZ0bTI4NUtXTDNIYUhrcVlXaXhGZEhkOGM2eDN2VmFRSW81NG9XdnhYbXYzVmRaOXFRc3ZHZHFORllMSHV5aTdnVDJDbGRWSVB0ZHpORThMbUF1UWxMdEg5TmE4TWZ1Mm1kWks3Q0tQdkthdDUzaDJHTmRIcnZSWVdYTElwQjJHdGFGZ2hKYW45bGF0SHZjZlNDYzVfa283MlVVcVM0V1FiYVg3djBBNElOTGg2Nk1nMnBULXN0OGVVT0FDR3VCdHk1WjE4SmZiTjlhaWl3WTdEeEhid0FHVFJiRUxROVN0YjU1SDJzekgzRjdROXBCX1hDM1ZFaGFIX2ZTZlU5LTV6MUo1Zm04ckNyOVA1bWhmdlhuQTVOUXc?oc=5)
 
@@ -280,16 +280,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「糖尿病」→ 原適應症</span>
 
 來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYTFo0cGlxNkhldkxlNG9MelhEb0VFZmRyNE16Z3JvZnFPMVdCUHhWMEJZSTBGdkpnbkpFdXFfQVVqLTk5ZEhzTEQzaWtBQ0tzcWVGYnpMRG1kU3FjakJmNnByTTdVYnJvVXE5ZUl4c0ZSdGRWYVNEM1dKMnRlZw?oc=5)
-
----
-
-### [社區藥物名冊下月30日推出 糖尿病專利藥四星期僅120元](https://news.google.com/rss/articles/CBMid0FVX3lxTE9EXzhpYzJ6S092QlBXT0NSeGw1LW5QdlNvdDVJMG9hWVlfN1dqbmtPVHVJdDJaV3dtYTNUQ0pfYnJlc25QdDcxQVQ1YVhHNEZ3Q05nS2tHNXhVYXpzaVFBR2I1U1JvYVNUYzktczE2aTJnNE5NQm1Z?oc=5)
-
-2026-11-26 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
-
-來源: [香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE9EXzhpYzJ6S092QlBXT0NSeGw1LW5QdlNvdDVJMG9hWVlfN1dqbmtPVHVJdDJaV3dtYTNUQ0pfYnJlc25QdDcxQVQ1YVhHNEZ3Q05nS2tHNXhVYXpzaVFBR2I1U1JvYVNUYzktczE2aTJnNE5NQm1Z?oc=5)
 
 ---
 

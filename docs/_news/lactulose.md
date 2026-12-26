@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Lactulose 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/lactulose/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
 # Lactulose 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Lactulose 有什麼相關新聞？">
-<strong>Lactulose</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Lactulose</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [日日飲綠色蔬菜湯/綠拿鐵排毒？醫生警告：飲錯隨時生腎石＋關節痛 - U Food](https://news.google.com/rss/articles/CBMirANBVV95cUxQOGJ1alg5WHVhcTVIOURyajFYWGQ2R0RTTlEtQVhaZ1hQaGZkXzhZd2pmc3gxNURycHBsZ1dCcXB4b0hZd1ZYd2c1TnhNdms2d0MyNkVUcWR3WkZubEJNeHRoVGlXbHh1RUdzR2RPUlZjUEFTaVFwMUZPbENsbG9ib3N5MVJhWHVCdG5ONjZ6UlliNDZBZkdTSHZoRmkxNi1nUHJkZURwMnJlOXdtRU9tUk5xWVJ1clFHaXNQbWZON1BpRE5obXZtUGlTYXRSUmx4c0dhRDJxVU00RGZfWndPd3FjRUtUdFpUZUlqQU92X1AwcHUzM0RqenlBQ2N4dmk5Wk5mWDdRVFpta2FQSG9LX1BWQ2lSNHJUWldoaXRmZUdvVXJkR0VnY1ZvaS0zbWlQVk9IcXBPU1otWG43QUN0Rm9QN1pyU2FJUVZQdmstU3dqbHh6ZTJQXzNaN3MzTWx2Y3ByN05tVm43M2JKOWFZZFVjLWlxb2ZrclZZWWJwYV81Y1UxU0xaMmw4bG5ubEFFLTF2SXFlR2RPZmxHMEtfQS1ONTJ3V2ZWYV9nZA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">腎石</span>
+
+<span class="news-basis">對應：「腎石」→ 預測適應症「腎結石 (nephrolithiasis)」（L5）</span>
+
+來源: [U Food](https://news.google.com/rss/articles/CBMirANBVV95cUxQOGJ1alg5WHVhcTVIOURyajFYWGQ2R0RTTlEtQVhaZ1hQaGZkXzhZd2pmc3gxNURycHBsZ1dCcXB4b0hZd1ZYd2c1TnhNdms2d0MyNkVUcWR3WkZubEJNeHRoVGlXbHh1RUdzR2RPUlZjUEFTaVFwMUZPbENsbG9ib3N5MVJhWHVCdG5ONjZ6UlliNDZBZkdTSHZoRmkxNi1nUHJkZURwMnJlOXdtRU9tUk5xWVJ1clFHaXNQbWZON1BpRE5obXZtUGlTYXRSUmx4c0dhRDJxVU00RGZfWndPd3FjRUtUdFpUZUlqQU92X1AwcHUzM0RqenlBQ2N4dmk5Wk5mWDdRVFpta2FQSG9LX1BWQ2lSNHJUWldoaXRmZUdvVXJkR0VnY1ZvaS0zbWlQVk9IcXBPU1otWG43QUN0Rm9QN1pyU2FJUVZQdmstU3dqbHh6ZTJQXzNaN3MzTWx2Y3ByN05tVm43M2JKOWFZZFVjLWlxb2ZrclZZWWJwYV81Y1UxU0xaMmw4bG5ubEFFLTF2SXFlR2RPZmxHMEtfQS1ONTJ3V2ZWYV9nZA?oc=5)
+
+---
+
+### [温嵐因腎結石感染住進ICU！ 31萬人研究：延遲引流僅2天，死亡風險增近3成](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQUVENHlaSmpxeFNXQVVZWDQ1U2k3bXRwSzhEeVVIdW5sQUNIc2MtYWhreU9ydHBhVWtmazhHN0xlSS1WdFZtc2hoSXZfUjM3UHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">腎結石</span>
+
+<span class="news-basis">對應：「腎結石」→ 預測適應症「腎結石 (nephrolithiasis)」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQUVENHlaSmpxeFNXQVVZWDQ1U2k3bXRwSzhEeVVIdW5sQUNIc2MtYWhreU9ydHBhVWtmazhHN0xlSS1WdFZtc2hoSXZfUjM3UHc?oc=5)
+
+---
 
 ### [SonoMotion免麻醉超音波碎腎結石募資7600萬美元 首批系統進美國醫院](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wa0otcVhYR25PdF9hdk5wNVVXTHNKU25pUWFQVUJjTnBYOWY2VWlWY185bXBtUGxSU1NiNDI4dU9MNGF4LXRJS19pRFRqbzhnWWc?oc=5)
 
@@ -49,16 +69,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「腎結石」→ 預測適應症「腎結石 (nephrolithiasis)」（L5）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wa0otcVhYR25PdF9hdk5wNVVXTHNKU25pUWFQVUJjTnBYOWY2VWlWY185bXBtUGxSU1NiNDI4dU9MNGF4LXRJS19pRFRqbzhnWWc?oc=5) · [品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2T2Nwa3VlblZIeWJ2VFpWa0wxVkh1MHEwdnRJWG1ac3E1VE4wVDBmNmY0ZkRyN1lULW9pSkxvbDZiaDJ5eHp6VHFiMUFMS00?oc=5)
-
----
-
-### [日日飲綠色蔬菜湯/綠拿鐵排毒？醫生警告：飲錯隨時生腎石＋關節痛 - U Food](https://news.google.com/rss/articles/CBMirANBVV95cUxQOGJ1alg5WHVhcTVIOURyajFYWGQ2R0RTTlEtQVhaZ1hQaGZkXzhZd2pmc3gxNURycHBsZ1dCcXB4b0hZd1ZYd2c1TnhNdms2d0MyNkVUcWR3WkZubEJNeHRoVGlXbHh1RUdzR2RPUlZjUEFTaVFwMUZPbENsbG9ib3N5MVJhWHVCdG5ONjZ6UlliNDZBZkdTSHZoRmkxNi1nUHJkZURwMnJlOXdtRU9tUk5xWVJ1clFHaXNQbWZON1BpRE5obXZtUGlTYXRSUmx4c0dhRDJxVU00RGZfWndPd3FjRUtUdFpUZUlqQU92X1AwcHUzM0RqenlBQ2N4dmk5Wk5mWDdRVFpta2FQSG9LX1BWQ2lSNHJUWldoaXRmZUdvVXJkR0VnY1ZvaS0zbWlQVk9IcXBPU1otWG43QUN0Rm9QN1pyU2FJUVZQdmstU3dqbHh6ZTJQXzNaN3MzTWx2Y3ByN05tVm43M2JKOWFZZFVjLWlxb2ZrclZZWWJwYV81Y1UxU0xaMmw4bG5ubEFFLTF2SXFlR2RPZmxHMEtfQS1ONTJ3V2ZWYV9nZA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腎石</span>
-
-<span class="news-basis">對應：「腎石」→ 預測適應症「腎結石 (nephrolithiasis)」（L5）</span>
-
-來源: [U Food](https://news.google.com/rss/articles/CBMirANBVV95cUxQOGJ1alg5WHVhcTVIOURyajFYWGQ2R0RTTlEtQVhaZ1hQaGZkXzhZd2pmc3gxNURycHBsZ1dCcXB4b0hZd1ZYd2c1TnhNdms2d0MyNkVUcWR3WkZubEJNeHRoVGlXbHh1RUdzR2RPUlZjUEFTaVFwMUZPbENsbG9ib3N5MVJhWHVCdG5ONjZ6UlliNDZBZkdTSHZoRmkxNi1nUHJkZURwMnJlOXdtRU9tUk5xWVJ1clFHaXNQbWZON1BpRE5obXZtUGlTYXRSUmx4c0dhRDJxVU00RGZfWndPd3FjRUtUdFpUZUlqQU92X1AwcHUzM0RqenlBQ2N4dmk5Wk5mWDdRVFpta2FQSG9LX1BWQ2lSNHJUWldoaXRmZUdvVXJkR0VnY1ZvaS0zbWlQVk9IcXBPU1otWG43QUN0Rm9QN1pyU2FJUVZQdmstU3dqbHh6ZTJQXzNaN3MzTWx2Y3ByN05tVm43M2JKOWFZZFVjLWlxb2ZrclZZWWJwYV81Y1UxU0xaMmw4bG5ubEFFLTF2SXFlR2RPZmxHMEtfQS1ONTJ3V2ZWYV9nZA?oc=5)
 
 ---
 

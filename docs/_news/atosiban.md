@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Atosiban 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/atosiban/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Atosiban 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Atosiban 有什麼相關新聞？">
-<strong>Atosiban</strong> 目前有 <strong>46 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Atosiban</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（46 則）
+## 相關新聞（50 則）
+
+### [冷氣團南下氣溫驟降！心血管疾病發作率增 國健署籲：早晚盡量待室內](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pVUlUWURRRTBfUmk0bmxlUHozWjgxZWt2ZVROZV9GNnNtOHZ0RFVnY0RIY21DMHlMc2tLTllwTjRzam93XzZYV0U2UTFlX1ZP0gFWQVVfeXFMTzFFMkNXb0pzVXRFeWhfRnhYZ1AxR0dMT3BuTWlLaUtHdy1xaWdtT0ZxVXBTVnVsOU9saWpkd1lSNFhwRTl0NVhmTm1INmRsRXJRRFBnNHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pVUlUWURRRTBfUmk0bmxlUHozWjgxZWt2ZVROZV9GNnNtOHZ0RFVnY0RIY21DMHlMc2tLTllwTjRzam93XzZYV0U2UTFlX1ZP0gFWQVVfeXFMTzFFMkNXb0pzVXRFeWhfRnhYZ1AxR0dMT3BuTWlLaUtHdy1xaWdtT0ZxVXBTVnVsOU9saWpkd1lSNFhwRTl0NVhmTm1INmRsRXJRRFBnNHc?oc=5)
+
+---
+
+### [連假氣溫驟降別大意心血管疾病年奪3.5萬命| 生活 - 中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2c0tRenU4Z0JPa2E4a3pqaGZZNTRORU5UM0lESXpXcTNwV1E3OHRHNFN3SERXSlpGVzJ0aDJ4UzVscHZxQUdyZW8wcjNZblF5Q1F3ZHdPWlhvbldLdVVv?oc=5)
+
+2026-12-25 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2c0tRenU4Z0JPa2E4a3pqaGZZNTRORU5UM0lESXpXcTNwV1E3OHRHNFN3SERXSlpGVzJ0aDJ4UzVscHZxQUdyZW8wcjNZblF5Q1F3ZHdPWlhvbldLdVVv?oc=5)
+
+---
+
+### [產後脫髮救星！💆‍♀️ - U Lifestyle](https://news.google.com/rss/articles/CBMirgJBVV95cUxPRExINXB5VFd6dlAyNEdfbmM1YW1wVG1tOURJMWVVT0VEWlR1Yi1MQTM5djBTWG13Qk9LeWJMUTFXbzVBZW04c2wwQ0FBemdUZEczVmdFVFQ3ek5iRVg4ZTZlZlhKZkJ4U2w2eXlZX2VKTHloTUktRm13Xzdnc0ZjV3hVMmpVc3hxRTBSdGl5bXlOcjd0QlNNREFfWDZFT3N6V1BYY2tpVnByYVBhVnhrVWhDeEFIUEdXdGdnU0VvVkI2dzVLQnhMVXowQi1tanMzUTE1Y2JSaVB3ZWFrSlMzbkxRcFdYb3NfYXVMVG56Z1plVVl4UHBFdXdDbUZIMTdvS05BR2xHd3Z3T3d1OHh1YWR5WkJzdnd0aVlBSEU0djlva0lJYTBzUWllMl9qQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [U Lifestyle](https://news.google.com/rss/articles/CBMirgJBVV95cUxPRExINXB5VFd6dlAyNEdfbmM1YW1wVG1tOURJMWVVT0VEWlR1Yi1MQTM5djBTWG13Qk9LeWJMUTFXbzVBZW04c2wwQ0FBemdUZEczVmdFVFQ3ek5iRVg4ZTZlZlhKZkJ4U2w2eXlZX2VKTHloTUktRm13Xzdnc0ZjV3hVMmpVc3hxRTBSdGl5bXlOcjd0QlNNREFfWDZFT3N6V1BYY2tpVnByYVBhVnhrVWhDeEFIUEdXdGdnU0VvVkI2dzVLQnhMVXowQi1tanMzUTE1Y2JSaVB3ZWFrSlMzbkxRcFdYb3NfYXVMVG56Z1plVVl4UHBFdXdDbUZIMTdvS05BR2xHd3Z3T3d1OHh1YWR5WkJzdnd0aVlBSEU0djlva0lJYTBzUWllMl9qQQ?oc=5)
+
+---
+
+### [韓國Olive Young必買護髮/洗頭水10大推介！$52起護髮油／角蛋白護髮噴霧／防脫髮洗髮水 - U Travel](https://news.google.com/rss/articles/CBMiyANBVV95cUxPdV9ZOW9QTVpkeXdRUl8wNnd4THczNHN6OW1peGt3eTQ1N1dUN2RCMXRFWVJ1REF4M0F1eVhSY3FGNjQtX1JDM0p3ZVpjaHhWS0RRMDRsQzgtY04yRnFqVXVtakM5ellDUzhHSm5LUUdXUkdFZlZ2Z2lMOEsxUmxtZkEwMFRBZ2F4SExlWV9PQlAwTWYwelVrcFFoa1FrRW9OSkJ3emdzUlFCU0JuX01tLVVBQVBYLWtmX09tVTBUaW52WHNSRHVvNEZhYzlLUGk3bzdLU1QxS1BJVm1RRGVBU1h5QU1HbDdhcTVpQk5PbVU5Ym1jOXhTSXJYREZDdkd0WDRDVWZaaUJsTDZ2aVNNUUtrbWwtUEVfZ0ZNSW1Pa1hxVE1SWTRZeGZZV2dJaUVvdGw5QjVmMlRfTDA1TDltNG00SDVENEgxQWpad1lrSEZXaEd4YjB2RUF0NzM1ajZZeGRuQ21pZ0oycUt3YkVCa0M5V0ZtbzZyWTVsTHFGY1FSTk1zYlRvdllXRTQ4bUx0M29iYUdNZF9tSmJZdUg3SVU3Ml9RZ2JGRm5QYVZfOENiMXFfNTViMFJEWWtwQUpBX0xoRGxVd0g?oc=5)
+
+2026-12-22 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [U Travel](https://news.google.com/rss/articles/CBMiyANBVV95cUxPdV9ZOW9QTVpkeXdRUl8wNnd4THczNHN6OW1peGt3eTQ1N1dUN2RCMXRFWVJ1REF4M0F1eVhSY3FGNjQtX1JDM0p3ZVpjaHhWS0RRMDRsQzgtY04yRnFqVXVtakM5ellDUzhHSm5LUUdXUkdFZlZ2Z2lMOEsxUmxtZkEwMFRBZ2F4SExlWV9PQlAwTWYwelVrcFFoa1FrRW9OSkJ3emdzUlFCU0JuX01tLVVBQVBYLWtmX09tVTBUaW52WHNSRHVvNEZhYzlLUGk3bzdLU1QxS1BJVm1RRGVBU1h5QU1HbDdhcTVpQk5PbVU5Ym1jOXhTSXJYREZDdkd0WDRDVWZaaUJsTDZ2aVNNUUtrbWwtUEVfZ0ZNSW1Pa1hxVE1SWTRZeGZZV2dJaUVvdGw5QjVmMlRfTDA1TDltNG00SDVENEgxQWpad1lrSEZXaEd4YjB2RUF0NzM1ajZZeGRuQ21pZ0oycUt3YkVCa0M5V0ZtbzZyWTVsTHFGY1FSTk1zYlRvdllXRTQ4bUx0M29iYUdNZF9tSmJZdUg3SVU3Ml9RZ2JGRm5QYVZfOENiMXFfNTViMFJEWWtwQUpBX0xoRGxVd0g?oc=5)
+
+---
 
 ### [被嫌棄的身材＝保命符！「這處脂肪」比例高 降40%心血管疾病風險](https://news.google.com/rss/articles/CBMipwJBVV95cUxPT01DNVZrUEtJUURmVWlfY3lWRDRPaHBibVZGeUFmajYyNkNRRjAzdEJyUXdUU3BqMkR4X01UdzZPY0hoZHVlbWp2M290NlMxajJEbHlGeUpkVGwzeUxRLWJaV3hzbVNkVFI0VTlGbU5PTGJfWk5seldFcV9QejBPVTl6NDRmRzVzQVBfd3ZhRFVjR0lRRUUwU2tpeERuSS1pei1VMzludWFhcW9NZkZpLXItcWp1djFobUI5ekd3SWRIbURlb1FwMFhuU2NnRGJWYkRJaVFSNDlKWGd0MGtRMTU3RXBObEt3ZjFQRGR3ZEZOdWgwUnpRREpMamFFWFBENUU4bG9GYTZURTk1b0lnUjg3Vi1JZ1cxelVHUmxYX2FGWElRU3Fz?oc=5)
 
@@ -51,6 +91,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMipwJBVV95cUxPT01DNVZrUEtJUURmVWlfY3lWRDRPaHBibVZGeUFmajYyNkNRRjAzdEJyUXdUU3BqMkR4X01UdzZPY0hoZHVlbWp2M290NlMxajJEbHlGeUpkVGwzeUxRLWJaV3hzbVNkVFI0VTlGbU5PTGJfWk5seldFcV9QejBPVTl6NDRmRzVzQVBfd3ZhRFVjR0lRRUUwU2tpeERuSS1pei1VMzludWFhcW9NZkZpLXItcWp1djFobUI5ekd3SWRIbURlb1FwMFhuU2NnRGJWYkRJaVFSNDlKWGd0MGtRMTU3RXBObEt3ZjFQRGR3ZEZOdWgwUnpRREpMamFFWFBENUU4bG9GYTZURTk1b0lnUjg3Vi1JZ1cxelVHUmxYX2FGWElRU3Fz?oc=5)
+
+---
+
+### [裝修中伏︱¥3萬大理石梯慘變「脫髮現場」 師傅刻意對齊紋路惹禍](https://news.google.com/rss/articles/CBMijgNBVV95cUxNeWFJb3c0R09VM2c4NjhsOENSbVZUNmhuNDEwbDNta0Z6bWVHeVROcFZRZk9WVXJSZmVpVWVHQ24xNHlFZjRFcnItZzc5QVI0YzI4YlEtb2pURlhiaDJaQlI0c3FRY3ZySkhtQnZSb0l3NDFXbzdXTVFFVmd3djFHdXlDV0diSEhaQjV6S3RObERVakFMcC0td2dNX0hJdWpKeTN3WVZWalZTckRjZkVQUUZ3X2xsNDl0aXB3Yl92OWRwZE5UU0lBQllMSl8zRjQySWlnNXZIdW1KTzBreTBfUmVwOWZ3ek4xVWpzbFZJNjZZM0FNVWVtUDNmd3piWWdfLUVVNXItd1lfbm5tNmc5WVhESF9jWmRFYmpWSkpJSlN5YWxXbW5tS3RjZFlMRzQzLU02YUgxcC0tempoazNZZGgzM25hLWlVT1B1eDdSbVU4TDNod3hYN2ViMldsekFaUmdCeGEtWmtOQTBLYlBXenZzamNDSGdQMUlKVlBySVFGTVY3bUlha21rVGw4QQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMijgNBVV95cUxNeWFJb3c0R09VM2c4NjhsOENSbVZUNmhuNDEwbDNta0Z6bWVHeVROcFZRZk9WVXJSZmVpVWVHQ24xNHlFZjRFcnItZzc5QVI0YzI4YlEtb2pURlhiaDJaQlI0c3FRY3ZySkhtQnZSb0l3NDFXbzdXTVFFVmd3djFHdXlDV0diSEhaQjV6S3RObERVakFMcC0td2dNX0hJdWpKeTN3WVZWalZTckRjZkVQUUZ3X2xsNDl0aXB3Yl92OWRwZE5UU0lBQllMSl8zRjQySWlnNXZIdW1KTzBreTBfUmVwOWZ3ek4xVWpzbFZJNjZZM0FNVWVtUDNmd3piWWdfLUVVNXItd1lfbm5tNmc5WVhESF9jWmRFYmpWSkpJSlN5YWxXbW5tS3RjZFlMRzQzLU02YUgxcC0tempoazNZZGgzM25hLWlVT1B1eDdSbVU4TDNod3hYN2ViMldsekFaUmdCeGEtWmtOQTBLYlBXenZzamNDSGdQMUlKVlBySVFGTVY3bUlha21rVGw4QQ?oc=5)
 
 ---
 
@@ -151,16 +201,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMiugRBVV95cUxPWDFCWUNEZFNJcUluWjJnVmZOMXNJSTA0UFltZ0xzUmRZODFmTDVRMmdiY0dPTDk5enBOSlNYakt6aXNHNEpVamJGd2NjNjNjYXRmQ3kwVXNuVjFLT0k4dnFCU0FJQXVYakt2UHJDQURmUUFtakFUMWxpdFd5aUFxZGQ0Z1ZVb3pkNWdEdXN1YU1iX21kWUt0QUUybXc5MEp6bDVqX2Q1eUJVZmVQR1ZRbjdGTGNqNEJudVgzN2xmQUlHTGFCc2k1YVRTYUJEYlR5OTF5SDNQU2c5VjUtbHFvamJiNWF5RVpWa3pzZ0QwWFlJUERfN3lJa2dXdHhWZkNXRzVCN1V0Qks4bjYwdUNNODBYZmVQSlU3WjZudXRIazFlb0ZtOTVtVFVfaUg2Mng1TTFpclB3Y3FWeFE2T1BvamNiWUktajB0bTZjYnlmaGRMNlZhc1hoZm52N05ud2JqdTNYVnVtQlo3c25xYTM0ZVdETWJPc1JQMmtHcS1xV1lRLXRBN3hJMlZ5ZHNQbFQ4SlF4U0Q0aUJpVmxMOXFPZjF2bE1VNGVyMWVWVnZpYU1UNnpBZjZpeUQtYnNpeWNvc1VvbHpPcXlzbXVpYlV6VkRBU29yUmsyZWtCSk44YnJMdHdIdTdXVjJUUUlXM3A1UUs0U3FJdmlVVzNFeFoyZjh1eGhWYm54bnVrZklsMTFHYUl3TGgtQ08xSXJkR3NSUzFsVk1sbV8yREE2MWQ5YzN1OWMydm4xNEE?oc=5)
-
----
-
-### [韓國Olive Young必買護髮/洗頭水10大推介！$52起護髮油／角蛋白護髮噴霧／防脫髮洗髮水 - U Travel](https://news.google.com/rss/articles/CBMiyANBVV95cUxPdV9ZOW9QTVpkeXdRUl8wNnd4THczNHN6OW1peGt3eTQ1N1dUN2RCMXRFWVJ1REF4M0F1eVhSY3FGNjQtX1JDM0p3ZVpjaHhWS0RRMDRsQzgtY04yRnFqVXVtakM5ellDUzhHSm5LUUdXUkdFZlZ2Z2lMOEsxUmxtZkEwMFRBZ2F4SExlWV9PQlAwTWYwelVrcFFoa1FrRW9OSkJ3emdzUlFCU0JuX01tLVVBQVBYLWtmX09tVTBUaW52WHNSRHVvNEZhYzlLUGk3bzdLU1QxS1BJVm1RRGVBU1h5QU1HbDdhcTVpQk5PbVU5Ym1jOXhTSXJYREZDdkd0WDRDVWZaaUJsTDZ2aVNNUUtrbWwtUEVfZ0ZNSW1Pa1hxVE1SWTRZeGZZV2dJaUVvdGw5QjVmMlRfTDA1TDltNG00SDVENEgxQWpad1lrSEZXaEd4YjB2RUF0NzM1ajZZeGRuQ21pZ0oycUt3YkVCa0M5V0ZtbzZyWTVsTHFGY1FSTk1zYlRvdllXRTQ4bUx0M29iYUdNZF9tSmJZdUg3SVU3Ml9RZ2JGRm5QYVZfOENiMXFfNTViMFJEWWtwQUpBX0xoRGxVd0g?oc=5)
-
-2026-12-12 <span class="news-indication-tag">脫髮</span>
-
-<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
-
-來源: [U Travel](https://news.google.com/rss/articles/CBMiyANBVV95cUxPdV9ZOW9QTVpkeXdRUl8wNnd4THczNHN6OW1peGt3eTQ1N1dUN2RCMXRFWVJ1REF4M0F1eVhSY3FGNjQtX1JDM0p3ZVpjaHhWS0RRMDRsQzgtY04yRnFqVXVtakM5ellDUzhHSm5LUUdXUkdFZlZ2Z2lMOEsxUmxtZkEwMFRBZ2F4SExlWV9PQlAwTWYwelVrcFFoa1FrRW9OSkJ3emdzUlFCU0JuX01tLVVBQVBYLWtmX09tVTBUaW52WHNSRHVvNEZhYzlLUGk3bzdLU1QxS1BJVm1RRGVBU1h5QU1HbDdhcTVpQk5PbVU5Ym1jOXhTSXJYREZDdkd0WDRDVWZaaUJsTDZ2aVNNUUtrbWwtUEVfZ0ZNSW1Pa1hxVE1SWTRZeGZZV2dJaUVvdGw5QjVmMlRfTDA1TDltNG00SDVENEgxQWpad1lrSEZXaEd4YjB2RUF0NzM1ajZZeGRuQ21pZ0oycUt3YkVCa0M5V0ZtbzZyWTVsTHFGY1FSTk1zYlRvdllXRTQ4bUx0M29iYUdNZF9tSmJZdUg3SVU3Ml9RZ2JGRm5QYVZfOENiMXFfNTViMFJEWWtwQUpBX0xoRGxVd0g?oc=5)
 
 ---
 

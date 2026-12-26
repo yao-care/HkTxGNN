@@ -3,9 +3,9 @@ layout: default
 title: "攝護腺癌 (prostate carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "攝護腺癌 (prostate carcinoma) 的相關健康新聞報導。7 則新聞、2 個相關藥物。"
+description: "攝護腺癌 (prostate carcinoma) 的相關健康新聞報導。8 則新聞、2 個相關藥物。"
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # 攝護腺癌 (prostate carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="攝護腺癌 (prostate carcinoma) 有什麼相關新聞？">
-<strong>攝護腺癌 (prostate carcinoma)</strong> 目前有 <strong>7 則</strong>相關新聞報導，2 個相關藥物。
+<strong>攝護腺癌 (prostate carcinoma)</strong> 目前有 <strong>8 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
+
+### [腳越來越沒力不是老了他一查攝護腺癌晚期4症狀小心- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE0wUnlJQmhWalktcWpKQ1RhREd1YkdGeXlFMEdvX0h5MEhwSFhfZ19WR1dFeEdJeF9JYUlzQ0pZMWdnMFItODhaWkhoU2JNSzF5Y2Z0QWlUTUtrWWNTcFFzWC1HaEEzZ0p4dzJ2dVZB?oc=5)
+
+2026-12-25
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE0wUnlJQmhWalktcWpKQ1RhREd1YkdGeXlFMEdvX0h5MEhwSFhfZ19WR1dFeEdJeF9JYUlzQ0pZMWdnMFItODhaWkhoU2JNSzF5Y2Z0QWlUTUtrWWNTcFFzWC1HaEEzZ0p4dzJ2dVZB?oc=5)
+
+---
 
 ### [PSMA-PET 翻轉攝護腺癌診斷 專家提醒陰性仍難排除微轉移 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNc2tkM3RYSUVfbHRtaHBrWUdxOFo0UHAxNFR5VkRIT0pRLWdzdk1BemRUeUpqajdjcWhENjd2ZDVkTEtJc3M4UHNpWVRFVEFPMVI0SFFDd3RxQkJqUFNRYWp6cG9sTWxweGhGSFREYW13X2tmbHQzZnJMTTVCdlRrODBZQV9EV29UdGIzeldrNVJDR1BKNThPSk1qVGhJQ1VlTC1GS3Z3dmNEMjhleFllRlMzRjExbV9rZHVJVHBnTlFINXJSd3poZVE5OEpuaGdxSFRtdkQ4ZHp1cTdYMGZzM3dCaDBYZ3RuMjZrSzl6bC1mdGw5T01vdkIwR2NlLUZSTzdpeE5Udmt5bzExM2ZnZll1U0k2UExxY2tQMlJiT3hoN0NNNHdIYWxJUzNJWFMzTWpEXzBiY1lXMnBvTDRjcVQ5SHA?oc=5)
 

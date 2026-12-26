@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ramipril 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/ramipril/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-26
 ---
 
 # Ramipril 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Ramipril 有什麼相關新聞？">
-<strong>Ramipril</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ramipril</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（18 則）
+
+### [食木耳頭暈誤當中毒！內地男問AI被催快就醫 一查竟係顱內出血](https://news.google.com/rss/articles/CBMiswNBVV95cUxOaG1KTS1rNThHX3A0WWRYSzl4NVFOWTVaWmlMTHpkMk5TYzRYYm9uUG9zdnFTOGU4NDFNZGVPOFF6MEQybEdVU1RmMllmcWJOZXU2amdTWDRxZTE5YWd5a19LN2c1cUh1NThRb05QWDFhbVViXzlMNXFUWTVaU3VOUENSN3Y2VjFvSzhhalROLXFEY1BVbGVmQVZzWXpNdW5WM1BfX2JvdlhjMVVSdDM1QVJiVkZ6T3ZyNXZ4UElkazhrQTh5dzEtSWR6TnZxaEk5XzFsNEcydkV6TGVtRjViTXVXZzRtaWVzWDV2bUppeXl6SGNmcWx3ODZxUXcyU2hKOVlQS0xLSzE1LWtxQ29NRXFWRHFuZHdRc09MbFE2Y3NqTnhXQWowSTBRY2JhWDZwa0ZiNkdrNFVJNnVCQmRhdE1peWVlX2I5bHpMQThDRVh3bDZVZldaQ3BrWXpDNm51a2xkaEJmb0dmdnBJR1BFaWF1bi12cnEzdW1YUjljemdsbFFtWVc3UjlTYjMyVVNpUWF3dWpveFZCS0pjNXQtVGgxVE85R0pfcVRsU0NDQXdaWk0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">顱內出血</span>
+
+<span class="news-basis">對應：「顱內出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiswNBVV95cUxOaG1KTS1rNThHX3A0WWRYSzl4NVFOWTVaWmlMTHpkMk5TYzRYYm9uUG9zdnFTOGU4NDFNZGVPOFF6MEQybEdVU1RmMllmcWJOZXU2amdTWDRxZTE5YWd5a19LN2c1cUh1NThRb05QWDFhbVViXzlMNXFUWTVaU3VOUENSN3Y2VjFvSzhhalROLXFEY1BVbGVmQVZzWXpNdW5WM1BfX2JvdlhjMVVSdDM1QVJiVkZ6T3ZyNXZ4UElkazhrQTh5dzEtSWR6TnZxaEk5XzFsNEcydkV6TGVtRjViTXVXZzRtaWVzWDV2bUppeXl6SGNmcWx3ODZxUXcyU2hKOVlQS0xLSzE1LWtxQ29NRXFWRHFuZHdRc09MbFE2Y3NqTnhXQWowSTBRY2JhWDZwa0ZiNkdrNFVJNnVCQmRhdE1peWVlX2I5bHpMQThDRVh3bDZVZldaQ3BrWXpDNm51a2xkaEJmb0dmdnBJR1BFaWF1bi12cnEzdW1YUjljemdsbFFtWVc3UjlTYjMyVVNpUWF3dWpveFZCS0pjNXQtVGgxVE85R0pfcVRsU0NDQXdaWk0?oc=5)
+
+---
+
+### [傳產老闆染性病養小三！妻腦出血開刀他簽完就閃 離婚獲判1708萬](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnWEhpUnIzMG9zdk13NFpsMk1lSXg1VVpjVHh1UWJ6RmdkbEt6QTBrTXAtRHptYXFxTkVCT0tqM3p3SWk4Y2paRGJVRGtTNkk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnWEhpUnIzMG9zdk13NFpsMk1lSXg1VVpjVHh1UWJ6RmdkbEt6QTBrTXAtRHptYXFxTkVCT0tqM3p3SWk4Y2paRGJVRGtTNkk?oc=5)
+
+---
+
+### [攞條命換錢！內地吃播5年5人猝逝平均年齡25歲 有人19歲腦出血亡](https://news.google.com/rss/articles/CBMirANBVV95cUxPR1BBTnowbnJDX0N4QjdUNGstVUZoX3lTZjRqaGFOTGZZNUlxZGVtX3BNR1JCM2lSUlh1Z1daYW9fT0tveEI2X1pyMWRyRlh5aUZIczBBWGVtR2xFdUFZb2ozUnFjSjNRYzEtNzNfUHREbmYwcHNpLW9lNnFvYWhtazJCNU0ydW5PZ3JYZVhSbnk3UURXTjg5Z1hKMTJKbzFFTVVYQkN5TlJKb2dJTGNNTzRiLTRvUkp2NlNZcmxaS041TUFtV1ZNekptVXdTWWNzaV9ITGQyMjBiUU1jamN3OGxRdmloRnhmMHJ1Y2E1X2JkZHlwRkJFZFFsUlI1VEpuWDBZQlgwbElqTW0xODluNm1hVTNUYkJTcDNENVA4YXdmTDdxVkZwb2dVbG5tX2VPS2F4YllNYTk0TkxNbURDNUV1SmNsQzBOLXptZ3pyMmdYT2gyanF1bk81eWU5QjBrTGk4WEJDdEpKVldSMF9YYjdGQlhlbnZYcDl5VFEyY1FSeFppWndIWEpmckFGanpOR2FlQzNGZHpMYkpjeFlrTjdvUkNwZ25fdEU4VA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMirANBVV95cUxPR1BBTnowbnJDX0N4QjdUNGstVUZoX3lTZjRqaGFOTGZZNUlxZGVtX3BNR1JCM2lSUlh1Z1daYW9fT0tveEI2X1pyMWRyRlh5aUZIczBBWGVtR2xFdUFZb2ozUnFjSjNRYzEtNzNfUHREbmYwcHNpLW9lNnFvYWhtazJCNU0ydW5PZ3JYZVhSbnk3UURXTjg5Z1hKMTJKbzFFTVVYQkN5TlJKb2dJTGNNTzRiLTRvUkp2NlNZcmxaS041TUFtV1ZNekptVXdTWWNzaV9ITGQyMjBiUU1jamN3OGxRdmloRnhmMHJ1Y2E1X2JkZHlwRkJFZFFsUlI1VEpuWDBZQlgwbElqTW0xODluNm1hVTNUYkJTcDNENVA4YXdmTDdxVkZwb2dVbG5tX2VPS2F4YllNYTk0TkxNbURDNUV1SmNsQzBOLXptZ3pyMmdYT2gyanF1bk81eWU5QjBrTGk4WEJDdEpKVldSMF9YYjdGQlhlbnZYcDl5VFEyY1FSeFppWndIWEpmckFGanpOR2FlQzNGZHpMYkpjeFlrTjdvUkNwZ25fdEU4VA?oc=5)
+
+---
+
+### [失智新藥死亡個案！上午MRI正常、下午腦出血亡 醫初判：應與用藥無關](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aQ2taaXR4ZjZ5dnRBUC01WlgzeHZoRGc5SUtJc1pBak5ZUTNkTGhpRVVIX1pYQWJ2TkZqdnFXWU9zYTEzNUo4ODRPSlh2Qk5R0gFWQVVfeXFMTlgxZjZ1QnJKZlJ0di1MODBOMkxxRU85OVM3QlJ3eDlHeXpoOWloQnNvOUNJNTNsQTV3ZmhkM0NTTVg4M0UyczVoX2RjempWZXhLOGZmX3c?oc=5)
+
+2026-12-25 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aQ2taaXR4ZjZ5dnRBUC01WlgzeHZoRGc5SUtJc1pBak5ZUTNkTGhpRVVIX1pYQWJ2TkZqdnFXWU9zYTEzNUo4ODRPSlh2Qk5R0gFWQVVfeXFMTlgxZjZ1QnJKZlJ0di1MODBOMkxxRU85OVM3QlJ3eDlHeXpoOWloQnNvOUNJNTNsQTV3ZmhkM0NTTVg4M0UyczVoX2RjempWZXhLOGZmX3c?oc=5) · [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHTG1mVjQ2YzhKMG8yZWphTUVjX1RCUlk3MjZ2Q09CSDZXRmt3b0M2X1VwWWhaTHl0MUM4X2MwYUZjVV94MnFRN0VOOHlXZEVVQVZ5bVBxbjA?oc=5)
+
+---
+
+### [討論牆| 母親突然腦出血，唯一女兒卻無法代領存款！律師：急著付照顧費，如何合法動用父母的錢？ - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16eDR5QUhYVVJ2dWkxZExvMnRqMmw3ZmcwTjlmNnNSc1AtSnJkRlVyTVlWQXBMdnFfbjd1SjhRUDQwMmpZS3JobDR0RHJ5U3N4NENmbnZZVzFiV1RScG9kWF9malM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16eDR5QUhYVVJ2dWkxZExvMnRqMmw3ZmcwTjlmNnNSc1AtSnJkRlVyTVlWQXBMdnFfbjd1SjhRUDQwMmpZS3JobDR0RHJ5U3N4NENmbnZZVzFiV1RScG9kWF9malM?oc=5)
+
+---
 
 ### [南韓演歌歌手朴圭利34歲急性腦出血險死！ 14年後仍留外斜視後遺症 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFB5aFN1S1VLam4yTzZxSFdITk1fcW81U1RNSWNuQ3Ayd3lVWXZQcm5HdlJEYjhhTk8yNG5FR2JmcWphcmJldEJuallaZXVCTWpvVUY5VmxSNXl5TDdBZlduZHJqWnJpYklST3dqQVBlSDcxZkJRUkIw?oc=5)
 

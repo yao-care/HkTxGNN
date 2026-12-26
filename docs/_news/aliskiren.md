@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Aliskiren 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/aliskiren/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Aliskiren 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Aliskiren 有什麼相關新聞？">
-<strong>Aliskiren</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Aliskiren</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,13 @@ last_modified_at: 2026-12-23
 <li>惡性高血壓腎病 (malignant hypertensive renal disease)</li>
 <li>Braddock syndrome</li>
 <li>慢性肺心症 (chronic pulmonary heart disease)</li>
-<li>cerebrovascular disorder</li>
+<li class="indication-matched">cerebrovascular disorder<span class="indication-tag">📰 腦血管疾病</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/aliskiren/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
 
 ### [三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管](https://news.google.com/rss/articles/CBMiqgNBVV95cUxQNHBKc00tdTZ4OTdvTzQxNWtzcktzTUJYRGpPeVIwYXVfdjUzV3hrNnE1MVFSenFKMXUzUlgwVXpyRVM1elJWT0lVRk9xQ3R5dUhhV1lUOWJXdC1GOHZwNVFUR2dDNjJHQkJtWW9pek1FcWFYdXdScmRJbzYwLXVxUlhhUVU1ZzBjS29JNm1OM2R5ZEl0WUFWaFNEVGVkMXlYMTZ0dUpXMlNBd1JFQWZxVGhBc0tTWklkaHVNeVpQemNHTnFPeXppdXlpQnpZcmZDZG9LU2pTczZsbjlTZ3hPR1poalJlekNwWkJKZHhBWDhVZkZCUzdTX1BiTjZaX09KUDItZE4ydTlwSTd6TXk3VXVDd1IweC0xaXNucXRPb1Bfa3h4cy0xWURCcjU0VHV1RXc5MWNVMXRaTUlmS2JQVWFWcDdiY1JhdnkzeFhuV2tBSjJjSkRHa0RxbzZ0S3BoaVctNUpLUXdvYUJDTUxwbHNiNVpLNThaQldKUng1Y1dPVDlSNm5qWjFJUmlRbFFkYzRULVhDbmFoNnp0REtGMHdsOU1NX2ptbWc?oc=5)
 
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiqgNBVV95cUxQNHBKc00tdTZ4OTdvTzQxNWtzcktzTUJYRGpPeVIwYXVfdjUzV3hrNnE1MVFSenFKMXUzUlgwVXpyRVM1elJWT0lVRk9xQ3R5dUhhV1lUOWJXdC1GOHZwNVFUR2dDNjJHQkJtWW9pek1FcWFYdXdScmRJbzYwLXVxUlhhUVU1ZzBjS29JNm1OM2R5ZEl0WUFWaFNEVGVkMXlYMTZ0dUpXMlNBd1JFQWZxVGhBc0tTWklkaHVNeVpQemNHTnFPeXppdXlpQnpZcmZDZG9LU2pTczZsbjlTZ3hPR1poalJlekNwWkJKZHhBWDhVZkZCUzdTX1BiTjZaX09KUDItZE4ydTlwSTd6TXk3VXVDd1IweC0xaXNucXRPb1Bfa3h4cy0xWURCcjU0VHV1RXc5MWNVMXRaTUlmS2JQVWFWcDdiY1JhdnkzeFhuV2tBSjJjSkRHa0RxbzZ0S3BoaVctNUpLUXdvYUJDTUxwbHNiNVpLNThaQldKUng1Y1dPVDlSNm5qWjFJUmlRbFFkYzRULVhDbmFoNnp0REtGMHdsOU1NX2ptbWc?oc=5)
+
+---
+
+### [脂肪肝患者每天喝1至2杯茶 死亡風險低15%、腦血管疾病風險低17%](https://news.google.com/rss/articles/CBMiPEFVX3lxTFBvcGRMYkhPckNBbWJyXzNMSkpVWlMxTko4VkQ0TGZnaXlFWjlDZWYwdkl2TzV3dzJmOUZFOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">腦血管疾病</span>
+
+<span class="news-basis">對應：「腦血管疾病」→ 預測適應症「cerebrovascular disorder」（L5）</span>
+
+來源: [主流傳媒](https://news.google.com/rss/articles/CBMiPEFVX3lxTFBvcGRMYkhPckNBbWJyXzNMSkpVWlMxTko4VkQ0TGZnaXlFWjlDZWYwdkl2TzV3dzJmOUZFOA?oc=5)
 
 ---
 

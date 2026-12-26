@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Atenolol 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/atenolol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Atenolol 相關新聞
@@ -38,6 +38,26 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 相關新聞（50 則）
+
+### [低溫慎防心肌梗塞中風 國健署提抗寒護心4招 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPcE5qVGlxMlVvVzBpdGhKU2xldXhsYWJEeEFlVWs3eVFUNkJKR2dhWUNMYzN3WHdmWnNDakRjMUJaWXJ0SWZQVUhidllOY0NPS2tHaGVMT01Vcm02SlZ4YXFHVE1DOEYtRl9aSHhvQmQteVp1LVBXanZFNUVOWEw1Si1FS0VzZ2xxc3Z1ZC1hMUNEVE05SExuX0l2NHRQRUFSLXZKRWhRMXdZSTBycmVRVVJOeFJwNk1WYV92bzl2OHZ3VjA5eGFxZm16Tkw0bHZDd3hoMWpLSXBUelAxUncxQk5iSER1amJFbUswUlpJQmxXa0tmNTd4Z0J5NDZOYW01ODhjX2lmWWM5amJkM2ZnQzNpUjNrMDRfWm9xOENvSkF6dWFWWFhCWnB4QTJZU3dmaFhkQkhHbVVJclZrSDU3aWxyZFdrZzlhdnB4NTVzWU4?oc=5)
+
+2026-12-26 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPcE5qVGlxMlVvVzBpdGhKU2xldXhsYWJEeEFlVWs3eVFUNkJKR2dhWUNMYzN3WHdmWnNDakRjMUJaWXJ0SWZQVUhidllOY0NPS2tHaGVMT01Vcm02SlZ4YXFHVE1DOEYtRl9aSHhvQmQteVp1LVBXanZFNUVOWEw1Si1FS0VzZ2xxc3Z1ZC1hMUNEVE05SExuX0l2NHRQRUFSLXZKRWhRMXdZSTBycmVRVVJOeFJwNk1WYV92bzl2OHZ3VjA5eGFxZm16Tkw0bHZDd3hoMWpLSXBUelAxUncxQk5iSER1amJFbUswUlpJQmxXa0tmNTd4Z0J5NDZOYW01ODhjX2lmWWM5amJkM2ZnQzNpUjNrMDRfWm9xOENvSkF6dWFWWFhCWnB4QTJZU3dmaFhkQkhHbVVJclZrSDU3aWxyZFdrZzlhdnB4NTVzWU4?oc=5)
+
+---
+
+### [冷氣團明起南下！三高族群小心心肌梗塞、腦中風 保命3招快記](https://news.google.com/rss/articles/CBMifkFVX3lxTE9NVGRqN1VmMXEzQjJGaUw5dUpnbEJrN29QaERwZE1FcmpKRENGT0ROTVJQS0x2VGw0VC1FQ1Z4RkM1RFFaTV9lZVU4aXk1SWdJaUZPUjctcDMwZXJlcnhoM1ExX2tRV0VTczcydWFBRnU0TEdEWlJnX3JDX3h2QQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE9NVGRqN1VmMXEzQjJGaUw5dUpnbEJrN29QaERwZE1FcmpKRENGT0ROTVJQS0x2VGw0VC1FQ1Z4RkM1RFFaTV9lZVU4aXk1SWdJaUZPUjctcDMwZXJlcnhoM1ExX2tRV0VTczcydWFBRnU0TEdEWlJnX3JDX3h2QQ?oc=5)
+
+---
 
 ### [三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管](https://news.google.com/rss/articles/CBMiqgNBVV95cUxQNHBKc00tdTZ4OTdvTzQxNWtzcktzTUJYRGpPeVIwYXVfdjUzV3hrNnE1MVFSenFKMXUzUlgwVXpyRVM1elJWT0lVRk9xQ3R5dUhhV1lUOWJXdC1GOHZwNVFUR2dDNjJHQkJtWW9pek1FcWFYdXdScmRJbzYwLXVxUlhhUVU1ZzBjS29JNm1OM2R5ZEl0WUFWaFNEVGVkMXlYMTZ0dUpXMlNBd1JFQWZxVGhBc0tTWklkaHVNeVpQemNHTnFPeXppdXlpQnpZcmZDZG9LU2pTczZsbjlTZ3hPR1poalJlekNwWkJKZHhBWDhVZkZCUzdTX1BiTjZaX09KUDItZE4ydTlwSTd6TXk3VXVDd1IweC0xaXNucXRPb1Bfa3h4cy0xWURCcjU0VHV1RXc5MWNVMXRaTUlmS2JQVWFWcDdiY1JhdnkzeFhuV2tBSjJjSkRHa0RxbzZ0S3BoaVctNUpLUXdvYUJDTUxwbHNiNVpLNThaQldKUng1Y1dPVDlSNm5qWjFJUmlRbFFkYzRULVhDbmFoNnp0REtGMHdsOU1NX2ptbWc?oc=5)
 
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
-
----
-
-### [突發胸痛莫輕忽！醫揭冬季心肌梗塞高發原因與急救關鍵 | 生活 | 要聞](https://news.google.com/rss/articles/CBMifkFVX3lxTE5Od3V2eGFXSFdielhZaXVOc3g1TFJ3WlV5eURaNXFDdTNZZzN2QUNCeGt1MUNjSW5fQkRCR1ZwQ2NZeU5JeFBlbkllYW9vWlFjV2FjZmZKUmlBM0czOW00V2NkUWpfMjgyWFNPRTJXNVZ4SFltQnI5a2NvZUtZZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMifkFVX3lxTE5Od3V2eGFXSFdielhZaXVOc3g1TFJ3WlV5eURaNXFDdTNZZzN2QUNCeGt1MUNjSW5fQkRCR1ZwQ2NZeU5JeFBlbkllYW9vWlFjV2FjZmZKUmlBM0czOW00V2NkUWpfMjgyWFNPRTJXNVZ4SFltQnI5a2NvZUtZZw?oc=5)
-
----
-
-### [天冷突發胸痛 醫籲注意冬季心肌梗塞高發原因](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxNUlNd1ZNXzNSLW1CQ1FreTJZdzVFdVN5YjZlTEhIaGxSOEsxeC1EalZmRjA1R2EtSnFFcjk5c3dlRTlQV1hDSEhHN3BoZ1dUdERqUTNEY3JIcUdObGh6QXZiMWE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxNUlNd1ZNXzNSLW1CQ1FreTJZdzVFdVN5YjZlTEhIaGxSOEsxeC1EalZmRjA1R2EtSnFFcjk5c3dlRTlQV1hDSEhHN3BoZ1dUdERqUTNEY3JIcUdObGh6QXZiMWE?oc=5)
 
 ---
 

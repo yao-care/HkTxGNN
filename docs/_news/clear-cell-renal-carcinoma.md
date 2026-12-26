@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腎臟癌 (clear cell renal carcinoma) 相關新聞"
+title: "腎癌 (clear cell renal carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "腎臟癌 (clear cell renal carcinoma) 的相關健康新聞報導。9 則新聞、4 個相關藥物。"
+description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。14 則新聞、4 個相關藥物。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-26
 ---
 
-# 腎臟癌 (clear cell renal carcinoma) 相關新聞
+# 腎癌 (clear cell renal carcinoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腎臟癌 (clear cell renal carcinoma) 有什麼相關新聞？">
-<strong>腎臟癌 (clear cell renal carcinoma)</strong> 目前有 <strong>9 則</strong>相關新聞報導，4 個相關藥物。
+<p class="key-answer" data-question="腎癌 (clear cell renal carcinoma) 有什麼相關新聞？">
+<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>14 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腎臟癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腎癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,48 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（14 則）
+
+### [劍橋AI揪出13例腎癌！但良性腫瘤和癌還分不清！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
+
+2026-12-22
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
+
+---
+
+### [【49歲男年年健檢正常「身體不痛不癢」！ 醫師竟揪出早期腎癌】
+還好發現及時阿  （#嘴邊肉）](https://news.google.com/rss/articles/CBMi-wNBVV95cUxOSURFMHk4TzM2YUI4dm1KTHNGX0J1VzVUSG9wTWlpVHdtRkQyZG9hNHRxRlBfeldjdGhEakRBb1AxdWVaQ0lnTmctTF96eGQzMC16UE9YYU9IeEk5NHExVTlYTU96RFVIaTNOemdoc0VJcXlNSDVOazNETFRfREd6QkpVd0R2akNSVDR5VlZvUl9zdXhUXzM0S1FtMTVwV1JNMWdUOE8yenVXMHc3djVPM3BjcE15TGpIQXJoWDZOTkhaU0YtWFdYNV82QzcyYXNURE1yRUs5Wk82RWx3aDF6UEg3UHZsU1AyZHBTOVR0eUlVSXpQeF81TVhjSklMTllvazE3MWx3TG0xNkZhV2pXRXZZcXFjVUhWQnI5QmU3TjZFT0ZkZUFORk8tRkU5SE41WHloY3JNV042Z21jY0FNbU9zQkVsN1BKME42MkhzU0g1X0pEZmhQbXRJVXFwMVZibzNlMWxJc3AxdFNRLVdsMmhWZS1TSXdzMUtvenRuNm1IS0NGWTI3bkpLeDdXRHVFSjRPaFNicVp4NG9DdkotU3RQTWpncWUxaTFGbndMU1hDcDFVYzFBaWtFdFBYMXR3T1Y0bHZSWFFRMGdnVDhCQ081VHdCcWkwZzBfMEg4R2NQYVlFeFZLVjdvTEwzQldtNUticlNGeU5XUVU?oc=5)
+
+2026-12-22
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMi-wNBVV95cUxOSURFMHk4TzM2YUI4dm1KTHNGX0J1VzVUSG9wTWlpVHdtRkQyZG9hNHRxRlBfeldjdGhEakRBb1AxdWVaQ0lnTmctTF96eGQzMC16UE9YYU9IeEk5NHExVTlYTU96RFVIaTNOemdoc0VJcXlNSDVOazNETFRfREd6QkpVd0R2akNSVDR5VlZvUl9zdXhUXzM0S1FtMTVwV1JNMWdUOE8yenVXMHc3djVPM3BjcE15TGpIQXJoWDZOTkhaU0YtWFdYNV82QzcyYXNURE1yRUs5Wk82RWx3aDF6UEg3UHZsU1AyZHBTOVR0eUlVSXpQeF81TVhjSklMTllvazE3MWx3TG0xNkZhV2pXRXZZcXFjVUhWQnI5QmU3TjZFT0ZkZUFORk8tRkU5SE41WHloY3JNV042Z21jY0FNbU9zQkVsN1BKME42MkhzU0g1X0pEZmhQbXRJVXFwMVZibzNlMWxJc3AxdFNRLVdsMmhWZS1TSXdzMUtvenRuNm1IS0NGWTI3bkpLeDdXRHVFSjRPaFNicVp4NG9DdkotU3RQTWpncWUxaTFGbndMU1hDcDFVYzFBaWtFdFBYMXR3T1Y0bHZSWFFRMGdnVDhCQ081VHdCcWkwZzBfMEg4R2NQYVlFeFZLVjdvTEwzQldtNUticlNGeU5XUVU?oc=5)
+
+---
+
+### [49歲男年年健檢正常「身體不痛不癢」！　醫師竟揪出早期腎癌](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySFFoT0VfdURwaFg4anBhNUYtaUJIWlZuT3JJUmMtV2F0QmRxTXRMOU0tQVVJU3Y0T2h1eWVBMXMtb2pnLXFpYUdySmpSWFBXLVAzRGRPMmlSeXBfU3fSAUtBVV95cUxPbGZYWVlqbERVZXFleUl0TnJHMm12OUdydG51LVhNWHQzZHpqV1Z2VVltZ1c5THJ6Ui1ISDBlTFVGcW9Cd1IxQUYwLUE?oc=5)
+
+2026-12-22
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySFFoT0VfdURwaFg4anBhNUYtaUJIWlZuT3JJUmMtV2F0QmRxTXRMOU0tQVVJU3Y0T2h1eWVBMXMtb2pnLXFpYUdySmpSWFBXLVAzRGRPMmlSeXBfU3fSAUtBVV95cUxPbGZYWVlqbERVZXFleUl0TnJHMm12OUdydG51LVhNWHQzZHpqV1Z2VVltZ1c5THJ6Ui1ISDBlTFVGcW9Cd1IxQUYwLUE?oc=5)
+
+---
+
+### [港股異動| 卓越睿新(02687)再漲超26% 公司收購腎癌期刊JKC AI For Science首次實踐落地作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1xUGI0NkczdlV6eUg2d25hb2ViaFFOcmZvVUlCTGlMeTByR09JOWl1aTJ0TnRfZmZDekRnN0pIeWFZSnF5V2J3dFpxZFZhdFlIYVh4dzBsMEJUXzhGUlBzRVlySEFvbWt0NXgtX1FlemQ?oc=5)
+
+2026-12-22
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1xUGI0NkczdlV6eUg2d25hb2ViaFFOcmZvVUlCTGlMeTByR09JOWl1aTJ0TnRfZmZDekRnN0pIeWFZSnF5V2J3dFpxZFZhdFlIYVh4dzBsMEJUXzhGUlBzRVlySEFvbWt0NXgtX1FlemQ?oc=5)
+
+---
+
+### [北京49歲男體檢揭右腎異常 無症狀確診早期腎透明細胞癌](https://news.google.com/rss/articles/CBMimgNBVV95cUxNdC1CUlpub0xwOENsSTRFU0kyUEZRMDZCMUFDWVdSUUMzR1VCc0VpamQ5bDdWbDBsTVFwb2NzXzFBVkhLQkt3OEZ3OFRWTFlaVDlhV3NCcDVtUHluTlh5bzMteHFXU3dyczV3TzNIcG9wOWRsSkJtRU1KV1dwNkRQZXA2MThsWWVBYVY0NUNhZ1l2dGhpcVYwWW1qS1lpTmZJc08tMUdNY24zcTkzeEwzanYyR2o5SmstWm1NZXZPM3YwcGI4ZkExbUZwMkdRQXBUelc4Y3JHU0JaRTFhYXJmc3B5ZWZtSlZiNDhEcTcwMFhDWldpWEtmSmdHbDUxdEwyOE9mMHEwZGF0V2pZa05BbV9BRVZ4V2ZjQ2lpZ0hLTWdYQW9KSnNEeEpRZDZJbThIOTZvWW1lZFpjTjI1UlpnU29LbUZmU0VmbUlKX3VxUjdKbjVjbUp0V1Q0enF3VmJ0UlZRNkJsNnFXOGZmaDBtdVZKYmNfMGVnc0h1TU9IRkt2SWNRX1hJaWN5Ym04UEhOTHU2WFM5ZEtkdw?oc=5)
+
+2026-12-22
+
+來源: [香港01](https://news.google.com/rss/articles/CBMimgNBVV95cUxNdC1CUlpub0xwOENsSTRFU0kyUEZRMDZCMUFDWVdSUUMzR1VCc0VpamQ5bDdWbDBsTVFwb2NzXzFBVkhLQkt3OEZ3OFRWTFlaVDlhV3NCcDVtUHluTlh5bzMteHFXU3dyczV3TzNIcG9wOWRsSkJtRU1KV1dwNkRQZXA2MThsWWVBYVY0NUNhZ1l2dGhpcVYwWW1qS1lpTmZJc08tMUdNY24zcTkzeEwzanYyR2o5SmstWm1NZXZPM3YwcGI4ZkExbUZwMkdRQXBUelc4Y3JHU0JaRTFhYXJmc3B5ZWZtSlZiNDhEcTcwMFhDWldpWEtmSmdHbDUxdEwyOE9mMHEwZGF0V2pZa05BbV9BRVZ4V2ZjQ2lpZ0hLTWdYQW9KSnNEeEpRZDZJbThIOTZvWW1lZFpjTjI1UlpnU29LbUZmU0VmbUlKX3VxUjdKbjVjbUp0V1Q0enF3VmJ0UlZRNkJsNnFXOGZmaDBtdVZKYmNfMGVnc0h1TU9IRkt2SWNRX1hJaWN5Ym04UEhOTHU2WFM5ZEtkdw?oc=5)
+
+---
 
 ### [無顯影電腦斷層揪出腎臟癌 英國研究推AI模型靈敏度勝放射醫師 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNTTI5TnNET0dRT25FX2JIMFVFVFRIbm8wQ2xvcGZaRTBqUDRlYklhUzNoODFLVjdLUEpSeWFuYU05ZktYLTBJMENsS0xjWHV5MkZKR1lBdklWNER4QTJBelF1bDlNakItOFFrdUhYazFMRlctaElEdTJ1MFNqZEIwOTlvNlptT2trT1dpd0pQcGFoMmVFdE9QRWIwVDRpbWJUeUdvdGxhQ0lwZU9lZUFtNVdZZ0lwUkFxR2thbkhKMm1ZM2lDTlpZbFQwaVZXMEtKX2VFdEd6ZVYwQnRqWFVULUxVSDBpcXBwNHRGTDBsV1YtTUJoTlhYZWhqZXhGYXBYbF9uT2tOT01fdzhMNXI1aDJNWjZkSjc2aUxwLWg3SGZMWGhwdm4wM1M2R1NuS0E2Z3VfeEZMUWtLa0NCX0loMkdydXVrdE5LMGwtQkJTQ1dLVWQ1b29JdnpnU0FXRE5USGhYUThjYzVNVk5aNU53SXBMUVlMZm9pc2pKNFRVM0Vfb1h5TW5rdTBIeEEycW8?oc=5)
 

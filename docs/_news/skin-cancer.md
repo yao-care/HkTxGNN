@@ -3,9 +3,9 @@ layout: default
 title: "黑色素瘤 (skin cancer) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "黑色素瘤 (skin cancer) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
+description: "黑色素瘤 (skin cancer) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # 黑色素瘤 (skin cancer) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="黑色素瘤 (skin cancer) 有什麼相關新聞？">
-<strong>黑色素瘤 (skin cancer)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
+<strong>黑色素瘤 (skin cancer)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [黑色素瘤復發風險降逾四成 FDA優先審查默克與莫德納mRNA癌症疫苗 - LIFE 生活網](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSThKNmZQSTF1NktTZ2VfWE5PaXFwNDlmSl85NVhwUmU3T2phMDVYaVR6a0J2eUR4WndXeC12bUlRTEJrYm05UG0xWmVGUndZb1dwbDNJSVZTOVlpMjV6dDAtY2FtLVUwb2lRRnJQR0haZVJLVDJwdzBNeUpoX1JBZ1BwOGFlNFVZeUh3UnF2U0dkd1VmSmxiWEVVTlRUZjdMb2dSSWJid0FfeUVjNkk5eU93Tk1BXzJGMS1yM09IamxzVEhkOXZaa2FEWG1vY09lRGZtVTB1NXRKWVhYZndNa3dmQnFudHJLZ2h1eDlvZFJIUmhnSDMyUXVxWkVDY18tSFBQd1VySWFmN0tMcjNpZkxrbmRBVDlNZGNJOG9oQTBYSVYxTVY3TXc0N1Q2YUd0YVJmcVNSemhZNUgyckFUVDZlU3dUZjRNdWdONFNQNVNrSlVhRVg3X0p3?oc=5)
+
+2026-12-22
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSThKNmZQSTF1NktTZ2VfWE5PaXFwNDlmSl85NVhwUmU3T2phMDVYaVR6a0J2eUR4WndXeC12bUlRTEJrYm05UG0xWmVGUndZb1dwbDNJSVZTOVlpMjV6dDAtY2FtLVUwb2lRRnJQR0haZVJLVDJwdzBNeUpoX1JBZ1BwOGFlNFVZeUh3UnF2U0dkd1VmSmxiWEVVTlRUZjdMb2dSSWJid0FfeUVjNkk5eU93Tk1BXzJGMS1yM09IamxzVEhkOXZaa2FEWG1vY09lRGZtVTB1NXRKWVhYZndNa3dmQnFudHJLZ2h1eDlvZFJIUmhnSDMyUXVxWkVDY18tSFBQd1VySWFmN0tMcjNpZkxrbmRBVDlNZGNJOG9oQTBYSVYxTVY3TXc0N1Q2YUd0YVJmcVNSemhZNUgyckFUVDZlU3dUZjRNdWdONFNQNVNrSlVhRVg3X0p3?oc=5)
+
+---
 
 ### [NAD代謝調控機制與黑色素瘤治療策略之研究進展](https://news.google.com/rss/articles/CBMisgJBVV95cUxQbjh1TUloaFg2YWVELUdpd0FnSWpPSnpUWG40UEZ4ekNjamFLM0w2TjdMaE5ONWNSSXZqVi04ZjRXbkNkLUpPamlERnIxS0JNcThua3RGLTdGWEphWjFndDg0QVp6dldlN1ZwNU5OdGFYMURRanVJOGppVWlWdHJZNWVDNm5yaklLQnkxUVNMOTRIbzZFSlEwOEIwamNYWEVrM3o2NTBqSnZzNHJ0ZEY2MzAtcEpUS0gtc1FvcV9DVUdRSmdoSU1sazJMdTNVbFNDUFB6MWlFTHg2cGpCbzlIc3JJNW43MkNISmR5OGIxY0tvX3hPNWNBcWRRRHhpVGlBZGpmRUJ4RDJFLXNiVGtkREw3VDhuQUlsMFVYVHBiUDJ2SkxQU09vemM2NEhUT0R5X0E?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "心臟病 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心臟病 的相關健康新聞報導。34 則新聞、2 個相關藥物。"
+description: "心臟病 的相關健康新聞報導。36 則新聞、2 個相關藥物。"
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # 心臟病 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="心臟病 有什麼相關新聞？">
-<strong>心臟病</strong> 目前有 <strong>34 則</strong>相關新聞報導，2 個相關藥物。
+<strong>心臟病</strong> 目前有 <strong>36 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 相關新聞（34 則）
+## 相關新聞（36 則）
+
+### [冬天洗澡、起床別急！低溫血管急縮增心臟病與腦中風風險](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KUHlCWF9sQU1vRHExM1NzbU9Jb2FtV1YyQUxBNUtVLXRJcDhIQXkxRFVZdHJiLU5xbWtCdTRXa25RM01fRkVGUG9nSHo5YzZwM0xJ?oc=5)
+
+2026-12-26
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KUHlCWF9sQU1vRHExM1NzbU9Jb2FtV1YyQUxBNUtVLXRJcDhIQXkxRFVZdHJiLU5xbWtCdTRXa25RM01fRkVGUG9nSHo5YzZwM0xJ?oc=5)
+
+---
+
+### [臺北低溫來襲 北市政府衛生局提醒 三高族群慎防心臟病及腦中風徵兆 - LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxPUFdVVE5WMVRJWFhoR1VyUEF4U0VmUlFfekNreUZiemxFQ0JlZUw3SWhzbTRGQnBzd1I3dXlzNk52Um9WcnFfNlVSaEFuamF1YndkTzRPdGV3UEVsb1BoN2c3SG9QQmN0dFFWb05EZFBldGNYV0hNUmQ3d2FlZThNYWZtRDctRWFSMWZaa1llZnVQMXp2UktYM0loOHFnX0Vja09JSGstVk1vSDNsMlBxMUVtTERHQW5vOHdLYzNyZVd1N2NOYWRvMmJFSFhVSjJud1F4UmloQklSVUFmN2owVmJxd2o2UVN2aVc2TjdEQzRLc1E3Nkp3OGxqZUJ3V25yNVNOMVZiMG83Mk9qbXdxOG9kRGxGc3Q2VlBLMDlvdGNxWExJYWFGOC1jUjUtekVNZWphTDdLbWl1VzRMbTdPUEtUYmdPNzU3a280dk9UemlyeUw1c19MUFdHdVFnRVVaY1h5cFBtSDZKM0p5UmNHY0FZbnVUWm9YLVdicGJQeElFOXpGNi03dFJmVlZOeDExVjd3TnhhTmZidw?oc=5)
+
+2026-12-25
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxPUFdVVE5WMVRJWFhoR1VyUEF4U0VmUlFfekNreUZiemxFQ0JlZUw3SWhzbTRGQnBzd1I3dXlzNk52Um9WcnFfNlVSaEFuamF1YndkTzRPdGV3UEVsb1BoN2c3SG9QQmN0dFFWb05EZFBldGNYV0hNUmQ3d2FlZThNYWZtRDctRWFSMWZaa1llZnVQMXp2UktYM0loOHFnX0Vja09JSGstVk1vSDNsMlBxMUVtTERHQW5vOHdLYzNyZVd1N2NOYWRvMmJFSFhVSjJud1F4UmloQklSVUFmN2owVmJxd2o2UVN2aVc2TjdEQzRLc1E3Nkp3OGxqZUJ3V25yNVNOMVZiMG83Mk9qbXdxOG9kRGxGc3Q2VlBLMDlvdGNxWExJYWFGOC1jUjUtekVNZWphTDdLbWl1VzRMbTdPUEtUYmdPNzU3a280dk9UemlyeUw1c19MUFdHdVFnRVVaY1h5cFBtSDZKM0p5UmNHY0FZbnVUWm9YLVdicGJQeElFOXpGNi03dFJmVlZOeDExVjd3TnhhTmZidw?oc=5)
+
+---
 
 ### [眼袋浮腫是慢性過敏？面部現9大異樣恐是中風心臟病大病前兆](https://news.google.com/rss/articles/CBMingNBVV95cUxQRHFERmRWcDN4anZkMnZtMndaR2dhZlVmbjJGSTEtaEd6Uy1hYVNBeE5PZlVQVHB4QlE3X3F2dVFUM3drYnVuRnF1Y0dneUJTLUdMYlhIMFgzSVRtRV9rOU5lbHB6cS1NSGRCT3JsWF9HY0NGQW5IbVV1VjRaZzVUX3pfeXNvRVQ1aU91TkVRbjRMSFBzVWFCMlgtdExlb01HU1lvbk1WSTlmVGdmdkZTTm13SlJQSDVmTHV2Vll4ZmYxaUtKUDhxeXhaYU8xMktrNUVjVFQ0TWk0aUdhc0NzckhzV3A4YXRTWldVaHR3UVhXUDdobFlySE9saVRVN3hSUE1odDhjZHBwM1B3ejVOdkRmMnQ3NUdzRjRMY0xmM04tU09NOFFEeXUxOG9qOTZyVEJ6YXlZaVhGT0FYNU5xRHRCX2hVUThNbDRDNk1rOGkwaXpoa2xDcWRTMlZhOGEtbWRBTmZiUUwxRUFLcTVLSzkySzVxY25rWGxTSnJkZmVBUkQ4WENtRHhPYlBLT1FlNEhMeUZVQm45RzRaRnc?oc=5)
 

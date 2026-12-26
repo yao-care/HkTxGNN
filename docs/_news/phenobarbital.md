@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Phenobarbital 的相關健康新聞報導。預測適應症 3 個。"
 permalink: /news/phenobarbital/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Phenobarbital 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Phenobarbital 有什麼相關新聞？">
-<strong>Phenobarbital</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Phenobarbital</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
+
+### [天冷頭痛如雷劈 小心腦血管急症](https://news.google.com/rss/articles/CBMiXEFVX3lxTE90MmxtbW03R0tONE5MLTZ2RGhTaHQ1QmJzTDRCUGdrRXBDc3k1c2FxNTQydkhmLWZqZzJ6R1Rlbl9CVFFMcl9TWTg3ZllPaDlaYXRnNkRWYmMwTHNq0gFiQVVfeXFMTlVuQkh5clhfTXJGR3l6M1poc2lwYVdXSC05Z2EwWVBpejg3dW02SEsxelB1dlFsNmdKenNFUlBweGNYUEtzWVBLZV84ZGJoYWFWTy1jamtPamhrTno2WlM2a1E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">頭痛</span>
+
+<span class="news-basis">對應：「頭痛」→ 原適應症</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE90MmxtbW03R0tONE5MLTZ2RGhTaHQ1QmJzTDRCUGdrRXBDc3k1c2FxNTQydkhmLWZqZzJ6R1Rlbl9CVFFMcl9TWTg3ZllPaDlaYXRnNkRWYmMwTHNq0gFiQVVfeXFMTlVuQkh5clhfTXJGR3l6M1poc2lwYVdXSC05Z2EwWVBpejg3dW02SEsxelB1dlFsNmdKenNFUlBweGNYUEtzWVBLZV84ZGJoYWFWTy1jamtPamhrTno2WlM2a1E?oc=5)
+
+---
 
 ### [全台200萬人有偏頭痛困擾！光吃止痛藥不治療　醫：恐每月痛超過15天](https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFNCRGdCVjJGUmtQVVNGeFg1UVhwSXQzQnFkNkczTkc4RmRsZVAwTkxJa1R3S3J0TlZ2cFY3VllxalotanVIOVdrYk1rNmF0SHVydmR5OWN6M0NFVGtXWDVkSVFXQU9fSHpucjQ1UTBOb0ZHa0F1ckpVNndFb1lnM3F1SkJCNWhkUVIzQy1oZDY0WUtWVjdYOXFUNHhjNDFVUjNoOFhrVGtrdGJabnVwMEdSeUhpQdIBTEFVX3lxTE9hY2ROMkR4b0MwLVhMaVFGeTl4a25lNFlVR25pLVM0VERPVVNmM2NEUjhPRzRKYmhDNnp6QW92SmhhaF9Kd0p3OTdMVTM?oc=5)
 

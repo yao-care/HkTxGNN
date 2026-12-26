@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ioversol 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/ioversol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Ioversol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Ioversol 有什麼相關新聞？">
-<strong>Ioversol</strong> 目前有 <strong>43 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ioversol</strong> 目前有 <strong>46 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（43 則）
+## 相關新聞（46 則）
+
+### [產後脫髮救星！💆‍♀️ - U Lifestyle](https://news.google.com/rss/articles/CBMirgJBVV95cUxPRExINXB5VFd6dlAyNEdfbmM1YW1wVG1tOURJMWVVT0VEWlR1Yi1MQTM5djBTWG13Qk9LeWJMUTFXbzVBZW04c2wwQ0FBemdUZEczVmdFVFQ3ek5iRVg4ZTZlZlhKZkJ4U2w2eXlZX2VKTHloTUktRm13Xzdnc0ZjV3hVMmpVc3hxRTBSdGl5bXlOcjd0QlNNREFfWDZFT3N6V1BYY2tpVnByYVBhVnhrVWhDeEFIUEdXdGdnU0VvVkI2dzVLQnhMVXowQi1tanMzUTE1Y2JSaVB3ZWFrSlMzbkxRcFdYb3NfYXVMVG56Z1plVVl4UHBFdXdDbUZIMTdvS05BR2xHd3Z3T3d1OHh1YWR5WkJzdnd0aVlBSEU0djlva0lJYTBzUWllMl9qQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [U Lifestyle](https://news.google.com/rss/articles/CBMirgJBVV95cUxPRExINXB5VFd6dlAyNEdfbmM1YW1wVG1tOURJMWVVT0VEWlR1Yi1MQTM5djBTWG13Qk9LeWJMUTFXbzVBZW04c2wwQ0FBemdUZEczVmdFVFQ3ek5iRVg4ZTZlZlhKZkJ4U2w2eXlZX2VKTHloTUktRm13Xzdnc0ZjV3hVMmpVc3hxRTBSdGl5bXlOcjd0QlNNREFfWDZFT3N6V1BYY2tpVnByYVBhVnhrVWhDeEFIUEdXdGdnU0VvVkI2dzVLQnhMVXowQi1tanMzUTE1Y2JSaVB3ZWFrSlMzbkxRcFdYb3NfYXVMVG56Z1plVVl4UHBFdXdDbUZIMTdvS05BR2xHd3Z3T3d1OHh1YWR5WkJzdnd0aVlBSEU0djlva0lJYTBzUWllMl9qQQ?oc=5)
+
+---
+
+### [SpaceX遭控逼80小時工時、拒合理調整 致24歲關節炎技術員輕生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+2026-12-24 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+---
+
+### [韓國Olive Young必買護髮/洗頭水10大推介！$52起護髮油／角蛋白護髮噴霧／防脫髮洗髮水 - U Travel](https://news.google.com/rss/articles/CBMiyANBVV95cUxPdV9ZOW9QTVpkeXdRUl8wNnd4THczNHN6OW1peGt3eTQ1N1dUN2RCMXRFWVJ1REF4M0F1eVhSY3FGNjQtX1JDM0p3ZVpjaHhWS0RRMDRsQzgtY04yRnFqVXVtakM5ellDUzhHSm5LUUdXUkdFZlZ2Z2lMOEsxUmxtZkEwMFRBZ2F4SExlWV9PQlAwTWYwelVrcFFoa1FrRW9OSkJ3emdzUlFCU0JuX01tLVVBQVBYLWtmX09tVTBUaW52WHNSRHVvNEZhYzlLUGk3bzdLU1QxS1BJVm1RRGVBU1h5QU1HbDdhcTVpQk5PbVU5Ym1jOXhTSXJYREZDdkd0WDRDVWZaaUJsTDZ2aVNNUUtrbWwtUEVfZ0ZNSW1Pa1hxVE1SWTRZeGZZV2dJaUVvdGw5QjVmMlRfTDA1TDltNG00SDVENEgxQWpad1lrSEZXaEd4YjB2RUF0NzM1ajZZeGRuQ21pZ0oycUt3YkVCa0M5V0ZtbzZyWTVsTHFGY1FSTk1zYlRvdllXRTQ4bUx0M29iYUdNZF9tSmJZdUg3SVU3Ml9RZ2JGRm5QYVZfOENiMXFfNTViMFJEWWtwQUpBX0xoRGxVd0g?oc=5)
+
+2026-12-22 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [U Travel](https://news.google.com/rss/articles/CBMiyANBVV95cUxPdV9ZOW9QTVpkeXdRUl8wNnd4THczNHN6OW1peGt3eTQ1N1dUN2RCMXRFWVJ1REF4M0F1eVhSY3FGNjQtX1JDM0p3ZVpjaHhWS0RRMDRsQzgtY04yRnFqVXVtakM5ellDUzhHSm5LUUdXUkdFZlZ2Z2lMOEsxUmxtZkEwMFRBZ2F4SExlWV9PQlAwTWYwelVrcFFoa1FrRW9OSkJ3emdzUlFCU0JuX01tLVVBQVBYLWtmX09tVTBUaW52WHNSRHVvNEZhYzlLUGk3bzdLU1QxS1BJVm1RRGVBU1h5QU1HbDdhcTVpQk5PbVU5Ym1jOXhTSXJYREZDdkd0WDRDVWZaaUJsTDZ2aVNNUUtrbWwtUEVfZ0ZNSW1Pa1hxVE1SWTRZeGZZV2dJaUVvdGw5QjVmMlRfTDA1TDltNG00SDVENEgxQWpad1lrSEZXaEd4YjB2RUF0NzM1ajZZeGRuQ21pZ0oycUt3YkVCa0M5V0ZtbzZyWTVsTHFGY1FSTk1zYlRvdllXRTQ4bUx0M29iYUdNZF9tSmJZdUg3SVU3Ml9RZ2JGRm5QYVZfOENiMXFfNTViMFJEWWtwQUpBX0xoRGxVd0g?oc=5)
+
+---
+
+### [裝修中伏︱¥3萬大理石梯慘變「脫髮現場」 師傅刻意對齊紋路惹禍](https://news.google.com/rss/articles/CBMijgNBVV95cUxNeWFJb3c0R09VM2c4NjhsOENSbVZUNmhuNDEwbDNta0Z6bWVHeVROcFZRZk9WVXJSZmVpVWVHQ24xNHlFZjRFcnItZzc5QVI0YzI4YlEtb2pURlhiaDJaQlI0c3FRY3ZySkhtQnZSb0l3NDFXbzdXTVFFVmd3djFHdXlDV0diSEhaQjV6S3RObERVakFMcC0td2dNX0hJdWpKeTN3WVZWalZTckRjZkVQUUZ3X2xsNDl0aXB3Yl92OWRwZE5UU0lBQllMSl8zRjQySWlnNXZIdW1KTzBreTBfUmVwOWZ3ek4xVWpzbFZJNjZZM0FNVWVtUDNmd3piWWdfLUVVNXItd1lfbm5tNmc5WVhESF9jWmRFYmpWSkpJSlN5YWxXbW5tS3RjZFlMRzQzLU02YUgxcC0tempoazNZZGgzM25hLWlVT1B1eDdSbVU4TDNod3hYN2ViMldsekFaUmdCeGEtWmtOQTBLYlBXenZzamNDSGdQMUlKVlBySVFGTVY3bUlha21rVGw4QQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">脫髮</span>
+
+<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMijgNBVV95cUxNeWFJb3c0R09VM2c4NjhsOENSbVZUNmhuNDEwbDNta0Z6bWVHeVROcFZRZk9WVXJSZmVpVWVHQ24xNHlFZjRFcnItZzc5QVI0YzI4YlEtb2pURlhiaDJaQlI0c3FRY3ZySkhtQnZSb0l3NDFXbzdXTVFFVmd3djFHdXlDV0diSEhaQjV6S3RObERVakFMcC0td2dNX0hJdWpKeTN3WVZWalZTckRjZkVQUUZ3X2xsNDl0aXB3Yl92OWRwZE5UU0lBQllMSl8zRjQySWlnNXZIdW1KTzBreTBfUmVwOWZ3ek4xVWpzbFZJNjZZM0FNVWVtUDNmd3piWWdfLUVVNXItd1lfbm5tNmc5WVhESF9jWmRFYmpWSkpJSlN5YWxXbW5tS3RjZFlMRzQzLU02YUgxcC0tempoazNZZGgzM25hLWlVT1B1eDdSbVU4TDNod3hYN2ViMldsekFaUmdCeGEtWmtOQTBLYlBXenZzamNDSGdQMUlKVlBySVFGTVY3bUlha21rVGw4QQ?oc=5)
+
+---
 
 ### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
 
@@ -170,16 +210,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMiugRBVV95cUxPWDFCWUNEZFNJcUluWjJnVmZOMXNJSTA0UFltZ0xzUmRZODFmTDVRMmdiY0dPTDk5enBOSlNYakt6aXNHNEpVamJGd2NjNjNjYXRmQ3kwVXNuVjFLT0k4dnFCU0FJQXVYakt2UHJDQURmUUFtakFUMWxpdFd5aUFxZGQ0Z1ZVb3pkNWdEdXN1YU1iX21kWUt0QUUybXc5MEp6bDVqX2Q1eUJVZmVQR1ZRbjdGTGNqNEJudVgzN2xmQUlHTGFCc2k1YVRTYUJEYlR5OTF5SDNQU2c5VjUtbHFvamJiNWF5RVpWa3pzZ0QwWFlJUERfN3lJa2dXdHhWZkNXRzVCN1V0Qks4bjYwdUNNODBYZmVQSlU3WjZudXRIazFlb0ZtOTVtVFVfaUg2Mng1TTFpclB3Y3FWeFE2T1BvamNiWUktajB0bTZjYnlmaGRMNlZhc1hoZm52N05ud2JqdTNYVnVtQlo3c25xYTM0ZVdETWJPc1JQMmtHcS1xV1lRLXRBN3hJMlZ5ZHNQbFQ4SlF4U0Q0aUJpVmxMOXFPZjF2bE1VNGVyMWVWVnZpYU1UNnpBZjZpeUQtYnNpeWNvc1VvbHpPcXlzbXVpYlV6VkRBU29yUmsyZWtCSk44YnJMdHdIdTdXVjJUUUlXM3A1UUs0U3FJdmlVVzNFeFoyZjh1eGhWYm54bnVrZklsMTFHYUl3TGgtQ08xSXJkR3NSUzFsVk1sbV8yREE2MWQ5YzN1OWMydm4xNEE?oc=5)
-
----
-
-### [韓國Olive Young必買護髮/洗頭水10大推介！$52起護髮油／角蛋白護髮噴霧／防脫髮洗髮水 - U Travel](https://news.google.com/rss/articles/CBMiyANBVV95cUxPdV9ZOW9QTVpkeXdRUl8wNnd4THczNHN6OW1peGt3eTQ1N1dUN2RCMXRFWVJ1REF4M0F1eVhSY3FGNjQtX1JDM0p3ZVpjaHhWS0RRMDRsQzgtY04yRnFqVXVtakM5ellDUzhHSm5LUUdXUkdFZlZ2Z2lMOEsxUmxtZkEwMFRBZ2F4SExlWV9PQlAwTWYwelVrcFFoa1FrRW9OSkJ3emdzUlFCU0JuX01tLVVBQVBYLWtmX09tVTBUaW52WHNSRHVvNEZhYzlLUGk3bzdLU1QxS1BJVm1RRGVBU1h5QU1HbDdhcTVpQk5PbVU5Ym1jOXhTSXJYREZDdkd0WDRDVWZaaUJsTDZ2aVNNUUtrbWwtUEVfZ0ZNSW1Pa1hxVE1SWTRZeGZZV2dJaUVvdGw5QjVmMlRfTDA1TDltNG00SDVENEgxQWpad1lrSEZXaEd4YjB2RUF0NzM1ajZZeGRuQ21pZ0oycUt3YkVCa0M5V0ZtbzZyWTVsTHFGY1FSTk1zYlRvdllXRTQ4bUx0M29iYUdNZF9tSmJZdUg3SVU3Ml9RZ2JGRm5QYVZfOENiMXFfNTViMFJEWWtwQUpBX0xoRGxVd0g?oc=5)
-
-2026-12-12 <span class="news-indication-tag">脫髮</span>
-
-<span class="news-basis">對應：「脫髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
-
-來源: [U Travel](https://news.google.com/rss/articles/CBMiyANBVV95cUxPdV9ZOW9QTVpkeXdRUl8wNnd4THczNHN6OW1peGt3eTQ1N1dUN2RCMXRFWVJ1REF4M0F1eVhSY3FGNjQtX1JDM0p3ZVpjaHhWS0RRMDRsQzgtY04yRnFqVXVtakM5ellDUzhHSm5LUUdXUkdFZlZ2Z2lMOEsxUmxtZkEwMFRBZ2F4SExlWV9PQlAwTWYwelVrcFFoa1FrRW9OSkJ3emdzUlFCU0JuX01tLVVBQVBYLWtmX09tVTBUaW52WHNSRHVvNEZhYzlLUGk3bzdLU1QxS1BJVm1RRGVBU1h5QU1HbDdhcTVpQk5PbVU5Ym1jOXhTSXJYREZDdkd0WDRDVWZaaUJsTDZ2aVNNUUtrbWwtUEVfZ0ZNSW1Pa1hxVE1SWTRZeGZZV2dJaUVvdGw5QjVmMlRfTDA1TDltNG00SDVENEgxQWpad1lrSEZXaEd4YjB2RUF0NzM1ajZZeGRuQ21pZ0oycUt3YkVCa0M5V0ZtbzZyWTVsTHFGY1FSTk1zYlRvdllXRTQ4bUx0M29iYUdNZF9tSmJZdUg3SVU3Ml9RZ2JGRm5QYVZfOENiMXFfNTViMFJEWWtwQUpBX0xoRGxVd0g?oc=5)
 
 ---
 
