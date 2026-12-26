@@ -4,7 +4,7 @@ title: Nicotinic Acid
 parent: 僅已知用途（無新預測）
 nav_order: 731
 drugbank_id: DB00627
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A

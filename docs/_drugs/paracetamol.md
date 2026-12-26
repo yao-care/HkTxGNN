@@ -4,7 +4,7 @@ title: Paracetamol
 parent: 僅已知用途（無新預測）
 nav_order: 788
 drugbank_id: DB00316
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 description: "Paracetamol: 香港已知用途與上市狀態；目前無新的候選適應症"
 predicted_indications: []
 indication_count: 0
@@ -74,6 +74,14 @@ evidence_level: N/A
 上表列出其中 5 張（共 711 張）。
 
 <!-- licenses:end -->
+
+Paracetamol 在香港已上市，有效許可證涵蓋單方及複方產品。單方與複方屬於不同產品，評估時應分開看待。
+
+本地許可證資料未附核准適應症及劑型內容，如需確認，請查閱各產品的仿單。
+
+## 安全性考量
+
+安全性資訊請參考原廠仿單。
 
 <!-- review:begin hk-lf-20261225-paracetamol-1 -->
 
