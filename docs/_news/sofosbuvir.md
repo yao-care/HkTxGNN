@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Sofosbuvir 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Sofosbuvir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Sofosbuvir 有什麼相關新聞？">
-<strong>Sofosbuvir</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Sofosbuvir</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（22 則）
 
 ### [免費檢查｜油尖旺流動宣傳車1月巡迴7地點合資格市民免費做乙型肝炎篩查！即睇檢查地點+時間 - UHK 港生活](https://news.google.com/rss/articles/CBMivARBVV95cUxQdTJDWERnTVRCS1dmd2dGZTlHZUx1bmJWRTdCMlpTUVlwcl9VZmFHQS1CU2VnYVRQaEJfU2NuY3B3bUQ3Y050RmlSSWcza01xMTVXcWh2RDNyTHFUWllDQ3gtM3RIcHpBcmhDb1RucTBPcU1wMDNPX3hGYzlrVzdFT184bVNNX2MtdzY0UzdfQ1R3azVLV0RvTHQydEl5X1dIRVpmNU9DY29PcFo3M1VTODA1bnZKSDJ3VHoyWUVuLTNmZHZFVl9iWVdMU0VjdW9fMGJWN0hjZl9lQnFGU3o0cGRkUl92VjlzOE83QmxXdUN6MXlRaU5fMFU3ZnhUYVdEeGk1VC15SV9mN0FvVlNwdXhzMDVXWE5saFhSeGg2eHY4RFZsLUpRd3FublBOSlJsSFhiU1JvRFdvczc1X0VLWWdLRFdZbmtQRzAxb1JNb05uNzhUOU5Zc0s2VG00SURZWld4RjhZUWpUaEFFUWlSQnRjOE5jZmpJYkN1aFgySEhvMnhaZlY2TGNObDQwRkVCMUFja1hKT3hXVk5EM2Y5R3l2RXhrdzRSTEJhUWNSVUlSaV9EeTBQMTZCRWg0RUJnRGxWLUgtY190eHdRZHFqWU9UdU9QNUlsYVhvaDlsTTA0LWwyT0dVcmd0QzNNSHNxSThCVzlPd3RHdDBRWEpINUJOYm9fbnpiSjYtNGhrZG56V05sSDlOWnhkbGRxdUlBc2FrMkwtNTFONzBCdTBfWXNzcUl6LWN4cUVLWg?oc=5)
 
@@ -259,16 +259,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「甲肝」→ 預測適應症「hepatitis A virus infection」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiwANBVV95cUxOdkYzbXZxSFBIaWFEWWVzcFlRb0RZNTVBSk5CTnNjQnU3VDlYRTh4WUx4N19CVVM3UUVoSjJtTTUtUU42UlZUNi1reTN4V25ZaGx3SHlrUkc4NDU2dzJadDdwVkE3M0Q0ZHRNQ0wzRlNwRFRQUzJsRmhkcnlDWU5CQ3NPdF9WeWxWc0hySEhxcmdDVVQzTVdoZXF0dndtT2tDSE4yWmU2LW01TDJ3b0JkUjhyQnlIX2dQZWdYeEM1TjQwY0pTdzRlSVB6XzBDamtGZ2pFOUVyRDFTMW5OSkpKYUxIblVlTnBteFo0ckFlSDk5U1c3a3VpSjNiejJBWHVSWTY3a2tfT3hOcm92a0k2OTNPSmJOY3FvRHB5MmZLclRnLTZkY1JUNklJNEtQQXVwV0NZby02c09jTjBiMERibm45c2JlRUJLMkNqZUZhQ1N6MWJvazhwYUlWZzlOMWpLRlpobTAwQVFTbVJyckN1Y29EQW1JTG9PZ1Z1Mlg1RlhONXdXZ3ZrUzY3YlBOZk1ubGg2aFhBZXBQUzAyMl8yUGR1bWNYdjRaSkhHZ1BvcURreC10b1RZbEpzS2t6OFhV?oc=5)
-
----
-
-### [中生製藥(01177.HK)貝普若韋生鈉注射液獲批上市 治癒慢性乙肝](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbVhxeFpPbWp1Vk5hYUVEYVlyZEtXRkwtS3R2d3h4dWtZNTF5N0JDZzFwUTdjQXJHb3VDOWhkTzhSZUdZM1N2M2dxcmU2SG9oNzBOWEQ1ZHBQTjdCdUxNVWFlZWVRMTZKbHRzQzQwSktHczR6LVYxeTJMNURadGU5bWgzNTA5Tk1mLUhZZUdWQTRhcm1lZm9RYTFnU2k3LTd3WTFNSFc1c3pEQQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">慢性乙肝</span>
-
-<span class="news-basis">對應：「慢性乙肝」→ 預測適應症「慢性 B 型肝炎 (chronic hepatitis B virus infection)」（L5）</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbVhxeFpPbWp1Vk5hYUVEYVlyZEtXRkwtS3R2d3h4dWtZNTF5N0JDZzFwUTdjQXJHb3VDOWhkTzhSZUdZM1N2M2dxcmU2SG9oNzBOWEQ1ZHBQTjdCdUxNVWFlZWVRMTZKbHRzQzQwSktHczR6LVYxeTJMNURadGU5bWgzNTA5Tk1mLUhZZUdWQTRhcm1lZm9RYTFnU2k3LTd3WTFNSFc1c3pEQQ?oc=5)
 
 ---
 

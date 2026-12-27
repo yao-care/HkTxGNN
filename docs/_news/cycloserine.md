@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cycloserine 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Cycloserine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Cycloserine 有什麼相關新聞？">
-<strong>Cycloserine</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cycloserine</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（27 則）
+
+### [【即時新聞】Cipher製藥(CPH:CA)斥資3000萬美元收購Azelex美國權益，強化發炎性痤瘡市場佈局-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2g3TmZKVTZQQkNEU2o4M3J1MG8xN2pwZGYxTFVQMGZDajYyTURfa2Z0cDJ4QS1zOEd1dk1WaDUxdVdiamxkQjNreGNpSWRKZ3F1NlI1cFl5a05VUGZ0NFpkeHQ0ZTJxd2dxUkhTT2l0QUhIbHpzeW12QW5XWmNEbGpUVQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">痤瘡</span>
+
+<span class="news-basis">對應：「痤瘡」→ 預測適應症「痤瘡 (acne (disease))」（L5）</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2g3TmZKVTZQQkNEU2o4M3J1MG8xN2pwZGYxTFVQMGZDajYyTURfa2Z0cDJ4QS1zOEd1dk1WaDUxdVdiamxkQjNreGNpSWRKZ3F1NlI1cFl5a05VUGZ0NFpkeHQ0ZTJxd2dxUkhTT2l0QUhIbHpzeW12QW5XWmNEbGpUVQ?oc=5)
+
+---
 
 ### [腸癌｜遭當腸躁症延醫5年！39歲女揭末期腸癌擴散全身確診2個月離世年輕人腸癌更致命兩大症狀最常見- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMisAVBVV95cUxQMzEzVkgxSkJUc01RcVNKX2U2YllFT0drT0c0enhDU0xsSWdoUXdKN1V5andjU2h0Um1CcEowRFpsUEZuMmhGY3RqazJtSlFxcjdvQmNFYXdrb1J6cVZVWFNqaEsyWnhTNFdhRlNQeWlJZEZFNUdWSVZ1UElCLW5CSEkzeGtOTUhWVlhpUHVUZndpYmVDSXpaYW5uYnh6bVpEZHBkZWZ0bXdGWi1WTThZWDRxaHdOcFJnZFZ4OU1vWmZSbW92bml0UXpMYmhqOC1zN3FnWFRqOGtQeTNaOWVmZzFSTHNadENKVWcyUkVaWUZqWjUtR0ZxQUZyallJNHlTX252bDJ0RndTZDd5b1phcmxBRl9TT3FDeU1jNHJMd1ZTd1IzZDJHVzRDWUJQYVpySWhYM2RxZGVCcWgxNFlFU0pPZlJMekhPQ253dzdzblpZeUw4MVQ2S3ZUcTAtWkZxTmxnbHNSSmpjMHRTUTh3aFhzbWp4eVY3WkhrNURnMGJkQVVGYU1Md1VQVXExMnk0MnZ6OC03TEVqS19OWklnYWM1c0gzWkdpV283Q211eUNHOUYzc29KOGxGUWZURlBnaXdxNkFNV3RscGlMTm8xNW1EU3I3WDNuZllCMEZCUU9BbFpWTFVmcGJiSnR0MVQ2X3llODJPbkU1bF9DTHllQ1JFTk0yY054UG8xbUJKamVPYXRuZU9CcHhfZ2czb3dRRmJjeU9NbUFEb1ZYMjR5WGRzNTNvekc2WWVzcVVFNHRtQzRzVVRjakVYT0hscExmOHF2c2lyanhDcVVnNWt3UTUwWnN0LWhfS3YxcTVfLWxWNERTR0JWQ3JmUlZ3OWd4Tm9DN3BhdHhKZDFqV3B0dFhNVnJQMGM2XzRKOExvX3NFVkhiT2xkRmduYlNEMUs5?oc=5)
 

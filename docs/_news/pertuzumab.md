@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pertuzumab 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/pertuzumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Pertuzumab 相關新聞
@@ -177,6 +177,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxNaW9HZVVBbnZvTHBIQmFDZHNpc1QtRkdneHl3cGVuMC10bWV5NVJFOUxmV1huSnNFeFEyWW0zSVQxMGtMS2drM2NGZnhpcDBSaXJlZU95U19pWlNJckxlaERlVGpXQWdmaWxLV1hoeEUyTmpPckZPQzIwR2FyNkluOV9UVW1PalU0aU5rWWRJRkEtS3VpNk5ldHFWLXhzOUhaYndIY2lzX1RVOW1CTDVITlBZOF9GYUQ1SHIybzFtM2hqS25JcjZPc25MQzZwekZxejFyd2pmdGx1STJuV0tKekswR0tMcF9BRll4NXNEUWtYY3JyLUY2cDVkVkxrVUxFRzFrNWZUb203d0JIN1JRZHlleFp2ZGlTd0llQVIycVhLdDdsamt0elhnWUNTcE5xTi1RWGE2WE5TN0hkUUxiX1BpSWw0T0puRGxqOGlORzZVVTdHQ2VfQW5rNWdvUHBoTGg3QlFLd0Q4TFNXd1pHS0tHUm5LZw?oc=5)
+
+---
+
+### [「這節目」又一歌手亡 40歲伍佳麗乳癌逝！發病時已中晚期 醫揭多活6年的祕密 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MNkFPdjFpLXNNV3dKckJXRDRaek05ZHlxT0ZmU2cyQ3ZBNFJGSS1UQUlXMlpRZVZnQXZ1Ukl5WkZ5Rk9kYWxLaExXNTNFQlZaZmc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MNkFPdjFpLXNNV3dKckJXRDRaek05ZHlxT0ZmU2cyQ3ZBNFJGSS1UQUlXMlpRZVZnQXZ1Ukl5WkZ5Rk9kYWxLaExXNTNFQlZaZmc?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XdHFuUDZLekhaQ0dDWWU3OXhXWUZPS3dubVFUei1nZVNPbWFqOWZBRkNIaUVfS29tdFA4MldaX0wzemVJVFJLc2FHd1ZWX29pRDlfd1BBR0FsMWYtSk9nXzVnWTQ?oc=5)
-
----
-
-### [英國醫療體系擴大導入AI 乳癌篩檢檢出率增近一成四](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOaG1adXF4ODJZSVB4Q0lETWxrVXE1aUVzcHVjX3VGa2FzOEVEVUgxZHNkMXRKamdqRWpHSWFWYTNNTW9IaTZIQ1pSY1pHMl9RWHZFNGRfaDRzVTM2ZDdhUVV5WF9pUlhJX1RFVHlrTkNieEtURl9XWF9TMm0xcXBJOVhEd2psNmdQcXc4TXplSTlXbWRhYmF4eDVGWE1oS1h4Uk1BV215a3QyM0RQZjBwMlVSQ25tQUdwcHVJaUN0d0FDT18wTmEybnYzYkpfdnJrRTZVdm5KVnNJTU01OVFnUE5YSUNBNlJHZ0lOTS1DNGNQUExVQ1p4SEpSbjZRNm13a2Z0ZWlVRElXNTgwTC1CY2dFU19sejcwdHQzakN2MEJlaVJNZGVBTjN6SlpwN2NHcHFnOGRLYU1MNTBEUDVGNkdITkxtMEhOcVhXbXFHeTNUbHpoenZMMWtNalF2ZGVDS29mQnMxaF9jRzkz?oc=5)
-
-2026-12-05 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOaG1adXF4ODJZSVB4Q0lETWxrVXE1aUVzcHVjX3VGa2FzOEVEVUgxZHNkMXRKamdqRWpHSWFWYTNNTW9IaTZIQ1pSY1pHMl9RWHZFNGRfaDRzVTM2ZDdhUVV5WF9pUlhJX1RFVHlrTkNieEtURl9XWF9TMm0xcXBJOVhEd2psNmdQcXc4TXplSTlXbWRhYmF4eDVGWE1oS1h4Uk1BV215a3QyM0RQZjBwMlVSQ25tQUdwcHVJaUN0d0FDT18wTmEybnYzYkpfdnJrRTZVdm5KVnNJTU01OVFnUE5YSUNBNlJHZ0lOTS1DNGNQUExVQ1p4SEpSbjZRNm13a2Z0ZWlVRElXNTgwTC1CY2dFU19sejcwdHQzakN2MEJlaVJNZGVBTjN6SlpwN2NHcHFnOGRLYU1MNTBEUDVGNkdITkxtMEhOcVhXbXFHeTNUbHpoenZMMWtNalF2ZGVDS29mQnMxaF9jRzkz?oc=5)
 
 ---
 

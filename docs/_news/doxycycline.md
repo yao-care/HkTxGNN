@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Doxycycline 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Doxycycline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Doxycycline 有什麼相關新聞？">
-<strong>Doxycycline</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Doxycycline</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（23 則）
 
 ### [染肺炎黴漿菌 男童高燒久咳 好發5至15歲](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「肺炎」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
+
+---
+
+### [【即時新聞】Cipher製藥(CPH:CA)斥資3000萬美元收購Azelex美國權益，強化發炎性痤瘡市場佈局-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2g3TmZKVTZQQkNEU2o4M3J1MG8xN2pwZGYxTFVQMGZDajYyTURfa2Z0cDJ4QS1zOEd1dk1WaDUxdVdiamxkQjNreGNpSWRKZ3F1NlI1cFl5a05VUGZ0NFpkeHQ0ZTJxd2dxUkhTT2l0QUhIbHpzeW12QW5XWmNEbGpUVQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">痤瘡</span>
+
+<span class="news-basis">對應：「痤瘡」→ 原適應症</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2g3TmZKVTZQQkNEU2o4M3J1MG8xN2pwZGYxTFVQMGZDajYyTURfa2Z0cDJ4QS1zOEd1dk1WaDUxdVdiamxkQjNreGNpSWRKZ3F1NlI1cFl5a05VUGZ0NFpkeHQ0ZTJxd2dxUkhTT2l0QUhIbHpzeW12QW5XWmNEbGpUVQ?oc=5)
 
 ---
 

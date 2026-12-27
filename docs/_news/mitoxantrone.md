@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Mitoxantrone 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/mitoxantrone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Mitoxantrone 相關新聞
@@ -40,6 +40,46 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 相關新聞（50 則）
+
+### [前空姐17歲患血癌 遇甩髮、失禁怕難再跳舞 淚崩揭抗病低潮 附血癌8大潛在風險](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOd2tiYl8zTWFNV20tbjRwM2xuS1NjTmNETGNsX0xZXzN1eWgtYUZSMGhIN2xBbmxwRkU1SDdjRFhJUGpnQWxubGhkSWYteklPZXd3dGp5WWhwMnJ6TGQxdjZCb05rS1NlV0ZnT1VuZ1VPcGxhZFFSN0k4RXlCNzgycklXWFFTNkVzYlhsS2NqZEltaUdrbG1fZUV3bXNUVXFHU0J5ZS1GSnhWOHhtSnlRSjlaaExhMmhnQ25pZ1c4Rmd3eDUxWHZJMC1hbzRodllJOVlMekxsWnZGYjlvWUo3R3ZKLXIyV1RCYkNqZlBPX1Vrc1M1Q1hldTM4QnFESmVtbXpvZGhLUXJRRUM4ZzFXbzBrTjZ0eExCR0RuWmVGdkVXanl6QWd6Tkc5TFNrMm1vMGV3YVV1S011cDM1V2lSTHpneTViODJmQlhjaUViU1JfS1NxckU4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOd2tiYl8zTWFNV20tbjRwM2xuS1NjTmNETGNsX0xZXzN1eWgtYUZSMGhIN2xBbmxwRkU1SDdjRFhJUGpnQWxubGhkSWYteklPZXd3dGp5WWhwMnJ6TGQxdjZCb05rS1NlV0ZnT1VuZ1VPcGxhZFFSN0k4RXlCNzgycklXWFFTNkVzYlhsS2NqZEltaUdrbG1fZUV3bXNUVXFHU0J5ZS1GSnhWOHhtSnlRSjlaaExhMmhnQ25pZ1c4Rmd3eDUxWHZJMC1hbzRodllJOVlMekxsWnZGYjlvWUo3R3ZKLXIyV1RCYkNqZlBPX1Vrc1M1Q1hldTM4QnFESmVtbXpvZGhLUXJRRUM4ZzFXbzBrTjZ0eExCR0RuWmVGdkVXanl6QWd6Tkc5TFNrMm1vMGV3YVV1S011cDM1V2lSTHpneTViODJmQlhjaUViU1JfS1NxckU4?oc=5)
+
+---
+
+### [華裔檢察官白血病劫后重生 促骨髓登記配對法案](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5SUVjNzBsLWIzSUs4X0pDSFhfYUtpVmk1WG9CdW82RDc2TG5hX1pFVkllRk9QdUE0aklYTDYzemxLb2RrN2VrOXk2N0dwTHEybXhlVHhiclFFb0hCVlFITDVB0gFnQVVfeXFMTllEN2xKcFBQVkVGQ3ZtSTJuUGRiUzNOZkg0LVJYb2NldC1pSlV1QjRiOHVfakRkYnRzdkJGb3JVdWhyWWpVZDNBZ2pWUHl5ajE5RmpIVkF6R0p4QjhvVTZKT0UzdkdKNA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5SUVjNzBsLWIzSUs4X0pDSFhfYUtpVmk1WG9CdW82RDc2TG5hX1pFVkllRk9QdUE0aklYTDYzemxLb2RrN2VrOXk2N0dwTHEybXhlVHhiclFFb0hCVlFITDVB0gFnQVVfeXFMTllEN2xKcFBQVkVGQ3ZtSTJuUGRiUzNOZkg0LVJYb2NldC1pSlV1QjRiOHVfakRkYnRzdkJGb3JVdWhyWWpVZDNBZ2pWUHl5ajE5RmpIVkF6R0p4QjhvVTZKT0UzdkdKNA?oc=5)
+
+---
+
+### [一家四口「三人都罹癌」！網炸鍋問「血癌會遺傳嗎」？ 醫揭真相](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NamdDbFMxMFRBNHJ2TmsyNEhTaE95X2lZejctdVRGQ1J0M215UGJnYmlXS0lieEpaT080ZWhpMGQ5d0lOZ1JxdjQ2bmp4bDVjWkE4?oc=5)
+
+2026-12-26 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NamdDbFMxMFRBNHJ2TmsyNEhTaE95X2lZejctdVRGQ1J0M215UGJnYmlXS0lieEpaT080ZWhpMGQ5d0lOZ1JxdjQ2bmp4bDVjWkE4?oc=5)
+
+---
+
+### [印度尼赫魯大學攜手Mankind Pharma 合攻實體腫瘤與白血病新藥研發 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwJBVV95cUxQRmM2djJ6ZmFob0c2QzN5SFo3S0xocXpob0wyNzloUmRjUXFyNG05bTN2WFJhODFDVDdBZnZNV2F4bFpteHJBT0hwNTdQZnNqdjR4bzFTWjNOenktcUVUX2R3R1hheWgxWk5icXduY2JaSlJXcm00ay1GOWpJZ0l2cGcyQ1VVRHVURTNBeV9aZ2JWeXJDLTROX1p6Q3pGYVh6cktRY0ZWUjRBdEFpM3BLMGR5a0NkQjY0X2hqY0Y4aG95V3dwd2pMMzJMTm0xTHdVbU01enR0bUhNZTFOeTN6UWl2X0VtR0lCbGxRUFdGQ1RtcFRHMHhTMGJDQWpGN2FyY1JaNlBPXzM1a2o2YWRZ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwJBVV95cUxQRmM2djJ6ZmFob0c2QzN5SFo3S0xocXpob0wyNzloUmRjUXFyNG05bTN2WFJhODFDVDdBZnZNV2F4bFpteHJBT0hwNTdQZnNqdjR4bzFTWjNOenktcUVUX2R3R1hheWgxWk5icXduY2JaSlJXcm00ay1GOWpJZ0l2cGcyQ1VVRHVURTNBeV9aZ2JWeXJDLTROX1p6Q3pGYVh6cktRY0ZWUjRBdEFpM3BLMGR5a0NkQjY0X2hqY0Y4aG95V3dwd2pMMzJMTm0xTHdVbU01enR0bUhNZTFOeTN6UWl2X0VtR0lCbGxRUFdGQ1RtcFRHMHhTMGJDQWpGN2FyY1JaNlBPXzM1a2o2YWRZ?oc=5)
+
+---
 
 ### [聖誕節回不了家的孩子 兒子罹血癌讓他化身聖誕老公公、送禮一送就是24年 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xMVVNcUZjUlVrbjJRdmZXYy16VkVxZGdjRFE4TVF3V3ZnUWxkeS1rM08wVFFWSEF0ZURZX3dtcFhqeDQtNGlCcjhGQzd0MnBfSkxucVFPRDQwdUV1MEdkeDZqZGZaUQ?oc=5)
 
@@ -111,6 +151,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [討論牆 | 高中生罹白血病！怕化療害無精症 父母急決定做凍精留後路 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE56dWt6ZHp1enVLTXdwT1FEMVhrS2FhSWRaT095MENsd1hFOHh6NHJEZ21BYXFXX1lxUlNnaXBoZ2o1bzVJREZiZ081eGdVd3JFUkpTNWs5eFlGWlJHaXlrSWZrVXk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE56dWt6ZHp1enVLTXdwT1FEMVhrS2FhSWRaT095MENsd1hFOHh6NHJEZ21BYXFXX1lxUlNnaXBoZ2o1bzVJREZiZ081eGdVd3JFUkpTNWs5eFlGWlJHaXlrSWZrVXk?oc=5)
+
+---
+
 ### [肩痛就醫查出肺癌 新技術精準確認病灶](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YaG1OTkRCSTRrY21sQVhZWVNZTWVYSm1odk5kMVRqV1M2MFpUeU14dlhsR2JFTFN3cXZVSXBwSkpIZXYtS3lVWFY3aGZ6dUFpZTY1eXpUcEYwLTQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">肺癌</span>
@@ -131,6 +181,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [深圳高中生患白血病緊急凍精登熱搜 網民激辯有人憂會否影響遺傳](https://news.google.com/rss/articles/CBMi0wNBVV95cUxObFhaY1ZJUHZPbkpBQlctRTlfeWpUM0pIYzZkYXdHbmE0VExBcEtpeHgyY3BZZkpibmZUaEN0bXg5clRvMWU2R2xCdFBKLS1wa2NpWElSWUFTdVJhNXNrN0hvOTluRHgxMGR6UGU4MWk2bmZ1VmJvMVk2MzliOUhOT0FzUEFrWnh0S2t4Y0gyZUUzRlpoLWNtcnRFaDBrR0I0N3R2eGRVOGpDcUNzeHRPNHg3cmM4eERoNUpyNHp4cTBDRm9TT1VNUk5iQkhqNjhoczlnV1VWWktUVDV6S1pCZk1uYS1LczB4Z3E4R1dRRHNvWU5hWDRJSE9KYjVRLWotdW1sWkNDMFBMMDhxelFRdFd3dl9PRlZrYnFWbDFGZ20yZ0lfMy1GbV9HUWhIYmwxYS0wNmdmY3VKTzZSSFFkeGRPc0hwRUU4YW9xYm9DdkFUb0Z1eW1BNm16R2V2WnVELTNSQmoyQnpKQ2xZZ1hNRWtMVE8taGgxUzMzVjdKTm54UF81V3o5SFRVUEVHWGh5ZW5qckt5bkJSdWRtSHg5aVBrVDdLaG5meWUwazZnNXg4YVVxMGF2N3hSYk00QWU2cXVQdGxoUUxleENGdHNDY09MMA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMi0wNBVV95cUxObFhaY1ZJUHZPbkpBQlctRTlfeWpUM0pIYzZkYXdHbmE0VExBcEtpeHgyY3BZZkpibmZUaEN0bXg5clRvMWU2R2xCdFBKLS1wa2NpWElSWUFTdVJhNXNrN0hvOTluRHgxMGR6UGU4MWk2bmZ1VmJvMVk2MzliOUhOT0FzUEFrWnh0S2t4Y0gyZUUzRlpoLWNtcnRFaDBrR0I0N3R2eGRVOGpDcUNzeHRPNHg3cmM4eERoNUpyNHp4cTBDRm9TT1VNUk5iQkhqNjhoczlnV1VWWktUVDV6S1pCZk1uYS1LczB4Z3E4R1dRRHNvWU5hWDRJSE9KYjVRLWotdW1sWkNDMFBMMDhxelFRdFd3dl9PRlZrYnFWbDFGZ20yZ0lfMy1GbV9HUWhIYmwxYS0wNmdmY3VKTzZSSFFkeGRPc0hwRUU4YW9xYm9DdkFUb0Z1eW1BNm16R2V2WnVELTNSQmoyQnpKQ2xZZ1hNRWtMVE8taGgxUzMzVjdKTm54UF81V3o5SFRVUEVHWGh5ZW5qckt5bkJSdWRtSHg5aVBrVDdLaG5meWUwazZnNXg4YVVxMGF2N3hSYk00QWU2cXVQdGxoUUxleENGdHNDY09MMA?oc=5)
+
+---
+
 ### [52歲男「左肩發痛」就診 竟被查出「肺癌擴散」！](https://news.google.com/rss/articles/CBMimwJBVV95cUxPd1FzWmxBdTMyR3R2VmRZTWZaWktxZ2RaRmRYMUpFRzJCT2VIaUJtay04dkUzTFZBLWRxRTUzNEs2dFFhN3NCbnotR3ZCTVZ0dUFScjdOdnB1enFWMldYRmZHY1N3NTIxNlU2THlBakxOTGNkd0NqNHg1eFVOVEEzZWprWktOMEhLS3lqNmFpTk50MmRFdkRSeHJRS0RYNm9aLU4yb2M3Y3JmRjhsZHVaUzVpQndYc2lCVFQzazZUTUVXSEQ2blBObzF4Q1d5OW1yNndlNE1VUUp3YXFfdXB5ZDFKdVFkWC1UMWFtV0NERFYwelVtNFl6MnY3dFhiRkpBbk15SjJLbWdiYjZqeDBiMTl3cjdNaHROQm5R?oc=5)
 
 2026-12-23 <span class="news-indication-tag">肺癌</span>
@@ -138,6 +198,26 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimwJBVV95cUxPd1FzWmxBdTMyR3R2VmRZTWZaWktxZ2RaRmRYMUpFRzJCT2VIaUJtay04dkUzTFZBLWRxRTUzNEs2dFFhN3NCbnotR3ZCTVZ0dUFScjdOdnB1enFWMldYRmZHY1N3NTIxNlU2THlBakxOTGNkd0NqNHg1eFVOVEEzZWprWktOMEhLS3lqNmFpTk50MmRFdkRSeHJRS0RYNm9aLU4yb2M3Y3JmRjhsZHVaUzVpQndYc2lCVFQzazZUTUVXSEQ2blBObzF4Q1d5OW1yNndlNE1VUUp3YXFfdXB5ZDFKdVFkWC1UMWFtV0NERFYwelVtNFl6MnY3dFhiRkpBbk15SjJLbWdiYjZqeDBiMTl3cjdNaHROQm5R?oc=5) · [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JUjFUelc0THZJcEs4b0dtd1VQRGxUR3FZQUNFVTh3TEN0aG92dlZyUGJkTTNvbVl2MFJ6UGY1X0gySU1sWlRDUUZ4VV9PM19zMmQ0VmpLbDk4OV90RDF6Mg?oc=5)
+
+---
+
+### [血癌｜前空姐17歲確診血癌化療後突失禁被迫放棄芭蕾舞夢 驚揭抗癌期間對胞弟一件事最內疚](https://news.google.com/rss/articles/CBMiwARBVV95cUxOWHBac3BuWUtTWFRSSHBSa2dpdklZeTVjLWc2cEQycGpWWEVTU3JReGdJdUZYMmp6SG1sSDNLOVlxTDBISTduX1JfTlc3YnROUWFCQ0duMjBjWTljVURWbmJob095MDc2X1JSNVJzcC02OHlaVnVkdW50YjJNV3EyWjdtRHoyUTBzWkM0ZFlKY0NRSkR2OERiaUNKQUxwWEI1RmlEVjkwdUFIVlRjYmdWaDcxeTF3a19NVmNxeldVTnN2NHpPTlRCQ0dqaTc0eXNvX2RVd21VcExaYnpadDQzVFJ6REctUmNZNHRpeC1LQk5XOS1oY1I3cmY0QXRGT3hoNWFEZW16U3Zic1p0UE9OTEFlcDA0aFZZUTZXOEpCSjFCaEhKbEdRby1VU2dtWjF5djJCRi0ta0hCUVpnbTEyLXFqbkFFb0tTUTlNczU3aXF1dk9NZ2ZsanlCTU5fWjlNQzhYS0g1M180UFEwZDNmaHNSSmQ1Y0stZ2doeDlZeGx1WlhGQkhESlJ6bFhOYWRReE14Y19vUTJ3ZW16OFNiUDJSRUZCODRMQUlUZW9hVGkwbkZaVDk1THh6bzlTcVc5NklKRDRpcHNyYlNWQ1dIYmpXTExBai1ueThPLTIxUXNwVUl5Q05LOFo2ZFBrQmI3ZDlFNVlyOEtMMl9vUHVWMy01cG54VFAzQ1ZMMGFJcWNsRFRaUDkzYVRTWmhHalNGYzNHcm9icFhvWmJzSy1NNF9ob3JHMGJkbTFZWnN0SHo?oc=5)
+
+2026-12-23 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiwARBVV95cUxOWHBac3BuWUtTWFRSSHBSa2dpdklZeTVjLWc2cEQycGpWWEVTU3JReGdJdUZYMmp6SG1sSDNLOVlxTDBISTduX1JfTlc3YnROUWFCQ0duMjBjWTljVURWbmJob095MDc2X1JSNVJzcC02OHlaVnVkdW50YjJNV3EyWjdtRHoyUTBzWkM0ZFlKY0NRSkR2OERiaUNKQUxwWEI1RmlEVjkwdUFIVlRjYmdWaDcxeTF3a19NVmNxeldVTnN2NHpPTlRCQ0dqaTc0eXNvX2RVd21VcExaYnpadDQzVFJ6REctUmNZNHRpeC1LQk5XOS1oY1I3cmY0QXRGT3hoNWFEZW16U3Zic1p0UE9OTEFlcDA0aFZZUTZXOEpCSjFCaEhKbEdRby1VU2dtWjF5djJCRi0ta0hCUVpnbTEyLXFqbkFFb0tTUTlNczU3aXF1dk9NZ2ZsanlCTU5fWjlNQzhYS0g1M180UFEwZDNmaHNSSmQ1Y0stZ2doeDlZeGx1WlhGQkhESlJ6bFhOYWRReE14Y19vUTJ3ZW16OFNiUDJSRUZCODRMQUlUZW9hVGkwbkZaVDk1THh6bzlTcVc5NklKRDRpcHNyYlNWQ1dIYmpXTExBai1ueThPLTIxUXNwVUl5Q05LOFo2ZFBrQmI3ZDlFNVlyOEtMMl9vUHVWMy01cG54VFAzQ1ZMMGFJcWNsRFRaUDkzYVRTWmhHalNGYzNHcm9icFhvWmJzSy1NNF9ob3JHMGJkbTFZWnN0SHo?oc=5)
+
+---
+
+### [高中生罹白血病！怕化療害無精症 父母急決定做凍精留後路](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sU0FOSnVUMmJjYzRNTFpUdjk1UjFvUHlPN1dKMWZIY3dWVUwxanJCYllxdVFFWTNKM3ZqT0I4bElwZkV0emwwNzVwTjluWDFBR0pv?oc=5)
+
+2026-12-23 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sU0FOSnVUMmJjYzRNTFpUdjk1UjFvUHlPN1dKMWZIY3dWVUwxanJCYllxdVFFWTNKM3ZqT0I4bElwZkV0emwwNzVwTjluWDFBR0pv?oc=5)
 
 ---
 
@@ -158,6 +238,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
 
 來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqTGUxNnhDVFZNb01tdDRnWllGZEhiMklSSXZHRnRhN0Q3cTViWllONW1JWTJaX0I1T0Z3NEhCZHUwRGJ5WE51UnkzU0hXWXhlX1FuMUJRMDM5YVlzNEpIcXBCNkJkYllHbWpMc0F3TQ?oc=5)
+
+---
+
+### [白血病一線治療新突破 個人化停藥試驗雙陰性率近六成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQWnpITElHOTFia3dWLTJjNFhseDZabUdMUzN6Y3pXLTlVYXE2ZG9mNGhGUWtvS3RTVDV1aURxeG4yZ3ZDSXo0UlFieG1uTFJieThMOUMyeXNKbHA5akx0a3ZRR0REeTlmaE5rMGh5cTNtSzJtVjEtaDJ5NGlNOWFGRDIzaWZRSzc0Y0g1MnU5ckM2SnJucmx5dElCZ0ZRUjhVQzZ4cUgxVEE5dFVlY0xaR2dqNUY4dG1VdVRkNmNRcGdPS1pvY21KcXQyWWNPOC00RUJnQUJmVVIxdjB2ZU1qR2hJYzBEblp2LVhPZUs2YmZiaHdyLXJOVDFibEsyVXFTS1pzRWtZQW5CRkdaUjJCUzFham5jOUpscFBMeFBvMjNtN3dsd1dUMEhuSjZuZDUtc0NLRl92QzZrU3hmUW4ycDF0aFBTT2pHMEhrWUtQVkt4dlN3NldCQmJPMnAxcHItUDBDX0NqWGw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQWnpITElHOTFia3dWLTJjNFhseDZabUdMUzN6Y3pXLTlVYXE2ZG9mNGhGUWtvS3RTVDV1aURxeG4yZ3ZDSXo0UlFieG1uTFJieThMOUMyeXNKbHA5akx0a3ZRR0REeTlmaE5rMGh5cTNtSzJtVjEtaDJ5NGlNOWFGRDIzaWZRSzc0Y0g1MnU5ckM2SnJucmx5dElCZ0ZRUjhVQzZ4cUgxVEE5dFVlY0xaR2dqNUY4dG1VdVRkNmNRcGdPS1pvY21KcXQyWWNPOC00RUJnQUJmVVIxdjB2ZU1qR2hJYzBEblp2LVhPZUs2YmZiaHdyLXJOVDFibEsyVXFTS1pzRWtZQW5CRkdaUjJCUzFham5jOUpscFBMeFBvMjNtN3dsd1dUMEhuSjZuZDUtc0NLRl92QzZrU3hmUW4ycDF0aFBTT2pHMEhrWUtQVkt4dlN3NldCQmJPMnAxcHItUDBDX0NqWGw?oc=5)
 
 ---
 
@@ -454,96 +544,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTVFBU3lBQ3htQ081R2pGOU5WQTRITEJZQU9FaUlKbkQ2TThLRmtjcWJGSTNrNHRQa0V1bXU0WWIzWENPUzQ3bFVJRXVLaVJOaGVTYnhuSW1lSVZwSDZPV1FzRnptYVZ6LXY3LWx5amNhcVh4XzVBVFI0THR2RzBfelBFUWx3UG5DQzlQRXFIRmdUNVJ2RW9ucmtJWkl6SnItNFRremF6UTZtNnVN0gFMQVVfeXFMUHkwckhFT1g2ajRBMnNJR1IzY25sVkNVMzE5RXVWMEdwTmpoaTIzdHRsOW42UVdaZ2ZIekFsSXdNLUV3dzQ2bXoza243WQ?oc=5)
-
----
-
-### [血癌｜每周跑48公里仍患癌！31歲運動健將腳痕抓出血誤當敏感確診血癌歷化療抗癌成功圓夢跑東馬- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxNZmhfX0lWbU1vZHNNY1JqbG91MjJnUzl0TzJSV2ctaVc2X0t3ZWc0UjdHcUtNczFwVVphdjlmRE1HQTRQU0IyZXdrU1hXckNDYUdrZ3d2ZGx1WnJRVlpMZU9PNHN4c1JxRmMtNEl6Y2NDdW5HbS1iSldvUDZzUE90VzV1RGF6RVNMLTFzQlppZEZZWVJrSi0zc3VGaEgxQTNlNVA3cmJ6WmhqcUJCdUkzd0tCcEdISU5vSm9zSDU5WDRTR2RzV05JV0V6YnEwS2g5T0xnUGRKeXpndV9ia1ZfUzhVMEpwbHg3dDhHWWFZamF3dXBaaGZjWHdQOWZWcmVDX29TQlFkUGZ4eVdMbFkya3pRUm5zcWN6UHRTWTRlWWJ2UDgwai1QUjZQNTViZWNtVVc1SU1pVHR1VWNTTFNCWEdVTkxIVy1MT1NnZ0pDNnNmeEkxaC1nVVFqTDVJZVpMQkVlZnVNWGE0dEtOTXdOOGE0eHFBRlJqT3k0Zk1XZUxHMDJVOUN6bE1QWkh5WnUxUjNtWTh0UUpYZGxFYWQtdEhac0NVRHpPVVYwQzdFekJGQXVHa1kxWWo2Z3pTWHRhcFQwek9lVGFBQUMzcU1mWjFlVHA0eG1jcDk3cHpHamNCaFNfaHA2bkkwLXVfN3FPa0NuczNxd2ZZLTEwZkZkNXlsdFg5MWVZRE91VEdzNkpHRmt6b1dkQkVuTlBRZEtHZnpOQTF1cTRqZXFxV3Yxb2kxYUVQTUI4Q3dlQ2Q5dDV4TjhGWDJaNjdXYUJqLVFNOS1hMEpLd2FHLXlxc0lWZFNoT1R3djJvWFdfNG0tOEx2aklqbXR6a0xxMFFJR2Y1WDVKRjY5NHAzdm5JbmJhcnNfWU9EMG8?oc=5)
-
-2026-12-16 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxNZmhfX0lWbU1vZHNNY1JqbG91MjJnUzl0TzJSV2ctaVc2X0t3ZWc0UjdHcUtNczFwVVphdjlmRE1HQTRQU0IyZXdrU1hXckNDYUdrZ3d2ZGx1WnJRVlpMZU9PNHN4c1JxRmMtNEl6Y2NDdW5HbS1iSldvUDZzUE90VzV1RGF6RVNMLTFzQlppZEZZWVJrSi0zc3VGaEgxQTNlNVA3cmJ6WmhqcUJCdUkzd0tCcEdISU5vSm9zSDU5WDRTR2RzV05JV0V6YnEwS2g5T0xnUGRKeXpndV9ia1ZfUzhVMEpwbHg3dDhHWWFZamF3dXBaaGZjWHdQOWZWcmVDX29TQlFkUGZ4eVdMbFkya3pRUm5zcWN6UHRTWTRlWWJ2UDgwai1QUjZQNTViZWNtVVc1SU1pVHR1VWNTTFNCWEdVTkxIVy1MT1NnZ0pDNnNmeEkxaC1nVVFqTDVJZVpMQkVlZnVNWGE0dEtOTXdOOGE0eHFBRlJqT3k0Zk1XZUxHMDJVOUN6bE1QWkh5WnUxUjNtWTh0UUpYZGxFYWQtdEhac0NVRHpPVVYwQzdFekJGQXVHa1kxWWo2Z3pTWHRhcFQwek9lVGFBQUMzcU1mWjFlVHA0eG1jcDk3cHpHamNCaFNfaHA2bkkwLXVfN3FPa0NuczNxd2ZZLTEwZkZkNXlsdFg5MWVZRE91VEdzNkpHRmt6b1dkQkVuTlBRZEtHZnpOQTF1cTRqZXFxV3Yxb2kxYUVQTUI4Q3dlQ2Q5dDV4TjhGWDJaNjdXYUJqLVFNOS1hMEpLd2FHLXlxc0lWZFNoT1R3djJvWFdfNG0tOEx2aklqbXR6a0xxMFFJR2Y1WDVKRjY5NHAzdm5JbmJhcnNfWU9EMG8?oc=5)
-
----
-
-### [白血病標靶組合療法告捷 七年無惡化存活率衝破九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPeS15UnhWcFFmNHlOZGdlcHY1U21rcXhKTVRuSDVXZGJHNXlxcDdQSG9JeFh5ZjF1X195UWpKQjBtN09WZUJDcG4yUk4wdTg3S1NiWDJtLVVGY01WLWc3dUlLbzJhRmFYbENsemZHcEZMaFlrYTdlUFpVa1V6ZzA0YTNuWUFPd0xUekh3b0dZUDhuSkF3VzhQYWJITDRKaHdCX3ZjWjl5eDU1Y0RsUWNqcXh6b1BBNmFaYTMtTUFBdTNvN0h3RzhxZ2N0V3VqUTkzeTZDMHVVd2xjRFFreWJJaU1GamhKa3NkN2RYQjVZUlhXdmMyM3Z1d1QtdEVWYXVfZWt2Y2RLQjQyOHJiT1VKUXd6LWhkLURqcm9ESlBDSEw4My05ZXp2NnN0cmNrYjdfVVM2cllVRXJuYzZqUndZMVJsOE1DRDk2WGtLejVueWF2M09YeWczaVA1VjY?oc=5)
-
-2026-12-16 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPeS15UnhWcFFmNHlOZGdlcHY1U21rcXhKTVRuSDVXZGJHNXlxcDdQSG9JeFh5ZjF1X195UWpKQjBtN09WZUJDcG4yUk4wdTg3S1NiWDJtLVVGY01WLWc3dUlLbzJhRmFYbENsemZHcEZMaFlrYTdlUFpVa1V6ZzA0YTNuWUFPd0xUekh3b0dZUDhuSkF3VzhQYWJITDRKaHdCX3ZjWjl5eDU1Y0RsUWNqcXh6b1BBNmFaYTMtTUFBdTNvN0h3RzhxZ2N0V3VqUTkzeTZDMHVVd2xjRFFreWJJaU1GamhKa3NkN2RYQjVZUlhXdmMyM3Z1d1QtdEVWYXVfZWt2Y2RLQjQyOHJiT1VKUXd6LWhkLURqcm9ESlBDSEw4My05ZXp2NnN0cmNrYjdfVVM2cllVRXJuYzZqUndZMVJsOE1DRDk2WGtLejVueWF2M09YeWczaVA1VjY?oc=5)
-
----
-
-### [急性骨髓性白血病新療法 標靶合併化療顯著提升存活率 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNNTZuR3B4eGs1bEh6VjNaUmJ2TWNERDA1eldpMUNQajNlWm1UQTAzRGFHWkRic2c1N29FTHI5ODM0WmtlSTNpMDNYVS1tU1VRel9adWlUaEwyVUxLX1BzY2JrMF83RTcyTHhYUmFHOUpZV0NPVEtLQTFHSFFWUlAxZWtzSnExMkhiWHVqVkVQcUdwTHJQdWw4Uy1wNnR6UEllZG5WRjNrUGJ1RGxzVERCLXFzd1dodzFFWnRzelZYaU5yb0x3ZXpqQVdjTmt3U3RrdWFVUGtZTFhRSk9CSmxYNURfajc3NGxhRzc5Nm1ydXBNSTd2dW1LVVNkYnlmVEthZjctMW1HS0NqbHpqQ09ld1J3QUt5UkxBak9HSkVCLUdsdmFrTWd1NUsyNE8yeXZ6a2FtaXEzczRFa2VVNE5MbVRiOFFYMDdkWkNidFZpSE51TVVVWGo3dGJHZ01QNUxLamVackdwdDg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">骨髓性白血病</span>
-
-<span class="news-basis">對應：「骨髓性白血病」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNNTZuR3B4eGs1bEh6VjNaUmJ2TWNERDA1eldpMUNQajNlWm1UQTAzRGFHWkRic2c1N29FTHI5ODM0WmtlSTNpMDNYVS1tU1VRel9adWlUaEwyVUxLX1BzY2JrMF83RTcyTHhYUmFHOUpZV0NPVEtLQTFHSFFWUlAxZWtzSnExMkhiWHVqVkVQcUdwTHJQdWw4Uy1wNnR6UEllZG5WRjNrUGJ1RGxzVERCLXFzd1dodzFFWnRzelZYaU5yb0x3ZXpqQVdjTmt3U3RrdWFVUGtZTFhRSk9CSmxYNURfajc3NGxhRzc5Nm1ydXBNSTd2dW1LVVNkYnlmVEthZjctMW1HS0NqbHpqQ09ld1J3QUt5UkxBak9HSkVCLUdsdmFrTWd1NUsyNE8yeXZ6a2FtaXEzczRFa2VVNE5MbVRiOFFYMDdkWkNidFZpSE51TVVVWGo3dGJHZ01QNUxLamVackdwdDg?oc=5)
-
----
-
-### [急性骨髓性白血病三聯療法報捷 患者存活率翻倍破兩年 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRHpJNURMTFl3TGR0N05mWFZhT3FRQU90WVZOMmlLZzJqNDlhS0xZQmxWUHZYb2w3LWtBeFU2N2Q0OVRXSExNTUUwaHEyaDYtalVoQkxyemw3cUxmanJEZHZGUDhzTVZrY2I3TF9SeFVGNVZqUmltQXBzckx4RVptYTl4bThfMTJFaXpYdmhhWWhFTmFiOUFGYzRnYXVKRXFzV1dVUzBXMlYtQVJBQlVscUtQRWRZVVNRRXZNdnFYa29udWdwaWhnaWg3eTI2Y25aNWMzcjNXU0VZS0RVVnFYR08wd0RiT2haTFpsdTlOS0hPSjl2NDZrblZMekhFQ21oc3FRUEloVXJMaHJGdjJmNnJQN0RqdklnZVV0YzdLVWtsSkNOZjVpa3lQamhfbzhhbEZ6T1hITHhKUkxSeW92Sm52eUwtY1BvZEE4M05iMGJQNTJZTHMyMVpqN2JoNVJfaDRnUFQ0aV8?oc=5)
-
-2026-12-16 <span class="news-indication-tag">骨髓性白血病</span>
-
-<span class="news-basis">對應：「骨髓性白血病」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRHpJNURMTFl3TGR0N05mWFZhT3FRQU90WVZOMmlLZzJqNDlhS0xZQmxWUHZYb2w3LWtBeFU2N2Q0OVRXSExNTUUwaHEyaDYtalVoQkxyemw3cUxmanJEZHZGUDhzTVZrY2I3TF9SeFVGNVZqUmltQXBzckx4RVptYTl4bThfMTJFaXpYdmhhWWhFTmFiOUFGYzRnYXVKRXFzV1dVUzBXMlYtQVJBQlVscUtQRWRZVVNRRXZNdnFYa29udWdwaWhnaWg3eTI2Y25aNWMzcjNXU0VZS0RVVnFYR08wd0RiT2haTFpsdTlOS0hPSjl2NDZrblZMekhFQ21oc3FRUEloVXJMaHJGdjJmNnJQN0RqdklnZVV0YzdLVWtsSkNOZjVpa3lQamhfbzhhbEZ6T1hITHhKUkxSeW92Sm52eUwtY1BvZEE4M05iMGJQNTJZTHMyMVpqN2JoNVJfaDRnUFQ0aV8?oc=5)
-
----
-
-### [12月16日 Genet新聞: 【天良、聿新科、太景*、浩鼎、南六、生華科、承業醫、神隆、國邑*、仲恩生醫、寶利徠、育世博法說】、【全福生】115年現增發行新股3900萬股認股基準日116/1/19、【仁新*】候選新藥LBS-007急性白血病之第一/二期臨床試驗設計變更以新增一組治療](https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ckZDem80TVVKMnFnZkNON3hSMnNVVVlOblNZejRuam41Z2tWLWtwT2Z5NmxjaExwWkRicFljRm5pV25Ic2xOTWZyaXlCbHJVVGNFc01WTTd6MzJCLUR4Q3hfN09kblI1NlBLTEJR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ckZDem80TVVKMnFnZkNON3hSMnNVVVlOblNZejRuam41Z2tWLWtwT2Z5NmxjaExwWkRicFljRm5pV25Ic2xOTWZyaXlCbHJVVGNFc01WTTd6MzJCLUR4Q3hfN09kblI1NlBLTEJR?oc=5)
-
----
-
-### [興櫃：仁新*LBS-007急性白血病之第一/二期臨床試驗設計變更，獲中國核准執行](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUZ3VTZqRXF1bURWc3RTeUY0U1hJNjlmaUtQc0xKNGtkVk9TalB1QWZsVUJVU0ZCODY5SUlOakJvb2RZTHpLOHA4eFg3SjdQS3lOWlNJSnNDS1cyeVlyXzBYT0R4NlJtODNQOGtkaWNmSGlrZXJRSFJOaHM1ejRRMUJ0UkhRNTVa?oc=5)
-
-2026-12-15 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUZ3VTZqRXF1bURWc3RTeUY0U1hJNjlmaUtQc0xKNGtkVk9TalB1QWZsVUJVU0ZCODY5SUlOakJvb2RZTHpLOHA4eFg3SjdQS3lOWlNJSnNDS1cyeVlyXzBYT0R4NlJtODNQOGtkaWNmSGlrZXJRSFJOaHM1ejRRMUJ0UkhRNTVa?oc=5)
-
----
-
-### [早期肺癌開完刀仍可能復發！術後標靶藥納健保，誰能年省115萬元？](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BSjdURzBYZnlENnM1ZWRaU25XRHl1Sk5MTzU3U2RYbVhBWWtKSE8tb2Qtd0dpN29rSkhCM3NOVVY4MVIxX3JsR01YTXNHTVRhUmtqV0RSS04?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
-
-來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BSjdURzBYZnlENnM1ZWRaU25XRHl1Sk5MTzU3U2RYbVhBWWtKSE8tb2Qtd0dpN29rSkhCM3NOVVY4MVIxX3JsR01YTXNHTVRhUmtqV0RSS04?oc=5)
-
----
-
-### [不抽菸也中！肺癌年增2萬人 抗藥性成擔憂 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSRTZoelY3aTZFVFRXZHJHVDZud0RZa0JtRFlNV29fYnhsTDVnclg5UXBCSk9fbDkya0NpSFBfSjd1Z05IOElrTmFvT01ZVzdEMlBWWi01YXUzbGRk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSRTZoelY3aTZFVFRXZHJHVDZud0RZa0JtRFlNV29fYnhsTDVnclg5UXBCSk9fbDkya0NpSFBfSjd1Z05IOElrTmFvT01ZVzdEMlBWWi01YXUzbGRk?oc=5)
-
----
-
-### [白血病治療策略轉向 專家提個人化用藥與停藥評估 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNelNlRWtVUEU2OHh4VjdOdTB2X0FXcEU1bGExMHVYaDRoN0t5NkVWLWQ4Z0djRmFFYWJ0X3hYMExfUDd1aEpxSWR1dmYyRWt4M0lqckp4NzZvei1NY0NIV2xuY0IybHhvTk04ZGhTcDA1OXZUNGRmczJ1dnA2M0FZSExQS2NQTXdMcldqQnR2SW40dzJMQWJqLVRNdFJVVmE1RTJGNTVfLVNjMU1nNFYxR0ZSOUtfckpKSnRNWU8ybHlRUWcyNDF4amRvM3N3WkJTQWxKV2NBWnpILW1Wc1ZfdjR4ZnhwSGZNUDJCekVILWlidlNlNDJUY3Zlay1zSGFJM0pnQnpaaHZUcU1nUzloaEEwZ3JGeFF3NDdfODdGNnhKR2pPd29GQXFkeGpxVHZSMlNhWW5NOGpFTkxTYVlHUktRRXJ4dmRZLXhDRWNiSnk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNelNlRWtVUEU2OHh4VjdOdTB2X0FXcEU1bGExMHVYaDRoN0t5NkVWLWQ4Z0djRmFFYWJ0X3hYMExfUDd1aEpxSWR1dmYyRWt4M0lqckp4NzZvei1NY0NIV2xuY0IybHhvTk04ZGhTcDA1OXZUNGRmczJ1dnA2M0FZSExQS2NQTXdMcldqQnR2SW40dzJMQWJqLVRNdFJVVmE1RTJGNTVfLVNjMU1nNFYxR0ZSOUtfckpKSnRNWU8ybHlRUWcyNDF4amRvM3N3WkJTQWxKV2NBWnpILW1Wc1ZfdjR4ZnhwSGZNUDJCekVILWlidlNlNDJUY3Zlay1zSGFJM0pnQnpaaHZUcU1nUzloaEEwZ3JGeFF3NDdfODdGNnhKR2pPd29GQXFkeGpxVHZSMlNhWW5NOGpFTkxTYVlHUktRRXJ4dmRZLXhDRWNiSnk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Mebendazole 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/mebendazole/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Mebendazole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Mebendazole 有什麼相關新聞？">
-<strong>Mebendazole</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Mebendazole</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/mebendazole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [【即時新聞】Cipher製藥(CPH:CA)斥資3000萬美元收購Azelex美國權益，強化發炎性痤瘡市場佈局-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2g3TmZKVTZQQkNEU2o4M3J1MG8xN2pwZGYxTFVQMGZDajYyTURfa2Z0cDJ4QS1zOEd1dk1WaDUxdVdiamxkQjNreGNpSWRKZ3F1NlI1cFl5a05VUGZ0NFpkeHQ0ZTJxd2dxUkhTT2l0QUhIbHpzeW12QW5XWmNEbGpUVQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">痤瘡</span>
+
+<span class="news-basis">對應：「痤瘡」→ 預測適應症「痤瘡 (acne (disease))」（L5）</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2g3TmZKVTZQQkNEU2o4M3J1MG8xN2pwZGYxTFVQMGZDajYyTURfa2Z0cDJ4QS1zOEd1dk1WaDUxdVdiamxkQjNreGNpSWRKZ3F1NlI1cFl5a05VUGZ0NFpkeHQ0ZTJxd2dxUkhTT2l0QUhIbHpzeW12QW5XWmNEbGpUVQ?oc=5)
+
+---
 
 ### [極端高溫危機！ 24歲女眼角膜「長青春痘」險瞎](https://news.google.com/rss/articles/CBMifEFVX3lxTE1lUjVrQVd4anRBaS1YZXRaQmFhUEVHc1JZZXpqWHhQTHdGeHFhYlVlcm5WSE9mMkFkRlBMbmRpa3JwVGp2b1ZJZGhPYzZsRlJfLS1yam01eDNidXZwdjUtRnVOQTdMX3lRaDlGWjhzdlVNRVdRM2lMSXNhSXU?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Risankizumab 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/risankizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Risankizumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Risankizumab 有什麼相關新聞？">
-<strong>Risankizumab</strong> 目前有 <strong>30 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Risankizumab</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/risankizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（30 則）
+## 相關新聞（33 則）
+
+### [異位性皮膚炎夜癢只睡1小時 3源頭惡性循環](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5teU9NSjB5bHROc1B5SUtXWEVMelNIOUtEOGduTkxrR0pPcGRCT1FQOElvaTczZnJBVEpKRGs1ZHgyb1JKa1lrUENpSWRWbFlzQjRXRzNnNlltMllpckRCa1VR0gFnQVVfeXFMTktKcEl6S05vOUdxbV9qMlJ6bllPeGtVR2hzb2NjOHJSd0lkOFBvb1RSNXVhWl93UUoyOWxQUnNwejl5SkR2YkNucjdfOW9qSGs4RlZDMjZYZ3pld0tXdWh2aEpOYkhxMA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 預測適應症「皮膚炎 (dermatitis)」（L2）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5teU9NSjB5bHROc1B5SUtXWEVMelNIOUtEOGduTkxrR0pPcGRCT1FQOElvaTczZnJBVEpKRGs1ZHgyb1JKa1lrUENpSWRWbFlzQjRXRzNnNlltMllpckRCa1VR0gFnQVVfeXFMTktKcEl6S05vOUdxbV9qMlJ6bllPeGtVR2hzb2NjOHJSd0lkOFBvb1RSNXVhWl93UUoyOWxQUnNwejl5SkR2YkNucjdfOW9qSGs4RlZDMjZYZ3pld0tXdWh2aEpOYkhxMA?oc=5)
+
+---
+
+### [平價洗面巾驗出有毒化學物！21款標榜「植物纖維」暗藏劇毒恐致皮膚炎爛面附日本LDK15款安全推介 - UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
+
+2026-12-25 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 預測適應症「皮膚炎 (dermatitis)」（L2）</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
+
+---
+
+### [天冷皮膚乾癢又發作？醫揭「異位性皮膚炎誘發因素」日常照護這樣做](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82QjFzWEVyUkZsNEt0ZDFhaHhIYWdoN1lCTXZPX3I5d2lRYUhXMFQydmtxWHlUWGxYbEM1c3hzRnlGX3hKNTItMk9rU29EOWVzSFgyak13?oc=5)
+
+2026-12-22 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 預測適應症「皮膚炎 (dermatitis)」（L2）</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82QjFzWEVyUkZsNEt0ZDFhaHhIYWdoN1lCTXZPX3I5d2lRYUhXMFQydmtxWHlUWGxYbEM1c3hzRnlGX3hKNTItMk9rU29EOWVzSFgyak13?oc=5)
+
+---
 
 ### [ChatGPT-5 看照片辨識乾癬準確率破9成！4款AI比拚，專家提醒治療建議還不夠準！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Hb3kwZUEwSzhZSnYtZTdnbWdldVdPaXFlSngzbzhHWmUwaFM3c0pHN3dmaFBqTjlpNGF6Ri0tZmJKckVPMlRzY1A2ZFc?oc=5)
 

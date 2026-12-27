@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cytarabine 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Cytarabine 相關新聞
@@ -42,6 +42,56 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 相關新聞（50 則）
+
+### [養母罹癌開刀竟又發現新的癌症！40歲金在中得獎吐心酸媽媽1句話讓他隔空懇求：請活過100歲](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEd3lCTGNPMGNFT2lUeG1ldHpXbk9yS3hZb0FrSkw5Qy12ZkZkUkVIM2cxcDlQUHdfVUhSUC1qRFE2cURmRERrZ1FlUXotbUwtLXJ3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEd3lCTGNPMGNFT2lUeG1ldHpXbk9yS3hZb0FrSkw5Qy12ZkZkUkVIM2cxcDlQUHdfVUhSUC1qRFE2cURmRERrZ1FlUXotbUwtLXJ3?oc=5)
+
+---
+
+### [停經後出血不是回春！女性癌症一年新增逾6萬例 醫揭更年期必防4大癌症警訊](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oMVZzN1lmQVhaeTBoYUZfUWtIWlY5WVh2a2ZubWhmM3h6TmJUdVR4Q3k5RTZrLVQ3VWt3ZF83NVMxc19kZmRkeHBvV3dSMXE0N0p5U0dWUmp1T2NEOVhHY2Vn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
+
+來源: [udnSTYLE](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oMVZzN1lmQVhaeTBoYUZfUWtIWlY5WVh2a2ZubWhmM3h6TmJUdVR4Q3k5RTZrLVQ3VWt3ZF83NVMxc19kZmRkeHBvV3dSMXE0N0p5U0dWUmp1T2NEOVhHY2Vn?oc=5) · [udnSTYLE](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pZEpObmVrMDBjd2g1ekY4RGsxbXB0ajMyR3ZidmFyd0Vqc2tfRXpJQUZxMENUN1BtcGpNalRLdUpzSUJ3aHhCVG1oU3BqUUhxM2FnakMzQW5qd9IBX0FVX3lxTFA2eGpmOVQtWlhpNEVGZFNOa0kxQ0x2OGcxb09UZ0dKeFY1RUJnaXdKRDk2R1VLVVd3Q0RrRldKSUp5MUdKUEpONnBqZ3ZPNGdMODJMdXMyRG50QzNjeDVV?oc=5)
+
+---
+
+### [香港癌症基金會專欄：「港兄弟・講檢查」男性癌症講座 – 最新治療方案](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQQXZsSlpvR3FfVU1nUXlCS08xWm1OeFB4WFpuekVRd0Rva0k4Y1lQYllTMjB3V0VkaVRHVXdsQy14ZWcwTGxMc282aFBtTjFVeVdsY0xrbW91YS1GdTlDYm5vQXlPY1NNYVhneV9zejBfX2lEUnNWYjI2SWdjTzBtazN2U0xZbk1FVG1aUWtiTEdBbTZzWUtiZnRTU2JlOUVKM1RwbGIzOWhOYnF2endNdEJxd3VPa1lVNkVnY3NSRzUwdzVnNmR3SmlCZHZNVENHS3g3MTZ6TmtYV3A0Ukg4OENsaGJnQ2lGcVhJRURzc0JCM3M2YkhTLVVwQXRicXdBS2JmM3ZsRHZuTFhJZUxqN05CLWFSMVItRTNfUHlpX1U1TGpJQ1g1d0tGZWo3Yk9nTlpuNk1CdElHTl9fVGRVbGNQRUVlWG14Wlh4RjhMU0VwRXg4cTM5ZzdXYXkyYS1zem5HNXlwaEJSZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
+
+來源: [明周文化](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQQXZsSlpvR3FfVU1nUXlCS08xWm1OeFB4WFpuekVRd0Rva0k4Y1lQYllTMjB3V0VkaVRHVXdsQy14ZWcwTGxMc282aFBtTjFVeVdsY0xrbW91YS1GdTlDYm5vQXlPY1NNYVhneV9zejBfX2lEUnNWYjI2SWdjTzBtazN2U0xZbk1FVG1aUWtiTEdBbTZzWUtiZnRTU2JlOUVKM1RwbGIzOWhOYnF2endNdEJxd3VPa1lVNkVnY3NSRzUwdzVnNmR3SmlCZHZNVENHS3g3MTZ6TmtYV3A0Ukg4OENsaGJnQ2lGcVhJRURzc0JCM3M2YkhTLVVwQXRicXdBS2JmM3ZsRHZuTFhJZUxqN05CLWFSMVItRTNfUHlpX1U1TGpJQ1g1d0tGZWo3Yk9nTlpuNk1CdElHTl9fVGRVbGNQRUVlWG14Wlh4RjhMU0VwRXg4cTM5ZzdXYXkyYS1zem5HNXlwaEJSZw?oc=5)
+
+---
+
+### [印度尼赫魯大學攜手Mankind Pharma 合攻實體腫瘤與白血病新藥研發 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwJBVV95cUxQRmM2djJ6ZmFob0c2QzN5SFo3S0xocXpob0wyNzloUmRjUXFyNG05bTN2WFJhODFDVDdBZnZNV2F4bFpteHJBT0hwNTdQZnNqdjR4bzFTWjNOenktcUVUX2R3R1hheWgxWk5icXduY2JaSlJXcm00ay1GOWpJZ0l2cGcyQ1VVRHVURTNBeV9aZ2JWeXJDLTROX1p6Q3pGYVh6cktRY0ZWUjRBdEFpM3BLMGR5a0NkQjY0X2hqY0Y4aG95V3dwd2pMMzJMTm0xTHdVbU01enR0bUhNZTFOeTN6UWl2X0VtR0lCbGxRUFdGQ1RtcFRHMHhTMGJDQWpGN2FyY1JaNlBPXzM1a2o2YWRZ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwJBVV95cUxQRmM2djJ6ZmFob0c2QzN5SFo3S0xocXpob0wyNzloUmRjUXFyNG05bTN2WFJhODFDVDdBZnZNV2F4bFpteHJBT0hwNTdQZnNqdjR4bzFTWjNOenktcUVUX2R3R1hheWgxWk5icXduY2JaSlJXcm00ay1GOWpJZ0l2cGcyQ1VVRHVURTNBeV9aZ2JWeXJDLTROX1p6Q3pGYVh6cktRY0ZWUjRBdEFpM3BLMGR5a0NkQjY0X2hqY0Y4aG95V3dwd2pMMzJMTm0xTHdVbU01enR0bUhNZTFOeTN6UWl2X0VtR0lCbGxRUFdGQ1RtcFRHMHhTMGJDQWpGN2FyY1JaNlBPXzM1a2o2YWRZ?oc=5)
+
+---
+
+### [看個病要排隊兩年，癌症都被拖成晚期| 國際](https://news.google.com/rss/articles/CBMiSEFVX3lxTE50QTQyV1AwV2x5c1RXWlNXZEstTDl3dFhhNmZZT0pDdHZMMVZfSENhU3YyM1RudE9meVdZNVVYX05OSXQwWkdwRQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
+
+來源: [鉅亨號](https://news.google.com/rss/articles/CBMiSEFVX3lxTE50QTQyV1AwV2x5c1RXWlNXZEstTDl3dFhhNmZZT0pDdHZMMVZfSENhU3YyM1RudE9meVdZNVVYX05OSXQwWkdwRQ?oc=5)
+
+---
 
 ### [瞄準近660億龐大市場！「製藥大廠」獲美國癌症新藥證 昨股價翻紅收183.5元 - FTNN 新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KR0trVjdJN0RBV1NwQ01rMzYwRE9sWXFhbDh3Rk5yQzVWOWt3WDBJSkl1XzNacldNZWdBV2s2eWo1dDhZM0VfeFhLQQ?oc=5)
 
@@ -200,6 +250,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT01qdE5DS0szMmVRYXh2WHJlbGdCRzRjNGNoOXNHbGdpSmRjRnY0VkpCSGdqclhJMGVKWFdIU3lEdVJXa2MzZ05lcklCQjRfYUpSZFkwTnFlVHB0aGt3SnFzWjdCY0xqX2xqZTRTWUxyRkpzdktlOW1MYnMyZzRxODJYejdGUjhOc0lhZlRlajZkbVhHTVEtbmNJUzNzaFlkYjJHSXRLbk9uLURXbHJ6M1BfazdQZHRzU0ZQRG1NZkdRMEpGaldTRFpWS2xKb1lTQTIwelA4NnJuaWhUU1ZKckRyejRFenc?oc=5) · [udn](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuQjNJMmh1WjgzVlMta28wSDFFY0xQMGN0RjU5SWpJOVY5blBDOVBkaWdWNy1FNjZDR0s4ODdsY29ZZGw1MEZXRDI1S0lLRWJFQkxIMXNB0gFWQVVfeXFMUG5CM0kyaHVaODNWUy1rbzBIMUVjTFAwY3RGNTlJakk5VjluUEM5UGRpZ1Y3LUU2NkNHSzg4N2xjb1lkbDUwRldEMjVLSUtFYkVCTEgxc0E?oc=5)
+
+---
+
+### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究釐清純素與癌症風險](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
+
+來源: [亞太新聞網](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
 
 來源: [基督教今日報](https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1QzQ3RnSUJqZnRxZV9Na1U5SzY2RFVQX2E1bGVJS0lBdGFLY19SZ1B3YmxVZzNreXlpRTNUY1Z2Umgwc3lhZFRocGJKU2V6WEdubGZJRGltdGFtMlpZTE1HcHpWYVdtU0htWW1wUTIyNEhxakpHd2huVktZMjdnOA?oc=5)
-
----
-
-### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
-
-來源: [星島頭條](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
-
----
-
-### [國人平均壽命81.27歲 排除惡性腫瘤可增3.7歲【最新快訊】](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YSkdBemxfWEpxYlY1RUpXTlB2UnpkblZfdGllT09nQVdubU9rT2s5ZjhqaHFJZ2dESzE1dUJXU0t0aTNHWUUxb1F3MUdacE1HUmZZU3FfZGduYm5nWUpieGFZa05FMExMZWVIMWk5N2ZiS3ZYSEp4LVdwZi0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">惡性腫瘤</span>
-
-<span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
-
-來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YSkdBemxfWEpxYlY1RUpXTlB2UnpkblZfdGllT09nQVdubU9rT2s5ZjhqaHFJZ2dESzE1dUJXU0t0aTNHWUUxb1F3MUdacE1HUmZZU3FfZGduYm5nWUpieGFZa05FMExMZWVIMWk5N2ZiS3ZYSEp4LVdwZi0?oc=5)
-
----
-
-### [肺癌精準免疫治療新突破 美研究鎖定特定基因缺陷助攻藥效 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOTWRCVUNMWjVmT3RLQ2NCZVI0OXl3VUt3MXVSWUYweVRjN1I2QXpFSVdzRTlqY0xteVVEbjVMaERIRkJBY0pJVTRWSDA0VXVpdGNialM2ZjcyUHNheDZ1RENTbjJEY25ubVJCMzc0QTFLQzdOUzRrbm5yZGVKemkyckJ0bGNwMnBrVEZKOU1wdjlIYVlnVWx0LTQ2TUE4akVER0FDME5nQUhESFlQbDhkRUs1RFZoVWlKY2lSTjdycWY0RG9rOVRiQ2xadVdPRUF6VHJUcXE0QWU3MThjcXdZVGx4NHhJQjc2NDU1a05IZ3d4a3NDM0o5bmpxYjRlc2tRNHROSW02THBOaloyN1ktVTJ0dTdmOGNCaE9GTDZWbHpuUlBfYkhTNElOUDVNUmNuOG1OUDBtdzhJbEh2RnRFbV9mZWVfa2ZsSmR5T25USVNxNkRqaV8tNzVyeWdmS0p0eGdKc193c19KRFhoTkI0eUtHdDRTNXVoc19wRkZoM0c?oc=5)
-
-2026-12-21 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOTWRCVUNMWjVmT3RLQ2NCZVI0OXl3VUt3MXVSWUYweVRjN1I2QXpFSVdzRTlqY0xteVVEbjVMaERIRkJBY0pJVTRWSDA0VXVpdGNialM2ZjcyUHNheDZ1RENTbjJEY25ubVJCMzc0QTFLQzdOUzRrbm5yZGVKemkyckJ0bGNwMnBrVEZKOU1wdjlIYVlnVWx0LTQ2TUE4akVER0FDME5nQUhESFlQbDhkRUs1RFZoVWlKY2lSTjdycWY0RG9rOVRiQ2xadVdPRUF6VHJUcXE0QWU3MThjcXdZVGx4NHhJQjc2NDU1a05IZ3d4a3NDM0o5bmpxYjRlc2tRNHROSW02THBOaloyN1ktVTJ0dTdmOGNCaE9GTDZWbHpuUlBfYkhTNElOUDVNUmNuOG1OUDBtdzhJbEh2RnRFbV9mZWVfa2ZsSmR5T25USVNxNkRqaV8tNzVyeWdmS0p0eGdKc193c19KRFhoTkI0eUtHdDRTNXVoc19wRkZoM0c?oc=5)
-
----
-
-### [HPV感染不分男女 疫苗配合篩查雙重預防相關癌症](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOUVI3MWFOZGRJUXJNNzdzdE9aWmg1M3N6el9ZX0pWazZsZkczd2ZCdEFxMVRsaDViLVVjeG54d1dlSDRnUnFHbnV4TnNFai1qQ0hhZUhFWk1aTnVqU3dOYlRVemNkd09wQS1NVXJhZk1jQzZzX3JFZnRBNDI5eDBmamhvUXIxdUhQV1JBMHJLcW1PYlVZeTZKZGJSdkVMWHloTEtNNFl2NldoeU5QRVdlVVc1bV9lWUNrb0RHY3E3X1hwN2oyZ2tXemdjcFBweC1UeDY3TU1VcWg2eVJlRVdOZk9zUEVzREpXa0txVnBnQXRydFhhMjIzNU9vZXcxaWhKcENLcHc5bUk0TEd4cENwbnZzVExad0c4U2VkSkRWcFZ6cEtNN0wxcWc1TXlVV2VfY0VuZ0FCMW5ja21xYXlSbWR0cHNoeEVNOXRJZWMzUUdudw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOUVI3MWFOZGRJUXJNNzdzdE9aWmg1M3N6el9ZX0pWazZsZkczd2ZCdEFxMVRsaDViLVVjeG54d1dlSDRnUnFHbnV4TnNFai1qQ0hhZUhFWk1aTnVqU3dOYlRVemNkd09wQS1NVXJhZk1jQzZzX3JFZnRBNDI5eDBmamhvUXIxdUhQV1JBMHJLcW1PYlVZeTZKZGJSdkVMWHloTEtNNFl2NldoeU5QRVdlVVc1bV9lWUNrb0RHY3E3X1hwN2oyZ2tXemdjcFBweC1UeDY3TU1VcWg2eVJlRVdOZk9zUEVzREpXa0txVnBnQXRydFhhMjIzNU9vZXcxaWhKcENLcHc5bUk0TEd4cENwbnZzVExad0c4U2VkSkRWcFZ6cEtNN0wxcWc1TXlVV2VfY0VuZ0FCMW5ja21xYXlSbWR0cHNoeEVNOXRJZWMzUUdudw?oc=5)
-
----
-
-### [柔佛醫藥保健首座癌症卓越中心落腳新山 力拚2030年全馬設15處樞紐](https://news.google.com/rss/articles/CBMidkFVX3lxTE4zVTU3bUcwS1c1d08zUFpKT3BGaHlWRWp1bDVPSjduNUlwYjBQNmlpNFJOWVpyYVFxeTgtcmZKcGVqN0ZncnNSRUp6dE1welNTT19XYWR0TWcxbGZXR3NOVVY1OG5sOHRzeHcyUDFjZWlVODNOZWc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
-
-來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE4zVTU3bUcwS1c1d08zUFpKT3BGaHlWRWp1bDVPSjduNUlwYjBQNmlpNFJOWVpyYVFxeTgtcmZKcGVqN0ZncnNSRUp6dE1welNTT19XYWR0TWcxbGZXR3NOVVY1OG5sOHRzeHcyUDFjZWlVODNOZWc?oc=5)
-
----
-
-### [三期癌症](https://news.google.com/rss/articles/CBMicEFVX3lxTE52Q0Q3TEZ6N3ZhUXRLX0tHTFFQNzVHTjAwYUNZd05RS1l3UTlGLV9oX19vNzlhMUEtLVlCQ0FKUDdMWmVMdUFlcHZpQ3NOVjBuZVE4Rkp0VU9mbkx4R0s3cWh4cElDU1ZKZE56cDhaRnA?oc=5)
-
-2026-12-20 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L4）、預測適應症「原發性肺淋巴瘤 (primary pulmonary lymphoma)」（L4）、預測適應症「腹膜後腫瘤 (retroperitoneal neoplasm)」（L4）</span>
-
-來源: [GOtrip.hk](https://news.google.com/rss/articles/CBMicEFVX3lxTE52Q0Q3TEZ6N3ZhUXRLX0tHTFFQNzVHTjAwYUNZd05RS1l3UTlGLV9oX19vNzlhMUEtLVlCQ0FKUDdMWmVMdUFlcHZpQ3NOVjBuZVE4Rkp0VU9mbkx4R0s3cWh4cElDU1ZKZE56cDhaRnA?oc=5)
 
 ---
 

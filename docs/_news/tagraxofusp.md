@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Tagraxofusp 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/tagraxofusp/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # Tagraxofusp 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Tagraxofusp 有什麼相關新聞？">
-<strong>Tagraxofusp</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Tagraxofusp</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/tagraxofusp/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（5 則）
+
+### [口腔癌前病變會不會惡化？美研究揪出關鍵免疫特徵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQbkNqblhGUl9INVhVdVVubGd5WjBVQ2xxWXdEaUltMGtxVzlVaXVUbWkxVElxc0dFalBONFRlaUVLUkN2NW9yT25vZ3NLQVJmWWNRcTBpZjdPQ3pIS1l4d1JwNHFDbHBYQXgyaldNUjJtdHBiekU2N0tsdmtrTHhPNlg5VW1PMFNEazExemo2QUtOam9yT29sSDRhT3NmdFUxYVVRTUtkTlROZ2Ewd09LdTVSMkJFV3JpSUZ3clBMTUhuQjFYOUszSUpJMUlDSWZSMlVJcC1HVFBJVV9QRGQtOG9zUV9ZTEVfUmYwcTY1Yy0tMEF5dWpKSmRtMmZrdF9jS3dwSEZ2ZGtPMF9kcGg3Qy11SG0yQkRjb1VKaXZMWS1KV1A1Y0VmdnhtZnktU09TUmVRSlV1Yi10eVlVZ0VrSVFwUm5CVmdvRkUzcGtxUVg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌前病變</span>
+
+<span class="news-basis">對應：「癌前病變」→ 預測適應症「癌前病變 (pre-malignant neoplasm)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQbkNqblhGUl9INVhVdVVubGd5WjBVQ2xxWXdEaUltMGtxVzlVaXVUbWkxVElxc0dFalBONFRlaUVLUkN2NW9yT25vZ3NLQVJmWWNRcTBpZjdPQ3pIS1l4d1JwNHFDbHBYQXgyaldNUjJtdHBiekU2N0tsdmtrTHhPNlg5VW1PMFNEazExemo2QUtOam9yT29sSDRhT3NmdFUxYVVRTUtkTlROZ2Ewd09LdTVSMkJFV3JpSUZ3clBMTUhuQjFYOUszSUpJMUlDSWZSMlVJcC1HVFBJVV9QRGQtOG9zUV9ZTEVfUmYwcTY1Yy0tMEF5dWpKSmRtMmZrdF9jS3dwSEZ2ZGtPMF9kcGg3Qy11SG0yQkRjb1VKaXZMWS1KV1A1Y0VmdnhtZnktU09TUmVRSlV1Yi10eVlVZ0VrSVFwUm5CVmdvRkUzcGtxUVg?oc=5)
+
+---
+
+### [腸化生是甚麼？癌前病變＝胃癌？拆解腸化生成因、症狀及胃鏡覆檢頻率｜黃麗賢外科專科醫生｜健康730](https://news.google.com/rss/articles/CBMiVEFVX3lxTE12RFBvS0F3MzBnZnVFc1pNOW96cld5UUtadld2WEdkVlFQeHEyeW1Cd24yM29RN2ZsUUJCYmhxNUFrU1FieW9Rc2lBbFB5VjJWYVBaaw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">胃癌</span> <span class="news-indication-tag">癌前病變</span>
+
+<span class="news-basis">對應：「癌前病變」→ 預測適應症「癌前病變 (pre-malignant neoplasm)」（L5）</span>
+
+來源: [am730](https://news.google.com/rss/articles/CBMiVEFVX3lxTE12RFBvS0F3MzBnZnVFc1pNOW96cld5UUtadld2WEdkVlFQeHEyeW1Cd24yM29RN2ZsUUJCYmhxNUFrU1FieW9Rc2lBbFB5VjJWYVBaaw?oc=5)
+
+---
 
 ### [甩開偶包！baby大玩鬥雞眼　搞怪自拍照曝光](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JOHdnRzV1cjZpemlaYl9jUFFTREFkcHR1eE5KZFNyR3hhR19adVdIRFdYSzd6MVZrbmhUR2RMQ1BSSDRZOF9n0gFLQVVfeXFMUFJFQVMxdnBxb3VPdTY1ZVJTUHlLY3ZpcXE3ejg4S05KRjNsblYzMUhUMlpENW5KTTEyS3JmM2JUN2ZSLVppaHhBWjU0?oc=5)
 

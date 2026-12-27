@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Carboplatin 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/carboplatin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Carboplatin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Carboplatin 有什麼相關新聞？">
-<strong>Carboplatin</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Carboplatin</strong> 目前有 <strong>42 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/carboplatin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（39 則）
+## 相關新聞（42 則）
+
+### [大腸癌篩檢現突破 新技術有望在癌前階段提早揪出病變 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaEc3N0tYdFBqWkF1LTdpM1Q5VHBEWUQ5X2pfTDBpdDUtTThxSVF0YkIzbVctWk82X1doMkxXUGxQMkJwSy1tcmhZQkNKZ3c4NlpDblBmMkZqQmtGWGxkSGFQYmEwSXNBSmVhYURhVVpYRmJmUDVQckdXdjVoVjh3OWRLdjNYQU5iUVpPUmVnVzVseTNxRHU1cTh2QlZGM09QVUF4RTRqMkE3M05xZEFDT2FFMGlRdU9ySHpaclZ3QWZrNWJPZFVHTWlPdElJVFJLbm5MbE1RSGpveVRWcVc4bGpNLVhmVllvd0h1MUlLUG9xVm1pWlBXc0dkRi1pcy1vcG0wLXdGMldGWjF2SGdZVl95SVlKS2U3bUt0OEVUVUMzRGJwclRHYUFVT09YOVpHcTFJNFRZWmVtbDZ4UEtKXzhINWh4UGdvRnVkSzFqblQ2TjVIbWVaSUtOczhTbkE2NzFLWFlQWlI?oc=5)
+
+2026-12-25 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaEc3N0tYdFBqWkF1LTdpM1Q5VHBEWUQ5X2pfTDBpdDUtTThxSVF0YkIzbVctWk82X1doMkxXUGxQMkJwSy1tcmhZQkNKZ3c4NlpDblBmMkZqQmtGWGxkSGFQYmEwSXNBSmVhYURhVVpYRmJmUDVQckdXdjVoVjh3OWRLdjNYQU5iUVpPUmVnVzVseTNxRHU1cTh2QlZGM09QVUF4RTRqMkE3M05xZEFDT2FFMGlRdU9ySHpaclZ3QWZrNWJPZFVHTWlPdElJVFJLbm5MbE1RSGpveVRWcVc4bGpNLVhmVllvd0h1MUlLUG9xVm1pWlBXc0dkRi1pcy1vcG0wLXdGMldGWjF2SGdZVl95SVlKS2U3bUt0OEVUVUMzRGJwclRHYUFVT09YOVpHcTFJNFRZWmVtbDZ4UEtKXzhINWh4UGdvRnVkSzFqblQ2TjVIbWVaSUtOczhTbkE2NzFLWFlQWlI?oc=5)
+
+---
 
 ### [男子克隆氏症手術意外揪出大腸癌 歷經逾13小時骨盆腔廓清手術成功抗癌 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxOczk2dzEzMHJRTk5vWlpIWFc2Z0o1WXpXRFdZdkNncWtpUTQ5dGY4X3NBaTc3US1xMTdkUGh5N1hsRzduN1hSM01jdlN6X1dSNTZ1Qy1VdUVGMm5vWEdxME5feW9qeHpQTjRiZ3BZd1loWFhBUl9wal90QnJnYVpzZzMyVnVaLTlYcnJoaUs3bGlaTFV0eF9jSzJ6RjdaeDE5WWNkS1NIU1JVeEUxNUM4NU0taXlFLTZpc245VndtSm50TEpoTlZEbXBma0JlaFNWQ3JFekx3ZEpvOUF1a0E1UDItdkJ3RUhyS0lpdzQ5TzZPZjlrTXRHcTJsUl90U3VxRFpkdzBPd0RyLTgwNTB4X0FtMGNJeHMyMV9iUEtPV3d4eHFUNHN2cllHbGpPdXdkQXN3dG9sMUNIdXY2WGljaUhReVU4bzAzdndkRDNPWTU2TEUzN1ZrcnRRNlFybVBuWW5Za3JrQ3NpYmxaZEhaU21ubnBLQzMxMkdrRGo1akRCSkxLTGpvZmpKcjFDazg?oc=5)
 
@@ -50,6 +60,26 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxOczk2dzEzMHJRTk5vWlpIWFc2Z0o1WXpXRFdZdkNncWtpUTQ5dGY4X3NBaTc3US1xMTdkUGh5N1hsRzduN1hSM01jdlN6X1dSNTZ1Qy1VdUVGMm5vWEdxME5feW9qeHpQTjRiZ3BZd1loWFhBUl9wal90QnJnYVpzZzMyVnVaLTlYcnJoaUs3bGlaTFV0eF9jSzJ6RjdaeDE5WWNkS1NIU1JVeEUxNUM4NU0taXlFLTZpc245VndtSm50TEpoTlZEbXBma0JlaFNWQ3JFekx3ZEpvOUF1a0E1UDItdkJ3RUhyS0lpdzQ5TzZPZjlrTXRHcTJsUl90U3VxRFpkdzBPd0RyLTgwNTB4X0FtMGNJeHMyMV9iUEtPV3d4eHFUNHN2cllHbGpPdXdkQXN3dG9sMUNIdXY2WGljaUhReVU4bzAzdndkRDNPWTU2TEUzN1ZrcnRRNlFybVBuWW5Za3JrQ3NpYmxaZEhaU21ubnBLQzMxMkdrRGo1akRCSkxLTGpvZmpKcjFDazg?oc=5)
+
+---
+
+### [59歲本土女星直腸癌末！ 忍病痛為乾兒子歌手站台](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55Skg0VEJpdWNZVHRtYmxSVEV3UkZHNWtnM0N4VnVybnRJMVd6blkxbUFxRjkzcUIyaXZWbDhnWVd4M09LVGVDa2pfLUItcmRnVlB3SXRSelYtOWQxNGpoM2U3Q2I?oc=5)
+
+2026-12-24 <span class="news-indication-tag">直腸癌</span>
+
+<span class="news-basis">對應：「直腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55Skg0VEJpdWNZVHRtYmxSVEV3UkZHNWtnM0N4VnVybnRJMVd6blkxbUFxRjkzcUIyaXZWbDhnWVd4M09LVGVDa2pfLUItcmRnVlB3SXRSelYtOWQxNGpoM2U3Q2I?oc=5)
+
+---
+
+### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究釐清純素與癌症風險](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [亞太新聞網](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
 
 ---
 

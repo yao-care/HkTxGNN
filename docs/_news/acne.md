@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "青春痘 (acne) 相關新聞"
+title: "痤瘡 (acne) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "青春痘 (acne) 的相關健康新聞報導。4 則新聞、25 個相關藥物。"
+description: "痤瘡 (acne) 的相關健康新聞報導。5 則新聞、25 個相關藥物。"
 permalink: /news/acne/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
-# 青春痘 (acne) 相關新聞
+# 痤瘡 (acne) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="青春痘 (acne) 有什麼相關新聞？">
-<strong>青春痘 (acne)</strong> 目前有 <strong>4 則</strong>相關新聞報導，25 個相關藥物。
+<p class="key-answer" data-question="痤瘡 (acne) 有什麼相關新聞？">
+<strong>痤瘡 (acne)</strong> 目前有 <strong>5 則</strong>相關新聞報導，25 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「青春痘」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「痤瘡」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -58,7 +58,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [【即時新聞】Cipher製藥(CPH:CA)斥資3000萬美元收購Azelex美國權益，強化發炎性痤瘡市場佈局-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2g3TmZKVTZQQkNEU2o4M3J1MG8xN2pwZGYxTFVQMGZDajYyTURfa2Z0cDJ4QS1zOEd1dk1WaDUxdVdiamxkQjNreGNpSWRKZ3F1NlI1cFl5a05VUGZ0NFpkeHQ0ZTJxd2dxUkhTT2l0QUhIbHpzeW12QW5XWmNEbGpUVQ?oc=5)
+
+2026-12-24
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2g3TmZKVTZQQkNEU2o4M3J1MG8xN2pwZGYxTFVQMGZDajYyTURfa2Z0cDJ4QS1zOEd1dk1WaDUxdVdiamxkQjNreGNpSWRKZ3F1NlI1cFl5a05VUGZ0NFpkeHQ0ZTJxd2dxUkhTT2l0QUhIbHpzeW12QW5XWmNEbGpUVQ?oc=5)
+
+---
 
 ### [極端高溫危機！ 24歲女眼角膜「長青春痘」險瞎](https://news.google.com/rss/articles/CBMifEFVX3lxTE1lUjVrQVd4anRBaS1YZXRaQmFhUEVHc1JZZXpqWHhQTHdGeHFhYlVlcm5WSE9mMkFkRlBMbmRpa3JwVGp2b1ZJZGhPYzZsRlJfLS1yam01eDNidXZwdjUtRnVOQTdMX3lRaDlGWjhzdlVNRVdRM2lMSXNhSXU?oc=5)
 

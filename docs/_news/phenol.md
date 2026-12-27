@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Phenol 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/phenol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Phenol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Phenol 有什麼相關新聞？">
-<strong>Phenol</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Phenol</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（15 則）
+
+### [異位性皮膚炎夜癢只睡1小時 3源頭惡性循環](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5teU9NSjB5bHROc1B5SUtXWEVMelNIOUtEOGduTkxrR0pPcGRCT1FQOElvaTczZnJBVEpKRGs1ZHgyb1JKa1lrUENpSWRWbFlzQjRXRzNnNlltMllpckRCa1VR0gFnQVVfeXFMTktKcEl6S05vOUdxbV9qMlJ6bllPeGtVR2hzb2NjOHJSd0lkOFBvb1RSNXVhWl93UUoyOWxQUnNwejl5SkR2YkNucjdfOW9qSGs4RlZDMjZYZ3pld0tXdWh2aEpOYkhxMA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5teU9NSjB5bHROc1B5SUtXWEVMelNIOUtEOGduTkxrR0pPcGRCT1FQOElvaTczZnJBVEpKRGs1ZHgyb1JKa1lrUENpSWRWbFlzQjRXRzNnNlltMllpckRCa1VR0gFnQVVfeXFMTktKcEl6S05vOUdxbV9qMlJ6bllPeGtVR2hzb2NjOHJSd0lkOFBvb1RSNXVhWl93UUoyOWxQUnNwejl5SkR2YkNucjdfOW9qSGs4RlZDMjZYZ3pld0tXdWh2aEpOYkhxMA?oc=5)
+
+---
+
+### [平價洗面巾驗出有毒化學物！21款標榜「植物纖維」暗藏劇毒恐致皮膚炎爛面附日本LDK15款安全推介 - UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
+
+2026-12-25 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
+
+---
+
+### [天冷皮膚乾癢又發作？醫揭「異位性皮膚炎誘發因素」日常照護這樣做](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82QjFzWEVyUkZsNEt0ZDFhaHhIYWdoN1lCTXZPX3I5d2lRYUhXMFQydmtxWHlUWGxYbEM1c3hzRnlGX3hKNTItMk9rU29EOWVzSFgyak13?oc=5)
+
+2026-12-22 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82QjFzWEVyUkZsNEt0ZDFhaHhIYWdoN1lCTXZPX3I5d2lRYUhXMFQydmtxWHlUWGxYbEM1c3hzRnlGX3hKNTItMk9rU29EOWVzSFgyak13?oc=5)
+
+---
 
 ### [濕疹不靠搽藥戒口？專家教全套控炎飲食法！牛皮癬/鼻敏感/異位性皮膚炎都關事 - U Food](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPRzhjLTJhMHY3R05XYXBDLUo3eXJ6eHVqM2g3c0hZV3h2UzBNWDV0dmZWeG5TUDkta3FxX0R0bWRHLTRjNHdETVhBRi0xX1VuM0lxdHFxbFhfSmxVc1ZBQ2hSb1JlWG5XODE5N1E0dENoQWRlbGY5by1CN3RVbkRUN2doZ3llcE0xUUI0b3FXdnRSNFBEN1NWd3pHZXZnU3ZwRkZXNloycEtfNklNeFNMMnExbUk5TGdkQU9idXRzUEMyc3h5MFhWNkdvd2xCeldPSk1ZQWItMW5PVU9BRkh3LXNfLW1Sc1I1TWhmcU9vMGpBS3NGZ3BBRHlVdDZ6TzBNSnA1VkQtYUZONTlVQW5hRC13RXlpYkczYzNNclhIYkZOdW5JOE9NeGlrTkdpQ2tIWVNOXzFuUlpRc0tlYmhzMGpFSkRGcnVIRnhhbHN3cTNGY1BRR2k5Z2tjUHJOYTdubEdVenpfdEZGOVRVdEJsU1N1eVFqLW4tMkZpQ0pYSjdjWnpiQ09DbVdwUGluTkkxQWZjWHpsdFByQTlSTHp5RFF6UU1YamFVWG1fanp3UXdlZzBXdmJ1TndxeXVDamVxSWVnV0prOWNvdWp6X2NkcGdsNVNHc0dFandreDdpZkQ0RGVRX2pOOGR2WjFLYVVNclVnUVZSYS1tVDFKcFE?oc=5)
 

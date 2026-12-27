@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Prilocaine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Prilocaine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Prilocaine 有什麼相關新聞？">
-<strong>Prilocaine</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Prilocaine</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-24
 <li>躁症 (manic bipolar affective disorder)</li>
 <li>支氣管炎 (bronchitis)</li>
 <li>偏頭痛 (migraine disorder)</li>
-<li>neuralgia</li>
+<li class="indication-matched">neuralgia<span class="indication-tag">📰 神經痛</span></li>
 <li>腦幹先兆偏頭痛 (migraine with brainstem aura)</li>
 <li>異位性皮膚炎 (atopic eczema)</li>
 <li>allergic asthma</li>
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（14 則）
+
+### [討論牆 | 竟天帶狀疱疹後神經痛噴霧新藥三期臨床試驗 美國完成首例受試者收案 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LYzczejRZZl90RFVOUGdrWnFrLXZaTDNFb0lIQlNUbTVmcHQ3VDlrVmJGNG1SUi1tb1MyMTlNWWcwQk5WOG8zQnN1b2ltalA4TGtpWEhPUjV3STJRX3h5a1l3TDM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 預測適應症「neuralgia」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LYzczejRZZl90RFVOUGdrWnFrLXZaTDNFb0lIQlNUbTVmcHQ3VDlrVmJGNG1SUi1tb1MyMTlNWWcwQk5WOG8zQnN1b2ltalA4TGtpWEhPUjV3STJRX3h5a1l3TDM?oc=5)
+
+---
+
+### [竟天帶狀疱疹後神經痛噴霧新藥三期臨床試驗　美國完成首例受試者收案 | 財經 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SUFkM1RldTdhVnp4elM0U0gxZFlCWFpjZ1lSVHZRUjRlS3E0aS14cFdpc0t2S3dUV3h0SEx5YThKcEhxTG1oeDRjTlNuYlnSAVRBVV95cUxOUTdBek1hOVU4QUhDa3p6bXRjRGNhR1hmcklZZ01zSEZENlZ5aWh5dWprOGVreTE0NlNJekh6TmJIeGFKRlV1TkZGVzdpdGloSXdrU0k?oc=5)
+
+2026-12-22 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 預測適應症「neuralgia」（L5）</span>
+
+來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SUFkM1RldTdhVnp4elM0U0gxZFlCWFpjZ1lSVHZRUjRlS3E0aS14cFdpc0t2S3dUV3h0SEx5YThKcEhxTG1oeDRjTlNuYlnSAVRBVV95cUxOUTdBek1hOVU4QUhDa3p6bXRjRGNhR1hmcklZZ01zSEZENlZ5aWh5dWprOGVreTE0NlNJekh6TmJIeGFKRlV1TkZGVzdpdGloSXdrU0k?oc=5)
+
+---
+
+### [皮蛇好了卻還像被電到？中醫揭疱疹後神經痛原因 掌握4大日常照護重點](https://news.google.com/rss/articles/CBMiywJBVV95cUxQVDFzanFkSmRqazNWdjN0SmpiUUMyajd5OExyc0ZQbERISGpQS2lWdHhXNFVHQzVKdU5maENmMGtBRmhsYUlLVzI1cVdOT0FHdmVDdFlDNzBiRnRWSUZaZjE3X3QwYXd6WXBzbHRqSkJDTU91YWs2blQtQW5Ualh4bHZnbnVHWmtqYm93ZklHNTROX1RWUnBLNnoyc2dUbXQxSkxLdTdDTHYzVWcwU0lDcTYwQlZzaHp4UV92SERVSlZFcXA2ZS03bEZpcUxEVHFJanF6ZThpanZFeFFlbWlGWE8yVDVtYldxRUlFNDRoa3pzSXdiV1dEWjd5eURPT2lsRXJJbFNTNUhVX0thRFNDOVdHOFJMaTNwWmw1YUhNYy1QWHZIZk1iOUx6UDJMYm5EM3ljbzlmRDBtb0l6MU12aEtRYWk4S1hVSE5Z?oc=5)
+
+2026-12-21 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 預測適應症「neuralgia」（L5）</span>
+
+來源: [https://www.yesmedia.com.tw/](https://news.google.com/rss/articles/CBMiywJBVV95cUxQVDFzanFkSmRqazNWdjN0SmpiUUMyajd5OExyc0ZQbERISGpQS2lWdHhXNFVHQzVKdU5maENmMGtBRmhsYUlLVzI1cVdOT0FHdmVDdFlDNzBiRnRWSUZaZjE3X3QwYXd6WXBzbHRqSkJDTU91YWs2blQtQW5Ualh4bHZnbnVHWmtqYm93ZklHNTROX1RWUnBLNnoyc2dUbXQxSkxLdTdDTHYzVWcwU0lDcTYwQlZzaHp4UV92SERVSlZFcXA2ZS03bEZpcUxEVHFJanF6ZThpanZFeFFlbWlGWE8yVDVtYldxRUlFNDRoa3pzSXdiV1dEWjd5eURPT2lsRXJJbFNTNUhVX0thRFNDOVdHOFJMaTNwWmw1YUhNYy1QWHZIZk1iOUx6UDJMYm5EM3ljbzlmRDBtb0l6MU12aEtRYWk4S1hVSE5Z?oc=5)
+
+---
+
+### [防堵青少年成癮濫用 印度衛生部將神經痛藥物列嚴格管制 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOelN2NTdaOU5ZcWJnWEsyQWVVeW1oSlJIZ3UxOV9vTUlGVWpYZFphWUw0cDVFTVdadG00WWhvZHdSMFJjTnFJZmlUblNRTE5VQXlnN2lVZjg4WHVfZ3ZyOWxjRF85TWtFZFE1ZW1YTmR1aEpONTl2d0Q4ekE3VzZQWklBQndiVmpETExsRjFWUjhXX3BIQnVBb2lCZnJKRTByVUZBSEZ5Nmh2bHhESXFWTzMwb0t6LUotQ1pyYjVfVGRZTzVYdGxpc0h2RUo3ejhZaV91MVNxeVZBWlhhdzhBQkFZcWNvb2RQS0hicTIyeDJJWHdUcDhHdHY5TGhrWVlGWDU5ZGdTU3RrcGtUVWswNWhueVhQV19CY01MS1RfbjFkU0MzSG5iRnpIaG8zdnc5Vm5fVEhhcnc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 預測適應症「neuralgia」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOelN2NTdaOU5ZcWJnWEsyQWVVeW1oSlJIZ3UxOV9vTUlGVWpYZFphWUw0cDVFTVdadG00WWhvZHdSMFJjTnFJZmlUblNRTE5VQXlnN2lVZjg4WHVfZ3ZyOWxjRF85TWtFZFE1ZW1YTmR1aEpONTl2d0Q4ekE3VzZQWklBQndiVmpETExsRjFWUjhXX3BIQnVBb2lCZnJKRTByVUZBSEZ5Nmh2bHhESXFWTzMwb0t6LUotQ1pyYjVfVGRZTzVYdGxpc0h2RUo3ejhZaV91MVNxeVZBWlhhdzhBQkFZcWNvb2RQS0hicTIyeDJJWHdUcDhHdHY5TGhrWVlGWDU5ZGdTU3RrcGtUVWswNWhueVhQV19CY01MS1RfbjFkU0MzSG5iRnpIaG8zdnc5Vm5fVEhhcnc?oc=5)
+
+---
 
 ### [惱人過敏性鼻炎7-6：辛夷通鼻茶袪風散寒通鼻竅| 節目](https://news.google.com/rss/articles/CBMiREFVX3lxTE5HRmNxTlZ6ZktFUFZEcG80ZDllU2hBVS1LT0dZNDNSbmwyN3JQUkFIdmp0RkROa2RQU0xiMUg2NVBYV0c4?oc=5)
 

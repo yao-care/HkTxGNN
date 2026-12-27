@@ -3,9 +3,9 @@ layout: default
 title: "慢性乙型肝炎 (chronic hepatitis b virus infection) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "慢性乙型肝炎 (chronic hepatitis b virus infection) 的相關健康新聞報導。4 則新聞、3 個相關藥物。"
+description: "慢性乙型肝炎 (chronic hepatitis b virus infection) 的相關健康新聞報導。3 則新聞、3 個相關藥物。"
 permalink: /news/chronic-hepatitis-b-virus-infection/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 慢性乙型肝炎 (chronic hepatitis b virus infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="慢性乙型肝炎 (chronic hepatitis b virus infection) 有什麼相關新聞？">
-<strong>慢性乙型肝炎 (chronic hepatitis b virus infection)</strong> 目前有 <strong>4 則</strong>相關新聞報導，3 個相關藥物。
+<strong>慢性乙型肝炎 (chronic hepatitis b virus infection)</strong> 目前有 <strong>3 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（3 則）
 
 ### [2026 年醫學突破：首款針對轉移性胰腺癌的療法及慢性乙型肝炎功能性治療出現](https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSDJ0VmRTeWROVUluZ2c5c25tX1RKQlRjNnduQkVGbnZLdm5UUjJhOTVWWE5MYTJYV3NJaHo0dWwwUzRTdlFhZ0xGZ3ZEMmRIdlVPWWZDX2QtOVhETHJ5aEkxc0tha2dDMU9lQkNB?oc=5)
 
@@ -55,14 +55,6 @@ last_modified_at: 2026-12-26
 2026-12-10
 
 來源: [healthyD](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOS2N5TWpfbVhVWGFiWURUdnF5MFVtNnVhVTNGYjI3UnJDdDItb1hzTUs1ZmN2VXpSbUxGb01yUW9DSXdTTnFHZjVySEplbGNGVjF4bGhwa09TR3lKN0JVVV9HZjdmQk90Qm94a1psVEtoMFQ4S3NpbHY1bWUzeGxVNGhnZ0xUZnpqcDdfS2FDSThXX1QtWnQ1SGlDZmFFU2FiRkFxMjVZY0haeEdCaEJnSHc1NHZ3ZXo1b1hGM0tqQTJBRUdOcUJNVm1HZnJES0VvM3B2NGhZT3ZfR3VSSVU0NXV2Qnp6MTIxcFByRjBmWFVMSkhTNXVVV1JZVUlFNTVfQ0ZQWXpfU2pqbWlZcFI1RC1xakxxT0RiOUg2UVVMODcyMXlIdGtUYlBqWTQ1OVltRVphOVVVRXVnUXRVT0Y4WDh5SnNxOGw3blExZ0FkOWZnWk0?oc=5)
-
----
-
-### [中生製藥(01177.HK)貝普若韋生鈉注射液獲批上市 治癒慢性乙肝](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbVhxeFpPbWp1Vk5hYUVEYVlyZEtXRkwtS3R2d3h4dWtZNTF5N0JDZzFwUTdjQXJHb3VDOWhkTzhSZUdZM1N2M2dxcmU2SG9oNzBOWEQ1ZHBQTjdCdUxNVWFlZWVRMTZKbHRzQzQwSktHczR6LVYxeTJMNURadGU5bWgzNTA5Tk1mLUhZZUdWQTRhcm1lZm9RYTFnU2k3LTd3WTFNSFc1c3pEQQ?oc=5)
-
-2026-11-27
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbVhxeFpPbWp1Vk5hYUVEYVlyZEtXRkwtS3R2d3h4dWtZNTF5N0JDZzFwUTdjQXJHb3VDOWhkTzhSZUdZM1N2M2dxcmU2SG9oNzBOWEQ1ZHBQTjdCdUxNVWFlZWVRMTZKbHRzQzQwSktHczR6LVYxeTJMNURadGU5bWgzNTA5Tk1mLUhZZUdWQTRhcm1lZm9RYTFnU2k3LTd3WTFNSFc1c3pEQQ?oc=5)
 
 ---
 

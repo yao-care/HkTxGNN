@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Nepafenac 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # Nepafenac 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Nepafenac 有什麼相關新聞？">
-<strong>Nepafenac</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Nepafenac</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [凸眼、複視找回鏡中自信！甲狀腺眼病變（TED）症狀、急性期治療與精準標靶關鍵5大QA解析](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4SkdlNGQ3VkdPanJNbVFUODhpUmVuWm1tdWxmV0JVdTctaGFLNDEwcl9wQUdjTFFCdDJMZDBFMU1ic2pQVzhleWZ5aGtlWkVhbTJWaVAxeWNmSzVRWTVVYnNzZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">眼病</span>
+
+<span class="news-basis">對應：「眼病」→ 預測適應症「眼疾 (eye disease)」（L1）</span>
+
+來源: [careonline.com.tw](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4SkdlNGQ3VkdPanJNbVFUODhpUmVuWm1tdWxmV0JVdTctaGFLNDEwcl9wQUdjTFFCdDJMZDBFMU1ic2pQVzhleWZ5aGtlWkVhbTJWaVAxeWNmSzVRWTVVYnNzZw?oc=5)
+
+---
 
 ### [安全審查後EyePoint眼病藥物試驗照常進行](https://news.google.com/rss/articles/CBMieEFVX3lxTE8wZVZZbXlIOFNHWGdPbXhkZHV4ZnBTLXZkN1ZHN0hxZFk0LTVleXZweDd5OG9BRXdHSnNxQmtIU0ZQcGFjb0pPV0FHZmctQkk1QWF1a1o2bHJwclZYX2RqMXRSRmkxelRJTWlSOGNhUHRVU2Y0Sk95SA?oc=5)
 

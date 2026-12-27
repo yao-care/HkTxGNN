@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Fludrocortisone 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Fludrocortisone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Fludrocortisone 有什麼相關新聞？">
-<strong>Fludrocortisone</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Fludrocortisone</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
 
 ### [NCCN更新癌症指引 擴大淋巴瘤與胰臟癌ctDNA微量殘留病灶檢測 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNTmFHY0FVVU5OdmRUN3BWcFJ0R3lyZGZKVWt3UEVVakRtUnFNTkcyazhDQldKajF1eGxNUGlUbFF1anZXUEp5enJzLVBMRmdBRzJtaHhva2NoeVV2eDQzNF9odnBOSk9KTjNic3RUdlFYbE9LVDlEQ0d5aXBpZ0hNWDZva3pMbU4zeUtlQmVlVU9Cd3dFNDBjTXEyeXQ1WEstb1gyZ2lQVGxDUjVjRHNfUExpanM0VDZNZ2JXaUwzS2hlTVBVQ2RFbXJYY3RGTmdEaVlqaXRMTThOVTc5dEhPSjU2aUhLd3R4aWdZcE9SVzFjSGxTNFZGOTdkSTZwakx4N3k5bFpydmZkXzg3bG13Nk1xMzNjMkVyRm1pUFowcHJXU0dVaEJmN2Q1X21CQ2M1TlJPZTVuZG55M1BMSVBMZVRkcGI?oc=5)
 
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNTmFHY0FVVU5OdmRUN3BWcFJ0R3lyZGZKVWt3UEVVakRtUnFNTkcyazhDQldKajF1eGxNUGlUbFF1anZXUEp5enJzLVBMRmdBRzJtaHhva2NoeVV2eDQzNF9odnBOSk9KTjNic3RUdlFYbE9LVDlEQ0d5aXBpZ0hNWDZva3pMbU4zeUtlQmVlVU9Cd3dFNDBjTXEyeXQ1WEstb1gyZ2lQVGxDUjVjRHNfUExpanM0VDZNZ2JXaUwzS2hlTVBVQ2RFbXJYY3RGTmdEaVlqaXRMTThOVTc5dEhPSjU2aUhLd3R4aWdZcE9SVzFjSGxTNFZGOTdkSTZwakx4N3k5bFpydmZkXzg3bG13Nk1xMzNjMkVyRm1pUFowcHJXU0dVaEJmN2Q1X21CQ2M1TlJPZTVuZG55M1BMSVBMZVRkcGI?oc=5)
+
+---
+
+### [凸眼、複視找回鏡中自信！甲狀腺眼病變（TED）症狀、急性期治療與精準標靶關鍵5大QA解析](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4SkdlNGQ3VkdPanJNbVFUODhpUmVuWm1tdWxmV0JVdTctaGFLNDEwcl9wQUdjTFFCdDJMZDBFMU1ic2pQVzhleWZ5aGtlWkVhbTJWaVAxeWNmSzVRWTVVYnNzZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">眼病</span>
+
+<span class="news-basis">對應：「眼病」→ 預測適應症「眼疾 (eye disease)」（L5）</span>
+
+來源: [careonline.com.tw](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4SkdlNGQ3VkdPanJNbVFUODhpUmVuWm1tdWxmV0JVdTctaGFLNDEwcl9wQUdjTFFCdDJMZDBFMU1ic2pQVzhleWZ5aGtlWkVhbTJWaVAxeWNmSzVRWTVVYnNzZw?oc=5)
 
 ---
 

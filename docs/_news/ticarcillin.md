@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ticarcillin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/ticarcillin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ticarcillin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Ticarcillin 有什麼相關新聞？">
-<strong>Ticarcillin</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ticarcillin</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/ticarcillin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
 
 ### [染肺炎黴漿菌 男童高燒久咳 好發5至15歲](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「肺炎」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
+
+---
+
+### [討論牆 | 手搖飲取代水？醫曝「4病」恐找上身！小心尿道感染、痛風缺水更嚴重 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04Z2NaNUs2YzBlZExxb0I0dXhZQl9kdUpmbmJjV3hrcGdKNVdETjNUYzhudlhhWTZhd3Y4bVNKd2dUb19jNEoyUU5WQ3hDcnZkLVlhQlNDSTZMeEtrWDBBSTc2VXk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">痛風</span> <span class="news-indication-tag">尿道感染</span>
+
+<span class="news-basis">對應：「尿道感染」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04Z2NaNUs2YzBlZExxb0I0dXhZQl9kdUpmbmJjV3hrcGdKNVdETjNUYzhudlhhWTZhd3Y4bVNKd2dUb19jNEoyUU5WQ3hDcnZkLVlhQlNDSTZMeEtrWDBBSTc2VXk?oc=5)
 
 ---
 

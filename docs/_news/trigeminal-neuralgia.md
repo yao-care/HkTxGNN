@@ -3,9 +3,9 @@ layout: default
 title: "三叉神經痛 (trigeminal neuralgia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "三叉神經痛 (trigeminal neuralgia) 的相關健康新聞報導。5 則新聞、4 個相關藥物。"
+description: "三叉神經痛 (trigeminal neuralgia) 的相關健康新聞報導。7 則新聞、4 個相關藥物。"
 permalink: /news/trigeminal-neuralgia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # 三叉神經痛 (trigeminal neuralgia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="三叉神經痛 (trigeminal neuralgia) 有什麼相關新聞？">
-<strong>三叉神經痛 (trigeminal neuralgia)</strong> 目前有 <strong>5 則</strong>相關新聞報導，4 個相關藥物。
+<strong>三叉神經痛 (trigeminal neuralgia)</strong> 目前有 <strong>7 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（7 則）
+
+### [慢性病患出國賞雪先回診評估！三叉神經痛、糖友更要注意](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iWE5sdlByeUVKZlpQSTllNVJCVEVwNHEtd0VXTXZqXzRGclJvNGdMdFBWcWpRR25KM1ZfS1hqWlRoLU5KdmhhSTZlWUFoWHFvUzQw?oc=5)
+
+2026-12-25
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iWE5sdlByeUVKZlpQSTllNVJCVEVwNHEtd0VXTXZqXzRGclJvNGdMdFBWcWpRR25KM1ZfS1hqWlRoLU5KdmhhSTZlWUFoWHFvUzQw?oc=5)
+
+---
+
+### [臉部突發電擊般劇痛？醫提醒「三叉神經痛」易被誤為牙痛](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XcVFyRFpXRXVaWnNEOGE1UkgxNGpKRTFvXzRqQmIwaXdlbjlUV0RMT1pxR1lwV1haU3BzUm9qTDlEM2VyNWFKVlFpVzg1NHBuNmNv?oc=5)
+
+2026-12-25
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XcVFyRFpXRXVaWnNEOGE1UkgxNGpKRTFvXzRqQmIwaXdlbjlUV0RMT1pxR1lwV1haU3BzUm9qTDlEM2VyNWFKVlFpVzg1NHBuNmNv?oc=5)
+
+---
 
 ### [討論牆 | 腦轉移、三叉神經痛有哪些治療選擇？不可不知精準放射手術...關鍵是它 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kdnNrcmpnb0QzdDF6VUpJeWQxVW1kaERwaHh2Y1ZHdTlzeVdlTWpBZTVKOEdyeVpCX25VVnNwRTVXSVlsNGNHZXlmcE1veV9jX3pkWTl5c19mZUV6OGhXTVhtZ00?oc=5)
 

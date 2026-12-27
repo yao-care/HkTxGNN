@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Naftidrofuryl 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/naftidrofuryl/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Naftidrofuryl 相關新聞
@@ -155,6 +155,26 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [突發四肢無力不一定是中風！醫揭甲狀腺毒性週期性麻痺警訊，嚴重恐引發致命心律不整](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">心律不整</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
+
+---
+
+### [以為中風！30歲男大餐後突四肢癱軟，醫揭一甲狀腺罕見病症](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WbGM2T3MtOFhJTmZhY0lsX2FoejFpd3p2NW5zUU1jNUlYRTk0VUt2UXhUYXhZQnJhZFQta2ZYMGlVU3lHUUE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
+
+來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WbGM2T3MtOFhJTmZhY0lsX2FoejFpd3p2NW5zUU1jNUlYRTk0VUt2UXhUYXhZQnJhZFQta2ZYMGlVU3lHUUE?oc=5)
+
+---
+
 ### [眼袋浮腫是慢性過敏？面部現9大異樣恐是中風心臟病大病前兆](https://news.google.com/rss/articles/CBMingNBVV95cUxQRHFERmRWcDN4anZkMnZtMndaR2dhZlVmbjJGSTEtaEd6Uy1hYVNBeE5PZlVQVHB4QlE3X3F2dVFUM3drYnVuRnF1Y0dneUJTLUdMYlhIMFgzSVRtRV9rOU5lbHB6cS1NSGRCT3JsWF9HY0NGQW5IbVV1VjRaZzVUX3pfeXNvRVQ1aU91TkVRbjRMSFBzVWFCMlgtdExlb01HU1lvbk1WSTlmVGdmdkZTTm13SlJQSDVmTHV2Vll4ZmYxaUtKUDhxeXhaYU8xMktrNUVjVFQ0TWk0aUdhc0NzckhzV3A4YXRTWldVaHR3UVhXUDdobFlySE9saVRVN3hSUE1odDhjZHBwM1B3ejVOdkRmMnQ3NUdzRjRMY0xmM04tU09NOFFEeXUxOG9qOTZyVEJ6YXlZaVhGT0FYNU5xRHRCX2hVUThNbDRDNk1rOGkwaXpoa2xDcWRTMlZhOGEtbWRBTmZiUUwxRUFLcTVLSzkySzVxY25rWGxTSnJkZmVBUkQ4WENtRHhPYlBLT1FlNEhMeUZVQm45RzRaRnc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">中風</span>
@@ -185,6 +205,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [前一晚聚餐大吃飯麵甜食，隔天竟癱在床上！30多歲男以為中風，急診一查血鉀只剩1.8，醫揭真正病因 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUTYyb0U4dFNJMy1CLW5xazFwekhtMWZBSjcxQjB0bVVQUlF6TW5OSzF5dXpwS0ZVaF80a2t5VmJYQ0dHRzhMelNwWFVYZkh0SngtckJB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUTYyb0U4dFNJMy1CLW5xazFwekhtMWZBSjcxQjB0bVVQUlF6TW5OSzF5dXpwS0ZVaF80a2t5VmJYQ0dHRzhMelNwWFVYZkh0SngtckJB?oc=5)
+
+---
+
 ### [低鈉鹽可減14%中風風險 醫生提醒5類人不宜](https://news.google.com/rss/articles/CBMisAJBVV95cUxPbmN6VUtRV1cwcFN4S1pGU2h0VEV2Sk53VmJjcDQ1RUNvc19NUW1oLUxDRW9EakctYktCeFV3UnRYX1p1VGFtaFRhZHBuNzNyRkNReFRJWk5oNEwybzRmMUR3eUlmWDVaRTl1eTRkZmpiMVlDdml6dVItVjVlcFRvaWFGY0ZJLXRMRFdsampZdXNpck5MS0dldmdZLXlkYXhvVzNKZHM0YkxHZ2tldFlaTC13RTAxWmpYSk44T1pRMXFpQllxaGNHVFpwblAzMl9kdTAzQ2tQUWtpYTVsei14V1BmRzBtUl9vLUd3S3ZZVFdzVHo1VnJoTFltZmlFYTNZa3VLZTJHX3llZktaUnp6U2xYZVFWS2Nrc0lyUlRRM2JFUUR3bEdFbnpsZmFrZnNt?oc=5)
 
 2026-12-21 <span class="news-indication-tag">中風</span>
@@ -192,6 +222,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
 
 來源: [metrohk.com.hk](https://news.google.com/rss/articles/CBMisAJBVV95cUxPbmN6VUtRV1cwcFN4S1pGU2h0VEV2Sk53VmJjcDQ1RUNvc19NUW1oLUxDRW9EakctYktCeFV3UnRYX1p1VGFtaFRhZHBuNzNyRkNReFRJWk5oNEwybzRmMUR3eUlmWDVaRTl1eTRkZmpiMVlDdml6dVItVjVlcFRvaWFGY0ZJLXRMRFdsampZdXNpck5MS0dldmdZLXlkYXhvVzNKZHM0YkxHZ2tldFlaTC13RTAxWmpYSk44T1pRMXFpQllxaGNHVFpwblAzMl9kdTAzQ2tQUWtpYTVsei14V1BmRzBtUl9vLUd3S3ZZVFdzVHo1VnJoTFltZmlFYTNZa3VLZTJHX3llZktaUnp6U2xYZVFWS2Nrc0lyUlRRM2JFUUR3bEdFbnpsZmFrZnNt?oc=5)
+
+---
+
+### [耳朵劇痛、嘴歪眼斜，當心不是中風！「皮蛇」侵犯腦神經，恐引發雷氏症候群 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeHhJZWtOU2FCVTIwaFNPOWFFc3hoSmxhSGFSZnAwOGVSNVM2Y0VXcG43NUZhU3hJZVluRGZyV3JFN0h2Vm02YWtPZW9oeFRzMGtGbzNMWnEzNXBfeEY1WGhLVFR4N3piOEtFRWZtdkxIZjRsYTk5NUZqTkVKUXNRZVdyYnRRUjQ4R0dnU3FoSGEzUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeHhJZWtOU2FCVTIwaFNPOWFFc3hoSmxhSGFSZnAwOGVSNVM2Y0VXcG43NUZhU3hJZVluRGZyV3JFN0h2Vm02YWtPZW9oeFRzMGtGbzNMWnEzNXBfeEY1WGhLVFR4N3piOEtFRWZtdkxIZjRsYTk5NUZqTkVKUXNRZVdyYnRRUjQ4R0dnU3FoSGEzUQ?oc=5)
 
 ---
 
@@ -492,46 +532,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMitARBVV95cUxNc2RqbE9LYUN6ZHFUeUFwY0VQNk5KdVRrS1NXOUJWZ1NkYTNxWkxrQmRfaEV2M3dSUWRhQk0xa0VlXzlna0NPUG5UYllIS2t5OTNmaktzc3dDYjVqZFVfVnVSV1VqaFBZZkJIY2RmNEJMQ2xSRWZEWlJFZk44TmJDc2pFOU9jRFpRczA1TmZPZ294dGJrazVyc19ad1FXVXB4bklyRzF0S0lsMGZfQmhteXhvejFKZXFBX1pOVS1qdnRLZXNZNkZmVTFGR0N4d19sdVI3dmFrOEdiWUctRl9qY1k2OUg3RVJTSThDUVB5NUg5dHY2Y2hUT1hOR2tvT1ZxUlVSYU9JT3NGV1dTTDBpZDhPZ3JEYkMxakgxR2YyRG5fNmg4SVMxMzcxZkNxSDN6MXFtWThaTHNlZzhuUEcwOTBXY0hHZGpCREhXQThOd2g2Q3VxWWlaYmpCZ01mOUxqYkZDZ3lvT3N5M0pHSnUzZVFCYlRvcjRQWmlyd1pONy1Jc1VncG4xelQtY09TQWRQMThXZ3lxNWMzTlp6VjAtV2N4a0x3RHNyVTU4T29FMk52aE96cFBYMnM5ekNCSDVGZzdySnEtTGg0aXBKVlNWZ0ZKTUd3VXdfM2poQU5NTnJpMFFzSUp4dkE5N2ZPNWJNazgwTHlFWllzNlVaY1pmaW1laXZnaTJBYXJxcl9ILWJ6cHY3dVRtT3dWTnBTUDFQQW9qMzVabWVmT0ZSQllqdW5NbVM?oc=5)
-
----
-
-### [說話正常也可能中風！醫：患者可能忘了自己有左手](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmYUdoWDdTS1dKR0ZKZnRyc3FURDNVQjc2U2lHWW0xalN6cjNBbDBQNDZRTy16WEtmd011em1Pd0NFMkdpMnplc3NFQ2o?oc=5)
-
-2026-12-11 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmYUdoWDdTS1dKR0ZKZnRyc3FURDNVQjc2U2lHWW0xalN6cjNBbDBQNDZRTy16WEtmd011em1Pd0NFMkdpMnplc3NFQ2o?oc=5)
-
----
-
-### [男子找ChatGPT修電腦竟被緊急送醫！AI從錯亂文字察覺「小中風徵兆」 - ETtoday AI科技](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UWnFHZlZycmF1ZEdJVXREaFdLdXhJbS1fYTNZX0pPTEVueUJYTk1tWDVxVHdiUHhmMTU4N3lGdWNNQWtYRzUxNmFzRdIBSkFVX3lxTE1hMEhIWWtWYlFFQkRSRzZPZmw1LWFjSy1acWlQQUlBeUxac2VfYmZfaXFqZEk0cGF4N3F1SFkwQXlSUV84SW9tTTVB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
-
-來源: [ETtoday AI科技](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UWnFHZlZycmF1ZEdJVXREaFdLdXhJbS1fYTNZX0pPTEVueUJYTk1tWDVxVHdiUHhmMTU4N3lGdWNNQWtYRzUxNmFzRdIBSkFVX3lxTE1hMEhIWWtWYlFFQkRSRzZPZmw1LWFjSy1acWlQQUlBeUxac2VfYmZfaXFqZEk0cGF4N3F1SFkwQXlSUV84SW9tTTVB?oc=5)
-
----
-
-### [「眩暈吃藥沒改善」恐是腦幹中風！醫揭3大非典型警訊不一定會手腳無力- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGpNQmxRZ2xJWXJsNlRZVEhHcWtfbHp3VExyQW5uVlJXX0VnSlQzaXU5ZzVELUlLM0hUazZlUGN5LWJoQWJSQWM4cjhCbmVkWjdmT05nOXB5dVJVUHctUFplVXV1TzlkN25mUXR0OFFxdmxscUJOWkJsMlVrVjZyQ0pOdnpLTzJqVjdEOUw3c3lDZw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGpNQmxRZ2xJWXJsNlRZVEhHcWtfbHp3VExyQW5uVlJXX0VnSlQzaXU5ZzVELUlLM0hUazZlUGN5LWJoQWJSQWM4cjhCbmVkWjdmT05nOXB5dVJVUHctUFplVXV1TzlkN25mUXR0OFFxdmxscUJOWkJsMlVrVjZyQ0pOdnpLTzJqVjdEOUw3c3lDZw?oc=5)
-
----
-
-### [方力申中風父親即將出院 透露其健康情況難離港出行](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHNRMmMtQzhSS256cFFKck1GeGZXSTZJUXh6cDBQS2JtNEhjWEtPNmlncGtRQ3N6YzU5SWRCeWlNU1hDYy1DZ1F5UDZReGhyY0tNOG51SkhBSU5ydk9Yd0lNX2ZmNzlDSzdFWl94cWZNY0xWTDB2ZUdEWTdmUWdtWkVodndOVEI4cEZVYTl2OUEzV00tYUVF?oc=5)
-
-2026-12-10 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
-
-來源: [on.cc東網](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHNRMmMtQzhSS256cFFKck1GeGZXSTZJUXh6cDBQS2JtNEhjWEtPNmlncGtRQ3N6YzU5SWRCeWlNU1hDYy1DZ1F5UDZReGhyY0tNOG51SkhBSU5ydk9Yd0lNX2ZmNzlDSzdFWl94cWZNY0xWTDB2ZUdEWTdmUWdtWkVodndOVEI4cEZVYTl2OUEzV00tYUVF?oc=5)
 
 ---
 

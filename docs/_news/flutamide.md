@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Flutamide 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/flutamide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Flutamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Flutamide 有什麼相關新聞？">
-<strong>Flutamide</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Flutamide</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/flutamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（11 則）
+
+### [走路吃力當老化 竟是攝護腺癌骨轉移](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yczF5UV90R1dnZVFoRGdub1VWYkx0dWY3Ymd0YUQ3Q0NjZ1hKQm5QRDJ0aFZmTE5xdmRYYmNXZkE3U0ZaTnZrcEFyczQxT0FibGc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「攝護腺癌」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yczF5UV90R1dnZVFoRGdub1VWYkx0dWY3Ymd0YUQ3Q0NjZ1hKQm5QRDJ0aFZmTE5xdmRYYmNXZkE3U0ZaTnZrcEFyczQxT0FibGc?oc=5)
+
+---
+
+### [多射精有益健康？哈佛證實每月排精達標可防前列腺癌 揭關鍵次數](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sZkgzbkJabHE5ck4wSFJoUHBCQTc0bVFvblYzNGx5YmV4TmNXSVJwd3BHOVlSV1Z0MTZVaHJHS21QdDI5dlF6X1NabXdFZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">前列腺癌</span>
+
+<span class="news-basis">對應：「前列腺癌」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sZkgzbkJabHE5ck4wSFJoUHBCQTc0bVFvblYzNGx5YmV4TmNXSVJwd3BHOVlSV1Z0MTZVaHJHS21QdDI5dlF6X1NabXdFZw?oc=5)
+
+---
 
 ### [腳越來越沒力不是老了他一查攝護腺癌晚期4症狀小心- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE0wUnlJQmhWalktcWpKQ1RhREd1YkdGeXlFMEdvX0h5MEhwSFhfZ19WR1dFeEdJeF9JYUlzQ0pZMWdnMFItODhaWkhoU2JNSzF5Y2Z0QWlUTUtrWWNTcFFzWC1HaEEzZ0p4dzJ2dVZB?oc=5)
 
@@ -49,6 +69,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「攝護腺癌」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE0wUnlJQmhWalktcWpKQ1RhREd1YkdGeXlFMEdvX0h5MEhwSFhfZ19WR1dFeEdJeF9JYUlzQ0pZMWdnMFItODhaWkhoU2JNSzF5Y2Z0QWlUTUtrWWNTcFFzWC1HaEEzZ0p4dzJ2dVZB?oc=5)
+
+---
+
+### [雙腿無力別只當老化！醫示警「恐攝護腺癌轉移」：4症狀別輕忽](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OQlFkUFJweHFZMkZfYm9rRmV1UmpEalZfSklwR0FpR1c1RllaOG5CbFVhSmV3N0JDaXBLclpyOXNtT0VCSFh3SUxCeVJudzZu?oc=5)
+
+2026-12-25 <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「攝護腺癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OQlFkUFJweHFZMkZfYm9rRmV1UmpEalZfSklwR0FpR1c1RllaOG5CbFVhSmV3N0JDaXBLclpyOXNtT0VCSFh3SUxCeVJudzZu?oc=5)
 
 ---
 
