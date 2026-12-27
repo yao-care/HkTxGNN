@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Bosentan 有什麼相關新聞？">
-<strong>Bosentan</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Bosentan</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（44 則）
+## 相關新聞（45 則）
+
+### [跑步傷膝是迷思？專家揭關節炎風險 提醒6招降低運動傷害](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VnBMSWNXcndNVjg2YkVsaWpHVDhhWWlBNERzUjVxLWpBblZGV2J2OHJVVkxVX2ktSzl4ckhnMTYzU2lrZEk1RU5WWVlPMEszSkRBQWtveno3bEo10gFiQVVfeXFMTzhsU0E4Qnp5eFd2dmd6LVFXZGJ5RHJpX19TaFBzbU5XNEFaa3FjZl9XZE1BQV80b3JacDROOXFYd2xoZ3J0LWRBOFFTOXlBTF9fdDkyZlh6VFBMZE9MU2VfcVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VnBMSWNXcndNVjg2YkVsaWpHVDhhWWlBNERzUjVxLWpBblZGV2J2OHJVVkxVX2ktSzl4ckhnMTYzU2lrZEk1RU5WWVlPMEszSkRBQWtveno3bEo10gFiQVVfeXFMTzhsU0E4Qnp5eFd2dmd6LVFXZGJ5RHJpX19TaFBzbU5XNEFaa3FjZl9XZE1BQV80b3JacDROOXFYd2xoZ3J0LWRBOFFTOXlBTF9fdDkyZlh6VFBMZE9MU2VfcVE?oc=5)
+
+---
 
 ### [少吃海鮮還不夠！醫師點名1飲品恐釀痛風 竟不是啤酒](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4MEFzcDFfazZaM05JLXJnbTJtaUtYSGZNSWY3Rzl4Vl95SG1VZ2hXY3RCem1NMmZWZGN0M2FHWGRFaVZhUmstSGNHdUI?oc=5)
 

@@ -44,6 +44,16 @@ last_modified_at: 2026-12-27
 
 ## 相關新聞（50 則）
 
+### [跑步傷膝是迷思？專家揭關節炎風險 提醒6招降低運動傷害](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VnBMSWNXcndNVjg2YkVsaWpHVDhhWWlBNERzUjVxLWpBblZGV2J2OHJVVkxVX2ktSzl4ckhnMTYzU2lrZEk1RU5WWVlPMEszSkRBQWtveno3bEo10gFiQVVfeXFMTzhsU0E4Qnp5eFd2dmd6LVFXZGJ5RHJpX19TaFBzbU5XNEFaa3FjZl9XZE1BQV80b3JacDROOXFYd2xoZ3J0LWRBOFFTOXlBTF9fdDkyZlh6VFBMZE9MU2VfcVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VnBMSWNXcndNVjg2YkVsaWpHVDhhWWlBNERzUjVxLWpBblZGV2J2OHJVVkxVX2ktSzl4ckhnMTYzU2lrZEk1RU5WWVlPMEszSkRBQWtveno3bEo10gFiQVVfeXFMTzhsU0E4Qnp5eFd2dmd6LVFXZGJ5RHJpX19TaFBzbU5XNEFaa3FjZl9XZE1BQV80b3JacDROOXFYd2xoZ3J0LWRBOFFTOXlBTF9fdDkyZlh6VFBMZE9MU2VfcVE?oc=5)
+
+---
+
 ### [討論牆 | 台大公衛研究 女患思覺失調 乳癌子宮頸癌篩檢率低 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE51LVNWeUJfWlB1Y2VRMWF5RmtHcFBMaHB0bkRlSkw3eXpvcnQ2aWp6RC00UUdyRE55aEw2d2lTQUNaRElIMlZMcHBuUFFPcWNXdWFUNGRHSUhhT2plQV81UThGYW0?oc=5)
 
 2026-12-25 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">思覺失調</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQbUduMWxOSWYteklNRHo3eEs5VmgzTXlwcDE5QlJLUllvdHdEZ202em9kckVsdHl3QTdNdXMxeEViU2lJSUhGMmkxcHVNT1piQXdVU0EzNDI5S3pMTF9pR19wNEF6dGkycFdMYTNTeUZPVVg1TFJkU3hubHJLQkU2MVA5blFfOWtzLTJUX19ibmxKWGVjUVlOVjdfclgwblVtc1dLb3NFT0xDMVRNVnpoVnFzRTlpaVJ3ZGxwRGFHYU9HMmJPellRZl9QTS1kbTYxMlloUm9QOE0yRlNEVWxOT2YyQUpOQlZfU191dGhSWU82cW9mbzRqTWltRFhoUmZhYl8xZnlCclgzUW55ekxKdThHNWtiRnprcmI2VGlUcU1HTEg4Mjl5ZU5oQVgxb2dGUS0yNGhRNkJnWDFITFotNkUtd0dITm56Wk9JZzZIb2F4eDYtTU42Znp0QlRBWEtmeWQ1S2xhNkNHZ29ZRjNnR2Z5MTdvTlhJ?oc=5)
-
----
-
-### [國際乳癌新指引亮相 聚焦 HER2 陽性晚期治療新策略 - LIFE 生活網](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOdGJ4eDdfQk1feFNFUDBDbmd5QUcxRDlCTXFMX29KMlVnWkNTWXVlOHBkQk1HVmNzRHV5bHpEX2JCc3g4Q2VrVHRjR1BwTE5ncl9TUWxHQm15aHpRVDJ1ZTBDT2ZuT0JIYWdhNGdDcWdTMjd3b2NrRGlXTFhUdzI5Y29DVUEta3FfQ0RuLVhCM2tCYUJtcF9DVHhTVUJfamQybHBtc3RRcTRTNWxOUU9PZEQydUZDWmZuVW00S1A0MVo5U3JicUR3cjBTdngxZ29GNUVNMl95WG1RTGo5NW9QNFBLZUo4SnpXOGdfSnlRX0Vyc3RWeGxMalFBdm1YX0p1Y0p6WXIydHN4a1RIWlVsT2Q3X0gxSjdwajNkSmtjWHRvYlFWVE0zcV94akV6MXMzaDBESVVHSzNJNUk0elZfNQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOdGJ4eDdfQk1feFNFUDBDbmd5QUcxRDlCTXFMX29KMlVnWkNTWXVlOHBkQk1HVmNzRHV5bHpEX2JCc3g4Q2VrVHRjR1BwTE5ncl9TUWxHQm15aHpRVDJ1ZTBDT2ZuT0JIYWdhNGdDcWdTMjd3b2NrRGlXTFhUdzI5Y29DVUEta3FfQ0RuLVhCM2tCYUJtcF9DVHhTVUJfamQybHBtc3RRcTRTNWxOUU9PZEQydUZDWmZuVW00S1A0MVo5U3JicUR3cjBTdngxZ29GNUVNMl95WG1RTGo5NW9QNFBLZUo4SnpXOGdfSnlRX0Vyc3RWeGxMalFBdm1YX0p1Y0p6WXIydHN4a1RIWlVsT2Q3X0gxSjdwajNkSmtjWHRvYlFWVE0zcV94akV6MXMzaDBESVVHSzNJNUk0elZfNQ?oc=5)
 
 ---
 

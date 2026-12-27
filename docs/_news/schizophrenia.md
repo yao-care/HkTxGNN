@@ -3,9 +3,9 @@ layout: default
 title: "思覺失調 (schizophrenia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "思覺失調 (schizophrenia) 的相關健康新聞報導。22 則新聞、12 個相關藥物。"
+description: "思覺失調 (schizophrenia) 的相關健康新聞報導。21 則新聞、12 個相關藥物。"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 思覺失調 (schizophrenia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="思覺失調 (schizophrenia) 有什麼相關新聞？">
-<strong>思覺失調 (schizophrenia)</strong> 目前有 <strong>22 則</strong>相關新聞報導，12 個相關藥物。
+<strong>思覺失調 (schizophrenia)</strong> 目前有 <strong>21 則</strong>相關新聞報導，12 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -48,7 +48,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（21 則）
 
 ### [討論牆 | 台大公衛研究 女患思覺失調 乳癌子宮頸癌篩檢率低 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE51LVNWeUJfWlB1Y2VRMWF5RmtHcFBMaHB0bkRlSkw3eXpvcnQ2aWp6RC00UUdyRE55aEw2d2lTQUNaRElIMlZMcHBuUFFPcWNXdWFUNGRHSUhhT2plQV81UThGYW0?oc=5)
 
@@ -215,14 +215,6 @@ last_modified_at: 2026-12-26
 2026-12-02
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15X2Z2V25NaTR4TDlZTF9pU1pKVEgxYXVQWDZwTlVEYlg2Z0cwZ0ZSSlY5OGFwTE1fTVE4cHYtQWc0Vk5VMkt3WTJIRnpwSkc0Rk50cG13?oc=5)
-
----
-
-### [影音／火車隨機砍10人震驚英國！33歲嫌患思覺失調 14項謀殺未遂「仍有罪」](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDZU5XUmhOcU5sc3FoTklPRE9Ka3BFb0tjUUlBYmdXOHlabzAyWFJvS0pSRzhlRXY0NzllZC1lQ05uWkEtaFhRM3laMlZvVTQ?oc=5)
-
-2026-11-27
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDZU5XUmhOcU5sc3FoTklPRE9Ka3BFb0tjUUlBYmdXOHlabzAyWFJvS0pSRzhlRXY0NzllZC1lQ05uWkEtaFhRM3laMlZvVTQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Emtricitabine 的相關健康新聞報導。預測適應症 3 個。"
 permalink: /news/emtricitabine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-27
 ---
 
 # Emtricitabine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Emtricitabine 有什麼相關新聞？">
-<strong>Emtricitabine</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Emtricitabine</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/emtricitabine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（9 則）
 
 ### [愛滋病男健身室除衫騷肌自拍 疑因感染遭全線封殺 了解HIV症狀/如何傳染](https://news.google.com/rss/articles/CBMiyANBVV95cUxOclZ1WFJDLU5UZjFfOWNPbnFiSDV4UXUtQkg5T0xNMXFvLWFpSEpRbnN3cnQ2WWVvb1U2cDE3ZlJ4VFFxU2JhR0pncTlJNFhCS0V3ZEFGX2VUUER6QVQ3MkZxcUpqenZtaEd2WEFVSkdDRHJuNGNaal9WaUNweUVVNmJMNHRTYkVINE41cnlQbEhuOHlRSjNfcFZiWEVrazBOZXdxdnFJUHlMbV82YlRzSlpOVEVZT2JWRE1Bc0dtN2ZRbDByVlItamt5aXk5VkVhMEVkT0szQ2Q2QnotZC1kcEpzVDRoVVZkYkNrNkdfSDJhNnlmcU9pcmh5Z3hzajh6QWlQNXZ4ajdOekRab0VuWkxIRlBTUmdGNl91RXBDNzdBUWI2QXVBTDFkRm9RRW9wbHVhbExQaDNrNnlhMVpVZG50TEs4anNxM3VhMzF4c2ZPaTE4VmlJamFWZ2dMaGRlYl9UTFBKMFg4d3g2Q09XSWZBUExwNTFJMmJOR0E0dXoyX3hJQVVYYm5LaEc5T2N0MXMwNXowZnlHY0hWakdxbjRTT2FsRENuVXU2YjNDQ3VNTC1Sd3VfTVItYVFZbkJfdF9LZUctWVY?oc=5)
 
@@ -124,26 +124,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「愛滋病」→ 原適應症</span>
 
 來源: [香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTFA5R0RIWkVYckI2NFczeF9JTE9PMF9CVWFQaDVOOTdia25DOGdSc0tQNGtMSkd0SzVSTlRrNFBTUWhEUDF4X2g5QWF4VkxYUHJaLU43MEJfNEZWWm1NNzJ5TkhUZzBSZTdHS3Y4blUtTUd1QQ?oc=5)
-
----
-
-### [衞生署本周末將在觀塘舉辦有關預防和治療愛滋病的戶外藝術展覽歡迎市民參與- 政務號](https://news.google.com/rss/articles/CBMicEFVX3lxTE04ZnJ2ekNiTHlIcXIyVkp2U0Q4U0M2QzlNNzlTMjZCU1EtMnR6ZFVnckMxMmgtRER1OVNMMmV4VV9TLW1vTl9iaHEzYW1FMUJ3NHFGekZzMkRJQlVEYkN3TnpTX21xWWhDaHhFa0RlN28?oc=5)
-
-2026-11-27 <span class="news-indication-tag">愛滋病</span>
-
-<span class="news-basis">對應：「愛滋病」→ 原適應症</span>
-
-來源: [大公文匯網](https://news.google.com/rss/articles/CBMicEFVX3lxTE04ZnJ2ekNiTHlIcXIyVkp2U0Q4U0M2QzlNNzlTMjZCU1EtMnR6ZFVnckMxMmgtRER1OVNMMmV4VV9TLW1vTl9iaHEzYW1FMUJ3NHFGekZzMkRJQlVEYkN3TnpTX21xWWhDaHhFa0RlN28?oc=5)
-
----
-
-### [12.1世界愛滋病日 雞尾酒療法推行30年 愛滋病已可防可控 冀以接納代替標籤](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQVXdiLTZRY0hPODlZZ1RXYXpBRFZZRFJPcVVaYkJvcHFGcnloZFcyRGZRRzNwSXhmbjQwWkJTdUNMZEFXWGt1ZkRScDhkNUY3WVhhM3hNaEQ1YW9BdWNNbE1FQjlHcG5zQzZlWGljeWFzR0RpWHFFMEZqX2l6UVFuSE1uWFYxUmxRa19ScHd1YXEzRUt6S0hnam0tQ2ZfdG9PYzB4TFVwN1RIU1M2dVdxbGpmQ0ItdDlldzFkTXJLSUlZSk01RDRSdWs0RXItLVZZeXJ5aDZ4c1VHOXBra05DaUxSTEdlTjdBOGFOcXhDazNISVh1Uk1LcEc3Zk5hWjlWVVNmVHU0WG4xR0RwY0dJZDJwQmJTR1BUbERHaHczYV8wZ0gydmJnek83SUtWSWFjLXFvQTJrMmphY0ZzOHdTOTBEZEVLZ21p?oc=5)
-
-2026-11-27 <span class="news-indication-tag">愛滋病</span>
-
-<span class="news-basis">對應：「愛滋病」→ 原適應症</span>
-
-來源: [明報健康網](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQVXdiLTZRY0hPODlZZ1RXYXpBRFZZRFJPcVVaYkJvcHFGcnloZFcyRGZRRzNwSXhmbjQwWkJTdUNMZEFXWGt1ZkRScDhkNUY3WVhhM3hNaEQ1YW9BdWNNbE1FQjlHcG5zQzZlWGljeWFzR0RpWHFFMEZqX2l6UVFuSE1uWFYxUmxRa19ScHd1YXEzRUt6S0hnam0tQ2ZfdG9PYzB4TFVwN1RIU1M2dVdxbGpmQ0ItdDlldzFkTXJLSUlZSk01RDRSdWs0RXItLVZZeXJ5aDZ4c1VHOXBra05DaUxSTEdlTjdBOGFOcXhDazNISVh1Uk1LcEc3Zk5hWjlWVVNmVHU0WG4xR0RwY0dJZDJwQmJTR1BUbERHaHczYV8wZ0gydmJnek83SUtWSWFjLXFvQTJrMmphY0ZzOHdTOTBEZEVLZ21p?oc=5)
 
 ---
 

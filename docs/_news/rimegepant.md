@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Rimegepant 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/rimegepant/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Rimegepant 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Rimegepant 有什麼相關新聞？">
-<strong>Rimegepant</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Rimegepant</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/rimegepant/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [討論牆 | 頭痛暈眩超嚴重 67歲男險瞎！白內障拖太久竟變急性青光眼 恐永久失明 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsZk1FZnNTVE1WTnVHcm9CWmd0UFhhcEQ4VkxwQzlxSTJidGt1c3VNeXJZQk02cE1tTjQ1QnFJdGM5dXpSMkY4WHhuX3EwZEVOdEMwNVAzMl9RdVZ5Wk1rNzg2VlE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">急性青光眼</span>
+
+<span class="news-basis">對應：「頭痛」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsZk1FZnNTVE1WTnVHcm9CWmd0UFhhcEQ4VkxwQzlxSTJidGt1c3VNeXJZQk02cE1tTjQ1QnFJdGM5dXpSMkY4WHhuX3EwZEVOdEMwNVAzMl9RdVZ5Wk1rNzg2VlE?oc=5)
+
+---
 
 ### [天冷頭痛如雷劈 小心腦血管急症](https://news.google.com/rss/articles/CBMiXEFVX3lxTE90MmxtbW03R0tONE5MLTZ2RGhTaHQ1QmJzTDRCUGdrRXBDc3k1c2FxNTQydkhmLWZqZzJ6R1Rlbl9CVFFMcl9TWTg3ZllPaDlaYXRnNkRWYmMwTHNq0gFiQVVfeXFMTlVuQkh5clhfTXJGR3l6M1poc2lwYVdXSC05Z2EwWVBpejg3dW02SEsxelB1dlFsNmdKenNFUlBweGNYUEtzWVBLZV84ZGJoYWFWTy1jamtPamhrTno2WlM2a1E?oc=5)
 

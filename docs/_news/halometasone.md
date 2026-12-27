@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Halometasone 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/halometasone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Halometasone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Halometasone 有什麼相關新聞？">
-<strong>Halometasone</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Halometasone</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/halometasone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（19 則）
+
+### [脖子、腋下摸到腫塊別輕忽！醫揭淋巴癌6大症狀，反覆復發也有新療法](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrRVU5c0p1RkU2ZmZidGtnWHV2UmlYa1ZWeUNvZ0l0NUJEZ2FobkRlYmJ5NDlPTjlvX2xubDZWVVp6SVEweV8ydUoxanJWckpiT0hMOU55QWg1NUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）</span>
+
+來源: [鏡新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrRVU5c0p1RkU2ZmZidGtnWHV2UmlYa1ZWeUNvZ0l0NUJEZ2FobkRlYmJ5NDlPTjlvX2xubDZWVVp6SVEweV8ydUoxanJWckpiT0hMOU55QWg1NUE?oc=5)
+
+---
+
+### [83歲婦淋巴癌反覆復發 CAR-T為難治淋巴癌提供新選擇](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jU0tfOUVJaTRqa0ZCdkgzRmNEbjZjX2trYnpvTEJUczRIenpZRmpTdUd5Wk9JYVpYcG9ldWtSMmdzcUEyY2Ytb2QtUFBnWm10djBWYWl3Y2w1M1RFVFhMZWhoYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）</span>
+
+來源: [鏡新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jU0tfOUVJaTRqa0ZCdkgzRmNEbjZjX2trYnpvTEJUczRIenpZRmpTdUd5Wk9JYVpYcG9ldWtSMmdzcUEyY2Ytb2QtUFBnWm10djBWYWl3Y2w1M1RFVFhMZWhoYw?oc=5)
+
+---
 
 ### [NCCN更新癌症指引 擴大淋巴瘤與胰臟癌ctDNA微量殘留病灶檢測 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNTmFHY0FVVU5OdmRUN3BWcFJ0R3lyZGZKVWt3UEVVakRtUnFNTkcyazhDQldKajF1eGxNUGlUbFF1anZXUEp5enJzLVBMRmdBRzJtaHhva2NoeVV2eDQzNF9odnBOSk9KTjNic3RUdlFYbE9LVDlEQ0d5aXBpZ0hNWDZva3pMbU4zeUtlQmVlVU9Cd3dFNDBjTXEyeXQ1WEstb1gyZ2lQVGxDUjVjRHNfUExpanM0VDZNZ2JXaUwzS2hlTVBVQ2RFbXJYY3RGTmdEaVlqaXRMTThOVTc5dEhPSjU2aUhLd3R4aWdZcE9SVzFjSGxTNFZGOTdkSTZwakx4N3k5bFpydmZkXzg3bG13Nk1xMzNjMkVyRm1pUFowcHJXU0dVaEJmN2Q1X21CQ2M1TlJPZTVuZG55M1BMSVBMZVRkcGI?oc=5)
 

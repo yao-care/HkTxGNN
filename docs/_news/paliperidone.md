@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Paliperidone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/paliperidone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Paliperidone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Paliperidone 有什麼相關新聞？">
-<strong>Paliperidone</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Paliperidone</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/paliperidone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（33 則）
+## 相關新聞（32 則）
 
 ### [討論牆 | 台大公衛研究 女患思覺失調 乳癌子宮頸癌篩檢率低 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE51LVNWeUJfWlB1Y2VRMWF5RmtHcFBMaHB0bkRlSkw3eXpvcnQ2aWp6RC00UUdyRE55aEw2d2lTQUNaRElIMlZMcHBuUFFPcWNXdWFUNGRHSUhhT2plQV81UThGYW0?oc=5)
 
@@ -360,16 +360,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「精神病」→ 原適應症</span>
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBOXFyUFBaT0Rwa29lVV94cWRIVExTREE1WjR2V3lMZV9sckRvYkZlaElKMlBNMC1ZWGJ4MlpVYWhQcktxbWFpMkNRLVhNUU9t0gFPQVVfeXFMT2V3bHp6VXE3bERRSXNFeWMxWFdiaVZQMUpKZGFVX2pPQ3cxQkt6WVh2eHlBZUNuRmZ1SzRyYjlUd2FMUDJFOUtYQ0tsU3NvZw?oc=5)
-
----
-
-### [影音／火車隨機砍10人震驚英國！33歲嫌患思覺失調 14項謀殺未遂「仍有罪」](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDZU5XUmhOcU5sc3FoTklPRE9Ka3BFb0tjUUlBYmdXOHlabzAyWFJvS0pSRzhlRXY0NzllZC1lQ05uWkEtaFhRM3laMlZvVTQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">思覺失調</span>
-
-<span class="news-basis">對應：「思覺失調」→ 原適應症</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDZU5XUmhOcU5sc3FoTklPRE9Ka3BFb0tjUUlBYmdXOHlabzAyWFJvS0pSRzhlRXY0NzllZC1lQ05uWkEtaFhRM3laMlZvVTQ?oc=5)
 
 ---
 

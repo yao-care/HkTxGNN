@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Ofloxacin 有什麼相關新聞？">
-<strong>Ofloxacin</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ofloxacin</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/ofloxacin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（21 則）
 
 ### [染肺炎黴漿菌 男童高燒久咳 好發5至15歲](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
 
@@ -61,6 +61,26 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「尿道感染」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04Z2NaNUs2YzBlZExxb0I0dXhZQl9kdUpmbmJjV3hrcGdKNVdETjNUYzhudlhhWTZhd3Y4bVNKd2dUb19jNEoyUU5WQ3hDcnZkLVlhQlNDSTZMeEtrWDBBSTc2VXk?oc=5)
+
+---
+
+### [長輩打過肺炎鏈球菌疫苗，還要再打嗎？先查疫苗名稱和接種日期](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOQ2FUMFA4UUNfSWM1TTZVbHktX3VvbE81UUctUGFPODVLa1Z3dTFwV0Rjd0ZCZWRpUUo0bERldmFWeVAtT1Bfd3g4SEVDSFR2S2c?oc=5)
+
+2026-12-25 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOQ2FUMFA4UUNfSWM1TTZVbHktX3VvbE81UUctUGFPODVLa1Z3dTFwV0Rjd0ZCZWRpUUo0bERldmFWeVAtT1Bfd3g4SEVDSFR2S2c?oc=5)
+
+---
+
+### [年底出國防肺炎重症！自費肺鏈疫苗怎麼挑？醫教看目的地選擇](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TQ00zMkc3VWcxYUxiMXllWXAtVWpzdUtPdjEwYXRuSWFaN1ZXMklIMUFtZnV5aUlsQ2twSEFDdV9sRXBfQ3J2Q281QWRjcm5RQ25hT0VuQWs?oc=5)
+
+2026-12-23 <span class="news-indication-tag">肺炎</span>
+
+<span class="news-basis">對應：「肺炎」→ 原適應症</span>
+
+來源: [鏡新聞](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TQ00zMkc3VWcxYUxiMXllWXAtVWpzdUtPdjEwYXRuSWFaN1ZXMklIMUFtZnV5aUlsQ2twSEFDdV9sRXBfQ3J2Q281QWRjcm5RQ25hT0VuQWs?oc=5)
 
 ---
 

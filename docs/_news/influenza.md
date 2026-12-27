@@ -3,9 +3,9 @@ layout: default
 title: "流感 (influenza) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "流感 (influenza) 的相關健康新聞報導。25 則新聞、1 個相關藥物。"
+description: "流感 (influenza) 的相關健康新聞報導。26 則新聞、1 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 流感 (influenza) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="流感 (influenza) 有什麼相關新聞？">
-<strong>流感 (influenza)</strong> 目前有 <strong>25 則</strong>相關新聞報導，1 個相關藥物。
+<strong>流感 (influenza)</strong> 目前有 <strong>26 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（25 則）
+## 相關新聞（26 則）
+
+### [流感雙株接力爆發7個月 許樹昌料升勢拖至農曆新年](https://news.google.com/rss/articles/CBMiXkFVX3lxTE11VU54OS1iZTk1cEtjRXdGZVJIeEJlVm91bEdjQTdmc2thVjVCNjVOYXNXdXhoYTM4VEZWeDY3Xy1WUEIzT3pXZE0tWkN5VUdnOUpvMmVaMTViT0Y2UlE?oc=5)
+
+2026-12-27
+
+來源: [大紀元時報香港](https://news.google.com/rss/articles/CBMiXkFVX3lxTE11VU54OS1iZTk1cEtjRXdGZVJIeEJlVm91bEdjQTdmc2thVjVCNjVOYXNXdXhoYTM4VEZWeDY3Xy1WUEIzT3pXZE0tWkN5VUdnOUpvMmVaMTViT0Y2UlE?oc=5)
+
+---
 
 ### [香港近期錄3宗流感併發腦炎個案 專家警示不尋常](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NSTVtZ2xFWWgxWHRwcEhMTHNPMWlhYnUybDNNd2hpa2NpTUcxbFRxSFRoc1JoWVFJYk5rUDVHZ0FJMFdRXzVaN2E2LXhOeWsyZlhYVC1xNFBxTXNfVGdVLUF5NlpQVUE4dGc0eV94NA?oc=5)
 

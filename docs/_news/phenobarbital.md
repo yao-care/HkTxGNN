@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Phenobarbital 有什麼相關新聞？">
-<strong>Phenobarbital</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Phenobarbital</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
+
+### [討論牆 | 頭痛暈眩超嚴重 67歲男險瞎！白內障拖太久竟變急性青光眼 恐永久失明 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsZk1FZnNTVE1WTnVHcm9CWmd0UFhhcEQ4VkxwQzlxSTJidGt1c3VNeXJZQk02cE1tTjQ1QnFJdGM5dXpSMkY4WHhuX3EwZEVOdEMwNVAzMl9RdVZ5Wk1rNzg2VlE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">急性青光眼</span>
+
+<span class="news-basis">對應：「頭痛」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsZk1FZnNTVE1WTnVHcm9CWmd0UFhhcEQ4VkxwQzlxSTJidGt1c3VNeXJZQk02cE1tTjQ1QnFJdGM5dXpSMkY4WHhuX3EwZEVOdEMwNVAzMl9RdVZ5Wk1rNzg2VlE?oc=5)
+
+---
 
 ### [慢性病患出國賞雪先回診評估！三叉神經痛、糖友更要注意](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iWE5sdlByeUVKZlpQSTllNVJCVEVwNHEtd0VXTXZqXzRGclJvNGdMdFBWcWpRR25KM1ZfS1hqWlRoLU5KdmhhSTZlWUFoWHFvUzQw?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Acyclovir 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-27
 ---
 
 # Acyclovir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Acyclovir 有什麼相關新聞？">
-<strong>Acyclovir</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Acyclovir</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（5 則）
+
+### [討論牆 | COVID-19／「長新冠」加上中暑症狀雪上加霜！常見有五大表現 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IMkRVXzZ5aUZPQ3RJSFhySGJfMGFmUW9SaFdILUFwS2JNMjhSY28tV1lwc1ZVSTR6a3lONHlCQjVsQWt4VnBaeHlEZzhLd1N6TXIzYVFXSFJvYjFVWFFlc3B5RHg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">長新冠</span>
+
+<span class="news-basis">對應：「長新冠」→ 預測適應症「sequela of COVID-19」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IMkRVXzZ5aUZPQ3RJSFhySGJfMGFmUW9SaFdILUFwS2JNMjhSY28tV1lwc1ZVSTR6a3lONHlCQjVsQWt4VnBaeHlEZzhLd1N6TXIzYVFXSFJvYjFVWFFlc3B5RHg?oc=5)
+
+---
+
+### [節假日正是COVID-19高峰期 加拿大醫生籲慎防「長新冠」](https://news.google.com/rss/articles/CBMi8wJBVV95cUxOLTN5VWVZSm9jVmVhbnVBVE1XWk5ySnM3Z0k0dTdHSm0zVms2ZEd5T3BpT0FJNHhxbU5TQm0zQTlPaEJVUDlMR2xDdHkxQnJjcS1uZ3ZFa1o4Q2lGWnRQOV9FazNYZmpFbFNhcGlDNm0zcTRESk42MEktLTVSNHYtVDBxUDVnam5EOTRlaE9XSlRPYnF6Y01VYzNNaHNlOVpOT2RTalBGdU5qUE1qaTNrWHJEblZ1RkJKa0V3aVM1eU9vOFl5dlNMR0JyOHltWEc1Q2JubUVJclJvOS14VWt4NXB5TXgzVE1iamJrUXFBMnE0XzlWdFFMTEd2XzAtdWZKdkhUUmxWYjk0UGVpckNSQzRWZTV2Nk9Ib0VDcjdTcGhpd0lSaDhNVGRKaEhqOUNabGtwQmF0cHFoS0p0WVNkU1g1X2pFUXRRY3ZUODhGZklwcHVUNkU2MnVCdHRSeFJOSHp6OFVyVU45cVBSamdHb2RUMNIBkgFBVV95cUxQUnE2NjBZR2hSRHN2V3pIZEd2RlJER1JZOHZESnNJSHBVMU8yUWVLMndxYklEVzVIdzMwYmhzSHY2TVNLM1A1emxnLVNiUHhGWDhIX0MycFpWdmt6VXlEX1pFb21ER0t4ZFpmRXRiZE55NnlhNG5zamlqX0xKeGQ1TU1vUVd3MnV1T1pKNUV0RDkzQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">長新冠</span>
+
+<span class="news-basis">對應：「長新冠」→ 預測適應症「sequela of COVID-19」（L5）</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi8wJBVV95cUxOLTN5VWVZSm9jVmVhbnVBVE1XWk5ySnM3Z0k0dTdHSm0zVms2ZEd5T3BpT0FJNHhxbU5TQm0zQTlPaEJVUDlMR2xDdHkxQnJjcS1uZ3ZFa1o4Q2lGWnRQOV9FazNYZmpFbFNhcGlDNm0zcTRESk42MEktLTVSNHYtVDBxUDVnam5EOTRlaE9XSlRPYnF6Y01VYzNNaHNlOVpOT2RTalBGdU5qUE1qaTNrWHJEblZ1RkJKa0V3aVM1eU9vOFl5dlNMR0JyOHltWEc1Q2JubUVJclJvOS14VWt4NXB5TXgzVE1iamJrUXFBMnE0XzlWdFFMTEd2XzAtdWZKdkhUUmxWYjk0UGVpckNSQzRWZTV2Nk9Ib0VDcjdTcGhpd0lSaDhNVGRKaEhqOUNabGtwQmF0cHFoS0p0WVNkU1g1X2pFUXRRY3ZUODhGZklwcHVUNkU2MnVCdHRSeFJOSHp6OFVyVU45cVBSamdHb2RUMNIBkgFBVV95cUxQUnE2NjBZR2hSRHN2V3pIZEd2RlJER1JZOHZESnNJSHBVMU8yUWVLMndxYklEVzVIdzMwYmhzSHY2TVNLM1A1emxnLVNiUHhGWDhIX0MycFpWdmt6VXlEX1pFb21ER0t4ZFpmRXRiZE55NnlhNG5zamlqX0xKeGQ1TU1vUVd3MnV1T1pKNUV0RDkzQQ?oc=5)
+
+---
 
 ### [日本數百萬人受長新冠所苦 專家示警過度勉強恐加重病情 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNaVo0MkVFc2IzOS1IckxwTGR0dmZyM3hRTHVqT1AwWTBrYU90MTBaNkxRYy1FZGw1czdsMDE1NVNfeHdoaVRGekIxLVVsaFVzRTBLMEJNX2J3TVRFRlBUWFNEYzU4SUxBM00tNXJwOHB0bUk4VjNLbG1ocVYydHlfR3RSTVVmd0hPSXAxdzBOZUF0andWdFVmQmtGTFVWNGdjei1wRW1KTzlLWEFUT1NicDBGdGVwWld2WXhBOGhlWW9NMExkSmVLUW1MdGItRFVic3lEQzR3RkZUUHdoZlZjSnpXUjlkMlM1UElfbnZrWFpjTG1RYkxDSFE5dk9OTmVvYUlzenAzckVRcjFwaGtLRUI2X05KY2V6X2hBSnlZSk5uM19ua01qaW1Ka2JLZGRCOEEyQ3JmeEsyVnJUN3FTWU5rR3RQTTN4VXU0YVJBVzJiNmpPb1JpQmlkRUM4SHpDVG9nRXc0d2dINFBkUjZlaExtMHk?oc=5)
 

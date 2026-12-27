@@ -3,9 +3,9 @@ layout: default
 title: "肺炎 (pneumonia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肺炎 (pneumonia) 的相關健康新聞報導。16 則新聞、9 個相關藥物。"
+description: "肺炎 (pneumonia) 的相關健康新聞報導。18 則新聞、9 個相關藥物。"
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 肺炎 (pneumonia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="肺炎 (pneumonia) 有什麼相關新聞？">
-<strong>肺炎 (pneumonia)</strong> 目前有 <strong>16 則</strong>相關新聞報導，9 個相關藥物。
+<strong>肺炎 (pneumonia)</strong> 目前有 <strong>18 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,29 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（18 則）
 
 ### [染肺炎黴漿菌 男童高燒久咳 好發5至15歲](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
 
 2026-12-26
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
+
+---
+
+### [長輩打過肺炎鏈球菌疫苗，還要再打嗎？先查疫苗名稱和接種日期](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOQ2FUMFA4UUNfSWM1TTZVbHktX3VvbE81UUctUGFPODVLa1Z3dTFwV0Rjd0ZCZWRpUUo0bERldmFWeVAtT1Bfd3g4SEVDSFR2S2c?oc=5)
+
+2026-12-25
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOQ2FUMFA4UUNfSWM1TTZVbHktX3VvbE81UUctUGFPODVLa1Z3dTFwV0Rjd0ZCZWRpUUo0bERldmFWeVAtT1Bfd3g4SEVDSFR2S2c?oc=5)
+
+---
+
+### [年底出國防肺炎重症！自費肺鏈疫苗怎麼挑？醫教看目的地選擇](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TQ00zMkc3VWcxYUxiMXllWXAtVWpzdUtPdjEwYXRuSWFaN1ZXMklIMUFtZnV5aUlsQ2twSEFDdV9sRXBfQ3J2Q281QWRjcm5RQ25hT0VuQWs?oc=5)
+
+2026-12-23
+
+來源: [鏡新聞](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TQ00zMkc3VWcxYUxiMXllWXAtVWpzdUtPdjEwYXRuSWFaN1ZXMklIMUFtZnV5aUlsQ2twSEFDdV9sRXBfQ3J2Q281QWRjcm5RQ25hT0VuQWs?oc=5)
 
 ---
 
