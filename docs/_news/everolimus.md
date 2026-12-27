@@ -232,6 +232,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [奕起聊健康 &sol; 晚期存活率不到10% 「沉默癌症」胃癌](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9abzZTc19EMVk5dHZBLWl5Z3lGRWtUMTZ4eUxDNHNhWUw1N0lZQURnZzM5akNyMnpENUtJRGRCQ2NzNWlrbTFyZ2IwZWRGNTVmUHNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">胃癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9abzZTc19EMVk5dHZBLWl5Z3lGRWtUMTZ4eUxDNHNhWUw1N0lZQURnZzM5akNyMnpENUtJRGRCQ2NzNWlrbTFyZ2IwZWRGNTVmUHNR?oc=5)
+
+---
+
 ### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究釐清純素與癌症風險](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
 
 2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxNaW9HZVVBbnZvTHBIQmFDZHNpc1QtRkdneHl3cGVuMC10bWV5NVJFOUxmV1huSnNFeFEyWW0zSVQxMGtMS2drM2NGZnhpcDBSaXJlZU95U19pWlNJckxlaERlVGpXQWdmaWxLV1hoeEUyTmpPckZPQzIwR2FyNkluOV9UVW1PalU0aU5rWWRJRkEtS3VpNk5ldHFWLXhzOUhaYndIY2lzX1RVOW1CTDVITlBZOF9GYUQ1SHIybzFtM2hqS25JcjZPc25MQzZwekZxejFyd2pmdGx1STJuV0tKekswR0tMcF9BRll4NXNEUWtYY3JyLUY2cDVkVkxrVUxFRzFrNWZUb203d0JIN1JRZHlleFp2ZGlTd0llQVIycVhLdDdsamt0elhnWUNTcE5xTi1RWGE2WE5TN0hkUUxiX1BpSWw0T0puRGxqOGlORzZVVTdHQ2VfQW5rNWdvUHBoTGg3QlFLd0Q4TFNXd1pHS0tHUm5LZw?oc=5)
-
----
-
-### [GLP-1 減重藥掀熱潮 停藥恐復胖且伴隨甲狀腺腫瘤風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMizAJBVV95cUxNOUs4RHhHeV9YSkFNa2VkOVA2QkpSQzUyTHBDYTZFd2JYN1F1TnNjTHphc0Qtc0NFMGhnWjlPMzF2R2MtazdHckVYWlRHNWdVSERCaTRPMUVka3M4SUZZQVUyb3pXeUtGSkRoeWRpM2JlM2YwemhWMWE3TUFOay1GVUFIRDl2VnZXdV9JejJfdXpjQUhiOVZhZi1FYWp4UzhwSDBhcnRMcUJhSmYzNzRPbUVZRlVOdjBBdXBrMG1uQzAwR0FfRWk3REVZVlAxYk9feGQ2NG1BZnA0OGRaTjlMekJfc3h0TmM1U0VoajM2Z1c2eVdtVFAxQ1pud3psUm10dUh0aHB0THp3OGhJdG5HWGd1OVBfV3BRLVMzQk9jZkxEVTdVbGZ0WFp6aXQzTE55blNWX3dBV3U4aXlTUWdoQzFCWUpoVk14UHpfYg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMizAJBVV95cUxNOUs4RHhHeV9YSkFNa2VkOVA2QkpSQzUyTHBDYTZFd2JYN1F1TnNjTHphc0Qtc0NFMGhnWjlPMzF2R2MtazdHckVYWlRHNWdVSERCaTRPMUVka3M4SUZZQVUyb3pXeUtGSkRoeWRpM2JlM2YwemhWMWE3TUFOay1GVUFIRDl2VnZXdV9JejJfdXpjQUhiOVZhZi1FYWp4UzhwSDBhcnRMcUJhSmYzNzRPbUVZRlVOdjBBdXBrMG1uQzAwR0FfRWk3REVZVlAxYk9feGQ2NG1BZnA0OGRaTjlMekJfc3h0TmM1U0VoajM2Z1c2eVdtVFAxQ1pud3psUm10dUh0aHB0THp3OGhJdG5HWGd1OVBfV3BRLVMzQk9jZkxEVTdVbGZ0WFp6aXQzTE55blNWX3dBV3U4aXlTUWdoQzFCWUpoVk14UHpfYg?oc=5)
 
 ---
 

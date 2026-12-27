@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Travoprost 有什麼相關新聞？">
-<strong>Travoprost</strong> 目前有 <strong>41 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Travoprost</strong> 目前有 <strong>43 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（41 則）
+## 相關新聞（43 則）
+
+### [低溫慎防心血管疾病 國健署提護心4招 洋蔥式穿搭、回暖再洗澡、胸痛速撥119](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5YnFzRldVUEh5OEVfdVZWc3lFTmdTNFBQeS1tXy1JVHRaeG83VVhXTXBOVTRhdFpJY2paRnNfUWhnekNyRnBiNTRta3JHLUhaT2c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5YnFzRldVUEh5OEVfdVZWc3lFTmdTNFBQeS1tXy1JVHRaeG83VVhXTXBOVTRhdFpJY2paRnNfUWhnekNyRnBiNTRta3JHLUhaT2c?oc=5)
+
+---
 
 ### [關燈滑手機恐誘發青光眼！56歲婦眼壓飆破60險失明](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TZ3BndE92NWtsSFo2U1VrU0p5bFZHZWhWWVd0ZDhnbmp1TXBqSmt3Um9ld1IxbExPay1tLWpnQzcxX3pwdnBQSy11OGo4STY0NEcw?oc=5)
 
@@ -71,6 +81,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「青光眼」→ 原適應症</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMivgNBVV95cUxPMXdpcFZodXdjOFF1R3lOQ3dhX3BYb0pjS2ZjSDg3UTh2SndLMzhnMWNjWVluSVVvM3MtQ1VmeVVmaEFfVDJ0b1FvQWIxX1dwMUxINzlsdjZCeGVubXdITkJ4Skc5MzNuc0JHNEJhWGpSeEx1U0ZDaHQwWTZubjhCX2JtbjE5a3c4S2dwSmcwcXN6b25HSGdyZEtaUWdJQXl0bU40RGo5Uk5vY2hUSTRWck1wc21HdmZzcnFjS0NxSnNyVDlzX0R0YjVjZmwtYWsxNUtMLVhrdjJIalE4Mmw3b3R6bkd1QlE0SjdWZS01OE45R1hTR2lFVm1iNkhQMDh5Vm9Eb3lYdFY3WTA0QW9pTGFpendVRDBfRkxhbHQydlJOU21pZUlQcW1CdEk4R21IbGF2NTI3TzcxMFV6cVBpdzRWSGdSMThBOEozZ3pKR19kVGp2VjBubmpRTWxSY0Rod25mQUE1ZXBKMWRBRW9nM1pzS2IteE5LdlQwS0VvTEFXYjVPSldjV2RBMG8wUkxmLWlqYWpZYjdWWmNYMkx0U0cwbG9DVGVkTmV6bS1TN2JzQThBZ1NucmdSSmlfZw?oc=5)
+
+---
+
+### [冷氣團南下氣溫驟降！心血管疾病發作率增 國健署籲：早晚盡量待室內 | 聯合新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wUm5EcDhIRElGcl9aVE9yWWR4ZjdYRG5qQ1BfUXhjX2ZmWmJmaTRNVnF6MGs5LXdzeVktYUEtXzBmajlESlRya21yMEJzOFpiV1hFT0lB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wUm5EcDhIRElGcl9aVE9yWWR4ZjdYRG5qQ1BfUXhjX2ZmWmJmaTRNVnF6MGs5LXdzeVktYUEtXzBmajlESlRya21yMEJzOFpiV1hFT0lB?oc=5)
 
 ---
 

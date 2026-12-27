@@ -196,6 +196,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [奕起聊健康 &sol; 晚期存活率不到10% 「沉默癌症」胃癌](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9abzZTc19EMVk5dHZBLWl5Z3lGRWtUMTZ4eUxDNHNhWUw1N0lZQURnZzM5akNyMnpENUtJRGRCQ2NzNWlrbTFyZ2IwZWRGNTVmUHNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">胃癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9abzZTc19EMVk5dHZBLWl5Z3lGRWtUMTZ4eUxDNHNhWUw1N0lZQURnZzM5akNyMnpENUtJRGRCQ2NzNWlrbTFyZ2IwZWRGNTVmUHNR?oc=5)
+
+---
+
 ### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究釐清純素與癌症風險](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
 
 2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
 
 來源: [理財週刊](https://news.google.com/rss/articles/CBMicEFVX3lxTE5nOUtETmtWM3k1TTl4ZWVkeFh0OXBHY2JGckxraTNDSEJaaThkWlU5eEtGbzV4dXd6RzBGN3VDYWFWM2RwRDRQMWFuV3JqcXBHSW16Undyb1JwWlJqV2ZFRkNXRm16M3B2X0xYTzdjY1o?oc=5)
-
----
-
-### [討論牆 | 選手癌症復發！熊仔親揭抗癌故事 《大嘻哈時代3》暖心安排曝光 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fbERyeXo2LVozczhQdE1aM2xJVXRKWGJxZFREYnVvWGVsZ3hCRHJGNTBzOF9mem90VHNMcURvd3plcGl4SFhOeVBVUlExa2F3S2VyemYtMHVTZWp1ZHZKbzRzZWE?oc=5)
-
-2026-12-19 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fbERyeXo2LVozczhQdE1aM2xJVXRKWGJxZFREYnVvWGVsZ3hCRHJGNTBzOF9mem90VHNMcURvd3plcGl4SFhOeVBVUlExa2F3S2VyemYtMHVTZWp1ZHZKbzRzZWE?oc=5)
 
 ---
 

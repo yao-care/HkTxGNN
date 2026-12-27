@@ -3,9 +3,9 @@ layout: default
 title: "血管疾病 (vascular disease) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "血管疾病 (vascular disease) 的相關健康新聞報導。24 則新聞、6 個相關藥物。"
+description: "血管疾病 (vascular disease) 的相關健康新聞報導。26 則新聞、6 個相關藥物。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 血管疾病 (vascular disease) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="血管疾病 (vascular disease) 有什麼相關新聞？">
-<strong>血管疾病 (vascular disease)</strong> 目前有 <strong>24 則</strong>相關新聞報導，6 個相關藥物。
+<strong>血管疾病 (vascular disease)</strong> 目前有 <strong>26 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,23 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（24 則）
+## 相關新聞（26 則）
+
+### [低溫慎防心血管疾病 國健署提護心4招 洋蔥式穿搭、回暖再洗澡、胸痛速撥119](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5YnFzRldVUEh5OEVfdVZWc3lFTmdTNFBQeS1tXy1JVHRaeG83VVhXTXBOVTRhdFpJY2paRnNfUWhnekNyRnBiNTRta3JHLUhaT2c?oc=5)
+
+2026-12-27
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5YnFzRldVUEh5OEVfdVZWc3lFTmdTNFBQeS1tXy1JVHRaeG83VVhXTXBOVTRhdFpJY2paRnNfUWhnekNyRnBiNTRta3JHLUhaT2c?oc=5)
+
+---
+
+### [冷氣團南下氣溫驟降！心血管疾病發作率增 國健署籲：早晚盡量待室內 | 聯合新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wUm5EcDhIRElGcl9aVE9yWWR4ZjdYRG5qQ1BfUXhjX2ZmWmJmaTRNVnF6MGs5LXdzeVktYUEtXzBmajlESlRya21yMEJzOFpiV1hFT0lB?oc=5)
+
+2026-12-25
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wUm5EcDhIRElGcl9aVE9yWWR4ZjdYRG5qQ1BfUXhjX2ZmWmJmaTRNVnF6MGs5LXdzeVktYUEtXzBmajlESlRya21yMEJzOFpiV1hFT0lB?oc=5)
+
+---
 
 ### [冷氣團南下氣溫驟降！心血管疾病發作率增 國健署籲：早晚盡量待室內](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pVUlUWURRRTBfUmk0bmxlUHozWjgxZWt2ZVROZV9GNnNtOHZ0RFVnY0RIY21DMHlMc2tLTllwTjRzam93XzZYV0U2UTFlX1ZP0gFWQVVfeXFMTzFFMkNXb0pzVXRFeWhfRnhYZ1AxR0dMT3BuTWlLaUtHdy1xaWdtT0ZxVXBTVnVsOU9saWpkd1lSNFhwRTl0NVhmTm1INmRsRXJRRFBnNHc?oc=5)
 

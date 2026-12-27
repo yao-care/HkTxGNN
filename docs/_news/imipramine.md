@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Imipramine 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/imipramine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Imipramine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Imipramine 有什麼相關新聞？">
-<strong>Imipramine</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Imipramine</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/imipramine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [香港飲食習慣︱港人狠批「食飯撈汁」好低賤？網民︰有錢都改唔到！盤點4大港人吃飯強迫症習慣 - UHK 港生活](https://news.google.com/rss/articles/CBMipgRBVV95cUxNaUM5TXJvSE5OUVdIMTM3LUVEMm8xenJhOGNoYUNOOGdhYWprbEpBeUZYaG5KcGY5RmpjZTJlckdCZ2o5SlkwdDZEQ2Q0Q0pRMkQxWkhHenNvakIySHE4OFpqM1RibXlhcnMtSm5DTmFDU2V4ZGg2OUdPYkxLRUFYNEY2RDNYNFV4ZVFPcmtULUNZVnhabHZuYi1GQVNtOEhhem04dTU5M3FkbVRLRWY2bEZaRnRrOTRBaS1URnNySnBmRzBxZnlaMTl1dWtVQURpV1hsbjVidkdxWHNjMW90ZmhKMHo5N1dfSm50S3VYYU9JSVAxS2txRU40UU9qU3YybmZJSDl4RUFUWDdrN3BuUFh0N2RfQlpnV2xuMzh1QlBVZHFsZEgtSjdpSGpGbVUxVDVUZjQ0N3FERG1kSUVFX0ZTc290RjQxV3pLbWtxZTRLTmtDUk1uZ3QwbDkyM0lPLS1ONzcycjBQNjhaczBFSG1hekhWaWhMVHNHcWd2d2dvUk5QNXdISHlEM2gwVmNfSUNhNnVyay14NGNtc2tEYTQ4MWU2WHlVd2dNQmhNQndncjdtTkhOUlg1ZXJGZktWSUFMc0FNLTIyT1AyZUptdDcwYUNQczloVUJwOUlkTmgtMV9CNnRnME9VTmJiNTRpRXcxUjctc0dKQTVmX3lkMGE3NVFYTWRyaWdBZkM4SG5IaWhFeUVHak1feUU5RjNEeWIxUmZB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">強迫症</span>
+
+<span class="news-basis">對應：「強迫症」→ 預測適應症「強迫症 (obsessive-compulsive disorder)」（L5）</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMipgRBVV95cUxNaUM5TXJvSE5OUVdIMTM3LUVEMm8xenJhOGNoYUNOOGdhYWprbEpBeUZYaG5KcGY5RmpjZTJlckdCZ2o5SlkwdDZEQ2Q0Q0pRMkQxWkhHenNvakIySHE4OFpqM1RibXlhcnMtSm5DTmFDU2V4ZGg2OUdPYkxLRUFYNEY2RDNYNFV4ZVFPcmtULUNZVnhabHZuYi1GQVNtOEhhem04dTU5M3FkbVRLRWY2bEZaRnRrOTRBaS1URnNySnBmRzBxZnlaMTl1dWtVQURpV1hsbjVidkdxWHNjMW90ZmhKMHo5N1dfSm50S3VYYU9JSVAxS2txRU40UU9qU3YybmZJSDl4RUFUWDdrN3BuUFh0N2RfQlpnV2xuMzh1QlBVZHFsZEgtSjdpSGpGbVUxVDVUZjQ0N3FERG1kSUVFX0ZTc290RjQxV3pLbWtxZTRLTmtDUk1uZ3QwbDkyM0lPLS1ONzcycjBQNjhaczBFSG1hekhWaWhMVHNHcWd2d2dvUk5QNXdISHlEM2gwVmNfSUNhNnVyay14NGNtc2tEYTQ4MWU2WHlVd2dNQmhNQndncjdtTkhOUlg1ZXJGZktWSUFMc0FNLTIyT1AyZUptdDcwYUNQczloVUJwOUlkTmgtMV9CNnRnME9VTmJiNTRpRXcxUjctc0dKQTVmX3lkMGE3NVFYTWRyaWdBZkM4SG5IaWhFeUVHak1feUU5RjNEeWIxUmZB?oc=5)
+
+---
 
 ### [美國企業輕忽強迫症 醫療與隱形成本每年虛耗 510 億美元 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNSDdxNGJOV3pYMlRQZUhiblI2cF9MOHhkQlVZaHA1UlVKVXhFekRKbEZBenJwd3V5dF91akgycDJOSVl0Uk5BQmZ0MHhySDhpbHZyUUp0cmF3a0U2RFZEcnBYQ3k1SWRsNThlQlcyUnhEdUNNb1NkSGlCRnlnQ1J1VzdJQWhxYW5NUVItdHJ3R09aQ1BVRGQtN2ZBU3hXQV90NENLZ2FsVzFPZnZvUzYzRTNjX3Z0V2xEWU9vcnRQOHpETmpxQlRpOFVpeGZTNFdqNDc0b1gtWkNTRmVuQmNpdlJlZGdRQkNNZW01OXBNYzRBUE1qelN3cC03WF9xMVdnS2FhdHF5LWlHM1NCVG0wckFPR1UycFFCWmYxSEdteUs4aW1PTE12NG1IYXQzWXU2Y3l4MVZGLUZVWG5rMFRZNUxrSHQ4b08zZC11TElqazdzVUZUWUVYOUJkaE5jZ0FFTVFv?oc=5)
 

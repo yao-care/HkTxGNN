@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Atosiban 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/atosiban/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Atosiban 相關新聞
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-26
 <li>先天性毛髮稀疏伴粟丘疹 (congenital hypotrichosis milia)</li>
 <li>禿髮 (alopecia)</li>
 <li>頭皮單純性毛髮稀疏 (hypotrichosis simplex of the scalp)</li>
-<li class="indication-matched">vascular disease<span class="indication-tag">📰 血管疾病</span></li>
+<li class="indication-matched">vascular disease<span class="indication-tag">📰 血管病</span></li>
 <li>瀰漫性圓禿 (diffuse alopecia areata)</li>
 <li>arterial thoracic outlet syndrome</li>
 <li>venous thoracic outlet syndrome</li>
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 相關新聞（50 則）
+
+### [低溫慎防心血管疾病 國健署提護心4招 洋蔥式穿搭、回暖再洗澡、胸痛速撥119](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5YnFzRldVUEh5OEVfdVZWc3lFTmdTNFBQeS1tXy1JVHRaeG83VVhXTXBOVTRhdFpJY2paRnNfUWhnekNyRnBiNTRta3JHLUhaT2c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5YnFzRldVUEh5OEVfdVZWc3lFTmdTNFBQeS1tXy1JVHRaeG83VVhXTXBOVTRhdFpJY2paRnNfUWhnekNyRnBiNTRta3JHLUhaT2c?oc=5)
+
+---
+
+### [冷氣團南下氣溫驟降！心血管疾病發作率增 國健署籲：早晚盡量待室內 | 聯合新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wUm5EcDhIRElGcl9aVE9yWWR4ZjdYRG5qQ1BfUXhjX2ZmWmJmaTRNVnF6MGs5LXdzeVktYUEtXzBmajlESlRya21yMEJzOFpiV1hFT0lB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wUm5EcDhIRElGcl9aVE9yWWR4ZjdYRG5qQ1BfUXhjX2ZmWmJmaTRNVnF6MGs5LXdzeVktYUEtXzBmajlESlRya21yMEJzOFpiV1hFT0lB?oc=5)
+
+---
 
 ### [冷氣團南下氣溫驟降！心血管疾病發作率增 國健署籲：早晚盡量待室內](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pVUlUWURRRTBfUmk0bmxlUHozWjgxZWt2ZVROZV9GNnNtOHZ0RFVnY0RIY21DMHlMc2tLTllwTjRzam93XzZYV0U2UTFlX1ZP0gFWQVVfeXFMTzFFMkNXb0pzVXRFeWhfRnhYZ1AxR0dMT3BuTWlLaUtHdy1xaWdtT0ZxVXBTVnVsOU9saWpkd1lSNFhwRTl0NVhmTm1INmRsRXJRRFBnNHc?oc=5)
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「禿頭」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
 
 來源: [噓！星聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xQ3lTMmpzM0JtS1J0NDZmTl9VY2JHMTdpYlhuTFpOcTBHZnlST29rdnJtRXhRa2dFem81eF9ITUIwdXQ4YkpGY29CcWNSa3hRX2dhcG1odDlmd9IBX0FVX3lxTE5HRDEySUJzdms3Q0lwbzJCLW4yc2VEYlRJWjRjTnRNVjBoQ2RLVW9CbkFlbWdOVktEQzlSRkE1OENzLWRZbWhWODJqeWl5cGhiRU1GQ1F1LWdFSmVCTjJF?oc=5)
-
----
-
-### [【心血管疾病】醫卓所推臨牀指引：慢性冠心病先用藥改生活習慣 忌直接「通波仔」](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">冠心病</span> <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
-
-來源: [明報健康網](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
-
----
-
-### [醫卓所就心血管疾病風險評估及「通波仔」應用發布臨床指引 - Now 新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFByeU96MWdPMnFIRnBzTE9tNmZXVzEzdklzMFg5UmdXZkxqXzRuWkpsVlZrVERGZVUwaDlsRFJXdVZIWmxrMXQ3enAzZWNrV2FxaVp4N1pfVzEzcEV1ZUEtNTFR?oc=5)
-
-2026-11-30 <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
-
-來源: [Now 新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFByeU96MWdPMnFIRnBzTE9tNmZXVzEzdklzMFg5UmdXZkxqXzRuWkpsVlZrVERGZVUwaDlsRFJXdVZIWmxrMXQ3enAzZWNrV2FxaVp4N1pfVzEzcEV1ZUEtNTFR?oc=5)
 
 ---
 

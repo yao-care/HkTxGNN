@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Orphenadrine 有什麼相關新聞？">
-<strong>Orphenadrine</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Orphenadrine</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/orphenadrine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（22 則）
 
 ### [討論牆 | 台大公衛研究 女患思覺失調 乳癌子宮頸癌篩檢率低 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE51LVNWeUJfWlB1Y2VRMWF5RmtHcFBMaHB0bkRlSkw3eXpvcnQ2aWp6RC00UUdyRE55aEw2d2lTQUNaRElIMlZMcHBuUFFPcWNXdWFUNGRHSUhhT2plQV81UThGYW0?oc=5)
 
@@ -58,6 +58,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「思覺失調」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
 
 來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE93a0pSQ2JGbDllcTdwQ1o4MVFBcHV3MlVfZWxFVEp1SDdaandINHF5cUYxSGNrZzMtdTFxV1NkRnAxTk56RS1wSHhTWHZESjQ3c2c?oc=5)
+
+---
+
+### [討論牆 | 台大公衛：思覺失調女性癌篩率偏低(圖) - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0ybXFwMnZlbEVaOFJyT0VTcUZLNlY2OTRzU1ota19GWl9oRGQ1TmJCUndfRHJic2J0N0VCbnNwNVpDaF9PMEVjMDdnWng0bHQ3SnpsT0YzVzZBY19jMHJKenZQTUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">思覺失調</span>
+
+<span class="news-basis">對應：「思覺失調」→ 預測適應症「思覺失調症 (schizophrenia)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0ybXFwMnZlbEVaOFJyT0VTcUZLNlY2OTRzU1ota19GWl9oRGQ1TmJCUndfRHJic2J0N0VCbnNwNVpDaF9PMEVjMDdnWng0bHQ3SnpsT0YzVzZBY19jMHJKenZQTUE?oc=5)
 
 ---
 

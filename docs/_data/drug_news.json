@@ -145,12 +145,12 @@
     {
       "url": "/news/aliskiren/",
       "title": "Aliskiren 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/cerebrovascular-disorder/",
@@ -321,12 +321,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Apomorphine 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調 (schizophrenia) 相關新聞",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/aprepitant/": [
@@ -396,7 +396,7 @@
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/atomoxetine/": [
@@ -423,14 +423,14 @@
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "脫髮 (alopecia) 相關新聞",
+      "url": "/news/vascular-disease/",
+      "title": "血管疾病 (vascular disease) 相關新聞",
       "count": 26
     },
     {
-      "url": "/news/vascular-disease/",
-      "title": "血管疾病 (vascular disease) 相關新聞",
-      "count": 24
+      "url": "/news/alopecia/",
+      "title": "脫髮 (alopecia) 相關新聞",
+      "count": 26
     }
   ],
   "/drugs/avapritinib/": [
@@ -703,12 +703,12 @@
     {
       "url": "/news/bromocriptine/",
       "title": "Bromocriptine 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調 (schizophrenia) 相關新聞",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/budesonide/": [
@@ -826,12 +826,12 @@
     {
       "url": "/news/capecitabine/",
       "title": "Capecitabine 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/gastric-cancer/",
       "title": "胃癌 (gastric cancer) 相關新聞",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/capmatinib/": [
@@ -1216,12 +1216,12 @@
     {
       "url": "/news/citalopram/",
       "title": "Citalopram 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "強迫症 (obsessive-compulsive disorder) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/cladribine/": [
@@ -1306,13 +1306,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     }
   ],
@@ -1747,12 +1747,12 @@
     {
       "url": "/news/desvenlafaxine/",
       "title": "Desvenlafaxine 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "強迫症 (obsessive-compulsive disorder) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/dexketoprofen/": [
@@ -1987,13 +1987,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     }
   ],
@@ -2050,12 +2050,12 @@
     {
       "url": "/news/duloxetine/",
       "title": "Duloxetine 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "強迫症 (obsessive-compulsive disorder) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/dupilumab/": [
@@ -2156,12 +2156,12 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 38
+      "count": 50
     },
     {
       "url": "/news/heart-failure/",
-      "title": "心臟衰竭 (heart failure) 相關新聞",
-      "count": 13
+      "title": "心衰竭 (heart failure) 相關新聞",
+      "count": 17
     }
   ],
   "/drugs/entacapone/": [
@@ -2358,13 +2358,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -2428,12 +2428,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Felodipine 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/fenbendazole/": [
@@ -2651,12 +2651,12 @@
     {
       "url": "/news/flupentixol/",
       "title": "Flupentixol 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調 (schizophrenia) 相關新聞",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/flutamide/": [
@@ -3053,13 +3053,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -3101,16 +3101,16 @@
     {
       "url": "/news/imipramine/",
       "title": "Imipramine 相關新聞",
-      "count": 4
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "強迫症 (obsessive-compulsive disorder) 相關新聞",
+      "count": 3
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
       "count": 2
     }
   ],
@@ -3360,19 +3360,19 @@
     {
       "url": "/news/labetalol/",
       "title": "Labetalol 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/lacosamide/": [
     {
       "url": "/news/lacosamide/",
       "title": "Lacosamide 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/insomnia/",
@@ -3382,7 +3382,7 @@
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "強迫症 (obsessive-compulsive disorder) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/lactose/": [
@@ -3513,13 +3513,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     }
   ],
@@ -3708,12 +3708,12 @@
     {
       "url": "/news/loxapine/",
       "title": "Loxapine 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調 (schizophrenia) 相關新聞",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/lurbinectedin/": [
@@ -3852,13 +3852,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -4353,13 +4353,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     }
   ],
@@ -4447,12 +4447,12 @@
     {
       "url": "/news/orphenadrine/",
       "title": "Orphenadrine 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調 (schizophrenia) 相關新聞",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -4544,12 +4544,12 @@
     {
       "url": "/news/paliperidone/",
       "title": "Paliperidone 相關新聞",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調 (schizophrenia) 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/psychotic-disorder/",
@@ -4927,12 +4927,12 @@
     {
       "url": "/news/pramipexole/",
       "title": "Pramipexole 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調 (schizophrenia) 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -5090,12 +5090,12 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 38
+      "count": 50
     },
     {
       "url": "/news/heart-failure/",
-      "title": "心臟衰竭 (heart failure) 相關新聞",
-      "count": 13
+      "title": "心衰竭 (heart failure) 相關新聞",
+      "count": 17
     }
   ],
   "/drugs/pyrazinamide/": [
@@ -5255,13 +5255,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -5436,12 +5436,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Ropinirole 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調 (schizophrenia) 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -5463,12 +5463,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine 相關新聞",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調 (schizophrenia) 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -5597,12 +5597,12 @@
     {
       "url": "/news/selegiline/",
       "title": "Selegiline 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調 (schizophrenia) 相關新聞",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/sennosides/": [
@@ -5791,12 +5791,12 @@
     {
       "url": "/news/sulpiride/",
       "title": "Sulpiride 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調 (schizophrenia) 相關新聞",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/sunitinib/": [
@@ -5895,7 +5895,7 @@
     {
       "url": "/news/vascular-disease/",
       "title": "血管疾病 (vascular disease) 相關新聞",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -5905,7 +5905,7 @@
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/cerebral-infarction/",
@@ -6069,12 +6069,12 @@
     {
       "url": "/news/ticagrelor/",
       "title": "Ticagrelor 相關新聞",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/vascular-disease/",
       "title": "血管疾病 (vascular disease) 相關新聞",
-      "count": 24
+      "count": 26
     }
   ],
   "/drugs/ticarcillin/": [
@@ -6238,12 +6238,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost 相關新聞",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/vascular-disease/",
       "title": "血管疾病 (vascular disease) 相關新聞",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/glaucoma/",
@@ -6255,7 +6255,7 @@
     {
       "url": "/news/trazodone/",
       "title": "Trazodone 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/phobic-disorder/",
@@ -6265,7 +6265,7 @@
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "強迫症 (obsessive-compulsive disorder) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tretinoin/": [
@@ -6294,12 +6294,12 @@
     {
       "url": "/news/triamterene/",
       "title": "Triamterene 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/trifarotene/": [
@@ -6393,12 +6393,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Valsartan 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "高血壓 (hypertension) 相關新聞",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/vancomycin/": [
@@ -6507,13 +6507,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -6674,12 +6674,12 @@
     {
       "url": "/news/zuclopenthixol/",
       "title": "Zuclopenthixol 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調 (schizophrenia) 相關新聞",
-      "count": 21
+      "count": 22
     }
   ]
 }
