@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Propafenone 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/propafenone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Propafenone 相關新聞
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（50 則）
+
+### [寒流後睡覺枕頭越墊越高？夜咳、躺平就喘 中醫師提醒留意心衰竭警訊](https://news.google.com/rss/articles/CBMiywJBVV95cUxPT3o5My1zWE1zN1FBZnc3eGZEclloeWUweHZSdjJXLS1sTWo2c3B4LVp3TFdfZ1IyZ3JZNUY5RzhoSC02bE5hOWJ5TklaeGVKVjdjcVlOZkJFeXAyYUVUQmJEdGFsalFZV0VfbTR4THp0cy1TS21jMUhzMnZ6TkdjbTJ3TGtpZFVTdzZ6WVJrM011MkltLXhfWElHUXJFbzRTUDRpUzg3MklIYXhsZ2lXcXduWW5pX21kbUlQMVRmc3Q4T2s0NGtTQlo2UWFsSjdLend0LWVaRGVNb3pndFFwb09zWVBGa1otUkhGMk81NU43RGhBZjdadG1KWURXNGhXM3JwZGhMT0Y3NlFrWEpjZmdSeVNJWmV5eDBScHZsZE43SjlHR2laUXBrTVFtXzVQUUxJcmhWVjBtXzVzZW0xM1o5NUhFX1FqRDZn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">心衰竭</span>
+
+<span class="news-basis">對應：「心衰竭」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
+
+來源: [https://www.yesmedia.com.tw/](https://news.google.com/rss/articles/CBMiywJBVV95cUxPT3o5My1zWE1zN1FBZnc3eGZEclloeWUweHZSdjJXLS1sTWo2c3B4LVp3TFdfZ1IyZ3JZNUY5RzhoSC02bE5hOWJ5TklaeGVKVjdjcVlOZkJFeXAyYUVUQmJEdGFsalFZV0VfbTR4THp0cy1TS21jMUhzMnZ6TkdjbTJ3TGtpZFVTdzZ6WVJrM011MkltLXhfWElHUXJFbzRTUDRpUzg3MklIYXhsZ2lXcXduWW5pX21kbUlQMVRmc3Q4T2s0NGtTQlo2UWFsSjdLend0LWVaRGVNb3pndFFwb09zWVBGa1otUkhGMk81NU43RGhBZjdadG1KWURXNGhXM3JwZGhMT0Y3NlFrWEpjZmdSeVNJWmV5eDBScHZsZE43SjlHR2laUXBrTVFtXzVQUUxJcmhWVjBtXzVzZW0xM1o5NUhFX1FqRDZn?oc=5)
+
+---
 
 ### [打牌怕吵鄰居 「心臟病」竟改用1招叫牌！網笑：根本邪教](https://news.google.com/rss/articles/CBMi1gJBVV95cUxPVE1YUW1UOHdhd3JDX3FlMDFXajVDUk1KcURnN210ZGt1YlZ0TGUyaG5iSVJ5MlhWUHJFb0JSWWxuUWxXQXlnVVJ3RHBXdFJfdHRGY3dUdXRDU3JJUE1ZVnFVTVc2SGNIczN4bTlXUEdHdzQ0cC1RNVM2bDROMHBENTFvX1VKekFsZkM4T1RlX3RQSU9Qc2ROSVotSTEwVngzZkw2bzJxSnQtalpKV2pjWFJXeTZSeEFFTGVBWVJKWXQ5OUNBUzhZS09PdUwwQUhBZ1RIOTFZdjNCa09SblB3bXQ2a2ZhRW4wS25kQmRyZVVIa2MtUFQ2bTExSy0tcHoySW9idlVBWlE3RF9abVJTeG05WkhwQmZ1b0JDZ0RNUU1SSUtVYVlwdXF3NEpwR0wzZTNZVUI1QnlEZkUyZEhLU0Q4MEx1ZkFOQ25CSHRXNTRJTWE5cGc?oc=5)
 
@@ -147,6 +157,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「心臟病」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxPUFdVVE5WMVRJWFhoR1VyUEF4U0VmUlFfekNreUZiemxFQ0JlZUw3SWhzbTRGQnBzd1I3dXlzNk52Um9WcnFfNlVSaEFuamF1YndkTzRPdGV3UEVsb1BoN2c3SG9QQmN0dFFWb05EZFBldGNYV0hNUmQ3d2FlZThNYWZtRDctRWFSMWZaa1llZnVQMXp2UktYM0loOHFnX0Vja09JSGstVk1vSDNsMlBxMUVtTERHQW5vOHdLYzNyZVd1N2NOYWRvMmJFSFhVSjJud1F4UmloQklSVUFmN2owVmJxd2o2UVN2aVc2TjdEQzRLc1E3Nkp3OGxqZUJ3V25yNVNOMVZiMG83Mk9qbXdxOG9kRGxGc3Q2VlBLMDlvdGNxWExJYWFGOC1jUjUtekVNZWphTDdLbWl1VzRMbTdPUEtUYmdPNzU3a280dk9UemlyeUw1c19MUFdHdVFnRVVaY1h5cFBtSDZKM0p5UmNHY0FZbnVUWm9YLVdicGJQeElFOXpGNi03dFJmVlZOeDExVjd3TnhhTmZidw?oc=5)
+
+---
+
+### [假期狂歡成慢性病危機 醫護示警心衰竭常在節後48小時發作 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuwJBVV95cUxObFRfSkR5cmx4VXRvVERNdXcweEs4QzNlZkRwbmFEa3UwbDFjTExiR3IySEsyMnVnNmpZWGxTSlBscEItRE5iRkcycjZQZUJwTUh1SGE1UDZiOFFsUHRLdmJUdVdRSldPU1VvSDhvbXBNQjF6b1BSZzgxYy01WXR4OEVYV3p0NVVyeWthWnNxb0RBN3FKVzV0LWcxTDd0c2VMRDFCcDVVS1JSRFRBemVoc01DNWJxbXpDNVh4MEN5OGxOTHBBcmhtdjVYb3BEZnEzYXVyeW1kcVRYQzVJOWxYbzQtOHoxWWktcUI0amRaa2wzekJadkc1NlN2d21VU3pVZFROU19MUlMtY1d3VVdsUGdERHJlZjlTQkpwMXFWaE5DeWp1dkgxRUtFVXBNdmJRbHJxdzY3MzhBSjA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心衰竭</span>
+
+<span class="news-basis">對應：「心衰竭」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuwJBVV95cUxObFRfSkR5cmx4VXRvVERNdXcweEs4QzNlZkRwbmFEa3UwbDFjTExiR3IySEsyMnVnNmpZWGxTSlBscEItRE5iRkcycjZQZUJwTUh1SGE1UDZiOFFsUHRLdmJUdVdRSldPU1VvSDhvbXBNQjF6b1BSZzgxYy01WXR4OEVYV3p0NVVyeWthWnNxb0RBN3FKVzV0LWcxTDd0c2VMRDFCcDVVS1JSRFRBemVoc01DNWJxbXpDNVh4MEN5OGxOTHBBcmhtdjVYb3BEZnEzYXVyeW1kcVRYQzVJOWxYbzQtOHoxWWktcUI0amRaa2wzekJadkc1NlN2d21VU3pVZFROU19MUlMtY1d3VVdsUGdERHJlZjlTQkpwMXFWaE5DeWp1dkgxRUtFVXBNdmJRbHJxdzY3MzhBSjA?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「心衰竭」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOVEVHeFpmV3NybEM0TlVxZ0ZRdXRpY0oteU9md05uSFdZVXplRFNPcGFRbVVUdFRhSnZ6NWl2eUZlUXBJaS1lRTZkeWlqWnFuOXBuYUdVVWxVdXI3MjluRUJfelJ2YjA4a09ad3ZuTUEtNUdoTFFicm5MQjU5cGNmdElCakF6MG9ROVRCSGxRcXNLa004MlY5UzdjdHJScnBueWFIWjZialZVaTNPRk5VNzFEZXJDRXZ4YmZWSzRndjNmZjFLWHp3TmFfc1g0clZqck9yZjEtUG5pWGViaGNyTTk1dFdjZlFESElETFRCX3ZvSU9zMl81cTVPazlEeGs1NzEtaWp1dExZY21JUmlnYUU4V2xMNjlGOFNCREtDRDRUelU1cEQ5UUo0T3FDY1g0WVQyTjdvcGN0UDZXaTR1NGV2bG5HVTZGUks2LUxhWU1hZ3hYN1pNY2hVNGVfY0hkVUpQdGd3YkN1T1Babk85b1NneDM?oc=5)
-
----
-
-### [肯亞成千兒童罹風濕性心臟病 慈善組織攜手醫院補貼百萬手術費 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
-
-2026-12-15 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
-
----
-
-### [倫敦研究利用人工智能和運動捕捉技術揭示心臟運動與心臟病風險的關聯](https://news.google.com/rss/articles/CBMiYEFVX3lxTE56bXdXaDR3QmNHRThHWDBHR0g0R1VDNmNzUC1PNFlIU1dYdUZvMFd0NmIxNk1aUEZ0Smd0VlNTM2RITTJRMm4xVUF2b0hmSVVrVEZxTWQ1c2kxQWs2WnRxdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「arrhythmogenic right ventricular cardiomyopathy」（L4）</span>
-
-來源: [TechRitual](https://news.google.com/rss/articles/CBMiYEFVX3lxTE56bXdXaDR3QmNHRThHWDBHR0g0R1VDNmNzUC1PNFlIU1dYdUZvMFd0NmIxNk1aUEZ0Smd0VlNTM2RITTJRMm4xVUF2b0hmSVVrVEZxTWQ1c2kxQWs2WnRxdw?oc=5)
 
 ---
 

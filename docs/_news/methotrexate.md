@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Methotrexate 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Methotrexate 相關新聞
@@ -40,6 +40,56 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（50 則）
+
+### [健保1月1日起擴大給付4項藥品 涵蓋淋巴瘤、白血病、糖尿病、多囊性腎臟病](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">淋巴瘤</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
+
+---
+
+### [迎2027健保新制！淋巴瘤、血癌、糖尿病與腎臟病用藥擴大給付](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ObERGZ3VPckplMHMtdkZmTFNGcnk4WnZOMk1qdHBnMlFpQkN2aWZJcU1DUU9TWGlFLW1SZmpTdHpDQV9Ib21xSFpFRy0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">淋巴瘤</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ObERGZ3VPckplMHMtdkZmTFNGcnk4WnZOMk1qdHBnMlFpQkN2aWZJcU1DUU9TWGlFLW1SZmpTdHpDQV9Ib21xSFpFRy0?oc=5)
+
+---
+
+### [健保元旦新制來了！ 「瘦瘦針」放寬給付門檻、血癌給藥擴增 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVc3eXdaN0xYTV93T05telE2ckZXZklVc3Q0M013YzF2UXpRY1l3dlVZNUo3Q2VuTkhraW9mcDlHS2RHNUNQUHBIazJGc0t5UExSOFZ3cjZtTFQ0N296YkZOSUl1NzF3eDVsZjBXd29IdGl0aXpOUG1Ya3hJQm5zYlZReWlUaDF0MUdudQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVc3eXdaN0xYTV93T05telE2ckZXZklVc3Q0M013YzF2UXpRY1l3dlVZNUo3Q2VuTkhraW9mcDlHS2RHNUNQUHBIazJGc0t5UExSOFZ3cjZtTFQ0N296YkZOSUl1NzF3eDVsZjBXd29IdGl0aXpOUG1Ya3hJQm5zYlZReWlUaDF0MUdudQ?oc=5)
+
+---
+
+### [健保藥品給付再擴大！淋巴瘤、白血病及糖尿病、腎病患者受惠](https://news.google.com/rss/articles/CBMifkFVX3lxTE9EZjN2QVJkZFFjT3lsMGdTWmNIYWt3RFM1b3JZbi1pNWliVnRSbnlINnpiM3hCaXRBZjItWU4wNmt4UnpGeEZjMUdDcU5YWXhkUy1ON3VHOEhHSFRUcWZobkJrUkRNQkdCMlQ1cW5RMnN6bktfemt5LVhmY0QtUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">淋巴瘤</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE9EZjN2QVJkZFFjT3lsMGdTWmNIYWt3RFM1b3JZbi1pNWliVnRSbnlINnpiM3hCaXRBZjItWU4wNmt4UnpGeEZjMUdDcU5YWXhkUy1ON3VHOEhHSFRUcWZobkJrUkRNQkdCMlQ1cW5RMnN6bktfemt5LVhmY0QtUQ?oc=5)
+
+---
+
+### [血癌、第二型糖尿病、腎臟病友有福了！健保明年元旦起擴大給付藥品 提升病患用藥可近性 - FTNN 新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkbTJGeGNDN3JRTm53UDNOT2YxR01Ya3ROVF9QeEs5RmJ3U3d5UXFQOWgwZF8wQkFrUkxndTQ2bl8xRW91TGF0T2lyYw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">第二型糖尿病</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [FTNN 新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkbTJGeGNDN3JRTm53UDNOT2YxR01Ya3ROVF9QeEs5RmJ3U3d5UXFQOWgwZF8wQkFrUkxndTQ2bl8xRW91TGF0T2lyYw?oc=5)
+
+---
 
 ### [前空姐17歲患血癌 遇甩髮、失禁怕難再跳舞 淚崩揭抗病低潮 附血癌8大潛在風險](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOd2tiYl8zTWFNV20tbjRwM2xuS1NjTmNETGNsX0xZXzN1eWgtYUZSMGhIN2xBbmxwRkU1SDdjRFhJUGpnQWxubGhkSWYteklPZXd3dGp5WWhwMnJ6TGQxdjZCb05rS1NlV0ZnT1VuZ1VPcGxhZFFSN0k4RXlCNzgycklXWFFTNkVzYlhsS2NqZEltaUdrbG1fZUV3bXNUVXFHU0J5ZS1GSnhWOHhtSnlRSjlaaExhMmhnQ25pZ1c4Rmd3eDUxWHZJMC1hbzRodllJOVlMekxsWnZGYjlvWUo3R3ZKLXIyV1RCYkNqZlBPX1Vrc1M1Q1hldTM4QnFESmVtbXpvZGhLUXJRRUM4ZzFXbzBrTjZ0eExCR0RuWmVGdkVXanl6QWd6Tkc5TFNrMm1vMGV3YVV1S011cDM1V2lSTHpneTViODJmQlhjaUViU1JfS1NxckU4?oc=5)
 
@@ -488,56 +538,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「風濕」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
-
----
-
-### [白血病治療策略轉向 專家提個人化用藥與停藥評估 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNelNlRWtVUEU2OHh4VjdOdTB2X0FXcEU1bGExMHVYaDRoN0t5NkVWLWQ4Z0djRmFFYWJ0X3hYMExfUDd1aEpxSWR1dmYyRWt4M0lqckp4NzZvei1NY0NIV2xuY0IybHhvTk04ZGhTcDA1OXZUNGRmczJ1dnA2M0FZSExQS2NQTXdMcldqQnR2SW40dzJMQWJqLVRNdFJVVmE1RTJGNTVfLVNjMU1nNFYxR0ZSOUtfckpKSnRNWU8ybHlRUWcyNDF4amRvM3N3WkJTQWxKV2NBWnpILW1Wc1ZfdjR4ZnhwSGZNUDJCekVILWlidlNlNDJUY3Zlay1zSGFJM0pnQnpaaHZUcU1nUzloaEEwZ3JGeFF3NDdfODdGNnhKR2pPd29GQXFkeGpxVHZSMlNhWW5NOGpFTkxTYVlHUktRRXJ4dmRZLXhDRWNiSnk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNelNlRWtVUEU2OHh4VjdOdTB2X0FXcEU1bGExMHVYaDRoN0t5NkVWLWQ4Z0djRmFFYWJ0X3hYMExfUDd1aEpxSWR1dmYyRWt4M0lqckp4NzZvei1NY0NIV2xuY0IybHhvTk04ZGhTcDA1OXZUNGRmczJ1dnA2M0FZSExQS2NQTXdMcldqQnR2SW40dzJMQWJqLVRNdFJVVmE1RTJGNTVfLVNjMU1nNFYxR0ZSOUtfckpKSnRNWU8ybHlRUWcyNDF4amRvM3N3WkJTQWxKV2NBWnpILW1Wc1ZfdjR4ZnhwSGZNUDJCekVILWlidlNlNDJUY3Zlay1zSGFJM0pnQnpaaHZUcU1nUzloaEEwZ3JGeFF3NDdfODdGNnhKR2pPd29GQXFkeGpxVHZSMlNhWW5NOGpFTkxTYVlHUktRRXJ4dmRZLXhDRWNiSnk?oc=5)
-
----
-
-### [【即時新聞】Incyte(INCY)血癌新療法試驗數據亮眼，獲華爾街肯定帶動股價上揚-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUW9RZ1B6UEx5UEtrMnJha2VCWF9ZSm1jRWwzOTVqZnJma3p1RjhfRk5FWnBYd3dEclNxcjJnRjRNS1F0RUJGTVZpcGRGM04wZy1rcHdicmdhci1uSXNVMnhwSnNJdFU2NWFfbVFZazlyamVja2xuYjFsY3pycFFmdWQyVQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUW9RZ1B6UEx5UEtrMnJha2VCWF9ZSm1jRWwzOTVqZnJma3p1RjhfRk5FWnBYd3dEclNxcjJnRjRNS1F0RUJGTVZpcGRGM04wZy1rcHdicmdhci1uSXNVMnhwSnNJdFU2NWFfbVFZazlyamVja2xuYjFsY3pycFFmdWQyVQ?oc=5)
-
----
-
-### [Arvinas公佈zaloblideg治療非霍奇金淋巴瘤的第一期臨床數據 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE4zRHlWSGNyVGZHZ2pPV0t2bDVaQ3N5QmJ1TTMtLVRGSG84RVBLeDc5cThMQTJaTksybFVYZmhLVzdZZGZ3aFB1aU05N2xMWHZMOUxHLTFwNzVpVmVhRENldFdMUEV5LUF5RmM3aTFpcEY?oc=5)
-
-2026-12-14 <span class="news-indication-tag">霍奇金淋巴瘤</span>
-
-<span class="news-basis">對應：「霍奇金淋巴瘤」→ 預測適應症「何杰金氏淋巴瘤 (Hodgkin's lymphoma) (Hodgkins lymphoma)」（L5）</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE4zRHlWSGNyVGZHZ2pPV0t2bDVaQ3N5QmJ1TTMtLVRGSG84RVBLeDc5cThMQTJaTksybFVYZmhLVzdZZGZ3aFB1aU05N2xMWHZMOUxHLTFwNzVpVmVhRENldFdMUEV5LUF5RmM3aTFpcEY?oc=5)
-
----
-
-### [動不動瘀青、發燒是白血病前兆？4 大急性血癌症狀與自測指南](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [Heho健康](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
-
----
-
-### [DNA甲基化結合機器學習 新工具數小時分類急性白血病 - PChome Online 新聞](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTZCVEFBbHVMRUgtZjN4M2pkU2lYOFZheldHTzZyNnNnV1VtTGxCWnFxSWdNZFk0WlVkQWh0cm5kYzVlbm5HQWx0MTdOQnBWVFhKTXZjeWhZYkZDYXdDSW1KV2VlNHBEZWxHTWREd2d2MWl6YVJGdXFlSlV6SXAwemMtbEV6S0E?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTZCVEFBbHVMRUgtZjN4M2pkU2lYOFZheldHTzZyNnNnV1VtTGxCWnFxSWdNZFk0WlVkQWh0cm5kYzVlbm5HQWx0MTdOQnBWVFhKTXZjeWhZYkZDYXdDSW1KV2VlNHBEZWxHTWREd2d2MWl6YVJGdXFlSlV6SXAwemMtbEV6S0E?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "精神病 (psychotic disorder) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "精神病 (psychotic disorder) 的相關健康新聞報導。11 則新聞、2 個相關藥物。"
+description: "精神病 (psychotic disorder) 的相關健康新聞報導。13 則新聞、2 個相關藥物。"
 permalink: /news/psychotic-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-28
 ---
 
 # 精神病 (psychotic disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="精神病 (psychotic disorder) 有什麼相關新聞？">
-<strong>精神病 (psychotic disorder)</strong> 目前有 <strong>11 則</strong>相關新聞報導，2 個相關藥物。
+<strong>精神病 (psychotic disorder)</strong> 目前有 <strong>13 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（13 則）
+
+### [馬偕醫大培育醫師科學家 探索抗精神病藥物心血管毒性新機轉 跨領域轉譯研究登國際頂尖期刊](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hTkhWRHRreGh2WEE5dkIyRk1lcVNDTWR4eHNLY2dNa3RWTTFDbzRIeE9GM0twbmRSaDQ5U0Q2VHRuNlF5MFV1cElR?oc=5)
+
+2026-12-28
+
+來源: [威傳媒](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hTkhWRHRreGh2WEE5dkIyRk1lcVNDTWR4eHNLY2dNa3RWTTFDbzRIeE9GM0twbmRSaDQ5U0Q2VHRuNlF5MFV1cElR?oc=5)
+
+---
+
+### [近3萬人健保大數據揭用藥風險 馬偕醫大破解抗精神病藥物心血管毒性機轉 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZVEs3U1R0QUFid01rSUYwQ25uOXV3Y0NwT3hiSmRWUUZIblVmcjh0aldacjBiblhLNTRjY3FpWFpsaTJnQUJZVjFoQlFPV3BobjdENDRoc1dTRE40am9JQXk4SHJWdw?oc=5)
+
+2026-12-28
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZVEs3U1R0QUFid01rSUYwQ25uOXV3Y0NwT3hiSmRWUUZIblVmcjh0aldacjBiblhLNTRjY3FpWFpsaTJnQUJZVjFoQlFPV3BobjdENDRoc1dTRE40am9JQXk4SHJWdw?oc=5)
+
+---
 
 ### [葵涌醫院新大樓開幕 「治療村」助精神病患 陳健波：是香港的進步](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNZUdwUWZqU01Eb1dGV2VNbzlvX1pkMDJmRGdsdVQ0bEhLY0tqRk1sLTlpZEVrUEdCUFFSVjNxUjd5cV9OVklxWldXcGZjQlhKRUQ3dDBTc1hSYUhLbXdDM1ljY1BIeDltSVh2ZlhPQ1B2UFprUS14OEstNWFUUUhLdk5lcHJUcWZuT1NlQ1ZhUnNFb1JzNUZhY0QxY2Y1ZHNEYzNGNGhpNWZiaml3YTVGdFRNc0F6WHh6UkUxWFNFVkwxQ2hTQVhFbVBxUlVUR2ZKV0QwVGVLMkxZVG9SLWV5eTdGN1dMVWFVbnAzMjl5OWdXQ2F1YmhOVnh4c056VXhFandXRlpuZFBUTkpEd3pTWXQ0YkdLaWRxTzZ3cVh5RUJveXFKZlhpdmxDZWtOSnpNMm10WmE2M1dxZDI4STRodXZFbGVqdW1pLS1lWlB0OEV5VW8?oc=5)
 

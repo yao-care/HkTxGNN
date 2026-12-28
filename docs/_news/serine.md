@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Serine 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/serine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Serine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Serine 有什麼相關新聞？">
-<strong>Serine</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Serine</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/serine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
 
 ### [關燈滑手機恐誘發青光眼！56歲婦眼壓飆破60險失明](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TZ3BndE92NWtsSFo2U1VrU0p5bFZHZWhWWVd0ZDhnbmp1TXBqSmt3Um9ld1IxbExPay1tLWpnQzcxX3pwdnBQSy11OGo4STY0NEcw?oc=5)
 
@@ -109,6 +109,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「青光眼」→ 原適應症</span>
 
 來源: [TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxNZFRJLXQwV0VtT1Bqb2o1ZGZUWVdjbnNkbjNvSE14OXJEeGlRdGJDYWJCWWY1aFRvVHp6RVhSUlQxRmVPajJvbFFSenVKRnhZZmFoek1yTlZpT05WVmFXMmlIdm5zQ180elYwTldfdzZROEhaWVBaOVhvamZKS2hLX2V4Tm1VU0FXSFpXeTZ3cVpxWTVYNFhVc3BSTlZTdGhDeG9OLUNEUFM3Z2NhdzNPWnBQM0t3bkxqaHc0NDZoRGFJZmtVZWFDR29QSG5XT1lOYmhvOHFjcVl2eGt6UDJiZnVNeWllWFBSR2FpR25NMGtiTXk5UW5wRFY5ellqeGRVV24tOHZWZ0ljamVzUWR4a3JuNm9RRXMxQVFHZ0pNbG1JekJMS0poMGtNLTIxQ0RvczZhY29rT3FQamNuUmpXT1I4S3FLNlZQMVRYVGU0Y0dOYWhhWnZaV08tOU11d1RyTHdLS0xpZ0QtYmRGdGw5SWxDVGd4RkdiQlBUYWw5Uy1ESi1HbEx6ZEIyYnU4eXpFOHRlWDRiSkh6cXVtdVNoeEg4aVhHZnFHZ1BpQTBVRQ?oc=5) · [TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxNUDlBajZybHFGZ1dCZ3lHZGZFcFJ1VXZqYUs0eGYtbUxNeUl4X1VMTlREc0Zhekw5UHRsUlYzTlo0eVJUZ0NvNHN5ZVZ1TjFsWGRfWXVXYUF2Z0VWUGtDOE03cVItbi1nZlJFd1RMVmo3cS1wQ0VzT0Y5b2ZpNFBwYWk4cVdyYVhQOFljRkFwMmpWWE4ydHFQb25oclQ0VXdySURSOWR3SDVVdTFaalpTNDVLU0FtZ3ByRWFUYWZWZGptYm9hV196Y1EwWWRiSHpzZWE4TlIyZk5odHlfbzdjRm5DSHg4bDc1YmdpeUhQamdQX2Rib2FzRjFRYWRLSHhmblVZd3ZkdGl0WWFHdGowdUJ3aDVhLUFqS0dMeVl1ckpIaUYxRG9Kd1ZkQmdQRVpidXc1SUhOT3BZVlhWa2Zjd21SR2dOMkczdkVDZ2dkM1RPcGlaVkxVRmxTZjVuek1WNkMwbGw5a2xYbUM2RVVkdTN3U3ZVYUhRUFNiVFN6Umh0S2lDdUpMSTF1ZWNxOXJObWV0cVo0WFRoc25FOTdqdElwRHg0SU9SSXdKRjRqRQ?oc=5)
+
+---
+
+### [肺結核｜肺癆成全球頭號傳染病高危群體須警惕！ 常見症狀+治療+預防全指南| 呼吸道疾病](https://news.google.com/rss/articles/CBMirgJBVV95cUxQXzZ0c3B0UldCR0xoWlpUUEtvdldiZkhnUkRBRHNabUVaWHE5cHk4R0JhRHluUTZHWE1xTkRQczJ4aVBVSXMzVU1RU3l1bU9kek9nT0lWMXhVOVJpR2pyX3lFa0FIQjlLMVVPTjJpblduLUJWUVMwbnI3SHhjcElMOGtpTFliS211c0thY1pRUHZ5TEhFNlJTRExGc0phWkJ1Q0VLaTBMM3NKekxhV2FJYk5sS25reHhpM2RtanJHVTdXeVA4dnExaXhHYTA1Z2JZVUJ0NnR6WVliaWRWMXNNdHE3UDdzZnZMamt3Z3djR3hGQ2xJLVFoMHVwTkF5RmFVdWZIakh5VkI4Slg5N2xqakUxZEVKQjZ1VF9FcV9mYjlvRDVseDBPQVRkX3FEQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">肺結核</span>
+
+<span class="news-basis">對應：「肺結核」→ 原適應症</span>
+
+來源: [東方新地](https://news.google.com/rss/articles/CBMirgJBVV95cUxQXzZ0c3B0UldCR0xoWlpUUEtvdldiZkhnUkRBRHNabUVaWHE5cHk4R0JhRHluUTZHWE1xTkRQczJ4aVBVSXMzVU1RU3l1bU9kek9nT0lWMXhVOVJpR2pyX3lFa0FIQjlLMVVPTjJpblduLUJWUVMwbnI3SHhjcElMOGtpTFliS211c0thY1pRUHZ5TEhFNlJTRExGc0phWkJ1Q0VLaTBMM3NKekxhV2FJYk5sS25reHhpM2RtanJHVTdXeVA4dnExaXhHYTA1Z2JZVUJ0NnR6WVliaWRWMXNNdHE3UDdzZnZMamt3Z3djR3hGQ2xJLVFoMHVwTkF5RmFVdWZIakh5VkI4Slg5N2xqakUxZEVKQjZ1VF9FcV9mYjlvRDVseDBPQVRkX3FEQQ?oc=5)
 
 ---
 

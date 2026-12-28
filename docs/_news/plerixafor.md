@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Plerixafor 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Plerixafor 相關新聞
@@ -39,6 +39,56 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（50 則）
+
+### [健保1月1日起擴大給付4項藥品 涵蓋淋巴瘤、白血病、糖尿病、多囊性腎臟病](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">淋巴瘤</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「白血病」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
+
+---
+
+### [迎2027健保新制！淋巴瘤、血癌、糖尿病與腎臟病用藥擴大給付](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ObERGZ3VPckplMHMtdkZmTFNGcnk4WnZOMk1qdHBnMlFpQkN2aWZJcU1DUU9TWGlFLW1SZmpTdHpDQV9Ib21xSFpFRy0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">淋巴瘤</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ObERGZ3VPckplMHMtdkZmTFNGcnk4WnZOMk1qdHBnMlFpQkN2aWZJcU1DUU9TWGlFLW1SZmpTdHpDQV9Ib21xSFpFRy0?oc=5)
+
+---
+
+### [健保元旦新制來了！ 「瘦瘦針」放寬給付門檻、血癌給藥擴增 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVc3eXdaN0xYTV93T05telE2ckZXZklVc3Q0M013YzF2UXpRY1l3dlVZNUo3Q2VuTkhraW9mcDlHS2RHNUNQUHBIazJGc0t5UExSOFZ3cjZtTFQ0N296YkZOSUl1NzF3eDVsZjBXd29IdGl0aXpOUG1Ya3hJQm5zYlZReWlUaDF0MUdudQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVc3eXdaN0xYTV93T05telE2ckZXZklVc3Q0M013YzF2UXpRY1l3dlVZNUo3Q2VuTkhraW9mcDlHS2RHNUNQUHBIazJGc0t5UExSOFZ3cjZtTFQ0N296YkZOSUl1NzF3eDVsZjBXd29IdGl0aXpOUG1Ya3hJQm5zYlZReWlUaDF0MUdudQ?oc=5)
+
+---
+
+### [健保藥品給付再擴大！淋巴瘤、白血病及糖尿病、腎病患者受惠](https://news.google.com/rss/articles/CBMifkFVX3lxTE9EZjN2QVJkZFFjT3lsMGdTWmNIYWt3RFM1b3JZbi1pNWliVnRSbnlINnpiM3hCaXRBZjItWU4wNmt4UnpGeEZjMUdDcU5YWXhkUy1ON3VHOEhHSFRUcWZobkJrUkRNQkdCMlQ1cW5RMnN6bktfemt5LVhmY0QtUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">淋巴瘤</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「白血病」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE9EZjN2QVJkZFFjT3lsMGdTWmNIYWt3RFM1b3JZbi1pNWliVnRSbnlINnpiM3hCaXRBZjItWU4wNmt4UnpGeEZjMUdDcU5YWXhkUy1ON3VHOEhHSFRUcWZobkJrUkRNQkdCMlQ1cW5RMnN6bktfemt5LVhmY0QtUQ?oc=5)
+
+---
+
+### [血癌、第二型糖尿病、腎臟病友有福了！健保明年元旦起擴大給付藥品 提升病患用藥可近性 - FTNN 新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkbTJGeGNDN3JRTm53UDNOT2YxR01Ya3ROVF9QeEs5RmJ3U3d5UXFQOWgwZF8wQkFrUkxndTQ2bl8xRW91TGF0T2lyYw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">第二型糖尿病</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
+
+來源: [FTNN 新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkbTJGeGNDN3JRTm53UDNOT2YxR01Ya3ROVF9QeEs5RmJ3U3d5UXFQOWgwZF8wQkFrUkxndTQ2bl8xRW91TGF0T2lyYw?oc=5)
+
+---
 
 ### [前空姐17歲患血癌 遇甩髮、失禁怕難再跳舞 淚崩揭抗病低潮 附血癌8大潛在風險](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOd2tiYl8zTWFNV20tbjRwM2xuS1NjTmNETGNsX0xZXzN1eWgtYUZSMGhIN2xBbmxwRkU1SDdjRFhJUGpnQWxubGhkSWYteklPZXd3dGp5WWhwMnJ6TGQxdjZCb05rS1NlV0ZnT1VuZ1VPcGxhZFFSN0k4RXlCNzgycklXWFFTNkVzYlhsS2NqZEltaUdrbG1fZUV3bXNUVXFHU0J5ZS1GSnhWOHhtSnlRSjlaaExhMmhnQ25pZ1c4Rmd3eDUxWHZJMC1hbzRodllJOVlMekxsWnZGYjlvWUo3R3ZKLXIyV1RCYkNqZlBPX1Vrc1M1Q1hldTM4QnFESmVtbXpvZGhLUXJRRUM4ZzFXbzBrTjZ0eExCR0RuWmVGdkVXanl6QWd6Tkc5TFNrMm1vMGV3YVV1S011cDM1V2lSTHpneTViODJmQlhjaUViU1JfS1NxckU4?oc=5)
 
@@ -487,56 +537,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「骨髓性白血病」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRHpJNURMTFl3TGR0N05mWFZhT3FRQU90WVZOMmlLZzJqNDlhS0xZQmxWUHZYb2w3LWtBeFU2N2Q0OVRXSExNTUUwaHEyaDYtalVoQkxyemw3cUxmanJEZHZGUDhzTVZrY2I3TF9SeFVGNVZqUmltQXBzckx4RVptYTl4bThfMTJFaXpYdmhhWWhFTmFiOUFGYzRnYXVKRXFzV1dVUzBXMlYtQVJBQlVscUtQRWRZVVNRRXZNdnFYa29udWdwaWhnaWg3eTI2Y25aNWMzcjNXU0VZS0RVVnFYR08wd0RiT2haTFpsdTlOS0hPSjl2NDZrblZMekhFQ21oc3FRUEloVXJMaHJGdjJmNnJQN0RqdklnZVV0YzdLVWtsSkNOZjVpa3lQamhfbzhhbEZ6T1hITHhKUkxSeW92Sm52eUwtY1BvZEE4M05iMGJQNTJZTHMyMVpqN2JoNVJfaDRnUFQ0aV8?oc=5)
-
----
-
-### [12月16日 Genet新聞: 【天良、聿新科、太景*、浩鼎、南六、生華科、承業醫、神隆、國邑*、仲恩生醫、寶利徠、育世博法說】、【全福生】115年現增發行新股3900萬股認股基準日116/1/19、【仁新*】候選新藥LBS-007急性白血病之第一/二期臨床試驗設計變更以新增一組治療](https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ckZDem80TVVKMnFnZkNON3hSMnNVVVlOblNZejRuam41Z2tWLWtwT2Z5NmxjaExwWkRicFljRm5pV25Ic2xOTWZyaXlCbHJVVGNFc01WTTd6MzJCLUR4Q3hfN09kblI1NlBLTEJR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ckZDem80TVVKMnFnZkNON3hSMnNVVVlOblNZejRuam41Z2tWLWtwT2Z5NmxjaExwWkRicFljRm5pV25Ic2xOTWZyaXlCbHJVVGNFc01WTTd6MzJCLUR4Q3hfN09kblI1NlBLTEJR?oc=5)
-
----
-
-### [興櫃：仁新*LBS-007急性白血病之第一/二期臨床試驗設計變更，獲中國核准執行](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUZ3VTZqRXF1bURWc3RTeUY0U1hJNjlmaUtQc0xKNGtkVk9TalB1QWZsVUJVU0ZCODY5SUlOakJvb2RZTHpLOHA4eFg3SjdQS3lOWlNJSnNDS1cyeVlyXzBYT0R4NlJtODNQOGtkaWNmSGlrZXJRSFJOaHM1ejRRMUJ0UkhRNTVa?oc=5)
-
-2026-12-15 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUZ3VTZqRXF1bURWc3RTeUY0U1hJNjlmaUtQc0xKNGtkVk9TalB1QWZsVUJVU0ZCODY5SUlOakJvb2RZTHpLOHA4eFg3SjdQS3lOWlNJSnNDS1cyeVlyXzBYT0R4NlJtODNQOGtkaWNmSGlrZXJRSFJOaHM1ejRRMUJ0UkhRNTVa?oc=5)
-
----
-
-### [輝瑞藥物elranatamab在試驗中將骨髓瘤病情惡化風險降低59% 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE41T2FtOXU0MFNDSFV1WDZlenBGZXE1ZHhxMmNrTE4wWjdQQTZiajB6Nm9kX0lZSmprOHJMMlRyNDJIYzRJMUc5eWJoQTlmOFNaTkRQdHZjTGRBS18tRkxPU29meTltUzVUUU5FMFZoeU8?oc=5)
-
-2026-12-15 <span class="news-indication-tag">骨髓瘤</span>
-
-<span class="news-basis">對應：「骨髓瘤」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE41T2FtOXU0MFNDSFV1WDZlenBGZXE1ZHhxMmNrTE4wWjdQQTZiajB6Nm9kX0lZSmprOHJMMlRyNDJIYzRJMUc5eWJoQTlmOFNaTkRQdHZjTGRBS18tRkxPU29meTltUzVUUU5FMFZoeU8?oc=5)
-
----
-
-### [雙特異性抗體獲FDA擴大核准 多發性骨髓瘤患者復發一次即可使用 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOU1Y0OG9tdTlzb3FuNVJkS21lWm1nenpmaWduOHVVUk9rM2w1ZWgwQ0ZfR3B1bUt4R1pUNmMzQUhwRW9faVprMWoxQWFPV2d4dk95b3lMNzB5V19LRk9ySHk4ODU1WDFQV2R0ZTJ0Tlh4MkdIWWhhR2xLelFBSVlIMG9oWXVGdXZ1YmJQeUhqM00xNDBXRTFGSEx6YkxkdkpXYnU4em1XT2RuM1ZnbXI2R184YVFzcmVqNjNPdGY4azlzZWtpVEJOXzIxa05CSklvTlFkQTRlbTlBZk5Sa1czUk52WHZrUXQwUkFBVzFVLXdXNENfZHpfU1FpQjZkWU5sNWdWZ29DWWVKR3FPNDBHcHhjSjlOR21mMFlhei1jX09EUjdWMWg1SnA4Y3h0VnJLZ2c4SndxTmlfR2RVYnItcWNrQUxFNVhnUmxqdmlmRkpkeU1NM01McVdOMFgxblZ6Z3RCY3ZnOU5nQm15NkV6VEx2ZmRRNHVodG9LNFR0NmNxZkpl?oc=5)
-
-2026-12-15 <span class="news-indication-tag">多發性骨髓瘤</span>
-
-<span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOU1Y0OG9tdTlzb3FuNVJkS21lWm1nenpmaWduOHVVUk9rM2w1ZWgwQ0ZfR3B1bUt4R1pUNmMzQUhwRW9faVprMWoxQWFPV2d4dk95b3lMNzB5V19LRk9ySHk4ODU1WDFQV2R0ZTJ0Tlh4MkdIWWhhR2xLelFBSVlIMG9oWXVGdXZ1YmJQeUhqM00xNDBXRTFGSEx6YkxkdkpXYnU4em1XT2RuM1ZnbXI2R184YVFzcmVqNjNPdGY4azlzZWtpVEJOXzIxa05CSklvTlFkQTRlbTlBZk5Sa1czUk52WHZrUXQwUkFBVzFVLXdXNENfZHpfU1FpQjZkWU5sNWdWZ29DWWVKR3FPNDBHcHhjSjlOR21mMFlhei1jX09EUjdWMWg1SnA4Y3h0VnJLZ2c4SndxTmlfR2RVYnItcWNrQUxFNVhnUmxqdmlmRkpkeU1NM01McVdOMFgxblZ6Z3RCY3ZnOU5nQm15NkV6VEx2ZmRRNHVodG9LNFR0NmNxZkpl?oc=5)
-
----
-
-### [多發性骨髓瘤短程免疫療法傳捷報 逾九成病患微量殘存病灶清零 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxOZ3oyLXV3V0h0YWhCQkNUa3BER1pZOV9ubHI4Q3hDcE5SNkx5Z2Z1b2Jkb0xJLVRtYVdBZzZocWFXSjY3bTFTUDI0TUowZWdnM21aNzZpZFZ4ajJyLXhlX3dnWFVxa0NvSzdPRTMwNkhVcUN0NVVTTVRNLXB6MzlpOE9naFZ1bFdENWFfQ04wbXBlczdWeWZ3OVNYb0plNVFVMDVtYnBMWkszTWtlS2RfUER3QWJzTXJLTTFaaWJNdTM3dDdNQjUxT2J2SHRKMGpXRGFmUmhnTUZsQkhWOVJWWUt1OTcyTXZJQkxsQ1Uzd1dfVFdDN3NjblRYemJXV2dhdVlzSkprbUlna0VMVDhocWZTNFNpR09BUmRMNkozLWVOUDJtVXR1dkpQUzJSSmVjajRvdEpBakRYVEtVNEdLcldqZWQ4Z1FzMnBKc2pMUmR0cXdienp1STh5TVIxWmhqVEx2RFVkZzd1QzYzTDNjR19rNjFuVkw2LWc5LUp6WmJtOG9TWXVNMVR4aFdnOFBGNkhnWXpsbV8?oc=5)
-
-2026-12-15 <span class="news-indication-tag">多發性骨髓瘤</span>
-
-<span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxOZ3oyLXV3V0h0YWhCQkNUa3BER1pZOV9ubHI4Q3hDcE5SNkx5Z2Z1b2Jkb0xJLVRtYVdBZzZocWFXSjY3bTFTUDI0TUowZWdnM21aNzZpZFZ4ajJyLXhlX3dnWFVxa0NvSzdPRTMwNkhVcUN0NVVTTVRNLXB6MzlpOE9naFZ1bFdENWFfQ04wbXBlczdWeWZ3OVNYb0plNVFVMDVtYnBMWkszTWtlS2RfUER3QWJzTXJLTTFaaWJNdTM3dDdNQjUxT2J2SHRKMGpXRGFmUmhnTUZsQkhWOVJWWUt1OTcyTXZJQkxsQ1Uzd1dfVFdDN3NjblRYemJXV2dhdVlzSkprbUlna0VMVDhocWZTNFNpR09BUmRMNkozLWVOUDJtVXR1dkpQUzJSSmVjajRvdEpBakRYVEtVNEdLcldqZWQ4Z1FzMnBKc2pMUmR0cXdienp1STh5TVIxWmhqVEx2RFVkZzd1QzYzTDNjR19rNjFuVkw2LWc5LUp6WmJtOG9TWXVNMVR4aFdnOFBGNkhnWXpsbV8?oc=5)
 
 ---
 

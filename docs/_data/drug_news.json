@@ -15,12 +15,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Acarbose 相關新聞",
-      "count": 27
+      "count": 31
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 27
+      "count": 31
     }
   ],
   "/drugs/acetazolamide/": [
@@ -44,12 +44,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Acetylcysteine 相關新聞",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/closed-angle-glaucoma/",
       "title": "急性青光眼 (closed-angle glaucoma) 相關新聞",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -313,7 +313,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     }
   ],
@@ -390,7 +390,7 @@
     },
     {
       "url": "/news/myocardial-infarction/",
-      "title": "心肌梗塞 (myocardial infarction) 相關新聞",
+      "title": "心梗 (myocardial infarction) 相關新聞",
       "count": 50
     },
     {
@@ -581,7 +581,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     }
   ],
@@ -589,12 +589,12 @@
     {
       "url": "/news/bexarotene/",
       "title": "Bexarotene 相關新聞",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 19
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 22
     }
   ],
   "/drugs/bicalutamide/": [
@@ -1228,12 +1228,12 @@
     {
       "url": "/news/cladribine/",
       "title": "Cladribine 相關新聞",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 36
+      "count": 37
     }
   ],
   "/drugs/clarithromycin/": [
@@ -1278,20 +1278,20 @@
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 19
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 22
     }
   ],
   "/drugs/clobetasone/": [
     {
       "url": "/news/clobetasone/",
       "title": "Clobetasone 相關新聞",
-      "count": 22
+      "count": 25
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 19
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 22
     },
     {
       "url": "/news/nephrotic-syndrome/",
@@ -1312,7 +1312,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     }
   ],
@@ -1560,12 +1560,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine 相關新聞",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/closed-angle-glaucoma/",
       "title": "急性青光眼 (closed-angle glaucoma) 相關新聞",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -1664,7 +1664,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     }
   ],
@@ -1730,12 +1730,12 @@
     {
       "url": "/news/desoximetasone/",
       "title": "Desoximetasone 相關新聞",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 19
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 22
     },
     {
       "url": "/news/alopecia-areata/",
@@ -1993,7 +1993,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     }
   ],
@@ -2032,7 +2032,7 @@
     },
     {
       "url": "/news/stroke/",
-      "title": "腦中風 (stroke) 相關新聞",
+      "title": "中風 (stroke) 相關新聞",
       "count": 50
     },
     {
@@ -2122,17 +2122,17 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Empagliflozin 相關新聞",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 27
+      "count": 31
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
       "title": "第二型糖尿病 (type 2 diabetes mellitus) 相關新聞",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/emtricitabine/": [
@@ -2161,7 +2161,7 @@
     {
       "url": "/news/heart-failure/",
       "title": "心衰竭 (heart failure) 相關新聞",
-      "count": 17
+      "count": 19
     }
   ],
   "/drugs/entacapone/": [
@@ -2218,7 +2218,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2287,7 +2287,7 @@
     {
       "url": "/news/ethambutol/",
       "title": "Ethambutol 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -2295,14 +2295,14 @@
       "count": 3
     },
     {
-      "url": "/news/epiglottitis/",
-      "title": "急性會厭炎 (epiglottitis) 相關新聞",
+      "url": "/news/tuberculosis/",
+      "title": "肺結核 (tuberculosis) 相關新聞",
       "count": 2
     },
     {
-      "url": "/news/tuberculosis/",
-      "title": "肺結核 (tuberculosis) 相關新聞",
-      "count": 1
+      "url": "/news/epiglottitis/",
+      "title": "急性會厭炎 (epiglottitis) 相關新聞",
+      "count": 2
     }
   ],
   "/drugs/ethosuximide/": [
@@ -2369,8 +2369,8 @@
     },
     {
       "url": "/news/clear-cell-renal-carcinoma/",
-      "title": "腎癌 (clear cell renal carcinoma) 相關新聞",
-      "count": 14
+      "title": "腎細胞癌 (clear cell renal carcinoma) 相關新聞",
+      "count": 15
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -2490,7 +2490,7 @@
     },
     {
       "url": "/news/stroke/",
-      "title": "腦中風 (stroke) 相關新聞",
+      "title": "中風 (stroke) 相關新聞",
       "count": 50
     },
     {
@@ -2564,12 +2564,12 @@
     {
       "url": "/news/fludrocortisone/",
       "title": "Fludrocortisone 相關新聞",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 19
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 22
     },
     {
       "url": "/news/eye-disease/",
@@ -2627,12 +2627,12 @@
     {
       "url": "/news/fluorouracil/",
       "title": "Fluorouracil 相關新聞",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 36
+      "count": 37
     }
   ],
   "/drugs/fluoxetine/": [
@@ -2802,7 +2802,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     }
   ],
@@ -2849,17 +2849,17 @@
     {
       "url": "/news/glimepiride/",
       "title": "Glimepiride 相關新聞",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 27
+      "count": 31
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
       "title": "第二型糖尿病 (type 2 diabetes mellitus) 相關新聞",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/glucagon/": [
@@ -2929,12 +2929,12 @@
     {
       "url": "/news/halometasone/",
       "title": "Halometasone 相關新聞",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 19
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 22
     }
   ],
   "/drugs/hemin/": [
@@ -2957,7 +2957,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     }
   ],
@@ -3053,13 +3053,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -3290,16 +3290,16 @@
     {
       "url": "/news/isoniazid/",
       "title": "Isoniazid 相關新聞",
+      "count": 3
+    },
+    {
+      "url": "/news/tuberculosis/",
+      "title": "肺結核 (tuberculosis) 相關新聞",
       "count": 2
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "結膜炎 (conjunctivitis) 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/tuberculosis/",
-      "title": "肺結核 (tuberculosis) 相關新聞",
       "count": 1
     }
   ],
@@ -3323,7 +3323,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     }
   ],
@@ -3519,7 +3519,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     }
   ],
@@ -3746,8 +3746,8 @@
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 19
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 22
     },
     {
       "url": "/news/acne/",
@@ -3813,7 +3813,7 @@
     {
       "url": "/news/ovarian-carcinoma/",
       "title": "卵巢癌 (ovarian carcinoma) 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/rectum-mucinous-adenocarcinoma/",
@@ -3858,7 +3858,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -3910,17 +3910,17 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin 相關新聞",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 27
+      "count": 31
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
       "title": "第二型糖尿病 (type 2 diabetes mellitus) 相關新聞",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/methadone/": [
@@ -3955,7 +3955,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -3978,12 +3978,12 @@
     {
       "url": "/news/methoxsalen/",
       "title": "Methoxsalen 相關新聞",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 19
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 22
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -4088,7 +4088,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -4156,7 +4156,7 @@
     },
     {
       "url": "/news/stroke/",
-      "title": "腦中風 (stroke) 相關新聞",
+      "title": "中風 (stroke) 相關新聞",
       "count": 50
     }
   ],
@@ -4359,7 +4359,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     }
   ],
@@ -4544,7 +4544,7 @@
     {
       "url": "/news/paliperidone/",
       "title": "Paliperidone 相關新聞",
-      "count": 33
+      "count": 35
     },
     {
       "url": "/news/schizophrenia/",
@@ -4554,7 +4554,7 @@
     {
       "url": "/news/psychotic-disorder/",
       "title": "精神病 (psychotic disorder) 相關新聞",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/pazopanib/": [
@@ -4813,17 +4813,17 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone 相關新聞",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 27
+      "count": 31
     },
     {
       "url": "/news/type-2-diabetes-mellitus/",
       "title": "第二型糖尿病 (type 2 diabetes mellitus) 相關新聞",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/pipenzolate/": [
@@ -4897,7 +4897,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -4919,7 +4919,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     }
   ],
@@ -4987,7 +4987,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -5095,7 +5095,7 @@
     {
       "url": "/news/heart-failure/",
       "title": "心衰竭 (heart failure) 相關新聞",
-      "count": 17
+      "count": 19
     }
   ],
   "/drugs/pyrazinamide/": [
@@ -5107,12 +5107,12 @@
     {
       "url": "/news/pyrazinamide/",
       "title": "Pyrazinamide 相關新聞",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/tuberculosis/",
       "title": "肺結核 (tuberculosis) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ramipril/": [
@@ -5131,12 +5131,12 @@
     {
       "url": "/news/ranibizumab/",
       "title": "Ranibizumab 相關新聞",
-      "count": 28
+      "count": 32
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 27
+      "count": 31
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -5203,8 +5203,8 @@
     },
     {
       "url": "/news/clear-cell-renal-carcinoma/",
-      "title": "腎癌 (clear cell renal carcinoma) 相關新聞",
-      "count": 14
+      "title": "腎細胞癌 (clear cell renal carcinoma) 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/resorcinol/": [
@@ -5261,7 +5261,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -5296,7 +5296,7 @@
     {
       "url": "/news/rifampicin/",
       "title": "Rifampicin 相關新聞",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -5309,13 +5309,13 @@
       "count": 5
     },
     {
-      "url": "/news/conjunctivitis/",
-      "title": "結膜炎 (conjunctivitis) 相關新聞",
-      "count": 1
-    },
-    {
       "url": "/news/tuberculosis/",
       "title": "肺結核 (tuberculosis) 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
       "count": 1
     }
   ],
@@ -5621,7 +5621,7 @@
     {
       "url": "/news/serine/",
       "title": "Serine 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/glaucoma/",
@@ -5631,7 +5631,7 @@
     {
       "url": "/news/tuberculosis/",
       "title": "肺結核 (tuberculosis) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/sevoflurane/": [
@@ -5757,7 +5757,12 @@
     {
       "url": "/news/streptomycin/",
       "title": "Streptomycin 相關新聞",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/tuberculosis/",
+      "title": "肺結核 (tuberculosis) 相關新聞",
+      "count": 2
     },
     {
       "url": "/news/otitis-externa/",
@@ -5767,11 +5772,6 @@
     {
       "url": "/news/conjunctivitis/",
       "title": "結膜炎 (conjunctivitis) 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/tuberculosis/",
-      "title": "肺結核 (tuberculosis) 相關新聞",
       "count": 1
     }
   ],
@@ -5812,8 +5812,8 @@
     },
     {
       "url": "/news/clear-cell-renal-carcinoma/",
-      "title": "腎癌 (clear cell renal carcinoma) 相關新聞",
-      "count": 14
+      "title": "腎細胞癌 (clear cell renal carcinoma) 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/tadalafil/": [
@@ -6190,7 +6190,7 @@
     {
       "url": "/news/ovarian-carcinoma/",
       "title": "卵巢癌 (ovarian carcinoma) 相關新聞",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/trabectedin/": [
@@ -6276,7 +6276,7 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -6426,8 +6426,8 @@
     },
     {
       "url": "/news/clear-cell-renal-carcinoma/",
-      "title": "腎癌 (clear cell renal carcinoma) 相關新聞",
-      "count": 14
+      "title": "腎細胞癌 (clear cell renal carcinoma) 相關新聞",
+      "count": 15
     }
   ],
   "/drugs/varenicline/": [
@@ -6492,12 +6492,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin 相關新聞",
-      "count": 27
+      "count": 31
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "糖尿病 (diabetes mellitus) 相關新聞",
-      "count": 27
+      "count": 31
     }
   ],
   "/drugs/vinblastine/": [
@@ -6513,13 +6513,13 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 36
+      "count": 37
     }
   ],
   "/drugs/vinorelbine/": [
@@ -6633,7 +6633,7 @@
     {
       "url": "/news/influenza/",
       "title": "流感 (influenza) 相關新聞",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/zanubrutinib/": [
@@ -6644,13 +6644,13 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 19
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 22
     },
     {
       "url": "/news/mantle-cell-lymphoma/",

@@ -36,6 +36,56 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（50 則）
 
+### [冬天一到就反覆感冒？歐美超紅3款「暖身養生茶」配方公開，提升免疫力、抗發炎、舒緩喉嚨一次搞定 - Vogue Taiwan](https://news.google.com/rss/articles/CBMieEFVX3lxTE1JQnd6SXJjbTUyYmwzSDZaTWFYQkdPVzJmU2ZraTlXUHFIazdLSHJ4RVI0RHlrMjh0NU50bHNwN2RkV09CZkhOanc4RVhaNWRiYjdVTnRZXzF5d3VHa3ZpUVNGWGl0SFBWUUJ3TGw5U2VxTlJ5RHB1bg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [Vogue Taiwan](https://news.google.com/rss/articles/CBMieEFVX3lxTE1JQnd6SXJjbTUyYmwzSDZaTWFYQkdPVzJmU2ZraTlXUHFIazdLSHJ4RVI0RHlrMjh0NU50bHNwN2RkV09CZkhOanc4RVhaNWRiYjdVTnRZXzF5d3VHa3ZpUVNGWGl0SFBWUUJ3TGw5U2VxTlJ5RHB1bg?oc=5)
+
+---
+
+### [英國王室聖誕節獨缺一人！79歲卡蜜拉王后突取消行程，打過疫苗仍染流感，7大症狀別當成感冒](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHNHdFljRldTNVFRUEVJSF9iNjYzOFlWU1kzUUg4cUN3QlBoc214WHdWZUEtQzFKTE9rT2hGMkdkdkxnUkwxYTFxM0RCaHU0VmR2SzJEZHNRdTdpTGlnX28yVFV3bG1yTGxfek5xYUNieUNLcEtBUUlyZy1ULVZ3MXVnSDZ6ZHdHWVZ4VlR5UVdENU0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">流感</span> <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「流感」→ 原適應症；「感冒」→ 原適應症</span>
+
+來源: [Cosmopolitan](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHNHdFljRldTNVFRUEVJSF9iNjYzOFlWU1kzUUg4cUN3QlBoc214WHdWZUEtQzFKTE9rT2hGMkdkdkxnUkwxYTFxM0RCaHU0VmR2SzJEZHNRdTdpTGlnX28yVFV3bG1yTGxfek5xYUNieUNLcEtBUUlyZy1ULVZ3MXVnSDZ6ZHdHWVZ4VlR5UVdENU0?oc=5)
+
+---
+
+### [面對H1N1新流感 中醫的治療防疫](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1h0NW5DS0MwdFhxX0RlYUQ1ekVHTGFudW91ampMM3E1OEhtVEFDYjJPdGJBRl8xR2E4anhhVmNiRng1SDNiTUt3MDNpZDZkMmpzY2RoNDR1RFdOSHhFN2Y0SFVHNUxQaDlFdTRDZUFiWmRhWUs0dkZNRWVmWTNJa0JQNkVHbGNhZTRsb1ZoOXZkMXYxMkJKeDR6cXZGNS1xc0NHWFU3cWdTcjMyeTBpT0tkZWRaUTdfLUM5RjBhSzY0dGk3dk5EVnFVYjlyRDBF?oc=5)
+
+2026-12-28 <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「流感」→ 原適應症</span>
+
+來源: [台中慈濟醫院](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1h0NW5DS0MwdFhxX0RlYUQ1ekVHTGFudW91ampMM3E1OEhtVEFDYjJPdGJBRl8xR2E4anhhVmNiRng1SDNiTUt3MDNpZDZkMmpzY2RoNDR1RFdOSHhFN2Y0SFVHNUxQaDlFdTRDZUFiWmRhWUs0dkZNRWVmWTNJa0JQNkVHbGNhZTRsb1ZoOXZkMXYxMkJKeDR6cXZGNS1xc0NHWFU3cWdTcjMyeTBpT0tkZWRaUTdfLUM5RjBhSzY0dGk3dk5EVnFVYjlyRDBF?oc=5)
+
+---
+
+### [腎友感冒亂吃成藥 3天水腫無尿](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjVnFkazFpSFpKVXJPYUZQTnY3d2xOZmw3S2ZfdzBNMk4zQVVnc2xlcHY4SnBLZnFWRWM4YnRGY0VuTTNwX2ZyS3doTElUWlRTcFE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjVnFkazFpSFpKVXJPYUZQTnY3d2xOZmw3S2ZfdzBNMk4zQVVnc2xlcHY4SnBLZnFWRWM4YnRGY0VuTTNwX2ZyS3doTElUWlRTcFE?oc=5)
+
+---
+
+### [台中文化局長黃淑娥重感冒延後報到 要為「說故事的人」搭舞台](https://news.google.com/rss/articles/CBMiakFVX3lxTFBHYmdOSWtkZjU3eS1kR2tXR3l4bEMyVWtVM3NQRThhMXdLTlNKNkNCQllicDlKZEpBbjljSkRwSXg3X0FlYTA2X3EyZHlZZWpMRFMwZThqcjBrZUtBNVJLMWVCajF6NEx3NXfSAW9BVV95cUxOQzNEdUo4djdyU280QVRiNXUzSGY2T196cEVpS2ZZX3cweEJ4VzkxYml0MXBWVjZNb3pkd3pVRHFURHpsSWstVjN3QnNxekl2WXdETF9DNDQ4Z2J4M1dqVEl5dy1ZaDc5UnRMT1paSkE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiakFVX3lxTFBHYmdOSWtkZjU3eS1kR2tXR3l4bEMyVWtVM3NQRThhMXdLTlNKNkNCQllicDlKZEpBbjljSkRwSXg3X0FlYTA2X3EyZHlZZWpMRFMwZThqcjBrZUtBNVJLMWVCajF6NEx3NXfSAW9BVV95cUxOQzNEdUo4djdyU280QVRiNXUzSGY2T196cEVpS2ZZX3cweEJ4VzkxYml0MXBWVjZNb3pkd3pVRHFURHpsSWstVjN3QnNxekl2WXdETF9DNDQ4Z2J4M1dqVEl5dy1ZaDc5UnRMT1paSkE?oc=5)
+
+---
+
 ### [TWiV 1387：流感學堂開課了｜This Week in Virology - BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qOUdyazVVZ3VYLUp3ckFMejNRV0JpazNwY3NQQWhQZUZna2lzRWtBNFp1STdFQng3aExCTmJLRHZoWkdZcTNpUzNZQ0kxZC1WeElHNk1uNU9LdU1sSnBlQjNtVQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">流感</span>
@@ -46,6 +96,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [以為是小感冒卻害寶寶呼吸暫停進加護！無特效藥的RSV有多危險？兒科醫揭4大送醫警訊與預防關鍵 - PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WWDJsUHctYW9LVXFJbmgwdnJaMWFacHVBc0xRalozcDFyN1JQa0lKdmhqZmVseXlpSjhIWDZXcWxac2swU0JxaEZQQQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WWDJsUHctYW9LVXFJbmgwdnJaMWFacHVBc0xRalozcDFyN1JQa0lKdmhqZmVseXlpSjhIWDZXcWxac2swU0JxaEZQQQ?oc=5)
+
+---
+
 ### [流感雙株接力爆發7個月 許樹昌料升勢拖至農曆新年](https://news.google.com/rss/articles/CBMiXkFVX3lxTE11VU54OS1iZTk1cEtjRXdGZVJIeEJlVm91bEdjQTdmc2thVjVCNjVOYXNXdXhoYTM4VEZWeDY3Xy1WUEIzT3pXZE0tWkN5VUdnOUpvMmVaMTViT0Y2UlE?oc=5)
 
 2026-12-27 <span class="news-indication-tag">流感</span>
@@ -53,6 +113,47 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「流感」→ 原適應症</span>
 
 來源: [大紀元時報香港](https://news.google.com/rss/articles/CBMiXkFVX3lxTE11VU54OS1iZTk1cEtjRXdGZVJIeEJlVm91bEdjQTdmc2thVjVCNjVOYXNXdXhoYTM4VEZWeDY3Xy1WUEIzT3pXZE0tWkN5VUdnOUpvMmVaMTViT0Y2UlE?oc=5)
+
+---
+
+### [運動過度易感冒？醫師揭背後危機](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zOGY5X0pscjZ4cUQxcmRzWWFqWUdGejVBdElYN1RWYmYzREhzNVFhX2ZuSE9vcTFEal9uZFJlOHhzdm5WM3BLUDdMblpsQk5hYjlRaw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zOGY5X0pscjZ4cUQxcmRzWWFqWUdGejVBdElYN1RWYmYzREhzNVFhX2ZuSE9vcTFEal9uZFJlOHhzdm5WM3BLUDdMblpsQk5hYjlRaw?oc=5)
+
+---
+
+### [12生肖本周運勢｜羊氣勢收入旺 馬切勿摸魚 猴當心感冒](https://news.google.com/rss/articles/CBMifkFVX3lxTE53cVlmY1I5U25uWG1RdWh1ajZBejJFTy1TVlRMNGk3Sk41RmlrWkJXWkVfczI0NVFIVjFHdkZ6dmEydnMxelhpRmpmYTBQMDF1b0c1VWpWWW05VWFQbF9UWklGWVZhazNCd3E1bEh6OEZCZUNyRnljTGFCMHVzZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE53cVlmY1I5U25uWG1RdWh1ajZBejJFTy1TVlRMNGk3Sk41RmlrWkJXWkVfczI0NVFIVjFHdkZ6dmEydnMxelhpRmpmYTBQMDF1b0c1VWpWWW05VWFQbF9UWklGWVZhazNCd3E1bEh6OEZCZUNyRnljTGFCMHVzZw?oc=5)
+
+---
+
+### [【17縣市低溫特報！氣象署示警「非常寒冷」 回暖時間軸曝】
+多穿一點，不要感冒了。  （#起啵）](https://news.google.com/rss/articles/CBMi7wNBVV95cUxNSEdFM0x2dDF5UzFFRmZnbFlsa2pvaEhILVI4VlY4ZHloUzd2U1kzZ0hsTk1wODhKemNrQmxKa2Z0bjFUakU3dE13NGFEWjdmSG1GLWktWU5QU2hfWWk2U0ZsMHU0eEpNZjN1b2ZSemJOSG9xcUIxZ0ViT0xDVTVvb0JISmdhcDN1YkNOalhkVGg2dWJnRVlWZXBXbTg0TGdBVDY2MXF4VnlyMS1HZHl5STNOM1JmWGplN2pLUjdZbDdKbmZIOHhkZE1uLW1jUXNBYWs4RWJkMHdyYldwWlVaM2Q4VTYxdENrRzlaTFBjZzVjT0puRzlCMUw3b2pZR2lZNmV1UGhRSlo5bklucnpyc19QZGoyTW92VXFFNWo0WGFRSDRseWlWaE04VXhGX2JYM0RhZXVNY1NYMUw0WDdvQ3hpMGpaczFhVWdwY1M3cXFvYnRYRVlwMUlMUTJWbzhpeXQyMWtxdGw1WkNHcFprTEpQUXlWeHRqNGhqenJmQ2MzU001U1UzRkw4VzBoWFJUNW5tSW43eVl1dkxWWm5kc3gxd0pjeG9iSXI0RHhBdHprN2lBTExoRXJ2cGVYV0xGdkJ6RGRHYmJROU0tRXpXTl9FdXZRMnA2YXlMTHdZOWtGODdfUFRrMDdrbzJzYWM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMi7wNBVV95cUxNSEdFM0x2dDF5UzFFRmZnbFlsa2pvaEhILVI4VlY4ZHloUzd2U1kzZ0hsTk1wODhKemNrQmxKa2Z0bjFUakU3dE13NGFEWjdmSG1GLWktWU5QU2hfWWk2U0ZsMHU0eEpNZjN1b2ZSemJOSG9xcUIxZ0ViT0xDVTVvb0JISmdhcDN1YkNOalhkVGg2dWJnRVlWZXBXbTg0TGdBVDY2MXF4VnlyMS1HZHl5STNOM1JmWGplN2pLUjdZbDdKbmZIOHhkZE1uLW1jUXNBYWs4RWJkMHdyYldwWlVaM2Q4VTYxdENrRzlaTFBjZzVjT0puRzlCMUw3b2pZR2lZNmV1UGhRSlo5bklucnpyc19QZGoyTW92VXFFNWo0WGFRSDRseWlWaE04VXhGX2JYM0RhZXVNY1NYMUw0WDdvQ3hpMGpaczFhVWdwY1M3cXFvYnRYRVlwMUlMUTJWbzhpeXQyMWtxdGw1WkNHcFprTEpQUXlWeHRqNGhqenJmQ2MzU001U1UzRkw4VzBoWFJUNW5tSW43eVl1dkxWWm5kc3gxd0pjeG9iSXI0RHhBdHprN2lBTExoRXJ2cGVYV0xGdkJ6RGRHYmJROU0tRXpXTl9FdXZRMnA2YXlMTHdZOWtGODdfUFRrMDdrbzJzYWM?oc=5)
+
+---
+
+### [小孩感冒才好又生病？醫曝原因 「1部位」更要顧好](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jMkZib0tZZ2FtRkE1bjdOanlkazVOZXZzc3ktc1NWYWpFdTVYdGpMbnJvb1czcWdTY1d5VWhGekRON2RLOEdmWVRERXZzblU0N3JKZ3RyWQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jMkZib0tZZ2FtRkE1bjdOanlkazVOZXZzc3ktc1NWYWpFdTVYdGpMbnJvb1czcWdTY1d5VWhGekRON2RLOEdmWVRERXZzblU0N3JKZ3RyWQ?oc=5)
 
 ---
 
@@ -116,16 +217,6 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [面對H1N1新流感 中醫的治療防疫](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1h0NW5DS0MwdFhxX0RlYUQ1ekVHTGFudW91ampMM3E1OEhtVEFDYjJPdGJBRl8xR2E4anhhVmNiRng1SDNiTUt3MDNpZDZkMmpzY2RoNDR1RFdOSHhFN2Y0SFVHNUxQaDlFdTRDZUFiWmRhWUs0dkZNRWVmWTNJa0JQNkVHbGNhZTRsb1ZoOXZkMXYxMkJKeDR6cXZGNS1xc0NHWFU3cWdTcjMyeTBpT0tkZWRaUTdfLUM5RjBhSzY0dGk3dk5EVnFVYjlyRDBF?oc=5)
-
-2026-12-24 <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「流感」→ 原適應症</span>
-
-來源: [台中慈濟醫院](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1h0NW5DS0MwdFhxX0RlYUQ1ekVHTGFudW91ampMM3E1OEhtVEFDYjJPdGJBRl8xR2E4anhhVmNiRng1SDNiTUt3MDNpZDZkMmpzY2RoNDR1RFdOSHhFN2Y0SFVHNUxQaDlFdTRDZUFiWmRhWUs0dkZNRWVmWTNJa0JQNkVHbGNhZTRsb1ZoOXZkMXYxMkJKeDR6cXZGNS1xc0NHWFU3cWdTcjMyeTBpT0tkZWRaUTdfLUM5RjBhSzY0dGk3dk5EVnFVYjlyRDBF?oc=5)
-
----
-
 ### [討論牆 | 剛生完不讓抱小孩！人妻揭恐怖婆家「給寶寶灌感冒藥也不就醫」…全網傻眼：還不逃？ - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HS3E0TFRYX2l2SEU1TXM1LVdVNVkwSHFadEhHVVJQLV9JbXJ4dkJsYzVBTUNTa0c4d0pVZUlsbnZEZTM3YjJSam9YTEJhN1U2dEpOdTlINE1DNVI0S3NtNkZORnE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">感冒</span>
@@ -143,16 +234,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [TEEPR 亮新聞](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNMENteGlTYTJYSWliWG1RNVZpaHpLZmpwVFhMZW8xcWxjTHlGMUQwRWtKVFNYRVY5Y2tUQlBpOFNnNzVDVG93T0JxUFhFdmxxTUxJVFl6LVlEd21BdEVzZXpUbWFOQkV0aGQwZGFoWWVOdVRtMTE0NmRHVFN2RXJYeWdoSUNOeW9mOUNpbWpJS2tZQlI1dV8xZHRHQ0lyRWFTSEs0Smc4YWVMQnZqZjVMOWtVcUM0RUF5alYwVlF1eklHbXdwN2xLUkdIU05oN3RIMm9ZaWVPaFdVSUJ6MUNtczV6cnZlRVkxOXdLaTh0ejBmSVBuUjhVSzRYc1BSYWg2S09jVDZwTmgyYlE3emJJVUxwU3h1dGNlcUwzWEVDeUpJRjFZbkp3OUJVbkxTcWdYV001ZERzYmJLazJrdzZ1RnBLV1RjRzRKMzFZbWNKYVNFeURBeW9J?oc=5)
-
----
-
-### [以為是小感冒卻害寶寶呼吸暫停進加護！無特效藥的RSV有多危險？兒科醫揭4大送醫警訊與預防關鍵 - PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WWDJsUHctYW9LVXFJbmgwdnJaMWFacHVBc0xRalozcDFyN1JQa0lKdmhqZmVseXlpSjhIWDZXcWxac2swU0JxaEZQQQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WWDJsUHctYW9LVXFJbmgwdnJaMWFacHVBc0xRalozcDFyN1JQa0lKdmhqZmVseXlpSjhIWDZXcWxac2swU0JxaEZQQQ?oc=5)
 
 ---
 
@@ -453,86 +534,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [民視健康長照網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWV203OWpBMzNBbzk2Z2tMT0FZRjJ4N3ViaVdEY1B4VkhZOWJQcXBpYm5JRnlEVUFIbzZPZXY0QnhWSVFiRlloc2o4bTN1Wi0wanMtX2lBV2d1eW9VVjZvd0ZPUXc?oc=5)
-
----
-
-### [鼻塞當感冒「細菌猛竄腦」！29歲男慘進ICU 陸醫示警致命症狀](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uWXhNcGFDZ0lOblRIZWhqdVlfTEV3YkdsRHQ2cUNzRFdRbDhnenNDU3Y5LTdyR1p5U1pnVjk3SHFSSEpNQ196ZmhTMnpySEE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uWXhNcGFDZ0lOblRIZWhqdVlfTEV3YkdsRHQ2cUNzRFdRbDhnenNDU3Y5LTdyR1p5U1pnVjk3SHFSSEpNQ196ZmhTMnpySEE?oc=5)
-
----
-
-### [鼻塞流膿涕以為感冒！29歲男撐1個月昏迷送ICU險死　醫揭真相 | 生活 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TM2ZYX0gwMWZCeXM2WmtBNWlFei16ZjJkbHJZYldSRkYtSEJTRDRLeGUwT1ZPTkE0b3hiaEhweHhnUWQ1Wjdsb3QxWldob3PSAVRBVV95cUxOaTdHWUlUWm4tZW5kc1V5THZMcnhzNVN0SXh3UGVnanVLMTl2MS1YWnd2NGVfak05R1IwMHFFeVNZLXBwSTBHOUhFOVpCSGdBSHNaSEI?oc=5)
-
-2026-12-16 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TM2ZYX0gwMWZCeXM2WmtBNWlFei16ZjJkbHJZYldSRkYtSEJTRDRLeGUwT1ZPTkE0b3hiaEhweHhnUWQ1Wjdsb3QxWldob3PSAVRBVV95cUxOaTdHWUlUWm4tZW5kc1V5THZMcnhzNVN0SXh3UGVnanVLMTl2MS1YWnd2NGVfak05R1IwMHFFeVNZLXBwSTBHOUhFOVpCSGdBSHNaSEI?oc=5)
-
----
-
-### [「會走路的肺炎」9歲童高燒40度狂咳家長別當感冒 - TEEPR 亮新聞](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNNTUyZ1ZfRVg5VHlRWTQ5UmI1emxkVWkxZFpvUmRhLWZhd0RmUTVTV2FtWDh0OUtXU2o1QVY0Mmp3dE1peWM0eTVkU3RON0VVdDJfeE43Y1F6Z2psMDA0X3ZyeS0zaHRVYkFCVFlWejN3dnhtOW1xdzA4U3hrT2RIcEtvbUJWcURDMmRHeHhJMm4wdnNsQnJKdWlfSkN1YXFWSGYzOW1UNENwcjNhYlVzcW5KSklJZFVHeDJQYnJEeXJqYkd5RktTMU5RTnlNVUpKQlNVZUU0bFM0MnlSYnRrZWlBQ1pweVZSQjFxRUlvbDdhNkoyMnd2SkJ2aUFORDN4bWg4NjNJVVlrdk1YSTFaYVN3cVNSenEzOXNvaFFDUmxkUlpHazkwNXIxd2JrZVFhTHZRdkhqd3RvRHR5TU05bVZuRHhtYzZzQTJhYWltVmNmRTl2TzU4?oc=5)
-
-2026-12-16 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [TEEPR 亮新聞](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNNTUyZ1ZfRVg5VHlRWTQ5UmI1emxkVWkxZFpvUmRhLWZhd0RmUTVTV2FtWDh0OUtXU2o1QVY0Mmp3dE1peWM0eTVkU3RON0VVdDJfeE43Y1F6Z2psMDA0X3ZyeS0zaHRVYkFCVFlWejN3dnhtOW1xdzA4U3hrT2RIcEtvbUJWcURDMmRHeHhJMm4wdnNsQnJKdWlfSkN1YXFWSGYzOW1UNENwcjNhYlVzcW5KSklJZFVHeDJQYnJEeXJqYkd5RktTMU5RTnlNVUpKQlNVZUU0bFM0MnlSYnRrZWlBQ1pweVZSQjFxRUlvbDdhNkoyMnd2SkJ2aUFORDN4bWg4NjNJVVlrdk1YSTFaYVN3cVNSenEzOXNvaFFDUmxkUlpHazkwNXIxd2JrZVFhTHZRdkhqd3RvRHR5TU05bVZuRHhtYzZzQTJhYWltVmNmRTl2TzU4?oc=5)
-
----
-
-### [流感疫情未歇 中部40多歲男住院月餘不治](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OVWFqNndsR3VocjgtQi1YWnZrLW1mTWxaMmg0dFhzOHRJeVZGTnNtWmRWZHJiRHgyczg2a3NSVnpTTFQ5dzJRV0l2TVJUaHlIeVdN?oc=5)
-
-2026-12-15 <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「流感」→ 原適應症</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OVWFqNndsR3VocjgtQi1YWnZrLW1mTWxaMmg0dFhzOHRJeVZGTnNtWmRWZHJiRHgyczg2a3NSVnpTTFQ5dzJRV0l2TVJUaHlIeVdN?oc=5)
-
----
-
-### [加強型流感疫苗擴大接種！ 明年1/5起65歲以上免費打](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uVHBQRURmUy1KTEN0cHZRU0NkNVMxNWprSzUzeUw2MUx1UGV4b2FyY0hXRkdoMHEtdzBFd1NaakNTRDRFTGYyMzJLS3d5N3owUVE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「流感」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uVHBQRURmUy1KTEN0cHZRU0NkNVMxNWprSzUzeUw2MUx1UGV4b2FyY0hXRkdoMHEtdzBFd1NaakNTRDRFTGYyMzJLS3d5N3owUVE?oc=5)
-
----
-
-### [流感上周增16死　40多歲男發病後好好壞壞「住院1個月亡」](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yRXdjTkpfWEl3T1M3ZDl1SEJ3cFRuS0VYYlhSZnhaMlR3WUdGdGVVMmZJS0VOZFlqN1BHRzhVQnZLcGMySG5wNlhueWJRUm5s0gFPQVVfeXFMUDBONEl6ZVpXbU16bWtoMkZFNENfc2dJWWd3eVoyT3pFNFJKdmdQY0FCWmdYTVczNEtXSEkzU3pfSTN3T0xBc2hjODE2blFHZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「流感」→ 原適應症</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yRXdjTkpfWEl3T1M3ZDl1SEJ3cFRuS0VYYlhSZnhaMlR3WUdGdGVVMmZJS0VOZFlqN1BHRzhVQnZLcGMySG5wNlhueWJRUm5s0gFPQVVfeXFMUDBONEl6ZVpXbU16bWtoMkZFNENfc2dJWWd3eVoyT3pFNFJKdmdQY0FCWmdYTVczNEtXSEkzU3pfSTN3T0xBc2hjODE2blFHZw?oc=5)
-
----
-
-### [流感疫情緩降仍增16死…40多歲男肺炎住院 敗血性休克、呼吸衰竭亡](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTWFXOWYyc1d1NjRwNVo1RkRqamhVenpCNHJDdndjbkVWWmFrMG1MNXZOX3BISVVpUVcyaTFSWjkxYUREcWtLTndDM2ttZXdZ0gFWQVVfeXFMUHBZZFRqbXFoeEJxcS1BTWs1aEM0VDhPYWF6LUhjckt2Qkd0Ni1Rb2Vna3FBeXZQdFQzOWZBUlYyWXJZTEJod2tFaFJMaHowVnVvaE9XX2c?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">流感</span> <span class="news-indication-tag">呼吸衰竭</span>
-
-<span class="news-basis">對應：「流感」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTWFXOWYyc1d1NjRwNVo1RkRqamhVenpCNHJDdndjbkVWWmFrMG1MNXZOX3BISVVpUVcyaTFSWjkxYUREcWtLTndDM2ttZXdZ0gFWQVVfeXFMUHBZZFRqbXFoeEJxcS1BTWs1aEM0VDhPYWF6LUhjckt2Qkd0Ni1Rb2Vna3FBeXZQdFQzOWZBUlYyWXJZTEJod2tFaFJMaHowVnVvaE9XX2c?oc=5) · [udn](https://news.google.com/rss/articles/CBMickFVX3lxTE1GRnc4cXFHN05DVTBqaENuWEpmazB2VHVydF9GUFZUNHJXb2xkMmVlclRPbS0yNEJHdF8xY29VbHVvcFZSYVRsa1p5M0JMY2hhWWtvaEgzNWIxUXFoTWlkQzYyWjdNUXpQX1FXcGFLWmNudw?oc=5)
-
----
-
-### [別把 RSV 當感冒！嘉義醫院加強衛教 守護社區長輩呼吸道健康](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LbGw3SlRoVzhLeC1MSV80d3NIU01hZWswVmMzeFVBc21pUl9GWERkdWs2U1UzRDFNQW5Mcnp6WkFmN0JaQllLSV9SblVrSUVVNi1VaDk1bkJMMUdzeGE1bjlB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [三星傳媒](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LbGw3SlRoVzhLeC1MSV80d3NIU01hZWswVmMzeFVBc21pUl9GWERkdWs2U1UzRDFNQW5Mcnp6WkFmN0JaQllLSV9SblVrSUVVNi1VaDk1bkJMMUdzeGE1bjlB?oc=5)
 
 ---
 

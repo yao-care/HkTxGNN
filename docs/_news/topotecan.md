@@ -36,6 +36,16 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（50 則）
 
+### [肚子大一圈以為更年期！二寶媽竟「卵巢癌末期」 醫曝2警訊](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81eml6ZGpPMXVjVXdjMDd0SmxTVVJhMXp1UlJYelZWZVg5cERNczlINVcwYXJraE14QnVBT2FzU253MjFMcktKUWJPM0RURmtY?oc=5)
+
+2026-12-28 <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81eml6ZGpPMXVjVXdjMDd0SmxTVVJhMXp1UlJYelZWZVg5cERNczlINVcwYXJraE14QnVBT2FzU253MjFMcktKUWJPM0RURmtY?oc=5)
+
+---
+
 ### [「瘦身針抗乳癌」存疑 重點是減脂，不是打針 - 20261228 - 副刊](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRVBVVUVmcExVSFh3ZEJ2LXJ3Qk1FNnZwS1BlcEZUR2NRQ1JLRkFQbkNLekpkc0ZndWQ2VHc3b3R0NzVndUJwbGlibVJzUDBGVmpscndJUWtaUW9ZR09xX3dfbFFZVnVfWWdwRTNZeTU4a1FOOTFtUlladWduVUFldjJ5OXdwLU9vODFZMnlZNElZcy1rcVhvbWJHXzBSU0F2VnZUSUtuUEtJRFZkQWRhcWViajVKOTlaMUhTbG9wS3RQTjFLejNLZGdvWkR6MzA5WlpDcEw5YWE3LWRwNUxSVjQ1cUZfUTk5alllQnlab1d4R3dJaWdhZC1ELWFYazRtUjhkSXlkbVVIZE5zU0F6WVZHU0hYaFZURGNIQ1pPZE1PcmdRLUczSWdmNWdMU3A2TlAwY0JySWVmSEQxMFN2Y0w5N1gxTDRCel9Jd0xYdnpZR1dPWTQ3d0NNcHFLdmhCX3VGY3FSbkhqZGMwOXFhWFRFaGpTZw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">乳癌</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiuARBVV95cUxNUzZrZ0RlOS1PbTNHUkhxeUxlYTZTWTlhWkxEVGo5czdRN0J4WmU5Y2UwQ2M3TEd2RjhWNlRRMjBvZnNRSnd4YVdlODVlNnBQZXdPcmtlMmE5VVVkamJ6QmFqWnd5VDVlNzJZMzhJbnU1b29yYU1oZmNNNVhqY2hkTXZtRDM4ZDRGSHhfQkRTN3lfeFJUVjZERzVLZnhMMkluV3F5M1JpSGE2OXEzNU4zODJRLTlPQzRrZVh5ZjgwMS1hYkVKZUFaVjdGRTVGZXVxSi1rdHJCUWM1MF9STk5JVkh6NWhVR3hPREVIM0dZMk5qbV9pNHk5YlVDaFluXzBCaDNZN255eEdrbENYSUdaQW8tZTU0dVZBaFVEdGpidXdIMnQxZjZwcE1Xc2tFOVNwU0ZaazEtUnBEdTl1UmRzTG83emlySGU3ZFgxa2l6UGdTLWpKZm5KcENJaERWZC1QUnd2RDZZVDRhOWhob0hGYWZiOXhrRHc2WmRvMllTdV95MmFiTWJDVWlDZFU1d0ZidG14ZlU1bXpsZ3RzYkVzUWpXN3RsMzd4RHBra0ZyRzhKQ1F3MjlJa2FrdDZGNFBqRlRlaVNuU25ZZ2FMQzdUMldwQ0ZkekRPT2RpMWtKZnVIWmRyR1l3VmpoX3p1a3l6dDRkWDB3ampxVWUyWUVEdmNVQjNTWEgyenRIUExrSnpiMlV4ZWpQS0R2bWc5aVJWSE05STdYcWtrTUlueHlEMFdNNmJNWkNI?oc=5)
-
----
-
-### [世衛首度示警抽大麻恐致癌 研究揭瘦瘦針延緩乳癌復發 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sd0RiSTVsM3EzMldLX2VTVzhMcVJWUEFDWXlRR2RsUEpwUUVCbWt0eWl1bVM3NlV5N2F6Z29KRmotdEVnYkw3eEo0TDFnMXZLYXBkdXNR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sd0RiSTVsM3EzMldLX2VTVzhMcVJWUEFDWXlRR2RsUEpwUUVCbWt0eWl1bVM3NlV5N2F6Z29KRmotdEVnYkw3eEo0TDFnMXZLYXBkdXNR?oc=5)
 
 ---
 

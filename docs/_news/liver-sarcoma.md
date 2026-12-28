@@ -3,9 +3,9 @@ layout: default
 title: "肝癌 (liver sarcoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肝癌 (liver sarcoma) 的相關健康新聞報導。36 則新聞、3 個相關藥物。"
+description: "肝癌 (liver sarcoma) 的相關健康新聞報導。37 則新聞、3 個相關藥物。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # 肝癌 (liver sarcoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="肝癌 (liver sarcoma) 有什麼相關新聞？">
-<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>36 則</strong>相關新聞報導，3 個相關藥物。
+<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>37 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（36 則）
+## 相關新聞（37 則）
 
 ### [日本年增38萬人罹癌病逝 肝癌死亡率靠疫苗治療大降 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOc2x3U0ZyRHNhdTUtQkdtSy1NaU1UYUFYZVI0YXpNbmNRWXRCMHFmMll2N2xFeDBfVFItbl9xYnQ5dzByX3VlZjZ2SUZWdWtfbmRTejh5NjJMZWw5VDk5aHlYeWZPb3JGOFhIZWZYNFhrSzJIZjRNR0Y5NlYzMkJVS3VhcmdDZm9fWVU5SElpTkdoQVhDZUpodHY5RTFZUVVxN3UyeWM2aDNOV3gteDNNZ2tZaHdhS2Zod3dxRklkd1ZwRlhLVjNEb0ZUY0FQVTcwdWtQbXBUWjZkb09zOWNXbkVrdUxrYmZxLXM1Q1hidkZveEJVa3VvUzdNZlBiY2JhdzU5b1VZRjg1RFZNUjZLTGkxbGVBaGNxcV9qVnV4bDltT0tWX3VXM3FRaS16Z1Jja3piMlk0N0pwY3JhcURfVm5CdF9jRWctSG5vblllNGtHUWM?oc=5)
 
@@ -47,6 +47,14 @@ last_modified_at: 2026-12-26
 2026-12-24
 
 來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ndktVZHZOMkc3U3dNeGY3eXg1T3hnUlRucy1qenhpeGYwaFVzbFN0SnpkRFJYeUh3N0pUNmF4X1lFdUVwbGVLd01UQ3A2YmIyX284OHBhRnFSeER2cXRzTTJWc1lLODg?oc=5)
+
+---
+
+### [日本年近38萬人罹癌病逝 肝癌死亡率靠公衛防治逆勢下降 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWm9tUTRRZ2FUenowX0RoZ09nNkFSa0F2NXcwVjBSdkI4enJTa3pTb3BwVnAxSGZfelVtclh6b3BOTnpPVXZ0aXpUMHUyczFDMW1ZX3c1LU1QQ1MtaFRQMlVwQ19YZlRaWUlldEZmTERVc0p5LWlLUjg1ZUpvNjRhZjZSOGYxOWY5OC0xR3RidXlMVmUwZEFpUy1WZjRhc3lpdTFNUGJhQ2RjU2VjYmx6VUNaTnpYaUxhcFFHRUZpSk9GOEtPWmxpUTlpMXZ0UlRPYnVJcTB0NnN0Mm9RdWM1SlpYR0xDcS01eGlXMnF6eE5HZ2tsX1o3SkozLV9QZ2FiTXdid19YNzd4TTM1UlpTd3NLMGw5TVVrN0txVFplMWFyZ0ZKem5TeFlDZ0p5TFZHb0JNVGV3?oc=5)
+
+2026-12-24
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWm9tUTRRZ2FUenowX0RoZ09nNkFSa0F2NXcwVjBSdkI4enJTa3pTb3BwVnAxSGZfelVtclh6b3BOTnpPVXZ0aXpUMHUyczFDMW1ZX3c1LU1QQ1MtaFRQMlVwQ19YZlRaWUlldEZmTERVc0p5LWlLUjg1ZUpvNjRhZjZSOGYxOWY5OC0xR3RidXlMVmUwZEFpUy1WZjRhc3lpdTFNUGJhQ2RjU2VjYmx6VUNaTnpYaUxhcFFHRUZpSk9GOEtPWmxpUTlpMXZ0UlRPYnVJcTB0NnN0Mm9RdWM1SlpYR0xDcS01eGlXMnF6eE5HZ2tsX1o3SkozLV9QZ2FiTXdid19YNzd4TTM1UlpTd3NLMGw5TVVrN0txVFplMWFyZ0ZKem5TeFlDZ0p5TFZHb0JNVGV3?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腎癌 (clear cell renal carcinoma) 相關新聞"
+title: "腎細胞癌 (clear cell renal carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。14 則新聞、4 個相關藥物。"
+description: "腎細胞癌 (clear cell renal carcinoma) 的相關健康新聞報導。15 則新聞、4 個相關藥物。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
-# 腎癌 (clear cell renal carcinoma) 相關新聞
+# 腎細胞癌 (clear cell renal carcinoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腎癌 (clear cell renal carcinoma) 有什麼相關新聞？">
-<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>14 則</strong>相關新聞報導，4 個相關藥物。
+<p class="key-answer" data-question="腎細胞癌 (clear cell renal carcinoma) 有什麼相關新聞？">
+<strong>腎細胞癌 (clear cell renal carcinoma)</strong> 目前有 <strong>15 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腎癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腎細胞癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
+
+### [腎細胞癌專題／復發後死亡風險飆6倍！醫：別等轉移才用藥 免疫輔助治療爭取先機 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbVBWSWdWWTRsM0lPNHo3YzAxSFY3MXY3UnZXVFFSY0lsREIxc3hhem51YWJpWjAtbmphZFRDQ193M0swYVBlZGJKWG5VVmF6ZThLU3FiYkpBMnM?oc=5)
+
+2026-12-28
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbVBWSWdWWTRsM0lPNHo3YzAxSFY3MXY3UnZXVFFSY0lsREIxc3hhem51YWJpWjAtbmphZFRDQ193M0swYVBlZGJKWG5VVmF6ZThLU3FiYkpBMnM?oc=5)
+
+---
 
 ### [劍橋AI揪出13例腎癌！但良性腫瘤和癌還分不清！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
 

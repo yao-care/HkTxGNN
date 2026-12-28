@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Dronedarone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dronedarone 相關新聞
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（50 則）
+
+### [寒流猝死攀升 醫示警：不只中風、心梗 「突感心臟跳出來」也要小心](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HMXFXdEp0U2Zfbzc1TlBCTGlpaGhvUFEtaE9lcS0temZOR1MtR3dDQlVZbG9iUnJkbHRYcVByRDFYd25rZHc3VnJKRFFGV2Zhdnl3Vjc2MG0ybXRRLU5XSWlB0gFnQVVfeXFMUDE1dkxDZmZHUmo0NEdKQWdVeDBYQTV6YUNpVHYzTjZWTFJod0ZmdnBFR3NaZnAtMkdURDlpT21MOFBfcEQ4MF9PU1VQa3RFZFR6Wm9XbU5UWldONnFiZDlwRzRuVnZ4VQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HMXFXdEp0U2Zfbzc1TlBCTGlpaGhvUFEtaE9lcS0temZOR1MtR3dDQlVZbG9iUnJkbHRYcVByRDFYd25rZHc3VnJKRFFGV2Zhdnl3Vjc2MG0ybXRRLU5XSWlB0gFnQVVfeXFMUDE1dkxDZmZHUmo0NEdKQWdVeDBYQTV6YUNpVHYzTjZWTFJod0ZmdnBFR3NaZnAtMkdURDlpT21MOFBfcEQ4MF9PU1VQa3RFZFR6Wm9XbU5UWldONnFiZDlwRzRuVnZ4VQ?oc=5)
+
+---
 
 ### [全台急凍！心肌梗塞、腦中風恐猝發 國健署曝「護心4招」保命 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wd09LOVNQbGZtMmtubFBXd3ZqQS1aMmVQMXBDSHVsY3N3RTFqcXJXY2dDbFc5RGdqOEJpRS0wZ2M4d1RTeTdhUXRxT2RNakdrQ251Y1hB?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L4）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMilwNBVV95cUxQQnFLaUVRRWxGdGc3Slo1TDNsbzhLeEpacXZ2cHZVSGNOMDhQMXlEblFWLS1aUDJyNllNYWQ0RjBVQWFZMlI0QjNPbHRkMUhTeW1uVTlQZW1YdUJTaG9jNTI4ZEVMa2RRQWUtX0xaWkt4RDhuMExKcy1rbmU3enZMZFR1Y0pKWDA3dHlSVndmakVJek9hbnpvQ3NZbUVGVUJMUzEwaDJnQVhhUTFKSlhUVTNnYnlNR1R6VGtsOXA4ejNDbXBZRWdjbElwemFVVmxvdXk3dUtkZzl2SlJzeEpGd1NRYkJ4Xy04bjh5Z2dRdGlia3FjWTJxRW0zZjVTMUk4ZVNVZUJfS2xrTGNEaDJqMmtBNHB1SGkyNi1JRlEzMnZ3cENUeXVwRmx6MGJ3eUdfUDIwUl9aTTFrbU1BRmZLRWFTSnFFcGpzU0FnWkw2UEx3NXM4U1haWWswQUVoU3Y5RGlKZDJ6X0V5Rzd5WlpPbFRJWGtYWVZDaXpudWRWWklRTjBnZWhBNl9kQnhvLUw0WWJUbldhZw?oc=5)
-
----
-
-### [台日心律權威齊聚醫療科技展，八大創新解決方案重塑心房顫動照護鏈](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVndYY0tQdFcwYmRJRUZhQkdsNmVCajFKeFkxY1ZkbFFQSmIwSWt3QmtSM1VoNTN0Ykt2VWhSNkdZNXp5Z2szTVYtbTVrQUxtTjdpZ0pzRjE3MEVTVjZHRUlwcnRMX3hUMlQtakt1T0xEczJ4NkJHYnotTEhBRGo1QnVZMklndUIzelBF?oc=5)
-
-2026-12-15 <span class="news-indication-tag">心房顫動</span>
-
-<span class="news-basis">對應：「心房顫動」→ 原適應症</span>
-
-來源: [GeneOnline](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVndYY0tQdFcwYmRJRUZhQkdsNmVCajFKeFkxY1ZkbFFQSmIwSWt3QmtSM1VoNTN0Ykt2VWhSNkdZNXp5Z2szTVYtbTVrQUxtTjdpZ0pzRjE3MEVTVjZHRUlwcnRMX3hUMlQtakt1T0xEczJ4NkJHYnotTEhBRGo1QnVZMklndUIzelBF?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Glimepiride 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Glimepiride 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Glimepiride 有什麼相關新聞？">
-<strong>Glimepiride</strong> 目前有 <strong>31 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Glimepiride</strong> 目前有 <strong>36 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（31 則）
+## 相關新聞（36 則）
+
+### [健保署新制！元旦起擴增「癌藥、糖尿病」健保給付](https://news.google.com/rss/articles/CBMiTkFVX3lxTE91WHNsWWxGYzlFZ01MNExNejFNT2FTa1E4aGo3aXE0WXpPQmJsdmZSWkF3SGdpQVNDLTVzZjBqZzhFR2JrTF80d1BFQlpJdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE91WHNsWWxGYzlFZ01MNExNejFNT2FTa1E4aGo3aXE0WXpPQmJsdmZSWkF3SGdpQVNDLTVzZjBqZzhFR2JrTF80d1BFQlpJdw?oc=5)
+
+---
+
+### [健保1月1日起擴大給付4項藥品 涵蓋淋巴瘤、白血病、糖尿病、多囊性腎臟病](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">淋巴瘤</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
+
+---
+
+### [迎2027健保新制！淋巴瘤、血癌、糖尿病與腎臟病用藥擴大給付](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ObERGZ3VPckplMHMtdkZmTFNGcnk4WnZOMk1qdHBnMlFpQkN2aWZJcU1DUU9TWGlFLW1SZmpTdHpDQV9Ib21xSFpFRy0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">淋巴瘤</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ObERGZ3VPckplMHMtdkZmTFNGcnk4WnZOMk1qdHBnMlFpQkN2aWZJcU1DUU9TWGlFLW1SZmpTdHpDQV9Ib21xSFpFRy0?oc=5)
+
+---
+
+### [健保藥品給付再擴大！淋巴瘤、白血病及糖尿病、腎病患者受惠](https://news.google.com/rss/articles/CBMifkFVX3lxTE9EZjN2QVJkZFFjT3lsMGdTWmNIYWt3RFM1b3JZbi1pNWliVnRSbnlINnpiM3hCaXRBZjItWU4wNmt4UnpGeEZjMUdDcU5YWXhkUy1ON3VHOEhHSFRUcWZobkJrUkRNQkdCMlQ1cW5RMnN6bktfemt5LVhmY0QtUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">淋巴瘤</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE9EZjN2QVJkZFFjT3lsMGdTWmNIYWt3RFM1b3JZbi1pNWliVnRSbnlINnpiM3hCaXRBZjItWU4wNmt4UnpGeEZjMUdDcU5YWXhkUy1ON3VHOEhHSFRUcWZobkJrUkRNQkdCMlQ1cW5RMnN6bktfemt5LVhmY0QtUQ?oc=5)
+
+---
+
+### [血癌、第二型糖尿病、腎臟病友有福了！健保明年元旦起擴大給付藥品 提升病患用藥可近性 - FTNN 新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkbTJGeGNDN3JRTm53UDNOT2YxR01Ya3ROVF9QeEs5RmJ3U3d5UXFQOWgwZF8wQkFrUkxndTQ2bl8xRW91TGF0T2lyYw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">第二型糖尿病</span>
+
+<span class="news-basis">對應：「第二型糖尿病」→ 原適應症</span>
+
+來源: [FTNN 新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkbTJGeGNDN3JRTm53UDNOT2YxR01Ya3ROVF9QeEs5RmJ3U3d5UXFQOWgwZF8wQkFrUkxndTQ2bl8xRW91TGF0T2lyYw?oc=5)
+
+---
 
 ### [印度職場女性糖尿病風險攀升 18至30歲逾兩成亮紅燈 - LIFE 生活網](https://news.google.com/rss/articles/CBMiygJBVV95cUxNYnA1RUxfY0Z3MEdVR3E2aHUtYmU0bTR1X2xvemxrMVVod1RlenB1anh4RnZ0bTI4NUtXTDNIYUhrcVlXaXhGZEhkOGM2eDN2VmFRSW81NG9XdnhYbXYzVmRaOXFRc3ZHZHFORllMSHV5aTdnVDJDbGRWSVB0ZHpORThMbUF1UWxMdEg5TmE4TWZ1Mm1kWks3Q0tQdkthdDUzaDJHTmRIcnZSWVdYTElwQjJHdGFGZ2hKYW45bGF0SHZjZlNDYzVfa283MlVVcVM0V1FiYVg3djBBNElOTGg2Nk1nMnBULXN0OGVVT0FDR3VCdHk1WjE4SmZiTjlhaWl3WTdEeEhid0FHVFJiRUxROVN0YjU1SDJzekgzRjdROXBCX1hDM1ZFaGFIX2ZTZlU5LTV6MUo1Zm04ckNyOVA1bWhmdlhuQTVOUXc?oc=5)
 

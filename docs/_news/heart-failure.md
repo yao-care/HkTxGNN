@@ -3,9 +3,9 @@ layout: default
 title: "心衰竭 (heart failure) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心衰竭 (heart failure) 的相關健康新聞報導。17 則新聞、2 個相關藥物。"
+description: "心衰竭 (heart failure) 的相關健康新聞報導。19 則新聞、2 個相關藥物。"
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 心衰竭 (heart failure) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="心衰竭 (heart failure) 有什麼相關新聞？">
-<strong>心衰竭 (heart failure)</strong> 目前有 <strong>17 則</strong>相關新聞報導，2 個相關藥物。
+<strong>心衰竭 (heart failure)</strong> 目前有 <strong>19 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（19 則）
+
+### [寒流後睡覺枕頭越墊越高？夜咳、躺平就喘 中醫師提醒留意心衰竭警訊](https://news.google.com/rss/articles/CBMiywJBVV95cUxPT3o5My1zWE1zN1FBZnc3eGZEclloeWUweHZSdjJXLS1sTWo2c3B4LVp3TFdfZ1IyZ3JZNUY5RzhoSC02bE5hOWJ5TklaeGVKVjdjcVlOZkJFeXAyYUVUQmJEdGFsalFZV0VfbTR4THp0cy1TS21jMUhzMnZ6TkdjbTJ3TGtpZFVTdzZ6WVJrM011MkltLXhfWElHUXJFbzRTUDRpUzg3MklIYXhsZ2lXcXduWW5pX21kbUlQMVRmc3Q4T2s0NGtTQlo2UWFsSjdLend0LWVaRGVNb3pndFFwb09zWVBGa1otUkhGMk81NU43RGhBZjdadG1KWURXNGhXM3JwZGhMT0Y3NlFrWEpjZmdSeVNJWmV5eDBScHZsZE43SjlHR2laUXBrTVFtXzVQUUxJcmhWVjBtXzVzZW0xM1o5NUhFX1FqRDZn?oc=5)
+
+2026-12-28
+
+來源: [https://www.yesmedia.com.tw/](https://news.google.com/rss/articles/CBMiywJBVV95cUxPT3o5My1zWE1zN1FBZnc3eGZEclloeWUweHZSdjJXLS1sTWo2c3B4LVp3TFdfZ1IyZ3JZNUY5RzhoSC02bE5hOWJ5TklaeGVKVjdjcVlOZkJFeXAyYUVUQmJEdGFsalFZV0VfbTR4THp0cy1TS21jMUhzMnZ6TkdjbTJ3TGtpZFVTdzZ6WVJrM011MkltLXhfWElHUXJFbzRTUDRpUzg3MklIYXhsZ2lXcXduWW5pX21kbUlQMVRmc3Q4T2s0NGtTQlo2UWFsSjdLend0LWVaRGVNb3pndFFwb09zWVBGa1otUkhGMk81NU43RGhBZjdadG1KWURXNGhXM3JwZGhMT0Y3NlFrWEpjZmdSeVNJWmV5eDBScHZsZE43SjlHR2laUXBrTVFtXzVQUUxJcmhWVjBtXzVzZW0xM1o5NUhFX1FqRDZn?oc=5)
+
+---
+
+### [假期狂歡成慢性病危機 醫護示警心衰竭常在節後48小時發作 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuwJBVV95cUxObFRfSkR5cmx4VXRvVERNdXcweEs4QzNlZkRwbmFEa3UwbDFjTExiR3IySEsyMnVnNmpZWGxTSlBscEItRE5iRkcycjZQZUJwTUh1SGE1UDZiOFFsUHRLdmJUdVdRSldPU1VvSDhvbXBNQjF6b1BSZzgxYy01WXR4OEVYV3p0NVVyeWthWnNxb0RBN3FKVzV0LWcxTDd0c2VMRDFCcDVVS1JSRFRBemVoc01DNWJxbXpDNVh4MEN5OGxOTHBBcmhtdjVYb3BEZnEzYXVyeW1kcVRYQzVJOWxYbzQtOHoxWWktcUI0amRaa2wzekJadkc1NlN2d21VU3pVZFROU19MUlMtY1d3VVdsUGdERHJlZjlTQkpwMXFWaE5DeWp1dkgxRUtFVXBNdmJRbHJxdzY3MzhBSjA?oc=5)
+
+2026-12-24
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuwJBVV95cUxObFRfSkR5cmx4VXRvVERNdXcweEs4QzNlZkRwbmFEa3UwbDFjTExiR3IySEsyMnVnNmpZWGxTSlBscEItRE5iRkcycjZQZUJwTUh1SGE1UDZiOFFsUHRLdmJUdVdRSldPU1VvSDhvbXBNQjF6b1BSZzgxYy01WXR4OEVYV3p0NVVyeWthWnNxb0RBN3FKVzV0LWcxTDd0c2VMRDFCcDVVS1JSRFRBemVoc01DNWJxbXpDNVh4MEN5OGxOTHBBcmhtdjVYb3BEZnEzYXVyeW1kcVRYQzVJOWxYbzQtOHoxWWktcUI0amRaa2wzekJadkc1NlN2d21VU3pVZFROU19MUlMtY1d3VVdsUGdERHJlZjlTQkpwMXFWaE5DeWp1dkgxRUtFVXBNdmJRbHJxdzY3MzhBSjA?oc=5)
+
+---
 
 ### [假期狂歡成慢性病危機 醫護示警心衰竭常在節後48小時發作 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxPV1ZKVEFhaWZrMkFmNjVuS0o0eWhZbnNzUTZhR0VOZDdfWnpqVHNxTUhwZUgwOVNVRnRoZkxRSS1fdUJ4SjZxdVJ6OGVEYlRSSHkyNDVQdm9TeE8wQjA3NUdpd0RQRnZkOThtS0ltTjlSZHZIUEsyRHp2WmNyU25XZDRmeFlzUXR2c2xfeHBMTml0RG9hcFVnM0FLWWc5ZnhrSU9SdVVON1JXRXRCcFhYWHhZck5tZ0pQRHlfZ2k3V2xERFVXUEhBdlNrZ2ZjY25MMjdKeWp2ekRjOWFWcTEwa1lJTkVQLUVFR1JfTWF1TmEwZ044RGl0WTdJbzliNFhDWFJZN1ItdTlQZzE0cVFyaVEwNEpaVkhYbFVwOVFTQy1PQ295NnlkNXpEaFNBR3diV0c3ZWx2bmJfUTJXNkw4dFZxU1RTRVZ6WktXdW9oZ01HSDZrUWJESkJ4ZEJaLVZweUtyYnBrZmtJSzkyWmY5bEhoVDNxTUU?oc=5)
 

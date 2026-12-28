@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Rifampicin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Rifampicin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Rifampicin 有什麼相關新聞？">
-<strong>Rifampicin</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Rifampicin</strong> 目前有 <strong>24 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（24 則）
 
 ### [跑步傷膝是迷思？專家揭關節炎風險 提醒6招降低運動傷害](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VnBMSWNXcndNVjg2YkVsaWpHVDhhWWlBNERzUjVxLWpBblZGV2J2OHJVVkxVX2ktSzl4ckhnMTYzU2lrZEk1RU5WWVlPMEszSkRBQWtveno3bEo10gFiQVVfeXFMTzhsU0E4Qnp5eFd2dmd6LVFXZGJ5RHJpX19TaFBzbU5XNEFaa3FjZl9XZE1BQV80b3JacDROOXFYd2xoZ3J0LWRBOFFTOXlBTF9fdDkyZlh6VFBMZE9MU2VfcVE?oc=5)
 
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「痤瘡」→ 預測適應症「痤瘡 (acne (disease))」（L5）</span>
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2g3TmZKVTZQQkNEU2o4M3J1MG8xN2pwZGYxTFVQMGZDajYyTURfa2Z0cDJ4QS1zOEd1dk1WaDUxdVdiamxkQjNreGNpSWRKZ3F1NlI1cFl5a05VUGZ0NFpkeHQ0ZTJxd2dxUkhTT2l0QUhIbHpzeW12QW5XWmNEbGpUVQ?oc=5)
+
+---
+
+### [肺結核｜肺癆成全球頭號傳染病高危群體須警惕！ 常見症狀+治療+預防全指南| 呼吸道疾病](https://news.google.com/rss/articles/CBMirgJBVV95cUxQXzZ0c3B0UldCR0xoWlpUUEtvdldiZkhnUkRBRHNabUVaWHE5cHk4R0JhRHluUTZHWE1xTkRQczJ4aVBVSXMzVU1RU3l1bU9kek9nT0lWMXhVOVJpR2pyX3lFa0FIQjlLMVVPTjJpblduLUJWUVMwbnI3SHhjcElMOGtpTFliS211c0thY1pRUHZ5TEhFNlJTRExGc0phWkJ1Q0VLaTBMM3NKekxhV2FJYk5sS25reHhpM2RtanJHVTdXeVA4dnExaXhHYTA1Z2JZVUJ0NnR6WVliaWRWMXNNdHE3UDdzZnZMamt3Z3djR3hGQ2xJLVFoMHVwTkF5RmFVdWZIakh5VkI4Slg5N2xqakUxZEVKQjZ1VF9FcV9mYjlvRDVseDBPQVRkX3FEQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">肺結核</span>
+
+<span class="news-basis">對應：「肺結核」→ 原適應症</span>
+
+來源: [東方新地](https://news.google.com/rss/articles/CBMirgJBVV95cUxQXzZ0c3B0UldCR0xoWlpUUEtvdldiZkhnUkRBRHNabUVaWHE5cHk4R0JhRHluUTZHWE1xTkRQczJ4aVBVSXMzVU1RU3l1bU9kek9nT0lWMXhVOVJpR2pyX3lFa0FIQjlLMVVPTjJpblduLUJWUVMwbnI3SHhjcElMOGtpTFliS211c0thY1pRUHZ5TEhFNlJTRExGc0phWkJ1Q0VLaTBMM3NKekxhV2FJYk5sS25reHhpM2RtanJHVTdXeVA4dnExaXhHYTA1Z2JZVUJ0NnR6WVliaWRWMXNNdHE3UDdzZnZMamt3Z3djR3hGQ2xJLVFoMHVwTkF5RmFVdWZIakh5VkI4Slg5N2xqakUxZEVKQjZ1VF9FcV9mYjlvRDVseDBPQVRkX3FEQQ?oc=5)
 
 ---
 
