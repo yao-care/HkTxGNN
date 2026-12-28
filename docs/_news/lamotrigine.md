@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Lamotrigine 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Lamotrigine 相關新聞
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（50 則）
+
+### [攝護腺癌放療怕傷直腸、解血便？醫師解析水凝膠間隔術，兼顧癌症控制與生活品質](https://news.google.com/rss/articles/CBMickFVX3lxTE5INm1aMldoRFlfUmRVU1czUkRuWjZ1a3hDMVZlbmtidFBFVkJUVFRCWS01dThER01TS2dxZ0o4dXZZdnJ6RGlnMHVQcUxjNHpNTzNScVFaZDdraTZBQ243N1ZZX2tpaG0xVkZucjFNOUJmQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
+
+來源: [照護線上](https://news.google.com/rss/articles/CBMickFVX3lxTE5INm1aMldoRFlfUmRVU1czUkRuWjZ1a3hDMVZlbmtidFBFVkJUVFRCWS01dThER01TS2dxZ0o4dXZZdnJ6RGlnMHVQcUxjNHpNTzNScVFaZDdraTZBQ243N1ZZX2tpaG0xVkZucjFNOUJmQQ?oc=5)
+
+---
 
 ### [養母罹癌開刀竟又發現新的癌症！40歲金在中得獎吐心酸媽媽1句話讓他隔空懇求：請活過100歲](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEd3lCTGNPMGNFT2lUeG1ldHpXbk9yS3hZb0FrSkw5Qy12ZkZkUkVIM2cxcDlQUHdfVUhSUC1qRFE2cURmRERrZ1FlUXotbUwtLXJ3?oc=5)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
 
 來源: [COOL-STYLE 潮流生活網](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeHptdWlISVdfcDlLemxDVTZaNU9fRGYya3lTREFjZ1pQMmY1b3hwUk9Oemx2Q2l2WWdNZV9jSWozS0ZVZFpocU1WWERkRWZ4QWQwbnVSeEEwc1VJNFF0bmJIZ2ZiMF9FaGtKZE5zRzNfZmM3Rm5FQ1Roc0N3WmJvZzg3d1MycmVCc2d3enl3WWstQ0VnRDRQclNoazFGbGkwMEZqM1hWTzNXLTlBS1QtbFA3dFRackNxRk0zeHIxc1NOUEgtZ0pNSmdCSzJUQXoxYmxsbkNJOE1kQnNIMThVdFZGeVlxNG9RS0MyTGZxQUw1VTNYNlJldC1wWE91QjRONzM0dUlObGdVM0NmWEY5V0RUY09tTkc4blh6ODVpWjlfbEwza1pHY0NVUnRIc3RhbXVfWTNVQThhd1FQVGdweHNIaTBCdUJRMzZTVWk2dUlYcTc5UkYwVmY1SGdpQVBGMDlqWjBSZmQyQdIB7wJBVV95cUxONEIxTEFubzFWRVVod3BwTlZ2TVFvVnZxank5czAya0hQcHNJNmI0WFV2WHlrT3RsWXk4ZDJMWG9kN2FLWEIyYklIRHBVVFV4M296NGdEeGQxOTBOcWxtTXRmUmdDQ1FudEdOZHVfQUZ2N3pPQmhEYzlJQjRJLXplYTNVeUt0SURoeEJUcy10N3c2UkY0YkJsMDZpRzUzZ3lyN2NXSXRKMERvaWwtNU9lemMxWURLRXZBb3hxNmFmeGxtaU93QVI5dDZ1V0JvbUljaVY5MUJVQUtsVTJKUmxKakFNNjl6Z0hQQTVCNjdEZklaN1V5OUJJaGpjMEVxaGFfSFZ6RkFRNGlpVEN1VFoxVzBmY0N3RTRKUFRXay1zZ2NLZ1g2YUllcl9OeklzYi1nNlBMSDZ2THUxdFhLcnh2Z3JUaDBRR0k3SElZbkkzLW5IdG5KdmRaRHZvWUpZNzIySmotZGc2M1pJWGJfZU84?oc=5)
-
----
-
-### [美國喬治亞州擴大癌症臨床試驗 偏鄉病患就近參與新療法](https://news.google.com/rss/articles/CBMicEFVX3lxTE5nOUtETmtWM3k1TTl4ZWVkeFh0OXBHY2JGckxraTNDSEJaaThkWlU5eEtGbzV4dXd6RzBGN3VDYWFWM2RwRDRQMWFuV3JqcXBHSW16Undyb1JwWlJqV2ZFRkNXRm16M3B2X0xYTzdjY1o?oc=5)
-
-2026-12-19 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「三叉神經腫瘤 (trigeminal nerve neoplasm)」（L2）</span>
-
-來源: [理財週刊](https://news.google.com/rss/articles/CBMicEFVX3lxTE5nOUtETmtWM3k1TTl4ZWVkeFh0OXBHY2JGckxraTNDSEJaaThkWlU5eEtGbzV4dXd6RzBGN3VDYWFWM2RwRDRQMWFuV3JqcXBHSW16Undyb1JwWlJqV2ZFRkNXRm16M3B2X0xYTzdjY1o?oc=5)
 
 ---
 

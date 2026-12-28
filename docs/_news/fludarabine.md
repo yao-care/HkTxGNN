@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Fludarabine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Fludarabine 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（50 則）
+
+### [攝護腺癌放療怕傷直腸、解血便？醫師解析水凝膠間隔術，兼顧癌症控制與生活品質](https://news.google.com/rss/articles/CBMickFVX3lxTE5INm1aMldoRFlfUmRVU1czUkRuWjZ1a3hDMVZlbmtidFBFVkJUVFRCWS01dThER01TS2dxZ0o4dXZZdnJ6RGlnMHVQcUxjNHpNTzNScVFaZDdraTZBQ243N1ZZX2tpaG0xVkZucjFNOUJmQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
+
+來源: [照護線上](https://news.google.com/rss/articles/CBMickFVX3lxTE5INm1aMldoRFlfUmRVU1czUkRuWjZ1a3hDMVZlbmtidFBFVkJUVFRCWS01dThER01TS2dxZ0o4dXZZdnJ6RGlnMHVQcUxjNHpNTzNScVFaZDdraTZBQ243N1ZZX2tpaG0xVkZucjFNOUJmQQ?oc=5)
+
+---
 
 ### [養母罹癌開刀竟又發現新的癌症！40歲金在中得獎吐心酸媽媽1句話讓他隔空懇求：請活過100歲](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEd3lCTGNPMGNFT2lUeG1ldHpXbk9yS3hZb0FrSkw5Qy12ZkZkUkVIM2cxcDlQUHdfVUhSUC1qRFE2cURmRERrZ1FlUXotbUwtLXJ3?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「癌症」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOUVI3MWFOZGRJUXJNNzdzdE9aWmg1M3N6el9ZX0pWazZsZkczd2ZCdEFxMVRsaDViLVVjeG54d1dlSDRnUnFHbnV4TnNFai1qQ0hhZUhFWk1aTnVqU3dOYlRVemNkd09wQS1NVXJhZk1jQzZzX3JFZnRBNDI5eDBmamhvUXIxdUhQV1JBMHJLcW1PYlVZeTZKZGJSdkVMWHloTEtNNFl2NldoeU5QRVdlVVc1bV9lWUNrb0RHY3E3X1hwN2oyZ2tXemdjcFBweC1UeDY3TU1VcWg2eVJlRVdOZk9zUEVzREpXa0txVnBnQXRydFhhMjIzNU9vZXcxaWhKcENLcHc5bUk0TEd4cENwbnZzVExad0c4U2VkSkRWcFZ6cEtNN0wxcWc1TXlVV2VfY0VuZ0FCMW5ja21xYXlSbWR0cHNoeEVNOXRJZWMzUUdudw?oc=5)
-
----
-
-### [柔佛醫藥保健首座癌症卓越中心落腳新山 力拚2030年全馬設15處樞紐](https://news.google.com/rss/articles/CBMidkFVX3lxTE4zVTU3bUcwS1c1d08zUFpKT3BGaHlWRWp1bDVPSjduNUlwYjBQNmlpNFJOWVpyYVFxeTgtcmZKcGVqN0ZncnNSRUp6dE1welNTT19XYWR0TWcxbGZXR3NOVVY1OG5sOHRzeHcyUDFjZWlVODNOZWc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「漿細胞骨髓瘤 (plasma cell myeloma)」（L3）</span>
-
-來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE4zVTU3bUcwS1c1d08zUFpKT3BGaHlWRWp1bDVPSjduNUlwYjBQNmlpNFJOWVpyYVFxeTgtcmZKcGVqN0ZncnNSRUp6dE1welNTT19XYWR0TWcxbGZXR3NOVVY1OG5sOHRzeHcyUDFjZWlVODNOZWc?oc=5)
 
 ---
 

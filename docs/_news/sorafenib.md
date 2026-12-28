@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Sorafenib 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/sorafenib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Sorafenib 相關新聞
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（50 則）
+
+### [「瘦身針抗乳癌」存疑 重點是減脂，不是打針 - 20261228 - 副刊](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRVBVVUVmcExVSFh3ZEJ2LXJ3Qk1FNnZwS1BlcEZUR2NRQ1JLRkFQbkNLekpkc0ZndWQ2VHc3b3R0NzVndUJwbGlibVJzUDBGVmpscndJUWtaUW9ZR09xX3dfbFFZVnVfWWdwRTNZeTU4a1FOOTFtUlladWduVUFldjJ5OXdwLU9vODFZMnlZNElZcy1rcVhvbWJHXzBSU0F2VnZUSUtuUEtJRFZkQWRhcWViajVKOTlaMUhTbG9wS3RQTjFLejNLZGdvWkR6MzA5WlpDcEw5YWE3LWRwNUxSVjQ1cUZfUTk5alllQnlab1d4R3dJaWdhZC1ELWFYazRtUjhkSXlkbVVIZE5zU0F6WVZHU0hYaFZURGNIQ1pPZE1PcmdRLUczSWdmNWdMU3A2TlAwY0JySWVmSEQxMFN2Y0w5N1gxTDRCel9Jd0xYdnpZR1dPWTQ3d0NNcHFLdmhCX3VGY3FSbkhqZGMwOXFhWFRFaGpTZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [明報新聞網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRVBVVUVmcExVSFh3ZEJ2LXJ3Qk1FNnZwS1BlcEZUR2NRQ1JLRkFQbkNLekpkc0ZndWQ2VHc3b3R0NzVndUJwbGlibVJzUDBGVmpscndJUWtaUW9ZR09xX3dfbFFZVnVfWWdwRTNZeTU4a1FOOTFtUlladWduVUFldjJ5OXdwLU9vODFZMnlZNElZcy1rcVhvbWJHXzBSU0F2VnZUSUtuUEtJRFZkQWRhcWViajVKOTlaMUhTbG9wS3RQTjFLejNLZGdvWkR6MzA5WlpDcEw5YWE3LWRwNUxSVjQ1cUZfUTk5alllQnlab1d4R3dJaWdhZC1ELWFYazRtUjhkSXlkbVVIZE5zU0F6WVZHU0hYaFZURGNIQ1pPZE1PcmdRLUczSWdmNWdMU3A2TlAwY0JySWVmSEQxMFN2Y0w5N1gxTDRCel9Jd0xYdnpZR1dPWTQ3d0NNcHFLdmhCX3VGY3FSbkhqZGMwOXFhWFRFaGpTZw?oc=5)
+
+---
 
 ### [討論牆 | 台大公衛研究 女患思覺失調 乳癌子宮頸癌篩檢率低 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE51LVNWeUJfWlB1Y2VRMWF5RmtHcFBMaHB0bkRlSkw3eXpvcnQ2aWp6RC00UUdyRE55aEw2d2lTQUNaRElIMlZMcHBuUFFPcWNXdWFUNGRHSUhhT2plQV81UThGYW0?oc=5)
 
@@ -120,16 +130,6 @@ last_modified_at: 2026-12-27
 
 ---
 
-### [澳洲研究發現現有乳癌藥新用途 可望抑制三陰性乳癌擴散 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNRXktY1pXSmg1NmViMXhEYzJ1U1BoekdNTVlrdFpvWmF6bmwzeHZvYXVmaU1HV0dTdTlvUDhWZXM2dkNCaEkweVNRMXBqRXBNanRMRFZzZnFXMzhvd25ueGZ2cEE4NXJBTnk5SFVDQlRTOGtMbXhGcy1iQ3hKQV9vMWpZMGItalJzMnlZWUlJR2t3cktXd20za1VzaF96ZTZvMmFnSjdncUs0bFVtVUZicFg5ZU5OSUUxTUZ0NmRUSUxIZTZKV3RDMUtuTjZlTmZmb0RGR0dpSXRPTy1RdEo4NThEZkd4VjlsaTZxSF9OM3lrRGg3dDZzYzI4N0YtYlNfRlg4SmRtTHJUcDFnOUpNTUpZSWc2NjFlSktMVENHZHhqeTdXRDlOY1dUTlNVSmRVQ0p3eC1RZDk?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNRXktY1pXSmg1NmViMXhEYzJ1U1BoekdNTVlrdFpvWmF6bmwzeHZvYXVmaU1HV0dTdTlvUDhWZXM2dkNCaEkweVNRMXBqRXBNanRMRFZzZnFXMzhvd25ueGZ2cEE4NXJBTnk5SFVDQlRTOGtMbXhGcy1iQ3hKQV9vMWpZMGItalJzMnlZWUlJR2t3cktXd20za1VzaF96ZTZvMmFnSjdncUs0bFVtVUZicFg5ZU5OSUUxTUZ0NmRUSUxIZTZKV3RDMUtuTjZlTmZmb0RGR0dpSXRPTy1RdEo4NThEZkd4VjlsaTZxSF9OM3lrRGg3dDZzYzI4N0YtYlNfRlg4SmRtTHJUcDFnOUpNTUpZSWc2NjFlSktMVENHZHhqeTdXRDlOY1dUTlNVSmRVQ0p3eC1RZDk?oc=5)
-
----
-
 ### [澳洲研究發現現有乳癌藥新用途 可望抑制三陰性乳癌擴散 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWGJCS3AwQjF6YmpLVDRhN0F5OElYWW5yUC1rd2k3ZVNsdXk4YW5GWjZocGtUdGZQempEblU1SXhPRTltQ0xNdWFnOEhybW1zSU1kT0lna3JIMU5VZzNNblRlc1VfV2tmMUoxc0huNnZKNFJmZ200SmwxNmtmODcza2ljbnpIdVl4cEliTzN1RU9zeE1teERrUnFqMjM2SjcxZGR0Znlna1g3TjRTZVdKczY0RnNJTDFJS1B1QU5tb2w4TFQzbWxuWmxaT0E3WnJOQzN6UVprUTRidWtNVzBXNXhtZ0lyc3B0ZXpfWFZ1MWt0eS1abGdqYUhyZHgySEN0R0gweFY2bXZwN3V3RmlnUkhCcHNkY2ZqSWlOb19wT2dMblp0a1M2VGU0Q08wb2w2WnlOWUVYdjVBaGNQZlBLTklnSEpBbFpxTExEbFU0VEtpLXppcldLMHJoNFVUTWFvNXkxa2dmVDk5OVlqdm9rUW0yQTg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">乳癌</span>
@@ -137,6 +137,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWGJCS3AwQjF6YmpLVDRhN0F5OElYWW5yUC1rd2k3ZVNsdXk4YW5GWjZocGtUdGZQempEblU1SXhPRTltQ0xNdWFnOEhybW1zSU1kT0lna3JIMU5VZzNNblRlc1VfV2tmMUoxc0huNnZKNFJmZ200SmwxNmtmODcza2ljbnpIdVl4cEliTzN1RU9zeE1teERrUnFqMjM2SjcxZGR0Znlna1g3TjRTZVdKczY0RnNJTDFJS1B1QU5tb2w4TFQzbWxuWmxaT0E3WnJOQzN6UVprUTRidWtNVzBXNXhtZ0lyc3B0ZXpfWFZ1MWt0eS1abGdqYUhyZHgySEN0R0gweFY2bXZwN3V3RmlnUkhCcHNkY2ZqSWlOb19wT2dMblp0a1M2VGU0Q08wb2w2WnlOWUVYdjVBaGNQZlBLTklnSEpBbFpxTExEbFU0VEtpLXppcldLMHJoNFVUTWFvNXkxa2dmVDk5OVlqdm9rUW0yQTg?oc=5)
+
+---
+
+### [澳洲研究發現現有乳癌藥新用途 可望抑制三陰性乳癌擴散 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNRXktY1pXSmg1NmViMXhEYzJ1U1BoekdNTVlrdFpvWmF6bmwzeHZvYXVmaU1HV0dTdTlvUDhWZXM2dkNCaEkweVNRMXBqRXBNanRMRFZzZnFXMzhvd25ueGZ2cEE4NXJBTnk5SFVDQlRTOGtMbXhGcy1iQ3hKQV9vMWpZMGItalJzMnlZWUlJR2t3cktXd20za1VzaF96ZTZvMmFnSjdncUs0bFVtVUZicFg5ZU5OSUUxTUZ0NmRUSUxIZTZKV3RDMUtuTjZlTmZmb0RGR0dpSXRPTy1RdEo4NThEZkd4VjlsaTZxSF9OM3lrRGg3dDZzYzI4N0YtYlNfRlg4SmRtTHJUcDFnOUpNTUpZSWc2NjFlSktMVENHZHhqeTdXRDlOY1dUTlNVSmRVQ0p3eC1RZDk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNRXktY1pXSmg1NmViMXhEYzJ1U1BoekdNTVlrdFpvWmF6bmwzeHZvYXVmaU1HV0dTdTlvUDhWZXM2dkNCaEkweVNRMXBqRXBNanRMRFZzZnFXMzhvd25ueGZ2cEE4NXJBTnk5SFVDQlRTOGtMbXhGcy1iQ3hKQV9vMWpZMGItalJzMnlZWUlJR2t3cktXd20za1VzaF96ZTZvMmFnSjdncUs0bFVtVUZicFg5ZU5OSUUxTUZ0NmRUSUxIZTZKV3RDMUtuTjZlTmZmb0RGR0dpSXRPTy1RdEo4NThEZkd4VjlsaTZxSF9OM3lrRGg3dDZzYzI4N0YtYlNfRlg4SmRtTHJUcDFnOUpNTUpZSWc2NjFlSktMVENHZHhqeTdXRDlOY1dUTlNVSmRVQ0p3eC1RZDk?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [民視健康長照網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoYllKNl81elVhWGQ2QW1XTElRUmFXWmdfamoyTkRWUWpaZEVaMlBlaTB1YjE1eGZpbmtYTHNPbEFXNHAyclZPanczSXl4MHZwV0FZcjluMzdKRWh3R09Qb1RPcms?oc=5)
-
----
-
-### [討論牆 | 英國醫療體系擴大導入AI 乳癌篩檢檢出率增近一成四 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XdHFuUDZLekhaQ0dDWWU3OXhXWUZPS3dubVFUei1nZVNPbWFqOWZBRkNIaUVfS29tdFA4MldaX0wzemVJVFJLc2FHd1ZWX29pRDlfd1BBR0FsMWYtSk9nXzVnWTQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XdHFuUDZLekhaQ0dDWWU3OXhXWUZPS3dubVFUei1nZVNPbWFqOWZBRkNIaUVfS29tdFA4MldaX0wzemVJVFJLc2FHd1ZWX29pRDlfd1BBR0FsMWYtSk9nXzVnWTQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Bendamustine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Bendamustine 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（50 則）
+
+### [攝護腺癌放療怕傷直腸、解血便？醫師解析水凝膠間隔術，兼顧癌症控制與生活品質](https://news.google.com/rss/articles/CBMickFVX3lxTE5INm1aMldoRFlfUmRVU1czUkRuWjZ1a3hDMVZlbmtidFBFVkJUVFRCWS01dThER01TS2dxZ0o4dXZZdnJ6RGlnMHVQcUxjNHpNTzNScVFaZDdraTZBQ243N1ZZX2tpaG0xVkZucjFNOUJmQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [照護線上](https://news.google.com/rss/articles/CBMickFVX3lxTE5INm1aMldoRFlfUmRVU1czUkRuWjZ1a3hDMVZlbmtidFBFVkJUVFRCWS01dThER01TS2dxZ0o4dXZZdnJ6RGlnMHVQcUxjNHpNTzNScVFaZDdraTZBQ243N1ZZX2tpaG0xVkZucjFNOUJmQQ?oc=5)
+
+---
 
 ### [養母罹癌開刀竟又發現新的癌症！40歲金在中得獎吐心酸媽媽1句話讓他隔空懇求：請活過100歲](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEd3lCTGNPMGNFT2lUeG1ldHpXbk9yS3hZb0FrSkw5Qy12ZkZkUkVIM2cxcDlQUHdfVUhSUC1qRFE2cURmRERrZ1FlUXotbUwtLXJ3?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fbERyeXo2LVozczhQdE1aM2xJVXRKWGJxZFREYnVvWGVsZ3hCRHJGNTBzOF9mem90VHNMcURvd3plcGl4SFhOeVBVUlExa2F3S2VyemYtMHVTZWp1ZHZKbzRzZWE?oc=5)
-
----
-
-### [討論牆 | 國人女性癌症發生率第一！掌握3大利器，早期揪出乳房癌細胞 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
-
-2026-12-19 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳房癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Etravirine 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/etravirine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Etravirine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Etravirine 有什麼相關新聞？">
-<strong>Etravirine</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Etravirine</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/etravirine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（8 則）
 
 ### [愛滋病男健身室除衫騷肌自拍 疑因感染遭全線封殺 了解HIV症狀/如何傳染](https://news.google.com/rss/articles/CBMiyANBVV95cUxOclZ1WFJDLU5UZjFfOWNPbnFiSDV4UXUtQkg5T0xNMXFvLWFpSEpRbnN3cnQ2WWVvb1U2cDE3ZlJ4VFFxU2JhR0pncTlJNFhCS0V3ZEFGX2VUUER6QVQ3MkZxcUpqenZtaEd2WEFVSkdDRHJuNGNaal9WaUNweUVVNmJMNHRTYkVINE41cnlQbEhuOHlRSjNfcFZiWEVrazBOZXdxdnFJUHlMbV82YlRzSlpOVEVZT2JWRE1Bc0dtN2ZRbDByVlItamt5aXk5VkVhMEVkT0szQ2Q2QnotZC1kcEpzVDRoVVZkYkNrNkdfSDJhNnlmcU9pcmh5Z3hzajh6QWlQNXZ4ajdOekRab0VuWkxIRlBTUmdGNl91RXBDNzdBUWI2QXVBTDFkRm9RRW9wbHVhbExQaDNrNnlhMVpVZG50TEs4anNxM3VhMzF4c2ZPaTE4VmlJamFWZ2dMaGRlYl9UTFBKMFg4d3g2Q09XSWZBUExwNTFJMmJOR0E0dXoyX3hJQVVYYm5LaEc5T2N0MXMwNXowZnlHY0hWakdxbjRTT2FsRENuVXU2YjNDQ3VNTC1Sd3VfTVItYVFZbkJfdF9LZUctWVY?oc=5)
 
@@ -119,16 +119,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「愛滋病」→ 原適應症</span>
 
 來源: [香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE16Vjd4NlNKWHh0NWlOOHBRUmxQX0QxMjRyTGZiWmV0NDA2SjQ4d2ZIb1VLWXhuWjVjdHlKZXZlcDFwLV9SRnFCQjFKSjJubWVjMTlqQjFDUnFQSXROOUE5NXRGcW40RWFyOFE5YlAtWVVuNlJTX0hv?oc=5)
-
----
-
-### [衞生署舉辦「全球同抗愛滋病運動2026」啓動禮為觀塘海濱戶外藝術展覽和HIV測試月揭開序幕（附圖）](https://news.google.com/rss/articles/CBMickFVX3lxTFA5R0RIWkVYckI2NFczeF9JTE9PMF9CVWFQaDVOOTdia25DOGdSc0tQNGtMSkd0SzVSTlRrNFBTUWhEUDF4X2g5QWF4VkxYUHJaLU43MEJfNEZWWm1NNzJ5TkhUZzBSZTdHS3Y4blUtTUd1QQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">愛滋病</span>
-
-<span class="news-basis">對應：「愛滋病」→ 原適應症</span>
-
-來源: [香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTFA5R0RIWkVYckI2NFczeF9JTE9PMF9CVWFQaDVOOTdia25DOGdSc0tQNGtMSkd0SzVSTlRrNFBTUWhEUDF4X2g5QWF4VkxYUHJaLU43MEJfNEZWWm1NNzJ5TkhUZzBSZTdHS3Y4blUtTUd1QQ?oc=5)
 
 ---
 

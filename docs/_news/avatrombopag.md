@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Avatrombopag 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/avatrombopag/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Avatrombopag 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Avatrombopag 有什麼相關新聞？">
-<strong>Avatrombopag</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Avatrombopag</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [諾華新藥擴大用途受挫 免疫性血小板低下症三期試驗未達標 - 優分析 UAnalyze](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SZ0VsQmVPY1pHOE9feG9laVAtbGRaN1Vka0pxNWxVTllScEhscko2c2V6anpXOFg1ZmZwU0RSZVRUQ3JjcmdfRi12V05zV1JCYnVwMmdn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">血小板低下症</span>
+
+<span class="news-basis">對應：「血小板低下症」→ 原適應症</span>
+
+來源: [優分析 UAnalyze](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SZ0VsQmVPY1pHOE9feG9laVAtbGRaN1Vka0pxNWxVTllScEhscko2c2V6anpXOFg1ZmZwU0RSZVRUQ3JjcmdfRi12V05zV1JCYnVwMmdn?oc=5)
+
+---
 
 ### [討論牆 | 諾華新藥擴大用途受挫 免疫性血小板低下症三期試驗未達標 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LbDBwb2pjSFRGNTRZUWc3UFFzUXNtQ29BdDZNWHhDZzZPYUpncFZoSnRyVDBaLWxZYWM3OFNMS2FGRE5pSWtMWFpHa0FwT1VrSF9maEdoQlZ2dXhJdmpiUG9sblo?oc=5)
 

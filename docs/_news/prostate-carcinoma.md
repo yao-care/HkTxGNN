@@ -3,9 +3,9 @@ layout: default
 title: "攝護腺癌 (prostate carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "攝護腺癌 (prostate carcinoma) 的相關健康新聞報導。11 則新聞、2 個相關藥物。"
+description: "攝護腺癌 (prostate carcinoma) 的相關健康新聞報導。12 則新聞、2 個相關藥物。"
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 攝護腺癌 (prostate carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="攝護腺癌 (prostate carcinoma) 有什麼相關新聞？">
-<strong>攝護腺癌 (prostate carcinoma)</strong> 目前有 <strong>11 則</strong>相關新聞報導，2 個相關藥物。
+<strong>攝護腺癌 (prostate carcinoma)</strong> 目前有 <strong>12 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [攝護腺癌放療怕傷直腸、解血便？醫師解析水凝膠間隔術，兼顧癌症控制與生活品質](https://news.google.com/rss/articles/CBMickFVX3lxTE5INm1aMldoRFlfUmRVU1czUkRuWjZ1a3hDMVZlbmtidFBFVkJUVFRCWS01dThER01TS2dxZ0o4dXZZdnJ6RGlnMHVQcUxjNHpNTzNScVFaZDdraTZBQ243N1ZZX2tpaG0xVkZucjFNOUJmQQ?oc=5)
+
+2026-12-28
+
+來源: [照護線上](https://news.google.com/rss/articles/CBMickFVX3lxTE5INm1aMldoRFlfUmRVU1czUkRuWjZ1a3hDMVZlbmtidFBFVkJUVFRCWS01dThER01TS2dxZ0o4dXZZdnJ6RGlnMHVQcUxjNHpNTzNScVFaZDdraTZBQ243N1ZZX2tpaG0xVkZucjFNOUJmQQ?oc=5)
+
+---
 
 ### [走路吃力當老化 竟是攝護腺癌骨轉移](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yczF5UV90R1dnZVFoRGdub1VWYkx0dWY3Ymd0YUQ3Q0NjZ1hKQm5QRDJ0aFZmTE5xdmRYYmNXZkE3U0ZaTnZrcEFyczQxT0FibGc?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "流感 (influenza) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "流感 (influenza) 的相關健康新聞報導。26 則新聞、1 個相關藥物。"
+description: "流感 (influenza) 的相關健康新聞報導。27 則新聞、1 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 流感 (influenza) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="流感 (influenza) 有什麼相關新聞？">
-<strong>流感 (influenza)</strong> 目前有 <strong>26 則</strong>相關新聞報導，1 個相關藥物。
+<strong>流感 (influenza)</strong> 目前有 <strong>27 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（27 則）
+
+### [TWiV 1387：流感學堂開課了｜This Week in Virology - BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qOUdyazVVZ3VYLUp3ckFMejNRV0JpazNwY3NQQWhQZUZna2lzRWtBNFp1STdFQng3aExCTmJLRHZoWkdZcTNpUzNZQ0kxZC1WeElHNk1uNU9LdU1sSnBlQjNtVQ?oc=5)
+
+2026-12-27
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qOUdyazVVZ3VYLUp3ckFMejNRV0JpazNwY3NQQWhQZUZna2lzRWtBNFp1STdFQng3aExCTmJLRHZoWkdZcTNpUzNZQ0kxZC1WeElHNk1uNU9LdU1sSnBlQjNtVQ?oc=5)
+
+---
 
 ### [流感雙株接力爆發7個月 許樹昌料升勢拖至農曆新年](https://news.google.com/rss/articles/CBMiXkFVX3lxTE11VU54OS1iZTk1cEtjRXdGZVJIeEJlVm91bEdjQTdmc2thVjVCNjVOYXNXdXhoYTM4VEZWeDY3Xy1WUEIzT3pXZE0tWkN5VUdnOUpvMmVaMTViT0Y2UlE?oc=5)
 
