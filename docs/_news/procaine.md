@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Procaine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/procaine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Procaine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Procaine 有什麼相關新聞？">
-<strong>Procaine</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Procaine</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [多腺體原發性副甲狀腺功能亢進症之分子機制與臨床特徵研究](https://news.google.com/rss/articles/CBMixgJBVV95cUxNb0Y5Y21qT2lFMFZKMDZvRkdOeFVxWUFfZjczWkQ1OWE1Z19vTXlsTm1jMnZPVzhRcEdra0ROQnpKMm5xck5NSDNhLWNNSHJGaUcxQmsyVlVXMzNsQVBxZFByb0VaOGNlSzR1TmlpNGJlUXZqcWd3YVljLURtWE05VXJrc3BlUHJ2cVJhRU1ZUHF1RWxycGJmdDdpVzFoTThwSURNSS1Ga3pkWk9IVG1sa0dNUWRYTlo5c1FYcG9XcnU2MXBrcVJzR0JvRGlYWTlJcmYzNUlKcWZ1TnJqYXRra2RJOWhKLXBCbWRwWUVrZnhtemZaeFRyMmtIRkxqR2Z3WjN5WWJ2UXFiSFF6NnE0cC1ZWi1Icmp0Unc0Y216Zy1uWU84cy00WGx2S1h1d09pMEJ4OHZjNk1rZWRabG1RSGZ4M1dodw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">甲狀腺功能亢進</span>
+
+<span class="news-basis">對應：「甲狀腺功能亢進」→ 預測適應症「甲狀腺機能亢進 (hyperthyroidism)」（L5）</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxNb0Y5Y21qT2lFMFZKMDZvRkdOeFVxWUFfZjczWkQ1OWE1Z19vTXlsTm1jMnZPVzhRcEdra0ROQnpKMm5xck5NSDNhLWNNSHJGaUcxQmsyVlVXMzNsQVBxZFByb0VaOGNlSzR1TmlpNGJlUXZqcWd3YVljLURtWE05VXJrc3BlUHJ2cVJhRU1ZUHF1RWxycGJmdDdpVzFoTThwSURNSS1Ga3pkWk9IVG1sa0dNUWRYTlo5c1FYcG9XcnU2MXBrcVJzR0JvRGlYWTlJcmYzNUlKcWZ1TnJqYXRra2RJOWhKLXBCbWRwWUVrZnhtemZaeFRyMmtIRkxqR2Z3WjN5WWJ2UXFiSFF6NnE0cC1ZWi1Icmp0Unc0Y216Zy1uWU84cy00WGx2S1h1d09pMEJ4OHZjNk1rZWRabG1RSGZ4M1dodw?oc=5)
+
+---
 
 ### [討論牆 | 旋轉肌腱炎併50肩黏連 增生治療免開刀 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWmlQeXNhNE9VME5JamdLMlk5ZDVYVXRzT2hrUDFMOHdyZFhiSi1sNUVPWVhLRTU1UEdyc1dZLUJpWVg2c1pBNkMzaDFmM285OUNKRGRsVTJBUWFZNXY4a0lmWV8?oc=5)
 

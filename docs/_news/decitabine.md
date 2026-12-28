@@ -85,6 +85,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [韓國Celltrion血癌抗癌藥Truxima獲日本核准，繼固體癌後完成產品線布局 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9Rc3BLTUZyTmdiRUQ4Zk5kTlkxTlNEazQ1OG95WEZkT3JUSkJWeVhaNnFlWno1SUNCRC04SzdoRUVnN1dsdVNfQXN1WGZveHZpU212Q1JYZ0I4Wkx0cTRTanZ1RnBhaFlmUXpHSFRVYnd0Z0htY1lYcWVn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9Rc3BLTUZyTmdiRUQ4Zk5kTlkxTlNEazQ1OG95WEZkT3JUSkJWeVhaNnFlWno1SUNCRC04SzdoRUVnN1dsdVNfQXN1WGZveHZpU212Q1JYZ0I4Wkx0cTRTanZ1RnBhaFlmUXpHSFRVYnd0Z0htY1lYcWVn?oc=5)
+
+---
+
 ### [前空姐17歲患血癌 遇甩髮、失禁怕難再跳舞 淚崩揭抗病低潮 附血癌8大潛在風險](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOd2tiYl8zTWFNV20tbjRwM2xuS1NjTmNETGNsX0xZXzN1eWgtYUZSMGhIN2xBbmxwRkU1SDdjRFhJUGpnQWxubGhkSWYteklPZXd3dGp5WWhwMnJ6TGQxdjZCb05rS1NlV0ZnT1VuZ1VPcGxhZFFSN0k4RXlCNzgycklXWFFTNkVzYlhsS2NqZEltaUdrbG1fZUV3bXNUVXFHU0J5ZS1GSnhWOHhtSnlRSjlaaExhMmhnQ25pZ1c4Rmd3eDUxWHZJMC1hbzRodllJOVlMekxsWnZGYjlvWUo3R3ZKLXIyV1RCYkNqZlBPX1Vrc1M1Q1hldTM4QnFESmVtbXpvZGhLUXJRRUM4ZzFXbzBrTjZ0eExCR0RuWmVGdkVXanl6QWd6Tkc5TFNrMm1vMGV3YVV1S011cDM1V2lSTHpneTViODJmQlhjaUViU1JfS1NxckU4?oc=5)
 
 2026-12-27 <span class="news-indication-tag">血癌</span>
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pR3pTOXNxNlhDVzlWZjd5RmswMkdpWEExVWhjSXhUOFRTSUJETXpvczl3dERlb2VDWGZHUks5Y3JEbFNWaUlaQWp2TW81TUVYc3JmOXp5TXJEYXMy0gFiQVVfeXFMTUFDVFRtS2tybjR1TVlEbHhQSjNoZ3FOU2t5YkJBeHRUd1JINVZRT0FPaWxES0dnN3czNmw4LWxpR2JoOXRFczVPQUFkdHItTmx4Mzl5dW82WXhLZXRRcFN4cFE?oc=5) · [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lWkU4TVhRRzVhOGZYVjYzQW5ZQkVfZ3BJa1BtNldyQmowbm9zWF9OcDZPbThXTmRvODVON3ZuVVJGMkNZZ3VKMVVtOGdCRnVrMEpXNVRmd21tZw?oc=5)
-
----
-
-### [美國必治妥施貴寶18億美元現金收購Halia Therapeutics，押注血癌新藥 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1sSW1yR054WC0tUnllNnRZV2h0MWE3Ym16UlhDTVdxczQydWljR0RLSnlPdjlWdWtQb0N5bzQyQVl0NVVtY0xQeDQ1X2JtSHhvMVFHNng3YjU4M2c1Q21HTmVMN1p0NkFTQjY2TmNnTUxQbVdYT2tMb1BR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1sSW1yR054WC0tUnllNnRZV2h0MWE3Ym16UlhDTVdxczQydWljR0RLSnlPdjlWdWtQb0N5bzQyQVl0NVVtY0xQeDQ1X2JtSHhvMVFHNng3YjU4M2c1Q21HTmVMN1p0NkFTQjY2TmNnTUxQbVdYT2tMb1BR?oc=5)
 
 ---
 

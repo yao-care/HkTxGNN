@@ -38,13 +38,63 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（50 則）
 
-### [癌症連44年居十大死因之首！醫揭4大身體警訊別輕忽](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtcS0zN0RfZk9Cam1mV0VhTnhYN1dNQjFzaWR2TlZ4MlhQZU90NDRQeHBxM3ZhbmVfaThzY0d6bnZQMHVRRGM5bjBSOEIzNjl0?oc=5)
+### [癌症風險不只來自基因老化代謝與環境都值得關注- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ205RXJxblFoQVMxaHl4bFQtR3I4bldJOVg0bkkybEZ3LVV0Z2VYTWM3VHJRc2ZBRXdIZVJNYUhQYXJJUnBDemYzZVdBUGRRXzFIME94ODN5aTdwRjROSVRuUThIUFphVF9LNC1obDVCV2FiUUlqNlJvRE1MT01PbEtJWWtWZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ205RXJxblFoQVMxaHl4bFQtR3I4bldJOVg0bkkybEZ3LVV0Z2VYTWM3VHJRc2ZBRXdIZVJNYUhQYXJJUnBDemYzZVdBUGRRXzFIME94ODN5aTdwRjROSVRuUThIUFphVF9LNC1obDVCV2FiUUlqNlJvRE1MT01PbEtJWWtWZw?oc=5)
+
+---
+
+### [癌症研究2026大突破！美國胰臟癌新藥讓存活期近翻倍，瑞士糞便檢測揪出90%大腸癌！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySTE1Q2xYazRYWEFGVGdIVk5CRjdxLUU4c29kWVc1cnZXcTI4a1AzR3hHYlpFSjExOHB3ekZBSXpMNkRYR19URHIzNjg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySTE1Q2xYazRYWEFGVGdIVk5CRjdxLUU4c29kWVc1cnZXcTI4a1AzR3hHYlpFSjExOHB3ekZBSXpMNkRYR19URHIzNjg?oc=5)
+
+---
+
+### [【即時新聞】突破癌症疫苗研發！莫德納(MRNA)狂飆750%奪下標普500漲幅冠軍](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWVpONnRKVlFTbkN0M01wYXIzRDlKSjhCOG5sVlZGMXNNMWpVSkp4MVE2cktNS3dTeXBpZHhqQkpJYzVBRHZNbnQyb1BMWmtUeDFmM2VVWU5vb25Zckg2aWZucGx5MjhuVnFDUnRYX052QXZGdWFmSFNNczhrelJLenFhc21iU29MeUxoZW9iNTU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWVpONnRKVlFTbkN0M01wYXIzRDlKSjhCOG5sVlZGMXNNMWpVSkp4MVE2cktNS3dTeXBpZHhqQkpJYzVBRHZNbnQyb1BMWmtUeDFmM2VVWU5vb25Zckg2aWZucGx5MjhuVnFDUnRYX052QXZGdWFmSFNNczhrelJLenFhc21iU29MeUxoZW9iNTU?oc=5)
+
+---
+
+### [Moderna股價今年飆升750% 成為S&P 500冠軍：個人化癌症疫苗引爆投資熱潮還能續航？](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVNXTzZfeEt3NUYya1A5X2hORldON0JGcThGazBSOU1SdFhveU5tSDFxR1JTa0JkcC1LS1pPZFI1OUZSZF9vc0M1UGxVbzYwcXFOdnduYmFTaVdvRXhiQTZNNVdmcm5XTzZYLUlmQmpTcFZnTGNPX0hFdlBzS1pkQ0lEdGZhRFFucjRsbm13?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVNXTzZfeEt3NUYya1A5X2hORldON0JGcThGazBSOU1SdFhveU5tSDFxR1JTa0JkcC1LS1pPZFI1OUZSZF9vc0M1UGxVbzYwcXFOdnduYmFTaVdvRXhiQTZNNVdmcm5XTzZYLUlmQmpTcFZnTGNPX0hFdlBzS1pkQ0lEdGZhRFFucjRsbm13?oc=5)
+
+---
+
+### [影音／癌症連44年居十大死因之首！醫揭4大身體警訊別輕忽](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtcS0zN0RfZk9Cam1mV0VhTnhYN1dNQjFzaWR2TlZ4MlhQZU90NDRQeHBxM3ZhbmVfaThzY0d6bnZQMHVRRGM5bjBSOEIzNjl0?oc=5)
 
 2026-12-28 <span class="news-indication-tag">癌症</span>
 
 <span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtcS0zN0RfZk9Cam1mV0VhTnhYN1dNQjFzaWR2TlZ4MlhQZU90NDRQeHBxM3ZhbmVfaThzY0d6bnZQMHVRRGM5bjBSOEIzNjl0?oc=5)
+
+---
+
+### [黃詩怡籲擴大流動癌症篩查, 減輕交通不便女性就醫負擔 - Overseas Chinese Daily News](https://news.google.com/rss/articles/CBMiigNBVV95cUxPYUZrdEt2RWRfbGgwVDlrU1BtbkdZMXR4a2xMZ1k0ZjdhU01xMzR3dDdPWjJsZEhvbWlsWEM5dUFzZUdxQ0IwcnVQTGlZaDhURFZwdUpvMHJzRWYwOG5wNHU1N0FGQWVEbXZaam5QQ2FsYVhOU0dCcmE4TnVYblZKRW5BUTJVZTBwUnRubXZQTGV0X0tLazZPcE5zQ2VjTUVHOVlweHBqVm92OWZWdUZhZHVKa1RxaFBHUlZCSXg0aE9veGJORFVkbk1KZ1RGaENVSV84WEtYOFp6YkZ4QTNaRFRRTVpueEZxSW94amI0dUJNV2FwdFFBSzFTN2tLaGNqcGdOc0hhbU5UZ1VtaUI1WTFoR1ZZVDNXVi14eGJxZzhPaVAyOTFTaGFnSEtXdHhnSzhLSWhtZmRRMzM3NmhXMjNtaXM1ejNJQWM3bkhRc0I1WlpqTHloR0NFZ3d4T1U4TURRV2s3ZmgwSHhCaFg4OWNhNXd1SEhPdFBOd3Z5SVlOY1haUUdENG53?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
+
+來源: [Overseas Chinese Daily News](https://news.google.com/rss/articles/CBMiigNBVV95cUxPYUZrdEt2RWRfbGgwVDlrU1BtbkdZMXR4a2xMZ1k0ZjdhU01xMzR3dDdPWjJsZEhvbWlsWEM5dUFzZUdxQ0IwcnVQTGlZaDhURFZwdUpvMHJzRWYwOG5wNHU1N0FGQWVEbXZaam5QQ2FsYVhOU0dCcmE4TnVYblZKRW5BUTJVZTBwUnRubXZQTGV0X0tLazZPcE5zQ2VjTUVHOVlweHBqVm92OWZWdUZhZHVKa1RxaFBHUlZCSXg0aE9veGJORFVkbk1KZ1RGaENVSV84WEtYOFp6YkZ4QTNaRFRRTVpueEZxSW94amI0dUJNV2FwdFFBSzFTN2tLaGNqcGdOc0hhbU5UZ1VtaUI1WTFoR1ZZVDNXVi14eGJxZzhPaVAyOTFTaGFnSEtXdHhnSzhLSWhtZmRRMzM3NmhXMjNtaXM1ejNJQWM3bkhRc0I1WlpqTHloR0NFZ3d4T1U4TURRV2s3ZmgwSHhCaFg4OWNhNXd1SEhPdFBOd3Z5SVlOY1haUUdENG53?oc=5)
 
 ---
 
@@ -65,6 +115,26 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE84bWFfWXZmVWZDaVotMFFNREx5VlZWdFZldGxKZVFGNWNEVjlGNGJSaWNyV2M2NWRZMjdNMFJwc2N6S3V3UlYxdXlkVVlEdEpCb2pmcjJ3?oc=5)
+
+---
+
+### [經濟、家庭壓力難喊停！逾8成癌友仍撐著上班 TBCA籲設癌症治療假](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UzZCT1BpeVZFR25jdlp3YWdxb1lLR05WYXdJcEUyejF1aElMWW9HU1p6a29GRDNEX1JQUmcxSkNKNGdrNXlwOEVNeXBLeGtUQXVJam13?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UzZCT1BpeVZFR25jdlp3YWdxb1lLR05WYXdJcEUyejF1aElMWW9HU1p6a29GRDNEX1JQUmcxSkNKNGdrNXlwOEVNeXBLeGtUQXVJam13?oc=5)
+
+---
+
+### [納入癌症特定機械手臂手術 國泰人壽「樂安順」最高承保至80歲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SU3VRa0hDVXFyMG5mWHBGTGtaY2xtdHRxNXNmUTluWnpURVpzU3dXaXRDV0RkV2JkeEVjZXl2TUd5VktGcENWQTRsVTAxWERz0gFWQVVfeXFMTldmOElObDU4Sl8yVzRsQ0tDaFlBYXJ5TW9vYTVfY2NFOTN5WC1NdDRnNnNkLWswcGpfa1RoMFgzVWFEVEprY2V4X0w1Y3lCUjhIa0JNUEE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SU3VRa0hDVXFyMG5mWHBGTGtaY2xtdHRxNXNmUTluWnpURVpzU3dXaXRDV0RkV2JkeEVjZXl2TUd5VktGcENWQTRsVTAxWERz0gFWQVVfeXFMTldmOElObDU4Sl8yVzRsQ0tDaFlBYXJ5TW9vYTVfY2NFOTN5WC1NdDRnNnNkLWswcGpfa1RoMFgzVWFEVEprY2V4X0w1Y3lCUjhIa0JNUEE?oc=5)
 
 ---
 
@@ -155,6 +225,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
 
 來源: [FTNN 新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkbTJGeGNDN3JRTm53UDNOT2YxR01Ya3ROVF9QeEs5RmJ3U3d5UXFQOWgwZF8wQkFrUkxndTQ2bl8xRW91TGF0T2lyYw?oc=5)
+
+---
+
+### [韓國Celltrion血癌抗癌藥Truxima獲日本核准，繼固體癌後完成產品線布局 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9Rc3BLTUZyTmdiRUQ4Zk5kTlkxTlNEazQ1OG95WEZkT3JUSkJWeVhaNnFlWno1SUNCRC04SzdoRUVnN1dsdVNfQXN1WGZveHZpU212Q1JYZ0I4Wkx0cTRTanZ1RnBhaFlmUXpHSFRVYnd0Z0htY1lYcWVn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9Rc3BLTUZyTmdiRUQ4Zk5kTlkxTlNEazQ1OG95WEZkT3JUSkJWeVhaNnFlWno1SUNCRC04SzdoRUVnN1dsdVNfQXN1WGZveHZpU212Q1JYZ0I4Wkx0cTRTanZ1RnBhaFlmUXpHSFRVYnd0Z0htY1lYcWVn?oc=5)
 
 ---
 
@@ -455,86 +535,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「白血病」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
 
 來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sU0FOSnVUMmJjYzRNTFpUdjk1UjFvUHlPN1dKMWZIY3dWVUwxanJCYllxdVFFWTNKM3ZqT0I4bElwZkV0emwwNzVwTjluWDFBR0pv?oc=5)
-
----
-
-### [癌症原來真係有樣睇！醫生搭𨋢察覺同事面色異常暗沉勸做腸鏡驚揭患大腸癌3大典型癌症面相公開 - UHK 港生活](https://news.google.com/rss/articles/CBMi4ARBVV95cUxONkdSQW1ERGhmdU5LVTd0UlFScnBMMkxNaElPREd4MDZra255dDVrM2dFdTNYTEI0MHVVMTJwNlY2QW1ISmFKaWgtTHNNNlEyNHhCVXhsaFVjTDNzVldSOHFST250aFNRcElBVWNCQ2lsdzBnclc4ei1wZWZ4eEJGXzlmMnZYZ2puWlZ0bWV1cnN6OFVvWmVYYnU3Q2JZWVBRdV95cEdwLWR5dGE4TVJGamZfWnBKZUxRY2loQlFkc0g3N2RSUkFnclI5MGROQ2MyS21YLW9WQVc5WVVKWjNXeUJEYjBhWjJQaXhrc3ltUm1xcFZVMHBKZ1B0bm1jTVJ2bW9IY2FOVnhDMjVlZ3ZVQnFQTnBPOUM1Z2xmMmVMRjV6Q2ZrZnYteHJ3STdra2NYdnlaTE5UQVBMUEVNRFNEbDZwbk1DUF9vR0loT3FmRVE3TmlNTU1xc1M0SnQtQkQ4b09WaFZMUU1xSnptN3czczFIM1FQT08tQ3Q1UWJfaDRYbTVCb1BHcnRVXzFXWnRnYzU1UloxcmIyMHB2aXUtUm5GRmQyWFAxWnpNN29EOTlwdEVLdTJJVlppcjdIMEk4RmRsZ3Q0RlZlWGRVcUg5ZzFvYWZpRDQ4cUNtQmg0UEE3Vl9WRFJpaDVNeXZ0R3ZsaFAwQnk5TGZBclhUVTFVUFVObWpYRXBOVHFnTjFlQWl5UFo2RXZCWTBpejg2Z0kxS0ktWXU1ZU5QSWJuYjFvaXYwRDZ3bTQwdkNhS2NiQUhyemVzNW44Z3dIUzYxVWZhQTVheFpXWXRtSVcwSVZmVw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
-
-來源: [UHK 港生活](https://news.google.com/rss/articles/CBMi4ARBVV95cUxONkdSQW1ERGhmdU5LVTd0UlFScnBMMkxNaElPREd4MDZra255dDVrM2dFdTNYTEI0MHVVMTJwNlY2QW1ISmFKaWgtTHNNNlEyNHhCVXhsaFVjTDNzVldSOHFST250aFNRcElBVWNCQ2lsdzBnclc4ei1wZWZ4eEJGXzlmMnZYZ2puWlZ0bWV1cnN6OFVvWmVYYnU3Q2JZWVBRdV95cEdwLWR5dGE4TVJGamZfWnBKZUxRY2loQlFkc0g3N2RSUkFnclI5MGROQ2MyS21YLW9WQVc5WVVKWjNXeUJEYjBhWjJQaXhrc3ltUm1xcFZVMHBKZ1B0bm1jTVJ2bW9IY2FOVnhDMjVlZ3ZVQnFQTnBPOUM1Z2xmMmVMRjV6Q2ZrZnYteHJ3STdra2NYdnlaTE5UQVBMUEVNRFNEbDZwbk1DUF9vR0loT3FmRVE3TmlNTU1xc1M0SnQtQkQ4b09WaFZMUU1xSnptN3czczFIM1FQT08tQ3Q1UWJfaDRYbTVCb1BHcnRVXzFXWnRnYzU1UloxcmIyMHB2aXUtUm5GRmQyWFAxWnpNN29EOTlwdEVLdTJJVlppcjdIMEk4RmRsZ3Q0RlZlWGRVcUg5ZzFvYWZpRDQ4cUNtQmg0UEE3Vl9WRFJpaDVNeXZ0R3ZsaFAwQnk5TGZBclhUVTFVUFVObWpYRXBOVHFnTjFlQWl5UFo2RXZCWTBpejg2Z0kxS0ktWXU1ZU5QSWJuYjFvaXYwRDZ3bTQwdkNhS2NiQUhyemVzNW44Z3dIUzYxVWZhQTVheFpXWXRtSVcwSVZmVw?oc=5)
-
----
-
-### [白血病一線治療新突破 個人化停藥試驗雙陰性率近六成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQWnpITElHOTFia3dWLTJjNFhseDZabUdMUzN6Y3pXLTlVYXE2ZG9mNGhGUWtvS3RTVDV1aURxeG4yZ3ZDSXo0UlFieG1uTFJieThMOUMyeXNKbHA5akx0a3ZRR0REeTlmaE5rMGh5cTNtSzJtVjEtaDJ5NGlNOWFGRDIzaWZRSzc0Y0g1MnU5ckM2SnJucmx5dElCZ0ZRUjhVQzZ4cUgxVEE5dFVlY0xaR2dqNUY4dG1VdVRkNmNRcGdPS1pvY21KcXQyWWNPOC00RUJnQUJmVVIxdjB2ZU1qR2hJYzBEblp2LVhPZUs2YmZiaHdyLXJOVDFibEsyVXFTS1pzRWtZQW5CRkdaUjJCUzFham5jOUpscFBMeFBvMjNtN3dsd1dUMEhuSjZuZDUtc0NLRl92QzZrU3hmUW4ycDF0aFBTT2pHMEhrWUtQVkt4dlN3NldCQmJPMnAxcHItUDBDX0NqWGw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQWnpITElHOTFia3dWLTJjNFhseDZabUdMUzN6Y3pXLTlVYXE2ZG9mNGhGUWtvS3RTVDV1aURxeG4yZ3ZDSXo0UlFieG1uTFJieThMOUMyeXNKbHA5akx0a3ZRR0REeTlmaE5rMGh5cTNtSzJtVjEtaDJ5NGlNOWFGRDIzaWZRSzc0Y0g1MnU5ckM2SnJucmx5dElCZ0ZRUjhVQzZ4cUgxVEE5dFVlY0xaR2dqNUY4dG1VdVRkNmNRcGdPS1pvY21KcXQyWWNPOC00RUJnQUJmVVIxdjB2ZU1qR2hJYzBEblp2LVhPZUs2YmZiaHdyLXJOVDFibEsyVXFTS1pzRWtZQW5CRkdaUjJCUzFham5jOUpscFBMeFBvMjNtN3dsd1dUMEhuSjZuZDUtc0NLRl92QzZrU3hmUW4ycDF0aFBTT2pHMEhrWUtQVkt4dlN3NldCQmJPMnAxcHItUDBDX0NqWGw?oc=5)
-
----
-
-### [五項研究揭示 AI 攻入癌症免疫治療 臨床驗證成落地關鍵瓶頸 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivwJBVV95cUxPMkdyZkdiQ0J2TWlfdFB5alFVTTFEZlZuQ1BCTEpXY1NGT1ZPbEtSVmMyU0tqelpfMXZRTGNTSkFZbmo5RW9PejZrYWFSTU5sTHNFR0prWXVQT1Nvb1R6VTlvYkJDSllzb0NiSTdEWUtNTjNwa1YydXJ5WEJTTWxucW5DSUZFZHg0RHkyZlNuRmRSWDM1bGFwbmJST1A0Y1YyeWRRQVFHRDJTUkg3T2pidjdGYVAwb1lTbndfVS1IUUZlV2doT0JWNlNCc3pweV9xUW5yQ2FGTE9OWnRnXy1IQ0NyQ2tlMFBDWXYzTDZuMVRyOVhkZ3Rxb0ozQldNZTB6cGZTT0xsbXRRNGxucEZoOEJGekFja2dObF9vZmZVYklCMWxlQklJXy1aRENLelNYbUViNGFRVFMxaWk2SHNv?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivwJBVV95cUxPMkdyZkdiQ0J2TWlfdFB5alFVTTFEZlZuQ1BCTEpXY1NGT1ZPbEtSVmMyU0tqelpfMXZRTGNTSkFZbmo5RW9PejZrYWFSTU5sTHNFR0prWXVQT1Nvb1R6VTlvYkJDSllzb0NiSTdEWUtNTjNwa1YydXJ5WEJTTWxucW5DSUZFZHg0RHkyZlNuRmRSWDM1bGFwbmJST1A0Y1YyeWRRQVFHRDJTUkg3T2pidjdGYVAwb1lTbndfVS1IUUZlV2doT0JWNlNCc3pweV9xUW5yQ2FGTE9OWnRnXy1IQ0NyQ2tlMFBDWXYzTDZuMVRyOVhkZ3Rxb0ozQldNZTB6cGZTT0xsbXRRNGxucEZoOEJGekFja2dObF9vZmZVYklCMWxlQklJXy1aRENLelNYbUViNGFRVFMxaWk2SHNv?oc=5)
-
----
-
-### [莫德納今年漲幅冠標普 癌症疫苗有望明年6月上市](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTJNMEh1T3oxa2ZHRy1TUWtWcG9UZW1Yd0dMN001WTZGbWhyWXE4cEZyV0tsc2xQRURWT3pUb2Z3RXZEYzhzT3BqdENHdVdvczFmVmNzdlUyXzJIdlZRSzcxOUdXWWctWWNJQ21hTmk4cjUwTWlOMUhKR1ExdlVBVTY0UE1qWWFVUXA2bjBfSkNVeEtYdnRuckRzdGw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
-
-來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTJNMEh1T3oxa2ZHRy1TUWtWcG9UZW1Yd0dMN001WTZGbWhyWXE4cEZyV0tsc2xQRURWT3pUb2Z3RXZEYzhzT3BqdENHdVdvczFmVmNzdlUyXzJIdlZRSzcxOUdXWWctWWNJQ21hTmk4cjUwTWlOMUhKR1ExdlVBVTY0UE1qWWFVUXA2bjBfSkNVeEtYdnRuckRzdGw?oc=5)
-
----
-
-### [癌症疫苗有望明年過關？莫德納「量身訂做」疫苗獲FDA優先審查 - TEEPR 亮新聞](https://news.google.com/rss/articles/CBMi1gJBVV95cUxPVHZyYzNfTk5JNzc4UC1oaldLZnZWRXlVUDYzUGJBZkJqSDZrM1ZVMmU3clRVWmFqeXBqbGtoNlY3WXo1b21nWXF2Wm42TlF2WVVFZVJKaU1mOThSTGVuMGtHVnNfS25vSmUtVXlLamtEdWRiY0JJWktBMlRTZGROLXJJdTlTaUE5d1M0eG9ITm81Yng0MmwwUjFwTXJDZ1MxV3VmSm9LRlVMTkI0MHV5Y24zS0JfakJfTFNBTm4tdTdFaDlZTHlOdDBCdjMzeFNNSnBkTUJteVdHNFJGNjcyYW5FV1Q2WDAxdGdhWGFtTS1lYzdyUDBrYldUcVcxbzJlbksxSXphSS12OGJLZG9ERXRBUHQzc1ZIcXZzUm1SSEY1aW5PZ0lVeXM1SC1RUXJZeGJBdGFIczhiaU5MS1RKdE9LcGQ4d09Bc3BGTTNVTURKZ3p2UUE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
-
-來源: [TEEPR 亮新聞](https://news.google.com/rss/articles/CBMi1gJBVV95cUxPVHZyYzNfTk5JNzc4UC1oaldLZnZWRXlVUDYzUGJBZkJqSDZrM1ZVMmU3clRVWmFqeXBqbGtoNlY3WXo1b21nWXF2Wm42TlF2WVVFZVJKaU1mOThSTGVuMGtHVnNfS25vSmUtVXlLamtEdWRiY0JJWktBMlRTZGROLXJJdTlTaUE5d1M0eG9ITm81Yng0MmwwUjFwTXJDZ1MxV3VmSm9LRlVMTkI0MHV5Y24zS0JfakJfTFNBTm4tdTdFaDlZTHlOdDBCdjMzeFNNSnBkTUJteVdHNFJGNjcyYW5FV1Q2WDAxdGdhWGFtTS1lYzdyUDBrYldUcVcxbzJlbksxSXphSS12OGJLZG9ERXRBUHQzc1ZIcXZzUm1SSEY1aW5PZ0lVeXM1SC1RUXJZeGJBdGFIczhiaU5MS1RKdE9LcGQ4d09Bc3BGTTNVTURKZ3p2UUE?oc=5)
-
----
-
-### [美時狂飆被抓去關 今口服癌症新藥獲美藥證 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG5NcWNZdHY3QjlaVlpOaGE0bkNFUHU4RUp4ZEIyd08wVGVRLVNtdGY2TTJEeFFBLTd6Yy1LenlhV3VBR3ZXSjVGM0ZkZnFlblNUODNETGVjYTJOYmYwMC1mTWhSREUzYnFnZ01kNk44VDFja0NZNkRGelFheXVkN2hJcTBZNWU1WmxJ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG5NcWNZdHY3QjlaVlpOaGE0bkNFUHU4RUp4ZEIyd08wVGVRLVNtdGY2TTJEeFFBLTd6Yy1LenlhV3VBR3ZXSjVGM0ZkZnFlblNUODNETGVjYTJOYmYwMC1mTWhSREUzYnFnZ01kNk44VDFja0NZNkRGelFheXVkN2hJcTBZNWU1WmxJ?oc=5)
-
----
-
-### [日本醫院發表乳癌BNCT臨床成果 8例腫瘤皆縮小、半數影像病灶消失 - LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSmJ2c0pFbGdYMHdmcUpmZU85LXRDY1R6bnRBblJhcWswOTRNNnd3R3BFS0luN0FXbFNQbGowTzN6NDJSekltRWRZNDV4M0k2SXBuSGJacDFTMTZGTmxXY29ZdFc1cmplcWtGRlJoQjBaaEQyRjVpbjB4NUswN09YTWJCNGFya05iMy14b1Y5REVZMGFRQWxWSWxaVmJHejBxNS1DU2ljTmFrV2otX2VDZGEzYndQdkxaRlZzbXNoaTlSWklYZGQ2WjRDMV9iSWxRcnIxZDk5bTZOYVRZV2s1aU1GR0o4blIxc3hSMXl6QjJBQ0p6OVV3emhxd0JOUWk2ZGpLMmluREdsbUNmSUlGQktlU1JQSGw0QkJoeWEzcG56UXJleHJOYVRlbnB2MGpkdTRVdXp6cG84WXJsOVFfOWlTakowLWFyMEhOZDVmZXlkVm1QaUJoRGNKYzNNYWwtWHQtRg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSmJ2c0pFbGdYMHdmcUpmZU85LXRDY1R6bnRBblJhcWswOTRNNnd3R3BFS0luN0FXbFNQbGowTzN6NDJSekltRWRZNDV4M0k2SXBuSGJacDFTMTZGTmxXY29ZdFc1cmplcWtGRlJoQjBaaEQyRjVpbjB4NUswN09YTWJCNGFya05iMy14b1Y5REVZMGFRQWxWSWxaVmJHejBxNS1DU2ljTmFrV2otX2VDZGEzYndQdkxaRlZzbXNoaTlSWklYZGQ2WjRDMV9iSWxRcnIxZDk5bTZOYVRZV2s1aU1GR0o4blIxc3hSMXl6QjJBQ0p6OVV3emhxd0JOUWk2ZGpLMmluREdsbUNmSUlGQktlU1JQSGw0QkJoeWEzcG56UXJleHJOYVRlbnB2MGpkdTRVdXp6cG84WXJsOVFfOWlTakowLWFyMEhOZDVmZXlkVm1QaUJoRGNKYzNNYWwtWHQtRg?oc=5)
-
----
-
-### [美時首項505（b）（2）口服癌症新藥 獲准在美國上市](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTU9lN0RsbHZuM3FPYnBkaW5kZFRKbTNXQjBBSUN6aVhPNkJ2dnBqb19uRGx6UTNsMVVEVERsWkNwdzVGY1FBNExRZlRGS0dYVWhYN0ZvUExlTVdveGJV0gFkQVVfeXFMT0tFd2cwNnNXdXRNYkNrcEtTLVN6MXR5R0FXOWdHRG11OHdDZ2pDMnp2VmVWTTJFMmc5ZGdsNUZ2YVJxazA0dlloZW5KTHVTd01JVkM3dE9EX1E5bTlpWEVsWmw3Vg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
-
-來源: [自由財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTU9lN0RsbHZuM3FPYnBkaW5kZFRKbTNXQjBBSUN6aVhPNkJ2dnBqb19uRGx6UTNsMVVEVERsWkNwdzVGY1FBNExRZlRGS0dYVWhYN0ZvUExlTVdveGJV0gFkQVVfeXFMT0tFd2cwNnNXdXRNYkNrcEtTLVN6MXR5R0FXOWdHRG11OHdDZ2pDMnp2VmVWTTJFMmc5ZGdsNUZ2YVJxazA0dlloZW5KTHVTd01JVkM3dE9EX1E5bTlpWEVsWmw3Vg?oc=5)
 
 ---
 

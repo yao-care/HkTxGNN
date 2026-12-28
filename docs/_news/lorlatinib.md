@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Lorlatinib 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/lorlatinib/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Lorlatinib 相關新聞
@@ -160,6 +160,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPRFZiWlFUNzJ5S0hGLUNhNXJKZjdtdlNNWXJLMGtndmFfbjJBcEVJVnVaOVdIcGhsQ3h6anU5OGNsVFlidE9TekNHcXFtX0dMNXl3MHA1UmtXak9COUdQSVI5MXpVRm1VREd4ZzM1cDZmNVFCVE1tVEkxNE0xbVN2QV95Z3ZYc1Q5dFJaZzNGR21lM2lpejItQXdSYlhEcXRjdE90YjdvZkZwYlBCbk5tLVd5M05JZlFNOU01OFJ2bTZQSUdQLW1sQ1ZOMFZIMWdKNHotRUdtb3FYWHZtalZ5TXQ3N0F3MDdTRlNoTHBFN0ZkRUUxMmh2eUhUQ1NVblpVY01kZjJVVnJPU2Y3N1pFMHR1UHM3VHFwUWZmblNoMGgtLWZBYzNwZUZwT1BZZnJkeEZCSFlLUGJPellScTd0SkNabnNETTRiQ04wQzN2aWQ?oc=5)
+
+---
+
+### [抗發炎藥初試啼聲 縮小高風險肺結節為肺癌預防開新路 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdHZnRm5RY2h0ZDVCVUh2OS1zazNNU0JOWWljSGh3ZlFva01vOTlZWm5pelZDVGFtUEhua2ZmRXZ6aTBlNjIzUThCcVlFSjF2UVZlQ1lpd2V4VDhybTZqbHlnQmhkLURBOU1PYjQzcVU3Y3hQMHh0U3h5R3ptaV9pUzZWUlpLUTc4YXlXZDJ2alpXQ1NlTEpDR0x5X1QyeEZ0RGE4dG1hWV9BTW9EZVp0R2NDS1MwWDVUVjZxN1R0ekF3c0p3UEpuRmk4RExBTVJqOEZ3cjhqbkpYZjFROWZjUHVnOUVkbF9jVThxUHRkNFU0VE5PVXlJM2lvU09SRjlZUVl0bW5MYjNqN3RUVDlUamtTVXhONFhHSGtSRkl6dmpVT0hHSk84RVFoa3FxZ1dxcWRwZHgzMkRNMnU1RDR6dGFjMWNDNkdSYURRaVp6SW5GWk5weE4wczMtMjFCeGt5WDhjNVVmR3M?oc=5)
+
+2026-12-22 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdHZnRm5RY2h0ZDVCVUh2OS1zazNNU0JOWWljSGh3ZlFva01vOTlZWm5pelZDVGFtUEhua2ZmRXZ6aTBlNjIzUThCcVlFSjF2UVZlQ1lpd2V4VDhybTZqbHlnQmhkLURBOU1PYjQzcVU3Y3hQMHh0U3h5R3ptaV9pUzZWUlpLUTc4YXlXZDJ2alpXQ1NlTEpDR0x5X1QyeEZ0RGE4dG1hWV9BTW9EZVp0R2NDS1MwWDVUVjZxN1R0ekF3c0p3UEpuRmk4RExBTVJqOEZ3cjhqbkpYZjFROWZjUHVnOUVkbF9jVThxUHRkNFU0VE5PVXlJM2lvU09SRjlZUVl0bW5MYjNqN3RUVDlUamtTVXhONFhHSGtSRkl6dmpVT0hHSk84RVFoa3FxZ1dxcWRwZHgzMkRNMnU1RDR6dGFjMWNDNkdSYURRaVp6SW5GWk5weE4wczMtMjFCeGt5WDhjNVVmR3M?oc=5)
 
 ---
 
@@ -536,16 +546,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNRDg3eHMyeWplbDdyQWtOblVHUkJ4aGlaWHRodS1NcGJKeUJmeG1xNUlzUnM1RG0wVG80N3VnT3Z5X3RweEF2UjZtck1hdU5oaWtGR2pDcHBqX0I1U0dUWVRUUU9zYmlBN0E5MWJWeUcwdWdqVzB3eTluQ1dGckdyRzlieVIyb0N4UmJFVmRtSVR0dHlEbExyWmZNSWRrOUx3OTM4N0hRa3hmcktVbHItaHkwYnEtZnNYMVZxb1JxUmtnRFFldDVHb3NoU2o5QkRUdzdBN2k1My1iZS1NUjUyN3NlRml2aFZSU2xyYXBHN3hyeU9SMGpzeldWUUhGaFFmaHNRVlp1WENVeEw1Sm14RU9VWUY5WEJLVC0ydnRJV2hWNU54Ukt5djJrSTFER2RDYkZsVEZQS29fQ3N5YkVBLVh2VnBnM2pxdHhvc0xVWlM?oc=5)
-
----
-
-### [逾250人齊聚台南「愛肺之友」 肺癌照護串起早篩、精準治療與病友支持 | 熱門亮點 | 商情](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CeEM1UUNiTnNCcVp3cjdlQUFUNThQUEZYSDY4ZlRLOGZYZVoyMWZGMDdxN1o5T2UyaU5LUlFDb2ppaDhabU9yV1NEOVJQV3RnUVo4cTBhWHZZZw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CeEM1UUNiTnNCcVp3cjdlQUFUNThQUEZYSDY4ZlRLOGZYZVoyMWZGMDdxN1o5T2UyaU5LUlFDb2ppaDhabU9yV1NEOVJQV3RnUVo4cTBhWHZZZw?oc=5)
 
 ---
 

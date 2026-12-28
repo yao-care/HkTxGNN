@@ -94,6 +94,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [韓國Celltrion血癌抗癌藥Truxima獲日本核准，繼固體癌後完成產品線布局 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9Rc3BLTUZyTmdiRUQ4Zk5kTlkxTlNEazQ1OG95WEZkT3JUSkJWeVhaNnFlWno1SUNCRC04SzdoRUVnN1dsdVNfQXN1WGZveHZpU212Q1JYZ0I4Wkx0cTRTanZ1RnBhaFlmUXpHSFRVYnd0Z0htY1lYcWVn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9Rc3BLTUZyTmdiRUQ4Zk5kTlkxTlNEazQ1OG95WEZkT3JUSkJWeVhaNnFlWno1SUNCRC04SzdoRUVnN1dsdVNfQXN1WGZveHZpU212Q1JYZ0I4Wkx0cTRTanZ1RnBhaFlmUXpHSFRVYnd0Z0htY1lYcWVn?oc=5)
+
+---
+
 ### [「瘦身針抗乳癌」存疑 重點是減脂，不是打針 - 20261228 - 副刊](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRVBVVUVmcExVSFh3ZEJ2LXJ3Qk1FNnZwS1BlcEZUR2NRQ1JLRkFQbkNLekpkc0ZndWQ2VHc3b3R0NzVndUJwbGlibVJzUDBGVmpscndJUWtaUW9ZR09xX3dfbFFZVnVfWWdwRTNZeTU4a1FOOTFtUlladWduVUFldjJ5OXdwLU9vODFZMnlZNElZcy1rcVhvbWJHXzBSU0F2VnZUSUtuUEtJRFZkQWRhcWViajVKOTlaMUhTbG9wS3RQTjFLejNLZGdvWkR6MzA5WlpDcEw5YWE3LWRwNUxSVjQ1cUZfUTk5alllQnlab1d4R3dJaWdhZC1ELWFYazRtUjhkSXlkbVVIZE5zU0F6WVZHU0hYaFZURGNIQ1pPZE1PcmdRLUczSWdmNWdMU3A2TlAwY0JySWVmSEQxMFN2Y0w5N1gxTDRCel9Jd0xYdnpZR1dPWTQ3d0NNcHFLdmhCX3VGY3FSbkhqZGMwOXFhWFRFaGpTZw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">乳癌</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「乳房癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
-
----
-
-### [精準醫療綻放希望 花蓮慈院分享乳癌治療新資訊 | 青年日報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvaTRUblBweU1yTmY2YXN6OUlTXzh0azlndHQ3d25Ja21Ia2pDaWViQmRpeVV1dXNzLVc2SmlJWmVydzJtVjdFSE8wZ1NHSzJKREQtand3?oc=5)
-
-2026-12-19 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvaTRUblBweU1yTmY2YXN6OUlTXzh0azlndHQ3d25Ja21Ia2pDaWViQmRpeVV1dXNzLVc2SmlJWmVydzJtVjdFSE8wZ1NHSzJKREQtand3?oc=5)
 
 ---
 

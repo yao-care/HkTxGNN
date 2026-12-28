@@ -3,7 +3,7 @@ layout: default
 title: "大腸癌 (colonic neoplasm) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "大腸癌 (colonic neoplasm) 的相關健康新聞報導。42 則新聞、5 個相關藥物。"
+description: "大腸癌 (colonic neoplasm) 的相關健康新聞報導。44 則新聞、5 個相關藥物。"
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="大腸癌 (colonic neoplasm) 有什麼相關新聞？">
-<strong>大腸癌 (colonic neoplasm)</strong> 目前有 <strong>42 則</strong>相關新聞報導，5 個相關藥物。
+<strong>大腸癌 (colonic neoplasm)</strong> 目前有 <strong>44 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（42 則）
+## 相關新聞（44 則）
+
+### [癌症研究2026大突破！美國胰臟癌新藥讓存活期近翻倍，瑞士糞便檢測揪出90%大腸癌！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySTE1Q2xYazRYWEFGVGdIVk5CRjdxLUU4c29kWVc1cnZXcTI4a1AzR3hHYlpFSjExOHB3ekZBSXpMNkRYR19URHIzNjg?oc=5)
+
+2026-12-28
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySTE1Q2xYazRYWEFGVGdIVk5CRjdxLUU4c29kWVc1cnZXcTI4a1AzR3hHYlpFSjExOHB3ekZBSXpMNkRYR19URHIzNjg?oc=5)
+
+---
+
+### [大腸癌封第二致命癌王！研究揭「1類飲食」風險增50% 醫生推介6類抗發炎食物助護腸](https://news.google.com/rss/articles/CBMiiwRBVV95cUxQUFhqMUNJdXBIcFBqLUMtaFdVNU9vQ2NxMm9iekpodU1tNWlXZ1IyamVsbV9udkplNWFyd3ItUzY0VDV2RUJTdUllRGpLNTFoZ1FXRHZfbm9tQXREalE1c1JQclZFN3BFeUw1RmwyTXREWGxoT1RJVG1OaXF1VXlTcDUyNnQ4NU5LMFZ2dVQwWkdka0dTdUFtQnprSWRNWlFZNWlLMldRNG4zbTFWbTJyaHN2SDhHVVk3V1BXNXhSLXBnTk5CWk9qb0EwZ1BTeU5LMzBUUzhwaHFQcTBzczlDOXRvLVlSOTMtSmhMUzkzNXNHX3ktcFdDdFV0UWJKRlRJcTBmM292Z2VsSU1hRGRsVTJaSjhrSGFDa1pmczItMkN1Wmd1bVFBRUw4YS04N2d0N1ZlV0htR2sxT0hTRHo4VmRucjFUUDFIQmZXczlROTlYSk1uS2IxMHAycWpSQUppdnZWbjBKWmZGVTlaSnZFX19lT2RfSmk5NUJxSjY4X2d3VjAtYzRzU25XTzBEbUFCLXRHcC1lVU9wa1VMeWFGQ2loZE95ZUx2cUxWaE4zYlhoRk9JTlNPWWxQTVJnVVFTZ2N4N29IQlBTSkFaS0diUG5JVEFySDJ6VXNXeXVfZUoxckxfTHY0NTlYMkVlNlJnVGFtLXdnUzFsbV81OFFYaS1SbkJnTDByZUhB0gGPAUFVX3lxTFA5TWZpdUZvMzROMjZvaXV3el8temV2NVZaazd1ajd1alc0cmlGSlYyVWZlUUxnUzU1STJzdjJOdkRIbnpGcVBRMUpyVGF6Z0lGLXMtWE1EVmdJbjlwekw5TjRSclRmM1pYUG1rbGIyNmJ5RTVvNFNtNllndzhHTURMNURBMVNlQmxuZHpuZTJr?oc=5)
+
+2026-12-28
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMiiwRBVV95cUxQUFhqMUNJdXBIcFBqLUMtaFdVNU9vQ2NxMm9iekpodU1tNWlXZ1IyamVsbV9udkplNWFyd3ItUzY0VDV2RUJTdUllRGpLNTFoZ1FXRHZfbm9tQXREalE1c1JQclZFN3BFeUw1RmwyTXREWGxoT1RJVG1OaXF1VXlTcDUyNnQ4NU5LMFZ2dVQwWkdka0dTdUFtQnprSWRNWlFZNWlLMldRNG4zbTFWbTJyaHN2SDhHVVk3V1BXNXhSLXBnTk5CWk9qb0EwZ1BTeU5LMzBUUzhwaHFQcTBzczlDOXRvLVlSOTMtSmhMUzkzNXNHX3ktcFdDdFV0UWJKRlRJcTBmM292Z2VsSU1hRGRsVTJaSjhrSGFDa1pmczItMkN1Wmd1bVFBRUw4YS04N2d0N1ZlV0htR2sxT0hTRHo4VmRucjFUUDFIQmZXczlROTlYSk1uS2IxMHAycWpSQUppdnZWbjBKWmZGVTlaSnZFX19lT2RfSmk5NUJxSjY4X2d3VjAtYzRzU25XTzBEbUFCLXRHcC1lVU9wa1VMeWFGQ2loZE95ZUx2cUxWaE4zYlhoRk9JTlNPWWxQTVJnVVFTZ2N4N29IQlBTSkFaS0diUG5JVEFySDJ6VXNXeXVfZUoxckxfTHY0NTlYMkVlNlJnVGFtLXdnUzFsbV81OFFYaS1SbkJnTDByZUhB0gGPAUFVX3lxTFA5TWZpdUZvMzROMjZvaXV3el8temV2NVZaazd1ajd1alc0cmlGSlYyVWZlUUxnUzU1STJzdjJOdkRIbnpGcVBRMUpyVGF6Z0lGLXMtWE1EVmdJbjlwekw5TjRSclRmM1pYUG1rbGIyNmJ5RTVvNFNtNllndzhHTURMNURBMVNlQmxuZHpuZTJr?oc=5)
+
+---
 
 ### [大腸癌篩檢現突破 新技術有望在癌前階段提早揪出病變 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaEc3N0tYdFBqWkF1LTdpM1Q5VHBEWUQ5X2pfTDBpdDUtTThxSVF0YkIzbVctWk82X1doMkxXUGxQMkJwSy1tcmhZQkNKZ3c4NlpDblBmMkZqQmtGWGxkSGFQYmEwSXNBSmVhYURhVVpYRmJmUDVQckdXdjVoVjh3OWRLdjNYQU5iUVpPUmVnVzVseTNxRHU1cTh2QlZGM09QVUF4RTRqMkE3M05xZEFDT2FFMGlRdU9ySHpaclZ3QWZrNWJPZFVHTWlPdElJVFJLbm5MbE1RSGpveVRWcVc4bGpNLVhmVllvd0h1MUlLUG9xVm1pWlBXc0dkRi1pcy1vcG0wLXdGMldGWjF2SGdZVl95SVlKS2U3bUt0OEVUVUMzRGJwclRHYUFVT09YOVpHcTFJNFRZWmVtbDZ4UEtKXzhINWh4UGdvRnVkSzFqblQ2TjVIbWVaSUtOczhTbkE2NzFLWFlQWlI?oc=5)
 

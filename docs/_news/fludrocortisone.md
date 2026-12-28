@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Fludrocortisone 有什麼相關新聞？">
-<strong>Fludrocortisone</strong> 目前有 <strong>24 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Fludrocortisone</strong> 目前有 <strong>25 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（24 則）
+## 相關新聞（25 則）
 
 ### [健保1月1日起擴大給付4項藥品 涵蓋淋巴瘤、白血病、糖尿病、多囊性腎臟病](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
 
@@ -99,6 +99,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNTmFHY0FVVU5OdmRUN3BWcFJ0R3lyZGZKVWt3UEVVakRtUnFNTkcyazhDQldKajF1eGxNUGlUbFF1anZXUEp5enJzLVBMRmdBRzJtaHhva2NoeVV2eDQzNF9odnBOSk9KTjNic3RUdlFYbE9LVDlEQ0d5aXBpZ0hNWDZva3pMbU4zeUtlQmVlVU9Cd3dFNDBjTXEyeXQ1WEstb1gyZ2lQVGxDUjVjRHNfUExpanM0VDZNZ2JXaUwzS2hlTVBVQ2RFbXJYY3RGTmdEaVlqaXRMTThOVTc5dEhPSjU2aUhLd3R4aWdZcE9SVzFjSGxTNFZGOTdkSTZwakx4N3k5bFpydmZkXzg3bG13Nk1xMzNjMkVyRm1pUFowcHJXU0dVaEJmN2Q1X21CQ2M1TlJPZTVuZG55M1BMSVBMZVRkcGI?oc=5)
+
+---
+
+### [凸眼、複視找回鏡中自信！甲狀腺眼病變（TED）症狀、急性期治療與精準標靶關鍵5大QA解析](https://news.google.com/rss/articles/CBMitAJBVV95cUxOU0N5SktjTjg5QWdJNk1hUG5aSHNwc2duUW1XQ3RISUE2WHZpUlN1enh6YW93ZjQ4dTBsb1FBS1RSVzA4NkJYcklCRlRSNlhaMlg1QVhVd3VJWjBzRGdlRTVWZHc2WVlRR1N6dzJydnp0SDVITTc1YjdTcVBRT2pyUXp5ZlJnYWEwZUxOWWZINlZLYTFjbkdCNkpPV0JnTkM0a3Z5Z3ZPbU1ZTktsM3UzVEduM19rZVZ5TkVxbUs0NlZnRUl6a3ZUSlFVdm9YWUJIa0xUQkhXSHB1dUJYaTFYQXU4VVV2eFZOalZMUXhubDdELXI4QnFabWFLMXRQR05zNnJvTXpQRmJoMndJZHIwWGhpWnhtSDFUdUZxeVNMMTk3Zkk3TE0zV3NOMmFaRnNaM0NDQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">眼病</span>
+
+<span class="news-basis">對應：「眼病」→ 預測適應症「眼疾 (eye disease)」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMitAJBVV95cUxOU0N5SktjTjg5QWdJNk1hUG5aSHNwc2duUW1XQ3RISUE2WHZpUlN1enh6YW93ZjQ4dTBsb1FBS1RSVzA4NkJYcklCRlRSNlhaMlg1QVhVd3VJWjBzRGdlRTVWZHc2WVlRR1N6dzJydnp0SDVITTc1YjdTcVBRT2pyUXp5ZlJnYWEwZUxOWWZINlZLYTFjbkdCNkpPV0JnTkM0a3Z5Z3ZPbU1ZTktsM3UzVEduM19rZVZ5TkVxbUs0NlZnRUl6a3ZUSlFVdm9YWUJIa0xUQkhXSHB1dUJYaTFYQXU4VVV2eFZOalZMUXhubDdELXI4QnFabWFLMXRQR05zNnJvTXpQRmJoMndJZHIwWGhpWnhtSDFUdUZxeVNMMTk3Zkk3TE0zV3NOMmFaRnNaM0NDQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Evocalcet 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/evocalcet/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Evocalcet 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Evocalcet 有什麼相關新聞？">
-<strong>Evocalcet</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Evocalcet</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/evocalcet/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [多腺體原發性副甲狀腺功能亢進症之分子機制與臨床特徵研究](https://news.google.com/rss/articles/CBMixgJBVV95cUxNb0Y5Y21qT2lFMFZKMDZvRkdOeFVxWUFfZjczWkQ1OWE1Z19vTXlsTm1jMnZPVzhRcEdra0ROQnpKMm5xck5NSDNhLWNNSHJGaUcxQmsyVlVXMzNsQVBxZFByb0VaOGNlSzR1TmlpNGJlUXZqcWd3YVljLURtWE05VXJrc3BlUHJ2cVJhRU1ZUHF1RWxycGJmdDdpVzFoTThwSURNSS1Ga3pkWk9IVG1sa0dNUWRYTlo5c1FYcG9XcnU2MXBrcVJzR0JvRGlYWTlJcmYzNUlKcWZ1TnJqYXRra2RJOWhKLXBCbWRwWUVrZnhtemZaeFRyMmtIRkxqR2Z3WjN5WWJ2UXFiSFF6NnE0cC1ZWi1Icmp0Unc0Y216Zy1uWU84cy00WGx2S1h1d09pMEJ4OHZjNk1rZWRabG1RSGZ4M1dodw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">甲狀腺功能亢進</span>
+
+<span class="news-basis">對應：「甲狀腺功能亢進」→ 原適應症</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxNb0Y5Y21qT2lFMFZKMDZvRkdOeFVxWUFfZjczWkQ1OWE1Z19vTXlsTm1jMnZPVzhRcEdra0ROQnpKMm5xck5NSDNhLWNNSHJGaUcxQmsyVlVXMzNsQVBxZFByb0VaOGNlSzR1TmlpNGJlUXZqcWd3YVljLURtWE05VXJrc3BlUHJ2cVJhRU1ZUHF1RWxycGJmdDdpVzFoTThwSURNSS1Ga3pkWk9IVG1sa0dNUWRYTlo5c1FYcG9XcnU2MXBrcVJzR0JvRGlYWTlJcmYzNUlKcWZ1TnJqYXRra2RJOWhKLXBCbWRwWUVrZnhtemZaeFRyMmtIRkxqR2Z3WjN5WWJ2UXFiSFF6NnE0cC1ZWi1Icmp0Unc0Y216Zy1uWU84cy00WGx2S1h1d09pMEJ4OHZjNk1rZWRabG1RSGZ4M1dodw?oc=5)
+
+---
 
 ### [討論牆 | 不菸不酒命危竟是「吃水果」！男胰臟炎抽出整管奶油血 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RRXVOVnBXbjAwemV1Z1VtZjR3NlBEazBoVFMyY1RFRVNqeGVqdmpPdU5zdzJHNmNzdHFGZXJ4bW0wU0pnMlJjVTdHOVNPZFZlUEo2S29paEpTY0FBWUhKbUtfaFE?oc=5)
 

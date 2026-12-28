@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pregabalin 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Pregabalin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Pregabalin 有什麼相關新聞？">
-<strong>Pregabalin</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Pregabalin</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,57 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（15 則）
+
+### [《婚姻地獄》Oh Eun-young指妻子疑有分離焦慮症【星星TV】](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
+
+2026-12-28 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 原適應症</span>
+
+來源: [스타뉴스](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
+
+---
+
+### [生命早期限制糖攝取，焦慮症、憂鬱症大降17%與14%，糖份攝取影響HPA軸與終身壓力反應 - LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxNMnNqS3NQTmN3V2VITGIzWWVYQnZhbXR0VWdCUDk5dmItdVZ2MVlyaUUzckdMZXRPY29UN19VclVpR2s2MjZMWjY0U2dHeXRaYWJVNG1wQkxjektZTjhHdlROQ1pGR1ZKek9wcTZ0Nnl5blZOMTdlUkNsc0Rnbjc0S0N6UWE2NkVtNndMUm1JbmRvSXAzT3YwZjNxY2MwZ0Q5OUZ2X3NCR2k0cG00MXZNVy0zeTFVaEpGcFRpcGNkVmZ3eXZFQTR2VWNBdGZ6aXlVSlZ1Rkg1b3Z2QjlCLWRHT01HOXVXbEVXc1FDMjhvN0dXekZORG9keVJOMzN4eTBRS04zX09zQ2RKZ0JwLWx5TVJJQnJBai1EdWJaSGtkalJUSDJjVzRLZWk2U090cXNqVEpNeFN6ZHJwdG1sTzhiRWZhZm1JQkNQcFl2RzhqYl9IWm9xcWR4MzUxMzVCYTVyeFc2dg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxNMnNqS3NQTmN3V2VITGIzWWVYQnZhbXR0VWdCUDk5dmItdVZ2MVlyaUUzckdMZXRPY29UN19VclVpR2s2MjZMWjY0U2dHeXRaYWJVNG1wQkxjektZTjhHdlROQ1pGR1ZKek9wcTZ0Nnl5blZOMTdlUkNsc0Rnbjc0S0N6UWE2NkVtNndMUm1JbmRvSXAzT3YwZjNxY2MwZ0Q5OUZ2X3NCR2k0cG00MXZNVy0zeTFVaEpGcFRpcGNkVmZ3eXZFQTR2VWNBdGZ6aXlVSlZ1Rkg1b3Z2QjlCLWRHT01HOXVXbEVXc1FDMjhvN0dXekZORG9keVJOMzN4eTBRS04zX09zQ2RKZ0JwLWx5TVJJQnJBai1EdWJaSGtkalJUSDJjVzRLZWk2U090cXNqVEpNeFN6ZHJwdG1sTzhiRWZhZm1JQkNQcFl2RzhqYl9IWm9xcWR4MzUxMzVCYTVyeFc2dg?oc=5)
+
+---
+
+### [Weeekly智阭因焦慮症確定退團！公司宣告：將以六人制活動！](https://news.google.com/rss/articles/CBMic0FVX3lxTE9Rc3YxMUhrTlEybnlIQjMwd2dEbkQ1UXlEMHp0SDlWV0tleW5QWThTVTM1MnVtd08ta25QWHlIX240cmh4YTQ4M2V3STczX21TVjA3OTJWSGx2RDNQZ3dTWlhYbTRCUlVfRmpZYXEzaWNTNXM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 原適應症</span>
+
+來源: [Kagit](https://news.google.com/rss/articles/CBMic0FVX3lxTE9Rc3YxMUhrTlEybnlIQjMwd2dEbkQ1UXlEMHp0SDlWV0tleW5QWThTVTM1MnVtd08ta25QWHlIX240cmh4YTQ4M2V3STczX21TVjA3OTJWSGx2RDNQZ3dTWlhYbTRCUlVfRmpZYXEzaWNTNXM?oc=5)
+
+---
+
+### [討論牆 | 憂鬱症、焦慮症會遺傳給孩子嗎？研究揭遺傳率最高43％，醫教5招降低風險 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KSmpqazZBdTNsc3pYRmJHeDBNdDcwbjlDTkU3RnVfc19qRWhMbGlVSTItTlVNeXRRN2V3THFNZlRBZUlkcG04a20tNDU3bXRxR1QzR3BHZFh6X1lWcGREM1pERVY?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KSmpqazZBdTNsc3pYRmJHeDBNdDcwbjlDTkU3RnVfc19qRWhMbGlVSTItTlVNeXRRN2V3THFNZlRBZUlkcG04a20tNDU3bXRxR1QzR3BHZFh6X1lWcGREM1pERVY?oc=5)
+
+---
+
+### [憂鬱症、焦慮症會遺傳給孩子嗎？研究揭遺傳率最高43％，醫教5招降低風險](https://news.google.com/rss/articles/CBMiU0FVX3lxTE94ZzhvNmMtd2I1S3QtbHBOUktWN3dWZDVRR1gtX29GNjJSR1JrSEdUZmZuQmJEb1pNZVhiZlFKZ2hMTkRseDAxdWd2ekJReUQ2Sjgw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 原適應症</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE94ZzhvNmMtd2I1S3QtbHBOUktWN3dWZDVRR1gtX29GNjJSR1JrSEdUZmZuQmJEb1pNZVhiZlFKZ2hMTkRseDAxdWd2ekJReUQ2Sjgw?oc=5)
+
+---
 
 ### [告別社群健康陷阱！專家點名應淘汰的極端養生風潮與睡眠焦慮症](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KaEItak4xY1NUUU91dXY4Y0J5MlJmLWFNQUNYckpsSGZNcjd5Y0lVTXhUSWVWLURsU2lpNEhtUVY5RUwwa2plQUFhbll5bnc4VkE?oc=5)
 

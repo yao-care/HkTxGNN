@@ -3,7 +3,7 @@ layout: default
 title: "流感 (influenza) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "流感 (influenza) 的相關健康新聞報導。28 則新聞、1 個相關藥物。"
+description: "流感 (influenza) 的相關健康新聞報導。29 則新聞、1 個相關藥物。"
 permalink: /news/influenza/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="流感 (influenza) 有什麼相關新聞？">
-<strong>流感 (influenza)</strong> 目前有 <strong>28 則</strong>相關新聞報導，1 個相關藥物。
+<strong>流感 (influenza)</strong> 目前有 <strong>29 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（29 則）
 
 ### [英國王室聖誕節獨缺一人！79歲卡蜜拉王后突取消行程，打過疫苗仍染流感，7大症狀別當成感冒](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHNHdFljRldTNVFRUEVJSF9iNjYzOFlWU1kzUUg4cUN3QlBoc214WHdWZUEtQzFKTE9rT2hGMkdkdkxnUkwxYTFxM0RCaHU0VmR2SzJEZHNRdTdpTGlnX28yVFV3bG1yTGxfek5xYUNieUNLcEtBUUlyZy1ULVZ3MXVnSDZ6ZHdHWVZ4VlR5UVdENU0?oc=5)
 
@@ -69,6 +69,14 @@ last_modified_at: 2026-12-28
 2026-12-25
 
 來源: [www.hkcna.hk](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NSTVtZ2xFWWgxWHRwcEhMTHNPMWlhYnUybDNNd2hpa2NpTUcxbFRxSFRoc1JoWVFJYk5rUDVHZ0FJMFdRXzVaN2E2LXhOeWsyZlhYVC1xNFBxTXNfVGdVLUF5NlpQVUE4dGc0eV94NA?oc=5)
+
+---
+
+### [內地「經濟寒冬論」︱官媒批渲染悲情 認為是人為製造「流感病毒」](https://news.google.com/rss/articles/CBMiyANBVV95cUxQVTlqLXk0LTdJSWhuRm9adUE0TXlkaG1fUzcwQ3pJMm9rdXpoLU5vWEZtaVhhZFdQdVVpMXZIN2xEVzNsTGhvN3YydVFlbkotVEZIUnNBRHByUVVvcndrWnBPS0Z2RHVfeDNuM0U1NVJoR3FBRlR6ZGo3Y3NyeWREdE5YNnZHS3c3Sm1RaFV2ekM0M2pGM3YwUW1yV0pJSmJhX2ZnamhyaXNfeEY0MjF2YXEwQml4OFJrNnR6cm95ODl6X1V5RFA4clFkX1AxRUo0ZllvVFFoTkJlRHFqcFFOOXI3UDJ6anpaeTJjb1NBLVg4S3U2YjBiMXhzNGZGaGRhSXFJZW9MZy11WklhaXNQb3dNaGRTWGxqRWNyMUpESnRTQzhsQlg2Q2pQZS04Z2ZKRC1lbGRIM1B5bVFoVUFPZHVhTGNQM2RFTi1JTDhNQUw4WUdBQW9aQ3B4eWZQWXhJeHNFZThUTlJDR0xVYzhBS2hQeWF3ZWplcTdNMXRlM04xLVYwVmJCYzFza2ZnS05LU0xad1Nfc2g4OVozY2EwSU1TWkZQMG9LMFQ2QjlmTWl2bDQySmd3NFhtcmJORjRDdkpVY0VKR0XSAYoBQVVfeXFMT2NqSDI5QnNRZHBVZGRjZlM2Xzk5dnlLeXlFbGNpb3M3VWRZTmpUbW9zZDc5NkF2dHdBNzZRVWF3TmVSWUZZT3JicUtsT000VUlMLUlIemVEcU5palVnXzY3WXZyTjBPT1BSOUJLSlpJNjBLSjgxZkVmSlNlM0I0OXlaQnJ6Q0FNTUV3?oc=5)
+
+2026-12-24
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMiyANBVV95cUxQVTlqLXk0LTdJSWhuRm9adUE0TXlkaG1fUzcwQ3pJMm9rdXpoLU5vWEZtaVhhZFdQdVVpMXZIN2xEVzNsTGhvN3YydVFlbkotVEZIUnNBRHByUVVvcndrWnBPS0Z2RHVfeDNuM0U1NVJoR3FBRlR6ZGo3Y3NyeWREdE5YNnZHS3c3Sm1RaFV2ekM0M2pGM3YwUW1yV0pJSmJhX2ZnamhyaXNfeEY0MjF2YXEwQml4OFJrNnR6cm95ODl6X1V5RFA4clFkX1AxRUo0ZllvVFFoTkJlRHFqcFFOOXI3UDJ6anpaeTJjb1NBLVg4S3U2YjBiMXhzNGZGaGRhSXFJZW9MZy11WklhaXNQb3dNaGRTWGxqRWNyMUpESnRTQzhsQlg2Q2pQZS04Z2ZKRC1lbGRIM1B5bVFoVUFPZHVhTGNQM2RFTi1JTDhNQUw4WUdBQW9aQ3B4eWZQWXhJeHNFZThUTlJDR0xVYzhBS2hQeWF3ZWplcTdNMXRlM04xLVYwVmJCYzFza2ZnS05LU0xad1Nfc2g4OVozY2EwSU1TWkZQMG9LMFQ2QjlmTWl2bDQySmd3NFhtcmJORjRDdkpVY0VKR0XSAYoBQVVfeXFMT2NqSDI5QnNRZHBVZGRjZlM2Xzk5dnlLeXlFbGNpb3M3VWRZTmpUbW9zZDc5NkF2dHdBNzZRVWF3TmVSWUZZT3JicUtsT000VUlMLUlIemVEcU5palVnXzY3WXZyTjBPT1BSOUJLSlpJNjBLSjgxZkVmSlNlM0I0OXlaQnJ6Q0FNTUV3?oc=5)
 
 ---
 

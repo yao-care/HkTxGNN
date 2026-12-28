@@ -285,6 +285,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [56歲男午睡醒來右手竟抬不起來！手腕下垂險誤認腦中風 醫師解析原因 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxQZTVYMmRnOHVLRDdnNTJBT25faUtmMXV2T1hEeEJsUVpjdno5SWcyR250MERNMFA5UnlacUFKTG9aa0VOaDduUllLZkYtMHcwaVdxd3RlTWMyaEdSSGVmOHdIektEY3hKdC1mZHlGM2Mzb29YSWJ6NUtocUdTMUo2NkNMMzMzR01tQTByNU0yem5hT21TekhNYS1ncFB6YVdEQ25MNmNhbGNRUXJHUWZWVXJUZEtyc1NTUXA0d3FuNG1zSER6TXNkZXZBU0NlWlVjbEJfU0JndnlqdkVob2NXclNYOHlWbkt5YUFLZTZNR29reUNyWmVfZHdKRmwzTWJxd2p5WHl0U2E4andjRjhFR2Uxak5SSzA1b0JranRpakxRdUt1SjhlWjlCMWZVTmwzVktKWU1MY05rRUlqMm9sUXIxQkJTSHM1OHJka0FIRFowNTF0R0plblZpZVJwb3kzRWpoZV9PanRYMjBvWWNZbDRIWVlXLWd2UUJ4OFVDaHR5b1RV?oc=5)
+
+2026-12-24 <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「腦中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxQZTVYMmRnOHVLRDdnNTJBT25faUtmMXV2T1hEeEJsUVpjdno5SWcyR250MERNMFA5UnlacUFKTG9aa0VOaDduUllLZkYtMHcwaVdxd3RlTWMyaEdSSGVmOHdIektEY3hKdC1mZHlGM2Mzb29YSWJ6NUtocUdTMUo2NkNMMzMzR01tQTByNU0yem5hT21TekhNYS1ncFB6YVdEQ25MNmNhbGNRUXJHUWZWVXJUZEtyc1NTUXA0d3FuNG1zSER6TXNkZXZBU0NlWlVjbEJfU0JndnlqdkVob2NXclNYOHlWbkt5YUFLZTZNR29reUNyWmVfZHdKRmwzTWJxd2p5WHl0U2E4andjRjhFR2Uxak5SSzA1b0JranRpakxRdUt1SjhlWjlCMWZVTmwzVktKWU1MY05rRUlqMm9sUXIxQkJTSHM1OHJka0FIRFowNTF0R0plblZpZVJwb3kzRWpoZV9PanRYMjBvWWNZbDRIWVlXLWd2UUJ4OFVDaHR5b1RV?oc=5)
+
+---
+
 ### [37歲女每天1杯奶茶竟中風！體重升至近200磅／醫生教救命口訣 - U Food](https://news.google.com/rss/articles/CBMi_AJBVV95cUxNTjZVNFlxUzFRc0NmV2Jvam5SV1FyV2ZYVU81SlI1TVF6ODlwbjYxQzNhUXpvQU14aGIwQUVOQ0IySGQ3eTJRaDItdXdGSHdtS0RyLWVWQzN4YlExVjhlekV2MDQxbzduWjd0NWxBQXV0SFV3bTR6cEtLS3JIYnF0WFROZjJlcVlaZzdzRHNlT1NpeER5cXBzNldfV3VlMHhQM1hJZUhZXzZwSzA1NmRPWWMwYThpYnlrSFp5VEt1Y3MxNWVqLW1LRHF0dW5ScXN4b0VsSG5TUTJWYXlfcGhEUzB1eTBCWXpwMjRjVUpNX2w2MGZfVTB2NHZYX3dEdmFpcEZNbjBkdHFCVF9SVzhtNVRJbG4wN2ZPLU5hV0NBSVhPV1JLWmJRYVlxRHlzeV9qYWpTeDFjZ0Z0bEZYNUR5Sng4ZVJlN0JSMklIUFZCVEIyUlNQUkNRTUdCa0FEcWh0ZmlreUZPS3BuUHllNTZPaUZ6OUxzbHJDbDgxeA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">中風</span>
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
 
 來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE50TGx2RWVhZjBHbXFaNC1QNjliemRkc3ZQSG03M21HRDBZelFoTGhsSmNPWVJudlZOSkgyR0RZTk1UVEF5RG1EZWtEcHVIWWJIOE1ITw?oc=5)
-
----
-
-### [防中風新藥三期未達標 出血風險未增加](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BWlUyMFRUNVJjV1RLVlMyVnhFX1VaT1hLTUphbDhrTTVaOWo5WUM3WWV6eEJ6NTdxOUFBSnhaNVJMMmtUZzM5LVc4NW9WTUJKNEE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BWlUyMFRUNVJjV1RLVlMyVnhFX1VaT1hLTUphbDhrTTVaOWo5WUM3WWV6eEJ6NTdxOUFBSnhaNVJMMmtUZzM5LVc4NW9WTUJKNEE?oc=5)
 
 ---
 

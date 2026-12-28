@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Nepafenac 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nepafenac 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Nepafenac 有什麼相關新聞？">
-<strong>Nepafenac</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Nepafenac</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [凸眼、複視找回鏡中自信！甲狀腺眼病變（TED）症狀、急性期治療與精準標靶關鍵5大QA解析](https://news.google.com/rss/articles/CBMitAJBVV95cUxOU0N5SktjTjg5QWdJNk1hUG5aSHNwc2duUW1XQ3RISUE2WHZpUlN1enh6YW93ZjQ4dTBsb1FBS1RSVzA4NkJYcklCRlRSNlhaMlg1QVhVd3VJWjBzRGdlRTVWZHc2WVlRR1N6dzJydnp0SDVITTc1YjdTcVBRT2pyUXp5ZlJnYWEwZUxOWWZINlZLYTFjbkdCNkpPV0JnTkM0a3Z5Z3ZPbU1ZTktsM3UzVEduM19rZVZ5TkVxbUs0NlZnRUl6a3ZUSlFVdm9YWUJIa0xUQkhXSHB1dUJYaTFYQXU4VVV2eFZOalZMUXhubDdELXI4QnFabWFLMXRQR05zNnJvTXpQRmJoMndJZHIwWGhpWnhtSDFUdUZxeVNMMTk3Zkk3TE0zV3NOMmFaRnNaM0NDQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">眼病</span>
+
+<span class="news-basis">對應：「眼病」→ 預測適應症「眼疾 (eye disease)」（L1）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMitAJBVV95cUxOU0N5SktjTjg5QWdJNk1hUG5aSHNwc2duUW1XQ3RISUE2WHZpUlN1enh6YW93ZjQ4dTBsb1FBS1RSVzA4NkJYcklCRlRSNlhaMlg1QVhVd3VJWjBzRGdlRTVWZHc2WVlRR1N6dzJydnp0SDVITTc1YjdTcVBRT2pyUXp5ZlJnYWEwZUxOWWZINlZLYTFjbkdCNkpPV0JnTkM0a3Z5Z3ZPbU1ZTktsM3UzVEduM19rZVZ5TkVxbUs0NlZnRUl6a3ZUSlFVdm9YWUJIa0xUQkhXSHB1dUJYaTFYQXU4VVV2eFZOalZMUXhubDdELXI4QnFabWFLMXRQR05zNnJvTXpQRmJoMndJZHIwWGhpWnhtSDFUdUZxeVNMMTk3Zkk3TE0zV3NOMmFaRnNaM0NDQQ?oc=5)
+
+---
 
 ### [凸眼、複視找回鏡中自信！甲狀腺眼病變（TED）症狀、急性期治療與精準標靶關鍵5大QA解析](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4SkdlNGQ3VkdPanJNbVFUODhpUmVuWm1tdWxmV0JVdTctaGFLNDEwcl9wQUdjTFFCdDJMZDBFMU1ic2pQVzhleWZ5aGtlWkVhbTJWaVAxeWNmSzVRWTVVYnNzZw?oc=5)
 

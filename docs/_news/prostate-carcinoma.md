@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "攝護腺癌 (prostate carcinoma) 相關新聞"
+title: "前列腺癌 (prostate carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "攝護腺癌 (prostate carcinoma) 的相關健康新聞報導。12 則新聞、2 個相關藥物。"
+description: "前列腺癌 (prostate carcinoma) 的相關健康新聞報導。13 則新聞、2 個相關藥物。"
 permalink: /news/prostate-carcinoma/
 last_modified_at: 2026-12-28
 ---
 
-# 攝護腺癌 (prostate carcinoma) 相關新聞
+# 前列腺癌 (prostate carcinoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="攝護腺癌 (prostate carcinoma) 有什麼相關新聞？">
-<strong>攝護腺癌 (prostate carcinoma)</strong> 目前有 <strong>12 則</strong>相關新聞報導，2 個相關藥物。
+<p class="key-answer" data-question="前列腺癌 (prostate carcinoma) 有什麼相關新聞？">
+<strong>前列腺癌 (prostate carcinoma)</strong> 目前有 <strong>13 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「攝護腺癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「前列腺癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
+
+### [長期禁慾傷「雄風」？研究揭每月射精X次 前列腺癌風險減50%](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNd1hfUUdvUTYzd2NPYlJfenlpdThoYnBkZnd1M05KTE83cXpldnZaRU9YcS1WNGk5b2pkc2lHWG1sd201dmJHNkI1ZmduWm92WVhjXzlHYVoxWmlJbU9jX0tEMjhpM2NqdlFYOVpRWHNPd0JyU19GekZFUXQxRUpNY0V5LTcwYUh5TVVWTUZqSnd3V0N3V2RLNmI1LWd0dFNaemRrUFh4ZjJLbDhEZzZHaFNMdXVwSDNsVE9OS2FCU1k5dTUza1FLQVF1bDlYcThFV1pTRTJaT05UTnA0YXJQX3dYQVBuTm42NWswWk9SSmQxWDFNRUVpTUVtcy1GYnVfbjBBTmNENW1pWGZtMVVjSktic0NqMzJZWXZ2NU1uMkRDSnctMWlHSlFDdTFabG53UVJMcG43eXJ4OTQ4X1dEVWpuME15RUNSSGZDV2hmUFlzXzNhTHRENk1kaHltNWtn?oc=5)
+
+2026-12-28
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNd1hfUUdvUTYzd2NPYlJfenlpdThoYnBkZnd1M05KTE83cXpldnZaRU9YcS1WNGk5b2pkc2lHWG1sd201dmJHNkI1ZmduWm92WVhjXzlHYVoxWmlJbU9jX0tEMjhpM2NqdlFYOVpRWHNPd0JyU19GekZFUXQxRUpNY0V5LTcwYUh5TVVWTUZqSnd3V0N3V2RLNmI1LWd0dFNaemRrUFh4ZjJLbDhEZzZHaFNMdXVwSDNsVE9OS2FCU1k5dTUza1FLQVF1bDlYcThFV1pTRTJaT05UTnA0YXJQX3dYQVBuTm42NWswWk9SSmQxWDFNRUVpTUVtcy1GYnVfbjBBTmNENW1pWGZtMVVjSktic0NqMzJZWXZ2NU1uMkRDSnctMWlHSlFDdTFabG53UVJMcG43eXJ4OTQ4X1dEVWpuME15RUNSSGZDV2hmUFlzXzNhTHRENk1kaHltNWtn?oc=5)
+
+---
 
 ### [攝護腺癌放療怕傷直腸、解血便？醫師解析水凝膠間隔術，兼顧癌症控制與生活品質](https://news.google.com/rss/articles/CBMickFVX3lxTE5INm1aMldoRFlfUmRVU1czUkRuWjZ1a3hDMVZlbmtidFBFVkJUVFRCWS01dThER01TS2dxZ0o4dXZZdnJ6RGlnMHVQcUxjNHpNTzNScVFaZDdraTZBQ243N1ZZX2tpaG0xVkZucjFNOUJmQQ?oc=5)
 

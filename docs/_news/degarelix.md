@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Degarelix 有什麼相關新聞？">
-<strong>Degarelix</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Degarelix</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/degarelix/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
+
+### [長期禁慾傷「雄風」？研究揭每月射精X次 前列腺癌風險減50%](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNd1hfUUdvUTYzd2NPYlJfenlpdThoYnBkZnd1M05KTE83cXpldnZaRU9YcS1WNGk5b2pkc2lHWG1sd201dmJHNkI1ZmduWm92WVhjXzlHYVoxWmlJbU9jX0tEMjhpM2NqdlFYOVpRWHNPd0JyU19GekZFUXQxRUpNY0V5LTcwYUh5TVVWTUZqSnd3V0N3V2RLNmI1LWd0dFNaemRrUFh4ZjJLbDhEZzZHaFNMdXVwSDNsVE9OS2FCU1k5dTUza1FLQVF1bDlYcThFV1pTRTJaT05UTnA0YXJQX3dYQVBuTm42NWswWk9SSmQxWDFNRUVpTUVtcy1GYnVfbjBBTmNENW1pWGZtMVVjSktic0NqMzJZWXZ2NU1uMkRDSnctMWlHSlFDdTFabG53UVJMcG43eXJ4OTQ4X1dEVWpuME15RUNSSGZDV2hmUFlzXzNhTHRENk1kaHltNWtn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">前列腺癌</span>
+
+<span class="news-basis">對應：「前列腺癌」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNd1hfUUdvUTYzd2NPYlJfenlpdThoYnBkZnd1M05KTE83cXpldnZaRU9YcS1WNGk5b2pkc2lHWG1sd201dmJHNkI1ZmduWm92WVhjXzlHYVoxWmlJbU9jX0tEMjhpM2NqdlFYOVpRWHNPd0JyU19GekZFUXQxRUpNY0V5LTcwYUh5TVVWTUZqSnd3V0N3V2RLNmI1LWd0dFNaemRrUFh4ZjJLbDhEZzZHaFNMdXVwSDNsVE9OS2FCU1k5dTUza1FLQVF1bDlYcThFV1pTRTJaT05UTnA0YXJQX3dYQVBuTm42NWswWk9SSmQxWDFNRUVpTUVtcy1GYnVfbjBBTmNENW1pWGZtMVVjSktic0NqMzJZWXZ2NU1uMkRDSnctMWlHSlFDdTFabG53UVJMcG43eXJ4OTQ4X1dEVWpuME15RUNSSGZDV2hmUFlzXzNhTHRENk1kaHltNWtn?oc=5)
+
+---
 
 ### [攝護腺癌放療怕傷直腸、解血便？醫師解析水凝膠間隔術，兼顧癌症控制與生活品質](https://news.google.com/rss/articles/CBMickFVX3lxTE5INm1aMldoRFlfUmRVU1czUkRuWjZ1a3hDMVZlbmtidFBFVkJUVFRCWS01dThER01TS2dxZ0o4dXZZdnJ6RGlnMHVQcUxjNHpNTzNScVFaZDdraTZBQ243N1ZZX2tpaG0xVkZucjFNOUJmQQ?oc=5)
 
