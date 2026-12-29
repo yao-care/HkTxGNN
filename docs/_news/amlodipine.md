@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Amlodipine 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Amlodipine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Amlodipine 有什麼相關新聞？">
-<strong>Amlodipine</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Amlodipine</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,15 +41,55 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（22 則）
+
+### [酒測0.3還硬騎！機車撞輪椅雙雙倒地 老婦顱內出血、多處傷](https://news.google.com/rss/articles/CBMiYEFVX3lxTE16VVRJZGpyNDI2M3NrVHdWZURlTmdva3I4bEtEbjFHblJwOEtqRG1feHNOckxibGZKWFhRQVNPV2xvQ3JVenUzdVpEdEtDS2djaENVRkhjcFpRbFRLWVl1cQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">顱內出血</span>
+
+<span class="news-basis">對應：「顱內出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE16VVRJZGpyNDI2M3NrVHdWZURlTmdva3I4bEtEbjFHblJwOEtqRG1feHNOckxibGZKWFhRQVNPV2xvQ3JVenUzdVpEdEtDS2djaENVRkhjcFpRbFRLWVl1cQ?oc=5)
+
+---
+
+### [內地男吃宵夜後頭暈誤以為木耳中毒 醒目AI 勸求醫揭顱內出血保命](https://news.google.com/rss/articles/CBMi5wJBVV95cUxOWmFHS3Q4WVRCSUpMMVZSd2YxQWM4Sl9Ic3E0MkhBRVVpbnhwcjRNNDJnY08xU1E2aG9rdWxGSFBYZE95Y2kzYTRUM1VlTEFzOC1FVm1VTmQ1RjMxNV9CRFFRZUpCVFlwXzFWYTdrRzMzNkVSUzU2bmQ0V205LVFmZVl3bnBOUENVeVRCSmVuWFYtS0hwMDNMbE5takFnX05COHg5WW11NlN5M1FaZEg2VV9nUzdfeFBib0pXTTU4dVdoT2pDek0xVXBCTlFxSVp6eFptR2VHLUl2dlI4ZGxDdG9RczRCc1pXb2F3d1IyM0hTbDMyUEE2bVpnMi1kdEppak1sd1VYUDRCVzE1UWxQMjQ0OVhRM3d6YmlvZlVXU1ZnRU9yN0xyZDJzRWI0QVhaejY2ck9BU2k0T24xdV9DWU5USWtTZ2dpeE9waV96UVBZd3ZYNkx5RVktSldoWHNCYXY4R0pLYw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">顱內出血</span>
+
+<span class="news-basis">對應：「顱內出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi5wJBVV95cUxOWmFHS3Q4WVRCSUpMMVZSd2YxQWM4Sl9Ic3E0MkhBRVVpbnhwcjRNNDJnY08xU1E2aG9rdWxGSFBYZE95Y2kzYTRUM1VlTEFzOC1FVm1VTmQ1RjMxNV9CRFFRZUpCVFlwXzFWYTdrRzMzNkVSUzU2bmQ0V205LVFmZVl3bnBOUENVeVRCSmVuWFYtS0hwMDNMbE5takFnX05COHg5WW11NlN5M1FaZEg2VV9nUzdfeFBib0pXTTU4dVdoT2pDek0xVXBCTlFxSVp6eFptR2VHLUl2dlI4ZGxDdG9RczRCc1pXb2F3d1IyM0hTbDMyUEE2bVpnMi1kdEppak1sd1VYUDRCVzE1UWxQMjQ0OVhRM3d6YmlvZlVXU1ZnRU9yN0xyZDJzRWI0QVhaejY2ck9BU2k0T24xdV9DWU5USWtTZ2dpeE9waV96UVBZd3ZYNkx5RVktSldoWHNCYXY4R0pLYw?oc=5)
+
+---
 
 ### [食木耳頭暈誤當中毒！內地男問AI被催快就醫 一查竟係顱內出血](https://news.google.com/rss/articles/CBMiswNBVV95cUxOaG1KTS1rNThHX3A0WWRYSzl4NVFOWTVaWmlMTHpkMk5TYzRYYm9uUG9zdnFTOGU4NDFNZGVPOFF6MEQybEdVU1RmMllmcWJOZXU2amdTWDRxZTE5YWd5a19LN2c1cUh1NThRb05QWDFhbVViXzlMNXFUWTVaU3VOUENSN3Y2VjFvSzhhalROLXFEY1BVbGVmQVZzWXpNdW5WM1BfX2JvdlhjMVVSdDM1QVJiVkZ6T3ZyNXZ4UElkazhrQTh5dzEtSWR6TnZxaEk5XzFsNEcydkV6TGVtRjViTXVXZzRtaWVzWDV2bUppeXl6SGNmcWx3ODZxUXcyU2hKOVlQS0xLSzE1LWtxQ29NRXFWRHFuZHdRc09MbFE2Y3NqTnhXQWowSTBRY2JhWDZwa0ZiNkdrNFVJNnVCQmRhdE1peWVlX2I5bHpMQThDRVh3bDZVZldaQ3BrWXpDNm51a2xkaEJmb0dmdnBJR1BFaWF1bi12cnEzdW1YUjljemdsbFFtWVc3UjlTYjMyVVNpUWF3dWpveFZCS0pjNXQtVGgxVE85R0pfcVRsU0NDQXdaWk0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">顱內出血</span>
+
+<span class="news-basis">對應：「顱內出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiswNBVV95cUxOaG1KTS1rNThHX3A0WWRYSzl4NVFOWTVaWmlMTHpkMk5TYzRYYm9uUG9zdnFTOGU4NDFNZGVPOFF6MEQybEdVU1RmMllmcWJOZXU2amdTWDRxZTE5YWd5a19LN2c1cUh1NThRb05QWDFhbVViXzlMNXFUWTVaU3VOUENSN3Y2VjFvSzhhalROLXFEY1BVbGVmQVZzWXpNdW5WM1BfX2JvdlhjMVVSdDM1QVJiVkZ6T3ZyNXZ4UElkazhrQTh5dzEtSWR6TnZxaEk5XzFsNEcydkV6TGVtRjViTXVXZzRtaWVzWDV2bUppeXl6SGNmcWx3ODZxUXcyU2hKOVlQS0xLSzE1LWtxQ29NRXFWRHFuZHdRc09MbFE2Y3NqTnhXQWowSTBRY2JhWDZwa0ZiNkdrNFVJNnVCQmRhdE1peWVlX2I5bHpMQThDRVh3bDZVZldaQ3BrWXpDNm51a2xkaEJmb0dmdnBJR1BFaWF1bi12cnEzdW1YUjljemdsbFFtWVc3UjlTYjMyVVNpUWF3dWpveFZCS0pjNXQtVGgxVE85R0pfcVRsU0NDQXdaWk0?oc=5)
+
+---
+
+### [北市救護車鳴笛減速仍遭撞 34歲女騎士噴飛「顱內出血」昏迷不醒](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vTXBjN21SZ0FNdjh4Zy1vcWJUOEswbFZPaTViOGotM09oNVcxaUtyMkhnSTVFdTNpS0RUVHQ0TG03MVZXeGczT3JQY2tFMTlsQnRJ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">顱內出血</span>
+
+<span class="news-basis">對應：「顱內出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vTXBjN21SZ0FNdjh4Zy1vcWJUOEswbFZPaTViOGotM09oNVcxaUtyMkhnSTVFdTNpS0RUVHQ0TG03MVZXeGczT3JQY2tFMTlsQnRJ?oc=5)
+
+---
+
+### [平安夜下班與救護車碰撞！34歲女騎士顱內出血　昏迷送醫搶命](https://news.google.com/rss/articles/CBMiXkFVX3lxTE04cUgwQUJxem9IWXBiRkVaYzZKWmpRdmJKVVR2cklRSjVKOWltRTVLWHR1MGNoeXMzcVNyUVc4a0tvNFE0bmtmSm54dkZPTGtKUndPY2c1QWNKcnlNLUHSAUtBVV95cUxOOHcxekhTaW0yNXdNVmZjN0YzNUtMWm1nNURsNWFoVnhCbVV1VjJwMURBY1djemtmRTBLcGpqcHltMTFMMzVvVFBlcTg?oc=5)
 
 2026-12-26 <span class="news-indication-tag">顱內出血</span>
 
 <span class="news-basis">對應：「顱內出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
 
-來源: [香港01](https://news.google.com/rss/articles/CBMiswNBVV95cUxOaG1KTS1rNThHX3A0WWRYSzl4NVFOWTVaWmlMTHpkMk5TYzRYYm9uUG9zdnFTOGU4NDFNZGVPOFF6MEQybEdVU1RmMllmcWJOZXU2amdTWDRxZTE5YWd5a19LN2c1cUh1NThRb05QWDFhbVViXzlMNXFUWTVaU3VOUENSN3Y2VjFvSzhhalROLXFEY1BVbGVmQVZzWXpNdW5WM1BfX2JvdlhjMVVSdDM1QVJiVkZ6T3ZyNXZ4UElkazhrQTh5dzEtSWR6TnZxaEk5XzFsNEcydkV6TGVtRjViTXVXZzRtaWVzWDV2bUppeXl6SGNmcWx3ODZxUXcyU2hKOVlQS0xLSzE1LWtxQ29NRXFWRHFuZHdRc09MbFE2Y3NqTnhXQWowSTBRY2JhWDZwa0ZiNkdrNFVJNnVCQmRhdE1peWVlX2I5bHpMQThDRVh3bDZVZldaQ3BrWXpDNm51a2xkaEJmb0dmdnBJR1BFaWF1bi12cnEzdW1YUjljemdsbFFtWVc3UjlTYjMyVVNpUWF3dWpveFZCS0pjNXQtVGgxVE85R0pfcVRsU0NDQXdaWk0?oc=5)
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE04cUgwQUJxem9IWXBiRkVaYzZKWmpRdmJKVVR2cklRSjVKOWltRTVLWHR1MGNoeXMzcVNyUVc4a0tvNFE0bmtmSm54dkZPTGtKUndPY2c1QWNKcnlNLUHSAUtBVV95cUxOOHcxekhTaW0yNXdNVmZjN0YzNUtMWm1nNURsNWFoVnhCbVV1VjJwMURBY1djemtmRTBLcGpqcHltMTFMMzVvVFBlcTg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Indacaterol 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Indacaterol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Indacaterol 有什麼相關新聞？">
-<strong>Indacaterol</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Indacaterol</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [眼皮紅以為濕疹？醫揭「變紫紅色」當心皮肌炎：高達1/4罹癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXcUZ0US1xZGttUEtjWU9ORm5ldWNxUnhRVEZ4Y2ZmZGhsckJCaUhaUEtrNk1jNGJ6cEMwVVpXOWJ5T3RIY1E2eDNrZVZENjZO?oc=5)
+
+2026-12-25 <span class="news-indication-tag">肌炎</span>
+
+<span class="news-basis">對應：「肌炎」→ 預測適應症「myositis」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXcUZ0US1xZGttUEtjWU9ORm5ldWNxUnhRVEZ4Y2ZmZGhsckJCaUhaUEtrNk1jNGJ6cEMwVVpXOWJ5T3RIY1E2eDNrZVZENjZO?oc=5)
+
+---
 
 ### [新發現生物標記CCL8可預測皮肌炎併發間質性肺病死亡風險](https://news.google.com/rss/articles/CBMivwJBVV95cUxPeFFVcEJhbHlXcklZSnB6ZjFjRm1lNnF6YW5ZOGJ1cktiZm5HQWhibUdsR2Q5TlJ5S05mSUs3dDJtWmNycmdIZnZ5ck5GSkNDbWJQZkF5SmJadE9PSV9HWjlVOFQ3T0dYeXh0LW9tRndoZVNacng4QzZ3U1RPaFJlSVBCZS01VWFrUFBkcDJMb1gtQlphRnNjLTNLOWdvSDlNMjdvMWF1dUhMZ2t2VFVVcjd4WTM4UmlHMTBvc1poSzZqbFB0Tm1FU2Q0RFlwZEpKQ3VLMXllbXRYcFVTeXZ6UDBNR1U4Nml0eU9vbkI4OFJGOVVnZnhVTktKalhLeXRBVTJtaXlKaWk2cmZYaHhVTXhOaHlBOUFKc1FEaE5kYVd3QWoycGIxLXM0RUlkcWVibE9za09mTzBhWjlLelQ4?oc=5)
 

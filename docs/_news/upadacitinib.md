@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Upadacitinib 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/upadacitinib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Upadacitinib 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Upadacitinib 有什麼相關新聞？">
-<strong>Upadacitinib</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Upadacitinib</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/upadacitinib/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（19 則）
 
 ### [跑步傷膝是迷思？專家揭關節炎風險 提醒6招降低運動傷害](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VnBMSWNXcndNVjg2YkVsaWpHVDhhWWlBNERzUjVxLWpBblZGV2J2OHJVVkxVX2ktSzl4ckhnMTYzU2lrZEk1RU5WWVlPMEszSkRBQWtveno3bEo10gFiQVVfeXFMTzhsU0E4Qnp5eFd2dmd6LVFXZGJ5RHJpX19TaFBzbU5XNEFaa3FjZl9XZE1BQV80b3JacDROOXFYd2xoZ3J0LWRBOFFTOXlBTF9fdDkyZlh6VFBMZE9MU2VfcVE?oc=5)
 
@@ -46,6 +46,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [健康網》起床手指僵硬逾30分鐘≠正常老化 醫揭類風濕關節炎4徵兆](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">類風濕關節炎</span>
+
+<span class="news-basis">對應：「類風濕關節炎」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
+
+---
+
 ### [SpaceX遭控逼80小時工時、拒合理調整 致24歲關節炎技術員輕生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
 
 2026-12-24 <span class="news-indication-tag">關節炎</span>
@@ -53,6 +63,26 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [自由時報](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+---
+
+### [個股：再生醫療雙法首例！向榮生技膝關節炎新藥送件，拚明年Q2獲有附款藥證](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEVNclhrcGkwbkRzQWkxcG5adVIycE1JejlvQy1PY0RUT0NDS2k5eFBLRUlJM1pvUzNWTWo5U3kwWjZZbGlnRDFMRm5xdTgtcjFnV0NHd1AzY0FrZ3I3VkQyc0V4UnZ2NFJScXJHUHJMREVaLUFtSTNIVTRZbUxQQnlUd1VnSmJP?oc=5)
+
+2026-12-23 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEVNclhrcGkwbkRzQWkxcG5adVIycE1JejlvQy1PY0RUT0NDS2k5eFBLRUlJM1pvUzNWTWo5U3kwWjZZbGlnRDFMRm5xdTgtcjFnV0NHd1AzY0FrZ3I3VkQyc0V4UnZ2NFJScXJHUHJMREVaLUFtSTNIVTRZbUxQQnlUd1VnSmJP?oc=5)
+
+---
+
+### [美國Cullinan自體免疫新藥早期資料包捷，狼瘡與關節炎緩解持久，股價仍重挫15% - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE82YnNUWmFBQm4yNENXZ1huNWR3VUNOQTY5ODNmTzZrNmkxSmVvRlA0ak10T1c2OEtYVFRadDdyaEFwbG82R3dfVkR5WS1qM0VWRzRBNUl5ZHlhRDhTd3RMQWVpQVNCTEl3ejJFN2xkWUlCZ0dzTTZmZUx3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE82YnNUWmFBQm4yNENXZ1huNWR3VUNOQTY5ODNmTzZrNmkxSmVvRlA0ak10T1c2OEtYVFRadDdyaEFwbG82R3dfVkR5WS1qM0VWRzRBNUl5ZHlhRDhTd3RMQWVpQVNCTEl3ejJFN2xkWUlCZ0dzTTZmZUx3?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "糖尿病 (diabetes mellitus) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。31 則新聞、14 個相關藥物。"
+description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。32 則新聞、14 個相關藥物。"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 糖尿病 (diabetes mellitus) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="糖尿病 (diabetes mellitus) 有什麼相關新聞？">
-<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>31 則</strong>相關新聞報導，14 個相關藥物。
+<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>32 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,23 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（31 則）
+## 相關新聞（32 則）
+
+### [健保116年起擴增多項藥品給付！血癌、糖尿病、腎臟病患者治療再添新選擇 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
+
+2026-12-28
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
+
+---
+
+### [健保明年元旦擴大藥品給付！ 糖尿病、血癌及腎臟病患者受惠](https://news.google.com/rss/articles/CBMiV0FVX3lxTE50Uk5EY1FQcnBEcnRrdy1Kd0c2MWlHYXNhcDh1c3JieXkxR0pmY3NSdTBoS3UxRHEyTzZKTm53a01yckQtTUladTg5TWc0YVlqT1kyQUNkQQ?oc=5)
+
+2026-12-28
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE50Uk5EY1FQcnBEcnRrdy1Kd0c2MWlHYXNhcDh1c3JieXkxR0pmY3NSdTBoS3UxRHEyTzZKTm53a01yckQtTUladTg5TWc0YVlqT1kyQUNkQQ?oc=5)
+
+---
 
 ### [健保署新制！元旦起擴增「癌藥、糖尿病」健保給付](https://news.google.com/rss/articles/CBMiTkFVX3lxTE91WHNsWWxGYzlFZ01MNExNejFNT2FTa1E4aGo3aXE0WXpPQmJsdmZSWkF3SGdpQVNDLTVzZjBqZzhFR2JrTF80d1BFQlpJdw?oc=5)
 
@@ -275,14 +291,6 @@ last_modified_at: 2026-12-28
 2026-12-04
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMirwRBVV95cUxPX2JiVXQyMERqcW9zUzZ3NEp5d04yRVdZYTNiZE4zZFVhcnJzeEc0Q0pmTGdXbUMtOXdSWXRQU1dEQURtcldTTHRfek9nLWszdDluZC1jaER4bzlfNlVzX2xtV0I3X1Z5MkVpTnJjeFVYeEV2MGlqa1dFUS1ieDdRcTF1MGRSMEpFWTd0SnRhZXBqbG5LRHU0anFvX180ZVZ3bjdZckdkaXprMEhIQVlodnNDWXpkQnJ5c01LbVdRa2stbEFodHlvWnpxSFF4Q3VQbkE5a2RhcVpzc2pWRndPY2d3UnFkb3k4RlpBUjR1YU5YbUxOTFhJbTZwLWwtOHlHMWp1V3RfZGVYTWpYdHl0SXF0Q0IyMndiTzl3RnhYbW5HcE1aLU5PMy14VUNfT0VGZ1FlV1UySmQ4QU1yWERHQng3VU4zZzY2UlJveDZ2NDRzempBX0lkVERyYUh1VEtUREhldmRrS2cyWGU4bGVGT29LdUN5cDlVOWtkcVlBV0ZWMDVtS1ZyWkJ0amdrdFdpdE9Wd3hsWWlLcXhGeVM1clhmTFNuX1ZPVXZ6NzFzXzNpRzJYNTVqM2NoaVJOeEx4bWg5X3FoQXU4ekFjci11RmI5b2UzNXlyYkIzUnloVnRCbU01amNVOTZsTk5aYTdZYmpyN0ZUcFhhU2N2bVNiTW5FRElYMnhaOWxFTlhmUEdBdEYxdFJFcE9UaWU1dHRDc1E3NVhrLXhzMlVvSmFv?oc=5) · [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kUkp3VUJNN3A5WkpkZThPSHlTYzEzNlZZRF9nTVJGN0g5U2FUSldOY01RbTU2Z2pZSWVWbVc3MEdXVXEyTUtiUGdCSTgzZw?oc=5)
-
----
-
-### [糖尿病人口突破250萬！醫示警視網膜病變恐失明：初期幾乎沒症狀](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYTFo0cGlxNkhldkxlNG9MelhEb0VFZmRyNE16Z3JvZnFPMVdCUHhWMEJZSTBGdkpnbkpFdXFfQVVqLTk5ZEhzTEQzaWtBQ0tzcWVGYnpMRG1kU3FjakJmNnByTTdVYnJvVXE5ZUl4c0ZSdGRWYVNEM1dKMnRlZw?oc=5)
-
-2026-11-29
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYTFo0cGlxNkhldkxlNG9MelhEb0VFZmRyNE16Z3JvZnFPMVdCUHhWMEJZSTBGdkpnbkpFdXFfQVVqLTk5ZEhzTEQzaWtBQ0tzcWVGYnpMRG1kU3FjakJmNnByTTdVYnJvVXE5ZUl4c0ZSdGRWYVNEM1dKMnRlZw?oc=5)
 
 ---
 

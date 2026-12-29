@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Epirubicin 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Epirubicin 相關新聞
@@ -40,6 +40,26 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [健保116年起擴增多項藥品給付！血癌、糖尿病、腎臟病患者治療再添新選擇 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
+
+---
+
+### [健保明年元旦擴大藥品給付！ 糖尿病、血癌及腎臟病患者受惠](https://news.google.com/rss/articles/CBMiV0FVX3lxTE50Uk5EY1FQcnBEcnRrdy1Kd0c2MWlHYXNhcDh1c3JieXkxR0pmY3NSdTBoS3UxRHEyTzZKTm53a01yckQtTUladTg5TWc0YVlqT1kyQUNkQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE50Uk5EY1FQcnBEcnRrdy1Kd0c2MWlHYXNhcDh1c3JieXkxR0pmY3NSdTBoS3UxRHEyTzZKTm53a01yckQtTUladTg5TWc0YVlqT1kyQUNkQQ?oc=5)
+
+---
 
 ### [健保1月1日起擴大給付4項藥品 涵蓋淋巴瘤、白血病、糖尿病、多囊性腎臟病](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
 
@@ -111,7 +131,7 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [華裔檢察官白血病劫后重生 促骨髓登記配對法案](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5SUVjNzBsLWIzSUs4X0pDSFhfYUtpVmk1WG9CdW82RDc2TG5hX1pFVkllRk9QdUE0aklYTDYzemxLb2RrN2VrOXk2N0dwTHEybXhlVHhiclFFb0hCVlFITDVB0gFnQVVfeXFMTllEN2xKcFBQVkVGQ3ZtSTJuUGRiUzNOZkg0LVJYb2NldC1pSlV1QjRiOHVfakRkYnRzdkJGb3JVdWhyWWpVZDNBZ2pWUHl5ajE5RmpIVkF6R0p4QjhvVTZKT0UzdkdKNA?oc=5)
+### [華裔檢察官白血病劫後重生 促骨髓登記配對法案](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5SUVjNzBsLWIzSUs4X0pDSFhfYUtpVmk1WG9CdW82RDc2TG5hX1pFVkllRk9QdUE0aklYTDYzemxLb2RrN2VrOXk2N0dwTHEybXhlVHhiclFFb0hCVlFITDVB0gFnQVVfeXFMTllEN2xKcFBQVkVGQ3ZtSTJuUGRiUzNOZkg0LVJYb2NldC1pSlV1QjRiOHVfakRkYnRzdkJGb3JVdWhyWWpVZDNBZ2pWUHl5ajE5RmpIVkF6R0p4QjhvVTZKT0UzdkdKNA?oc=5)
 
 2026-12-27 <span class="news-indication-tag">白血病</span>
 
@@ -524,26 +544,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxNRHJGYlZoMTU3S2hlMmN5aWFpam9SVlBERVdJYnFMZjBqRlhyMHV0TnY1b2V0VmtpYnRyYXJJTlYzUVU0bDluSU4wUnlRRDlVeTJYWmFNQUFwdXBHZGtRQWFQdzh6ZkRuSzU1aEE4cW9NS25PNnlYZ1o4dUk1bmQzWmVVaWNHdWJ5STEtUHgzeW1iaU5zNTNGUFRzQVN4NlVYQ0hONlUzZzRpeEFyV2p5a20tQl9HMExHMjRXcVpKRWRLWHc3ZkVveU5sV0UxbURHZWtpdVVQMU5HRnRzMk5lZ3IzR0ZCalF2TWF4amhqSFYzYWdxS2M5N0JmOWNYdE5tVHhGMVk1U3N4Yi0zeEZTVDh6NkNGdHgyT1hlZDg0QUs3UGNLelVoWHhIVnEzTmR5YjhXb1ZrUEhXSTJOZ3M4XzRjT3o2N1pxOVFrWTk5OV9Iekp1MXhnY25SLVVDbHpRREQySXBFcjRCSjdKRDExZG45OHJYOFI5bE1JRUVSVm9TLVhGQmo1UnFTZlRYLXdpNVJaQ19keDRpdw?oc=5)
-
----
-
-### [年省百萬！早期肺癌術後標靶納給付，降近８成復發風險](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QeG1NbC1OTGpNOGdFcE9HYWFxQWZkNUU3OV9aZFBCVVp1aTVmcnd6QmR6MkJ0ZnFRM1V1Ry1DN1VaRnZLXzJvdzU4Q09CUlFkY1Z4Y2cyNA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
-
-來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QeG1NbC1OTGpNOGdFcE9HYWFxQWZkNUU3OV9aZFBCVVp1aTVmcnd6QmR6MkJ0ZnFRM1V1Ry1DN1VaRnZLXzJvdzU4Q09CUlFkY1Z4Y2cyNA?oc=5)
-
----
-
-### [癌症新藥健保給付攻健康台灣接軌國際從晚期到早期完善肺癌精準治療拼圖| 特別企劃](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwSVVicC1FNGkxaGxSVWxPdGJiYzJWVFd4aW9wSkdNOGZjTXNQMTVhTm53VG5EazFtWC16MnZVYlU4VlMybDBFRw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 預測適應症「小細胞肺癌 (small cell lung carcinoma)」（L5）</span>
-
-來源: [Newtalk新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwSVVicC1FNGkxaGxSVWxPdGJiYzJWVFd4aW9wSkdNOGZjTXNQMTVhTm53VG5EazFtWC16MnZVYlU4VlMybDBFRw?oc=5)
 
 ---
 

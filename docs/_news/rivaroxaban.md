@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Rivaroxaban 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Rivaroxaban 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Rivaroxaban 有什麼相關新聞？">
-<strong>Rivaroxaban</strong> 目前有 <strong>48 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Rivaroxaban</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（48 則）
+## 相關新聞（50 則）
 
 ### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽飲酒、濃肉湯恐增加風險- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 
@@ -188,6 +188,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [健康網》起床手指僵硬逾30分鐘≠正常老化 醫揭類風濕關節炎4徵兆](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">類風濕關節炎</span>
+
+<span class="news-basis">對應：「類風濕關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
+
+---
+
 ### [SpaceX遭控逼80小時工時、拒合理調整 致24歲關節炎技術員輕生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
 
 2026-12-24 <span class="news-indication-tag">關節炎</span>
@@ -205,6 +215,26 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
 
 來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMikgNBVV95cUxOWHpxRXdqT25UVkpwQm5vVFBwSWlKQ25ZSlh4UE50eFE5QS1LNEc2WWFzLTlsM3gyWnBBVXVsekhmRktUY09XMFhRLVRKMEd2T3kwbTdYTWVsNlZtRzZFOTVfSWY0Z3ZCU2xRQWprNVFnZG5jN1BuYnVXSnFBOWlPSWRKX1pZUDlRajc0ZkZWTEgwTmMzdTB4M2lpQnpZdlNZcFVyb1did0Z2UTR4c1JKblBtQUVZYk5NM1pLWWJzQ3RTdFNvdUNtVlBXX1gtS1htb1hob0xtTUFNYWRpY3VvZjdIQ1ExS0tVZWl5SXZSV2Z6UjBjQS1fM0Yycndta1UxNkhyNUV6dEo2WEZHOGlDa1lfNFN3OGpUeF9ZZTNmZjYwbElRNjJaOC1MU1I3aHpJLUd0LWdOV19rVUFZM1ZRT3ZlQnlrR0hNcng4YV9ZaDM2SzRXbV9vV2FwcjZ4UkwzOG53ZUlqQkZUNVR5M3lRYWJQVnNyc21pSm40d29rLVN0a21VMF9YQjFLQW5McjcydVE?oc=5)
+
+---
+
+### [個股：再生醫療雙法首例！向榮生技膝關節炎新藥送件，拚明年Q2獲有附款藥證](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEVNclhrcGkwbkRzQWkxcG5adVIycE1JejlvQy1PY0RUT0NDS2k5eFBLRUlJM1pvUzNWTWo5U3kwWjZZbGlnRDFMRm5xdTgtcjFnV0NHd1AzY0FrZ3I3VkQyc0V4UnZ2NFJScXJHUHJMREVaLUFtSTNIVTRZbUxQQnlUd1VnSmJP?oc=5)
+
+2026-12-23 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEVNclhrcGkwbkRzQWkxcG5adVIycE1JejlvQy1PY0RUT0NDS2k5eFBLRUlJM1pvUzNWTWo5U3kwWjZZbGlnRDFMRm5xdTgtcjFnV0NHd1AzY0FrZ3I3VkQyc0V4UnZ2NFJScXJHUHJMREVaLUFtSTNIVTRZbUxQQnlUd1VnSmJP?oc=5)
+
+---
+
+### [美國Cullinan自體免疫新藥早期資料包捷，狼瘡與關節炎緩解持久，股價仍重挫15% - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE82YnNUWmFBQm4yNENXZ1huNWR3VUNOQTY5ODNmTzZrNmkxSmVvRlA0ak10T1c2OEtYVFRadDdyaEFwbG82R3dfVkR5WS1qM0VWRzRBNUl5ZHlhRDhTd3RMQWVpQVNCTEl3ejJFN2xkWUlCZ0dzTTZmZUx3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE82YnNUWmFBQm4yNENXZ1huNWR3VUNOQTY5ODNmTzZrNmkxSmVvRlA0ak10T1c2OEtYVFRadDdyaEFwbG82R3dfVkR5WS1qM0VWRzRBNUl5ZHlhRDhTd3RMQWVpQVNCTEl3ejJFN2xkWUlCZ0dzTTZmZUx3?oc=5)
 
 ---
 
@@ -505,16 +535,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
-
----
-
-### [嘴破、紅疹、關節痛是警訊！風濕免疫失調恐傷全身器官醫籲及早揪病因- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDZueEJaMTNBenVBZWNaRE5EUVJ5c29Ib19RQzRtM1lOU2FCNjJnel9na0VCZ2V4OFhJQ0Y5YzdoN1RpWUdiQVhtVW1YRjdKaFpPN18tLXEybVZTaXBWV0htdmxHdGs5RDhfZ0I5SndSVEVBMmYwTmVfYUUtSGF3V0tpVXJVbVZVTjd5Zm1OLVJFaEU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
-
-來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDZueEJaMTNBenVBZWNaRE5EUVJ5c29Ib19RQzRtM1lOU2FCNjJnel9na0VCZ2V4OFhJQ0Y5YzdoN1RpWUdiQVhtVW1YRjdKaFpPN18tLXEybVZTaXBWV0htdmxHdGs5RDhfZ0I5SndSVEVBMmYwTmVfYUUtSGF3V0tpVXJVbVZVTjd5Zm1OLVJFaEU?oc=5)
 
 ---
 

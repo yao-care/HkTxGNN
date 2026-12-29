@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Metformin 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/metformin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Metformin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Metformin 有什麼相關新聞？">
-<strong>Metformin</strong> 目前有 <strong>36 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Metformin</strong> 目前有 <strong>37 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（36 則）
+## 相關新聞（37 則）
+
+### [健保116年起擴增多項藥品給付！血癌、糖尿病、腎臟病患者治療再添新選擇 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
+
+---
+
+### [健保明年元旦擴大藥品給付！ 糖尿病、血癌及腎臟病患者受惠](https://news.google.com/rss/articles/CBMiV0FVX3lxTE50Uk5EY1FQcnBEcnRrdy1Kd0c2MWlHYXNhcDh1c3JieXkxR0pmY3NSdTBoS3UxRHEyTzZKTm53a01yckQtTUladTg5TWc0YVlqT1kyQUNkQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE50Uk5EY1FQcnBEcnRrdy1Kd0c2MWlHYXNhcDh1c3JieXkxR0pmY3NSdTBoS3UxRHEyTzZKTm53a01yckQtTUladTg5TWc0YVlqT1kyQUNkQQ?oc=5)
+
+---
 
 ### [健保署新制！元旦起擴增「癌藥、糖尿病」健保給付](https://news.google.com/rss/articles/CBMiTkFVX3lxTE91WHNsWWxGYzlFZ01MNExNejFNT2FTa1E4aGo3aXE0WXpPQmJsdmZSWkF3SGdpQVNDLTVzZjBqZzhFR2JrTF80d1BFQlpJdw?oc=5)
 
@@ -386,16 +406,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「第二型糖尿病」→ 原適應症</span>
 
 來源: [Heho健康](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BOERQckk0aXFLNzNWV3VPX2F2MkNlZEhoY1Q3b3ZoUEhmTnlKOEk2VVVHX3BJLThKT00zS21wbE9VOUhDUFYzSm1law?oc=5)
-
----
-
-### [糖尿病人口突破250萬！醫示警視網膜病變恐失明：初期幾乎沒症狀](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYTFo0cGlxNkhldkxlNG9MelhEb0VFZmRyNE16Z3JvZnFPMVdCUHhWMEJZSTBGdkpnbkpFdXFfQVVqLTk5ZEhzTEQzaWtBQ0tzcWVGYnpMRG1kU3FjakJmNnByTTdVYnJvVXE5ZUl4c0ZSdGRWYVNEM1dKMnRlZw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYTFo0cGlxNkhldkxlNG9MelhEb0VFZmRyNE16Z3JvZnFPMVdCUHhWMEJZSTBGdkpnbkpFdXFfQVVqLTk5ZEhzTEQzaWtBQ0tzcWVGYnpMRG1kU3FjakJmNnByTTdVYnJvVXE5ZUl4c0ZSdGRWYVNEM1dKMnRlZw?oc=5)
 
 ---
 
