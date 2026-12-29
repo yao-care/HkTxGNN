@@ -3,9 +3,9 @@ layout: default
 title: "戊型肝炎 (hepatitis e virus infection) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "戊型肝炎 (hepatitis e virus infection) 的相關健康新聞報導。17 則新聞、8 個相關藥物。"
+description: "戊型肝炎 (hepatitis e virus infection) 的相關健康新聞報導。16 則新聞、8 個相關藥物。"
 permalink: /news/hepatitis-e-virus-infection/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-29
 ---
 
 # 戊型肝炎 (hepatitis e virus infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="戊型肝炎 (hepatitis e virus infection) 有什麼相關新聞？">
-<strong>戊型肝炎 (hepatitis e virus infection)</strong> 目前有 <strong>17 則</strong>相關新聞報導，8 個相關藥物。
+<strong>戊型肝炎 (hepatitis e virus infection)</strong> 目前有 <strong>16 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（16 則）
 
 ### [大香港早晨第3343集 - 漢宣帝權鬥，徐如林疾如風！但感情用事遺禍後世！ / 公屋走廊吸煙口角變打鬥最後武士刀還擊到底喺邊食煙先唔影響人？ / 64歲女子感染大鼠戊型肝炎曾光顧柴灣四間食肆餐廳賴商場污糟惹老鼠/ 台男偷拍女大生，行動兩次均失敗！不自量力理](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBOU1fUnprOWsweEthdm54NWhBSllwZnRyUFdSZmxIOWMzZ3FFSGtTY2ZXMnpheDR6WXltM1B2dW5IRHRQUjhWSHUwZWRGNkhuSEE?oc=5)
 
@@ -162,14 +162,6 @@ last_modified_at: 2026-12-17
 2026-12-12
 
 來源: [on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLWR4azdxRGdEd0ZKMldUZXpQcmh5bVp4d0J5UGd6YVBzZnhMUkxDZngteTdoZDNJSFhnRzFRVGZ5RVMzMjNWcm9mM1FMaDNjdGVlTUhlT3lMaEJGSTlHcUVIM3FnVXRNTXo2RkpJa2k1ajF2VHNLNHEwaUR3M09Odlg2d0JfYUpFd01F?oc=5)
-
----
-
-### [可傳人類大鼠戊肝 首9個月錄4個案](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOOVR6ckpsSXBrRmFSNHRJWlkwNDc5VFE1Z3h4cXhQb0s4V2d2Wk91SDVhclp5RVZTNURuMl9RcjlpcldFb19SeXNzTDBZR3JzdFE4bnNwZm1sdTBDYk1EanZVMGszeGNRQUlNNlE5ZzRrb2hmQkwzb1RkVTZxVnRIUS1weVpwOEdLN3NNWkREX005R0t3cW5wTlFHQTR0V2FDdC1qNHJKS2UxZWFQVzhVZEw4NEw0c1k5UDJYdHRWNVV3M3llVzFtS01SdTExXzdLWGZORXFpM3ZNc1dhOUV5cHA1U2trWldyUWNuM3ZDSFptZmxoa3VXbEJCZGpqSnZ5eHlXeml5TWFlYWtzZWtXdlJGN1l4SExQVVlQeGFMOHlQNXZmX3ZSb0lKdG1HVkdSd2tQSEFsMjJqcThKWnVUNDJwcVA0ZzROUENKTjR2RjY?oc=5)
-
-2026-11-29
-
-來源: [東方日報](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOOVR6ckpsSXBrRmFSNHRJWlkwNDc5VFE1Z3h4cXhQb0s4V2d2Wk91SDVhclp5RVZTNURuMl9RcjlpcldFb19SeXNzTDBZR3JzdFE4bnNwZm1sdTBDYk1EanZVMGszeGNRQUlNNlE5ZzRrb2hmQkwzb1RkVTZxVnRIUS1weVpwOEdLN3NNWkREX005R0t3cW5wTlFHQTR0V2FDdC1qNHJKS2UxZWFQVzhVZEw4NEw0c1k5UDJYdHRWNVV3M3llVzFtS01SdTExXzdLWGZORXFpM3ZNc1dhOUV5cHA1U2trWldyUWNuM3ZDSFptZmxoa3VXbEJCZGpqSnZ5eHlXeml5TWFlYWtzZWtXdlJGN1l4SExQVVlQeGFMOHlQNXZmX3ZSb0lKdG1HVkdSd2tQSEFsMjJqcThKWnVUNDJwcVA0ZzROUENKTjR2RjY?oc=5)
 
 ---
 

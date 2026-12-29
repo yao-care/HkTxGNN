@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Entecavir 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/entecavir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-29
 ---
 
 # Entecavir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Entecavir 有什麼相關新聞？">
-<strong>Entecavir</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Entecavir</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（19 則）
 
 ### [健康解碼｜香港大學醫學院內科學系臨床副教授麥龍兒醫生—丙型肝炎](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQM3JlU1YxZzQwY2toWkQteGlVcTJHekxaNm9SRHhhbEpZYWR4aHY4MGlBMWI5TkZSR3g2WC1STFA0TWUyZG8xMy1LczJRWU5UcFBwLUlPYjUyLUo4a1gza2VpVnV2YTFqSU5DUmlBU21zTEtiUHNzZzFRc2JyX0lNVUNQYTFpRDA5dzk1N0tVMXBmR2theXdMaWxjcDdiUjl4Nkd3MEZYTGIxVEpVb292c0ppRGliTkJEeFllT3h4eHVtRUF6UmdNRmZSNWdRX0M5ZzdZbzhwcWIwZG05bU5ncUoxSlkxQ3pHUWVzSG1qMUpuZ3VoZkc4Q3o4bHQxWTMtaWZxcnNLRVpaQ3lGZTJPTFNteDZEcDZScnZhN1hScVR0bTRnSE40OXBnSXdiaGNvSGgxdElqRUdrSVpRZ2hoS0t1V0I0YjNBMkdTZ0tjMG1ZSE1ZUExvd0l5ekt3WW5jT2dzOG5rWjlHcmIzY2JQTll2YkE?oc=5)
 
@@ -230,26 +230,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「丙型肝炎」→ 預測適應症「hepatitis C virus infection」（L4）</span>
 
 來源: [Hong Kong Baptist University – HKBU](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeGtFdlNzbWU4eDREQjFTMENrN25tcVpMZm5IbDY5aTFsenNnbkVnbTJFbzRHR1hIUzZTVnR3aGZkTmxWVXFhQkxSMUxhRERkTGo1Y0xvT2p0RlkxRzhYdXNzdXVQVFVadkdwX0g3b05yNGxvT0o2YjREa3dSLXVBNmNzUFRkc1JCZTlUYVZLd2w0TUZvM3ItdnJvMjhvV1gzZy03OHV3T29tWEg0VTYxcnk3aktHd0dxNEFrdHd2WGNYUkZCZHQ5QUREQ1p6XzNLeXB1MERZemd6YXRyZ3otbA?oc=5)
-
----
-
-### [可傳人類大鼠戊肝 首9個月錄4個案](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOOVR6ckpsSXBrRmFSNHRJWlkwNDc5VFE1Z3h4cXhQb0s4V2d2Wk91SDVhclp5RVZTNURuMl9RcjlpcldFb19SeXNzTDBZR3JzdFE4bnNwZm1sdTBDYk1EanZVMGszeGNRQUlNNlE5ZzRrb2hmQkwzb1RkVTZxVnRIUS1weVpwOEdLN3NNWkREX005R0t3cW5wTlFHQTR0V2FDdC1qNHJKS2UxZWFQVzhVZEw4NEw0c1k5UDJYdHRWNVV3M3llVzFtS01SdTExXzdLWGZORXFpM3ZNc1dhOUV5cHA1U2trWldyUWNuM3ZDSFptZmxoa3VXbEJCZGpqSnZ5eHlXeml5TWFlYWtzZWtXdlJGN1l4SExQVVlQeGFMOHlQNXZmX3ZSb0lKdG1HVkdSd2tQSEFsMjJqcThKWnVUNDJwcVA0ZzROUENKTjR2RjY?oc=5)
-
-2026-11-29 <span class="news-indication-tag">戊肝</span>
-
-<span class="news-basis">對應：「戊肝」→ 預測適應症「E 型肝炎病毒感染 (hepatitis E virus infection)」（L5）</span>
-
-來源: [東方日報](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOOVR6ckpsSXBrRmFSNHRJWlkwNDc5VFE1Z3h4cXhQb0s4V2d2Wk91SDVhclp5RVZTNURuMl9RcjlpcldFb19SeXNzTDBZR3JzdFE4bnNwZm1sdTBDYk1EanZVMGszeGNRQUlNNlE5ZzRrb2hmQkwzb1RkVTZxVnRIUS1weVpwOEdLN3NNWkREX005R0t3cW5wTlFHQTR0V2FDdC1qNHJKS2UxZWFQVzhVZEw4NEw0c1k5UDJYdHRWNVV3M3llVzFtS01SdTExXzdLWGZORXFpM3ZNc1dhOUV5cHA1U2trWldyUWNuM3ZDSFptZmxoa3VXbEJCZGpqSnZ5eHlXeml5TWFlYWtzZWtXdlJGN1l4SExQVVlQeGFMOHlQNXZmX3ZSb0lKdG1HVkdSd2tQSEFsMjJqcThKWnVUNDJwcVA0ZzROUENKTjR2RjY?oc=5)
-
----
-
-### [深圳｢天鵝到家｣保姆手指滲血湊一個月大BB 檢測揭有梅毒甲肝抗體](https://news.google.com/rss/articles/CBMiwANBVV95cUxOdkYzbXZxSFBIaWFEWWVzcFlRb0RZNTVBSk5CTnNjQnU3VDlYRTh4WUx4N19CVVM3UUVoSjJtTTUtUU42UlZUNi1reTN4V25ZaGx3SHlrUkc4NDU2dzJadDdwVkE3M0Q0ZHRNQ0wzRlNwRFRQUzJsRmhkcnlDWU5CQ3NPdF9WeWxWc0hySEhxcmdDVVQzTVdoZXF0dndtT2tDSE4yWmU2LW01TDJ3b0JkUjhyQnlIX2dQZWdYeEM1TjQwY0pTdzRlSVB6XzBDamtGZ2pFOUVyRDFTMW5OSkpKYUxIblVlTnBteFo0ckFlSDk5U1c3a3VpSjNiejJBWHVSWTY3a2tfT3hOcm92a0k2OTNPSmJOY3FvRHB5MmZLclRnLTZkY1JUNklJNEtQQXVwV0NZby02c09jTjBiMERibm45c2JlRUJLMkNqZUZhQ1N6MWJvazhwYUlWZzlOMWpLRlpobTAwQVFTbVJyckN1Y29EQW1JTG9PZ1Z1Mlg1RlhONXdXZ3ZrUzY3YlBOZk1ubGg2aFhBZXBQUzAyMl8yUGR1bWNYdjRaSkhHZ1BvcURreC10b1RZbEpzS2t6OFhV?oc=5)
-
-2026-11-29 <span class="news-indication-tag">甲肝</span>
-
-<span class="news-basis">對應：「甲肝」→ 預測適應症「hepatitis A virus infection」（L5）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiwANBVV95cUxOdkYzbXZxSFBIaWFEWWVzcFlRb0RZNTVBSk5CTnNjQnU3VDlYRTh4WUx4N19CVVM3UUVoSjJtTTUtUU42UlZUNi1reTN4V25ZaGx3SHlrUkc4NDU2dzJadDdwVkE3M0Q0ZHRNQ0wzRlNwRFRQUzJsRmhkcnlDWU5CQ3NPdF9WeWxWc0hySEhxcmdDVVQzTVdoZXF0dndtT2tDSE4yWmU2LW01TDJ3b0JkUjhyQnlIX2dQZWdYeEM1TjQwY0pTdzRlSVB6XzBDamtGZ2pFOUVyRDFTMW5OSkpKYUxIblVlTnBteFo0ckFlSDk5U1c3a3VpSjNiejJBWHVSWTY3a2tfT3hOcm92a0k2OTNPSmJOY3FvRHB5MmZLclRnLTZkY1JUNklJNEtQQXVwV0NZby02c09jTjBiMERibm45c2JlRUJLMkNqZUZhQ1N6MWJvazhwYUlWZzlOMWpLRlpobTAwQVFTbVJyckN1Y29EQW1JTG9PZ1Z1Mlg1RlhONXdXZ3ZrUzY3YlBOZk1ubGg2aFhBZXBQUzAyMl8yUGR1bWNYdjRaSkhHZ1BvcURreC10b1RZbEpzS2t6OFhV?oc=5)
 
 ---
 

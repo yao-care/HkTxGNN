@@ -415,17 +415,17 @@
     {
       "url": "/news/atomoxetine/",
       "title": "Atomoxetine 相關新聞",
-      "count": 4
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "不寧腿症候群 (restless legs syndrome) 相關新聞",
       "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/atosiban/": [
@@ -522,13 +522,13 @@
       "count": 2
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
-    },
-    {
       "url": "/news/nicotine-dependence/",
       "title": "煙癮 (nicotine dependence) 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
       "count": 1
     }
   ],
@@ -568,13 +568,13 @@
   ],
   "/drugs/benzatropine/": [
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
-    },
-    {
       "url": "/news/benzatropine/",
       "title": "Benzatropine 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
       "count": 1
     }
   ],
@@ -744,12 +744,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Bupropion 相關新聞",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/cabazitaxel/": [
@@ -1093,7 +1093,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/chlortetracycline/": [
@@ -1262,12 +1262,12 @@
     {
       "url": "/news/clarithromycin/",
       "title": "Clarithromycin 相關新聞",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -1376,7 +1376,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/clonazepam/": [
@@ -1439,7 +1439,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -1847,7 +1847,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/dienogest/": [
@@ -2023,12 +2023,12 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline 相關新聞",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/acne/",
@@ -2202,22 +2202,17 @@
     {
       "url": "/news/entecavir/",
       "title": "Entecavir 相關新聞",
-      "count": 21
+      "count": 19
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "戊型肝炎 (hepatitis e virus infection) 相關新聞",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "丙型肝炎 (hepatitis c virus infection) 相關新聞",
       "count": 3
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "甲肝 (hepatitis a virus infection) 相關新聞",
-      "count": 1
     }
   ],
   "/drugs/epinephrine/": [
@@ -2506,7 +2501,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/flecainide/": [
@@ -2864,21 +2859,16 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Glecaprevir 相關新聞",
-      "count": 19
+      "count": 17
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "戊型肝炎 (hepatitis e virus infection) 相關新聞",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "乙型肝炎 (hepatitis b virus infection) 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "甲肝 (hepatitis a virus infection) 相關新聞",
       "count": 1
     }
   ],
@@ -3138,7 +3128,7 @@
     {
       "url": "/news/imipramine/",
       "title": "Imipramine 相關新聞",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
@@ -3148,7 +3138,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/imiquimod/": [
@@ -3622,12 +3612,12 @@
     {
       "url": "/news/levofloxacin/",
       "title": "Levofloxacin 相關新聞",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/sinusitis/",
@@ -3881,12 +3871,12 @@
     {
       "url": "/news/mepolizumab/",
       "title": "Mepolizumab 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
-      "count": 18
+      "count": 17
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -4090,13 +4080,13 @@
   ],
   "/drugs/midodrine/": [
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
-    },
-    {
       "url": "/news/midodrine/",
       "title": "Midodrine 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
       "count": 1
     }
   ],
@@ -4179,12 +4169,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Moxifloxacin 相關新聞",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/conjunctivitis/",
@@ -4348,12 +4338,12 @@
     {
       "url": "/news/norfloxacin/",
       "title": "Norfloxacin 相關新聞",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -4370,12 +4360,12 @@
     {
       "url": "/news/nortriptyline/",
       "title": "Nortriptyline 相關新聞",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/ocrelizumab/": [
@@ -4416,12 +4406,12 @@
     {
       "url": "/news/ofloxacin/",
       "title": "Ofloxacin 相關新聞",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -4549,12 +4539,12 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Oxytetracycline 相關新聞",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -4816,21 +4806,16 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Pibrentasvir 相關新聞",
-      "count": 19
+      "count": 17
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "戊型肝炎 (hepatitis e virus infection) 相關新聞",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "乙型肝炎 (hepatitis b virus infection) 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "甲肝 (hepatitis a virus infection) 相關新聞",
       "count": 1
     }
   ],
@@ -4848,7 +4833,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/pinazepam/": [
@@ -4940,7 +4925,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/plerixafor/": [
@@ -4981,7 +4966,7 @@
     {
       "url": "/news/pramipexole/",
       "title": "Pramipexole 相關新聞",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/schizophrenia/",
@@ -4989,14 +4974,14 @@
       "count": 22
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
-    },
-    {
       "url": "/news/restless-legs-syndrome/",
       "title": "不寧腿症候群 (restless legs syndrome) 相關新聞",
       "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/parkinson-disease/",
@@ -5507,7 +5492,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Ropinirole 相關新聞",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/schizophrenia/",
@@ -5515,14 +5500,14 @@
       "count": 22
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
-    },
-    {
       "url": "/news/restless-legs-syndrome/",
       "title": "不寧腿症候群 (restless legs syndrome) 相關新聞",
       "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/parkinson-disease/",
@@ -5542,14 +5527,14 @@
       "count": 22
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
-    },
-    {
       "url": "/news/restless-legs-syndrome/",
       "title": "不寧腿症候群 (restless legs syndrome) 相關新聞",
       "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/parkinson-disease/",
@@ -5745,12 +5730,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir 相關新聞",
-      "count": 22
+      "count": 20
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "戊型肝炎 (hepatitis e virus infection) 相關新聞",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -5761,18 +5746,13 @@
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "乙型肝炎 (hepatitis b virus infection) 相關新聞",
       "count": 1
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "甲肝 (hepatitis a virus infection) 相關新聞",
-      "count": 1
     }
   ],
   "/drugs/solriamfetol/": [
     {
       "url": "/news/solriamfetol/",
       "title": "Solriamfetol 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/insomnia/",
@@ -5782,7 +5762,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/sorafenib/": [
@@ -6152,12 +6132,12 @@
     {
       "url": "/news/ticarcillin/",
       "title": "Ticarcillin 相關新聞",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/pneumonia/",
       "title": "肺炎 (pneumonia) 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -6541,21 +6521,16 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Velpatasvir 相關新聞",
-      "count": 19
+      "count": 17
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "戊型肝炎 (hepatitis e virus infection) 相關新聞",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "乙型肝炎 (hepatitis b virus infection) 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "甲肝 (hepatitis a virus infection) 相關新聞",
       "count": 1
     }
   ],
@@ -6655,12 +6630,12 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Voxilaprevir 相關新聞",
-      "count": 22
+      "count": 20
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "戊型肝炎 (hepatitis e virus infection) 相關新聞",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -6670,11 +6645,6 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "乙型肝炎 (hepatitis b virus infection) 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "甲肝 (hepatitis a virus infection) 相關新聞",
       "count": 1
     }
   ],
@@ -6716,7 +6686,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/zanamivir/": [

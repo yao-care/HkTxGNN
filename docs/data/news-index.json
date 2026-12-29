@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T07:33:08.749038+00:00",
-  "count": 1374,
+  "generated": "2026-12-29T20:26:08.469207+00:00",
+  "count": 1370,
   "news": [
     {
       "id": "abfeb9081321",
@@ -77843,106 +77843,6 @@
       ]
     },
     {
-      "id": "72a3a37aede0",
-      "title": "可傳人類大鼠戊肝 首9個月錄4個案",
-      "published": "2026-11-29T20:12:38+00:00",
-      "sources": [
-        {
-          "name": "東方日報",
-          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOOVR6ckpsSXBrRmFSNHRJWlkwNDc5VFE1Z3h4cXhQb0s4V2d2Wk91SDVhclp5RVZTNURuMl9RcjlpcldFb19SeXNzTDBZR3JzdFE4bnNwZm1sdTBDYk1EanZVMGszeGNRQUlNNlE5ZzRrb2hmQkwzb1RkVTZxVnRIUS1weVpwOEdLN3NNWkREX005R0t3cW5wTlFHQTR0V2FDdC1qNHJKS2UxZWFQVzhVZEw4NEw0c1k5UDJYdHRWNVV3M3llVzFtS01SdTExXzdLWGZORXFpM3ZNc1dhOUV5cHA1U2trWldyUWNuM3ZDSFptZmxoa3VXbEJCZGpqSnZ5eHlXeml5TWFlYWtzZWtXdlJGN1l4SExQVVlQeGFMOHlQNXZmX3ZSb0lKdG1HVkdSd2tQSEFsMjJqcThKWnVUNDJwcVA0ZzROUENKTjR2RjY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis e virus infection",
-          "keyword": "戊肝",
-          "related_drugs": [
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "38f1d921e2b6",
-      "title": "深圳｢天鵝到家｣保姆手指滲血湊一個月大BB 檢測揭有梅毒甲肝抗體",
-      "published": "2026-11-29T08:37:39+00:00",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOdkYzbXZxSFBIaWFEWWVzcFlRb0RZNTVBSk5CTnNjQnU3VDlYRTh4WUx4N19CVVM3UUVoSjJtTTUtUU42UlZUNi1reTN4V25ZaGx3SHlrUkc4NDU2dzJadDdwVkE3M0Q0ZHRNQ0wzRlNwRFRQUzJsRmhkcnlDWU5CQ3NPdF9WeWxWc0hySEhxcmdDVVQzTVdoZXF0dndtT2tDSE4yWmU2LW01TDJ3b0JkUjhyQnlIX2dQZWdYeEM1TjQwY0pTdzRlSVB6XzBDamtGZ2pFOUVyRDFTMW5OSkpKYUxIblVlTnBteFo0ckFlSDk5U1c3a3VpSjNiejJBWHVSWTY3a2tfT3hOcm92a0k2OTNPSmJOY3FvRHB5MmZLclRnLTZkY1JUNklJNEtQQXVwV0NZby02c09jTjBiMERibm45c2JlRUJLMkNqZUZhQ1N6MWJvazhwYUlWZzlOMWpLRlpobTAwQVFTbVJyckN1Y29EQW1JTG9PZ1Z1Mlg1RlhONXdXZ3ZrUzY3YlBOZk1ubGg2aFhBZXBQUzAyMl8yUGR1bWNYdjRaSkhHZ1BvcURreC10b1RZbEpzS2t6OFhV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis a virus infection",
-          "keyword": "甲肝",
-          "related_drugs": [
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "180648b9e4bb",
       "title": "世衛首度示警抽大麻恐致癌 研究揭瘦瘦針延緩乳癌復發 | 民視新聞網 - LINE TODAY",
       "published": "2026-12-05T21:08:06+00:00",
@@ -81143,75 +81043,6 @@
               "slug": "warfarin",
               "name": "Warfarin",
               "url": "/drugs/warfarin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7e989510f577",
-      "title": "保健》左流右新不夠 提升肺炎鏈球菌防護",
-      "published": "2026-11-29T20:10:00+00:00",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhTkloSE9vb1RMa0t0alB4QnplZV9IMVlLejlaSEFGNGluV3dPYVplQWFHemlTdV92TVRmZnRlRThxVlRzN3RucjA3ZDJ6WXVVWUdHMEJhenJlWFRYeFJ3dHp5TTlRUk9qanIw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "肺炎",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e025c0f8f907",
-      "title": "屯門過度活躍症男童行為不當遭趕離家 51歲父親涉虐兒被捕",
-      "published": "2026-11-29T09:35:36+00:00",
-      "sources": [
-        {
-          "name": "on.cc東網",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEVvbDNycmdqNXJqZ21HSkNpdjhmRWZ1U1pCZC1lMkdUMGl2b1VJQVNVeVBhcS1Hc2xQZ3p0MWN4VFhuTVlKYkx4TERBVWtuTlNfYWhQQ2VkbkRBczBJeUtKYkhlM0Z3R0lpZks2bU5OVmFEbkZ6WGJzZUVlRHl6cjhacVFQelJJWmpV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "過度活躍症",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }

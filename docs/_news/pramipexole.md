@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pramipexole 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Pramipexole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Pramipexole 有什麼相關新聞？">
-<strong>Pramipexole</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Pramipexole</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/pramipexole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（26 則）
 
 ### [討論牆 | 台大公衛研究 女患思覺失調 乳癌子宮頸癌篩檢率低 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE51LVNWeUJfWlB1Y2VRMWF5RmtHcFBMaHB0bkRlSkw3eXpvcnQ2aWp6RC00UUdyRE55aEw2d2lTQUNaRElIMlZMcHBuUFFPcWNXdWFUNGRHSUhhT2plQV81UThGYW0?oc=5)
 
@@ -301,16 +301,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「不寧腿症候群」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
-
----
-
-### [屯門過度活躍症男童行為不當遭趕離家 51歲父親涉虐兒被捕](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEVvbDNycmdqNXJqZ21HSkNpdjhmRWZ1U1pCZC1lMkdUMGl2b1VJQVNVeVBhcS1Hc2xQZ3p0MWN4VFhuTVlKYkx4TERBVWtuTlNfYWhQQ2VkbkRBczBJeUtKYkhlM0Z3R0lpZks2bU5OVmFEbkZ6WGJzZUVlRHl6cjhacVFQelJJWmpV?oc=5)
-
-2026-11-29 <span class="news-indication-tag">過度活躍症</span>
-
-<span class="news-basis">對應：「過度活躍症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L4）</span>
-
-來源: [on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEVvbDNycmdqNXJqZ21HSkNpdjhmRWZ1U1pCZC1lMkdUMGl2b1VJQVNVeVBhcS1Hc2xQZ3p0MWN4VFhuTVlKYkx4TERBVWtuTlNfYWhQQ2VkbkRBczBJeUtKYkhlM0Z3R0lpZks2bU5OVmFEbkZ6WGJzZUVlRHl6cjhacVFQelJJWmpV?oc=5)
 
 ---
 

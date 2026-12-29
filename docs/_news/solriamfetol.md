@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Solriamfetol 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # Solriamfetol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Solriamfetol 有什麼相關新聞？">
-<strong>Solriamfetol</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Solriamfetol</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/solriamfetol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（17 則）
 
 ### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
 
@@ -211,16 +211,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
 
 來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISWxSdGNRczcxcE94YkZXN1JueXZrdklHMENScWtsVHJmTVJoNXlTZEFDcmVfbHl1TVU0N0pWNFpKRXozdkVUU2ZJWm9rR2110gFWQVVfeXFMTTloMXprSU1SbS1MNnRyT052bXFyWEJMREVwUTd2QkV3Uk1Ia3d6anc1bDlvSDlIRjh0OE1GSzZXM0E3ZW1xTlRwalhBQXhQdWM0LWM5QlE?oc=5)
-
----
-
-### [屯門過度活躍症男童行為不當遭趕離家 51歲父親涉虐兒被捕](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEVvbDNycmdqNXJqZ21HSkNpdjhmRWZ1U1pCZC1lMkdUMGl2b1VJQVNVeVBhcS1Hc2xQZ3p0MWN4VFhuTVlKYkx4TERBVWtuTlNfYWhQQ2VkbkRBczBJeUtKYkhlM0Z3R0lpZks2bU5OVmFEbkZ6WGJzZUVlRHl6cjhacVFQelJJWmpV?oc=5)
-
-2026-11-29 <span class="news-indication-tag">過度活躍症</span>
-
-<span class="news-basis">對應：「過度活躍症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L2）</span>
-
-來源: [on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEVvbDNycmdqNXJqZ21HSkNpdjhmRWZ1U1pCZC1lMkdUMGl2b1VJQVNVeVBhcS1Hc2xQZ3p0MWN4VFhuTVlKYkx4TERBVWtuTlNfYWhQQ2VkbkRBczBJeUtKYkhlM0Z3R0lpZks2bU5OVmFEbkZ6WGJzZUVlRHl6cjhacVFQelJJWmpV?oc=5)
 
 ---
 

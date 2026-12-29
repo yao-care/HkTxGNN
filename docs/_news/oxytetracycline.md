@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Oxytetracycline 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/oxytetracycline/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Oxytetracycline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Oxytetracycline 有什麼相關新聞？">
-<strong>Oxytetracycline</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Oxytetracycline</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/oxytetracycline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（21 則）
 
 ### [染肺炎黴漿菌 男童高燒久咳 好發5至15歲](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
 
@@ -251,16 +251,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「肺炎」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnBPRXlSenJiNk12RzhUMjMxMjJfVEs1UzJNajFkNlE2Z2xGQ1hoYVJjc2tzRDFpbFRndGRuMk93UU13UjdKWk5yQVh4WnZmQmJ0dmVwdEtWbU54eGJSandxZ1dzX2ljVzhFamtvcjJIRmhINDlzXzFkNFg2MjFubWN5aGNZd1hhcTVGNHVYbTB6bVk?oc=5)
-
----
-
-### [保健》左流右新不夠 提升肺炎鏈球菌防護](https://news.google.com/rss/articles/CBMia0FVX3lxTFBhTkloSE9vb1RMa0t0alB4QnplZV9IMVlLejlaSEFGNGluV3dPYVplQWFHemlTdV92TVRmZnRlRThxVlRzN3RucjA3ZDJ6WXVVWUdHMEJhenJlWFRYeFJ3dHp5TTlRUk9qanIw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">對應：「肺炎」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTFBhTkloSE9vb1RMa0t0alB4QnplZV9IMVlLejlaSEFGNGluV3dPYVplQWFHemlTdV92TVRmZnRlRThxVlRzN3RucjA3ZDJ6WXVVWUdHMEJhenJlWFRYeFJ3dHp5TTlRUk9qanIw?oc=5)
 
 ---
 
