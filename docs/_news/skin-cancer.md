@@ -3,9 +3,9 @@ layout: default
 title: "黑色素瘤 (skin cancer) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "黑色素瘤 (skin cancer) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
+description: "黑色素瘤 (skin cancer) 的相關健康新聞報導。6 則新聞、1 個相關藥物。"
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # 黑色素瘤 (skin cancer) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="黑色素瘤 (skin cancer) 有什麼相關新聞？">
-<strong>黑色素瘤 (skin cancer)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
+<strong>黑色素瘤 (skin cancer)</strong> 目前有 <strong>6 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [Moderna今年飆751%稱霸標普500，黑色素瘤mRNA療法獲FDA優先審評 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9IYUF0TmptZjh4OU5rMTNRNUd0WEhTVWJoYm45LV9JWFJSVXBGSUw4X19iNy1aczhlUG5KcGp1Qk1pNl80RHg1Z25RZ1hxcHJHQVBCdEVlY0pKLXp0blU5T2xZSG9BOGM4X2FlbmhYSjEtZ2ZlaTdPU0J3?oc=5)
+
+2026-12-30
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9IYUF0TmptZjh4OU5rMTNRNUd0WEhTVWJoYm45LV9JWFJSVXBGSUw4X19iNy1aczhlUG5KcGp1Qk1pNl80RHg1Z25RZ1hxcHJHQVBCdEVlY0pKLXp0blU5T2xZSG9BOGM4X2FlbmhYSjEtZ2ZlaTdPU0J3?oc=5)
+
+---
 
 ### [黑色素瘤復發風險降逾四成 FDA優先審查默克與莫德納mRNA癌症疫苗 - LIFE 生活網](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSThKNmZQSTF1NktTZ2VfWE5PaXFwNDlmSl85NVhwUmU3T2phMDVYaVR6a0J2eUR4WndXeC12bUlRTEJrYm05UG0xWmVGUndZb1dwbDNJSVZTOVlpMjV6dDAtY2FtLVUwb2lRRnJQR0haZVJLVDJwdzBNeUpoX1JBZ1BwOGFlNFVZeUh3UnF2U0dkd1VmSmxiWEVVTlRUZjdMb2dSSWJid0FfeUVjNkk5eU93Tk1BXzJGMS1yM09IamxzVEhkOXZaa2FEWG1vY09lRGZtVTB1NXRKWVhYZndNa3dmQnFudHJLZ2h1eDlvZFJIUmhnSDMyUXVxWkVDY18tSFBQd1VySWFmN0tMcjNpZkxrbmRBVDlNZGNJOG9oQTBYSVYxTVY3TXc0N1Q2YUd0YVJmcVNSemhZNUgyckFUVDZlU3dUZjRNdWdONFNQNVNrSlVhRVg3X0p3?oc=5)
 

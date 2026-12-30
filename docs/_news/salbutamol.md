@@ -52,6 +52,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [心臟衰竭不只危及長者 氣喘腳腫勿視等閒](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWXRNdnVRLW9fV3Vodjd1dE8wTU8tZExEaGdMVUhRLXJUampFTGIyWFVpTjRDbzJPU2F6TFg1Wk96eDIwTjJ4NS1YTGc3Q2dEaE03b01yVl9ldzFFd2RyNk0yd0lnelE0azhDQ094ZGpOVlJxV0pWSlRxMHo3VUx4V0FtTHcyOTZFeFJKZ1BmTFRfNEpKSml2LTdRd0Jta3Brb2l6REd2YS1Sbk5FVnhzSU91OFVmTU1PU1ZiQ19rRjJabnNLdTFJdFJiN2Z6TzhNbUFqb0ppNnFaeVhXcW1LUDZ3XzQxREdfSUxSbkNTdkFOcURObjR0OHQzX3pkbzFDVkhGOGtrQS00Q19LdVFwaWJNLVFYVlhENENSOFpDaUhZeWktR2FVTE0wekx6MmNpQWduVUdB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">心臟衰竭</span> <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWXRNdnVRLW9fV3Vodjd1dE8wTU8tZExEaGdMVUhRLXJUampFTGIyWFVpTjRDbzJPU2F6TFg1Wk96eDIwTjJ4NS1YTGc3Q2dEaE03b01yVl9ldzFFd2RyNk0yd0lnelE0azhDQ094ZGpOVlJxV0pWSlRxMHo3VUx4V0FtTHcyOTZFeFJKZ1BmTFRfNEpKSml2LTdRd0Jta3Brb2l6REd2YS1Sbk5FVnhzSU91OFVmTU1PU1ZiQ19rRjJabnNLdTFJdFJiN2Z6TzhNbUFqb0ppNnFaeVhXcW1LUDZ3XzQxREdfSUxSbkNTdkFOcURObjR0OHQzX3pkbzFDVkhGOGtrQS00Q19LdVFwaWJNLVFYVlhENENSOFpDaUhZeWktR2FVTE0wekx6MmNpQWduVUdB?oc=5)
+
+---
+
 ### [冬天一到就反覆感冒？歐美超紅3款「暖身養生茶」配方公開，提升免疫力、抗發炎、舒緩喉嚨一次搞定 - Vogue Taiwan](https://news.google.com/rss/articles/CBMieEFVX3lxTE1JQnd6SXJjbTUyYmwzSDZaTWFYQkdPVzJmU2ZraTlXUHFIazdLSHJ4RVI0RHlrMjh0NU50bHNwN2RkV09CZkhOanc4RVhaNWRiYjdVTnRZXzF5d3VHa3ZpUVNGWGl0SFBWUUJ3TGw5U2VxTlJ5RHB1bg?oc=5)
 
 2026-12-28 <span class="news-indication-tag">感冒</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1BVT3ZjYUlubnl3Q0M5WGZIY1dGRzVsQk5lbk5BMUZ0dGs0ODRmbzd4Z25tUHY0aUNmZEYyYUw4Zm5neGlVWWYyN1NxREpOWmpsSHBack1ZQlBKbHlsMzNuRENVYk5PWV9HLUNYNnZkaVZQUWFNbzJlTGRGdnR3NFBCZFFHZklKazZZ?oc=5)
-
----
-
-### [「會走路的肺炎」9歲童高燒40度狂咳家長別當感冒 - TEEPR 亮新聞](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNNTUyZ1ZfRVg5VHlRWTQ5UmI1emxkVWkxZFpvUmRhLWZhd0RmUTVTV2FtWDh0OUtXU2o1QVY0Mmp3dE1peWM0eTVkU3RON0VVdDJfeE43Y1F6Z2psMDA0X3ZyeS0zaHRVYkFCVFlWejN3dnhtOW1xdzA4U3hrT2RIcEtvbUJWcURDMmRHeHhJMm4wdnNsQnJKdWlfSkN1YXFWSGYzOW1UNENwcjNhYlVzcW5KSklJZFVHeDJQYnJEeXJqYkd5RktTMU5RTnlNVUpKQlNVZUU0bFM0MnlSYnRrZWlBQ1pweVZSQjFxRUlvbDdhNkoyMnd2SkJ2aUFORDN4bWg4NjNJVVlrdk1YSTFaYVN3cVNSenEzOXNvaFFDUmxkUlpHazkwNXIxd2JrZVFhTHZRdkhqd3RvRHR5TU05bVZuRHhtYzZzQTJhYWltVmNmRTl2TzU4?oc=5)
-
-2026-12-16 <span class="news-indication-tag">肺炎</span> <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
-
-來源: [TEEPR 亮新聞](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNNTUyZ1ZfRVg5VHlRWTQ5UmI1emxkVWkxZFpvUmRhLWZhd0RmUTVTV2FtWDh0OUtXU2o1QVY0Mmp3dE1peWM0eTVkU3RON0VVdDJfeE43Y1F6Z2psMDA0X3ZyeS0zaHRVYkFCVFlWejN3dnhtOW1xdzA4U3hrT2RIcEtvbUJWcURDMmRHeHhJMm4wdnNsQnJKdWlfSkN1YXFWSGYzOW1UNENwcjNhYlVzcW5KSklJZFVHeDJQYnJEeXJqYkd5RktTMU5RTnlNVUpKQlNVZUU0bFM0MnlSYnRrZWlBQ1pweVZSQjFxRUlvbDdhNkoyMnd2SkJ2aUFORDN4bWg4NjNJVVlrdk1YSTFaYVN3cVNSenEzOXNvaFFDUmxkUlpHazkwNXIxd2JrZVFhTHZRdkhqd3RvRHR5TU05bVZuRHhtYzZzQTJhYWltVmNmRTl2TzU4?oc=5)
 
 ---
 

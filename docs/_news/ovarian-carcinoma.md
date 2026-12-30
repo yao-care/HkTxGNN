@@ -3,9 +3,9 @@ layout: default
 title: "卵巢癌 (ovarian carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "卵巢癌 (ovarian carcinoma) 的相關健康新聞報導。4 則新聞、2 個相關藥物。"
+description: "卵巢癌 (ovarian carcinoma) 的相關健康新聞報導。8 則新聞、2 個相關藥物。"
 permalink: /news/ovarian-carcinoma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # 卵巢癌 (ovarian carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="卵巢癌 (ovarian carcinoma) 有什麼相關新聞？">
-<strong>卵巢癌 (ovarian carcinoma)</strong> 目前有 <strong>4 則</strong>相關新聞報導，2 個相關藥物。
+<strong>卵巢癌 (ovarian carcinoma)</strong> 目前有 <strong>8 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,45 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（8 則）
 
 ### [肚子大一圈以為更年期！二寶媽竟「卵巢癌末期」 醫曝2警訊](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81eml6ZGpPMXVjVXdjMDd0SmxTVVJhMXp1UlJYelZWZVg5cERNczlINVcwYXJraE14QnVBT2FzU253MjFMcktKUWJPM0RURmtY?oc=5)
 
 2026-12-28
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81eml6ZGpPMXVjVXdjMDd0SmxTVVJhMXp1UlJYelZWZVg5cERNczlINVcwYXJraE14QnVBT2FzU253MjFMcktKUWJPM0RURmtY?oc=5)
+
+---
+
+### [全球婦科癌症迎新突破 卵巢癌組合療法獲准抗體藥物接力展現成效 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxON2loZVV5b3dTNndMRWlMSVhKWHhNamNSakpCdmV2d2x0QUVscGswamZXNEFkZ2JzeWI4LW10UVdMeDViU0hJZ2ctanRfUUVVNXlycUIwMzB1bVBaUmlsZGhtYzVpcXltYk1iS295WHdtNW4zSThWZGpQemV6TDlaZUdHMmppWDJCVU5ES3AyU3RBREdNS1dINm90cVdmaXFMNllDZjRobkFfa2ZSYk81ZUFKQ1FCSThwVnFtTEJJNmw3dmxRRHQxbERYQmJnaTY4TW5QcFZpSGFrQXRoZEZMOGRkc0RjbmtDRjFQNGFPVVE2Q29mQWlZaTJmQVhCSzAtQmtyUzlvT1JPNko0R25BWTB4aGt5aklqRkpJTjdEM0R6Q0JvMG9oejM1TWdLYkhGX2pmVEtfLURRWUFpR1NpVTNnQmxtYW4yNDRZdlBTVWt2Y1NxS0lKTENwcU9XWU8yS25ZaE9NbGMtbE1OSzkyNTFyOWYyRFFQYTd0OUE1ck1TSlJWUWFjU0dib24zVGxuX0o1a1dFdk53aXowM1pyTE9jbkw?oc=5)
+
+2026-12-25
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxON2loZVV5b3dTNndMRWlMSVhKWHhNamNSakpCdmV2d2x0QUVscGswamZXNEFkZ2JzeWI4LW10UVdMeDViU0hJZ2ctanRfUUVVNXlycUIwMzB1bVBaUmlsZGhtYzVpcXltYk1iS295WHdtNW4zSThWZGpQemV6TDlaZUdHMmppWDJCVU5ES3AyU3RBREdNS1dINm90cVdmaXFMNllDZjRobkFfa2ZSYk81ZUFKQ1FCSThwVnFtTEJJNmw3dmxRRHQxbERYQmJnaTY4TW5QcFZpSGFrQXRoZEZMOGRkc0RjbmtDRjFQNGFPVVE2Q29mQWlZaTJmQVhCSzAtQmtyUzlvT1JPNko0R25BWTB4aGt5aklqRkpJTjdEM0R6Q0JvMG9oejM1TWdLYkhGX2pmVEtfLURRWUFpR1NpVTNnQmxtYW4yNDRZdlBTVWt2Y1NxS0lKTENwcU9XWU8yS25ZaE9NbGMtbE1OSzkyNTFyOWYyRFFQYTd0OUE1ck1TSlJWUWFjU0dib24zVGxuX0o1a1dFdk53aXowM1pyTE9jbkw?oc=5)
+
+---
+
+### [肚子突大一圈！40歲女就醫「竟是卵巢癌末期」 4隱藏警訊曝光](https://news.google.com/rss/articles/CBMiTEFVX3lxTE10WmVaZks2M2pKSW5CUTR2d3VTaW1CTGE0eFFjSG9wbldWWEJBSEFyamlNWE1hNDNVMklYN1JfbVFCc2k3Nl9XaW4tR2Y?oc=5)
+
+2026-12-24
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE10WmVaZks2M2pKSW5CUTR2d3VTaW1CTGE0eFFjSG9wbldWWEJBSEFyamlNWE1hNDNVMklYN1JfbVFCc2k3Nl9XaW4tR2Y?oc=5)
+
+---
+
+### [卵巢癌症狀隱匿難察 醫：便祕腸躁症莫輕忽](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VYmdkbVR3djhmLWhRa0h2dk1HR0pyVmxENm9GYW83MkVRaXJvU1lERGF5S1kzN1RwNThqV3QxemRUblRUQUpvWEpJOGRGS0NocFpF?oc=5)
+
+2026-12-24
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VYmdkbVR3djhmLWhRa0h2dk1HR0pyVmxENm9GYW83MkVRaXJvU1lERGF5S1kzN1RwNThqV3QxemRUblRUQUpvWEpJOGRGS0NocFpF?oc=5)
+
+---
+
+### [50歲後突便祕、腸躁症醫：卵巢癌重大警訊- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fNUZ4T1hEWVY1M1ZMQ3ZxNE4tblpYa2h1bm5WRWRrTU13aTlBbFFFdFlsaFRHSWgyVzdWbjUyQlBkR3lWc2V0TThLQ2k4LUNOWVVYOFpHbEZEX01WcmhONTQ5MnctWTZVd1IxamJn?oc=5)
+
+2026-12-24
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fNUZ4T1hEWVY1M1ZMQ3ZxNE4tblpYa2h1bm5WRWRrTU13aTlBbFFFdFlsaFRHSWgyVzdWbjUyQlBkR3lWc2V0TThLQ2k4LUNOWVVYOFpHbEZEX01WcmhONTQ5MnctWTZVd1IxamJn?oc=5)
 
 ---
 

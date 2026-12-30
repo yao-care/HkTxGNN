@@ -35,6 +35,26 @@ last_modified_at: 2026-12-30
 
 ## 相關新聞（50 則）
 
+### [【乳癌迷思】抽針會令癌細胞擴散？已驗不到癌細胞仍要全乳切除？腫瘤科醫生拆解乳癌13大疑問](https://news.google.com/rss/articles/CBMiogRBVV95cUxQa3RJMWVvRmN6cW9aUHJPcWpKWGZGTTE5OWllbnZoR1JDZjhXZDljRmMzWGFmeDFncWdaQ2szQmN2R0FhTTByOUhUejNrOTNaaldDdlI2Mm9lQks4TDhNbGNhbGRVZXVReDVmeXVPVlpxNXlQRHMzeGQ5bndvVElOZmMxS25maFlFMHJYYjdlay1MMDlqZFVCOGRTZWlZV2dRaFhQOXFYVVI4cWhLZHdka0lXTHRIS0M3VFlwVktxY3E0SkhnTU9mbWVObHFrUTYtczNsVnYweGJpN0JmX01ZdFJheks2dkVFYnpYRGxINEx4b1lIOWJrUGlLUktiMXZUYmZvTFVCRV83SEtiVEVpbkQya1E0Z1VTYndEaGFrNHgwTGotWFd4Mmk4dkJNZVBpVUJrQWoyRzBVZVBYVTAzbFZScXhqYUdseWprUXA1YTdFVERnRDlwUnhUNERnYnJLX2lRcUo3M0w3MmZocDVUM3pDOWpMcW9BNnZNalBKT0FSM1ZpRGZGa3NtMU8yOEFQbW1RdUFsWVNEd3pwN3I2ZHFUWmVDaENGM0xQazhRN19UcUpCa3R6WDlRSktLSFltXzUwVWNHSGo3VjNGOXhpcy1EcVY4T2FiNjBISDh1dkc5SE5OeXMwaGY5RnJ6V21iX3FuNjBqdkZBZEtrck05dzlYVHY1dUJKUWJ2RldBUFpQUjFTXzhhRnV2MGk5VTNSUHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [Yahoo](https://news.google.com/rss/articles/CBMiogRBVV95cUxQa3RJMWVvRmN6cW9aUHJPcWpKWGZGTTE5OWllbnZoR1JDZjhXZDljRmMzWGFmeDFncWdaQ2szQmN2R0FhTTByOUhUejNrOTNaaldDdlI2Mm9lQks4TDhNbGNhbGRVZXVReDVmeXVPVlpxNXlQRHMzeGQ5bndvVElOZmMxS25maFlFMHJYYjdlay1MMDlqZFVCOGRTZWlZV2dRaFhQOXFYVVI4cWhLZHdka0lXTHRIS0M3VFlwVktxY3E0SkhnTU9mbWVObHFrUTYtczNsVnYweGJpN0JmX01ZdFJheks2dkVFYnpYRGxINEx4b1lIOWJrUGlLUktiMXZUYmZvTFVCRV83SEtiVEVpbkQya1E0Z1VTYndEaGFrNHgwTGotWFd4Mmk4dkJNZVBpVUJrQWoyRzBVZVBYVTAzbFZScXhqYUdseWprUXA1YTdFVERnRDlwUnhUNERnYnJLX2lRcUo3M0w3MmZocDVUM3pDOWpMcW9BNnZNalBKT0FSM1ZpRGZGa3NtMU8yOEFQbW1RdUFsWVNEd3pwN3I2ZHFUWmVDaENGM0xQazhRN19UcUpCa3R6WDlRSktLSFltXzUwVWNHSGo3VjNGOXhpcy1EcVY4T2FiNjBISDh1dkc5SE5OeXMwaGY5RnJ6V21iX3FuNjBqdkZBZEtrck05dzlYVHY1dUJKUWJ2RldBUFpQUjFTXzhhRnV2MGk5VTNSUHc?oc=5)
+
+---
+
+### [討論牆 | 乳癌追蹤驚見3CM腎腫瘤 達文西拆彈成功 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTzBueklndlFtY3BUbV81Rnd2Rnl4WUt1OWhadzZkRW1haVdHTE82TlRZWS1GT01SUExyVXJnZEViYVAwcEJ4NERGZWM1eVVUcHhJa3R6SWhLU2I4QUI5YzJReGs?oc=5)
+
+2026-12-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTzBueklndlFtY3BUbV81Rnd2Rnl4WUt1OWhadzZkRW1haVdHTE82TlRZWS1GT01SUExyVXJnZEViYVAwcEJ4NERGZWM1eVVUcHhJa3R6SWhLU2I4QUI5YzJReGs?oc=5)
+
+---
+
 ### [億騰嘉和(06998.HK)GB268乳腺癌圍手術期臨床試驗獲批](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZaDY4eDRXRWpHSDVyQnp0VmZPZG1xY2RGRjR6b2Nxa281N3NfUGV2UFg4eEh6N3ZHY0tFUGgwSXNxSmNyU0k3TllUSU9sUXlza2tLZXpEQVcxa09ITWtBQ3lSLXFCVnpCY1FxZm9MeWo?oc=5)
 
 2026-12-29 <span class="news-indication-tag">乳腺癌</span>
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxNa1ZvQzJXaGh5a2pqWEQwdlFrVkJLTk1PdDkweFRqMmNOdFd1aTIxVDdjR25yVXUySDlpUjZIbldxcGw1Y1FRNHdWc2g3d2RkTmJHZmtYd0l0QlVPWGJrMXFQU19DZzZlWC1zb1ByMWt0ZHZvWG56YTJnZnBYUDhkaFpPVWJveEVXVlF6a3lJZWhnOGlBbWU0enJYUEZ3V0p1a2t3UGpseVJ3anlRTXBXaHktQmlBbXZwQWZwNGpQUnNYczNKNVJkbWpTS1N1bDNhWWpBQzRPZWN6SVMyM1pWX1IyaWRZbGNlRDZRX0FzQ0NnQW04N245cmMzVno5dnAwWThMR1BFV182cEU4MUt5NGZLbGVrSFI2VVpzV18tX2pqd2ZfbWJBcUwxRjZQcC1Rd1VyS2J3dGxDM21oVEtVLVY5bHYtdzhXYS1NNWMzc0F1bzl6WndOMkRPcFdGb2hQdGxZbkt1Q1I1OGtad0lOaGdiLWdBaDQ?oc=5)
-
----
-
-### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMDdWWDJ6V1hYMWVLQ0h1TmZPYWJpbUdjd253MEVuV2w1b0N5U0VpZVN4bUQwS25IdmktS1ppWk10V3dDYnNiRV9EMW9FZ1BCVl9VanJJUmZfcFRteEtiMnRYUQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [Now 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yMDdWWDJ6V1hYMWVLQ0h1TmZPYWJpbUdjd253MEVuV2w1b0N5U0VpZVN4bUQwS25IdmktS1ppWk10V3dDYnNiRV9EMW9FZ1BCVl9VanJJUmZfcFRteEtiMnRYUQ?oc=5)
-
----
-
-### [乳癌免挨刀成新趨勢？美法頂尖醫學中心探討冷凍消融取代手術](https://news.google.com/rss/articles/CBMiwwJBVV95cUxORENDUUtYa0pld0YwQzA0SGtwTVRmT1ZNekZWVXhvZm9iN29LdTc4YjBidTVzem9KUG05cXNJYVg4ZGRud3Y1U25DZ3Q2cG9CcTU4TnhFMGtGWjBRUmx0SlV5RERHZkFYaVdwZ19QSHNqNzgxXzVuZ1UxSlh0MDUtenRsV0hBRHFKRFNyancwMGRMaWNrbHpiZWRRdTZwZkFXeFhDMmRTWWtiOXpvQkRqXzUwaFFfUjRrWVVsOXl2R2QteWZsVFFkT2tEVnNPZHFESk9iQXhqMWxhNkFSa0VJNXd1N2swQlVwREYzSlFVYW1iVVU5RXpaOFo3Q09HU3JqdEtQOFlQU2JjeDhCSi1ISmZfWllDY0RmTnhfd1ktTnRvTTN4N1dVRmk1S0dBTjZ0QUJLb0F0UHNWS3Y1bm9keWsxbw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxORENDUUtYa0pld0YwQzA0SGtwTVRmT1ZNekZWVXhvZm9iN29LdTc4YjBidTVzem9KUG05cXNJYVg4ZGRud3Y1U25DZ3Q2cG9CcTU4TnhFMGtGWjBRUmx0SlV5RERHZkFYaVdwZ19QSHNqNzgxXzVuZ1UxSlh0MDUtenRsV0hBRHFKRFNyancwMGRMaWNrbHpiZWRRdTZwZkFXeFhDMmRTWWtiOXpvQkRqXzUwaFFfUjRrWVVsOXl2R2QteWZsVFFkT2tEVnNPZHFESk9iQXhqMWxhNkFSa0VJNXd1N2swQlVwREYzSlFVYW1iVVU5RXpaOFo3Q09HU3JqdEtQOFlQU2JjeDhCSi1ISmZfWllDY0RmTnhfd1ktTnRvTTN4N1dVRmk1S0dBTjZ0QUJLb0F0UHNWS3Y1bm9keWsxbw?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心衰竭 (heart failure) 相關新聞"
+title: "心臟衰竭 (heart failure) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心衰竭 (heart failure) 的相關健康新聞報導。19 則新聞、2 個相關藥物。"
+description: "心臟衰竭 (heart failure) 的相關健康新聞報導。21 則新聞、2 個相關藥物。"
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
-# 心衰竭 (heart failure) 相關新聞
+# 心臟衰竭 (heart failure) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心衰竭 (heart failure) 有什麼相關新聞？">
-<strong>心衰竭 (heart failure)</strong> 目前有 <strong>19 則</strong>相關新聞報導，2 個相關藥物。
+<p class="key-answer" data-question="心臟衰竭 (heart failure) 有什麼相關新聞？">
+<strong>心臟衰竭 (heart failure)</strong> 目前有 <strong>21 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心衰竭」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心臟衰竭」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（21 則）
+
+### [遊泰注意｜清邁爆「毒水危機」食水砒霜超標25倍嚴重恐致心臟衰竭及致癌必睇港人3大遊泰保命貼士](https://news.google.com/rss/articles/CBMi8gRBVV95cUxNNElycVhQRG54Y0RXcU1ZWUVOYnBzQkFnN0lmR2ZaazFkSFNPTi1rbmduUEp4dmtEQnMxUkpRa1laU21DVHNCQ3lmNGl3RWpka0RnU2hvT3M4V1hCck81NkZLcVVqSFVYNVhrTTRrU2VLTTh2YkZPM0Q3OUE3YXdQOThCU2NKeUlVMDlUWmJ4QnhmT3JmNEhPLVlnSUkxZEhTOEJickd1bjkyZl85V3hTZlhnMmJ2SG1aR29KekZnbkh0azVBOGdQWnY4d3BDbHIwRFdsVEx2SXFZcmxzQ0swUGhZY01LeW0zcVQ4Smg5c1BfbXo0S0JzSk1rVmFkamlkUU5SQjdZR1FhX3M2NkpMSE9FOVdaVDRmTFVnOUFZUGNRb2xSSHA3SGtDSVN2eEFDRzhHTmhKSXFWOUZjTXBLUURlTkpvTU01b3ZHSkpnamQ4cG9TOUJMc2NXUi1NTU5KSFN3YVhfVzVhN1ViSEJiSU9QNzluTWFSSWlyWGM2M3gtZnRzcm5nT19yc1cxVng0NF9oWlpEbXM2Y0s5bWxPbFJFaG5ISEozZ05rOThFaWNLTkdVaTBkOTVoSURkVmQydm5iN3Vlclk5Z3hTZWJMRS1Uanc0NUpFbUtKZWhHYXdBeUpBcHFpWlU0cllTenNwSnR4MWRXTWRoODJoR2tZT1dLRjZGelhGdUhIQlNfd2F3Y1NvRmRMcUxManJEc3NCdGN3bnRFU3RfbmZMcDVEd0YwdTN3SWVzZlA1bzBpTnpEWUh4VUhZeUZXSUprWkI5eklSeWdtWkttSG8yYUJiSzVhTUFnVjU3Wks5NEplYU5kdw?oc=5)
+
+2026-12-30
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi8gRBVV95cUxNNElycVhQRG54Y0RXcU1ZWUVOYnBzQkFnN0lmR2ZaazFkSFNPTi1rbmduUEp4dmtEQnMxUkpRa1laU21DVHNCQ3lmNGl3RWpka0RnU2hvT3M4V1hCck81NkZLcVVqSFVYNVhrTTRrU2VLTTh2YkZPM0Q3OUE3YXdQOThCU2NKeUlVMDlUWmJ4QnhmT3JmNEhPLVlnSUkxZEhTOEJickd1bjkyZl85V3hTZlhnMmJ2SG1aR29KekZnbkh0azVBOGdQWnY4d3BDbHIwRFdsVEx2SXFZcmxzQ0swUGhZY01LeW0zcVQ4Smg5c1BfbXo0S0JzSk1rVmFkamlkUU5SQjdZR1FhX3M2NkpMSE9FOVdaVDRmTFVnOUFZUGNRb2xSSHA3SGtDSVN2eEFDRzhHTmhKSXFWOUZjTXBLUURlTkpvTU01b3ZHSkpnamQ4cG9TOUJMc2NXUi1NTU5KSFN3YVhfVzVhN1ViSEJiSU9QNzluTWFSSWlyWGM2M3gtZnRzcm5nT19yc1cxVng0NF9oWlpEbXM2Y0s5bWxPbFJFaG5ISEozZ05rOThFaWNLTkdVaTBkOTVoSURkVmQydm5iN3Vlclk5Z3hTZWJMRS1Uanc0NUpFbUtKZWhHYXdBeUpBcHFpWlU0cllTenNwSnR4MWRXTWRoODJoR2tZT1dLRjZGelhGdUhIQlNfd2F3Y1NvRmRMcUxManJEc3NCdGN3bnRFU3RfbmZMcDVEd0YwdTN3SWVzZlA1bzBpTnpEWUh4VUhZeUZXSUprWkI5eklSeWdtWkttSG8yYUJiSzVhTUFnVjU3Wks5NEplYU5kdw?oc=5)
+
+---
+
+### [心臟衰竭不只危及長者 氣喘腳腫勿視等閒](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWXRNdnVRLW9fV3Vodjd1dE8wTU8tZExEaGdMVUhRLXJUampFTGIyWFVpTjRDbzJPU2F6TFg1Wk96eDIwTjJ4NS1YTGc3Q2dEaE03b01yVl9ldzFFd2RyNk0yd0lnelE0azhDQ094ZGpOVlJxV0pWSlRxMHo3VUx4V0FtTHcyOTZFeFJKZ1BmTFRfNEpKSml2LTdRd0Jta3Brb2l6REd2YS1Sbk5FVnhzSU91OFVmTU1PU1ZiQ19rRjJabnNLdTFJdFJiN2Z6TzhNbUFqb0ppNnFaeVhXcW1LUDZ3XzQxREdfSUxSbkNTdkFOcURObjR0OHQzX3pkbzFDVkhGOGtrQS00Q19LdVFwaWJNLVFYVlhENENSOFpDaUhZeWktR2FVTE0wekx6MmNpQWduVUdB?oc=5)
+
+2026-12-29
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWXRNdnVRLW9fV3Vodjd1dE8wTU8tZExEaGdMVUhRLXJUampFTGIyWFVpTjRDbzJPU2F6TFg1Wk96eDIwTjJ4NS1YTGc3Q2dEaE03b01yVl9ldzFFd2RyNk0yd0lnelE0azhDQ094ZGpOVlJxV0pWSlRxMHo3VUx4V0FtTHcyOTZFeFJKZ1BmTFRfNEpKSml2LTdRd0Jta3Brb2l6REd2YS1Sbk5FVnhzSU91OFVmTU1PU1ZiQ19rRjJabnNLdTFJdFJiN2Z6TzhNbUFqb0ppNnFaeVhXcW1LUDZ3XzQxREdfSUxSbkNTdkFOcURObjR0OHQzX3pkbzFDVkhGOGtrQS00Q19LdVFwaWJNLVFYVlhENENSOFpDaUhZeWktR2FVTE0wekx6MmNpQWduVUdB?oc=5)
+
+---
 
 ### [寒流後睡覺枕頭越墊越高？夜咳、躺平就喘 中醫師提醒留意心衰竭警訊](https://news.google.com/rss/articles/CBMiywJBVV95cUxPT3o5My1zWE1zN1FBZnc3eGZEclloeWUweHZSdjJXLS1sTWo2c3B4LVp3TFdfZ1IyZ3JZNUY5RzhoSC02bE5hOWJ5TklaeGVKVjdjcVlOZkJFeXAyYUVUQmJEdGFsalFZV0VfbTR4THp0cy1TS21jMUhzMnZ6TkdjbTJ3TGtpZFVTdzZ6WVJrM011MkltLXhfWElHUXJFbzRTUDRpUzg3MklIYXhsZ2lXcXduWW5pX21kbUlQMVRmc3Q4T2s0NGtTQlo2UWFsSjdLend0LWVaRGVNb3pndFFwb09zWVBGa1otUkhGMk81NU43RGhBZjdadG1KWURXNGhXM3JwZGhMT0Y3NlFrWEpjZmdSeVNJWmV5eDBScHZsZE43SjlHR2laUXBrTVFtXzVQUUxJcmhWVjBtXzVzZW0xM1o5NUhFX1FqRDZn?oc=5)
 

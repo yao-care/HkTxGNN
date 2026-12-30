@@ -3,7 +3,7 @@ layout: default
 title: "頭痛 (migraine) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "頭痛 (migraine) 的相關健康新聞報導。10 則新聞、3 個相關藥物。"
+description: "頭痛 (migraine) 的相關健康新聞報導。12 則新聞、3 個相關藥物。"
 permalink: /news/migraine/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="頭痛 (migraine) 有什麼相關新聞？">
-<strong>頭痛 (migraine)</strong> 目前有 <strong>10 則</strong>相關新聞報導，3 個相關藥物。
+<strong>頭痛 (migraine)</strong> 目前有 <strong>12 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（12 則）
+
+### [頭痛頭暈仍下田！77歲嬤跌落水溝竟是腦出血 醫籲「4症狀」快就醫](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91MzlGYkV5Y2h2RkUtOTZ0dWlUZHZJa1FJQUdYRDJyNEllUzNxTk1UTGZ1VjdiSGFpa2h0LVlqWnJjVDdneVhBR3lva1FuTGwwQ3YyM3Z3?oc=5)
+
+2026-12-28
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91MzlGYkV5Y2h2RkUtOTZ0dWlUZHZJa1FJQUdYRDJyNEllUzNxTk1UTGZ1VjdiSGFpa2h0LVlqWnJjVDdneVhBR3lva1FuTGwwQ3YyM3Z3?oc=5)
+
+---
 
 ### [討論牆 | 頭痛暈眩超嚴重 67歲男險瞎！白內障拖太久竟變急性青光眼 恐永久失明 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsZk1FZnNTVE1WTnVHcm9CWmd0UFhhcEQ4VkxwQzlxSTJidGt1c3VNeXJZQk02cE1tTjQ1QnFJdGM5dXpSMkY4WHhuX3EwZEVOdEMwNVAzMl9RdVZ5Wk1rNzg2VlE?oc=5)
 
@@ -47,6 +55,14 @@ last_modified_at: 2026-12-30
 2026-12-25
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE90MmxtbW03R0tONE5MLTZ2RGhTaHQ1QmJzTDRCUGdrRXBDc3k1c2FxNTQydkhmLWZqZzJ6R1Rlbl9CVFFMcl9TWTg3ZllPaDlaYXRnNkRWYmMwTHNq0gFiQVVfeXFMTlVuQkh5clhfTXJGR3l6M1poc2lwYVdXSC05Z2EwWVBpejg3dW02SEsxelB1dlFsNmdKenNFUlBweGNYUEtzWVBLZV84ZGJoYWFWTy1jamtPamhrTno2WlM2a1E?oc=5)
+
+---
+
+### [35歲女頭痛竟是腦動脈瘤破裂2天就不治醫：天冷更危險- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE1fazdNU1pBVURqMHBnNEtpUkpqODk1ME04WENYREpCcnhycWczZS1wellhbEpYNk80SUNyRExuRXN5RzhYeVdfOGRBdG9TX1B4YlNTQ3ExNmxPRThSS2d0aGk1T2xEWGJNYzZtbzRR?oc=5)
+
+2026-12-24
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1fazdNU1pBVURqMHBnNEtpUkpqODk1ME04WENYREpCcnhycWczZS1wellhbEpYNk80SUNyRExuRXN5RzhYeVdfOGRBdG9TX1B4YlNTQ3ExNmxPRThSS2d0aGk1T2xEWGJNYzZtbzRR?oc=5)
 
 ---
 

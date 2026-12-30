@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Theophylline 有什麼相關新聞？">
-<strong>Theophylline</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Theophylline</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
+
+### [心臟衰竭不只危及長者 氣喘腳腫勿視等閒](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWXRNdnVRLW9fV3Vodjd1dE8wTU8tZExEaGdMVUhRLXJUampFTGIyWFVpTjRDbzJPU2F6TFg1Wk96eDIwTjJ4NS1YTGc3Q2dEaE03b01yVl9ldzFFd2RyNk0yd0lnelE0azhDQ094ZGpOVlJxV0pWSlRxMHo3VUx4V0FtTHcyOTZFeFJKZ1BmTFRfNEpKSml2LTdRd0Jta3Brb2l6REd2YS1Sbk5FVnhzSU91OFVmTU1PU1ZiQ19rRjJabnNLdTFJdFJiN2Z6TzhNbUFqb0ppNnFaeVhXcW1LUDZ3XzQxREdfSUxSbkNTdkFOcURObjR0OHQzX3pkbzFDVkhGOGtrQS00Q19LdVFwaWJNLVFYVlhENENSOFpDaUhZeWktR2FVTE0wekx6MmNpQWduVUdB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">心臟衰竭</span> <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWXRNdnVRLW9fV3Vodjd1dE8wTU8tZExEaGdMVUhRLXJUampFTGIyWFVpTjRDbzJPU2F6TFg1Wk96eDIwTjJ4NS1YTGc3Q2dEaE03b01yVl9ldzFFd2RyNk0yd0lnelE0azhDQ094ZGpOVlJxV0pWSlRxMHo3VUx4V0FtTHcyOTZFeFJKZ1BmTFRfNEpKSml2LTdRd0Jta3Brb2l6REd2YS1Sbk5FVnhzSU91OFVmTU1PU1ZiQ19rRjJabnNLdTFJdFJiN2Z6TzhNbUFqb0ppNnFaeVhXcW1LUDZ3XzQxREdfSUxSbkNTdkFOcURObjR0OHQzX3pkbzFDVkhGOGtrQS00Q19LdVFwaWJNLVFYVlhENENSOFpDaUhZeWktR2FVTE0wekx6MmNpQWduVUdB?oc=5)
+
+---
 
 ### [行路氣喘要警覺！一文Q&A拆解4大肺病警號 生物製劑減發作風險](https://news.google.com/rss/articles/CBMilwNBVV95cUxNdHQ1T1V2QldKNnpNQVFLcUFpdFY1LWlqSlJhZGN0aDZpbE5qUG56YXVNOTRGOV83M2MzM0VGMDhNSmgxT3JFRDBrN09GbzE1dFlSdmZ0WlZJbE1LSDEwM1RvZVBVd1ZlcEZMbGhwZUx3Sk5BdjFaM24taDNyaU1Ra2Z2bzFMTHNnSnJSdFMyQ24zYUV0TEhnVHZZSU02ZHRuUEdZRWZCcVY4SEIzUEV1b0dfV2R1OFRzSjhYRmhmUnNlRTBLZ0ZrVkpCRmliTTAzNVIwbEMwTnJCTVp3d3dBeTktTlUyaDF1Z1ZubEhWS2JWTkc0N1lNRW14S2tIeGFWZXYya2VuNTAwcXBwNUx2Rjc2T082MG1tV3RiNnE2WUNaZDM1M2NXVXhtMFFJTHYtaVBVN0dqRzZjZl9ISFcxM1MwdDZxQjRSZFRncl91U0hkbkZ2LTBiWk9RbExzNnBzTGtpN2pIZ3NncTNNRG41SjR2NWJHNF8xQ25wX3Z3ZElkZllrTzZhNGozamthUUlpZnVKdTBFZw?oc=5)
 

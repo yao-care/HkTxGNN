@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Fluorescein 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/fluorescein/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Fluorescein 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Fluorescein 有什麼相關新聞？">
-<strong>Fluorescein</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Fluorescein</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/fluorescein/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（19 則）
 
 ### [多腺體原發性副甲狀腺功能亢進症之分子機制與臨床特徵研究](https://news.google.com/rss/articles/CBMixgJBVV95cUxNb0Y5Y21qT2lFMFZKMDZvRkdOeFVxWUFfZjczWkQ1OWE1Z19vTXlsTm1jMnZPVzhRcEdra0ROQnpKMm5xck5NSDNhLWNNSHJGaUcxQmsyVlVXMzNsQVBxZFByb0VaOGNlSzR1TmlpNGJlUXZqcWd3YVljLURtWE05VXJrc3BlUHJ2cVJhRU1ZUHF1RWxycGJmdDdpVzFoTThwSURNSS1Ga3pkWk9IVG1sa0dNUWRYTlo5c1FYcG9XcnU2MXBrcVJzR0JvRGlYWTlJcmYzNUlKcWZ1TnJqYXRra2RJOWhKLXBCbWRwWUVrZnhtemZaeFRyMmtIRkxqR2Z3WjN5WWJ2UXFiSFF6NnE0cC1ZWi1Icmp0Unc0Y216Zy1uWU84cy00WGx2S1h1d09pMEJ4OHZjNk1rZWRabG1RSGZ4M1dodw?oc=5)
 
@@ -231,16 +231,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
-
----
-
-### [嘴破、紅疹、關節痛是警訊！風濕免疫失調恐傷全身器官醫籲及早揪病因- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDZueEJaMTNBenVBZWNaRE5EUVJ5c29Ib19RQzRtM1lOU2FCNjJnel9na0VCZ2V4OFhJQ0Y5YzdoN1RpWUdiQVhtVW1YRjdKaFpPN18tLXEybVZTaXBWV0htdmxHdGs5RDhfZ0I5SndSVEVBMmYwTmVfYUUtSGF3V0tpVXJVbVZVTjd5Zm1OLVJFaEU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
-
-來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDZueEJaMTNBenVBZWNaRE5EUVJ5c29Ib19RQzRtM1lOU2FCNjJnel9na0VCZ2V4OFhJQ0Y5YzdoN1RpWUdiQVhtVW1YRjdKaFpPN18tLXEybVZTaXBWV0htdmxHdGs5RDhfZ0I5SndSVEVBMmYwTmVfYUUtSGF3V0tpVXJVbVZVTjd5Zm1OLVJFaEU?oc=5)
 
 ---
 

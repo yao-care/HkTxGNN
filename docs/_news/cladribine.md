@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Cladribine 有什麼相關新聞？">
-<strong>Cladribine</strong> 目前有 <strong>43 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cladribine</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（43 則）
+## 相關新聞（44 則）
+
+### [改寫肝癌「絕症」宿命 陳智仁教授：用新科技為抗癌路劃出終點線](https://news.google.com/rss/articles/CBMisANBVV95cUxNd3lvam9Hc2F5RWRGNFhza29MM3VMVXR6SGhKcFhLTDN5akdtd2tIUEpKcGhkODhSbVNlUFg5clRCNkM4QVlVdjg0T0c3OGpadWhvRGlzbmljZGI5MkphVHpVYnFvV19Tc1NOeDVpRDhqUjJDdXl3bUlrcVdfNkg0X3lhR1ljdXJPcUxjQ18yVTU1UEZqM1lKS2xWX194aVJFdGdzSE5RZUgtZnZyY0djdjZvMTkyc2J6eWw4MWFVSkxrVXloN3ZRMHVkNEJYcGdzWkpQQTJQVlZ1MzhuM3d1a19lTkktYXNMeXZrUlJsTDN1SjJOWEY2N0F5WWV4Y3JjQnVPa2JrVmc1bmxaS25FWkZ5NFdTaWV2NHBLUDR5di1iYmhDU1JmUTlBQ0tFc1l4QlRLaElfOF9GVVhwM3JBdXZfSThVLXVhY3U5VmloRXlxN3VfbTAwSHlCVm16ay1ZWU53R3FDYzVyTURrVTN5WmFCeFF0SURUeXB0eTZmOWhhXzNkTWFvem9lYmdmUExUSXB1aWJtMEtJZC1HM3FvTUpBOTktMjZvZnlhUEdMSzU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMisANBVV95cUxNd3lvam9Hc2F5RWRGNFhza29MM3VMVXR6SGhKcFhLTDN5akdtd2tIUEpKcGhkODhSbVNlUFg5clRCNkM4QVlVdjg0T0c3OGpadWhvRGlzbmljZGI5MkphVHpVYnFvV19Tc1NOeDVpRDhqUjJDdXl3bUlrcVdfNkg0X3lhR1ljdXJPcUxjQ18yVTU1UEZqM1lKS2xWX194aVJFdGdzSE5RZUgtZnZyY0djdjZvMTkyc2J6eWw4MWFVSkxrVXloN3ZRMHVkNEJYcGdzWkpQQTJQVlZ1MzhuM3d1a19lTkktYXNMeXZrUlJsTDN1SjJOWEY2N0F5WWV4Y3JjQnVPa2JrVmc1bmxaS25FWkZ5NFdTaWV2NHBLUDR5di1iYmhDU1JmUTlBQ0tFc1l4QlRLaElfOF9GVVhwM3JBdXZfSThVLXVhY3U5VmloRXlxN3VfbTAwSHlCVm16ay1ZWU53R3FDYzVyTURrVTN5WmFCeFF0SURUeXB0eTZmOWhhXzNkTWFvem9lYmdmUExUSXB1aWJtMEtJZC1HM3FvTUpBOTktMjZvZnlhUEdMSzU?oc=5)
+
+---
 
 ### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHhXRGJGT2hQNThyNFJGZExCQnJtdWhtYl9RSEtQTmptQnMwWnFJU0x1dTlxZlFRdmNaZldBOVllNlRsZkV6VW9qdzBDTnJlU3ZldHBIcVdfaDc2U2VhMkFOMGszcm9QN083SXZYS0Y3aHZzMl93WEJBYXJCdkhWQmdGWnhWTk5seTNn?oc=5)
 

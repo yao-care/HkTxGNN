@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Telmisartan 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Telmisartan 相關新聞
@@ -43,6 +43,96 @@ last_modified_at: 2026-12-29
 
 ## 相關新聞（50 則）
 
+### [中醫大新竹附醫榮獲國家新創獎 AI完成腦出血量化分析](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KOGpMZXZ2NHFSY3ZWLVRRMzdLRWRmdnlLNDRGdDREZEVKWk8wVWFmNFFlNkZFVHljRGxncVFmXzFKMERUUWctZXlYamFPbWVrT3c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KOGpMZXZ2NHFSY3ZWLVRRMzdLRWRmdnlLNDRGdDREZEVKWk8wVWFmNFFlNkZFVHljRGxncVFmXzFKMERUUWctZXlYamFPbWVrT3c?oc=5)
+
+---
+
+### [Janet「80歲父平安夜腦出血」！友人靠「1動作」秒察覺救一命](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zY0owZXhhazhzOVkxNTlZQ1dldmc3SGg1NnhyUlJDWmQ2WElxYzFWQWxON0MyWVR1Q2lzSDdwYkJXbjI3TjFxc1pwWnZPdV9zQXgwMzRHeXZDNXhyclFRNw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zY0owZXhhazhzOVkxNTlZQ1dldmc3SGg1NnhyUlJDWmQ2WElxYzFWQWxON0MyWVR1Q2lzSDdwYkJXbjI3TjFxc1pwWnZPdV9zQXgwMzRHeXZDNXhyclFRNw?oc=5)
+
+---
+
+### [Janet父親平安夜突中風、腦出血！友人「1動作」機警救命她急返台淚謝| 影視 - 太報 TaiSounds](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iZjF6YlBFNVFHeVZIeFBVamlWNTF1RWliQTdoWkpFLThja0Zib1NROUk2d2xjLXZDSDU3a1lUdFA3Vi00YVp3RWFJWUt6dGhuT3F1bVJCR2Y3dzFxcWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [太報 TaiSounds](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iZjF6YlBFNVFHeVZIeFBVamlWNTF1RWliQTdoWkpFLThja0Zib1NROUk2d2xjLXZDSDU3a1lUdFA3Vi00YVp3RWFJWUt6dGhuT3F1bVJCR2Y3dzFxcWc?oc=5)
+
+---
+
+### [Janet爸爸突腦出血！她發現「1動作做不到」急送ICU搶命](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWRzlFMnR5V3ZlZ1JKNm9vdlBtYk9fUEQ4Q0JvTlBQbXFkaWJjWjV2dDd3ckN3dzZtLXg2Y0gtYmh2b2sySHRB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [東森電視](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWRzlFMnR5V3ZlZ1JKNm9vdlBtYk9fUEQ4Q0JvTlBQbXFkaWJjWjV2dDd3ckN3dzZtLXg2Y0gtYmh2b2sySHRB?oc=5)
+
+---
+
+### [Janet父親平安夜突中風、腦出血！友人靠「1動作」察覺異狀 最新病況曝光](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pZnBhTG1WeERUMEpvQ3doTzNjU1diWlpqNTJBbEtZcXV3RjJsQjNialFOOHZmbFY4X0hpd1RoSmcyZHp2OVlWZ2VsbE0zeVNueTdV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pZnBhTG1WeERUMEpvQ3doTzNjU1diWlpqNTJBbEtZcXV3RjJsQjNialFOOHZmbFY4X0hpd1RoSmcyZHp2OVlWZ2VsbE0zeVNueTdV?oc=5) · [鏡新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qeWhraU83MG1KamhISWdiZG03Z1JmWkZCUkp2RnpNWVRIUDlDUE9IT0htOXVPbHY0bDFWM0NIdkxPSG5qOUpTTjBXa0RrdzJIRUpmWWt5TEVIVjA?oc=5)
+
+---
+
+### [AI用5分鐘算出腦出血關鍵數據！中醫大新竹附醫奪國家新創獎雙料肯定](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YR3NGZHZ4YnJhQzFCQ0hSdXE0WTNqTnJjVEtEV0tnTVc0M2dWRUNPdm5PS0YzVjIxMWlkSngtRlVzeHJsRlp1YWt6TW1DTk5qZy1fRFpWMWhhbXBmM2ZBSDZfeEU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YR3NGZHZ4YnJhQzFCQ0hSdXE0WTNqTnJjVEtEV0tnTVc0M2dWRUNPdm5PS0YzVjIxMWlkSngtRlVzeHJsRlp1YWt6TW1DTk5qZy1fRFpWMWhhbXBmM2ZBSDZfeEU?oc=5)
+
+---
+
+### [父親高雄訪友「突中風腦出血」進加護病房 Janet海外急奔返台](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yWThCbmxfUFhYRUJ1ckZabUpHUzA4NERRd3RtRXdHR0FaWlJMWlJ6Y0pvLXdqeUNuLXZKb0dJa3NIQ2ZEbXowNGUxZG9vY0pwM0tGeUR3S191WDNKaS1rT2ZKejE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yWThCbmxfUFhYRUJ1ckZabUpHUzA4NERRd3RtRXdHR0FaWlJMWlJ6Y0pvLXdqeUNuLXZKb0dJa3NIQ2ZEbXowNGUxZG9vY0pwM0tGeUR3S191WDNKaS1rT2ZKejE?oc=5)
+
+---
+
+### [Janet爸突腦出血！靠「1動作」救命　她急返台嘆：長大最難是看父母變老](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wdWYydVA1VU5HTWFDaEdKOTY4VlNmS0stbnhGMmVWZnZRYncxQXNEc1BhUHNRMmZTU3JFOGdSclhLR1FjdzZraXVR0gFfQVVfeXFMT3FoVXFMN1VoQzdITHZMZTlCWXY0Y01tQWppNFRVeFZLX1p5RF9xdmVuZGdKUjMxanMxQXBJc0NUbE0zR0hfQ3J0dnE3cEd5UzcyUWFTc1hkNEgzVzNmejA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wdWYydVA1VU5HTWFDaEdKOTY4VlNmS0stbnhGMmVWZnZRYncxQXNEc1BhUHNRMmZTU3JFOGdSclhLR1FjdzZraXVR0gFfQVVfeXFMT3FoVXFMN1VoQzdITHZMZTlCWXY0Y01tQWppNFRVeFZLX1p5RF9xdmVuZGdKUjMxanMxQXBJc0NUbE0zR0hfQ3J0dnE3cEd5UzcyUWFTc1hkNEgzVzNmejA?oc=5)
+
+---
+
+### [Janet聖誕夜驚魂！8旬父「1動作」疑中風 及時送醫控制腦出血](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdmRRNHY4YktNTGpMX0lfdWFtaGUtMHN2T0w5STVMOUM3RURYVDZxYXVveFNSNjQ4d1BDeG5fbzh6aGRyQ2xwSzdXeXpTb0hCc2dwcXZiOE9sTFUxRVQtU1BMdnFFVllabXVROFhIM2tZaWxzM1V1YUFSNEJkM2FqRUV2REliSThpblE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdmRRNHY4YktNTGpMX0lfdWFtaGUtMHN2T0w5STVMOUM3RURYVDZxYXVveFNSNjQ4d1BDeG5fbzh6aGRyQ2xwSzdXeXpTb0hCc2dwcXZiOE9sTFUxRVQtU1BMdnFFVllabXVROFhIM2tZaWxzM1V1YUFSNEJkM2FqRUV2REliSThpblE?oc=5)
+
+---
+
 ### [酒測0.3還硬騎！機車撞輪椅雙雙倒地 老婦顱內出血、多處傷](https://news.google.com/rss/articles/CBMiYEFVX3lxTE16VVRJZGpyNDI2M3NrVHdWZURlTmdva3I4bEtEbjFHblJwOEtqRG1feHNOckxibGZKWFhRQVNPV2xvQ3JVenUzdVpEdEtDS2djaENVRkhjcFpRbFRLWVl1cQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">顱內出血</span>
@@ -63,6 +153,26 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [寒流襲心血管疾病風險增！國健署提醒護心4招 保暖.洗澡.三高要注意](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1YVB3Y1o3OUFzVVZHc21DdjNiNm5jSC10eENNakdKcEJvZTFPX241VHVadDdrZXFTSHJCdGU2cHFGb193NUZRQWdUVUNfV1M4eUVoWW1ZMA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1YVB3Y1o3OUFzVVZHc21DdjNiNm5jSC10eENNakdKcEJvZTFPX241VHVadDdrZXFTSHJCdGU2cHFGb193NUZRQWdUVUNfV1M4eUVoWW1ZMA?oc=5)
+
+---
+
+### [頭痛頭暈仍下田！77歲嬤跌落水溝竟是腦出血 醫籲「4症狀」快就醫](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91MzlGYkV5Y2h2RkUtOTZ0dWlUZHZJa1FJQUdYRDJyNEllUzNxTk1UTGZ1VjdiSGFpa2h0LVlqWnJjVDdneVhBR3lva1FuTGwwQ3YyM3Z3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">腦出血</span>
+
+<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91MzlGYkV5Y2h2RkUtOTZ0dWlUZHZJa1FJQUdYRDJyNEllUzNxTk1UTGZ1VjdiSGFpa2h0LVlqWnJjVDdneVhBR3lva1FuTGwwQ3YyM3Z3?oc=5)
+
+---
+
 ### [食木耳頭暈誤當中毒！內地男問AI被催快就醫 一查竟係顱內出血](https://news.google.com/rss/articles/CBMiswNBVV95cUxOaG1KTS1rNThHX3A0WWRYSzl4NVFOWTVaWmlMTHpkMk5TYzRYYm9uUG9zdnFTOGU4NDFNZGVPOFF6MEQybEdVU1RmMllmcWJOZXU2amdTWDRxZTE5YWd5a19LN2c1cUh1NThRb05QWDFhbVViXzlMNXFUWTVaU3VOUENSN3Y2VjFvSzhhalROLXFEY1BVbGVmQVZzWXpNdW5WM1BfX2JvdlhjMVVSdDM1QVJiVkZ6T3ZyNXZ4UElkazhrQTh5dzEtSWR6TnZxaEk5XzFsNEcydkV6TGVtRjViTXVXZzRtaWVzWDV2bUppeXl6SGNmcWx3ODZxUXcyU2hKOVlQS0xLSzE1LWtxQ29NRXFWRHFuZHdRc09MbFE2Y3NqTnhXQWowSTBRY2JhWDZwa0ZiNkdrNFVJNnVCQmRhdE1peWVlX2I5bHpMQThDRVh3bDZVZldaQ3BrWXpDNm51a2xkaEJmb0dmdnBJR1BFaWF1bi12cnEzdW1YUjljemdsbFFtWVc3UjlTYjMyVVNpUWF3dWpveFZCS0pjNXQtVGgxVE85R0pfcVRsU0NDQXdaWk0?oc=5)
 
 2026-12-28 <span class="news-indication-tag">顱內出血</span>
@@ -73,6 +183,26 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [討論牆 | 女星親弟旅日腦梗塞「暴瘦假牙脫落」近況曝光 醫藥費狂燒200萬 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDNkl0Z0RRMTFuSDE4aG5Cd1JuUFZQRk5mYmRHQ241bTFsTkZlYWFFM2hlVmJfWmtqUTlwdVkyWVBOMkpfSVpnR2tmMUlZZ3JiWEFhX195UDhfV0JyMUhqcENSVlk?oc=5)
+
+2026-12-27 <span class="news-indication-tag">腦梗塞</span>
+
+<span class="news-basis">對應：「腦梗塞」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDNkl0Z0RRMTFuSDE4aG5Cd1JuUFZQRk5mYmRHQ241bTFsTkZlYWFFM2hlVmJfWmtqUTlwdVkyWVBOMkpfSVpnR2tmMUlZZ3JiWEFhX195UDhfV0JyMUhqcENSVlk?oc=5)
+
+---
+
+### [低溫慎防心血管疾病 國健署提護心4招 洋蔥式穿搭、回暖再洗澡、胸痛速撥119](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfcjlOMmtydkpYaV9FUWw1U1k5TVBzM3dHRTJIdU0tTVRqRklHTGQtcFRwc0ZVQlZiMWpVNUo0UWx0ZFk1M2Z3SjlKQWwxZkE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfcjlOMmtydkpYaV9FUWw1U1k5TVBzM3dHRTJIdU0tTVRqRklHTGQtcFRwc0ZVQlZiMWpVNUo0UWx0ZFk1M2Z3SjlKQWwxZkE?oc=5)
+
+---
+
 ### [低溫慎防心血管疾病 國健署提護心4招 洋蔥式穿搭、回暖再洗澡、胸痛速撥119](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5YnFzRldVUEh5OEVfdVZWc3lFTmdTNFBQeS1tXy1JVHRaeG83VVhXTXBOVTRhdFpJY2paRnNfUWhnekNyRnBiNTRta3JHLUhaT2c?oc=5)
 
 2026-12-27 <span class="news-indication-tag">血管疾病</span>
@@ -80,6 +210,27 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「血管疾病」→ 原適應症</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5YnFzRldVUEh5OEVfdVZWc3lFTmdTNFBQeS1tXy1JVHRaeG83VVhXTXBOVTRhdFpJY2paRnNfUWhnekNyRnBiNTRta3JHLUhaT2c?oc=5)
+
+---
+
+### [【女星親弟旅日腦梗塞「暴瘦假牙脫落」近況曝光 醫藥費狂燒200萬】
+（#嘴邊肉）](https://news.google.com/rss/articles/CBMivwNBVV95cUxQM3ZwWUNoZGVKNkhoc3BxQXMzaWNDN1BfNnU1MDhTenJGX1hkNEYxRktOYzNlcENnVlVuQ25INUg5SFBCTmtJY3BYT2VaUnc2UjZCdkVIUGFyOHBwZm16Mkc5UUFubmdYLWJ3bWJqbnI5SERaWUpidlRkS0tBRUtiT3FsM3FmYXNpemRSemlKUzN6T21FUmFFd3lpaDFyZjlGeTluZ2VJQTVvc2dvUTEzcktlWFlOaXdhRGdhWEtxVG1DOWJpbUNaNmRBQzJ2bW53blp1QmU4cWkyNlNvZEFzUUh3VE5Xa1V4eXMtZzlLeUZ1R3FjZnNuWGh0X2pXb1RzR0NsWVZQYThjMENPTkhRLXNMTmcwcVBfMnZjcHNjWjBBWmhOaHpIbTN5a0xyUHRlSDhuaWhtZ05yWVhneVByWThGbjJBWDhWMTJNMlo0MGRjRVJDZ2JBVDl2N183MjY1Sy1OV3ItT1IxRGplX0tpYXFLNmM1UWh6SnpvMWNfN3RlS18zbndRRWtOd2JfV2FxTXRwQjUtT3psNWJTeDIxM29GMjFWSTJTMG5scUVHazJwQnk1VExEV29GOW9pTEU?oc=5)
+
+2026-12-27 <span class="news-indication-tag">腦梗塞</span>
+
+<span class="news-basis">對應：「腦梗塞」→ 原適應症</span>
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMivwNBVV95cUxQM3ZwWUNoZGVKNkhoc3BxQXMzaWNDN1BfNnU1MDhTenJGX1hkNEYxRktOYzNlcENnVlVuQ25INUg5SFBCTmtJY3BYT2VaUnc2UjZCdkVIUGFyOHBwZm16Mkc5UUFubmdYLWJ3bWJqbnI5SERaWUpidlRkS0tBRUtiT3FsM3FmYXNpemRSemlKUzN6T21FUmFFd3lpaDFyZjlGeTluZ2VJQTVvc2dvUTEzcktlWFlOaXdhRGdhWEtxVG1DOWJpbUNaNmRBQzJ2bW53blp1QmU4cWkyNlNvZEFzUUh3VE5Xa1V4eXMtZzlLeUZ1R3FjZnNuWGh0X2pXb1RzR0NsWVZQYThjMENPTkhRLXNMTmcwcVBfMnZjcHNjWjBBWmhOaHpIbTN5a0xyUHRlSDhuaWhtZ05yWVhneVByWThGbjJBWDhWMTJNMlo0MGRjRVJDZ2JBVDl2N183MjY1Sy1OV3ItT1IxRGplX0tpYXFLNmM1UWh6SnpvMWNfN3RlS18zbndRRWtOd2JfV2FxTXRwQjUtT3psNWJTeDIxM29GMjFWSTJTMG5scUVHazJwQnk1VExEV29GOW9pTEU?oc=5)
+
+---
+
+### [女星親弟旅日腦梗塞「暴瘦假牙脫落」近況曝光　醫藥費狂燒200萬 - ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zcmpOU295MjJfS29sdExXckplX19sWTIwN2pudVVCQ0dPc2lLbnhjLTc2MVB2b0VReWYwc3hjOGZ5Ml9YRnQtRWtjY1Z0UdIBTEFVX3lxTE5qNW13ZGVjVnYwN3FKTjZ1NG9ZWjhUdE41UXZwWmVpeGpRQUc2ZFhKX2xndmdLNWRxd3dScVBUSHRDbklnd2dIcC1jMVM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">腦梗塞</span>
+
+<span class="news-basis">對應：「腦梗塞」→ 原適應症</span>
+
+來源: [ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zcmpOU295MjJfS29sdExXckplX19sWTIwN2pudVVCQ0dPc2lLbnhjLTc2MVB2b0VReWYwc3hjOGZ5Ml9YRnQtRWtjY1Z0UdIBTEFVX3lxTE5qNW13ZGVjVnYwN3FKTjZ1NG9ZWjhUdE41UXZwWmVpeGpRQUc2ZFhKX2xndmdLNWRxd3dScVBUSHRDbklnd2dIcC1jMVM?oc=5)
 
 ---
 
@@ -170,6 +321,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16eDR5QUhYVVJ2dWkxZExvMnRqMmw3ZmcwTjlmNnNSc1AtSnJkRlVyTVlWQXBMdnFfbjd1SjhRUDQwMmpZS3JobDR0RHJ5U3N4NENmbnZZVzFiV1RScG9kWF9malM?oc=5)
+
+---
+
+### [連假氣溫驟降別大意 心血管疾病年奪3.5萬命 - 客新聞 HakkaNews](https://news.google.com/rss/articles/CBMiUEFVX3lxTE45T1J0QkhXcktrY3BkbXBWbENCNDB3QW5SRnI0UE5Qel9pV2pDRnFRXy1KM3Q1dE0xb2Q4UWFNZEZGVDhZVHNCaG9OVVdkVEpV?oc=5)
+
+2026-12-25 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [客新聞 HakkaNews](https://news.google.com/rss/articles/CBMiUEFVX3lxTE45T1J0QkhXcktrY3BkbXBWbENCNDB3QW5SRnI0UE5Qel9pV2pDRnFRXy1KM3Q1dE0xb2Q4UWFNZEZGVDhZVHNCaG9OVVdkVEpV?oc=5)
 
 ---
 
@@ -380,167 +541,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxNajVSOGI1Y04wT3hpbnpHQ1A1UzdIY3VsT0N2blFzVjUzYWMxbGVRdDVjUElHTUJQUXNGRUowOGxmRHMtYUZEb1FjOHVBbVUxZ3RUY1ByZ042X0lYZ3hIRy1VT0RBbVIyR2JQb2FPSi1kTUlHMWJ2REM0Rkg4ZENiZTJoX0ZDRTNmTUhDa3pHVTlQMWk5T3FPWXNnMk9iaG1uRjY2ZXk2N3loeWo3OEVqbTFlbXlhNS0yTjlOejVHaXZLNTBzX25nanMwZWZRZGpqZXlxT1VwUXNkNWlGdDZCQklyNW1iYUlqTUFnNjdqQV83UW45d185dTdnUDAwLTVfTXR3Z1g1NFhyUUQyMmtnWEVXSmhmR2s1SkpPM3BaU21kcmJiLTVXNzBfV3lreVhIUDJ6dVVULTkxUmJZSHNwNkpNU3NkcndSb1hpY2NJQmR0WWRhSHI2YmRLOEI4Q1FMQjhNNHU0RUlKOHJCVTZBUFFOM2NiZkplVjdHQmdLV0MtXzBvaUpLZWRyR0oxVTF1alkwMF9reTQtUQ?oc=5)
-
----
-
-### [天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
-
----
-
-### [討論牆 | 台灣最美風景！清寒學霸考上台中一中突腦出血癱瘓…1天湧入2400萬善款 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CTGlGSUpHQldlSTRtWjBZRExvaHpZODlOc1UwMm1nUE93SDFnMlRsRklCVjRRc2FUMFBZSHZxTlBSYUZzcmdZOEFxcFRaQWNlVmMwa3E0cm5nWUw5ZnlUa1gtdzg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腦出血</span>
-
-<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CTGlGSUpHQldlSTRtWjBZRExvaHpZODlOc1UwMm1nUE93SDFnMlRsRklCVjRRc2FUMFBZSHZxTlBSYUZzcmdZOEFxcFRaQWNlVmMwa3E0cm5nWUw5ZnlUa1gtdzg?oc=5)
-
----
-
-### [討論牆 | 父子強闖進屋討債找錯人 女屋主被活活氣到「腦出血死亡」 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8za0Jrc04zTWJydjdCcHo5bTVjSHk4T2FUQVVpZS1EbGtPcnpWNWx2SHBKOUgxTUxPdXBiTmxWWmJSQWxnYW9wZHIyMWVCX2tOZDRhWDFpUzBBU0dLSGJaVTRzY2I?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腦出血</span>
-
-<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8za0Jrc04zTWJydjdCcHo5bTVjSHk4T2FUQVVpZS1EbGtPcnpWNWx2SHBKOUgxTUxPdXBiTmxWWmJSQWxnYW9wZHIyMWVCX2tOZDRhWDFpUzBBU0dLSGJaVTRzY2I?oc=5)
-
----
-
-### [討論牆 | 心血管疾病「年輕化」？4旬男心肌梗塞住加護 醫一看嘆：全身乾癬未治療 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZEo0T3FkdENoTF9aWmNxd0MxRU14bWhUXzdxYTJILU9jd0Y5a0pnN2ZXOVZVSDN3ZWFhQXhDYjc5R2lvY3VHbUNYOTdIelhGd3V3VUZpZ3hVaGlKOUJTNElMMlI?oc=5)
-
-2026-12-11 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZEo0T3FkdENoTF9aWmNxd0MxRU14bWhUXzdxYTJILU9jd0Y5a0pnN2ZXOVZVSDN3ZWFhQXhDYjc5R2lvY3VHbUNYOTdIelhGd3V3VUZpZ3hVaGlKOUJTNElMMlI?oc=5)
-
----
-
-### [父子強闖進屋討債找錯人 女屋主被活活氣到「腦出血死亡」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XZEpFeXowaDRyOE1DZWxEaTZsaXo4SUlJOTFPcDM5VkZzc2hLSC0xZGE1a2JTcnYyWGJfU1RSMHNBTnVtSVlBUnlmbzZMWHllYjZv?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腦出血</span>
-
-<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
-
-來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XZEpFeXowaDRyOE1DZWxEaTZsaXo4SUlJOTFPcDM5VkZzc2hLSC0xZGE1a2JTcnYyWGJfU1RSMHNBTnVtSVlBUnlmbzZMWHllYjZv?oc=5)
-
----
-
-### [食品包裝與加工化學物恐傷心血管 法國大型研究示警高血壓風險增14% - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPQUdQaGtuM0IzVlNVY3VSSjl5OFhkU2R3eGVQc2dvb3d1TDdnMWRtOEhvTlRNQTFWUXQ1ZlIzenFqbzBpZkdQenB1Ql9BOVl3cXRRMDZ5aGxndHl2bjZfLV9vY3hLQ1ppaFhlMDJxbTFVX3FnMDJxUjVKNnkzSElmQW1ZMVRvR3lIWmV0eF9NTEpCbWpRdUo2VVZCZHRGclEwdFNnVXRNUHdQRGh6bEhad3NCclFoWEZ2Q3dqOVd4ZW5QQ1ZtbUd1SmpRbkREZTNwV2dodGNCelFxOWpDQzFZb0FOTmRyR0lPM0lwU2NJRnVoVkZBZmVTU2hWMkdxNUM1Qy1sdU1NZUpHZl9fdnk2ZzhPcy1GdWRiS0stOVRLZzJYUWJGVjdXN2tKTld0UzNDQkV1Q2RuXzRUZ2JXR0pRQXRETExvd1Nmb2R6Z0F6UERCaHhfNFBobG9ScHJTVGt4LVdiM0poVzNnUG9tQ0FfVkdxTjd1d1cwVTNuR3BzcDVOZDlZZ0RVbkxVajVyYlpzR2xfRXhObW1kSFlPbnpONDVmTHQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPQUdQaGtuM0IzVlNVY3VSSjl5OFhkU2R3eGVQc2dvb3d1TDdnMWRtOEhvTlRNQTFWUXQ1ZlIzenFqbzBpZkdQenB1Ql9BOVl3cXRRMDZ5aGxndHl2bjZfLV9vY3hLQ1ppaFhlMDJxbTFVX3FnMDJxUjVKNnkzSElmQW1ZMVRvR3lIWmV0eF9NTEpCbWpRdUo2VVZCZHRGclEwdFNnVXRNUHdQRGh6bEhad3NCclFoWEZ2Q3dqOVd4ZW5QQ1ZtbUd1SmpRbkREZTNwV2dodGNCelFxOWpDQzFZb0FOTmRyR0lPM0lwU2NJRnVoVkZBZmVTU2hWMkdxNUM1Qy1sdU1NZUpHZl9fdnk2ZzhPcy1GdWRiS0stOVRLZzJYUWJGVjdXN2tKTld0UzNDQkV1Q2RuXzRUZ2JXR0pRQXRETExvd1Nmb2R6Z0F6UERCaHhfNFBobG9ScHJTVGt4LVdiM0poVzNnUG9tQ0FfVkdxTjd1d1cwVTNuR3BzcDVOZDlZZ0RVbkxVajVyYlpzR2xfRXhObW1kSFlPbnpONDVmTHQ?oc=5)
-
----
-
-### [心血管疾病「年輕化」？4旬男心肌梗塞住加護 醫一看嘆：全身乾癬未治療](https://news.google.com/rss/articles/CBMiTEFVX3lxTE02YkV2SDRGdVlycUFFYkJIeDc2bGppUnNCRGtpZ1BIanRldHFmVjkxbGtvTzktRENRUmt1VldGSFJ6WUl5OFUzeC1XYWE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE02YkV2SDRGdVlycUFFYkJIeDc2bGppUnNCRGtpZ1BIanRldHFmVjkxbGtvTzktRENRUmt1VldGSFJ6WUl5OFUzeC1XYWE?oc=5)
-
----
-
-### [【陸女在日本遭陌生男「暴打、連踹頭部」 家屬崩潰：腦出血還沒醒】
-走在路上就被打...  （#起啵）](https://news.google.com/rss/articles/CBMihARBVV95cUxNRGtBYU5XUWsyUVhaYk4zZTc5Z3dST3VETnNlUEtaZHpsZkJCbmc0dlpOb2ZDbmItT1pEa3c0QkxFM1RqT0EtYlRGSHZaNDNkaTE0a1l1Rldxb2hOYzRGb1pSV1lHUlY0anp2WG5IWVlic3JIZXpHNVhHZTFtMkNMRnRTbFktUlRrVWlWakJNOGd3alNwU1llNGppZ1k4U05GdnIxaEhYUTZuZGlCWENTRlc2QU1YSHhvVzFIVXdveHViMVdHNkxCaE8wMzZJZWJ6SUh3S1U0NUJhbjhzR0k1SGZEc0VvSGFSU1ZxUFVXSGxLb0FSVjhjWFdMVDRYQzFDVzlxYTFlcDNNdzVubXBueThGb1hiWG41YTBURWpyY21zdC16S1VsTlFuNkthOU55ZG0xQUhBa1NHSm8tdnR5OERweEZLdkl5V0IwTHVRWEZmMmpmRUYybmpTd056NHpCVFFrMjFnYkFXSTlWSWRHejlNM093LU9sbGlDeUs3cFlYVXdrdXVVME9XNG9pM01RWm9pYnBPYVZ2Vlg2ZnZ6eEdBNW1UYllndzAxN1U3c0t4c2JQTXVrb2twSGRsbUJ2X0FHWUxMSTM1UFRrZTFQYlRuSXg4Nmo1TnRIam9nWjkweEdubk1pZ05NN1FHM1J0LU04aTU4aXFXWDBxbFZ3MnJHa1Q?oc=5)
-
-2026-12-10 <span class="news-indication-tag">腦出血</span>
-
-<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
-
-來源: [Facebook](https://news.google.com/rss/articles/CBMihARBVV95cUxNRGtBYU5XUWsyUVhaYk4zZTc5Z3dST3VETnNlUEtaZHpsZkJCbmc0dlpOb2ZDbmItT1pEa3c0QkxFM1RqT0EtYlRGSHZaNDNkaTE0a1l1Rldxb2hOYzRGb1pSV1lHUlY0anp2WG5IWVlic3JIZXpHNVhHZTFtMkNMRnRTbFktUlRrVWlWakJNOGd3alNwU1llNGppZ1k4U05GdnIxaEhYUTZuZGlCWENTRlc2QU1YSHhvVzFIVXdveHViMVdHNkxCaE8wMzZJZWJ6SUh3S1U0NUJhbjhzR0k1SGZEc0VvSGFSU1ZxUFVXSGxLb0FSVjhjWFdMVDRYQzFDVzlxYTFlcDNNdzVubXBueThGb1hiWG41YTBURWpyY21zdC16S1VsTlFuNkthOU55ZG0xQUhBa1NHSm8tdnR5OERweEZLdkl5V0IwTHVRWEZmMmpmRUYybmpTd056NHpCVFFrMjFnYkFXSTlWSWRHejlNM093LU9sbGlDeUs3cFlYVXdrdXVVME9XNG9pM01RWm9pYnBPYVZ2Vlg2ZnZ6eEdBNW1UYllndzAxN1U3c0t4c2JQTXVrb2twSGRsbUJ2X0FHWUxMSTM1UFRrZTFQYlRuSXg4Nmo1TnRIam9nWjkweEdubk1pZ05NN1FHM1J0LU04aTU4aXFXWDBxbFZ3MnJHa1Q?oc=5)
-
----
-
-### [討論牆 | 大掃除用力搬重物，1小時內腦出血風險增6成！醫揭歲末10大中風誘因 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE42Tnc2MWRpOC1TeXp6WFVoc3pyUHJ5eTAtaEk0aEVsQXRLNXJoSk11bFdMaE1pNnNPTGZwdWlpRWlxYUthYWFyYW5WemF0VFVqVFMxamNLTjJLNFZzWXZnYzZwTlo?oc=5)
-
-2026-12-10 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦出血</span>
-
-<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE42Tnc2MWRpOC1TeXp6WFVoc3pyUHJ5eTAtaEk0aEVsQXRLNXJoSk11bFdMaE1pNnNPTGZwdWlpRWlxYUthYWFyYW5WemF0VFVqVFMxamNLTjJLNFZzWXZnYzZwTlo?oc=5)
-
----
-
-### [6旬中國婦遭日男暴打！當街踹頭腦出血命危 嫌辯「以為被偷拍」家屬傻眼：她不太用手機 - FTNN 新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE91SzZCUEQtUVRnWjlEZXNIRzZuN2x1cHl2bFp0NDRIS25TR0QwNW9xQnVrb3FRSDBUdWtKZG8zNksydjdXdWd0QTJYTQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">腦出血</span>
-
-<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
-
-來源: [FTNN 新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE91SzZCUEQtUVRnWjlEZXNIRzZuN2x1cHl2bFp0NDRIS25TR0QwNW9xQnVrb3FRSDBUdWtKZG8zNksydjdXdWd0QTJYTQ?oc=5)
-
----
-
-### [圍毆梁傑財致死17歲嫌曾7度被捕13歲少年曾揍街友釀腦出血- 國際](https://news.google.com/rss/articles/CBMibkFVX3lxTE5RQzBsSVZpTVJqa1FWemRrY2ZUd3QzeUI5TnA1VmpIMGh2RlRnSmp4NkhQZTFaRDBqU0MyaFpETS01RUthcFV0aDNtYW9BMEk5RVh6TjM2U1plc1VBNFJBRGZocWxyemNUZFlneUZ3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">腦出血</span>
-
-<span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5RQzBsSVZpTVJqa1FWemRrY2ZUd3QzeUI5TnA1VmpIMGh2RlRnSmp4NkhQZTFaRDBqU0MyaFpETS01RUthcFV0aDNtYW9BMEk5RVh6TjM2U1plc1VBNFJBRGZocWxyemNUZFlneUZ3?oc=5)
-
----
-
-### [社區藥物名冊本月底推出共涵蓋151項藥物覆蓋糖尿病、高血壓、慢性乙型肝炎、骨質疏鬆、甲狀腺疾病、眼科及皮膚科等](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOS2N5TWpfbVhVWGFiWURUdnF5MFVtNnVhVTNGYjI3UnJDdDItb1hzTUs1ZmN2VXpSbUxGb01yUW9DSXdTTnFHZjVySEplbGNGVjF4bGhwa09TR3lKN0JVVV9HZjdmQk90Qm94a1psVEtoMFQ4S3NpbHY1bWUzeGxVNGhnZ0xUZnpqcDdfS2FDSThXX1QtWnQ1SGlDZmFFU2FiRkFxMjVZY0haeEdCaEJnSHc1NHZ3ZXo1b1hGM0tqQTJBRUdOcUJNVm1HZnJES0VvM3B2NGhZT3ZfR3VSSVU0NXV2Qnp6MTIxcFByRjBmWFVMSkhTNXVVV1JZVUlFNTVfQ0ZQWXpfU2pqbWlZcFI1RC1xakxxT0RiOUg2UVVMODcyMXlIdGtUYlBqWTQ1OVltRVphOVVVRXVnUXRVT0Y4WDh5SnNxOGw3blExZ0FkOWZnWk0?oc=5)
-
-2026-12-10 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">骨質疏鬆</span> <span class="news-indication-tag">慢性乙型肝炎</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [healthyD](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOS2N5TWpfbVhVWGFiWURUdnF5MFVtNnVhVTNGYjI3UnJDdDItb1hzTUs1ZmN2VXpSbUxGb01yUW9DSXdTTnFHZjVySEplbGNGVjF4bGhwa09TR3lKN0JVVV9HZjdmQk90Qm94a1psVEtoMFQ4S3NpbHY1bWUzeGxVNGhnZ0xUZnpqcDdfS2FDSThXX1QtWnQ1SGlDZmFFU2FiRkFxMjVZY0haeEdCaEJnSHc1NHZ3ZXo1b1hGM0tqQTJBRUdOcUJNVm1HZnJES0VvM3B2NGhZT3ZfR3VSSVU0NXV2Qnp6MTIxcFByRjBmWFVMSkhTNXVVV1JZVUlFNTVfQ0ZQWXpfU2pqbWlZcFI1RC1xakxxT0RiOUg2UVVMODcyMXlIdGtUYlBqWTQ1OVltRVphOVVVRXVnUXRVT0Y4WDh5SnNxOGw3blExZ0FkOWZnWk0?oc=5)
-
----
-
-### [英國失智症死亡人數25年暴增1.65倍 心血管疾病反降半 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxPMFBfYXZLdFJFU19mN2tHU1A3VGtXT0d2R2Y1SFZvUEFrQ1htaDJRX3dzMWxZaWdKdjVKdi03UHJvdUVBUkc2Rnh0R2REeUdiWEtDMVFiY2NZODhiQTUxTkpfTVNwaHh5VFFaYUNvZVpyMzRua19LTkhsdzFwVmNaUjJuUTBOVTFjMWRPUFZRVl93S3BrSU9GcU1qVEtER2Nnb0pocDlkLXdQdUZQRFBmSDdpQW9lNldSdGx6Z1VaT0FmRTAwb29BNFQwREhvQ1VHd1JsWUp0NUFRQmhlSUljMks3MGR0R3F3M1RtTmJoemhZcF8yUWQyZk12a0VuZmRGWnUxdjVDUDNWbDlIaHZfaUFkTkNab2xJZlNTQnhsVkViWGN1N044V1NQeENMZw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxPMFBfYXZLdFJFU19mN2tHU1A3VGtXT0d2R2Y1SFZvUEFrQ1htaDJRX3dzMWxZaWdKdjVKdi03UHJvdUVBUkc2Rnh0R2REeUdiWEtDMVFiY2NZODhiQTUxTkpfTVNwaHh5VFFaYUNvZVpyMzRua19LTkhsdzFwVmNaUjJuUTBOVTFjMWRPUFZRVl93S3BrSU9GcU1qVEtER2Nnb0pocDlkLXdQdUZQRFBmSDdpQW9lNldSdGx6Z1VaT0FmRTAwb29BNFQwREhvQ1VHd1JsWUp0NUFRQmhlSUljMks3MGR0R3F3M1RtTmJoemhZcF8yUWQyZk12a0VuZmRGWnUxdjVDUDNWbDlIaHZfaUFkTkNab2xJZlNTQnhsVkViWGN1N044V1NQeENMZw?oc=5)
-
----
-
-### [英國失智症死亡人數25年暴增1.65倍 心血管疾病反降半 - LIFE 生活網](https://news.google.com/rss/articles/CBMiywJBVV95cUxOVndXUzYtWEZKelNUUmd4RERTMlVOMFJ0RnZFZktqVjdvVHhUQlR1QlRvTDBFVDFnMzg1VjVOWnNaQjc1b1F0eUdpUC1YMW9US3lGcDlWcmFnMWZVM0FZZTZtNm82SV9GS0xOTmFiR200Wm91VmxMUGVoTWdWa0VidVFSY25HVUF6c2d0MjlEc1Q4akJJdDF3c29WRlU5YnNlWG1WMHJybEhuM0RLV1Jldi1pRU1qN204Ym9tdjNvZjg1SFc3eV9kaFNleTE1TXdsUkxEVUM2R0NsMm9iWlV6QU01dWhyZ08wOEpUa1RwSk95ZWVGRTk1RHU4YVZ4UVZZNnFQR1VQVVdwVFc4SmJHbmZvWGxub05vMV9qRjF3ZHB0WTk0OElLekxVNmpIcjJRRHRIcmhUaDVRcXh5bDc2TEpMYmQtakdxMjNV?oc=5)
-
-2026-12-10 <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiywJBVV95cUxOVndXUzYtWEZKelNUUmd4RERTMlVOMFJ0RnZFZktqVjdvVHhUQlR1QlRvTDBFVDFnMzg1VjVOWnNaQjc1b1F0eUdpUC1YMW9US3lGcDlWcmFnMWZVM0FZZTZtNm82SV9GS0xOTmFiR200Wm91VmxMUGVoTWdWa0VidVFSY25HVUF6c2d0MjlEc1Q4akJJdDF3c29WRlU5YnNlWG1WMHJybEhuM0RLV1Jldi1pRU1qN204Ym9tdjNvZjg1SFc3eV9kaFNleTE1TXdsUkxEVUM2R0NsMm9iWlV6QU01dWhyZ08wOEpUa1RwSk95ZWVGRTk1RHU4YVZ4UVZZNnFQR1VQVVdwVFc4SmJHbmZvWGxub05vMV9qRjF3ZHB0WTk0OElLekxVNmpIcjJRRHRIcmhUaDVRcXh5bDc2TEpMYmQtakdxMjNV?oc=5)
-
----
-
-### [【QITC 2026 入圍大賞】守護健康品質！偵脈科技推動血管疾病早篩、奧曜科技精準解讀健檢報告](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43dWZSbGlXV2tQcFNXek5VZ19obkszMW5RX2FGMG1OZ3BRRjc4RDJuVU44c1NFR3pxVHVoemt0UVhWOHowLVE0ejVhbmpzaTRsbjVhc0J2Z05HWVBMc0E?oc=5)
-
-2026-12-09 <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
-
-來源: [數位時代](https://news.google.com/rss/articles/CBMiXkFVX3lxTE43dWZSbGlXV2tQcFNXek5VZ19obkszMW5RX2FGMG1OZ3BRRjc4RDJuVU44c1NFR3pxVHVoemt0UVhWOHowLVE0ejVhbmpzaTRsbjVhc0J2Z05HWVBMc0E?oc=5)
-
----
-
-### [食品包裝污染物與高血壓、糖尿病及心血管疾病相關 - 新聞與統計](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
-
-2026-12-08 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">糖尿病</span> <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症；「血管疾病」→ 原適應症</span>
-
-來源: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjVlMmdkYjNyU1N3blBZWm5HQzg0ME5DbF9ZM3RfUzJGZVRkZXBBSFNGMDVvY1lzVko0aXFIZDVpRHJpeHVMQU5sbW40RDlMc3BrUVdySFVlaGZmaUw0Y1dHbGxnbVZQM0FuMFN0cGgxYlF6ekNOVFowUURSYnNGbVdfZ1hMOVBHUjZFSDJqNUk1dWU1QmJ3MFJhOEVJbC1KR21tSklsYVVJOVFBMVBNVzdSZ25RMUFVQjNnUTB3ZUtOZDAwWWs3WnpxX1REYU9V?oc=5)
 
 ---
 

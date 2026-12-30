@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "顱內出血 (intracerebral hemorrhage) 相關新聞"
+title: "腦出血 (intracerebral hemorrhage) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "顱內出血 (intracerebral hemorrhage) 的相關健康新聞報導。22 則新聞、3 個相關藥物。"
+description: "腦出血 (intracerebral hemorrhage) 的相關健康新聞報導。32 則新聞、3 個相關藥物。"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
-# 顱內出血 (intracerebral hemorrhage) 相關新聞
+# 腦出血 (intracerebral hemorrhage) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="顱內出血 (intracerebral hemorrhage) 有什麼相關新聞？">
-<strong>顱內出血 (intracerebral hemorrhage)</strong> 目前有 <strong>22 則</strong>相關新聞報導，3 個相關藥物。
+<p class="key-answer" data-question="腦出血 (intracerebral hemorrhage) 有什麼相關新聞？">
+<strong>腦出血 (intracerebral hemorrhage)</strong> 目前有 <strong>32 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「顱內出血」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腦出血」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,79 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（32 則）
+
+### [中醫大新竹附醫榮獲國家新創獎 AI完成腦出血量化分析](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KOGpMZXZ2NHFSY3ZWLVRRMzdLRWRmdnlLNDRGdDREZEVKWk8wVWFmNFFlNkZFVHljRGxncVFmXzFKMERUUWctZXlYamFPbWVrT3c?oc=5)
+
+2026-12-30
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KOGpMZXZ2NHFSY3ZWLVRRMzdLRWRmdnlLNDRGdDREZEVKWk8wVWFmNFFlNkZFVHljRGxncVFmXzFKMERUUWctZXlYamFPbWVrT3c?oc=5)
+
+---
+
+### [Janet「80歲父平安夜腦出血」！友人靠「1動作」秒察覺救一命](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zY0owZXhhazhzOVkxNTlZQ1dldmc3SGg1NnhyUlJDWmQ2WElxYzFWQWxON0MyWVR1Q2lzSDdwYkJXbjI3TjFxc1pwWnZPdV9zQXgwMzRHeXZDNXhyclFRNw?oc=5)
+
+2026-12-30
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zY0owZXhhazhzOVkxNTlZQ1dldmc3SGg1NnhyUlJDWmQ2WElxYzFWQWxON0MyWVR1Q2lzSDdwYkJXbjI3TjFxc1pwWnZPdV9zQXgwMzRHeXZDNXhyclFRNw?oc=5)
+
+---
+
+### [Janet父親平安夜突中風、腦出血！友人「1動作」機警救命她急返台淚謝| 影視 - 太報 TaiSounds](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iZjF6YlBFNVFHeVZIeFBVamlWNTF1RWliQTdoWkpFLThja0Zib1NROUk2d2xjLXZDSDU3a1lUdFA3Vi00YVp3RWFJWUt6dGhuT3F1bVJCR2Y3dzFxcWc?oc=5)
+
+2026-12-30
+
+來源: [太報 TaiSounds](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iZjF6YlBFNVFHeVZIeFBVamlWNTF1RWliQTdoWkpFLThja0Zib1NROUk2d2xjLXZDSDU3a1lUdFA3Vi00YVp3RWFJWUt6dGhuT3F1bVJCR2Y3dzFxcWc?oc=5)
+
+---
+
+### [Janet爸爸突腦出血！她發現「1動作做不到」急送ICU搶命](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWRzlFMnR5V3ZlZ1JKNm9vdlBtYk9fUEQ4Q0JvTlBQbXFkaWJjWjV2dDd3ckN3dzZtLXg2Y0gtYmh2b2sySHRB?oc=5)
+
+2026-12-30
+
+來源: [東森電視](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWRzlFMnR5V3ZlZ1JKNm9vdlBtYk9fUEQ4Q0JvTlBQbXFkaWJjWjV2dDd3ckN3dzZtLXg2Y0gtYmh2b2sySHRB?oc=5)
+
+---
+
+### [Janet父親平安夜突中風、腦出血！友人靠「1動作」察覺異狀 最新病況曝光](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pZnBhTG1WeERUMEpvQ3doTzNjU1diWlpqNTJBbEtZcXV3RjJsQjNialFOOHZmbFY4X0hpd1RoSmcyZHp2OVlWZ2VsbE0zeVNueTdV?oc=5)
+
+2026-12-30
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pZnBhTG1WeERUMEpvQ3doTzNjU1diWlpqNTJBbEtZcXV3RjJsQjNialFOOHZmbFY4X0hpd1RoSmcyZHp2OVlWZ2VsbE0zeVNueTdV?oc=5) · [鏡新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qeWhraU83MG1KamhISWdiZG03Z1JmWkZCUkp2RnpNWVRIUDlDUE9IT0htOXVPbHY0bDFWM0NIdkxPSG5qOUpTTjBXa0RrdzJIRUpmWWt5TEVIVjA?oc=5)
+
+---
+
+### [AI用5分鐘算出腦出血關鍵數據！中醫大新竹附醫奪國家新創獎雙料肯定](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YR3NGZHZ4YnJhQzFCQ0hSdXE0WTNqTnJjVEtEV0tnTVc0M2dWRUNPdm5PS0YzVjIxMWlkSngtRlVzeHJsRlp1YWt6TW1DTk5qZy1fRFpWMWhhbXBmM2ZBSDZfeEU?oc=5)
+
+2026-12-30
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YR3NGZHZ4YnJhQzFCQ0hSdXE0WTNqTnJjVEtEV0tnTVc0M2dWRUNPdm5PS0YzVjIxMWlkSngtRlVzeHJsRlp1YWt6TW1DTk5qZy1fRFpWMWhhbXBmM2ZBSDZfeEU?oc=5)
+
+---
+
+### [父親高雄訪友「突中風腦出血」進加護病房 Janet海外急奔返台](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yWThCbmxfUFhYRUJ1ckZabUpHUzA4NERRd3RtRXdHR0FaWlJMWlJ6Y0pvLXdqeUNuLXZKb0dJa3NIQ2ZEbXowNGUxZG9vY0pwM0tGeUR3S191WDNKaS1rT2ZKejE?oc=5)
+
+2026-12-30
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yWThCbmxfUFhYRUJ1ckZabUpHUzA4NERRd3RtRXdHR0FaWlJMWlJ6Y0pvLXdqeUNuLXZKb0dJa3NIQ2ZEbXowNGUxZG9vY0pwM0tGeUR3S191WDNKaS1rT2ZKejE?oc=5)
+
+---
+
+### [Janet爸突腦出血！靠「1動作」救命　她急返台嘆：長大最難是看父母變老](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wdWYydVA1VU5HTWFDaEdKOTY4VlNmS0stbnhGMmVWZnZRYncxQXNEc1BhUHNRMmZTU3JFOGdSclhLR1FjdzZraXVR0gFfQVVfeXFMT3FoVXFMN1VoQzdITHZMZTlCWXY0Y01tQWppNFRVeFZLX1p5RF9xdmVuZGdKUjMxanMxQXBJc0NUbE0zR0hfQ3J0dnE3cEd5UzcyUWFTc1hkNEgzVzNmejA?oc=5)
+
+2026-12-30
+
+來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wdWYydVA1VU5HTWFDaEdKOTY4VlNmS0stbnhGMmVWZnZRYncxQXNEc1BhUHNRMmZTU3JFOGdSclhLR1FjdzZraXVR0gFfQVVfeXFMT3FoVXFMN1VoQzdITHZMZTlCWXY0Y01tQWppNFRVeFZLX1p5RF9xdmVuZGdKUjMxanMxQXBJc0NUbE0zR0hfQ3J0dnE3cEd5UzcyUWFTc1hkNEgzVzNmejA?oc=5)
+
+---
+
+### [Janet聖誕夜驚魂！8旬父「1動作」疑中風 及時送醫控制腦出血](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdmRRNHY4YktNTGpMX0lfdWFtaGUtMHN2T0w5STVMOUM3RURYVDZxYXVveFNSNjQ4d1BDeG5fbzh6aGRyQ2xwSzdXeXpTb0hCc2dwcXZiOE9sTFUxRVQtU1BMdnFFVllabXVROFhIM2tZaWxzM1V1YUFSNEJkM2FqRUV2REliSThpblE?oc=5)
+
+2026-12-30
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdmRRNHY4YktNTGpMX0lfdWFtaGUtMHN2T0w5STVMOUM3RURYVDZxYXVveFNSNjQ4d1BDeG5fbzh6aGRyQ2xwSzdXeXpTb0hCc2dwcXZiOE9sTFUxRVQtU1BMdnFFVllabXVROFhIM2tZaWxzM1V1YUFSNEJkM2FqRUV2REliSThpblE?oc=5)
+
+---
 
 ### [酒測0.3還硬騎！機車撞輪椅雙雙倒地 老婦顱內出血、多處傷](https://news.google.com/rss/articles/CBMiYEFVX3lxTE16VVRJZGpyNDI2M3NrVHdWZURlTmdva3I4bEtEbjFHblJwOEtqRG1feHNOckxibGZKWFhRQVNPV2xvQ3JVenUzdVpEdEtDS2djaENVRkhjcFpRbFRLWVl1cQ?oc=5)
 
@@ -47,6 +119,14 @@ last_modified_at: 2026-12-29
 2026-12-28
 
 來源: [巴士的報](https://news.google.com/rss/articles/CBMi5wJBVV95cUxOWmFHS3Q4WVRCSUpMMVZSd2YxQWM4Sl9Ic3E0MkhBRVVpbnhwcjRNNDJnY08xU1E2aG9rdWxGSFBYZE95Y2kzYTRUM1VlTEFzOC1FVm1VTmQ1RjMxNV9CRFFRZUpCVFlwXzFWYTdrRzMzNkVSUzU2bmQ0V205LVFmZVl3bnBOUENVeVRCSmVuWFYtS0hwMDNMbE5takFnX05COHg5WW11NlN5M1FaZEg2VV9nUzdfeFBib0pXTTU4dVdoT2pDek0xVXBCTlFxSVp6eFptR2VHLUl2dlI4ZGxDdG9RczRCc1pXb2F3d1IyM0hTbDMyUEE2bVpnMi1kdEppak1sd1VYUDRCVzE1UWxQMjQ0OVhRM3d6YmlvZlVXU1ZnRU9yN0xyZDJzRWI0QVhaejY2ck9BU2k0T24xdV9DWU5USWtTZ2dpeE9waV96UVBZd3ZYNkx5RVktSldoWHNCYXY4R0pLYw?oc=5)
+
+---
+
+### [頭痛頭暈仍下田！77歲嬤跌落水溝竟是腦出血 醫籲「4症狀」快就醫](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91MzlGYkV5Y2h2RkUtOTZ0dWlUZHZJa1FJQUdYRDJyNEllUzNxTk1UTGZ1VjdiSGFpa2h0LVlqWnJjVDdneVhBR3lva1FuTGwwQ3YyM3Z3?oc=5)
+
+2026-12-28
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91MzlGYkV5Y2h2RkUtOTZ0dWlUZHZJa1FJQUdYRDJyNEllUzNxTk1UTGZ1VjdiSGFpa2h0LVlqWnJjVDdneVhBR3lva1FuTGwwQ3YyM3Z3?oc=5)
 
 ---
 

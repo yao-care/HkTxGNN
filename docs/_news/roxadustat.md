@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Roxadustat 有什麼相關新聞？">
-<strong>Roxadustat</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Roxadustat</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/roxadustat/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [症狀像中風卻是貧血 罕見急症TTP嚴重可致死 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSExOSEtGTFFyVXJyWEhxUTN4SmdTNko1cGd0dFdabGRMeVR3WWZFQXgzcmcyYkJRajRsS1BSWnlsa2JXUUd5R3lCWWVqalNGc2xzRmpYck1heFhsVzFaTnRpdks1MDdXMzV6RTN6ZnRxNkZfTzBkZTRoajlOTFBkempobFFIVE5LWnRweTlaYWY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">貧血</span>
+
+<span class="news-basis">對應：「貧血」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSExOSEtGTFFyVXJyWEhxUTN4SmdTNko1cGd0dFdabGRMeVR3WWZFQXgzcmcyYkJRajRsS1BSWnlsa2JXUUd5R3lCWWVqalNGc2xzRmpYck1heFhsVzFaTnRpdks1MDdXMzV6RTN6ZnRxNkZfTzBkZTRoajlOTFBkempobFFIVE5LWnRweTlaYWY?oc=5)
+
+---
 
 ### [討論牆 | 美時攜手韓國GL PharmTech，乾眼症新藥Recodew布局泰國市場 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwMmgyY0xJVEtPZ2dacFdtdkJLbVRDbm9oUDIyNmkzV1ZSRGdLMXRfdENsNkd1c2VhaUVQZ0FDTmRPNFZaNnlYYUxDUkFsbWVrbjA0WGlodS00VWxsekpMSDdESGE?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Travoprost 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Travoprost 有什麼相關新聞？">
-<strong>Travoprost</strong> 目前有 <strong>43 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Travoprost</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（43 則）
+## 相關新聞（45 則）
+
+### [寒流襲心血管疾病風險增！國健署提醒護心4招 保暖.洗澡.三高要注意](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1YVB3Y1o3OUFzVVZHc21DdjNiNm5jSC10eENNakdKcEJvZTFPX241VHVadDdrZXFTSHJCdGU2cHFGb193NUZRQWdUVUNfV1M4eUVoWW1ZMA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1YVB3Y1o3OUFzVVZHc21DdjNiNm5jSC10eENNakdKcEJvZTFPX241VHVadDdrZXFTSHJCdGU2cHFGb193NUZRQWdUVUNfV1M4eUVoWW1ZMA?oc=5)
+
+---
+
+### [低溫慎防心血管疾病 國健署提護心4招 洋蔥式穿搭、回暖再洗澡、胸痛速撥119](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfcjlOMmtydkpYaV9FUWw1U1k5TVBzM3dHRTJIdU0tTVRqRklHTGQtcFRwc0ZVQlZiMWpVNUo0UWx0ZFk1M2Z3SjlKQWwxZkE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfcjlOMmtydkpYaV9FUWw1U1k5TVBzM3dHRTJIdU0tTVRqRklHTGQtcFRwc0ZVQlZiMWpVNUo0UWx0ZFk1M2Z3SjlKQWwxZkE?oc=5)
+
+---
 
 ### [低溫慎防心血管疾病 國健署提護心4招 洋蔥式穿搭、回暖再洗澡、胸痛速撥119](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5YnFzRldVUEh5OEVfdVZWc3lFTmdTNFBQeS1tXy1JVHRaeG83VVhXTXBOVTRhdFpJY2paRnNfUWhnekNyRnBiNTRta3JHLUhaT2c?oc=5)
 
@@ -101,6 +121,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pVUlUWURRRTBfUmk0bmxlUHozWjgxZWt2ZVROZV9GNnNtOHZ0RFVnY0RIY21DMHlMc2tLTllwTjRzam93XzZYV0U2UTFlX1ZP0gFWQVVfeXFMTzFFMkNXb0pzVXRFeWhfRnhYZ1AxR0dMT3BuTWlLaUtHdy1xaWdtT0ZxVXBTVnVsOU9saWpkd1lSNFhwRTl0NVhmTm1INmRsRXJRRFBnNHc?oc=5)
+
+---
+
+### [連假氣溫驟降別大意 心血管疾病年奪3.5萬命 - 客新聞 HakkaNews](https://news.google.com/rss/articles/CBMiUEFVX3lxTE45T1J0QkhXcktrY3BkbXBWbENCNDB3QW5SRnI0UE5Qel9pV2pDRnFRXy1KM3Q1dE0xb2Q4UWFNZEZGVDhZVHNCaG9OVVdkVEpV?oc=5)
+
+2026-12-25 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [客新聞 HakkaNews](https://news.google.com/rss/articles/CBMiUEFVX3lxTE45T1J0QkhXcktrY3BkbXBWbENCNDB3QW5SRnI0UE5Qel9pV2pDRnFRXy1KM3Q1dE0xb2Q4UWFNZEZGVDhZVHNCaG9OVVdkVEpV?oc=5)
 
 ---
 
@@ -461,16 +491,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
 
 來源: [明報健康網](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
-
----
-
-### [醫卓所就心血管疾病風險評估及「通波仔」應用發布臨床指引 - Now 新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFByeU96MWdPMnFIRnBzTE9tNmZXVzEzdklzMFg5UmdXZkxqXzRuWkpsVlZrVERGZVUwaDlsRFJXdVZIWmxrMXQ3enAzZWNrV2FxaVp4N1pfVzEzcEV1ZUEtNTFR?oc=5)
-
-2026-11-30 <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
-
-來源: [Now 新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFByeU96MWdPMnFIRnBzTE9tNmZXVzEzdklzMFg5UmdXZkxqXzRuWkpsVlZrVERGZVUwaDlsRFJXdVZIWmxrMXQ3enAzZWNrV2FxaVp4N1pfVzEzcEV1ZUEtNTFR?oc=5)
 
 ---
 

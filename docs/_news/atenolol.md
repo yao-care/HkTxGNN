@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Atenolol 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/atenolol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Atenolol 相關新聞
@@ -139,13 +139,13 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [寒流低溫真要命！心肌梗塞、腦中風奪3.5萬命 護心4招快學](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSVBrSW40ZUg3bWJ4NHgwXzVNSWpITmJFV1BlcUVVZVZJV3NMbzMydHZrWS13enkwQkJNQmNuUHFMSmVhU3Q5UzdxWE9JX1dnbGFUaVBVb1ZneTR0VmlFSXQ2TUpyX3N5MXB3REJTd1VOUFYzTTRfQi1fRnRqZ0pLMmNoeEhCcVJ2cUJfaHIxaHFNYTc2NGlZYURGUjZhNEROemh6ajVfa3R1YlZIemx3VmVIbUhlZklPM005WVpPRGZlZFlzTHpVTmQ2MnRKOHV0RnBBSjhZZlFtYk5MUlU3ejdIYXJHOFhKMUw1TVM2QjMyNm5zakxNN1lfMmcwaFpSVzlXZy14U2pQaTk1RHZzS09CNk9CQWlyQkZ0bk1memJ5dkUtdDFTOXlPN3VkcjB3cnd6ZVhuWTRtWVlmR2dhNkNydUtHNnZwMVk4R2dacDJWb05tV1dfQ0NMLTd5dGcwalJmcg?oc=5)
+### [寒流低溫真要命！心肌梗塞、腦中風奪3.5萬命 護心4招快學](https://news.google.com/rss/articles/CBMifkFVX3lxTE82dXdmT2Rvb3lWTHh1VkVZWEd3VTFlZVNMa1otSnJmRV9BTEFtRFBJcURpd3EyaGQyOFNMN0ZWNllvc3Bwb04tQmpNRzRiVlhMSlNBbGNPYTN3RlQ1cVA5dl9JRE5vOFVKbDB5TFFtYXlxenpYVUUtaG1DaTdWZw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
 
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSVBrSW40ZUg3bWJ4NHgwXzVNSWpITmJFV1BlcUVVZVZJV3NMbzMydHZrWS13enkwQkJNQmNuUHFMSmVhU3Q5UzdxWE9JX1dnbGFUaVBVb1ZneTR0VmlFSXQ2TUpyX3N5MXB3REJTd1VOUFYzTTRfQi1fRnRqZ0pLMmNoeEhCcVJ2cUJfaHIxaHFNYTc2NGlZYURGUjZhNEROemh6ajVfa3R1YlZIemx3VmVIbUhlZklPM005WVpPRGZlZFlzTHpVTmQ2MnRKOHV0RnBBSjhZZlFtYk5MUlU3ejdIYXJHOFhKMUw1TVM2QjMyNm5zakxNN1lfMmcwaFpSVzlXZy14U2pQaTk1RHZzS09CNk9CQWlyQkZ0bk1memJ5dkUtdDFTOXlPN3VkcjB3cnd6ZVhuWTRtWVlmR2dhNkNydUtHNnZwMVk4R2dacDJWb05tV1dfQ0NMLTd5dGcwalJmcg?oc=5) · [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE82dXdmT2Rvb3lWTHh1VkVZWEd3VTFlZVNMa1otSnJmRV9BTEFtRFBJcURpd3EyaGQyOFNMN0ZWNllvc3Bwb04tQmpNRzRiVlhMSlNBbGNPYTN3RlQ1cVA5dl9JRE5vOFVKbDB5TFFtYXlxenpYVUUtaG1DaTdWZw?oc=5)
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE82dXdmT2Rvb3lWTHh1VkVZWEd3VTFlZVNMa1otSnJmRV9BTEFtRFBJcURpd3EyaGQyOFNMN0ZWNllvc3Bwb04tQmpNRzRiVlhMSlNBbGNPYTN3RlQ1cVA5dl9JRE5vOFVKbDB5TFFtYXlxenpYVUUtaG1DaTdWZw?oc=5)
 
 ---
 

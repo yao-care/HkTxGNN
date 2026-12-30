@@ -39,6 +39,66 @@ last_modified_at: 2026-12-30
 
 ## 相關新聞（50 則）
 
+### [美國生技股Moderna股價可望寫下2020年以來最佳年度表現，分析師對癌症疫苗試驗仍維持中立 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE8zeTNZYmNTLXpwTWdyc0tIeVRySHdPM2lWLWxEek5SVWZuLW02bnZEN3MtX29qQmw2cXo1cmY0SkxvVUR1VW1LRktiRkN1djl4R1VVQzBheGpBOTJ4Q3ZZTjcyRUl1ekdGV1FWdmlDcU5rNlNaRGdsZGVR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE8zeTNZYmNTLXpwTWdyc0tIeVRySHdPM2lWLWxEek5SVWZuLW02bnZEN3MtX29qQmw2cXo1cmY0SkxvVUR1VW1LRktiRkN1djl4R1VVQzBheGpBOTJ4Q3ZZTjcyRUl1ekdGV1FWdmlDcU5rNlNaRGdsZGVR?oc=5)
+
+---
+
+### [梅州兩歲兒掟書砸腫母下巴 因禍得福查出惡性腫瘤 網民：真係「執返條命」](https://news.google.com/rss/articles/CBMi0gRBVV95cUxNQVJkZGRZZjBIdEl3dlA3Q2Fxb0VwbWVkUWV3UGRpVUNISGI1ZWVwVUJnS2RhdE01X3lDQlpGa1JFUHNDdVFuNGtMY0JVWUlWdTBZbmFIeG9CSWphMm5WdkFGTDN1RjlJTi1PbkNRblp2QjVlUFhHV0ZfV0ljekhjZmtIZ1JkcFdBcUlXcmU0LUs0MUx5NS1HaGRuYWY2a2txRWtzUTNIV0xBTXpWc0d0MTB0NHh2RG42Ujc3YncwWHFJMmtSNFN1NFJoWGE0OWxHUk9YYm9maHlvU2tHYlpiRWFwb3lIRXFKamhRbDBNU1BLTHh0NXR1azRmRlRIdjVaZ3l5NzNEbFRLeGxlU3pPRmkzUExUZDNvaUp6M2dlckhLYnM2TE1hY1JHMjRrLWdpY3NiOGFFMk9tMTNnSHJpdVZQZER3SHc2eXFvY2IxVWxRU2tQbkNJQTZXZDBnanRsdVpuLXAxX3NWM3ZFVEl0MV9vY1VoQjZJdkpRTkJ1QTIzVTNqbXYtckR1dEtXMmZQMnFhOGRkMV9NWmtVb2FaTmFiMWJzR3JMT2VUdkJOTkJjX05wZ2hsalFrUUNuUS1YZzduRHE4MnFVdzBoNWNHUDdLaF9kdVhQUDF5aGd2U2hfVnJGdFV0OTFlLWEzcWhjRXpWc1ZMS3I3eDJrdWp1NW43Zm1UaFFqand5QVdPY24zeEtQWlRVOG44RjRDWTVMajNWY2RIMWxmaHl4dEs2S3NUMkdHOGhXMWVUalFUbDJMSlQyd3BKVWwyZnpxN3dWYnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">惡性腫瘤</span>
+
+<span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
+
+來源: [堅料網](https://news.google.com/rss/articles/CBMi0gRBVV95cUxNQVJkZGRZZjBIdEl3dlA3Q2Fxb0VwbWVkUWV3UGRpVUNISGI1ZWVwVUJnS2RhdE01X3lDQlpGa1JFUHNDdVFuNGtMY0JVWUlWdTBZbmFIeG9CSWphMm5WdkFGTDN1RjlJTi1PbkNRblp2QjVlUFhHV0ZfV0ljekhjZmtIZ1JkcFdBcUlXcmU0LUs0MUx5NS1HaGRuYWY2a2txRWtzUTNIV0xBTXpWc0d0MTB0NHh2RG42Ujc3YncwWHFJMmtSNFN1NFJoWGE0OWxHUk9YYm9maHlvU2tHYlpiRWFwb3lIRXFKamhRbDBNU1BLTHh0NXR1azRmRlRIdjVaZ3l5NzNEbFRLeGxlU3pPRmkzUExUZDNvaUp6M2dlckhLYnM2TE1hY1JHMjRrLWdpY3NiOGFFMk9tMTNnSHJpdVZQZER3SHc2eXFvY2IxVWxRU2tQbkNJQTZXZDBnanRsdVpuLXAxX3NWM3ZFVEl0MV9vY1VoQjZJdkpRTkJ1QTIzVTNqbXYtckR1dEtXMmZQMnFhOGRkMV9NWmtVb2FaTmFiMWJzR3JMT2VUdkJOTkJjX05wZ2hsalFrUUNuUS1YZzduRHE4MnFVdzBoNWNHUDdLaF9kdVhQUDF5aGd2U2hfVnJGdFV0OTFlLWEzcWhjRXpWc1ZMS3I3eDJrdWp1NW43Zm1UaFFqand5QVdPY24zeEtQWlRVOG44RjRDWTVMajNWY2RIMWxmaHl4dEs2S3NUMkdHOGhXMWVUalFUbDJMSlQyd3BKVWwyZnpxN3dWYnc?oc=5)
+
+---
+
+### [肺癌治療中又發現腎長3公分腫瘤！冷凍消融隔天就能下床](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzQjZnbDRRZGtUMnNjbmRoazZ6SldzR29hTFpzMHBsaE9RLTZydkt6LUJ5U0dSWi0zcnFKOURnUkcyN0liellwOFcxVUVQVm9nQ293?oc=5)
+
+2026-12-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzQjZnbDRRZGtUMnNjbmRoazZ6SldzR29hTFpzMHBsaE9RLTZydkt6LUJ5U0dSWi0zcnFKOURnUkcyN0liellwOFcxVUVQVm9nQ293?oc=5)
+
+---
+
+### [相伴14年愛犬「腫瘤末期惡化」！夏和熙簽安樂死淚崩　姊夫陳偉殷也哭了](https://news.google.com/rss/articles/CBMiSkFVX3lxTE02OVFXOXBsamJQZ09kbjQ0RnFKbXE5VnYwdVV1aXI3Ul9XcUhpelpnejNKTTdEbGx6c3RvNUVIRW1HZUNOS0hjelJn0gFfQVVfeXFMTkdLTG93ZXhxaEh6ZFZJMDZiZ3Y5R21QYWdJb1lFLWZwRC1Bd2EwczlPNjZKRjROdjBJQ2hJYVhZcUVzQkp0aGZTTG5ieEdiUEpJbEV4SEM4MWpKU2Q5cm8?oc=5)
+
+2026-12-30 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
+
+來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE02OVFXOXBsamJQZ09kbjQ0RnFKbXE5VnYwdVV1aXI3Ul9XcUhpelpnejNKTTdEbGx6c3RvNUVIRW1HZUNOS0hjelJn0gFfQVVfeXFMTkdLTG93ZXhxaEh6ZFZJMDZiZ3Y5R21QYWdJb1lFLWZwRC1Bd2EwczlPNjZKRjROdjBJQ2hJYVhZcUVzQkp0aGZTTG5ieEdiUEpJbEV4SEM4MWpKU2Q5cm8?oc=5)
+
+---
+
+### [討論牆 | 乳癌追蹤驚見3CM腎腫瘤 達文西拆彈成功 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTzBueklndlFtY3BUbV81Rnd2Rnl4WUt1OWhadzZkRW1haVdHTE82TlRZWS1GT01SUExyVXJnZEViYVAwcEJ4NERGZWM1eVVUcHhJa3R6SWhLU2I4QUI5YzJReGs?oc=5)
+
+2026-12-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTzBueklndlFtY3BUbV81Rnd2Rnl4WUt1OWhadzZkRW1haVdHTE82TlRZWS1GT01SUExyVXJnZEViYVAwcEJ4NERGZWM1eVVUcHhJa3R6SWhLU2I4QUI5YzJReGs?oc=5)
+
+---
+
+### [癌症不是突然找上門！細胞變異可能累積多年 別等有症狀才檢查 | 信傳媒 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpcTl1SlRkRGlwVmtmeVdqSWswYjJUbkp5THEtSDJOdVRzejJDZGttSElVY2J6enM4VkhnNUdvbE9JelluUHVmQTlpQ05BSHh1RW1KLXZR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpcTl1SlRkRGlwVmtmeVdqSWswYjJUbkp5THEtSDJOdVRzejJDZGttSElVY2J6enM4VkhnNUdvbE9JelluUHVmQTlpQ05BSHh1RW1KLXZR?oc=5)
+
+---
+
 ### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHhXRGJGT2hQNThyNFJGZExCQnJtdWhtYl9RSEtQTmptQnMwWnFJU0x1dTlxZlFRdmNaZldBOVllNlRsZkV6VW9qdzBDTnJlU3ZldHBIcVdfaDc2U2VhMkFOMGszcm9QN083SXZYS0Y3aHZzMl93WEJBYXJCdkhWQmdGWnhWTk5seTNn?oc=5)
 
 2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">攝護腺癌</span>
@@ -56,6 +116,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zVlEzVFdaMTZMblhIX1hLdXkwUld2NXprODFmTmdoZUFMT2t4am9qLUZLdWV2aF8zd2tTdEtYMnJOTVE1Q2tKUWVMZnlGUkc4LUE?oc=5)
+
+---
+
+### [腫瘤深陷腎臟內 達文西機械手臂精準切除保全腎功能 - 墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9sYkxxUVNtbGZ5THo2T3lpSm4zWENidTdTOVYwSTdlOHpWS041R2FFNkRGS0xVRDFEVEdIeEdENjZ5dw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
+
+來源: [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9sYkxxUVNtbGZ5THo2T3lpSm4zWENidTdTOVYwSTdlOHpWS041R2FFNkRGS0xVRDFEVEdIeEdENjZ5dw?oc=5)
 
 ---
 
@@ -96,6 +166,26 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
 
 來源: [香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTFBQb3k3Q1h3aEJkclRvb1JuV3VEZlYwNGh4QnVMT2I2ZjVRRTh5c0Ziel9tNlNWQXJkcG5uM1hFajdlWkJSVlZwNi10cU8zWmh2dDFVd0VrX2dfOGN2azRrZ0NQeGxFS19aN0x6Z0JwVG1IbHpqaExr?oc=5)
+
+---
+
+### [確診癌症已無法治療 英國聖公會主教致信教區：「我願把往後的日子交託給主！」](https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVm8yN1R1aVNILTJScndzSmxJN3lMQzJFaERHZllsNXBRM25fcGl2QnR4ZmlybWc4MnlrSC1Yam5MUWh5cHhMaktDeHpraWpuY0Nab2ZsdE9aRW1DRlZETGlOdmgyY0pGOUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
+
+來源: [基督教論壇報](https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVm8yN1R1aVNILTJScndzSmxJN3lMQzJFaERHZllsNXBRM25fcGl2QnR4ZmlybWc4MnlrSC1Yam5MUWh5cHhMaktDeHpraWpuY0Nab2ZsdE9aRW1DRlZETGlOdmgyY0pGOUE?oc=5)
+
+---
+
+### [腎內長腫瘤！達文西機械手臂+術中超音波精準定位 成功切除 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXhjeFFfQXpiS1dDZjgwS0g5LXNETHVldXE5TDFFWnZjR0RDMDY5eVVRdWgzOEF1dEdiTlRlLTJXRFJpV2l5MUYzLU40NXkzT1Z4emhVaUx4WFcwc29IbG9Fdk5NV1MyQld3WDFLNUNSVTY5Q0ZwWUtVeE9MN3FyZUlfaTQ3QUlrZGhpMGdBcw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXhjeFFfQXpiS1dDZjgwS0g5LXNETHVldXE5TDFFWnZjR0RDMDY5eVVRdWgzOEF1dEdiTlRlLTJXRFJpV2l5MUYzLU40NXkzT1Z4emhVaUx4WFcwc29IbG9Fdk5NV1MyQld3WDFLNUNSVTY5Q0ZwWUtVeE9MN3FyZUlfaTQ3QUlrZGhpMGdBcw?oc=5)
 
 ---
 
@@ -156,6 +246,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GM1BqRU9hS2lzc29jb0N2ZDZ0YmdldE1KVDFxenVNbE44dU9neTI0cERRZ1ZTVlR4YlFIRVR4bFc1dDZCMlF3R3hXbzZUdw?oc=5)
+
+---
+
+### [Moderna攜手Merck推進個體化mRNA癌症療法 獲FDA優先審查](https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzg2V2YzTG9iUGhlVEZjN2ZqQVdtOVd1dXRCb0NJTV9GZ1hOSVFWQVlKS01KdjUxQ09fNXpsUml4UEg4VEJlZkF6emNGdHVKVEt3bXF0SGpfSElaNi1YVE91cThfdVpOb3Z6djNFdEdpNHRuLU82elZjOFQyWWozb1JWNzVjUXhzcGpRY1hYeHJ3NWQxQjl4OGI4eEFBcXhpWjRRZjBGZkQxUHlO?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
+
+來源: [全球醫療採購網](https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzg2V2YzTG9iUGhlVEZjN2ZqQVdtOVd1dXRCb0NJTV9GZ1hOSVFWQVlKS01KdjUxQ09fNXpsUml4UEg4VEJlZkF6emNGdHVKVEt3bXF0SGpfSElaNi1YVE91cThfdVpOb3Z6djNFdEdpNHRuLU82elZjOFQyWWozb1JWNzVjUXhzcGpRY1hYeHJ3NWQxQjl4OGI4eEFBcXhpWjRRZjBGZkQxUHlO?oc=5)
 
 ---
 
@@ -309,6 +409,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [血尿發現輸尿管癌 醫師徒手合併腹腔鏡手術摘除腫瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQSmgyQmpxZlhTbGpsYXREbGMzWl9ZeENFcjR0OG1ncHFPMFM3WC1mXzdYWU5qRVBtZnhaalVwRFpRQ3pRX21jS2RBSDFxN21wQU81YUhpY0xfOEpSbVc5WXBhbkFETEdOVHM2a0h4MW85aXliNmVGTnNrZE5JaUlxVFM2R2tUSm5rWW1BOWhkdUFDSmRVWVNjeGdJWGhwVHdEdkpseElxTzRqdUViRm9BTVE4b3FaaGZyX3JWd0NoNjNpaW9adUhicWNEOUVfT0x3ZFpVSmc3MkhsSVc1eXdaRlg2ZlFIb2kta3BEel9ZRFFCMjVXbXYxUThzLS1HTTRXOVgwOEVmU3NYUUt5VzFqallLOWtlVXJnak5BczAtdU1wVHZKR01kRDNCWkhJaFduUW1xRFB0ZzFMaHRRVndrX2lHYW9JTU9IXzBXeXZxQnh3TERRY2ZrdDYycnU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQSmgyQmpxZlhTbGpsYXREbGMzWl9ZeENFcjR0OG1ncHFPMFM3WC1mXzdYWU5qRVBtZnhaalVwRFpRQ3pRX21jS2RBSDFxN21wQU81YUhpY0xfOEpSbVc5WXBhbkFETEdOVHM2a0h4MW85aXliNmVGTnNrZE5JaUlxVFM2R2tUSm5rWW1BOWhkdUFDSmRVWVNjeGdJWGhwVHdEdkpseElxTzRqdUViRm9BTVE4b3FaaGZyX3JWd0NoNjNpaW9adUhicWNEOUVfT0x3ZFpVSmc3MkhsSVc1eXdaRlg2ZlFIb2kta3BEel9ZRFFCMjVXbXYxUThzLS1HTTRXOVgwOEVmU3NYUUt5VzFqallLOWtlVXJnak5BczAtdU1wVHZKR01kRDNCWkhJaFduUW1xRFB0ZzFMaHRRVndrX2lHYW9JTU9IXzBXeXZxQnh3TERRY2ZrdDYycnU?oc=5)
+
+---
+
 ### [血尿發現輸尿管癌 醫師徒手併腹腔鏡除腫瘤](https://news.google.com/rss/articles/CBMinwJBVV95cUxOaHFhQTNlR2oydFFIOXQ0bVRUZVZjVUxnV0xMSVpZbC0zZXZFbG1tVHlpR1gxVVR6ZnRtc1RLTkkwNDFBaVhxdHItcVJqcTl2aWlnRWttbjRReUFMR3E4Qkc0TFJsaHdUNnNyX3ZOWTN4eEtYcFlOUGk1bTh5UGxIZW94VEJXRkpwMVU0a2pSYmFBbkNUZnJDUU1uSWY3VW5FTlFMWUpsOHBpSFJvZVdEdzJjeFh3U0hxZjgxX0daSTNRYzZxUnZJN2RKQlFSWGw0OTBrcUNFR1RENEcwNm1uUkJNejFOU1IzSzAydkJtbDJ6NzI4STRmak51MHBUOU1LaXV4aWpUSTNZOHoyNnJhcEJPRm1rcThZNjNEa0ZqQQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">腫瘤</span>
@@ -426,116 +536,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
 
 來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5FNVQtSE55YWZqX3UxZTVCazg1MjZXZlJuWTdVc0xpNXg2OWpjc3dsbnRyeV9fVk45b0xOc0plWGcxa05URVN3d0R4WnVsaEs0dkdSaWpQSG03VC1YSjdpb040ekVqdF9WN0ZUMWREU3lOUU5TY1ln?oc=5)
-
----
-
-### [每日一杯「這飲品」能護心？研究證實：日飲一杯增10種癌症風險](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOTWNSQURQZUxiR09ZRFc4b1pycjAtTk5pUWRucEZ6S1c0cDVFOWpXUEtJWXRfcjFEdnRvcVF2Y3Y0MUVvMlVFemppQ3doWVBKSmpxUFNxWUhJQWZfZHpHeDFvWVVyTEp1QTI2UTVwaF9EM29PX2pEQXpURTJJTXFxcHpGMU5NckV2NUJRR1pPZ1JDSUE2RW1YdEhvMWZmZWUxVGZ3NzhnVDRUN2lCVzMyQV84QnlaSTRWR1VVWG5ldzdsUkZuUkRfN2gwWHhjZHh1anJyZGVfY0RXV3pMSzVKaURUWWRjVFNjbHN4OHBrYU1pWFZSbjFRUDdCb2V4NXQtSXpXaXdUVWgzTS1MY0Q3VExVUTJteTdSenVKVkNXYzVadEhfaTZOTUhlTXdkOGVKc1FuYWwwR21XS3V0SVVtenp4cTg1al9kQjhkMXFPSHdSSEZxUzFuY3JyRHNyNy1GbG4yUHJxNXJhRy1tZUdkU1hQOVVYTm5CZG40NEU1OUdnM0FybHBJeUxlaw?oc=5)
-
-2026-12-25 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOTWNSQURQZUxiR09ZRFc4b1pycjAtTk5pUWRucEZ6S1c0cDVFOWpXUEtJWXRfcjFEdnRvcVF2Y3Y0MUVvMlVFemppQ3doWVBKSmpxUFNxWUhJQWZfZHpHeDFvWVVyTEp1QTI2UTVwaF9EM29PX2pEQXpURTJJTXFxcHpGMU5NckV2NUJRR1pPZ1JDSUE2RW1YdEhvMWZmZWUxVGZ3NzhnVDRUN2lCVzMyQV84QnlaSTRWR1VVWG5ldzdsUkZuUkRfN2gwWHhjZHh1anJyZGVfY0RXV3pMSzVKaURUWWRjVFNjbHN4OHBrYU1pWFZSbjFRUDdCb2V4NXQtSXpXaXdUVWgzTS1MY0Q3VExVUTJteTdSenVKVkNXYzVadEhfaTZOTUhlTXdkOGVKc1FuYWwwR21XS3V0SVVtenp4cTg1al9kQjhkMXFPSHdSSEZxUzFuY3JyRHNyNy1GbG4yUHJxNXJhRy1tZUdkU1hQOVVYTm5CZG40NEU1OUdnM0FybHBJeUxlaw?oc=5)
-
----
-
-### [深圳男子拔牙後疼痛持續 檢查揭患下頜骨惡性腫瘤](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUR0V3hyYzd0NkxPdjhrVHN3eXdSTnBVb1RMeEVoQkpTbVc1cW5iaEFHQkhwX1ctMDJtU0ZRZjBwejVFbjBMektVbGxCckN3ZlhqYWxiODVnZHp0M2NPMllvejBnUjM5aWRmX2k1aksxZzR6U2VJbmJoU3FUVTBFbHI1WFUyNENwOThMbUZjT0RrQzZHQmN3?oc=5)
-
-2026-12-24 <span class="news-indication-tag">惡性腫瘤</span>
-
-<span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
-
-來源: [Singtaousa](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUR0V3hyYzd0NkxPdjhrVHN3eXdSTnBVb1RMeEVoQkpTbVc1cW5iaEFHQkhwX1ctMDJtU0ZRZjBwejVFbjBMektVbGxCckN3ZlhqYWxiODVnZHp0M2NPMllvejBnUjM5aWRmX2k1aksxZzR6U2VJbmJoU3FUVTBFbHI1WFUyNENwOThMbUZjT0RrQzZHQmN3?oc=5)
-
----
-
-### [拜耳除草劑72億美元和解案生變 美癌症患者提上訴 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmQmpiVWJ4UGU5MkV6VEN4Y1pMa1huY1JxcFAtS1pXeWljZ3B0d0dXcVJpQU44YzlqSXY3UHdDQ0NGRHFEbG1Na09RTU5WcTVGTTJLSnp3?oc=5)
-
-2026-12-24 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmQmpiVWJ4UGU5MkV6VEN4Y1pMa1huY1JxcFAtS1pXeWljZ3B0d0dXcVJpQU44YzlqSXY3UHdDQ0NGRHFEbG1Na09RTU5WcTVGTTJLSnp3?oc=5)
-
----
-
-### [癌症篩檢漏掉了誰？台大研究：思覺失調症女性子宮頸抹片率僅3成4](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TY3VybzdzLXU0amhTbXVaNjg0aC1qRHhSX2lZUFc1OENzclZEdnhzYzhFcnIzZndvaE83MlZwa3ZpUnRsMWRIalk2dkEtSEk0UFBrUEJOS3k?oc=5)
-
-2026-12-24 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">思覺失調症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
-
-來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TY3VybzdzLXU0amhTbXVaNjg0aC1qRHhSX2lZUFc1OENzclZEdnhzYzhFcnIzZndvaE83MlZwa3ZpUnRsMWRIalk2dkEtSEk0UFBrUEJOS3k?oc=5)
-
----
-
-### [台大公衛研究：思覺失調女性癌症篩檢率低](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzVUN2UnNMUzRvNHJXWExTUVRNblJfUjBDdEhLd2R0NDZRbGFpd2Z4UGdRUGt4X1ZhNWVXTXNIaWlSZmVnc1FJOFZ2QTNNQ2RianE3X3RVMmVEcU9rbHZ5dzFRUFc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">思覺失調</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzVUN2UnNMUzRvNHJXWExTUVRNblJfUjBDdEhLd2R0NDZRbGFpd2Z4UGdRUGt4X1ZhNWVXTXNIaWlSZmVnc1FJOFZ2QTNNQ2RianE3X3RVMmVEcU9rbHZ5dzFRUFc?oc=5)
-
----
-
-### [健康不能只看BMI 研究：腹部脂肪或削弱肺部抵禦癌症能力](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05M2VPeVV3OEFOa05tQ1F5WFItdVQwLTRoMUttbU93Z0RIRDlBMXBfRVJfZFFqTFZvQUxhLXZ2QWxwODNtc2cwekxtQlBHdmtnTEJoaXBsVThza2xlMWJuWDJhank?oc=5)
-
-2026-12-24 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05M2VPeVV3OEFOa05tQ1F5WFItdVQwLTRoMUttbU93Z0RIRDlBMXBfRVJfZFFqTFZvQUxhLXZ2QWxwODNtc2cwekxtQlBHdmtnTEJoaXBsVThza2xlMWJuWDJhank?oc=5)
-
----
-
-### [跨國藥廠癌症臨床接連受挫 雙特異性抗體與ADC研發告急 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNWExxTHVkY2VMVGotSmthaTZ2NDlwT1BZN29VX04ydkNWSHRCd21xNmM0TlBpZ2hLTTlSVVpXZGdaZUxNbnlDa3dxdGgyVFZhMW1oUkV5OE4xU3ZRblgtb1lZZ0NRY0RzT3lwU2c5TmI2NW42Qi1wQzF3ZGgwTGRQQW9XUkpGQmV3MzMtOGpzVzBqRC1FM3NMeFJKZmlLclJ0dTBQejR6c1N1Q2tZYmtiWmRwOEIzSVk3eGlsd0JtcEdmZXN2T2lzX1JpYmVTT3Z0OGwxUWJNVlpUUXAxZ1psSGpvV1dkYm5zQnRLM3UybTlzR0daN2tELUVtSGt3NGNHQXdsNnFfdm9ZN2IxSlZ3dzc3NlhvbFhiQkt0ZVVPdWt1c05RUmFwYzdVT0J0WVNpcTJXa1FNd2FKcVJTYVJMMUVKM3JWQ1lCeUJFX2ZfUG4tc1l6ckJvU2djUVRLanpV?oc=5)
-
-2026-12-24 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNWExxTHVkY2VMVGotSmthaTZ2NDlwT1BZN29VX04ydkNWSHRCd21xNmM0TlBpZ2hLTTlSVVpXZGdaZUxNbnlDa3dxdGgyVFZhMW1oUkV5OE4xU3ZRblgtb1lZZ0NRY0RzT3lwU2c5TmI2NW42Qi1wQzF3ZGgwTGRQQW9XUkpGQmV3MzMtOGpzVzBqRC1FM3NMeFJKZmlLclJ0dTBQejR6c1N1Q2tZYmtiWmRwOEIzSVk3eGlsd0JtcEdmZXN2T2lzX1JpYmVTT3Z0OGwxUWJNVlpUUXAxZ1psSGpvV1dkYm5zQnRLM3UybTlzR0daN2tELUVtSGt3NGNHQXdsNnFfdm9ZN2IxSlZ3dzc3NlhvbFhiQkt0ZVVPdWt1c05RUmFwYzdVT0J0WVNpcTJXa1FNd2FKcVJTYVJMMUVKM3JWQ1lCeUJFX2ZfUG4tc1l6ckJvU2djUVRLanpV?oc=5)
-
----
-
-### [癌篩隱形障礙 台大公衛：思覺失調女性癌症篩檢率低 - Rti 中央廣播電臺](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lRmJCdG16X3FpRTh5bUZQTGFfRFNvM2YxaXQ0clU1RkFPNFQwRnczSG0yS1VJWkdwZzlKTWZLUm81dkcydVlxNHl0S0JyckRKWDNjdUhSXzE?oc=5)
-
-2026-12-24 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">思覺失調</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
-
-來源: [Rti 中央廣播電臺](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lRmJCdG16X3FpRTh5bUZQTGFfRFNvM2YxaXQ0clU1RkFPNFQwRnczSG0yS1VJWkdwZzlKTWZLUm81dkcydVlxNHl0S0JyckRKWDNjdUhSXzE?oc=5)
-
----
-
-### [兩年前健檢「微小鈣化」沒追蹤！43歲女乳房腫脹 就醫驚：已成4公分惡性腫瘤 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE03WWNVX2hWWmx2WUQ2S2tlM2hVSUVic01QQ2t0REtldmtFX09WZk9OaS1YaGcySzZtNVhMOXA3Zk1wcHM3c2tOdW9BVGRJbnNNeGc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">惡性腫瘤</span>
-
-<span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE03WWNVX2hWWmx2WUQ2S2tlM2hVSUVic01QQ2t0REtldmtFX09WZk9OaS1YaGcySzZtNVhMOXA3Zk1wcHM3c2tOdW9BVGRJbnNNeGc?oc=5)
-
----
-
-### [ESMO更新原發部位不明癌症指引 建議初診納入次世代基因定序 - LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxOTEZ4dzZqSW54YVdwNDZtSjBycVQtNnhaa0RPcFZweGhPVzRjZFBVMEZ5Z29ubzcwb0VXVVRKVFV0WVZ2WWJzWHFOUzY2SG5vOTFRbWRsZXllRjZhREFxRDdKWVhNcFJjSElvSTdONXRBUWhHN2p5SHBCNGRuSExEMFJhOElGMXlHMHhIXzdjQWF1c3d5U0s3clJfUEpVUGhabmktdFQxOXBSZGVrYlVfMDJIWFM3Vll3cHhDLWx4ekhmSHdxVEtPVi1pRElta015a01rMEREZzROU0J5c1h5V3NfWUJXTHhQaW54RjdpT080LUt2aTVWdWRKQU11bjdaZk1MMWtfLVpkMnE4czBsUE5NNDdobXZXYkJXUDdMR3JHd21nQ1dXSzZwNThQd09GUE5sdnUzcEtpb2VNUjFobUxlVXc5ZHZMQkRlN1JEYXItNVZqdDJmS09qTGZ5QVBWdjd3M2t2djUwNVdNODJocWRoNUdLU3A1ckE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxOTEZ4dzZqSW54YVdwNDZtSjBycVQtNnhaa0RPcFZweGhPVzRjZFBVMEZ5Z29ubzcwb0VXVVRKVFV0WVZ2WWJzWHFOUzY2SG5vOTFRbWRsZXllRjZhREFxRDdKWVhNcFJjSElvSTdONXRBUWhHN2p5SHBCNGRuSExEMFJhOElGMXlHMHhIXzdjQWF1c3d5U0s3clJfUEpVUGhabmktdFQxOXBSZGVrYlVfMDJIWFM3Vll3cHhDLWx4ekhmSHdxVEtPVi1pRElta015a01rMEREZzROU0J5c1h5V3NfWUJXTHhQaW54RjdpT080LUt2aTVWdWRKQU11bjdaZk1MMWtfLVpkMnE4czBsUE5NNDdobXZXYkJXUDdMR3JHd21nQ1dXSzZwNThQd09GUE5sdnUzcEtpb2VNUjFobUxlVXc5ZHZMQkRlN1JEYXItNVZqdDJmS09qTGZ5QVBWdjd3M2t2djUwNVdNODJocWRoNUdLU3A1ckE?oc=5)
-
----
-
-### [奕起聊健康 &sol; 晚期存活率不到10% 「沉默癌症」胃癌](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9abzZTc19EMVk5dHZBLWl5Z3lGRWtUMTZ4eUxDNHNhWUw1N0lZQURnZzM5akNyMnpENUtJRGRCQ2NzNWlrbTFyZ2IwZWRGNTVmUHNR?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">胃癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「濾泡性淋巴瘤 (follicular lymphoma)」（L3）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9abzZTc19EMVk5dHZBLWl5Z3lGRWtUMTZ4eUxDNHNhWUw1N0lZQURnZzM5akNyMnpENUtJRGRCQ2NzNWlrbTFyZ2IwZWRGNTVmUHNR?oc=5)
 
 ---
 

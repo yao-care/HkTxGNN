@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "肥胖症 (obesity) 相關新聞"
+title: "肥胖 (obesity) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肥胖症 (obesity) 的相關健康新聞報導。11 則新聞、1 個相關藥物。"
+description: "肥胖 (obesity) 的相關健康新聞報導。12 則新聞、1 個相關藥物。"
 permalink: /news/obesity/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
-# 肥胖症 (obesity) 相關新聞
+# 肥胖 (obesity) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="肥胖症 (obesity) 有什麼相關新聞？">
-<strong>肥胖症 (obesity)</strong> 目前有 <strong>11 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="肥胖 (obesity) 有什麼相關新聞？">
+<strong>肥胖 (obesity)</strong> 目前有 <strong>12 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「肥胖症」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「肥胖」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [據報英國近六成軍人超重或肥胖](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPU3RFVkdSSTZPSzhGenV0eHU4QTBwWDQzcXYzYXRmUG9rT29RMWZoejBjRG92b1dsSVJabE5icDVDMDZoaWlUbm4yZ0Z4UVdrY1p5bEF4dm1GWG02c1dFQnlLamtQeGdQUGM4Mk5KQ1BqNjdhNmJ6NjhNM3haR3hhTnd2VmlETTctanl5ZEw5QWxNTkFsOWRsbWtGeFFZZk1RRXFuc1BmcVItbUxDWGJkQ3lWdWRxVThyTXItdHV6dHRMMm9LN2EzNE90VldXdHVIY0hNdjBXMkFFaEwxV3V1bUJCQkFsSENzNUVyQzYxSQ?oc=5)
+
+2026-12-25
+
+來源: [TVB](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPU3RFVkdSSTZPSzhGenV0eHU4QTBwWDQzcXYzYXRmUG9rT29RMWZoejBjRG92b1dsSVJabE5icDVDMDZoaWlUbm4yZ0Z4UVdrY1p5bEF4dm1GWG02c1dFQnlLamtQeGdQUGM4Mk5KQ1BqNjdhNmJ6NjhNM3haR3hhTnd2VmlETTctanl5ZEw5QWxNTkFsOWRsbWtGeFFZZk1RRXFuc1BmcVItbUxDWGJkQ3lWdWRxVThyTXItdHV6dHRMMm9LN2EzNE90VldXdHVIY0hNdjBXMkFFaEwxV3V1bUJCQkFsSENzNUVyQzYxSQ?oc=5)
+
+---
 
 ### [衞生署嚴厲打擊非法銷售未經註冊抗肥胖症藥物](https://news.google.com/rss/articles/CBMidEFVX3lxTFB2a3dlN09MOWc3R0lsVkhyZFdObXktOWdMNjB4TmozUU05eXFOWGtITDFwR2U2WS05ekloc0pQUzJZTVhPUTdra2lBZ2lMN3Z4MzI0ajVwd0tLZnhTSjdPR05xRWhCTmJrUlMyUWVjczlPUnRS?oc=5)
 
