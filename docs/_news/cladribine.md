@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cladribine 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/cladribine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Cladribine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Cladribine 有什麼相關新聞？">
-<strong>Cladribine</strong> 目前有 <strong>37 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cladribine</strong> 目前有 <strong>43 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,67 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（37 則）
+## 相關新聞（43 則）
+
+### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHhXRGJGT2hQNThyNFJGZExCQnJtdWhtYl9RSEtQTmptQnMwWnFJU0x1dTlxZlFRdmNaZldBOVllNlRsZkV6VW9qdzBDTnJlU3ZldHBIcVdfaDc2U2VhMkFOMGszcm9QN083SXZYS0Y3aHZzMl93WEJBYXJCdkhWQmdGWnhWTk5seTNn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHhXRGJGT2hQNThyNFJGZExCQnJtdWhtYl9RSEtQTmptQnMwWnFJU0x1dTlxZlFRdmNaZldBOVllNlRsZkV6VW9qdzBDTnJlU3ZldHBIcVdfaDc2U2VhMkFOMGszcm9QN083SXZYS0Y3aHZzMl93WEJBYXJCdkhWQmdGWnhWTk5seTNn?oc=5)
+
+---
+
+### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zVlEzVFdaMTZMblhIX1hLdXkwUld2NXprODFmTmdoZUFMT2t4am9qLUZLdWV2aF8zd2tTdEtYMnJOTVE1Q2tKUWVMZnlGUkc4LUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zVlEzVFdaMTZMblhIX1hLdXkwUld2NXprODFmTmdoZUFMT2t4am9qLUZLdWV2aF8zd2tTdEtYMnJOTVE1Q2tKUWVMZnlGUkc4LUE?oc=5)
+
+---
+
+### [癌症時鐘再快轉！3分47秒就有人罹癌 攝護腺癌發生數超車肝癌 | 生活焦點 | 要聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MR3FhaGtOQnUzN1NsVXFQOURKTXpvakRMdTBqSGdxbDNCRXA2UzVrMV9uT3puQVZ5WG5ndk11VUlQZ2ZvZFZvMEdIdEE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MR3FhaGtOQnUzN1NsVXFQOURKTXpvakRMdTBqSGdxbDNCRXA2UzVrMV9uT3puQVZ5WG5ndk11VUlQZ2ZvZFZvMEdIdEE?oc=5)
+
+---
+
+### [癌症時鐘3分47秒 發生數排行攝護腺超肝癌 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0V3em40NDkxUDRuVmozcW1uLTJYSWVPQ2FNSnliQUdCV0c0cGhqZjA1YUdrb3pjM19mMVAxOUlQZWJGN0NzLTB6U0lLYmw0WGxYekZ1eVRCSXpzTUMwMFRNTDNuMTFMRzBwVVl5UmVnZXNweWRhNjlvaGdkeDl5dHBCYlBTb3JvZUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0V3em40NDkxUDRuVmozcW1uLTJYSWVPQ2FNSnliQUdCV0c0cGhqZjA1YUdrb3pjM19mMVAxOUlQZWJGN0NzLTB6U0lLYmw0WGxYekZ1eVRCSXpzTUMwMFRNTDNuMTFMRzBwVVl5UmVnZXNweWRhNjlvaGdkeDl5dHBCYlBTb3JvZUE?oc=5)
+
+---
+
+### [《社會》113年十大癌症出爐！攝護腺癌首度超車肝癌](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOci1KbFJELVlNdU56RFR5SGI0MUdNTFI3VFBNZmxUVFVrb21Ib25BUmQ5NG01WHhQdGNhN2kwWlAwdEl4V3BZWml6QVdZLURJc29NUkJNUmViQkVWVXhWQTF5d2NWVmliN005YWF6aE52WVNnRTFrTjhfYUtoU180SU42YVYzOEJm?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">攝護腺癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOci1KbFJELVlNdU56RFR5SGI0MUdNTFI3VFBNZmxUVFVrb21Ib25BUmQ5NG01WHhQdGNhN2kwWlAwdEl4V3BZWml6QVdZLURJc29NUkJNUmViQkVWVXhWQTF5d2NWVmliN005YWF6aE52WVNnRTFrTjhfYUtoU180SU42YVYzOEJm?oc=5)
+
+---
+
+### [十大癌症排名洗牌！「這1癌」超越肝癌 國健署公布最新數據 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQejBHX1dYQkhLOWV5cG9hMGoxZTlqWi0wZjU5Q0lrQW1lMEdiR3lmeTZWRGpxOThib1l0MUp0bnRoUWNXcUk3TzZLZ21kNm1FYUpuNmZKU2pwM21BcTU0dXFRWVZXTzJJcllpWl9TVXdxcDBXOFpYeE1ueXJMaE9BcDVhSDgxclRWaEdUTTQ2M0M4Zw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQejBHX1dYQkhLOWV5cG9hMGoxZTlqWi0wZjU5Q0lrQW1lMEdiR3lmeTZWRGpxOThib1l0MUp0bnRoUWNXcUk3TzZLZ21kNm1FYUpuNmZKU2pwM21BcTU0dXFRWVZXTzJJcllpWl9TVXdxcDBXOFpYeE1ueXJMaE9BcDVhSDgxclRWaEdUTTQ2M0M4Zw?oc=5)
+
+---
 
 ### [日本年增38萬人罹癌病逝 肝癌死亡率靠疫苗治療大降 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOc2x3U0ZyRHNhdTUtQkdtSy1NaU1UYUFYZVI0YXpNbmNRWXRCMHFmMll2N2xFeDBfVFItbl9xYnQ5dzByX3VlZjZ2SUZWdWtfbmRTejh5NjJMZWw5VDk5aHlYeWZPb3JGOFhIZWZYNFhrSzJIZjRNR0Y5NlYzMkJVS3VhcmdDZm9fWVU5SElpTkdoQVhDZUpodHY5RTFZUVVxN3UyeWM2aDNOV3gteDNNZ2tZaHdhS2Zod3dxRklkd1ZwRlhLVjNEb0ZUY0FQVTcwdWtQbXBUWjZkb09zOWNXbkVrdUxrYmZxLXM1Q1hidkZveEJVa3VvUzdNZlBiY2JhdzU5b1VZRjg1RFZNUjZLTGkxbGVBaGNxcV9qVnV4bDltT0tWX3VXM3FRaS16Z1Jja3piMlk0N0pwY3JhcURfVm5CdF9jRWctSG5vblllNGtHUWM?oc=5)
 

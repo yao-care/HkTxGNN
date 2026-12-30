@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Clonazepam 的相關健康新聞報導。預測適應症 3 個。"
 permalink: /news/clonazepam/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-30
 ---
 
 # Clonazepam 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Clonazepam 有什麼相關新聞？">
-<strong>Clonazepam</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Clonazepam</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（16 則）
 
 ### [Alkermes睡眠障礙藥減輕日間嗜睡，股價大漲](https://news.google.com/rss/articles/CBMieEFVX3lxTE5zaWtOa2JBWnd1Q0stZXJUcERzNHpqMS00Q3JReExxdW52RUljSnZMRXNPWGlkRlB5R2dIdkI4eXRzYWZ3bEtZUzd3YlloMk9QNGZ4c0swLXRqa0RtZUppaG1icGc5Qm5aYUQ4N1FsT19CZXZWbEVrMQ?oc=5)
 
@@ -194,16 +194,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L4）；「不寧腿症候群」→ 預測適應症「不寧腿症候群 (restless legs syndrome)」（L3）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
-
----
-
-### [選後失眠、半夜一直醒怎麼辦？醫揭何時該就醫 注意三大睡眠障礙情形](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISWxSdGNRczcxcE94YkZXN1JueXZrdklHMENScWtsVHJmTVJoNXlTZEFDcmVfbHl1TVU0N0pWNFpKRXozdkVUU2ZJWm9rR2110gFWQVVfeXFMTTloMXprSU1SbS1MNnRyT052bXFyWEJMREVwUTd2QkV3Uk1Ia3d6anc1bDlvSDlIRjh0OE1GSzZXM0E3ZW1xTlRwalhBQXhQdWM0LWM5QlE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L4）</span>
-
-來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISWxSdGNRczcxcE94YkZXN1JueXZrdklHMENScWtsVHJmTVJoNXlTZEFDcmVfbHl1TVU0N0pWNFpKRXozdkVUU2ZJWm9rR2110gFWQVVfeXFMTTloMXprSU1SbS1MNnRyT052bXFyWEJMREVwUTd2QkV3Uk1Ia3d6anc1bDlvSDlIRjh0OE1GSzZXM0E3ZW1xTlRwalhBQXhQdWM0LWM5QlE?oc=5)
 
 ---
 

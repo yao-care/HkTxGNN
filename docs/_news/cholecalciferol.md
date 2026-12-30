@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cholecalciferol 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/cholecalciferol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Cholecalciferol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Cholecalciferol 有什麼相關新聞？">
-<strong>Cholecalciferol</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Cholecalciferol</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/cholecalciferol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [日本核准骨鬆生物相似藥上市 印度藥廠 Lupin 攻進高齡醫療市場 - LIFE 生活網](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOclNNb1NmNFVONHd4OWI0STR5NjZhWlRwMkUtbG0wcEJKc3lmTVBudno5U2U2cU1JMnhhbnByc2VPMDI0VUxDeGNMZmVWZ1ZMYkJEbzhWbG5hYkgzc2s1Y1dtREsxTXplSWFWdkVFRUZYNEZFMGMtaE1aTVFEZ2dKSm9Nb19QbTJidFdMODZ6cFpwczBaOXZjTGpYQVhkNFlZTkVkQXI2bGRabHpFZWhXQTlKN0ZqRGhvYUM5YURyLUZyb0FPbi1pNV81Q0M5SklTZUdJQ1dnUG5kS0p0WjFHYVpKMHB0c3FyMDdWNlBhd0VURExKcTloUGpuVUNocTFEcXFqTC03S21rbDB4bDZRSFAxbkMyaVpOTU5RYTczSEJGc3ljeGxxNXI2UExVbGU3WFU4c0lrbmJRSXNLX0toOVRSbjd6SjU1WlVLNnhxakM2QUhHYWZQVXhR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">骨鬆</span>
+
+<span class="news-basis">對應：「骨鬆」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOclNNb1NmNFVONHd4OWI0STR5NjZhWlRwMkUtbG0wcEJKc3lmTVBudno5U2U2cU1JMnhhbnByc2VPMDI0VUxDeGNMZmVWZ1ZMYkJEbzhWbG5hYkgzc2s1Y1dtREsxTXplSWFWdkVFRUZYNEZFMGMtaE1aTVFEZ2dKSm9Nb19QbTJidFdMODZ6cFpwczBaOXZjTGpYQVhkNFlZTkVkQXI2bGRabHpFZWhXQTlKN0ZqRGhvYUM5YURyLUZyb0FPbi1pNV81Q0M5SklTZUdJQ1dnUG5kS0p0WjFHYVpKMHB0c3FyMDdWNlBhd0VURExKcTloUGpuVUNocTFEcXFqTC03S21rbDB4bDZRSFAxbkMyaVpOTU5RYTczSEJGc3ljeGxxNXI2UExVbGU3WFU4c0lrbmJRSXNLX0toOVRSbjd6SjU1WlVLNnhxakM2QUhHYWZQVXhR?oc=5)
+
+---
 
 ### [骨質疏鬆非長者專利 日本醫師會示警存骨本須趁年輕 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOOWRhcHRBdFhIZ2JQRElVU29peXBfTjFSMlFuWXVkMWNVTlBvRkphNW1wOW1yaVhEQlhwREo5UUVJajVRdkwtbnYySl9ac010MWlheDBGZlI2MnRPM0hwQmVQM3l6QUM2WG4wdFViNWJ1ODZydnQ5aFJTYUYwRE0zR1NadVFWSVpVM2l5cGdVZFlZZUNVUXl0blZPYWozYjhfVkpTNmFqUWdZcUtsSG5Hb2M2dnp5RFVtbF9ldHdYWEgtMVNwMGVJVkJGTjd3UHNIZk9wRFVqaXl0bjdscWpWeTB1TTRPajNSZS1KWXB3X0pXUWdSekNxTFY2eTJlS2dvcHpEeTRsc2JodmI2X1N0N1hVMlVWbzNZdGNyNUs5bHFRY2l3M1hidm1LcGRRakdvTHlJZHpSMktfcjBkOFo1NnhpdEtjeVlMVkw0T2YzLWZIUjZXYXpMMXBPalI?oc=5)
 

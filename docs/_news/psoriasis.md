@@ -3,9 +3,9 @@ layout: default
 title: "乾癬 (psoriasis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "乾癬 (psoriasis) 的相關健康新聞報導。20 則新聞、3 個相關藥物。"
+description: "乾癬 (psoriasis) 的相關健康新聞報導。22 則新聞、3 個相關藥物。"
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # 乾癬 (psoriasis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="乾癬 (psoriasis) 有什麼相關新聞？">
-<strong>乾癬 (psoriasis)</strong> 目前有 <strong>20 則</strong>相關新聞報導，3 個相關藥物。
+<strong>乾癬 (psoriasis)</strong> 目前有 <strong>22 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（22 則）
+
+### [討論牆 | 冬天好發季來臨 乾癬濕疹族群 泡澡比淋浴更適宜 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95S1RYLVhJaHVKbkVKNy1sSkRVRFVNRW9PSzZlMGhEMjBJSXk0bnBtLXZubEVDbmdGX2tlMzV2Qkh0YXlHVldHUjZtVXpXUUhkTW1wSVNCcFNrM1BUWWhvREp0QnM?oc=5)
+
+2026-12-25
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95S1RYLVhJaHVKbkVKNy1sSkRVRFVNRW9PSzZlMGhEMjBJSXk0bnBtLXZubEVDbmdGX2tlMzV2Qkh0YXlHVldHUjZtVXpXUUhkTW1wSVNCcFNrM1BUWWhvREp0QnM?oc=5)
+
+---
+
+### [冬天好發季來臨 乾癬濕疹族群 泡澡比淋浴更適宜 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84dlZEajVzSUJjcVM0UDRTM2JWeURHMGQxZGpGaEtSc2FZTm96d2F1QkJYV1drS0hpY2NiYmJQNjkyMHI4cTJRSmdoVnY5T25ETWhaZll6TGU2dw?oc=5)
+
+2026-12-25
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84dlZEajVzSUJjcVM0UDRTM2JWeURHMGQxZGpGaEtSc2FZTm96d2F1QkJYV1drS0hpY2NiYmJQNjkyMHI4cTJRSmdoVnY5T25ETWhaZll6TGU2dw?oc=5)
+
+---
 
 ### [ChatGPT-5 看照片辨識乾癬準確率破9成！4款AI比拚，專家提醒治療建議還不夠準！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Hb3kwZUEwSzhZSnYtZTdnbWdldVdPaXFlSngzbzhHWmUwaFM3c0pHN3dmaFBqTjlpNGF6Ri0tZmJKckVPMlRzY1A2ZFc?oc=5)
 

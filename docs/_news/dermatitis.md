@@ -3,9 +3,9 @@ layout: default
 title: "皮膚炎 (dermatitis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "皮膚炎 (dermatitis) 的相關健康新聞報導。14 則新聞、9 個相關藥物。"
+description: "皮膚炎 (dermatitis) 的相關健康新聞報導。15 則新聞、9 個相關藥物。"
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # 皮膚炎 (dermatitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="皮膚炎 (dermatitis) 有什麼相關新聞？">
-<strong>皮膚炎 (dermatitis)</strong> 目前有 <strong>14 則</strong>相關新聞報導，9 個相關藥物。
+<strong>皮膚炎 (dermatitis)</strong> 目前有 <strong>15 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
+
+### [口服異位性皮膚炎新藥傳斬獲日本專利 專利期看至2042年 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTjd1SUNjS25vZHNJTnNVQWtKWjl1dW9QLUxoaDFNM1FUbndScVBkbUdrb3hkU0pWUVV6MDRXNnF5RV9adFdqMWdiUGlGT21qTC1pSW1jeDdqTHNQZWVaQlFjUS1TbE5vWU5PSjVGVWphdUVnVFV2eEdFQUgtVnpTb2tsMWdvOUxjZllNYzRaQktDYnVTMnZ6LTFURjZTLUVWUHc0azgzQWNUdHBrT1N6TS1qQWEybkptekJQbWp5S3E3UVZTNno3RUN4M2lSZTRiY3JqaHlZUkhGWU0xdm5vMkZONGRISmMtSzZkNlNia0JDQjRjOS1GZmxjZ1Fvbmc2NFMyNDQ4dzIwcDEyNXZMVlQxZGs4THpiWmtIdnRSdmlUdi1ZYUNZcUZLNUZYenpnMTZLdlFRdjlmYWU3WGxhei1EMEI4N2ZING8zRFp1N1Y2TXZoTlZTRG8xUmlpYnBRcVE?oc=5)
+
+2026-12-29
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTjd1SUNjS25vZHNJTnNVQWtKWjl1dW9QLUxoaDFNM1FUbndScVBkbUdrb3hkU0pWUVV6MDRXNnF5RV9adFdqMWdiUGlGT21qTC1pSW1jeDdqTHNQZWVaQlFjUS1TbE5vWU5PSjVGVWphdUVnVFV2eEdFQUgtVnpTb2tsMWdvOUxjZllNYzRaQktDYnVTMnZ6LTFURjZTLUVWUHc0azgzQWNUdHBrT1N6TS1qQWEybkptekJQbWp5S3E3UVZTNno3RUN4M2lSZTRiY3JqaHlZUkhGWU0xdm5vMkZONGRISmMtSzZkNlNia0JDQjRjOS1GZmxjZ1Fvbmc2NFMyNDQ4dzIwcDEyNXZMVlQxZGs4THpiWmtIdnRSdmlUdi1ZYUNZcUZLNUZYenpnMTZLdlFRdjlmYWU3WGxhei1EMEI4N2ZING8zRFp1N1Y2TXZoTlZTRG8xUmlpYnBRcVE?oc=5)
+
+---
 
 ### [異位性皮膚炎夜癢只睡1小時 3源頭惡性循環](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5teU9NSjB5bHROc1B5SUtXWEVMelNIOUtEOGduTkxrR0pPcGRCT1FQOElvaTczZnJBVEpKRGs1ZHgyb1JKa1lrUENpSWRWbFlzQjRXRzNnNlltMllpckRCa1VR0gFnQVVfeXFMTktKcEl6S05vOUdxbV9qMlJ6bllPeGtVR2hzb2NjOHJSd0lkOFBvb1RSNXVhWl93UUoyOWxQUnNwejl5SkR2YkNucjdfOW9qSGs4RlZDMjZYZ3pld0tXdWh2aEpOYkhxMA?oc=5)
 

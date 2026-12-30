@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cabazitaxel 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Cabazitaxel 相關新聞
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（50 則）
+
+### [億騰嘉和(06998.HK)GB268乳腺癌圍手術期臨床試驗獲批](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZaDY4eDRXRWpHSDVyQnp0VmZPZG1xY2RGRjR6b2Nxa281N3NfUGV2UFg4eEh6N3ZHY0tFUGgwSXNxSmNyU0k3TllUSU9sUXlza2tLZXpEQVcxa09ITWtBQ3lSLXFCVnpCY1FxZm9MeWo?oc=5)
+
+2026-12-29 <span class="news-indication-tag">乳腺癌</span>
+
+<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZaDY4eDRXRWpHSDVyQnp0VmZPZG1xY2RGRjR6b2Nxa281N3NfUGV2UFg4eEh6N3ZHY0tFUGgwSXNxSmNyU0k3TllUSU9sUXlza2tLZXpEQVcxa09ITWtBQ3lSLXFCVnpCY1FxZm9MeWo?oc=5) · [AASTOCKS.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2tWYkNxb2JKZmsxWHJrb2VPZmdqVFFvb3BYY20tZk1GZ3lXR3NzaGFNbGRCakZyUVNLbnJKdWxwS21Sd1g5bHVRTklYWU9VTENQR3phQV9ZcVNYa0t5aFRMdUlXVGpZcU5TVmw2aFcxb21vX25YTXh3djhNMzZrRWV6RTZ0QXBQOGZmSkVobUhJdkM1dUNFYVBWZw?oc=5) · [AASTOCKS.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxPek9Xd0lkblJyMDJua1NDV1lxZEF3MDgxZG45bDF1RFVhSXI0Zzgyb2JUejVPLXpLVWxoWlJNaWg1cEd1SXhQcFptM2V6YXlBOXF3YVJkdHhJZlpDREUtOEVjZ1VRNmVBRUhoTUVNUmNzbldUNXZOWTM5WXFqX0V5WWxuTzgyZw?oc=5)
+
+---
+
+### [億騰嘉和(06998)：GB268乳腺癌圍手術期Ib/II期臨牀試驗IND獲國家藥監局批准 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wc2Y1eHVmdkFJcVh1ZW0zYWxMZy1ZRTVUY1JELW9OLUVRYU9uN1U1NTZqU0J5cE4zcWY5Vk5BLWFvVEZOTVFlams4SFBCazV3MTBKVkthSFh4MlFZcjRLanFXWldseXM2ZHpQUmJnY2g?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳腺癌</span>
+
+<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wc2Y1eHVmdkFJcVh1ZW0zYWxMZy1ZRTVUY1JELW9OLUVRYU9uN1U1NTZqU0J5cE4zcWY5Vk5BLWFvVEZOTVFlams4SFBCazV3MTBKVkthSFh4MlFZcjRLanFXWldseXM2ZHpQUmJnY2g?oc=5)
+
+---
 
 ### [多腺體原發性副甲狀腺功能亢進症之分子機制與臨床特徵研究](https://news.google.com/rss/articles/CBMixgJBVV95cUxNb0Y5Y21qT2lFMFZKMDZvRkdOeFVxWUFfZjczWkQ1OWE1Z19vTXlsTm1jMnZPVzhRcEdra0ROQnpKMm5xck5NSDNhLWNNSHJGaUcxQmsyVlVXMzNsQVBxZFByb0VaOGNlSzR1TmlpNGJlUXZqcWd3YVljLURtWE05VXJrc3BlUHJ2cVJhRU1ZUHF1RWxycGJmdDdpVzFoTThwSURNSS1Ga3pkWk9IVG1sa0dNUWRYTlo5c1FYcG9XcnU2MXBrcVJzR0JvRGlYWTlJcmYzNUlKcWZ1TnJqYXRra2RJOWhKLXBCbWRwWUVrZnhtemZaeFRyMmtIRkxqR2Z3WjN5WWJ2UXFiSFF6NnE0cC1ZWi1Icmp0Unc0Y216Zy1uWU84cy00WGx2S1h1d09pMEJ4OHZjNk1rZWRabG1RSGZ4M1dodw?oc=5)
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQS2tWZ1RoT0lsbWR6UWFKekFrT2pDUjAtZ0RCXzZZYUxPcm1yQU1Fbjh6UmpRd2dVRUNRNHY2c3dBSGZ5Y3V1NV9vVHdwdjE2X2ZnbzZyaWduQzNPS1Q5azNFT2dtRUtBMzJxSFZ0RVZlOFFIX1M3dVkyOUYzbUI4X1dsajdNOGlCVkc4a1hyVzEtQU05RmNneGRkbDR1RHpYN3NtQy1zVTQ2dHY4VU85d2hPTWdvUTlsQk9tZ2NPTko4NmJCR204bUxPaDJWMVRGS2J3d05DWm5tMnpWN2dFTGhXR0dIQS1hNlBIR19Ob0QxWS1kbEdBQTlMNTdvbUxES0tqYWhOYkxoRFJVenBSZ29hYzBCOTNVNTFmdzBKdDlQMGtycVRnd2cxUExId1Y4Vk12V3laa09BX2R2QTZTSzdzRS1QZkpXZTVuRldaMzF0dw?oc=5)
-
----
-
-### [三陰性乳癌術前化療奏效 患者復發風險驟降逾八成](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQmlSbGZIb2pBbVBXdVdtSEFQN1FQbURwNVAzT3MybGJLV0xmc25ZTHBrWDYtUGpzZGlQOTEyUWZodVJKYkdQcXJ2dHE4Sk52R2hnOEdhVXltTWRJNm9CY2VVb1dQRmdoNVFsZFFhNTJvUDB2VHh3bEl2REVrb1RmU0J4bHZmVDVxUlV1TVUzaGh2aXlyd3NxNU82SVZnUXphVXJweVlJV2F5UmdvQXdwb2g1UTV2Rm5LcFJ4Ulc0SWt1WDl0aXNuRDNQU1UxZFdVRXM4X0FOMlNPa2lGSV9QcmdFUXZsQ1ZkQzJ3Mnk4QTh5aWd6cnBLZGZXOE5SSTJXVkJpNVBxRHBXYWVnb21ycGpncWd1OHhFYVRyclRpa3hXOHg3ZFFUZg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">三陰性乳癌</span>
-
-<span class="news-basis">對應：「三陰性乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQmlSbGZIb2pBbVBXdVdtSEFQN1FQbURwNVAzT3MybGJLV0xmc25ZTHBrWDYtUGpzZGlQOTEyUWZodVJKYkdQcXJ2dHE4Sk52R2hnOEdhVXltTWRJNm9CY2VVb1dQRmdoNVFsZFFhNTJvUDB2VHh3bEl2REVrb1RmU0J4bHZmVDVxUlV1TVUzaGh2aXlyd3NxNU82SVZnUXphVXJweVlJV2F5UmdvQXdwb2g1UTV2Rm5LcFJ4Ulc0SWt1WDl0aXNuRDNQU1UxZFdVRXM4X0FOMlNPa2lGSV9QcmdFUXZsQ1ZkQzJ3Mnk4QTh5aWd6cnBLZGZXOE5SSTJXVkJpNVBxRHBXYWVnb21ycGpncWd1OHhFYVRyclRpa3hXOHg3ZFFUZg?oc=5)
-
----
-
-### [三陰性乳癌術前化療奏效 患者復發風險驟降逾八成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOWW9Dd2NGVGJ0UGE2RHctT2JCaUlnNkFWM0Q1MWhGNV9DR3JYWUN3dkVwTEVUMzUzc3Y0eThqLUFjc09qV05UV1Fxb2hxNmtYRE9jYm11TGI0WFNDRUR0YmxYZk1lU0Nyb0drVXpJZ1NsMmpKeFg2Y0NDVnZtS0RSelJrZ3FJVVdvZlIycVh1eVExaTk0VU9qVUlEVEFRLVc0MzRxSkJ4Xy1WRjhrcTNWWU1KQm9Xc0VuMTBuM1U3MExxZTFOYzFlNlpRTm9XZVlNMVhMc2p2UUdyUW9GWFFtbEowblJCeGczTXdFel9HRzcxeGI3YVlMandfU0ItT1VnSFY0ejZEWW5qaWd4UkRnTnJ2U2ZMWGRNMllaNl83MlRKRU93eV9YMUNhb21rWjJnMVM1ZklSckVYS2UweTVMd3MzcWxyRzJjYUlsWXI2OUw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">三陰性乳癌</span>
-
-<span class="news-basis">對應：「三陰性乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOWW9Dd2NGVGJ0UGE2RHctT2JCaUlnNkFWM0Q1MWhGNV9DR3JYWUN3dkVwTEVUMzUzc3Y0eThqLUFjc09qV05UV1Fxb2hxNmtYRE9jYm11TGI0WFNDRUR0YmxYZk1lU0Nyb0drVXpJZ1NsMmpKeFg2Y0NDVnZtS0RSelJrZ3FJVVdvZlIycVh1eVExaTk0VU9qVUlEVEFRLVc0MzRxSkJ4Xy1WRjhrcTNWWU1KQm9Xc0VuMTBuM1U3MExxZTFOYzFlNlpRTm9XZVlNMVhMc2p2UUdyUW9GWFFtbEowblJCeGczTXdFel9HRzcxeGI3YVlMandfU0ItT1VnSFY0ejZEWW5qaWd4UkRnTnJ2U2ZMWGRNMllaNl83MlRKRU93eV9YMUNhb21rWjJnMVM1ZklSckVYS2UweTVMd3MzcWxyRzJjYUlsWXI2OUw?oc=5)
 
 ---
 

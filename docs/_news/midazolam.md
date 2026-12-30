@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Midazolam 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/midazolam/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Midazolam 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Midazolam 有什麼相關新聞？">
-<strong>Midazolam</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Midazolam</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（28 則）
 
 ### [《婚姻地獄》Oh Eun-young指妻子疑有分離焦慮症【星星TV】](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
 
@@ -312,16 +312,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L2）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
-
----
-
-### [選後失眠、半夜一直醒怎麼辦？醫揭何時該就醫 注意三大睡眠障礙情形](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISWxSdGNRczcxcE94YkZXN1JueXZrdklHMENScWtsVHJmTVJoNXlTZEFDcmVfbHl1TVU0N0pWNFpKRXozdkVUU2ZJWm9rR2110gFWQVVfeXFMTTloMXprSU1SbS1MNnRyT052bXFyWEJMREVwUTd2QkV3Uk1Ia3d6anc1bDlvSDlIRjh0OE1GSzZXM0E3ZW1xTlRwalhBQXhQdWM0LWM5QlE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L2）</span>
-
-來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISWxSdGNRczcxcE94YkZXN1JueXZrdklHMENScWtsVHJmTVJoNXlTZEFDcmVfbHl1TVU0N0pWNFpKRXozdkVUU2ZJWm9rR2110gFWQVVfeXFMTTloMXprSU1SbS1MNnRyT052bXFyWEJMREVwUTd2QkV3Uk1Ia3d6anc1bDlvSDlIRjh0OE1GSzZXM0E3ZW1xTlRwalhBQXhQdWM0LWM5QlE?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "乳癌 (female breast carcinoma) 相關新聞"
+title: "乳腺癌 (female breast carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "乳癌 (female breast carcinoma) 的相關健康新聞報導。50 則新聞、12 個相關藥物。"
+description: "乳腺癌 (female breast carcinoma) 的相關健康新聞報導。50 則新聞、12 個相關藥物。"
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
-# 乳癌 (female breast carcinoma) 相關新聞
+# 乳腺癌 (female breast carcinoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="乳癌 (female breast carcinoma) 有什麼相關新聞？">
-<strong>乳癌 (female breast carcinoma)</strong> 目前有 <strong>50 則</strong>相關新聞報導，12 個相關藥物。
+<p class="key-answer" data-question="乳腺癌 (female breast carcinoma) 有什麼相關新聞？">
+<strong>乳腺癌 (female breast carcinoma)</strong> 目前有 <strong>50 則</strong>相關新聞報導，12 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「乳癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「乳腺癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -49,6 +49,22 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [億騰嘉和(06998.HK)GB268乳腺癌圍手術期臨床試驗獲批](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZaDY4eDRXRWpHSDVyQnp0VmZPZG1xY2RGRjR6b2Nxa281N3NfUGV2UFg4eEh6N3ZHY0tFUGgwSXNxSmNyU0k3TllUSU9sUXlza2tLZXpEQVcxa09ITWtBQ3lSLXFCVnpCY1FxZm9MeWo?oc=5)
+
+2026-12-29
+
+來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZaDY4eDRXRWpHSDVyQnp0VmZPZG1xY2RGRjR6b2Nxa281N3NfUGV2UFg4eEh6N3ZHY0tFUGgwSXNxSmNyU0k3TllUSU9sUXlza2tLZXpEQVcxa09ITWtBQ3lSLXFCVnpCY1FxZm9MeWo?oc=5) · [AASTOCKS.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2tWYkNxb2JKZmsxWHJrb2VPZmdqVFFvb3BYY20tZk1GZ3lXR3NzaGFNbGRCakZyUVNLbnJKdWxwS21Sd1g5bHVRTklYWU9VTENQR3phQV9ZcVNYa0t5aFRMdUlXVGpZcU5TVmw2aFcxb21vX25YTXh3djhNMzZrRWV6RTZ0QXBQOGZmSkVobUhJdkM1dUNFYVBWZw?oc=5) · [AASTOCKS.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxPek9Xd0lkblJyMDJua1NDV1lxZEF3MDgxZG45bDF1RFVhSXI0Zzgyb2JUejVPLXpLVWxoWlJNaWg1cEd1SXhQcFptM2V6YXlBOXF3YVJkdHhJZlpDREUtOEVjZ1VRNmVBRUhoTUVNUmNzbldUNXZOWTM5WXFqX0V5WWxuTzgyZw?oc=5)
+
+---
+
+### [億騰嘉和(06998)：GB268乳腺癌圍手術期Ib/II期臨牀試驗IND獲國家藥監局批准 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wc2Y1eHVmdkFJcVh1ZW0zYWxMZy1ZRTVUY1JELW9OLUVRYU9uN1U1NTZqU0J5cE4zcWY5Vk5BLWFvVEZOTVFlams4SFBCazV3MTBKVkthSFh4MlFZcjRLanFXWldseXM2ZHpQUmJnY2g?oc=5)
+
+2026-12-28
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wc2Y1eHVmdkFJcVh1ZW0zYWxMZy1ZRTVUY1JELW9OLUVRYU9uN1U1NTZqU0J5cE4zcWY5Vk5BLWFvVEZOTVFlams4SFBCazV3MTBKVkthSFh4MlFZcjRLanFXWldseXM2ZHpQUmJnY2g?oc=5)
+
+---
 
 ### [「瘦身針抗乳癌」存疑 重點是減脂，不是打針 - 20261228 - 副刊](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRVBVVUVmcExVSFh3ZEJ2LXJ3Qk1FNnZwS1BlcEZUR2NRQ1JLRkFQbkNLekpkc0ZndWQ2VHc3b3R0NzVndUJwbGlibVJzUDBGVmpscndJUWtaUW9ZR09xX3dfbFFZVnVfWWdwRTNZeTU4a1FOOTFtUlladWduVUFldjJ5OXdwLU9vODFZMnlZNElZcy1rcVhvbWJHXzBSU0F2VnZUSUtuUEtJRFZkQWRhcWViajVKOTlaMUhTbG9wS3RQTjFLejNLZGdvWkR6MzA5WlpDcEw5YWE3LWRwNUxSVjQ1cUZfUTk5alllQnlab1d4R3dJaWdhZC1ELWFYazRtUjhkSXlkbVVIZE5zU0F6WVZHU0hYaFZURGNIQ1pPZE1PcmdRLUczSWdmNWdMU3A2TlAwY0JySWVmSEQxMFN2Y0w5N1gxTDRCel9Jd0xYdnpZR1dPWTQ3d0NNcHFLdmhCX3VGY3FSbkhqZGMwOXFhWFRFaGpTZw?oc=5)
 
@@ -431,22 +447,6 @@ last_modified_at: 2026-12-28
 2026-12-05
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPZjRpMUtYTWM2Q3FSVmVRN2tESkQyZE9XLVducE9mYzE4RlUyQW4tZ1lWLVRTM3NsRjZpbXlBZEg2a3owUmNCak1sbkxGUHJIN3l4LUNKdThkMjIwQ0diWTNzVXZLbnFIWWR6eGZNYXBuVTJfekVrLWFfSzRMZ19Tc3V6YkJBZDl0UjFxdGFVeFFNTUppUkMxMW1RSGltLW5VbTN6M0FSajJFNlJDdGZ3bVZRV0lYaGdLeFM2NVBqX2hlZWhvczhXc2l4WVhjYndVcF9HYWtadHpocTY3eEtzQkhLcHB4NW00amJKQ2pnaC1Sc0xtMVFIS0FKV01saFBaWXpSZFlta2xLbGtYTU9ERzI4NmZnQWFTZUdVVTZzeFZ3Q3gydjJha212NkplLWt2dF8zVlJXWS1rQVF3TF9oajZxX1BrckpyeHVFY2hQSVBHNlVjOUNJS3EwTmY?oc=5)
-
----
-
-### [社區癌症診所擴大生物標記檢測 轉移性乳癌存活期大幅延長 8 個月](https://news.google.com/rss/articles/CBMizgJBVV95cUxPSjdkaDRTX2dXZUVHWnV6ZGQ4cDZwRkRETUhEMlQ3a0g4US12NTNtcVNoNUhDQ1NWSmx5alhRTXdiMnZQZVBzVUNFdnpBM0E1RXlsTG9xUjJVNWN2SWxmSHVTRDg0Z241Z3ItUDRFUmREaFNoMGNhaUdXbG4ySlNidG16S1ZjMEVVN2ZqbDM5Z0treGxHWjVnb2UzUWdFR0Z5YnpSY3U3Y3JLVnJXUGNLMm9fZHpnbHlGS0NoaENuTy1ha0M2SFM0ODdMdUpYZmhJSVkwMC0wdmJYRUJGYm1TaVFMckdnNzFHRWs4bDdIMHUxcEtoZnpLRXg3Wi1sRlZDQ3pMN0JzdkdNVmkyeXhIVS1JMGNDbGlNNjBPZFl0MlJvNFVfS3Q4X2ljVm1wRUpVeG9RZGtBTENnRHc2RkR2MnNnM1pwNUtERjVCTk9R?oc=5)
-
-2026-12-05
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMizgJBVV95cUxPSjdkaDRTX2dXZUVHWnV6ZGQ4cDZwRkRETUhEMlQ3a0g4US12NTNtcVNoNUhDQ1NWSmx5alhRTXdiMnZQZVBzVUNFdnpBM0E1RXlsTG9xUjJVNWN2SWxmSHVTRDg0Z241Z3ItUDRFUmREaFNoMGNhaUdXbG4ySlNidG16S1ZjMEVVN2ZqbDM5Z0treGxHWjVnb2UzUWdFR0Z5YnpSY3U3Y3JLVnJXUGNLMm9fZHpnbHlGS0NoaENuTy1ha0M2SFM0ODdMdUpYZmhJSVkwMC0wdmJYRUJGYm1TaVFMckdnNzFHRWs4bDdIMHUxcEtoZnpLRXg3Wi1sRlZDQ3pMN0JzdkdNVmkyeXhIVS1JMGNDbGlNNjBPZFl0MlJvNFVfS3Q4X2ljVm1wRUpVeG9RZGtBTENnRHc2RkR2MnNnM1pwNUtERjVCTk9R?oc=5)
-
----
-
-### [GLP-1 減重藥降乳癌復發率 26% 大型醫學研究揭關鍵潛力 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTF6TGo2NllUSl9sTFNfTEJpQnZjdmFHV0RpZmdkYTh3MnJvYkExWlJ0UFNOQmdtMXlCWDhRMU5XU19Ta2d2VUdzOGxiWjFGZ1RfdUp5enQyS3RLd2ZtYVpORDdPbDlRV2czVkhkbGk0Smw0dGhRVmM4Ny12UktqcEtTZ3VPVmcwX2p4SFNuU1hSSXItdkxFSElIZ1d1a3lZX25CbWwzbDByWFJyQ2NmYXpHSUF0MmRqMmwxTkJETEFUUkdzbUlPUzU5VXpVclBMWEVMQy05TktUdTY3dG1TSjBDdkdEWWJaWHlFMXFhNE41V3dYdHRSbllvaENVeGo4WVFubXQ4cHhfWlhHZ0s4R083YVVzQUQyMlNlbnhlSGpsaGxWODZQNlhmYUo3SEt0SkU1b3ZJUHZUX3NQVVVkVUFTZGU?oc=5)
-
-2026-12-05
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTF6TGo2NllUSl9sTFNfTEJpQnZjdmFHV0RpZmdkYTh3MnJvYkExWlJ0UFNOQmdtMXlCWDhRMU5XU19Ta2d2VUdzOGxiWjFGZ1RfdUp5enQyS3RLd2ZtYVpORDdPbDlRV2czVkhkbGk0Smw0dGhRVmM4Ny12UktqcEtTZ3VPVmcwX2p4SFNuU1hSSXItdkxFSElIZ1d1a3lZX25CbWwzbDByWFJyQ2NmYXpHSUF0MmRqMmwxTkJETEFUUkdzbUlPUzU5VXpVclBMWEVMQy05TktUdTY3dG1TSjBDdkdEWWJaWHlFMXFhNE41V3dYdHRSbllvaENVeGo4WVFubXQ4cHhfWlhHZ0s4R083YVVzQUQyMlNlbnhlSGpsaGxWODZQNlhmYUo3SEt0SkU1b3ZJUHZUX3NQVVVkVUFTZGU?oc=5)
 
 ---
 

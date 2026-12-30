@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pimozide 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/pimozide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # Pimozide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Pimozide 有什麼相關新聞？">
-<strong>Pimozide</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Pimozide</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（16 則）
 
 ### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
 
@@ -201,16 +201,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
-
----
-
-### [選後失眠、半夜一直醒怎麼辦？醫揭何時該就醫 注意三大睡眠障礙情形](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISWxSdGNRczcxcE94YkZXN1JueXZrdklHMENScWtsVHJmTVJoNXlTZEFDcmVfbHl1TVU0N0pWNFpKRXozdkVUU2ZJWm9rR2110gFWQVVfeXFMTTloMXprSU1SbS1MNnRyT052bXFyWEJMREVwUTd2QkV3Uk1Ia3d6anc1bDlvSDlIRjh0OE1GSzZXM0E3ZW1xTlRwalhBQXhQdWM0LWM5QlE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
-
-來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISWxSdGNRczcxcE94YkZXN1JueXZrdklHMENScWtsVHJmTVJoNXlTZEFDcmVfbHl1TVU0N0pWNFpKRXozdkVUU2ZJWm9rR2110gFWQVVfeXFMTTloMXprSU1SbS1MNnRyT052bXFyWEJMREVwUTd2QkV3Uk1Ia3d6anc1bDlvSDlIRjh0OE1GSzZXM0E3ZW1xTlRwalhBQXhQdWM0LWM5QlE?oc=5)
 
 ---
 

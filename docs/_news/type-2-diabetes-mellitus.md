@@ -3,9 +3,9 @@ layout: default
 title: "第二型糖尿病 (type 2 diabetes mellitus) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "第二型糖尿病 (type 2 diabetes mellitus) 的相關健康新聞報導。5 則新聞、4 個相關藥物。"
+description: "第二型糖尿病 (type 2 diabetes mellitus) 的相關健康新聞報導。4 則新聞、4 個相關藥物。"
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # 第二型糖尿病 (type 2 diabetes mellitus) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="第二型糖尿病 (type 2 diabetes mellitus) 有什麼相關新聞？">
-<strong>第二型糖尿病 (type 2 diabetes mellitus)</strong> 目前有 <strong>5 則</strong>相關新聞報導，4 個相關藥物。
+<strong>第二型糖尿病 (type 2 diabetes mellitus)</strong> 目前有 <strong>4 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（4 則）
 
 ### [血癌、第二型糖尿病、腎臟病友有福了！健保明年元旦起擴大給付藥品 提升病患用藥可近性 - FTNN 新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkbTJGeGNDN3JRTm53UDNOT2YxR01Ya3ROVF9QeEs5RmJ3U3d5UXFQOWgwZF8wQkFrUkxndTQ2bl8xRW91TGF0T2lyYw?oc=5)
 
@@ -64,14 +64,6 @@ last_modified_at: 2026-12-28
 2026-12-10
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPTFhsSzdSY09ueUpXTUhuazFSU3p1WkppdmRrS3U3S3kyYzBDVmN4OElHUk01RWZRU0VUU2FLMklXazNYRDM3aUpSdE41NVlDR29DOExrcjI4Qm5aOHhRQVJzSFlUVk1wcGVfSW1rWjZLRVNUSmc5TkhlZjFMeVBTa2E1Zzl5NE0yMFZwUHJ2cG5GU3ZOVThXOTlDLUZXTHQtc0pRUjQ4eXVSQUVROGotVU9nazJLVTNYbmU4ZFUzbXdUekI2N3VDaGRNR3A3MVl2U1R5OV9Jd2F6WEEyMDYzV2VNU0hOeDRxNktCWVZQV09udGVJa3lXbWdjeFd3VjNFTmc1QXM1OE1mY0xjbUR6UDdwTU1ocENlcVo5RjUwdnQ4di1yeE9MLVc2NmNwUmNjRS1LY1BQTHlISklQM2tuQlA4RUt5SFhXVVhPWTJHZXZ6a1VJMmR2c2NLY3JWWlJiaDFEWlpqVlVzamJIOVB3OFBRQVdXeGx5N0NGWlk3bEVvTEc0NktNRXlVUEg?oc=5)
-
----
-
-### [糖友小心「隱形腎損傷」！4成第二型糖尿病患者沒有蛋白尿，腎臟已受傷](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BOERQckk0aXFLNzNWV3VPX2F2MkNlZEhoY1Q3b3ZoUEhmTnlKOEk2VVVHX3BJLThKT00zS21wbE9VOUhDUFYzSm1law?oc=5)
-
-2026-11-30
-
-來源: [Heho健康](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BOERQckk0aXFLNzNWV3VPX2F2MkNlZEhoY1Q3b3ZoUEhmTnlKOEk2VVVHX3BJLThKT00zS21wbE9VOUhDUFYzSm1law?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "不孕 (infertility) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "不孕 (infertility) 的相關健康新聞報導。2 則新聞、1 個相關藥物。"
+description: "不孕 (infertility) 的相關健康新聞報導。3 則新聞、1 個相關藥物。"
 permalink: /news/infertility/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-30
 ---
 
 # 不孕 (infertility) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="不孕 (infertility) 有什麼相關新聞？">
-<strong>不孕 (infertility)</strong> 目前有 <strong>2 則</strong>相關新聞報導，1 個相關藥物。
+<strong>不孕 (infertility)</strong> 目前有 <strong>3 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [男性不孕恐是健康警訊 研究揭罹睪丸癌風險翻倍 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxPN3BHZ0t4d3E4a3pUUWNIOHJQdzItNUZjNEdQN1dKdkxzdTRxRXZDT21CcEZ3ZjBldW9vOVdqVV82emI2dW5rLVZzelZZNmpzTFFaelpHYmRURFRQRjQ1aDVUa0VNTld3VUFZZTlKX3lsTjhYV2dzS3JxbWl4MTA5aFFqNng1Q25Ydmg5OGI2eW1ORzFTcWdmeXJYMm1fdVBCWnc5VjNnWlpJc0hMTU5TYXk5Mi1URUp4VXpHYy00WjNXTVB0MW5DcnZUcmFsb0UyamV6Zl9CN3JWRlJhZlRzbmZlY00tdnMzSjRnb1dUNmp3RjR5Tkt3RUlxS3JlamVET3gwZjJ0UjJOemx4ZlAyVk1sQVVQb0RNUk44YUlUNEY1WjdFZllJcE02bDRweVlhRW5JeTN4MUJQQmxtc254TnlVVUI?oc=5)
+
+2026-12-29
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxPN3BHZ0t4d3E4a3pUUWNIOHJQdzItNUZjNEdQN1dKdkxzdTRxRXZDT21CcEZ3ZjBldW9vOVdqVV82emI2dW5rLVZzelZZNmpzTFFaelpHYmRURFRQRjQ1aDVUa0VNTld3VUFZZTlKX3lsTjhYV2dzS3JxbWl4MTA5aFFqNng1Q25Ydmg5OGI2eW1ORzFTcWdmeXJYMm1fdVBCWnc5VjNnWlpJc0hMTU5TYXk5Mi1URUp4VXpHYy00WjNXTVB0MW5DcnZUcmFsb0UyamV6Zl9CN3JWRlJhZlRzbmZlY00tdnMzSjRnb1dUNmp3RjR5Tkt3RUlxS3JlamVET3gwZjJ0UjJOemx4ZlAyVk1sQVVQb0RNUk44YUlUNEY1WjdFZllJcE02bDRweVlhRW5JeTN4MUJQQmxtc254TnlVVUI?oc=5)
+
+---
 
 ### [醫藥／骨盆腔長期發炎 恐釀不孕](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YVDBKOXdzNXBHZEFkNTRTNFN4TlFYSlMzTWdvX3BjZHlaV0ZOaFlNV1BYdHRTN3dVNWxna0NFQUdFbDdHQ1kwR0F4RkNQWmxfYzZIa1d2LUptLXVURXhXWFJn0gFnQVVfeXFMT3pYY0NLeS1iSUYzOUZfMUhZTGFlYjYweUFQSVh5WDM3VUxuRjdzU3hiVzJSbjJCTzVya056a2RJUVk1bnNIMnJEQ2VuWUM0Mm0zRjFHX2JKdDAtVjBPQmlGZ1NXb2M0Yw?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Yohimbine 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/yohimbine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Yohimbine 相關新聞
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [狂吃水果補維他命C能防感冒？營養師拆解迷思 揭7大冬季水果營養功效](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPaGJZaEp5WE96MGVhRldWZTBSLVpyR0dRSndjOS1DNTRxeHdQLUNhZTlPc2tTSk5QUTBFR3IxdWJzRFRQdkI3dUhidkhqYVRyTmlTR2NWSkxKWUhLV05ybmxlY0xadWxKczF3emJrSWxTVmhrS1V4Q2xjWlF6T0NEZjlMMmFYczIxUTgzd0JvajRyNlQ0Q043aV9pQ1F0TWkzc1U4amRndmdic05KNm85LWFKTEFGY3RTUmYtQ1l6NDdscTQ4Q0tBbmZOaDN3RHdzaDhwamNxcklfdy1ld19hM0ZhNmw0YWVLeGVFb2N6TkE1TDZyTk5VbXVCUG10dmtJNjR1V3NTQVFtTWRXQ0VFQUxydGZxOXh4S0F1aV95MlpaaFBXcm15OFF3NDR0RzUtNk5Wd2xJUjVKVlkzbU0zY2JESDdpdThsNmJydnNqejhERXFzZUtta0YtOFYwZGpaenJJa2t1RDRMaXc0dm9HSlVVOUZRREpHd3M0ZDJ0cjF4SXZlQmxoTW9IaFUtLXNSbnFfUHVzNnM2NEIxdGpOcWk4MElpV2tGYU1FNmRtSmNubWxjR211U0JaTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPaGJZaEp5WE96MGVhRldWZTBSLVpyR0dRSndjOS1DNTRxeHdQLUNhZTlPc2tTSk5QUTBFR3IxdWJzRFRQdkI3dUhidkhqYVRyTmlTR2NWSkxKWUhLV05ybmxlY0xadWxKczF3emJrSWxTVmhrS1V4Q2xjWlF6T0NEZjlMMmFYczIxUTgzd0JvajRyNlQ0Q043aV9pQ1F0TWkzc1U4amRndmdic05KNm85LWFKTEFGY3RTUmYtQ1l6NDdscTQ4Q0tBbmZOaDN3RHdzaDhwamNxcklfdy1ld19hM0ZhNmw0YWVLeGVFb2N6TkE1TDZyTk5VbXVCUG10dmtJNjR1V3NTQVFtTWRXQ0VFQUxydGZxOXh4S0F1aV95MlpaaFBXcm15OFF3NDR0RzUtNk5Wd2xJUjVKVlkzbU0zY2JESDdpdThsNmJydnNqejhERXFzZUtta0YtOFYwZGpaenJJa2t1RDRMaXc0dm9HSlVVOUZRREpHd3M0ZDJ0cjF4SXZlQmxoTW9IaFUtLXNSbnFfUHVzNnM2NEIxdGpOcWk4MElpV2tGYU1FNmRtSmNubWxjR211U0JaTQ?oc=5) · [singtao.ca](https://news.google.com/rss/articles/CBMi1gJBVV95cUxObnA5SXF4elZyOU1OSk9XZ3ltNThla21teFg1T1BvbkZaZG1udzl2TkNhWnBfR0QzYW53bk56RFZ5ZzdPN1U1YzZnT09nbVBRb21YekJrZjFCTTZ3Q2RxcTAydnRHcl81S1BQTDQzcVU2bXhIR2VyWmh4ZnFkWDF3UkhUUm1McUkxQ2puV1BkTFlpeC1OZ3lTbHczNHlvdEpPWTJocHZLVlQwNjZuVnh1SGlhTERJSnFHWVB3dmktT1o1NUlTLWVXNEVpRkxMMG0ySUNibWFBM1hYVzZzS21Za2RKSkYwRk5fb2ZrdExGYkNHUkp5a3MtVTVnRnh6dVB0Z0NVdUI3YUZ2RGVrRTlVeHl4NjhLODF2OWw2czRWbGZTcDBfenBYQ0NOTkF4dEhjQzFYTlVSMndjWWpuemo5clhRcW1WQkFUQ2wwQWdjaUlFWkFDdkE?oc=5)
+
+---
 
 ### [冬天一到就反覆感冒？歐美超紅3款「暖身養生茶」配方公開，提升免疫力、抗發炎、舒緩喉嚨一次搞定 - Vogue Taiwan](https://news.google.com/rss/articles/CBMieEFVX3lxTE1JQnd6SXJjbTUyYmwzSDZaTWFYQkdPVzJmU2ZraTlXUHFIazdLSHJ4RVI0RHlrMjh0NU50bHNwN2RkV09CZkhOanc4RVhaNWRiYjdVTnRZXzF5d3VHa3ZpUVNGWGl0SFBWUUJ3TGw5U2VxTlJ5RHB1bg?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi4gNBVV95cUxPTDJSVGQzQlBMVnRCRXVfeXVGUzBUUE5WZFpMYXJMdXljNVZPTzdoRk5FbkdhZUEwb0NzZDVEM2pzUWZBWXhvUVRhWmFmTkg1cmJaUFRNcDUzYm9HQkp3czRTckFzWGJTM0NGZFA5Zmp0STM2Ri1rd0hXaV9GR3BSU2ZZNGZmRDJkZTBsUkowalRueV9OdE5mSEt3YXYxQnhOT2JKV0NObTVrQ0NNamc5MXlWRktTYWNzOWc5RDRtZW8wTVBhN3lKYVpmTlVTaUhjOGZ3bmN5Qi1oZmJ0SVY5LW9HbUNadVdoLWRKZi1nZTViaHM1LXRoUUI2Y3VPVUZmTms4d2pvY2ZvTFRhcnptSXZJS3l3bGExcEhRcF80RVdFZzZuSGJydmFWbE1JX3NPN3N6QW9GMWNGQnVoQ3FqZWVocDNObVRRVGl1UHdmSUZpcEd6Wmg1RTVsV0NaV1N4cVhta3NZTXh5ZG9UcEhpZ0YwVHlVRVlzT1dDa3hKcmFkM0tua1NqQ2l1NE5NUzRZMDdpR2RGNHQxeGxsRjVDbmFnVlBvOE1OY2x0TGlGODMyZklyU3p2RmxlYjN5dzh4cWY5ZWhTMzRKMUVaMWxZc2FSVGZaM1ZLSGR5MUQ5ZjlqUQ?oc=5)
-
----
-
-### [高雄仁武死亡車禍！男稱吃感冒藥恍神猛撞路邊貨車| 社會](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxdUFheDJ0RlZfSGxCYnpqd1FRaFNSWm9oVVB6UTAxRXlEVld0ZmpfRGdvZE1WdlRvSGxBQk1SN202eWswTllBWg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 預測適應症「咽炎 (Pharyngitis)、感冒 (common cold)」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxdUFheDJ0RlZfSGxCYnpqd1FRaFNSWm9oVVB6UTAxRXlEVld0ZmpfRGdvZE1WdlRvSGxBQk1SN202eWswTllBWg?oc=5)
 
 ---
 

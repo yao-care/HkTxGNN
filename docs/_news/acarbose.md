@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Acarbose 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/acarbose/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Acarbose 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Acarbose 有什麼相關新聞？">
-<strong>Acarbose</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Acarbose</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（33 則）
+
+### [居家赤腳恐釀嚴重併發症 醫師示警糖尿病患者慎防足部外傷 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOdXlNdnFkN3JQTDhBQndUOXVWOEhzY1pJQk1JcXZBcml3ZHkyRkxTZ3hoOV9nRm9vcDFQdlBES2xwV1pYREFVWHYyOVBWVV9sTkJXaTJiYlBCUVdZb2lscU9oMC04WjdqODYwekVjcjlZTWVxMDc2NXJ2R0czV1kwZXB6MWlyVVVtV0hRbHNNNzBUUjFDcjE5T1lzaGt1NlJNUndnWjFIbUhIMndHNHd3eWxmT0lWNmF0a0JsY3NhVHh2Y1F5SEoyNTZWVlNUbFBzUkRuT3hQbUhnWk84V29xRzZobVY3XzhzaXhUaHpiYUE4YUpHX0VsY3VSR2NIbnZvcHFGam5qYlBsWS15YVNHNXBZZHoxTFl6b2Q5dEpiRG16Rzh2akdjeEJ5WXVqTkZfb1kzVENHak1YeFlTaWd5NUNRWC1wRlZNdXNUTGNPUlczRDRzMnpSTEVVNzh4dkVfMTFnMFJORVlJSmwzOENEVG12QlhJN3ZTUFFZMXAtUHM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOdXlNdnFkN3JQTDhBQndUOXVWOEhzY1pJQk1JcXZBcml3ZHkyRkxTZ3hoOV9nRm9vcDFQdlBES2xwV1pYREFVWHYyOVBWVV9sTkJXaTJiYlBCUVdZb2lscU9oMC04WjdqODYwekVjcjlZTWVxMDc2NXJ2R0czV1kwZXB6MWlyVVVtV0hRbHNNNzBUUjFDcjE5T1lzaGt1NlJNUndnWjFIbUhIMndHNHd3eWxmT0lWNmF0a0JsY3NhVHh2Y1F5SEoyNTZWVlNUbFBzUkRuT3hQbUhnWk84V29xRzZobVY3XzhzaXhUaHpiYUE4YUpHX0VsY3VSR2NIbnZvcHFGam5qYlBsWS15YVNHNXBZZHoxTFl6b2Q5dEpiRG16Rzh2akdjeEJ5WXVqTkZfb1kzVENHak1YeFlTaWd5NUNRWC1wRlZNdXNUTGNPUlczRDRzMnpSTEVVNzh4dkVfMTFnMFJORVlJSmwzOENEVG12QlhJN3ZTUFFZMXAtUHM?oc=5)
+
+---
 
 ### [健保116年起擴增多項藥品給付！血癌、糖尿病、腎臟病患者治療再添新選擇 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
 

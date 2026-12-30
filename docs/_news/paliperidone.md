@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Paliperidone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/paliperidone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Paliperidone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Paliperidone 有什麼相關新聞？">
-<strong>Paliperidone</strong> 目前有 <strong>35 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Paliperidone</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/paliperidone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（35 則）
+## 相關新聞（34 則）
 
 ### [馬偕醫大培育醫師科學家 探索抗精神病藥物心血管毒性新機轉 跨領域轉譯研究登國際頂尖期刊](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hTkhWRHRreGh2WEE5dkIyRk1lcVNDTWR4eHNLY2dNa3RWTTFDbzRIeE9GM0twbmRSaDQ5U0Q2VHRuNlF5MFV1cElR?oc=5)
 
@@ -380,16 +380,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「思覺失調症」→ 原適應症</span>
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15X2Z2V25NaTR4TDlZTF9pU1pKVEgxYXVQWDZwTlVEYlg2Z0cwZ0ZSSlY5OGFwTE1fTVE4cHYtQWc0Vk5VMkt3WTJIRnpwSkc0Rk50cG13?oc=5)
-
----
-
-### [精神病患受虐凸顯親屬照護困境 　醫：長效針劑可減家人負擔](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBOXFyUFBaT0Rwa29lVV94cWRIVExTREE1WjR2V3lMZV9sckRvYkZlaElKMlBNMC1ZWGJ4MlpVYWhQcktxbWFpMkNRLVhNUU9t0gFPQVVfeXFMT2V3bHp6VXE3bERRSXNFeWMxWFdiaVZQMUpKZGFVX2pPQ3cxQkt6WVh2eHlBZUNuRmZ1SzRyYjlUd2FMUDJFOUtYQ0tsU3NvZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">精神病</span>
-
-<span class="news-basis">對應：「精神病」→ 原適應症</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBOXFyUFBaT0Rwa29lVV94cWRIVExTREE1WjR2V3lMZV9sckRvYkZlaElKMlBNMC1ZWGJ4MlpVYWhQcktxbWFpMkNRLVhNUU9t0gFPQVVfeXFMT2V3bHp6VXE3bERRSXNFeWMxWFdiaVZQMUpKZGFVX2pPQ3cxQkt6WVh2eHlBZUNuRmZ1SzRyYjlUd2FMUDJFOUtYQ0tsU3NvZw?oc=5)
 
 ---
 

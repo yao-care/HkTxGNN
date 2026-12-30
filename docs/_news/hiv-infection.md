@@ -3,9 +3,9 @@ layout: default
 title: "愛滋病 (HIV infection) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "愛滋病 (HIV infection) 的相關健康新聞報導。7 則新聞、11 個相關藥物。"
+description: "愛滋病 (HIV infection) 的相關健康新聞報導。6 則新聞、11 個相關藥物。"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # 愛滋病 (HIV infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="愛滋病 (HIV infection) 有什麼相關新聞？">
-<strong>愛滋病 (HIV infection)</strong> 目前有 <strong>7 則</strong>相關新聞報導，11 個相關藥物。
+<strong>愛滋病 (HIV infection)</strong> 目前有 <strong>6 則</strong>相關新聞報導，11 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（6 則）
 
 ### [愛滋病男健身室除衫騷肌自拍 疑因感染遭全線封殺 了解HIV症狀/如何傳染](https://news.google.com/rss/articles/CBMiyANBVV95cUxOclZ1WFJDLU5UZjFfOWNPbnFiSDV4UXUtQkg5T0xNMXFvLWFpSEpRbnN3cnQ2WWVvb1U2cDE3ZlJ4VFFxU2JhR0pncTlJNFhCS0V3ZEFGX2VUUER6QVQ3MkZxcUpqenZtaEd2WEFVSkdDRHJuNGNaal9WaUNweUVVNmJMNHRTYkVINE41cnlQbEhuOHlRSjNfcFZiWEVrazBOZXdxdnFJUHlMbV82YlRzSlpOVEVZT2JWRE1Bc0dtN2ZRbDByVlItamt5aXk5VkVhMEVkT0szQ2Q2QnotZC1kcEpzVDRoVVZkYkNrNkdfSDJhNnlmcU9pcmh5Z3hzajh6QWlQNXZ4ajdOekRab0VuWkxIRlBTUmdGNl91RXBDNzdBUWI2QXVBTDFkRm9RRW9wbHVhbExQaDNrNnlhMVpVZG50TEs4anNxM3VhMzF4c2ZPaTE4VmlJamFWZ2dMaGRlYl9UTFBKMFg4d3g2Q09XSWZBUExwNTFJMmJOR0E0dXoyX3hJQVVYYm5LaEc5T2N0MXMwNXowZnlHY0hWakdxbjRTT2FsRENuVXU2YjNDQ3VNTC1Sd3VfTVItYVFZbkJfdF9LZUctWVY?oc=5)
 
@@ -86,14 +86,6 @@ last_modified_at: 2026-12-28
 2026-11-30
 
 來源: [澳門特別行政區政府入口網站](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJVE9DUW0xTE4wdDA0QWxGd2l4UDVvU016Rk1naUZuRDhlc0JLcU9tUDR5cmRNWEFKUWNOdlR4czRzeGdmRDVZYTk4aUVCbzU1WUE?oc=5)
-
----
-
-### [衞生署舉辦「全球同抗愛滋病運動2026」啓動禮 為觀塘海濱戶外藝術展覽和HIV測試月揭開序幕](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZTjB4NEhsMDhHTm5wLTFEZUVXdzBPS1R5Z0VmMEdHbHcyanNZUV9JMjRhZHRTX2xxVy1qMTY0QUt1LXZ2SHdrSTdxU1VmSDd3MkF2UEVpdFlTTVFrQno5S3ZNM01Xb0VZeHZ6eVFJZlI?oc=5)
-
-2026-11-30
-
-來源: [大公文匯網](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZTjB4NEhsMDhHTm5wLTFEZUVXdzBPS1R5Z0VmMEdHbHcyanNZUV9JMjRhZHRTX2xxVy1qMTY0QUt1LXZ2SHdrSTdxU1VmSDd3MkF2UEVpdFlTTVFrQno5S3ZNM01Xb0VZeHZ6eVFJZlI?oc=5)
 
 ---
 

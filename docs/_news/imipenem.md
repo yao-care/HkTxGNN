@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Imipenem 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/imipenem/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Imipenem 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Imipenem 有什麼相關新聞？">
-<strong>Imipenem</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Imipenem</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-24
 <li>沙門氏菌病 (salmonellosis)</li>
 <li>鼻竇炎 (sinusitis)</li>
 <li>慢性鼻竇炎 (chronic rhinosinusitis)</li>
-<li>typhoid fever</li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 傷寒</span></li>
 <li>慢性篩竇炎 (chronic ethmoidal sinusitis)</li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>eosinophilia-myalgia syndrome</li>
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [討論牆 | 國內驚見今年首例本土傷寒！中部女發燒、腹瀉染疫 常見症狀、傳染途徑一次看 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNFppeFZDZ2FVaVBsbW5CS2ZmOXlaelpXVllfNWhHN0F3TGZiM01qNVk4UnZXMkxKa3dqQ3FESVdwa3BoeXpURTEzaThRT1B1dGVxWUp0d1htNXh6RUg5TUtMUjU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">傷寒</span>
+
+<span class="news-basis">對應：「傷寒」→ 預測適應症「typhoid fever」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNFppeFZDZ2FVaVBsbW5CS2ZmOXlaelpXVllfNWhHN0F3TGZiM01qNVk4UnZXMkxKa3dqQ3FESVdwa3BoeXpURTEzaThRT1B1dGVxWUp0d1htNXh6RUg5TUtMUjU?oc=5)
+
+---
 
 ### [「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5)
 

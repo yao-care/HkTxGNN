@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Hyaluronidase 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/hyaluronidase/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Hyaluronidase 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hyaluronidase 有什麼相關新聞？">
-<strong>Hyaluronidase</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Hyaluronidase</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（17 則）
+
+### [口服異位性皮膚炎新藥傳斬獲日本專利 專利期看至2042年 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTjd1SUNjS25vZHNJTnNVQWtKWjl1dW9QLUxoaDFNM1FUbndScVBkbUdrb3hkU0pWUVV6MDRXNnF5RV9adFdqMWdiUGlGT21qTC1pSW1jeDdqTHNQZWVaQlFjUS1TbE5vWU5PSjVGVWphdUVnVFV2eEdFQUgtVnpTb2tsMWdvOUxjZllNYzRaQktDYnVTMnZ6LTFURjZTLUVWUHc0azgzQWNUdHBrT1N6TS1qQWEybkptekJQbWp5S3E3UVZTNno3RUN4M2lSZTRiY3JqaHlZUkhGWU0xdm5vMkZONGRISmMtSzZkNlNia0JDQjRjOS1GZmxjZ1Fvbmc2NFMyNDQ4dzIwcDEyNXZMVlQxZGs4THpiWmtIdnRSdmlUdi1ZYUNZcUZLNUZYenpnMTZLdlFRdjlmYWU3WGxhei1EMEI4N2ZING8zRFp1N1Y2TXZoTlZTRG8xUmlpYnBRcVE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 預測適應症「皮膚炎 (dermatitis)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTjd1SUNjS25vZHNJTnNVQWtKWjl1dW9QLUxoaDFNM1FUbndScVBkbUdrb3hkU0pWUVV6MDRXNnF5RV9adFdqMWdiUGlGT21qTC1pSW1jeDdqTHNQZWVaQlFjUS1TbE5vWU5PSjVGVWphdUVnVFV2eEdFQUgtVnpTb2tsMWdvOUxjZllNYzRaQktDYnVTMnZ6LTFURjZTLUVWUHc0azgzQWNUdHBrT1N6TS1qQWEybkptekJQbWp5S3E3UVZTNno3RUN4M2lSZTRiY3JqaHlZUkhGWU0xdm5vMkZONGRISmMtSzZkNlNia0JDQjRjOS1GZmxjZ1Fvbmc2NFMyNDQ4dzIwcDEyNXZMVlQxZGs4THpiWmtIdnRSdmlUdi1ZYUNZcUZLNUZYenpnMTZLdlFRdjlmYWU3WGxhei1EMEI4N2ZING8zRFp1N1Y2TXZoTlZTRG8xUmlpYnBRcVE?oc=5)
+
+---
 
 ### [異位性皮膚炎夜癢只睡1小時 3源頭惡性循環](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5teU9NSjB5bHROc1B5SUtXWEVMelNIOUtEOGduTkxrR0pPcGRCT1FQOElvaTczZnJBVEpKRGs1ZHgyb1JKa1lrUENpSWRWbFlzQjRXRzNnNlltMllpckRCa1VR0gFnQVVfeXFMTktKcEl6S05vOUdxbV9qMlJ6bllPeGtVR2hzb2NjOHJSd0lkOFBvb1RSNXVhWl93UUoyOWxQUnNwejl5SkR2YkNucjdfOW9qSGs4RlZDMjZYZ3pld0tXdWh2aEpOYkhxMA?oc=5)
 

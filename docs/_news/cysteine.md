@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Cysteine 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/cysteine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Cysteine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Cysteine 有什麼相關新聞？">
-<strong>Cysteine</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cysteine</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,57 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（14 則）
+
+### [討論牆 | 美時攜手韓國GL PharmTech，乾眼症新藥Recodew布局泰國市場 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwMmgyY0xJVEtPZ2dacFdtdkJLbVRDbm9oUDIyNmkzV1ZSRGdLMXRfdENsNkd1c2VhaUVQZ0FDTmRPNFZaNnlYYUxDUkFsbWVrbjA0WGlodS00VWxsekpMSDdESGE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「乾眼症 (dry eye syndrome)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwMmgyY0xJVEtPZ2dacFdtdkJLbVRDbm9oUDIyNmkzV1ZSRGdLMXRfdENsNkd1c2VhaUVQZ0FDTmRPNFZaNnlYYUxDUkFsbWVrbjA0WGlodS00VWxsekpMSDdESGE?oc=5)
+
+---
+
+### [冬天眼睛乾澀、刺痛別輕忽！暖氣直吹、長時間滑手機 恐加重乾眼症 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbG8waXZNaVVwdnFvUEtjMmtobFVDZnhhMDZoUl9xTk1oVEczbTdVVnI0enZHTVZUMGxCSFN6WGJjV2IzMlU5NTQ3Y0gwSW44UDNPU09LakhuNXl0b1I4aHRLVkVEREZidjVCVHpTU3lIVlNYM0JhZ3VBbGcyeWVvNFJVZExGc25m?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「乾眼症 (dry eye syndrome)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbG8waXZNaVVwdnFvUEtjMmtobFVDZnhhMDZoUl9xTk1oVEczbTdVVnI0enZHTVZUMGxCSFN6WGJjV2IzMlU5NTQ3Y0gwSW44UDNPU09LakhuNXl0b1I4aHRLVkVEREZidjVCVHpTU3lIVlNYM0JhZ3VBbGcyeWVvNFJVZExGc25m?oc=5)
+
+---
+
+### [〈焦點股〉美時獲泰國乾眼症授權 股價走揚](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWRk5JRTFqYkZpdWJRNkRnc0pSQlhoOWlJM3JBd2dpaTVkODRQLTZvYTlFY1psZkNpaGxmUXhvdVVEM050dXpvWVduQXZuN3c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「乾眼症 (dry eye syndrome)」（L5）</span>
+
+來源: [鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWRk5JRTFqYkZpdWJRNkRnc0pSQlhoOWlJM3JBd2dpaTVkODRQLTZvYTlFY1psZkNpaGxmUXhvdVVEM050dXpvWVduQXZuN3c?oc=5)
+
+---
+
+### [個股：美時(1795)攜手韓國GL PharmTech，乾眼症新藥Recodew布局泰國市場](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekxlbEhmTFZWTjVYMGo5MmhjeWU0Qy03b055WXRWUWs2SmxoOHFNdzBRM3R0dlAyZFlBR0Z3SnF5OUQ3alkzaVV6bUZ6UVJ3OXktWVp4WlVfY2oxd3RmT3Z1OHJMWDcyWGkyV3hiSFc5aF91LWdlOE91LTNKSHNTVkREa3hJVnRx?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「乾眼症 (dry eye syndrome)」（L5）</span>
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekxlbEhmTFZWTjVYMGo5MmhjeWU0Qy03b055WXRWUWs2SmxoOHFNdzBRM3R0dlAyZFlBR0Z3SnF5OUQ3alkzaVV6bUZ6UVJ3OXktWVp4WlVfY2oxd3RmT3Z1OHJMWDcyWGkyV3hiSFc5aF91LWdlOE91LTNKSHNTVkREa3hJVnRx?oc=5)
+
+---
+
+### [《生醫股》美時眼科版圖再擴張！拿下泰國乾眼症新藥獨家授權](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUtjT2psV2FvQmg0RGlqRG90RDJBR3poSC1ZdW9lcVAxamVLZ0VBWUhDNWtSZWNibkd1TUlfVzhOODYxbmIzZTd3ejhxN3M4S2lkdkhDUVN6WTU3ZzZDMW9EUmZ1SDA0VFZDbU1yblBzTWlOYkg5VU5WSk52QW9hZkptaTFJeDJH?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「乾眼症 (dry eye syndrome)」（L5）</span>
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUtjT2psV2FvQmg0RGlqRG90RDJBR3poSC1ZdW9lcVAxamVLZ0VBWUhDNWtSZWNibkd1TUlfVzhOODYxbmIzZTd3ejhxN3M4S2lkdkhDUVN6WTU3ZzZDMW9EUmZ1SDA0VFZDbU1yblBzTWlOYkg5VU5WSk52QW9hZkptaTFJeDJH?oc=5)
+
+---
 
 ### [討論牆 | 56歲阿嬤睡前滑手機 「忽略身體警訊」急性青光眼瀕瞎掉 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wMXZvNFM2eGwwQkh3eTVjdlN3eWxIS2FXcUl1ZDZfQXUyN1RlZFE1QjFGRE1XYko3d2ZnY2o4TGVWTjhaVWZjSk9VRk84X1hTOEpmbTJwMW5ma3F4NFZnRzQ1Y2k?oc=5)
 
@@ -128,16 +178,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「急性青光眼」→ 預測適應症「closed-angle glaucoma」（L5）</span>
 
 來源: [旺得富理財網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBiQS1zSS1xYW16T1BzbzRvWkt0NVplU1AzclFRbjQxSXE4TzFWSk5QLUNKOVFwSlA3eGx4aWdqSVBkT1VITk9iUzZoZWo5YWJQS3pEX19oaThBN3F0ZGFTNW5Wd1FBN2Z6U0E?oc=5)
-
----
-
-### [婦劇烈頭痛以為中風醫一照瞳孔一大一小：急性青光眼險失明- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE5fREtROFlJTm4zRXhRLVlXMm96cEVMMXczUFBXbWt3NGdZZDJ5Qll4QUdOU0g0Y1RNTnJoU1hvd3JEQTQ3U3daQ1lPOGxGVWZoSWFoZ2o4YnFfQzQ2eWVjQ3hYazVNOEJITC1uWU1R?oc=5)
-
-2026-11-30 <span class="news-indication-tag">頭痛</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">急性青光眼</span>
-
-<span class="news-basis">對應：「急性青光眼」→ 預測適應症「closed-angle glaucoma」（L5）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5fREtROFlJTm4zRXhRLVlXMm96cEVMMXczUFBXbWt3NGdZZDJ5Qll4QUdOU0g0Y1RNTnJoU1hvd3JEQTQ3U3daQ1lPOGxGVWZoSWFoZ2o4YnFfQzQ2eWVjQ3hYazVNOEJITC1uWU1R?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "前列腺癌 (prostate carcinoma) 相關新聞"
+title: "攝護腺癌 (prostate carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "前列腺癌 (prostate carcinoma) 的相關健康新聞報導。13 則新聞、2 個相關藥物。"
+description: "攝護腺癌 (prostate carcinoma) 的相關健康新聞報導。19 則新聞、2 個相關藥物。"
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
-# 前列腺癌 (prostate carcinoma) 相關新聞
+# 攝護腺癌 (prostate carcinoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="前列腺癌 (prostate carcinoma) 有什麼相關新聞？">
-<strong>前列腺癌 (prostate carcinoma)</strong> 目前有 <strong>13 則</strong>相關新聞報導，2 個相關藥物。
+<p class="key-answer" data-question="攝護腺癌 (prostate carcinoma) 有什麼相關新聞？">
+<strong>攝護腺癌 (prostate carcinoma)</strong> 目前有 <strong>19 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「前列腺癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「攝護腺癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,55 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（19 則）
+
+### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHhXRGJGT2hQNThyNFJGZExCQnJtdWhtYl9RSEtQTmptQnMwWnFJU0x1dTlxZlFRdmNaZldBOVllNlRsZkV6VW9qdzBDTnJlU3ZldHBIcVdfaDc2U2VhMkFOMGszcm9QN083SXZYS0Y3aHZzMl93WEJBYXJCdkhWQmdGWnhWTk5seTNn?oc=5)
+
+2026-12-29
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHhXRGJGT2hQNThyNFJGZExCQnJtdWhtYl9RSEtQTmptQnMwWnFJU0x1dTlxZlFRdmNaZldBOVllNlRsZkV6VW9qdzBDTnJlU3ZldHBIcVdfaDc2U2VhMkFOMGszcm9QN083SXZYS0Y3aHZzMl93WEJBYXJCdkhWQmdGWnhWTk5seTNn?oc=5)
+
+---
+
+### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zVlEzVFdaMTZMblhIX1hLdXkwUld2NXprODFmTmdoZUFMT2t4am9qLUZLdWV2aF8zd2tTdEtYMnJOTVE1Q2tKUWVMZnlGUkc4LUE?oc=5)
+
+2026-12-29
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zVlEzVFdaMTZMblhIX1hLdXkwUld2NXprODFmTmdoZUFMT2t4am9qLUZLdWV2aF8zd2tTdEtYMnJOTVE1Q2tKUWVMZnlGUkc4LUE?oc=5)
+
+---
+
+### [國人罹癌2》男性攝護腺癌超車奪冠 女性子宮頸癌跌出榜](https://news.google.com/rss/articles/CBMiYEFVX3lxTE01SDEzZ05aX1BZYjRaRlNRRlNUc1JUS3d2QUg5Z3A2Nm54ekFHMlB1SzJIYVRQdjB0UnJXQnBNQl9YZ3Q0WkNwZWlGNUFmb2FUWmRSUGRVTHdQVFBPcDlobQ?oc=5)
+
+2026-12-29
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE01SDEzZ05aX1BZYjRaRlNRRlNUc1JUS3d2QUg5Z3A2Nm54ekFHMlB1SzJIYVRQdjB0UnJXQnBNQl9YZ3Q0WkNwZWlGNUFmb2FUWmRSUGRVTHdQVFBPcDlobQ?oc=5)
+
+---
+
+### [癌症時鐘再快轉！3分47秒就有人罹癌 攝護腺癌發生數超車肝癌 | 生活焦點 | 要聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MR3FhaGtOQnUzN1NsVXFQOURKTXpvakRMdTBqSGdxbDNCRXA2UzVrMV9uT3puQVZ5WG5ndk11VUlQZ2ZvZFZvMEdIdEE?oc=5)
+
+2026-12-29
+
+來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MR3FhaGtOQnUzN1NsVXFQOURKTXpvakRMdTBqSGdxbDNCRXA2UzVrMV9uT3puQVZ5WG5ndk11VUlQZ2ZvZFZvMEdIdEE?oc=5)
+
+---
+
+### [《社會》113年十大癌症出爐！攝護腺癌首度超車肝癌](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOci1KbFJELVlNdU56RFR5SGI0MUdNTFI3VFBNZmxUVFVrb21Ib25BUmQ5NG01WHhQdGNhN2kwWlAwdEl4V3BZWml6QVdZLURJc29NUkJNUmViQkVWVXhWQTF5d2NWVmliN005YWF6aE52WVNnRTFrTjhfYUtoU180SU42YVYzOEJm?oc=5)
+
+2026-12-29
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOci1KbFJELVlNdU56RFR5SGI0MUdNTFI3VFBNZmxUVFVrb21Ib25BUmQ5NG01WHhQdGNhN2kwWlAwdEl4V3BZWml6QVdZLURJc29NUkJNUmViQkVWVXhWQTF5d2NWVmliN005YWF6aE52WVNnRTFrTjhfYUtoU180SU42YVYzOEJm?oc=5)
+
+---
+
+### [癌症時鐘變快！每3分47秒就多1人確診 肺癌居冠、攝護腺癌排名升](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GM1BqRU9hS2lzc29jb0N2ZDZ0YmdldE1KVDFxenVNbE44dU9neTI0cERRZ1ZTVlR4YlFIRVR4bFc1dDZCMlF3R3hXbzZUdw?oc=5)
+
+2026-12-29
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GM1BqRU9hS2lzc29jb0N2ZDZ0YmdldE1KVDFxenVNbE44dU9neTI0cERRZ1ZTVlR4YlFIRVR4bFc1dDZCMlF3R3hXbzZUdw?oc=5)
+
+---
 
 ### [長期禁慾傷「雄風」？研究揭每月射精X次 前列腺癌風險減50%](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNd1hfUUdvUTYzd2NPYlJfenlpdThoYnBkZnd1M05KTE83cXpldnZaRU9YcS1WNGk5b2pkc2lHWG1sd201dmJHNkI1ZmduWm92WVhjXzlHYVoxWmlJbU9jX0tEMjhpM2NqdlFYOVpRWHNPd0JyU19GekZFUXQxRUpNY0V5LTcwYUh5TVVWTUZqSnd3V0N3V2RLNmI1LWd0dFNaemRrUFh4ZjJLbDhEZzZHaFNMdXVwSDNsVE9OS2FCU1k5dTUza1FLQVF1bDlYcThFV1pTRTJaT05UTnA0YXJQX3dYQVBuTm42NWswWk9SSmQxWDFNRUVpTUVtcy1GYnVfbjBBTmNENW1pWGZtMVVjSktic0NqMzJZWXZ2NU1uMkRDSnctMWlHSlFDdTFabG53UVJMcG43eXJ4OTQ4X1dEVWpuME15RUNSSGZDV2hmUFlzXzNhTHRENk1kaHltNWtn?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pregabalin 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Pregabalin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Pregabalin 有什麼相關新聞？">
-<strong>Pregabalin</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Pregabalin</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（14 則）
 
 ### [《婚姻地獄》Oh Eun-young指妻子疑有分離焦慮症【星星TV】](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
 
@@ -177,16 +177,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「焦慮症」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44VHVPM3EzNXczS1JOTlp2eVVJR2lNUW95LW9QdzNLWWJkOER6Q3F6TW9LbnZCLWFvRnhiNWh0U2R1ZWVxdXFGWtIBTEFVX3lxTE42Y3l2bC1ucG43V29WVTBlNTNhUlNlZUpuVVhSSUFsT3NOV0xpZnlmampFRTVzMnNWdjVwZnBNUWIzbkMwd2dqQXdxZmc?oc=5)
-
----
-
-### [造福高齡止痛與腎功能不佳患者 永信推Pregabalin 25mg新單位含量新藥上市](https://news.google.com/rss/articles/CBMiTkFVX3lxTE94bExZcndtUmxYSi1GUkFWdklzUjZXLW02STVubTl6SzloSkltRms0R2EtaG0xNElFbngxd1ZPMWRPLWFfcnRkbDh5Nkl3dw?oc=5)
-
-2026-11-30 <span class="news-drug-tag">Pregabalin</span>
-
-<span class="news-basis">對應：「pregabalin」→ 新聞提到本藥</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE94bExZcndtUmxYSi1GUkFWdklzUjZXLW02STVubTl6SzloSkltRms0R2EtaG0xNElFbngxd1ZPMWRPLWFfcnRkbDh5Nkl3dw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Metformin 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/metformin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Metformin 相關新聞
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（37 則）
+
+### [居家赤腳恐釀嚴重併發症 醫師示警糖尿病患者慎防足部外傷 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOdXlNdnFkN3JQTDhBQndUOXVWOEhzY1pJQk1JcXZBcml3ZHkyRkxTZ3hoOV9nRm9vcDFQdlBES2xwV1pYREFVWHYyOVBWVV9sTkJXaTJiYlBCUVdZb2lscU9oMC04WjdqODYwekVjcjlZTWVxMDc2NXJ2R0czV1kwZXB6MWlyVVVtV0hRbHNNNzBUUjFDcjE5T1lzaGt1NlJNUndnWjFIbUhIMndHNHd3eWxmT0lWNmF0a0JsY3NhVHh2Y1F5SEoyNTZWVlNUbFBzUkRuT3hQbUhnWk84V29xRzZobVY3XzhzaXhUaHpiYUE4YUpHX0VsY3VSR2NIbnZvcHFGam5qYlBsWS15YVNHNXBZZHoxTFl6b2Q5dEpiRG16Rzh2akdjeEJ5WXVqTkZfb1kzVENHak1YeFlTaWd5NUNRWC1wRlZNdXNUTGNPUlczRDRzMnpSTEVVNzh4dkVfMTFnMFJORVlJSmwzOENEVG12QlhJN3ZTUFFZMXAtUHM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOdXlNdnFkN3JQTDhBQndUOXVWOEhzY1pJQk1JcXZBcml3ZHkyRkxTZ3hoOV9nRm9vcDFQdlBES2xwV1pYREFVWHYyOVBWVV9sTkJXaTJiYlBCUVdZb2lscU9oMC04WjdqODYwekVjcjlZTWVxMDc2NXJ2R0czV1kwZXB6MWlyVVVtV0hRbHNNNzBUUjFDcjE5T1lzaGt1NlJNUndnWjFIbUhIMndHNHd3eWxmT0lWNmF0a0JsY3NhVHh2Y1F5SEoyNTZWVlNUbFBzUkRuT3hQbUhnWk84V29xRzZobVY3XzhzaXhUaHpiYUE4YUpHX0VsY3VSR2NIbnZvcHFGam5qYlBsWS15YVNHNXBZZHoxTFl6b2Q5dEpiRG16Rzh2akdjeEJ5WXVqTkZfb1kzVENHak1YeFlTaWd5NUNRWC1wRlZNdXNUTGNPUlczRDRzMnpSTEVVNzh4dkVfMTFnMFJORVlJSmwzOENEVG12QlhJN3ZTUFFZMXAtUHM?oc=5)
+
+---
 
 ### [健保116年起擴增多項藥品給付！血癌、糖尿病、腎臟病患者治療再添新選擇 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
 
@@ -396,16 +406,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「糖尿病」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMirwRBVV95cUxPX2JiVXQyMERqcW9zUzZ3NEp5d04yRVdZYTNiZE4zZFVhcnJzeEc0Q0pmTGdXbUMtOXdSWXRQU1dEQURtcldTTHRfek9nLWszdDluZC1jaER4bzlfNlVzX2xtV0I3X1Z5MkVpTnJjeFVYeEV2MGlqa1dFUS1ieDdRcTF1MGRSMEpFWTd0SnRhZXBqbG5LRHU0anFvX180ZVZ3bjdZckdkaXprMEhIQVlodnNDWXpkQnJ5c01LbVdRa2stbEFodHlvWnpxSFF4Q3VQbkE5a2RhcVpzc2pWRndPY2d3UnFkb3k4RlpBUjR1YU5YbUxOTFhJbTZwLWwtOHlHMWp1V3RfZGVYTWpYdHl0SXF0Q0IyMndiTzl3RnhYbW5HcE1aLU5PMy14VUNfT0VGZ1FlV1UySmQ4QU1yWERHQng3VU4zZzY2UlJveDZ2NDRzempBX0lkVERyYUh1VEtUREhldmRrS2cyWGU4bGVGT29LdUN5cDlVOWtkcVlBV0ZWMDVtS1ZyWkJ0amdrdFdpdE9Wd3hsWWlLcXhGeVM1clhmTFNuX1ZPVXZ6NzFzXzNpRzJYNTVqM2NoaVJOeEx4bWg5X3FoQXU4ekFjci11RmI5b2UzNXlyYkIzUnloVnRCbU01amNVOTZsTk5aYTdZYmpyN0ZUcFhhU2N2bVNiTW5FRElYMnhaOWxFTlhmUEdBdEYxdFJFcE9UaWU1dHRDc1E3NVhrLXhzMlVvSmFv?oc=5) · [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kUkp3VUJNN3A5WkpkZThPSHlTYzEzNlZZRF9nTVJGN0g5U2FUSldOY01RbTU2Z2pZSWVWbVc3MEdXVXEyTUtiUGdCSTgzZw?oc=5)
-
----
-
-### [糖友小心「隱形腎損傷」！4成第二型糖尿病患者沒有蛋白尿，腎臟已受傷](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BOERQckk0aXFLNzNWV3VPX2F2MkNlZEhoY1Q3b3ZoUEhmTnlKOEk2VVVHX3BJLThKT00zS21wbE9VOUhDUFYzSm1law?oc=5)
-
-2026-11-30 <span class="news-indication-tag">第二型糖尿病</span>
-
-<span class="news-basis">對應：「第二型糖尿病」→ 原適應症</span>
-
-來源: [Heho健康](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BOERQckk0aXFLNzNWV3VPX2F2MkNlZEhoY1Q3b3ZoUEhmTnlKOEk2VVVHX3BJLThKT00zS21wbE9VOUhDUFYzSm1law?oc=5)
 
 ---
 

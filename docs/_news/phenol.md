@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Phenol 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/phenol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Phenol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Phenol 有什麼相關新聞？">
-<strong>Phenol</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Phenol</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（21 則）
+
+### [討論牆 | 美時攜手韓國GL PharmTech，乾眼症新藥Recodew布局泰國市場 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwMmgyY0xJVEtPZ2dacFdtdkJLbVRDbm9oUDIyNmkzV1ZSRGdLMXRfdENsNkd1c2VhaUVQZ0FDTmRPNFZaNnlYYUxDUkFsbWVrbjA0WGlodS00VWxsekpMSDdESGE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「乾眼症 (dry eye syndrome)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwMmgyY0xJVEtPZ2dacFdtdkJLbVRDbm9oUDIyNmkzV1ZSRGdLMXRfdENsNkd1c2VhaUVQZ0FDTmRPNFZaNnlYYUxDUkFsbWVrbjA0WGlodS00VWxsekpMSDdESGE?oc=5)
+
+---
+
+### [冬天眼睛乾澀、刺痛別輕忽！暖氣直吹、長時間滑手機 恐加重乾眼症 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbG8waXZNaVVwdnFvUEtjMmtobFVDZnhhMDZoUl9xTk1oVEczbTdVVnI0enZHTVZUMGxCSFN6WGJjV2IzMlU5NTQ3Y0gwSW44UDNPU09LakhuNXl0b1I4aHRLVkVEREZidjVCVHpTU3lIVlNYM0JhZ3VBbGcyeWVvNFJVZExGc25m?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「乾眼症 (dry eye syndrome)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbG8waXZNaVVwdnFvUEtjMmtobFVDZnhhMDZoUl9xTk1oVEczbTdVVnI0enZHTVZUMGxCSFN6WGJjV2IzMlU5NTQ3Y0gwSW44UDNPU09LakhuNXl0b1I4aHRLVkVEREZidjVCVHpTU3lIVlNYM0JhZ3VBbGcyeWVvNFJVZExGc25m?oc=5)
+
+---
+
+### [〈焦點股〉美時獲泰國乾眼症授權 股價走揚](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWRk5JRTFqYkZpdWJRNkRnc0pSQlhoOWlJM3JBd2dpaTVkODRQLTZvYTlFY1psZkNpaGxmUXhvdVVEM050dXpvWVduQXZuN3c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「乾眼症 (dry eye syndrome)」（L5）</span>
+
+來源: [鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWRk5JRTFqYkZpdWJRNkRnc0pSQlhoOWlJM3JBd2dpaTVkODRQLTZvYTlFY1psZkNpaGxmUXhvdVVEM050dXpvWVduQXZuN3c?oc=5)
+
+---
+
+### [個股：美時(1795)攜手韓國GL PharmTech，乾眼症新藥Recodew布局泰國市場](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekxlbEhmTFZWTjVYMGo5MmhjeWU0Qy03b055WXRWUWs2SmxoOHFNdzBRM3R0dlAyZFlBR0Z3SnF5OUQ3alkzaVV6bUZ6UVJ3OXktWVp4WlVfY2oxd3RmT3Z1OHJMWDcyWGkyV3hiSFc5aF91LWdlOE91LTNKSHNTVkREa3hJVnRx?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「乾眼症 (dry eye syndrome)」（L5）</span>
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekxlbEhmTFZWTjVYMGo5MmhjeWU0Qy03b055WXRWUWs2SmxoOHFNdzBRM3R0dlAyZFlBR0Z3SnF5OUQ3alkzaVV6bUZ6UVJ3OXktWVp4WlVfY2oxd3RmT3Z1OHJMWDcyWGkyV3hiSFc5aF91LWdlOE91LTNKSHNTVkREa3hJVnRx?oc=5)
+
+---
+
+### [《生醫股》美時眼科版圖再擴張！拿下泰國乾眼症新藥獨家授權](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUtjT2psV2FvQmg0RGlqRG90RDJBR3poSC1ZdW9lcVAxamVLZ0VBWUhDNWtSZWNibkd1TUlfVzhOODYxbmIzZTd3ejhxN3M4S2lkdkhDUVN6WTU3ZzZDMW9EUmZ1SDA0VFZDbU1yblBzTWlOYkg5VU5WSk52QW9hZkptaTFJeDJH?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「乾眼症 (dry eye syndrome)」（L5）</span>
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUtjT2psV2FvQmg0RGlqRG90RDJBR3poSC1ZdW9lcVAxamVLZ0VBWUhDNWtSZWNibkd1TUlfVzhOODYxbmIzZTd3ejhxN3M4S2lkdkhDUVN6WTU3ZzZDMW9EUmZ1SDA0VFZDbU1yblBzTWlOYkg5VU5WSk52QW9hZkptaTFJeDJH?oc=5)
+
+---
+
+### [口服異位性皮膚炎新藥傳斬獲日本專利 專利期看至2042年 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTjd1SUNjS25vZHNJTnNVQWtKWjl1dW9QLUxoaDFNM1FUbndScVBkbUdrb3hkU0pWUVV6MDRXNnF5RV9adFdqMWdiUGlGT21qTC1pSW1jeDdqTHNQZWVaQlFjUS1TbE5vWU5PSjVGVWphdUVnVFV2eEdFQUgtVnpTb2tsMWdvOUxjZllNYzRaQktDYnVTMnZ6LTFURjZTLUVWUHc0azgzQWNUdHBrT1N6TS1qQWEybkptekJQbWp5S3E3UVZTNno3RUN4M2lSZTRiY3JqaHlZUkhGWU0xdm5vMkZONGRISmMtSzZkNlNia0JDQjRjOS1GZmxjZ1Fvbmc2NFMyNDQ4dzIwcDEyNXZMVlQxZGs4THpiWmtIdnRSdmlUdi1ZYUNZcUZLNUZYenpnMTZLdlFRdjlmYWU3WGxhei1EMEI4N2ZING8zRFp1N1Y2TXZoTlZTRG8xUmlpYnBRcVE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTjd1SUNjS25vZHNJTnNVQWtKWjl1dW9QLUxoaDFNM1FUbndScVBkbUdrb3hkU0pWUVV6MDRXNnF5RV9adFdqMWdiUGlGT21qTC1pSW1jeDdqTHNQZWVaQlFjUS1TbE5vWU5PSjVGVWphdUVnVFV2eEdFQUgtVnpTb2tsMWdvOUxjZllNYzRaQktDYnVTMnZ6LTFURjZTLUVWUHc0azgzQWNUdHBrT1N6TS1qQWEybkptekJQbWp5S3E3UVZTNno3RUN4M2lSZTRiY3JqaHlZUkhGWU0xdm5vMkZONGRISmMtSzZkNlNia0JDQjRjOS1GZmxjZ1Fvbmc2NFMyNDQ4dzIwcDEyNXZMVlQxZGs4THpiWmtIdnRSdmlUdi1ZYUNZcUZLNUZYenpnMTZLdlFRdjlmYWU3WGxhei1EMEI4N2ZING8zRFp1N1Y2TXZoTlZTRG8xUmlpYnBRcVE?oc=5)
+
+---
 
 ### [異位性皮膚炎夜癢只睡1小時 3源頭惡性循環](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5teU9NSjB5bHROc1B5SUtXWEVMelNIOUtEOGduTkxrR0pPcGRCT1FQOElvaTczZnJBVEpKRGs1ZHgyb1JKa1lrUENpSWRWbFlzQjRXRzNnNlltMllpckRCa1VR0gFnQVVfeXFMTktKcEl6S05vOUdxbV9qMlJ6bllPeGtVR2hzb2NjOHJSd0lkOFBvb1RSNXVhWl93UUoyOWxQUnNwejl5SkR2YkNucjdfOW9qSGs4RlZDMjZYZ3pld0tXdWh2aEpOYkhxMA?oc=5)
 

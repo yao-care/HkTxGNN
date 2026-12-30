@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Vancomycin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # Vancomycin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vancomycin 有什麼相關新聞？">
-<strong>Vancomycin</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Vancomycin</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-22
 <li>先天性無白蛋白血症 (congenital analbuminemia)</li>
 <li>高澱粉酶血症 (hyperamylasemia)</li>
 <li>多形性高黏滯症候群 (polyclonal hyperviscosity syndrome)</li>
-<li>typhoid fever</li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 傷寒</span></li>
 <li>血型不合 (blood group incompatibility)</li>
 <li>鏈球菌肺炎 (streptococcal pneumonia)</li>
 <li>premalignant hematological system disease</li>
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [討論牆 | 國內驚見今年首例本土傷寒！中部女發燒、腹瀉染疫 常見症狀、傳染途徑一次看 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNFppeFZDZ2FVaVBsbW5CS2ZmOXlaelpXVllfNWhHN0F3TGZiM01qNVk4UnZXMkxKa3dqQ3FESVdwa3BoeXpURTEzaThRT1B1dGVxWUp0d1htNXh6RUg5TUtMUjU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">傷寒</span>
+
+<span class="news-basis">對應：「傷寒」→ 預測適應症「typhoid fever」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNFppeFZDZ2FVaVBsbW5CS2ZmOXlaelpXVllfNWhHN0F3TGZiM01qNVk4UnZXMkxKa3dqQ3FESVdwa3BoeXpURTEzaThRT1B1dGVxWUp0d1htNXh6RUg5TUtMUjU?oc=5)
+
+---
 
 ### [83歲翁心內膜炎 免開刀導管除菌塊](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YNUQ3cFNwclVWdXZIRk9uRm9YUXZWUG82Q1ZwTHJXYVZjMVZTZUFKYmN1WHRYOENaNUo1djhhUWw5RkJ0RDdvTndpZWhDX0NCQ1E?oc=5)
 

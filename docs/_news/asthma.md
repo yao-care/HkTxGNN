@@ -3,9 +3,9 @@ layout: default
 title: "氣喘 (asthma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "氣喘 (asthma) 的相關健康新聞報導。12 則新聞、4 個相關藥物。"
+description: "氣喘 (asthma) 的相關健康新聞報導。13 則新聞、4 個相關藥物。"
 permalink: /news/asthma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # 氣喘 (asthma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="氣喘 (asthma) 有什麼相關新聞？">
-<strong>氣喘 (asthma)</strong> 目前有 <strong>12 則</strong>相關新聞報導，4 個相關藥物。
+<strong>氣喘 (asthma)</strong> 目前有 <strong>13 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
+
+### [行路氣喘要警覺！一文Q&A拆解4大肺病警號 生物製劑減發作風險](https://news.google.com/rss/articles/CBMilwNBVV95cUxNdHQ1T1V2QldKNnpNQVFLcUFpdFY1LWlqSlJhZGN0aDZpbE5qUG56YXVNOTRGOV83M2MzM0VGMDhNSmgxT3JFRDBrN09GbzE1dFlSdmZ0WlZJbE1LSDEwM1RvZVBVd1ZlcEZMbGhwZUx3Sk5BdjFaM24taDNyaU1Ra2Z2bzFMTHNnSnJSdFMyQ24zYUV0TEhnVHZZSU02ZHRuUEdZRWZCcVY4SEIzUEV1b0dfV2R1OFRzSjhYRmhmUnNlRTBLZ0ZrVkpCRmliTTAzNVIwbEMwTnJCTVp3d3dBeTktTlUyaDF1Z1ZubEhWS2JWTkc0N1lNRW14S2tIeGFWZXYya2VuNTAwcXBwNUx2Rjc2T082MG1tV3RiNnE2WUNaZDM1M2NXVXhtMFFJTHYtaVBVN0dqRzZjZl9ISFcxM1MwdDZxQjRSZFRncl91U0hkbkZ2LTBiWk9RbExzNnBzTGtpN2pIZ3NncTNNRG41SjR2NWJHNF8xQ25wX3Z3ZElkZllrTzZhNGozamthUUlpZnVKdTBFZw?oc=5)
+
+2026-12-28
+
+來源: [香港01](https://news.google.com/rss/articles/CBMilwNBVV95cUxNdHQ1T1V2QldKNnpNQVFLcUFpdFY1LWlqSlJhZGN0aDZpbE5qUG56YXVNOTRGOV83M2MzM0VGMDhNSmgxT3JFRDBrN09GbzE1dFlSdmZ0WlZJbE1LSDEwM1RvZVBVd1ZlcEZMbGhwZUx3Sk5BdjFaM24taDNyaU1Ra2Z2bzFMTHNnSnJSdFMyQ24zYUV0TEhnVHZZSU02ZHRuUEdZRWZCcVY4SEIzUEV1b0dfV2R1OFRzSjhYRmhmUnNlRTBLZ0ZrVkpCRmliTTAzNVIwbEMwTnJCTVp3d3dBeTktTlUyaDF1Z1ZubEhWS2JWTkc0N1lNRW14S2tIeGFWZXYya2VuNTAwcXBwNUx2Rjc2T082MG1tV3RiNnE2WUNaZDM1M2NXVXhtMFFJTHYtaVBVN0dqRzZjZl9ISFcxM1MwdDZxQjRSZFRncl91U0hkbkZ2LTBiWk9RbExzNnBzTGtpN2pIZ3NncTNNRG41SjR2NWJHNF8xQ25wX3Z3ZElkZllrTzZhNGozamthUUlpZnVKdTBFZw?oc=5)
+
+---
 
 ### [寒流急凍下探9℃！鼻塞逾3個月別只當過敏 連氣喘也易發作快這樣治 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYnpVWXFMeHFJdDJTOTdiZDdKcS1EMlJKTnFYN0FiTGhQZWZUS2RHdzVQTTZkdVVuempwTUxhNVdSbFR3TENaM2JSWlJaYWFqZkFz?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Amikacin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/amikacin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-30
 ---
 
 # Amikacin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Amikacin 有什麼相關新聞？">
-<strong>Amikacin</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Amikacin</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-19
 <li>副傷寒 (paratyphoid fever)</li>
 <li>瀰漫性硬皮病 (diffuse scleroderma)</li>
 <li>點狀上皮角結膜炎 (punctate epithelial keratoconjunctivitis)</li>
-<li>typhoid fever</li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 傷寒</span></li>
 <li>會厭炎 (epiglottitis)</li>
 <li>沙門氏菌病 (salmonellosis)</li>
 <li>先天性無白蛋白血症 (congenital analbuminemia)</li>
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [討論牆 | 國內驚見今年首例本土傷寒！中部女發燒、腹瀉染疫 常見症狀、傳染途徑一次看 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNFppeFZDZ2FVaVBsbW5CS2ZmOXlaelpXVllfNWhHN0F3TGZiM01qNVk4UnZXMkxKa3dqQ3FESVdwa3BoeXpURTEzaThRT1B1dGVxWUp0d1htNXh6RUg5TUtMUjU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">傷寒</span>
+
+<span class="news-basis">對應：「傷寒」→ 預測適應症「typhoid fever」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNFppeFZDZ2FVaVBsbW5CS2ZmOXlaelpXVllfNWhHN0F3TGZiM01qNVk4UnZXMkxKa3dqQ3FESVdwa3BoeXpURTEzaThRT1B1dGVxWUp0d1htNXh6RUg5TUtMUjU?oc=5)
+
+---
 
 ### [喉嚨痛到流口水？小心急性會厭炎鎖喉](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VMzhpRzcweElnM1U1bXVYaThWeXo3TlBTblZ3Z2xPWnVjLXRNU1BqTUQwVHRiRi1QcXdHWkl6NXN3UUJSTHpkeEQwejAzQWF5T3dtUw?oc=5)
 
