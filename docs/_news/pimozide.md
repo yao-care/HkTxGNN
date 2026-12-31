@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pimozide 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/pimozide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Pimozide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Pimozide 有什麼相關新聞？">
-<strong>Pimozide</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Pimozide</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,147 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（28 則）
+
+### [台大設兒少心智病房 名醫揭「兒子過動、妥瑞症」照顧壓力](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNVFByNEJyR0EyS0xIN0pvWUJsMjRTZnBUQVNQYjBfNUFCUzFZUU9WQTRSaThzSS1naTAzcHE2WXpQc2h3Z0o5WExLSE9XaVcyUTlSbkloQm5rUHloU002SjRJa2REbFF0bXExaDFUUGJlNjh1VWV3MFFvZzQwR0FmajFNTWhpa3V1M2hocDBMZ3VoSHA5ZjlNS3NIRlhsVXhoZ1BaLWNoMGs5ZHZVM3FMSzJvZ0NXVVVFSkNxWnBzREttbXhnanNiNWIxMzlvWk5pQzg2Q0ZqaHhfaTNhSlhhWDQ0MTFjUzNSWTRFeU1vRkZaUWRubldlNk5YMUF2ZU4yYXBGU25FUWZZenJ3YUJ2d256ODBianlfUEE1NkN6WHN2NDVwRkQ3T0FBazdtN3Z0c3JOTGIzMEVOU3lrVnJfdDdSLVByRXBvNG1LRVZ0eUYzdC1MX0V4dDY0dmlBc1VqUlRZemJjQmtjaV9f?oc=5)
+
+2026-12-31 <span class="news-indication-tag">妥瑞症</span>
+
+<span class="news-basis">對應：「妥瑞症」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNVFByNEJyR0EyS0xIN0pvWUJsMjRTZnBUQVNQYjBfNUFCUzFZUU9WQTRSaThzSS1naTAzcHE2WXpQc2h3Z0o5WExLSE9XaVcyUTlSbkloQm5rUHloU002SjRJa2REbFF0bXExaDFUUGJlNjh1VWV3MFFvZzQwR0FmajFNTWhpa3V1M2hocDBMZ3VoSHA5ZjlNS3NIRlhsVXhoZ1BaLWNoMGs5ZHZVM3FMSzJvZ0NXVVVFSkNxWnBzREttbXhnanNiNWIxMzlvWk5pQzg2Q0ZqaHhfaTNhSlhhWDQ0MTFjUzNSWTRFeU1vRkZaUWRubldlNk5YMUF2ZU4yYXBGU25FUWZZenJ3YUJ2d256ODBianlfUEE1NkN6WHN2NDVwRkQ3T0FBazdtN3Z0c3JOTGIzMEVOU3lrVnJfdDdSLVByRXBvNG1LRVZ0eUYzdC1MX0V4dDY0dmlBc1VqUlRZemJjQmtjaV9f?oc=5)
+
+---
+
+### [50歲後失眠、痠痛又漏尿？醫籲：把握更年期治療黃金期 重拾舒適生活](https://news.google.com/rss/articles/CBMinwNBVV95cUxOcXhrWHpjcGlZX3lua2V5RzY3bGhBaDlXSlNGWjkxSm5zMGp3T2Z1cVRaSHZFRUYwVEJCQlVMUEN1NGpFNnZpV1hOb3lvMG10QmhHWVhaMkpRSzdSTlV6aTc1OVFEUDJIS09aRmNrd1NINFlVNDRuYUNOX3plOHZIemVVUXNDbnRuNi1PWGhRamR0SGtXY1IzZS1KSTBieWJBS190QmRNTzNydTJGYldTSUs2bUNOd0J1WDJvUlM3N2lycmJPMUI5WTlhbGFISjBnSDd2ZTdSMmFlaUJBR1BlZUFscVd2eU9uVk5BRk95ck5ZbExxVXhDWUN0bkRrc0lfbzVWVTJZTnRTSjNrWVpZM2pfdnVFV1VJT1I4SE5aV1hXVnJ4clhtamZkN1NSeUVkUUQyZTVoS01UMXp1MlZxR05qcjg3ZnpIMUs0NHlRTzRCQ01zQlNiUTBIVXctckczTFNuRGgzZHFZbENRQU45WVJCaTBYX015Qk1CQUs2eWZCc3J6RGRDWkZKWUdEeGJveEJkN0FaaUJuSWlyR013?oc=5)
+
+2026-12-31 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMinwNBVV95cUxOcXhrWHpjcGlZX3lua2V5RzY3bGhBaDlXSlNGWjkxSm5zMGp3T2Z1cVRaSHZFRUYwVEJCQlVMUEN1NGpFNnZpV1hOb3lvMG10QmhHWVhaMkpRSzdSTlV6aTc1OVFEUDJIS09aRmNrd1NINFlVNDRuYUNOX3plOHZIemVVUXNDbnRuNi1PWGhRamR0SGtXY1IzZS1KSTBieWJBS190QmRNTzNydTJGYldTSUs2bUNOd0J1WDJvUlM3N2lycmJPMUI5WTlhbGFISjBnSDd2ZTdSMmFlaUJBR1BlZUFscVd2eU9uVk5BRk95ck5ZbExxVXhDWUN0bkRrc0lfbzVWVTJZTnRTSjNrWVpZM2pfdnVFV1VJT1I4SE5aV1hXVnJ4clhtamZkN1NSeUVkUUQyZTVoS01UMXp1MlZxR05qcjg3ZnpIMUs0NHlRTzRCQ01zQlNiUTBIVXctckczTFNuRGgzZHFZbENRQU45WVJCaTBYX015Qk1CQUs2eWZCc3J6RGRDWkZKWUdEeGJveEJkN0FaaUJuSWlyR013?oc=5)
+
+---
+
+### [孫儷自曝曾焦慮到每晚失眠 靠這一招解困](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYTBUTFVOMF9BVkk5dGU2czlwWGJXb1h1dnhQLVVSVTdDZXp6TnhJTVZBMHItd1VHYmZxNUhxZmhsX0w2RzA3RGdicHBwWnlhNEtXbEZFMlQ1ODBDbDhLTNIBZkFVX3lxTFBNNks5VDdDem1ReVUwcl81aE5PcXdsMG5HYUJxNVNLQ29EbTh5ZG1jZDR6S09jT1h4VHA0ZU1qRnFfV2ZwR1JhQl9wN1pNY2Nnby1DcVlvWTRzVUV5NGxCV1RJYnRZUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYTBUTFVOMF9BVkk5dGU2czlwWGJXb1h1dnhQLVVSVTdDZXp6TnhJTVZBMHItd1VHYmZxNUhxZmhsX0w2RzA3RGdicHBwWnlhNEtXbEZFMlQ1ODBDbDhLTNIBZkFVX3lxTFBNNks5VDdDem1ReVUwcl81aE5PcXdsMG5HYUJxNVNLQ29EbTh5ZG1jZDR6S09jT1h4VHA0ZU1qRnFfV2ZwR1JhQl9wN1pNY2Nnby1DcVlvWTRzVUV5NGxCV1RJYnRZUQ?oc=5)
+
+---
+
+### [抗生素增加失眠風險 - udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZNEtpWU9kWGd6aXp4bm8zNFp0OVd2cW0wb1hLOWdacDY0cE13NFp5TkxmRS1WcnNkeU5sUm1PSllWNk9pdnhjS3JKNDl5alM2dFdZRUNvUUMtb2pV0gFiQVVfeXFMTXpQeVotSjh3UjFjRkdGbkhDX3V2LUVUTVYxamNZbkNjNnJwRUl0WHZnaVVJbXBGSkh5TFpCa2VDSXQ4RGhSWHVGZW5xYWZuLUtEZFdsbVdxRzB2V2ZPRldHMWc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZNEtpWU9kWGd6aXp4bm8zNFp0OVd2cW0wb1hLOWdacDY0cE13NFp5TkxmRS1WcnNkeU5sUm1PSllWNk9pdnhjS3JKNDl5alM2dFdZRUNvUUMtb2pV0gFiQVVfeXFMTXpQeVotSjh3UjFjRkdGbkhDX3V2LUVUTVYxamNZbkNjNnJwRUl0WHZnaVVJbXBGSkh5TFpCa2VDSXQ4RGhSWHVGZW5xYWZuLUtEZFdsbVdxRzB2V2ZPRldHMWc?oc=5)
+
+---
+
+### [怕死後被別人亂拍、乾脆活著自己來！73歲奢華品牌教父受訪60小時 看成品徹夜失眠](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SUjhPRlpDYUhHT19aUUpFQ0t6bEg4V2N1bUt0MFVCTTJjT2ttQ0Q0M1UyRXNCcVVGbXhfQlE2b1o1UTB5OC1fVGpHbmNENmZVa1lF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SUjhPRlpDYUhHT19aUUpFQ0t6bEg4V2N1bUt0MFVCTTJjT2ttQ0Q0M1UyRXNCcVVGbXhfQlE2b1o1UTB5OC1fVGpHbmNENmZVa1lF?oc=5)
+
+---
+
+### [喀什米爾之王傳奇登銀幕 本尊激動失眠](https://news.google.com/rss/articles/CBMia0FVX3lxTE5WR0o3UWIyNVRoUWFybXY2S2ExdjBzYnNQZlpaeGppU1FsLU1zdE04Q3dCS3FSdlpFX1hZZzlWT3Y0VDZGZjNLSnFLeGg0OGJILUJZVVBwenZLRmQwT2NfaGZiNFdPclhleVRR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE5WR0o3UWIyNVRoUWFybXY2S2ExdjBzYnNQZlpaeGppU1FsLU1zdE04Q3dCS3FSdlpFX1hZZzlWT3Y0VDZGZjNLSnFLeGg0OGJILUJZVVBwenZLRmQwT2NfaGZiNFdPclhleVRR?oc=5)
+
+---
+
+### [劉方慈認被提名緊張到徹夜失眠 被問接受徵召原因反問：Why not？](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKZXZJdnRmQlFJRWN1UXpQYnhzMzdjdmpvaXFsRUJjaVpaZkRaNFdvdjhRWnRxVF9RWTNGX1Yya2NfNGhmOEpwRUVYQi0tWm5KQ3Zv?oc=5)
+
+2026-12-30 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKZXZJdnRmQlFJRWN1UXpQYnhzMzdjdmpvaXFsRUJjaVpaZkRaNFdvdjhRWnRxVF9RWTNGX1Yya2NfNGhmOEpwRUVYQi0tWm5KQ3Zv?oc=5)
+
+---
+
+### [劉方慈認獲提名緊張到徹夜失眠 被問接受徵召原因反問：Why not？ - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OZjlNUGpLbWdYYUZUR3ktZnRhNGRSVnU5WGhQOXo2TVpjM3JaRGRHQkJfd0pLUmVOUkRWQ2VxdmdEbjktNDJjcFM5Vm9VUk1SMXJGT1NjN3hVb0daMHJlTjh2c2Q?oc=5)
+
+2026-12-30 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OZjlNUGpLbWdYYUZUR3ktZnRhNGRSVnU5WGhQOXo2TVpjM3JaRGRHQkJfd0pLUmVOUkRWQ2VxdmdEbjktNDJjcFM5Vm9VUk1SMXJGT1NjN3hVb0daMHJlTjh2c2Q?oc=5)
+
+---
+
+### [沉迷狗血短劇釀婚變！夫妻猜忌失眠爆爭吵雙雙求助心身科- 娛樂](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5aHZPcXM3ZThyZzZ1ZFJ4MHZZZ0c4N0RHSjFxa0FkaTZRenoxWGNkMm5IRFZEZXJrSlN4RWpwUnVMc2FzbEtRV0lLRDNGTGlaWUtxbGY2WHkya0ozZ2ttbkhQV0dCNFpnVFM3SE5R?oc=5)
+
+2026-12-30 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFA5aHZPcXM3ZThyZzZ1ZFJ4MHZZZ0c4N0RHSjFxa0FkaTZRenoxWGNkMm5IRFZEZXJrSlN4RWpwUnVMc2FzbEtRV0lLRDNGTGlaWUtxbGY2WHkya0ozZ2ttbkhQV0dCNFpnVFM3SE5R?oc=5)
+
+---
+
+### [狂眨眼、吸鼻子就是妥瑞症？專家揭真相：也可能是過敏或壓力！](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15QVJhRkl0TlV0bVdRWXRDMW0wS1RfRVNsaWVyaTVmS1U4bXhpMDFDZzRJVWZvQk5YcmI0RTdULVRIR1RWczlwOVNINDJtRllldE11dVpWSkt6QQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">妥瑞症</span>
+
+<span class="news-basis">對應：「妥瑞症」→ 原適應症</span>
+
+來源: [天才領袖](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15QVJhRkl0TlV0bVdRWXRDMW0wS1RfRVNsaWVyaTVmS1U4bXhpMDFDZzRJVWZvQk5YcmI0RTdULVRIR1RWczlwOVNINDJtRllldE11dVpWSkt6QQ?oc=5)
+
+---
+
+### [討論牆 | 兒曾患過動症+妥瑞氏症 台大副院長陳晉興曝照顧壓力：常接學校電話 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4Zm16d1hvUm1fODd4NmV5X0ZzT3ZBNlFKN2lnaEdaX3VHb0ZOeW4tLS0wVnlEVFJMMW5mMUVjNGNpUkxjNW1EVnQ5UXVjdERFb0RtWXhuTVZJd1FnS2RNMjF1S3I?oc=5)
+
+2026-12-30 <span class="news-indication-tag">妥瑞氏症</span>
+
+<span class="news-basis">對應：「妥瑞氏症」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4Zm16d1hvUm1fODd4NmV5X0ZzT3ZBNlFKN2lnaEdaX3VHb0ZOeW4tLS0wVnlEVFJMMW5mMUVjNGNpUkxjNW1EVnQ5UXVjdERFb0RtWXhuTVZJd1FnS2RNMjF1S3I?oc=5)
+
+---
+
+### [名醫揭「兒子過動、妥瑞症」照顧壓力　台大首設兒少心智病房](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EYUkxeXBiU0xENDQyS1lsZTQ4Z284VXVEY3BodkNveXo0VTlvUTdiNllTYkxmWUtIUGNnRjdzMlpnMy0xT2JncUItVzVaZFBm0gFPQVVfeXFMTm9Eb29VN0dyQ2xWY05WQTdfT2pWUHp2Tk1VcmFleGpIUWF3STdvem56aW1lOFhUZDVxcjZuMWRSMEU0cVg3eTFEVmhReXFHWQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">妥瑞症</span>
+
+<span class="news-basis">對應：「妥瑞症」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EYUkxeXBiU0xENDQyS1lsZTQ4Z284VXVEY3BodkNveXo0VTlvUTdiNllTYkxmWUtIUGNnRjdzMlpnMy0xT2JncUItVzVaZFBm0gFPQVVfeXFMTm9Eb29VN0dyQ2xWY05WQTdfT2pWUHp2Tk1VcmFleGpIUWF3STdvem56aW1lOFhUZDVxcjZuMWRSMEU0cVg3eTFEVmhReXFHWQ?oc=5)
+
+---
+
+### [全台首座兒少心智病房亮相！ 台大名醫揭過動症、妥瑞症愛子「空手道冠軍之路」](https://news.google.com/rss/articles/CBMib0FVX3lxTE5sRnpzanRFM3BuMUwtMFFBS3g5QnFjSmkySkFUR1pyaXBVVGtlX1NKbkIzaGZzNTcydHlCUEZpMjdQOXVObzY3NEUzQ25FNzRiTXJObTdOcHRsZGdJb09lZk9aQW5sLVRSOGJ5aDVWTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">妥瑞症</span>
+
+<span class="news-basis">對應：「妥瑞症」→ 原適應症</span>
+
+來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE5sRnpzanRFM3BuMUwtMFFBS3g5QnFjSmkySkFUR1pyaXBVVGtlX1NKbkIzaGZzNTcydHlCUEZpMjdQOXVObzY3NEUzQ25FNzRiTXJObTdOcHRsZGdJb09lZk9aQW5sLVRSOGJ5aDVWTQ?oc=5)
+
+---
+
+### [兒曾患過動症+妥瑞氏症 台大副院長陳晉興曝照顧壓力：常接學校電話](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">妥瑞氏症</span>
+
+<span class="news-basis">對應：「妥瑞氏症」→ 原適應症</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
+
+---
 
 ### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
 
@@ -181,26 +321,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiyANBVV95cUxQVmxfNkhuYlVGRDh0SzB2NFVZRG1XOGFBelNVck1fQ0xPVFVhSHRUQjFlMnVXRnd0cXEzSXE1Z2E2NjZ5UXBGSndzakx4c2k1UXo4aEtDU3QzcWE5VFpLdVZDc1VMaHd5NG10NDlNTXUxSXR2bFE5LUgzUG1qbXZQVVdIUmVOLXE5MS11OFFXXy1NWmJETmZYYm9LQy1IN0E0N3E5eG9wYVpVdldnWDFicXRHQ1JQZXZwX3dFRUtKbG9kdGUzTDN5OHRJSm16RUM0WHFFckVVdms4ck9xQ1NCWVgtREZtNWV6TC1oTlRqT1dGbXBmeFAtVnpiNTBIUlhwLTRvcE9uRDUxU2J5REI3UjZqWnVRQlphTV9ycmpyLW16QXhpN1FIUDRScll3RzNFOGhQdXFLWmlwRnFrY29hSVRpX3RrMVN0dWVsdkUyQ05Xc3BlXzA3cmszNUkxck1VVnpUc25naDlUTW1IYWhoNjRZaFJ3TWZSOXQ0bHpoZUVuVklKMDlnQ3pwMHdFOWgzQ1NmaW10ZURXb0xscTRGa28zT0RfTzN6Ung4bHZLaU1pTm5wcjZoelZBbllTdjVGdTYyc2dTYmc?oc=5)
-
----
-
-### [譚詠麟因一事憂心失眠冒痘！醫揭「診斷紅線」特定原因失眠恐是適應障礙 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMic0FVX3lxTE01YUNVQ19JNGhTU183YXVZVWZPQ1oxck1hdVpoVGRkY1RZUDU1OVZTXzlqbEkwdTVaRmxjU3BZc09yRFgwTkFLeDFNNHNJM1hrbUNRQTQ2RzBUbHhma0ZEdGx6a25ZLWo2a2ZkZWhiYkZIa00?oc=5)
-
-2026-12-01 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMic0FVX3lxTE01YUNVQ19JNGhTU183YXVZVWZPQ1oxck1hdVpoVGRkY1RZUDU1OVZTXzlqbEkwdTVaRmxjU3BZc09yRFgwTkFLeDFNNHNJM1hrbUNRQTQ2RzBUbHhma0ZEdGx6a25ZLWo2a2ZkZWhiYkZIa00?oc=5)
-
----
-
-### [躺下腿痠麻像蟲爬別當失眠！冬天易誘發「不寧腿症候群」 醫教改善法](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
-
-2026-12-01 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">不寧腿症候群</span>
-
-<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
 
 ---
 

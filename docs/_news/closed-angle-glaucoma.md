@@ -3,9 +3,9 @@ layout: default
 title: "急性青光眼 (closed-angle glaucoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "急性青光眼 (closed-angle glaucoma) 的相關健康新聞報導。8 則新聞、2 個相關藥物。"
+description: "急性青光眼 (closed-angle glaucoma) 的相關健康新聞報導。7 則新聞、2 個相關藥物。"
 permalink: /news/closed-angle-glaucoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 急性青光眼 (closed-angle glaucoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="急性青光眼 (closed-angle glaucoma) 有什麼相關新聞？">
-<strong>急性青光眼 (closed-angle glaucoma)</strong> 目前有 <strong>8 則</strong>相關新聞報導，2 個相關藥物。
+<strong>急性青光眼 (closed-angle glaucoma)</strong> 目前有 <strong>7 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（7 則）
 
 ### [討論牆 | 56歲阿嬤睡前滑手機 「忽略身體警訊」急性青光眼瀕瞎掉 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wMXZvNFM2eGwwQkh3eTVjdlN3eWxIS2FXcUl1ZDZfQXUyN1RlZFE1QjFGRE1XYko3d2ZnY2o4TGVWTjhaVWZjSk9VRk84X1hTOEpmbTJwMW5ma3F4NFZnRzQ1Y2k?oc=5)
 
@@ -86,14 +86,6 @@ last_modified_at: 2026-12-30
 2026-12-01
 
 來源: [中國時報- 翻爆](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXl4bmV5bm9BNmxhLWpEY0xTUElHeGFqUDFQQ2V1Um5acmQtbXd3enEyMEUyanFGQ1pRem8xcWZPNVhjN3V1cEdPOXlpZWxfaXdBbGl6dnhuUlE0UTRpNXZyQ0hjMmdZNm8xWXBKU3lITzF2UkZFWk15M2FmdmtiamthYXNvUERv?oc=5)
-
----
-
-### [服用感冒藥恐誘發急性青光眼- 國際](https://news.google.com/rss/articles/CBMiakFVX3lxTFBiQS1zSS1xYW16T1BzbzRvWkt0NVplU1AzclFRbjQxSXE4TzFWSk5QLUNKOVFwSlA3eGx4aWdqSVBkT1VITk9iUzZoZWo5YWJQS3pEX19oaThBN3F0ZGFTNW5Wd1FBN2Z6U0E?oc=5)
-
-2026-11-30
-
-來源: [旺得富理財網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBiQS1zSS1xYW16T1BzbzRvWkt0NVplU1AzclFRbjQxSXE4TzFWSk5QLUNKOVFwSlA3eGx4aWdqSVBkT1VITk9iUzZoZWo5YWJQS3pEX19oaThBN3F0ZGFTNW5Wd1FBN2Z6U0E?oc=5)
 
 ---
 

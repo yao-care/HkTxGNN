@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Acetylcysteine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Acetylcysteine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Acetylcysteine 有什麼相關新聞？">
-<strong>Acetylcysteine</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Acetylcysteine</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（13 則）
 
 ### [討論牆 | 美時攜手韓國GL PharmTech，乾眼症新藥Recodew布局泰國市場 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwMmgyY0xJVEtPZ2dacFdtdkJLbVRDbm9oUDIyNmkzV1ZSRGdLMXRfdENsNkd1c2VhaUVQZ0FDTmRPNFZaNnlYYUxDUkFsbWVrbjA0WGlodS00VWxsekpMSDdESGE?oc=5)
 
@@ -171,16 +171,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「急性青光眼」→ 預測適應症「closed-angle glaucoma」（L5）</span>
 
 來源: [中國時報- 翻爆](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXl4bmV5bm9BNmxhLWpEY0xTUElHeGFqUDFQQ2V1Um5acmQtbXd3enEyMEUyanFGQ1pRem8xcWZPNVhjN3V1cEdPOXlpZWxfaXdBbGl6dnhuUlE0UTRpNXZyQ0hjMmdZNm8xWXBKU3lITzF2UkZFWk15M2FmdmtiamthYXNvUERv?oc=5)
-
----
-
-### [服用感冒藥恐誘發急性青光眼- 國際](https://news.google.com/rss/articles/CBMiakFVX3lxTFBiQS1zSS1xYW16T1BzbzRvWkt0NVplU1AzclFRbjQxSXE4TzFWSk5QLUNKOVFwSlA3eGx4aWdqSVBkT1VITk9iUzZoZWo5YWJQS3pEX19oaThBN3F0ZGFTNW5Wd1FBN2Z6U0E?oc=5)
-
-2026-11-30 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">急性青光眼</span>
-
-<span class="news-basis">對應：「急性青光眼」→ 預測適應症「closed-angle glaucoma」（L5）</span>
-
-來源: [旺得富理財網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBiQS1zSS1xYW16T1BzbzRvWkt0NVplU1AzclFRbjQxSXE4TzFWSk5QLUNKOVFwSlA3eGx4aWdqSVBkT1VITk9iUzZoZWo5YWJQS3pEX19oaThBN3F0ZGFTNW5Wd1FBN2Z6U0E?oc=5)
 
 ---
 

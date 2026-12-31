@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Clarithromycin 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/clarithromycin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Clarithromycin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Clarithromycin 有什麼相關新聞？">
-<strong>Clarithromycin</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Clarithromycin</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/clarithromycin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（16 則）
 
 ### [染肺炎黴漿菌 男童高燒久咳 好發5至15歲](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
 
@@ -196,16 +196,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「肺炎」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XMlZmMEltZnpvOW1xN1VfbkNfOHBVNGl1THJVVDFONjhSVDQ4Nm9VNV9aTTVFeUxlLTZOaVNlVmtTLWZDbS1DSEZLR0c0dVFnTDJRSXFHeU15ZWhjbW8xdDFtSHQ?oc=5)
-
----
-
-### [感冒後出現聽覺模糊？恐屬耳咽管障礙！醫生解構成因症狀 長期忽視易誘發中耳炎](https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc0RDUXA5bXp1d05TZlV3M1lydlZDTExXQmFwQUd4LXVhOXZXOVpUdlgySkxNSm54M3NvcldJLWpBNGQ3WkNXTTZuS0dBWlBBT1NOX2t2NnJlNjY2UXRYS3E4ekY2aEQ3aEVfU2JfMW9ybFAxSGdQTnBtYzhsd0tFdjlnZXJJcmVKdXJ0eF9scEoyMGJHSllSVHNxUnU1c3c3VHBTOE82VGZIMnhncTVuRS1ZWGxMdFBQaktjZkVIUUc1c0t3aUNnZkNrQ3VjOHhERlVNMVZqSEZPeXRlRkhQOGE3NENpY0VzTnQ3d0dPemUyVnozWXM2SXc5MEkzcldPUUdGWjk3djZxbzdxUUZPaWM0N2RJcUtaWURvMkgxeFl3RzRZOFRrLTd0ajJzR3Z5UlFzcFBKYjFVZHR6di1HUkh4OGx3ek9SSjhjSHhobk1OdHpMVHpiNlBuWU1Ia01XaEkxSVgxTV9GRllUQ0NYbkE5UV9uZ2RJVVF5T21yeTcwMFY3QlpBU1UwX0cyWVo5M25ka0VQb2hNY0JBSGV1ZzNzbGg0d1k3anBuaUtnb3BuNXdkQXhzT3llM3Rxci00MzZTOEJ4M3YzNlJ6dmJRbWMxQ3JpZmtqaEotSGdJVVRNbXlmT2JNWjZnb1BNZ2FVUHJV?oc=5)
-
-2026-12-01 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">中耳炎</span>
-
-<span class="news-basis">對應：「中耳炎」→ 原適應症</span>
-
-來源: [星島頭條](https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc0RDUXA5bXp1d05TZlV3M1lydlZDTExXQmFwQUd4LXVhOXZXOVpUdlgySkxNSm54M3NvcldJLWpBNGQ3WkNXTTZuS0dBWlBBT1NOX2t2NnJlNjY2UXRYS3E4ekY2aEQ3aEVfU2JfMW9ybFAxSGdQTnBtYzhsd0tFdjlnZXJJcmVKdXJ0eF9scEoyMGJHSllSVHNxUnU1c3c3VHBTOE82VGZIMnhncTVuRS1ZWGxMdFBQaktjZkVIUUc1c0t3aUNnZkNrQ3VjOHhERlVNMVZqSEZPeXRlRkhQOGE3NENpY0VzTnQ3d0dPemUyVnozWXM2SXc5MEkzcldPUUdGWjk3djZxbzdxUUZPaWM0N2RJcUtaWURvMkgxeFl3RzRZOFRrLTd0ajJzR3Z5UlFzcFBKYjFVZHR6di1HUkh4OGx3ek9SSjhjSHhobk1OdHpMVHpiNlBuWU1Ia01XaEkxSVgxTV9GRllUQ0NYbkE5UV9uZ2RJVVF5T21yeTcwMFY3QlpBU1UwX0cyWVo5M25ka0VQb2hNY0JBSGV1ZzNzbGg0d1k3anBuaUtnb3BuNXdkQXhzT3llM3Rxci00MzZTOEJ4M3YzNlJ6dmJRbWMxQ3JpZmtqaEotSGdJVVRNbXlmT2JNWjZnb1BNZ2FVUHJV?oc=5)
 
 ---
 

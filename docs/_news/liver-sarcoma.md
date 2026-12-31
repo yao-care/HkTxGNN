@@ -3,9 +3,9 @@ layout: default
 title: "肝癌 (liver sarcoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肝癌 (liver sarcoma) 的相關健康新聞報導。44 則新聞、3 個相關藥物。"
+description: "肝癌 (liver sarcoma) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 肝癌 (liver sarcoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="肝癌 (liver sarcoma) 有什麼相關新聞？">
-<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>44 則</strong>相關新聞報導，3 個相關藥物。
+<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>50 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,45 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（44 則）
+## 相關新聞（50 則）
 
 ### [改寫肝癌「絕症」宿命 陳智仁教授：用新科技為抗癌路劃出終點線](https://news.google.com/rss/articles/CBMisANBVV95cUxNd3lvam9Hc2F5RWRGNFhza29MM3VMVXR6SGhKcFhLTDN5akdtd2tIUEpKcGhkODhSbVNlUFg5clRCNkM4QVlVdjg0T0c3OGpadWhvRGlzbmljZGI5MkphVHpVYnFvV19Tc1NOeDVpRDhqUjJDdXl3bUlrcVdfNkg0X3lhR1ljdXJPcUxjQ18yVTU1UEZqM1lKS2xWX194aVJFdGdzSE5RZUgtZnZyY0djdjZvMTkyc2J6eWw4MWFVSkxrVXloN3ZRMHVkNEJYcGdzWkpQQTJQVlZ1MzhuM3d1a19lTkktYXNMeXZrUlJsTDN1SjJOWEY2N0F5WWV4Y3JjQnVPa2JrVmc1bmxaS25FWkZ5NFdTaWV2NHBLUDR5di1iYmhDU1JmUTlBQ0tFc1l4QlRLaElfOF9GVVhwM3JBdXZfSThVLXVhY3U5VmloRXlxN3VfbTAwSHlCVm16ay1ZWU53R3FDYzVyTURrVTN5WmFCeFF0SURUeXB0eTZmOWhhXzNkTWFvem9lYmdmUExUSXB1aWJtMEtJZC1HM3FvTUpBOTktMjZvZnlhUEdMSzU?oc=5)
 
 2026-12-30
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMisANBVV95cUxNd3lvam9Hc2F5RWRGNFhza29MM3VMVXR6SGhKcFhLTDN5akdtd2tIUEpKcGhkODhSbVNlUFg5clRCNkM4QVlVdjg0T0c3OGpadWhvRGlzbmljZGI5MkphVHpVYnFvV19Tc1NOeDVpRDhqUjJDdXl3bUlrcVdfNkg0X3lhR1ljdXJPcUxjQ18yVTU1UEZqM1lKS2xWX194aVJFdGdzSE5RZUgtZnZyY0djdjZvMTkyc2J6eWw4MWFVSkxrVXloN3ZRMHVkNEJYcGdzWkpQQTJQVlZ1MzhuM3d1a19lTkktYXNMeXZrUlJsTDN1SjJOWEY2N0F5WWV4Y3JjQnVPa2JrVmc1bmxaS25FWkZ5NFdTaWV2NHBLUDR5di1iYmhDU1JmUTlBQ0tFc1l4QlRLaElfOF9GVVhwM3JBdXZfSThVLXVhY3U5VmloRXlxN3VfbTAwSHlCVm16ay1ZWU53R3FDYzVyTURrVTN5WmFCeFF0SURUeXB0eTZmOWhhXzNkTWFvem9lYmdmUExUSXB1aWJtMEtJZC1HM3FvTUpBOTktMjZvZnlhUEdMSzU?oc=5)
+
+---
+
+### [台癌症時鐘撥快1秒 肺癌連4年居首 攝護腺癌首超肝癌躍第4](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yVUp4bTZ3bzZYZ2dBV0JPY1VuVkRnVGhtNVY1N19MQUlja01NdVd2OWZtV1Y2TzBZaTlrMmVpYmQyRUNPekNDdFZuRXhCc29LdnNUQ0NBMVl0d3REZXlSeGppTXl2RlHSAWdBVV95cUxPMlVKeG02d282WGdnQVdCT2NVblZEZ1RobTVWNTdfTEFJY2tNTXVXdjlmbVdWNk8wWWk5azJlaWJkMkVDT3pDQ3RWbkV4QnNvS3ZzVENDQTFZdHd0RGV5UnhqaU15dkZR?oc=5)
+
+2026-12-30
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yVUp4bTZ3bzZYZ2dBV0JPY1VuVkRnVGhtNVY1N19MQUlja01NdVd2OWZtV1Y2TzBZaTlrMmVpYmQyRUNPekNDdFZuRXhCc29LdnNUQ0NBMVl0d3REZXlSeGppTXl2RlHSAWdBVV95cUxPMlVKeG02d282WGdnQVdCT2NVblZEZ1RobTVWNTdfTEFJY2tNTXVXdjlmbVdWNk8wWWk5azJlaWJkMkVDT3pDQ3RWbkV4QnNvS3ZzVENDQTFZdHd0RGV5UnhqaU15dkZR?oc=5)
+
+---
+
+### [癌症報告：肺癌新增破2萬人仍居第1、攝護腺癌超越肝癌成第4大癌症](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrZzByY09GYmtiVlJTZi1OcXBZMUljNExrLUxlakRUYW4yZ0JhY0JCSmlJUjFZMmRicVBZaWh3bnVZVkstS0t1Q2pNTHFEMGlRR1htZlVqZXJTdEU5bXBJ0gFkQVVfeXFMT2FGRVl5ejhqdkQ4NzFCTjh1QmstLUFoRjROMFZlaDRLcE1EeGVhTS1qSHhlUGlscU5scDlVN0gtMjktQWlQZ2lsbFlmWGRXcmFZNVI4VG9pNEJzYWFUMGRXNUJpUg?oc=5)
+
+2026-12-30
+
+來源: [倡議家](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrZzByY09GYmtiVlJTZi1OcXBZMUljNExrLUxlakRUYW4yZ0JhY0JCSmlJUjFZMmRicVBZaWh3bnVZVkstS0t1Q2pNTHFEMGlRR1htZlVqZXJTdEU5bXBJ0gFkQVVfeXFMT2FGRVl5ejhqdkQ4NzFCTjh1QmstLUFoRjROMFZlaDRLcE1EeGVhTS1qSHhlUGlscU5scDlVN0gtMjktQWlQZ2lsbFlmWGRXcmFZNVI4VG9pNEJzYWFUMGRXNUJpUg?oc=5)
+
+---
+
+### [癌症發生率 近3年首度下降 攝護腺癌超越肝癌 躍居十大癌症第四](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZW5ycTlOdTZfNG1YVjZ2dzd3N21Sb0VsWThrNzIyS216cVlkRFYtb2ZRSVNqcnRwOW1sd19aTnhaUGlxeHZlM0N5Y3VfWHRpRDN2NXc3VmRzaDDSAWBBVV95cUxNODFjdi1pdzNyd3RaU2pEQ0dvSmgxcHcxaE00UVBHeThDRXF6V0tGd0RweGZTaFFvM2h6ZzRjLUJTOTB2aTJGQmtXaXA3c1pxVmtoT1R6WTNmc3RpbVloTjE?oc=5)
+
+2026-12-29
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZW5ycTlOdTZfNG1YVjZ2dzd3N21Sb0VsWThrNzIyS216cVlkRFYtb2ZRSVNqcnRwOW1sd19aTnhaUGlxeHZlM0N5Y3VfWHRpRDN2NXc3VmRzaDDSAWBBVV95cUxNODFjdi1pdzNyd3RaU2pEQ0dvSmgxcHcxaE00UVBHeThDRXF6V0tGd0RweGZTaFFvM2h6ZzRjLUJTOTB2aTJGQmtXaXA3c1pxVmtoT1R6WTNmc3RpbVloTjE?oc=5)
+
+---
+
+### [2024年台灣新增13萬9113人罹癌 肺癌仍居首、攝護腺癌超越肝癌升第4](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9RVTRpd2N1QTJXam1UUDVqSFRfQzZVSjNuUTBoQUp1aVRsRVcwRUw4dmFaYXNHUk5YZjhjOQ?oc=5)
+
+2026-12-29
+
+來源: [主流傳媒](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9RVTRpd2N1QTJXam1UUDVqSFRfQzZVSjNuUTBoQUp1aVRsRVcwRUw4dmFaYXNHUk5YZjhjOQ?oc=5)
 
 ---
 
@@ -55,6 +87,14 @@ last_modified_at: 2026-12-30
 2026-12-29
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zVlEzVFdaMTZMblhIX1hLdXkwUld2NXprODFmTmdoZUFMT2t4am9qLUZLdWV2aF8zd2tTdEtYMnJOTVE1Q2tKUWVMZnlGUkc4LUE?oc=5)
+
+---
+
+### [年度十大癌症排名洗牌！「這癌症」首超車肝癌，男女前10名一次看](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBwb2FwelVfT1BwRUxNSEFaSndET21YN3IxNTFvbFV3Q29CeU82Zmw5Vy1zYmJFTnlLZzF3WTU0dGhwbXJLZ0E?oc=5)
+
+2026-12-29
+
+來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBwb2FwelVfT1BwRUxNSEFaSndET21YN3IxNTFvbFV3Q29CeU82Zmw5Vy1zYmJFTnlLZzF3WTU0dGhwbXJLZ0E?oc=5)
 
 ---
 
@@ -87,6 +127,14 @@ last_modified_at: 2026-12-30
 2026-12-29
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQejBHX1dYQkhLOWV5cG9hMGoxZTlqWi0wZjU5Q0lrQW1lMEdiR3lmeTZWRGpxOThib1l0MUp0bnRoUWNXcUk3TzZLZ21kNm1FYUpuNmZKU2pwM21BcTU0dXFRWVZXTzJJcllpWl9TVXdxcDBXOFpYeE1ueXJMaE9BcDVhSDgxclRWaEdUTTQ2M0M4Zw?oc=5)
+
+---
+
+### [如何突破臺灣兩大癌症？肝癌尋免疫療效標誌、肺癌拚精準用藥與新療法](https://news.google.com/rss/articles/CBMickFVX3lxTFBMWUxwbldpai1DSkMwRWhkMV9JWnNuSXd2cFRHUlhBcFJXcjdEbDlsSHBaY2l5blNCOWl2VXk1LXZnc3pMcnpWWTVBaDdGRGRhQThkamFBdi1scjlrd0hQVllyMmdOSW1GS01DR1ZDaFVWZw?oc=5)
+
+2026-12-28
+
+來源: [環球生技月刊](https://news.google.com/rss/articles/CBMickFVX3lxTFBMWUxwbldpai1DSkMwRWhkMV9JWnNuSXd2cFRHUlhBcFJXcjdEbDlsSHBaY2l5blNCOWl2VXk1LXZnc3pMcnpWWTVBaDdGRGRhQThkamFBdi1scjlrd0hQVllyMmdOSW1GS01DR1ZDaFVWZw?oc=5)
 
 ---
 

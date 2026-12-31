@@ -3,9 +3,9 @@ layout: default
 title: "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。22 則新聞、11 個相關藥物。"
+description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。23 則新聞、11 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # 淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="淋巴瘤 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>22 則</strong>相關新聞報導，11 個相關藥物。
+<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>23 則</strong>相關新聞報導，11 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（23 則）
+
+### [異動股丨藥捷安康曾飆22% 治療淋巴瘤中國臨床完成首例給藥](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hNzhUQTIwLVNpQk53TzZLVGJzVkVYd2FtbFNTNU9tdnNEU1hwYjZVRWZ4bnEyYTIyRWVtNmtHazdoVmxnWjJneVM4VURmdmcxWEdVVU5hLXpPd0NSUFNKSg?oc=5)
+
+2026-12-29
+
+來源: [信報網站](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hNzhUQTIwLVNpQk53TzZLVGJzVkVYd2FtbFNTNU9tdnNEU1hwYjZVRWZ4bnEyYTIyRWVtNmtHazdoVmxnWjJneVM4VURmdmcxWEdVVU5hLXpPd0NSUFNKSg?oc=5)
+
+---
 
 ### [健保1月1日起擴大給付4項藥品 涵蓋淋巴瘤、白血病、糖尿病、多囊性腎臟病](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
 
