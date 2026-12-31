@@ -132,6 +132,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [邵音音疑患血癌！留意血癌常見徵狀 持續疲倦、臉色蒼白都關事](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOYWhCZUFxZWFmSHBfNWpxdmFja293QlJNNmwxbjVPZ21pTFl5bGtObVcxalRCNTR6ZE5vSUh5T3hZOEJwOGp3Vml6LU84bXEwSktyMThZZUFDMFZ1Rk1qblJjTWVoajNYamQtS2FNRGp5a0xiQlFscWVUaHpfeks3OVpjb0tuYzZhNWQ0T3VWXzh6MWpTQnFIUi1sdUZZNkpYbzQ0Zi0yM0g2SkJGS3YzYk96QjZjNmp6VmE2dmlHaUtEa3ZnZklGXzVMU0tJTG8zb0xiRTlnZHdtV3NPMGRnNUFoSTFsVWdLYmtrc3JIN19DRnNkdHlUT3RHYk9mWFQyV1RvRy1jSUttSDFNMHZYQzRtQTRSVmxTSUM4SVJKak1NajRYX1hkSGZ2RXExSHpILVhNV1hZd053Q0pRdmRwUEFOZEhDbF9fMUFaNlpRME52bUdzcVJGMVUyYW9DOUhhVnpNRDhhaU5uRGJGd1ZEQnBsVDJHV0JOa29CS2FGLUhQY3FVX0xEYkZhZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L3）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOYWhCZUFxZWFmSHBfNWpxdmFja293QlJNNmwxbjVPZ21pTFl5bGtObVcxalRCNTR6ZE5vSUh5T3hZOEJwOGp3Vml6LU84bXEwSktyMThZZUFDMFZ1Rk1qblJjTWVoajNYamQtS2FNRGp5a0xiQlFscWVUaHpfeks3OVpjb0tuYzZhNWQ0T3VWXzh6MWpTQnFIUi1sdUZZNkpYbzQ0Zi0yM0g2SkJGS3YzYk96QjZjNmp6VmE2dmlHaUtEa3ZnZklGXzVMU0tJTG8zb0xiRTlnZHdtV3NPMGRnNUFoSTFsVWdLYmtrc3JIN19DRnNkdHlUT3RHYk9mWFQyV1RvRy1jSUttSDFNMHZYQzRtQTRSVmxTSUM4SVJKak1NajRYX1hkSGZ2RXExSHpILVhNV1hZd053Q0pRdmRwUEFOZEhDbF9fMUFaNlpRME52bUdzcVJGMVUyYW9DOUhhVnpNRDhhaU5uRGJGd1ZEQnBsVDJHV0JOa29CS2FGLUhQY3FVX0xEYkZhZw?oc=5)
+
+---
+
 ### [癌症報告：肺癌新增破2萬人仍居第1、攝護腺癌超越肝癌成第4大癌症](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrZzByY09GYmtiVlJTZi1OcXBZMUljNExrLUxlakRUYW4yZ0JhY0JCSmlJUjFZMmRicVBZaWh3bnVZVkstS0t1Q2pNTHFEMGlRR1htZlVqZXJTdEU5bXBJ0gFkQVVfeXFMT2FGRVl5ejhqdkQ4NzFCTjh1QmstLUFoRjROMFZlaDRLcE1EeGVhTS1qSHhlUGlscU5scDlVN0gtMjktQWlQZ2lsbFlmWGRXcmFZNVI4VG9pNEJzYWFUMGRXNUJpUg?oc=5)
 
 2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">攝護腺癌</span>
@@ -149,6 +159,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L3）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpcTl1SlRkRGlwVmtmeVdqSWswYjJUbkp5THEtSDJOdVRzejJDZGttSElVY2J6enM4VkhnNUdvbE9JelluUHVmQTlpQ05BSHh1RW1KLXZR?oc=5)
+
+---
+
+### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L3）</span>
 
 來源: [Overseas Chinese Daily News](https://news.google.com/rss/articles/CBMiigNBVV95cUxPYUZrdEt2RWRfbGgwVDlrU1BtbkdZMXR4a2xMZ1k0ZjdhU01xMzR3dDdPWjJsZEhvbWlsWEM5dUFzZUdxQ0IwcnVQTGlZaDhURFZwdUpvMHJzRWYwOG5wNHU1N0FGQWVEbXZaam5QQ2FsYVhOU0dCcmE4TnVYblZKRW5BUTJVZTBwUnRubXZQTGV0X0tLazZPcE5zQ2VjTUVHOVlweHBqVm92OWZWdUZhZHVKa1RxaFBHUlZCSXg0aE9veGJORFVkbk1KZ1RGaENVSV84WEtYOFp6YkZ4QTNaRFRRTVpueEZxSW94amI0dUJNV2FwdFFBSzFTN2tLaGNqcGdOc0hhbU5UZ1VtaUI1WTFoR1ZZVDNXVi14eGJxZzhPaVAyOTFTaGFnSEtXdHhnSzhLSWhtZmRRMzM3NmhXMjNtaXM1ejNJQWM3bkhRc0I1WlpqTHloR0NFZ3d4T1U4TURRV2s3ZmgwSHhCaFg4OWNhNXd1SEhPdFBOd3Z5SVlOY1haUUdENG53?oc=5)
-
----
-
-### [輸尿管遠端罹患惡性腫瘤 左腎嚴重萎縮 手輔助腹腔鏡摘腫瘤](https://news.google.com/rss/articles/CBMijgNBVV95cUxOTkZUeVBPZkdxcmpBejZwR2hZQjZ0N3VrVU1NUVlCN19ZczJnVkJnZ05TaWhNR2xWRm5UeG9naExKdjlUZ1NPRGJLWTdHUUF1a3VBUjBMdS00Z0Z1bHRJRVlDSFRvNWZrYzRZZjk4WHZRSHRZczdpTjIxalFlRjlORkNtMEJOVWNPc1E5LVhMb1hMYk1fd2xPcVNFOXRFSXdTaVp5bmlYVmZFa2FGRU0xVXl4VjRjOGNaajR3MUM3ZXo3TElTaFRDZlJISjZVRnJGUlkxTEQwYXB6ZTMyV3YxWVJSaTVsVi1JRy1rSDROMkdPREV0NW0yNm01Z2hYdWNVWDJXbnNKZjBxZTlReEdUMm1hNkxhUjg5Wm1aSW5ENzJXNGo2WUZBTkRIOUFOSkkzNnBlb3liQmNOQ3J6bnVEWktRTVRWNmpmRktLTFI3VjZCV1c4Y2tLN3BWdGdMaFI3eDU2UlF4SlNaakRjX3RhMFNkdG8ySzM5QUxKNk40S3BNQklEZUIxbW9ZMVhZZw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L3）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMijgNBVV95cUxOTkZUeVBPZkdxcmpBejZwR2hZQjZ0N3VrVU1NUVlCN19ZczJnVkJnZ05TaWhNR2xWRm5UeG9naExKdjlUZ1NPRGJLWTdHUUF1a3VBUjBMdS00Z0Z1bHRJRVlDSFRvNWZrYzRZZjk4WHZRSHRZczdpTjIxalFlRjlORkNtMEJOVWNPc1E5LVhMb1hMYk1fd2xPcVNFOXRFSXdTaVp5bmlYVmZFa2FGRU0xVXl4VjRjOGNaajR3MUM3ZXo3TElTaFRDZlJISjZVRnJGUlkxTEQwYXB6ZTMyV3YxWVJSaTVsVi1JRy1rSDROMkdPREV0NW0yNm01Z2hYdWNVWDJXbnNKZjBxZTlReEdUMm1hNkxhUjg5Wm1aSW5ENzJXNGo2WUZBTkRIOUFOSkkzNnBlb3liQmNOQ3J6bnVEWktRTVRWNmpmRktLTFI3VjZCV1c4Y2tLN3BWdGdMaFI3eDU2UlF4SlNaakRjX3RhMFNkdG8ySzM5QUxKNk40S3BNQklEZUIxbW9ZMVhZZw?oc=5)
-
----
-
-### [血尿診出輸尿管癌 手輔助腹腔鏡手術摘腫瘤 | NOWNEWS今日新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE84bWFfWXZmVWZDaVotMFFNREx5VlZWdFZldGxKZVFGNWNEVjlGNGJSaWNyV2M2NWRZMjdNMFJwc2N6S3V3UlYxdXlkVVlEdEpCb2pmcjJ3?oc=5)
-
-2026-12-28 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L3）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE84bWFfWXZmVWZDaVotMFFNREx5VlZWdFZldGxKZVFGNWNEVjlGNGJSaWNyV2M2NWRZMjdNMFJwc2N6S3V3UlYxdXlkVVlEdEpCb2pmcjJ3?oc=5)
 
 ---
 

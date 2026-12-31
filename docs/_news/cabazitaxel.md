@@ -44,6 +44,16 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（50 則）
 
+### [克里夫蘭醫學中心植入迷走神經刺激裝置 類風濕性關節炎添新解方 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">類風濕性關節炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
+
+---
+
 ### [台灣癌症時鐘每3分47秒新增1人！肺癌、大腸癌、女性乳癌居前三6項公費篩檢別錯過- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
 
 2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FS1czdzZMQVBtM0RfTzZDRWpNVVR5RnpFbWZDOXZ1YzdneGpxNlo2SHhUeXBFeXlyNGlKY1Fhb1dheXpDY3pSMFJJSlE?oc=5)
-
----
-
-### [乳癌治療迎重大突破 HER2轉移患者停藥一年近九成未惡化 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxObko0d3Jkb0lvTE1KTU5VdngyeWltUmFoNHdpR25YYXRHS2RPcDQ4NGlaV0Z4b3JrNjJqTjd1VjQzbjhXYnJHeWxfOVl0dmJZdVllY0lFUlhyTFlQaVVycmdTakpobG1GQjljUS04WmdBUkxZcUhhNW1EcXVsNzIwaEhzMHByS2R1SGcxNmV6UGVGcjUtenZaV2JFMFNxTEdmTy1TQ1pLNnA5NlVoOUJycGMzWm5yS1ZtcUxoQ3FnRHEtWWp1WGIwTk84elhQb3E3Q2hmX1M2UVJpa1UwWGtmWW5fdEFLZ0Z6bENyeF85ekVYdzBVZFJsclVCQ3hpc0dWcC1JWXIyRWQ0YTBKSUhiU19oQ18tbXhOY29OUC1DRlFSTC1fRW11TnRUTzBzTkhoR2FfcFZvLXpjcDZUN2tRd1YtMDNJX0lCazdmYlgyRlNLM1ExTVg1alIwbjRTVmlDTnc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxObko0d3Jkb0lvTE1KTU5VdngyeWltUmFoNHdpR25YYXRHS2RPcDQ4NGlaV0Z4b3JrNjJqTjd1VjQzbjhXYnJHeWxfOVl0dmJZdVllY0lFUlhyTFlQaVVycmdTakpobG1GQjljUS04WmdBUkxZcUhhNW1EcXVsNzIwaEhzMHByS2R1SGcxNmV6UGVGcjUtenZaV2JFMFNxTEdmTy1TQ1pLNnA5NlVoOUJycGMzWm5yS1ZtcUxoQ3FnRHEtWWp1WGIwTk84elhQb3E3Q2hmX1M2UVJpa1UwWGtmWW5fdEFLZ0Z6bENyeF85ekVYdzBVZFJsclVCQ3hpc0dWcC1JWXIyRWQ0YTBKSUhiU19oQ18tbXhOY29OUC1DRlFSTC1fRW11TnRUTzBzTkhoR2FfcFZvLXpjcDZUN2tRd1YtMDNJX0lCazdmYlgyRlNLM1ExTVg1alIwbjRTVmlDTnc?oc=5)
 
 ---
 

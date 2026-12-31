@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Risankizumab 有什麼相關新聞？">
-<strong>Risankizumab</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Risankizumab</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/risankizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（34 則）
+## 相關新聞（33 則）
 
 ### [口服異位性皮膚炎新藥傳斬獲日本專利 專利期看至2042年 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTjd1SUNjS25vZHNJTnNVQWtKWjl1dW9QLUxoaDFNM1FUbndScVBkbUdrb3hkU0pWUVV6MDRXNnF5RV9adFdqMWdiUGlGT21qTC1pSW1jeDdqTHNQZWVaQlFjUS1TbE5vWU5PSjVGVWphdUVnVFV2eEdFQUgtVnpTb2tsMWdvOUxjZllNYzRaQktDYnVTMnZ6LTFURjZTLUVWUHc0azgzQWNUdHBrT1N6TS1qQWEybkptekJQbWp5S3E3UVZTNno3RUN4M2lSZTRiY3JqaHlZUkhGWU0xdm5vMkZONGRISmMtSzZkNlNia0JDQjRjOS1GZmxjZ1Fvbmc2NFMyNDQ4dzIwcDEyNXZMVlQxZGs4THpiWmtIdnRSdmlUdi1ZYUNZcUZLNUZYenpnMTZLdlFRdjlmYWU3WGxhei1EMEI4N2ZING8zRFp1N1Y2TXZoTlZTRG8xUmlpYnBRcVE?oc=5)
 
@@ -371,16 +371,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [民視健康長照網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95dnpmUTNEZl9nLVhfbXhYQU9ZMk5zRFdVMHFiNDZhLTV2NU5zTm1mdm1USGtuUGJjTDV5Wk4taHcyZlJqVHA1aVhqZlNub3I3Y2l6czdTLU9vU3gyOXRaVk5IZ2w?oc=5)
-
----
-
-### [H.C. Wainwright維持Can Fite Biopharma Ltd ADR買入評級，關注銀屑病試驗進展作者Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1UekhzdC1yZ0hJdzM3UlI4dEdOdTc3NElQODAyWjR5SDdBRHo3ZXVSOGJoN1laYk9XQWFGdk1kdEE0eFIxTFFXSHVrLVFSNEszbUVfRlNVVG1mblVjQVZHUWItc2NILUV4TkIxdEpjWm51UFJv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">銀屑病</span>
-
-<span class="news-basis">對應：「銀屑病」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1UekhzdC1yZ0hJdzM3UlI4dEdOdTc3NElQODAyWjR5SDdBRHo3ZXVSOGJoN1laYk9XQWFGdk1kdEE0eFIxTFFXSHVrLVFSNEszbUVfRlNVVG1mblVjQVZHUWItc2NILUV4TkIxdEpjWm51UFJv?oc=5)
 
 ---
 

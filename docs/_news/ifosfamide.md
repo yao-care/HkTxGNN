@@ -74,6 +74,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [邵音音疑患血癌！留意血癌常見徵狀 持續疲倦、臉色蒼白都關事](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOYWhCZUFxZWFmSHBfNWpxdmFja293QlJNNmwxbjVPZ21pTFl5bGtObVcxalRCNTR6ZE5vSUh5T3hZOEJwOGp3Vml6LU84bXEwSktyMThZZUFDMFZ1Rk1qblJjTWVoajNYamQtS2FNRGp5a0xiQlFscWVUaHpfeks3OVpjb0tuYzZhNWQ0T3VWXzh6MWpTQnFIUi1sdUZZNkpYbzQ0Zi0yM0g2SkJGS3YzYk96QjZjNmp6VmE2dmlHaUtEa3ZnZklGXzVMU0tJTG8zb0xiRTlnZHdtV3NPMGRnNUFoSTFsVWdLYmtrc3JIN19DRnNkdHlUT3RHYk9mWFQyV1RvRy1jSUttSDFNMHZYQzRtQTRSVmxTSUM4SVJKak1NajRYX1hkSGZ2RXExSHpILVhNV1hZd053Q0pRdmRwUEFOZEhDbF9fMUFaNlpRME52bUdzcVJGMVUyYW9DOUhhVnpNRDhhaU5uRGJGd1ZEQnBsVDJHV0JOa29CS2FGLUhQY3FVX0xEYkZhZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOYWhCZUFxZWFmSHBfNWpxdmFja293QlJNNmwxbjVPZ21pTFl5bGtObVcxalRCNTR6ZE5vSUh5T3hZOEJwOGp3Vml6LU84bXEwSktyMThZZUFDMFZ1Rk1qblJjTWVoajNYamQtS2FNRGp5a0xiQlFscWVUaHpfeks3OVpjb0tuYzZhNWQ0T3VWXzh6MWpTQnFIUi1sdUZZNkpYbzQ0Zi0yM0g2SkJGS3YzYk96QjZjNmp6VmE2dmlHaUtEa3ZnZklGXzVMU0tJTG8zb0xiRTlnZHdtV3NPMGRnNUFoSTFsVWdLYmtrc3JIN19DRnNkdHlUT3RHYk9mWFQyV1RvRy1jSUttSDFNMHZYQzRtQTRSVmxTSUM4SVJKak1NajRYX1hkSGZ2RXExSHpILVhNV1hZd053Q0pRdmRwUEFOZEhDbF9fMUFaNlpRME52bUdzcVJGMVUyYW9DOUhhVnpNRDhhaU5uRGJGd1ZEQnBsVDJHV0JOa29CS2FGLUhQY3FVX0xEYkZhZw?oc=5)
+
+---
+
 ### [每3分47秒就有1人罹癌！肺癌、大腸癌、乳癌居前三「發生率近3年首降」，6項公費癌篩別漏做| 今周刊 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0ek1TNWR0QXZ3YjZ2OUhZcWFKLWlfVnFpWGR3T2N1Sk1TVTVKa1QzVjRWcm1qeVJwTmFNOFJwTWlMWGY2ckdqUkoyTUFaeldfbkpkRXdn?oc=5)
 
 2026-12-29 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
@@ -121,6 +131,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wc2Y1eHVmdkFJcVh1ZW0zYWxMZy1ZRTVUY1JELW9OLUVRYU9uN1U1NTZqU0J5cE4zcWY5Vk5BLWFvVEZOTVFlams4SFBCazV3MTBKVkthSFh4MlFZcjRLanFXWldseXM2ZHpQUmJnY2g?oc=5)
+
+---
+
+### [健保明年元旦擴大藥品給付！ 糖尿病、血癌及腎臟病患者受惠](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBieTVRNjFuYlUyWkxHeV9Za21sR05tTVZDNG1oMEdKUkpzYUxNV2xwOGxiNHB5TDZUd004c3FLbG5Pc29XNjdkejRCQjZBd2VDQWU1OVBPUk9TdTRSOG16cXBFY08?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBieTVRNjFuYlUyWkxHeV9Za21sR05tTVZDNG1oMEdKUkpzYUxNV2xwOGxiNHB5TDZUd004c3FLbG5Pc29XNjdkejRCQjZBd2VDQWU1OVBPUk9TdTRSOG16cXBFY08?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
 
 來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZEJYdkhxRUpDX3RwT2RDSjJSdUt4MWRuMVpmWHdZSzRiZVdGZWJsYTFKakRpb3ZPR1h3NVRJMGpQQUdMQ0dVbkZFallKNGgzYkhoU19ETzdkbmwzWTVyNnRzb1hKUEdGenZRWjJHWklaZkluWGlTZm8zUjh3LW5PTzZNWWdLX3RX?oc=5)
-
----
-
-### [仁新(6696)LBS-007急性白血病一/二期臨床試驗設計變更案，獲TFDA核准執行](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yS3lickVIRUN3VmFyOVhkTHF5OUY2TjBqbkNZVVFGWHdUNW1zdXkxcWxLVkppS3hETURkTTN6MFd2UnctMlJvZnk5ZEZzVGYxQ0ZpVkx1WGQ5VUVTbENUYmZwbElNMWM?oc=5)
-
-2026-12-21 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yS3lickVIRUN3VmFyOVhkTHF5OUY2TjBqbkNZVVFGWHdUNW1zdXkxcWxLVkppS3hETURkTTN6MFd2UnctMlJvZnk5ZEZzVGYxQ0ZpVkx1WGQ5VUVTbENUYmZwbElNMWM?oc=5)
-
----
-
-### [「這節目」又一歌手亡 40歲伍佳麗乳癌逝！發病時已中晚期 醫揭多活6年的祕密 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MNkFPdjFpLXNNV3dKckJXRDRaek05ZHlxT0ZmU2cyQ3ZBNFJGSS1UQUlXMlpRZVZnQXZ1Ukl5WkZ5Rk9kYWxLaExXNTNFQlZaZmc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MNkFPdjFpLXNNV3dKckJXRDRaek05ZHlxT0ZmU2cyQ3ZBNFJGSS1UQUlXMlpRZVZnQXZ1Ukl5WkZ5Rk9kYWxLaExXNTNFQlZaZmc?oc=5)
 
 ---
 

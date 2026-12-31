@@ -3,9 +3,9 @@ layout: default
 title: "血管疾病 (vascular disease) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "血管疾病 (vascular disease) 的相關健康新聞報導。28 則新聞、6 個相關藥物。"
+description: "血管疾病 (vascular disease) 的相關健康新聞報導。27 則新聞、6 個相關藥物。"
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 血管疾病 (vascular disease) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="血管疾病 (vascular disease) 有什麼相關新聞？">
-<strong>血管疾病 (vascular disease)</strong> 目前有 <strong>28 則</strong>相關新聞報導，6 個相關藥物。
+<strong>血管疾病 (vascular disease)</strong> 目前有 <strong>27 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（27 則）
 
 ### [寒流襲心血管疾病風險增！國健署提醒護心4招 保暖.洗澡.三高要注意](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1YVB3Y1o3OUFzVVZHc21DdjNiNm5jSC10eENNakdKcEJvZTFPX241VHVadDdrZXFTSHJCdGU2cHFGb193NUZRQWdUVUNfV1M4eUVoWW1ZMA?oc=5)
 
@@ -255,14 +255,6 @@ last_modified_at: 2026-12-30
 2026-12-04
 
 來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yejgwbzM1S0FZVU9wRDFoS1NzVWR4T2s4ajBNaVpWckJPaWpGaVR2MERxR2xsemtvZ3prMFkxTXdRLVRkUlhrdWlxNWlOdlU?oc=5)
-
----
-
-### [【心血管疾病】醫卓所推臨牀指引：慢性冠心病先用藥改生活習慣 忌直接「通波仔」](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
-
-2026-12-01
-
-來源: [明報健康網](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
 
 ---
 

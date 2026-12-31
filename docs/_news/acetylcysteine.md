@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Acetylcysteine 有什麼相關新聞？">
-<strong>Acetylcysteine</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Acetylcysteine</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（12 則）
 
 ### [討論牆 | 美時攜手韓國GL PharmTech，乾眼症新藥Recodew布局泰國市場 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwMmgyY0xJVEtPZ2dacFdtdkJLbVRDbm9oUDIyNmkzV1ZSRGdLMXRfdENsNkd1c2VhaUVQZ0FDTmRPNFZaNnlYYUxDUkFsbWVrbjA0WGlodS00VWxsekpMSDdESGE?oc=5)
 
@@ -161,16 +161,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「急性青光眼」→ 預測適應症「closed-angle glaucoma」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMilwNBVV95cUxPRS1saDFsOGp0SzhEWkdCQkVkS0pJZDU5NTdyeXAwcjIyS3Y4amE5dk9Ba0VRdklWY3V2R1dLQlNUeGt1ZXpIQUx2aTU4UTlnRWp5M0JjbHR0SnVVS01MOXN5dmZIYk8zWlVqYVVybnNYM2xqMWtXNFVyb0JleDkzVG5kUW9qMHE0cUlSd0U4Z19IdzV2RldRYmp5Tmh3TFlTSEVXdnJlc1h0NmhiQ2trTEFZT3RHUm80Wk9tbGZsYUsycXJ2dUR0S2FiSkpkT1pNSDNBc3hodnE3ZkZUaVN4bHhaRFJkcHNFX1dWSl9XaEVURTRWVmc0RzhKT1JEdWlmd2pxWmlJRzFEdnNoTlV4N0lESWV3YnV4OXpxbWxnRDc0SGlyTGVXdWRPVWZ4VXZUdnZ0QzR6R29jSDhWUXBZQlRTRnVwZXkyaDY3ZzVQb05CYno5TEFlSWZMV0hhQl8wSFFwMnNKcnZpaEgza25mbmI2WWZpWXIzUjJ2TEFhbHdldEpTR2lJYkU4bGdUT19wYjBhN0FJcw?oc=5)
-
----
-
-### [服用感冒藥 恐誘發急性青光眼 - 中國時報](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXl4bmV5bm9BNmxhLWpEY0xTUElHeGFqUDFQQ2V1Um5acmQtbXd3enEyMEUyanFGQ1pRem8xcWZPNVhjN3V1cEdPOXlpZWxfaXdBbGl6dnhuUlE0UTRpNXZyQ0hjMmdZNm8xWXBKU3lITzF2UkZFWk15M2FmdmtiamthYXNvUERv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">急性青光眼</span>
-
-<span class="news-basis">對應：「急性青光眼」→ 預測適應症「closed-angle glaucoma」（L5）</span>
-
-來源: [中國時報- 翻爆](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXl4bmV5bm9BNmxhLWpEY0xTUElHeGFqUDFQQ2V1Um5acmQtbXd3enEyMEUyanFGQ1pRem8xcWZPNVhjN3V1cEdPOXlpZWxfaXdBbGl6dnhuUlE0UTRpNXZyQ0hjMmdZNm8xWXBKU3lITzF2UkZFWk15M2FmdmtiamthYXNvUERv?oc=5)
 
 ---
 

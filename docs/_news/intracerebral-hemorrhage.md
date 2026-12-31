@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腦出血 (intracerebral hemorrhage) 相關新聞"
+title: "顱內出血 (intracerebral hemorrhage) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "腦出血 (intracerebral hemorrhage) 的相關健康新聞報導。32 則新聞、3 個相關藥物。"
+description: "顱內出血 (intracerebral hemorrhage) 的相關健康新聞報導。34 則新聞、3 個相關藥物。"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# 腦出血 (intracerebral hemorrhage) 相關新聞
+# 顱內出血 (intracerebral hemorrhage) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腦出血 (intracerebral hemorrhage) 有什麼相關新聞？">
-<strong>腦出血 (intracerebral hemorrhage)</strong> 目前有 <strong>32 則</strong>相關新聞報導，3 個相關藥物。
+<p class="key-answer" data-question="顱內出血 (intracerebral hemorrhage) 有什麼相關新聞？">
+<strong>顱內出血 (intracerebral hemorrhage)</strong> 目前有 <strong>34 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腦出血」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「顱內出血」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（34 則）
+
+### [影音／小港無號誌路口計程車撞飛八旬翁！ 手腳骨折顱內出血送醫](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBta05mRHpMa0x3c3ZzaFFzcENZZnNlcjYtZDZ2QlNhTFM5Q0JtdWllTmV5RnZmbjFxZmJsM3M4YkVZZkdaRk5JQi1nOVJGdW8?oc=5)
+
+2026-12-31
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBta05mRHpMa0x3c3ZzaFFzcENZZnNlcjYtZDZ2QlNhTFM5Q0JtdWllTmV5RnZmbjFxZmJsM3M4YkVZZkdaRk5JQi1nOVJGdW8?oc=5)
+
+---
 
 ### [中醫大新竹附醫榮獲國家新創獎 AI完成腦出血量化分析](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KOGpMZXZ2NHFSY3ZWLVRRMzdLRWRmdnlLNDRGdDREZEVKWk8wVWFmNFFlNkZFVHljRGxncVFmXzFKMERUUWctZXlYamFPbWVrT3c?oc=5)
 
@@ -103,6 +111,14 @@ last_modified_at: 2026-12-30
 2026-12-30
 
 來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdmRRNHY4YktNTGpMX0lfdWFtaGUtMHN2T0w5STVMOUM3RURYVDZxYXVveFNSNjQ4d1BDeG5fbzh6aGRyQ2xwSzdXeXpTb0hCc2dwcXZiOE9sTFUxRVQtU1BMdnFFVllabXVROFhIM2tZaWxzM1V1YUFSNEJkM2FqRUV2REliSThpblE?oc=5)
+
+---
+
+### [討論牆 | 酒測0.3還硬騎！機車撞輪椅雙雙倒地 老婦顱內出血 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaSUJJZmkzN1ZHNEF3Mkd1QUNva0ttWlctU3FkN1Z0TExhZDJlZHJ4ak41X0hUNUZxX2NYYjBqQ2dRbGR0a0ZaZzE4Z3ZZTzU4VzhOWGdtcFdDT29FZGtYNUx5YlA?oc=5)
+
+2026-12-29
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaSUJJZmkzN1ZHNEF3Mkd1QUNva0ttWlctU3FkN1Z0TExhZDJlZHJ4ak41X0hUNUZxX2NYYjBqQ2dRbGR0a0ZaZzE4Z3ZZTzU4VzhOWGdtcFdDT29FZGtYNUx5YlA?oc=5)
 
 ---
 

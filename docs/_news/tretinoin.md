@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Tretinoin 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Tretinoin 相關新聞
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-30
 
 ## 相關新聞（50 則）
 
+### [邵音音疑患血癌！留意血癌常見徵狀 持續疲倦、臉色蒼白都關事](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOYWhCZUFxZWFmSHBfNWpxdmFja293QlJNNmwxbjVPZ21pTFl5bGtObVcxalRCNTR6ZE5vSUh5T3hZOEJwOGp3Vml6LU84bXEwSktyMThZZUFDMFZ1Rk1qblJjTWVoajNYamQtS2FNRGp5a0xiQlFscWVUaHpfeks3OVpjb0tuYzZhNWQ0T3VWXzh6MWpTQnFIUi1sdUZZNkpYbzQ0Zi0yM0g2SkJGS3YzYk96QjZjNmp6VmE2dmlHaUtEa3ZnZklGXzVMU0tJTG8zb0xiRTlnZHdtV3NPMGRnNUFoSTFsVWdLYmtrc3JIN19DRnNkdHlUT3RHYk9mWFQyV1RvRy1jSUttSDFNMHZYQzRtQTRSVmxTSUM4SVJKak1NajRYX1hkSGZ2RXExSHpILVhNV1hZd053Q0pRdmRwUEFOZEhDbF9fMUFaNlpRME52bUdzcVJGMVUyYW9DOUhhVnpNRDhhaU5uRGJGd1ZEQnBsVDJHV0JOa29CS2FGLUhQY3FVX0xEYkZhZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOYWhCZUFxZWFmSHBfNWpxdmFja293QlJNNmwxbjVPZ21pTFl5bGtObVcxalRCNTR6ZE5vSUh5T3hZOEJwOGp3Vml6LU84bXEwSktyMThZZUFDMFZ1Rk1qblJjTWVoajNYamQtS2FNRGp5a0xiQlFscWVUaHpfeks3OVpjb0tuYzZhNWQ0T3VWXzh6MWpTQnFIUi1sdUZZNkpYbzQ0Zi0yM0g2SkJGS3YzYk96QjZjNmp6VmE2dmlHaUtEa3ZnZklGXzVMU0tJTG8zb0xiRTlnZHdtV3NPMGRnNUFoSTFsVWdLYmtrc3JIN19DRnNkdHlUT3RHYk9mWFQyV1RvRy1jSUttSDFNMHZYQzRtQTRSVmxTSUM4SVJKak1NajRYX1hkSGZ2RXExSHpILVhNV1hZd053Q0pRdmRwUEFOZEhDbF9fMUFaNlpRME52bUdzcVJGMVUyYW9DOUhhVnpNRDhhaU5uRGJGd1ZEQnBsVDJHV0JOa29CS2FGLUhQY3FVX0xEYkZhZw?oc=5)
+
+---
+
+### [唐山市人民醫院亮相全國保膝學術年會共探膝骨關節炎保膝診療新路徑- 各地動態](https://news.google.com/rss/articles/CBMicEFVX3lxTE9tYkcybzJfOXJLZl9PVENQZmpJcWZDLXczclB0Z1VDQkdiSjA3N0hCUDQ2ZjZBdlN1ei0xZXlKUWV6WGpUdXgyRzc4U0ROZFgtcDBjb2ZpamZ4SFNlei1FSW9SQ2YtWklobDVPUU9QLU0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
+
+來源: [大公文匯網](https://news.google.com/rss/articles/CBMicEFVX3lxTE9tYkcybzJfOXJLZl9PVENQZmpJcWZDLXczclB0Z1VDQkdiSjA3N0hCUDQ2ZjZBdlN1ei0xZXlKUWV6WGpUdXgyRzc4U0ROZFgtcDBjb2ZpamZ4SFNlei1FSW9SQ2YtWklobDVPUU9QLU0?oc=5)
+
+---
+
 ### [血癌︱一家四口3人接連患癌！爸爸聞大女患血癌崩潰 醫揭致癌真相：1物比遺傳更毒](https://news.google.com/rss/articles/CBMikARBVV95cUxQTFloYVNndkNHS3NVbTlvNUtzZF85WXUtZHVTUWtaeXpGUDl1TXJId2Y0dHZScUlGZVZjZ2c2TnhLQmhmeDlUOUs2LVR5dVNOemRqM3lBUXRqNXA2STBvMEhibzl0YlZtSkdDcTd6Y3QzMjhoNUZiOVpKSThDOFZLSzU4a2tCb3FURHZhM0dqLU9iOVFNOXhzSlA1UnFEazdQLU1yQnhvMmVXLThJa1ZtcW0wSTBHbW9JXzdoTWNDUnYyYjd2RHFhQl9JSFhVT3V2OHBuT3czT1VCM0VFaGNTR09CVndBaDU1NFUtc1F3aUxtYVBucWZMRUVhdjI1WWVEano3UGszaUt4OWxmb1ZCUEZ6M0YzTVBtQlg4TGZqcTkxdVVaR1dzUl9FOWwxYkRCdUItWTlTcGkwUkVmTUdnTzIyX29UVXFwdnE5cVBVWlZ4aXdFQVE4U2tVTi1ZYTZJVEpJcEg1d2pKTUlGNHJxcVhZMTZIWlZPLVVsR2FETGZCOEdhVnV6ZEdiOVlya3NjQlNHTWFHeTFfV2VTVTFTVDF2bTBkSlg4V2pmNU9kRzJ5TlVraHhHeEp5MTliNEdTWlB6NzBhdlhpbkgxRnZYdHhUSmJwNlJYbTZoUTRrdGFkZWtvZ2ZtV21RMmJvSDJsdXdWTm9GMUJhZ0FybDl3LXpkTDBpM2FZNGhXSnlZSFM?oc=5)
 
 2026-12-29 <span class="news-indication-tag">血癌</span>
@@ -60,6 +80,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
+
+---
+
+### [健保明年元旦擴大藥品給付！ 糖尿病、血癌及腎臟病患者受惠](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBieTVRNjFuYlUyWkxHeV9Za21sR05tTVZDNG1oMEdKUkpzYUxNV2xwOGxiNHB5TDZUd004c3FLbG5Pc29XNjdkejRCQjZBd2VDQWU1OVBPUk9TdTRSOG16cXBFY08?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBieTVRNjFuYlUyWkxHeV9Za21sR05tTVZDNG1oMEdKUkpzYUxNV2xwOGxiNHB5TDZUd004c3FLbG5Pc29XNjdkejRCQjZBd2VDQWU1OVBPUk9TdTRSOG16cXBFY08?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「骨髓性白血病」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRHpJNURMTFl3TGR0N05mWFZhT3FRQU90WVZOMmlLZzJqNDlhS0xZQmxWUHZYb2w3LWtBeFU2N2Q0OVRXSExNTUUwaHEyaDYtalVoQkxyemw3cUxmanJEZHZGUDhzTVZrY2I3TF9SeFVGNVZqUmltQXBzckx4RVptYTl4bThfMTJFaXpYdmhhWWhFTmFiOUFGYzRnYXVKRXFzV1dVUzBXMlYtQVJBQlVscUtQRWRZVVNRRXZNdnFYa29udWdwaWhnaWg3eTI2Y25aNWMzcjNXU0VZS0RVVnFYR08wd0RiT2haTFpsdTlOS0hPSjl2NDZrblZMekhFQ21oc3FRUEloVXJMaHJGdjJmNnJQN0RqdklnZVV0YzdLVWtsSkNOZjVpa3lQamhfbzhhbEZ6T1hITHhKUkxSeW92Sm52eUwtY1BvZEE4M05iMGJQNTJZTHMyMVpqN2JoNVJfaDRnUFQ0aV8?oc=5)
-
----
-
-### [23歲男無視蛀牙搞到狂生暗瘡！醫生揭口腔發炎恐怖後果：出現這5徵兆速驗牙 - UHK 港生活](https://news.google.com/rss/articles/CBMingNBVV95cUxPWDJacG5iR1FoZjlwaHBFc250RkZieUlvSUo4Nl9PdDl4WThkWm9hMzQ5NkUtWkN4eGFMSUZIWWxWb0t3OWZCNTlXMmJwUUFhM01Rdzl0emdzVnZLUFRSOU83MnB0amltd1RhTHJteWg5OFVZQXFNb1pNNmpULWdGb0x3X3ZwYnE1d0tMTjFoOE5PTXRKUnY1RlRjUlZJcFp0NDZBODdqMlZTWkxZTEtHVUxvbWVtd2VqeXB4VFAycFJZbUkxYVNpTU80SkJnRnRLdHpGdE1yX3I3dHFCcGRwYkthU2M4RVpqMTNNZFJ2ejF2MkVDeTVmdUZqR3J3RldJTUdwMjB1UHdGT0pCZW10azFEYXhKZkZGX1E5MHZneDBrcFhnRkxJX3Q0M0FNS01udV91UmN3enNPV0cwVEx5TEZTWGR4S3NUVERwRVNRcWVPekVkT2dTYzlFZnBxNjU5dGNCbHhvZno3dlN5dmZ0SXlSekc2cEU4YkhLeUFTQTFLZWJfUDJ4djBzUUgxZ3ZiREo1NDNCb1VSSXV3VVE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">暗瘡</span>
-
-<span class="news-basis">對應：「暗瘡」→ 原適應症</span>
-
-來源: [UHK 港生活](https://news.google.com/rss/articles/CBMingNBVV95cUxPWDJacG5iR1FoZjlwaHBFc250RkZieUlvSUo4Nl9PdDl4WThkWm9hMzQ5NkUtWkN4eGFMSUZIWWxWb0t3OWZCNTlXMmJwUUFhM01Rdzl0emdzVnZLUFRSOU83MnB0amltd1RhTHJteWg5OFVZQXFNb1pNNmpULWdGb0x3X3ZwYnE1d0tMTjFoOE5PTXRKUnY1RlRjUlZJcFp0NDZBODdqMlZTWkxZTEtHVUxvbWVtd2VqeXB4VFAycFJZbUkxYVNpTU80SkJnRnRLdHpGdE1yX3I3dHFCcGRwYkthU2M4RVpqMTNNZFJ2ejF2MkVDeTVmdUZqR3J3RldJTUdwMjB1UHdGT0pCZW10azFEYXhKZkZGX1E5MHZneDBrcFhnRkxJX3Q0M0FNS01udV91UmN3enNPV0cwVEx5TEZTWGR4S3NUVERwRVNRcWVPekVkT2dTYzlFZnBxNjU5dGNCbHhvZno3dlN5dmZ0SXlSekc2cEU4YkhLeUFTQTFLZWJfUDJ4djBzUUgxZ3ZiREo1NDNCb1VSSXV3VVE?oc=5)
-
----
-
-### [12月16日 Genet新聞: 【天良、聿新科、太景*、浩鼎、南六、生華科、承業醫、神隆、國邑*、仲恩生醫、寶利徠、育世博法說】、【全福生】115年現增發行新股3900萬股認股基準日116/1/19、【仁新*】候選新藥LBS-007急性白血病之第一/二期臨床試驗設計變更以新增一組治療](https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ckZDem80TVVKMnFnZkNON3hSMnNVVVlOblNZejRuam41Z2tWLWtwT2Z5NmxjaExwWkRicFljRm5pV25Ic2xOTWZyaXlCbHJVVGNFc01WTTd6MzJCLUR4Q3hfN09kblI1NlBLTEJR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTFB3ckZDem80TVVKMnFnZkNON3hSMnNVVVlOblNZejRuam41Z2tWLWtwT2Z5NmxjaExwWkRicFljRm5pV25Ic2xOTWZyaXlCbHJVVGNFc01WTTd6MzJCLUR4Q3hfN09kblI1NlBLTEJR?oc=5)
-
----
-
-### [興櫃：仁新*LBS-007急性白血病之第一/二期臨床試驗設計變更，獲中國核准執行](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUZ3VTZqRXF1bURWc3RTeUY0U1hJNjlmaUtQc0xKNGtkVk9TalB1QWZsVUJVU0ZCODY5SUlOakJvb2RZTHpLOHA4eFg3SjdQS3lOWlNJSnNDS1cyeVlyXzBYT0R4NlJtODNQOGtkaWNmSGlrZXJRSFJOaHM1ejRRMUJ0UkhRNTVa?oc=5)
-
-2026-12-15 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUZ3VTZqRXF1bURWc3RTeUY0U1hJNjlmaUtQc0xKNGtkVk9TalB1QWZsVUJVU0ZCODY5SUlOakJvb2RZTHpLOHA4eFg3SjdQS3lOWlNJSnNDS1cyeVlyXzBYT0R4NlJtODNQOGtkaWNmSGlrZXJRSFJOaHM1ejRRMUJ0UkhRNTVa?oc=5)
 
 ---
 

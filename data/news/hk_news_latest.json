@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-31T06:58:38.633702",
+  "fetched_at": "2026-12-31T20:02:08.077827",
   "statistics": {
-    "total_fetched": 72,
+    "total_fetched": 73,
     "relevant": 1,
     "by_source": {
       "富途牛牛": 2,
@@ -12,29 +12,30 @@
       "Moomoo": 1,
       "TechRitual": 1,
       "Media OutReach Newswire": 2,
-      "Centre for Health Protection": 2,
-      "RTHK": 1,
-      "香港文匯報": 6,
+      "The University of Hong Kong (HKU)": 2,
+      "RTHK": 2,
+      "TDM": 1,
       "TradingView": 1,
       "Hong Kong Police Force": 1,
       "EurekAlert!": 1,
-      "TDM": 1,
+      "香港文匯報": 5,
       "drugoffice.gov.hk": 1,
-      "香港政府新聞網": 5,
+      "香港電台新聞網": 4,
+      "明報新聞網": 1,
+      "熱血時報": 1,
+      "on.cc東網": 1,
+      "香港政府新聞網": 6,
       "unwire": 1,
-      "香港政府資訊中心": 6,
+      "香港政府資訊中心": 5,
+      "大公文匯網": 6,
       "香港01": 2,
-      "on.cc東網": 2,
-      "香港電台新聞網": 3,
-      "CUHK Communications and Public Relations Office": 1,
-      "大公文匯網": 5,
-      "AASTOCKS.com": 2,
+      "AASTOCKS.com": 1,
       "www.hkcna.hk": 4,
       "消費者委員會": 1,
       "Drug Office": 1,
-      "The University of Hong Kong (HKU)": 1,
-      "香港經濟日報HKET": 1,
-      "堅料網": 1
+      "經濟一週": 1,
+      "Centre for Health Protection": 1,
+      "singtao.ca": 1
     }
   },
   "articles": {
@@ -46,7 +47,7 @@
         "published_date": "Mon, 28 Dec 2026 08:33:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.033797"
+        "fetched_at": "2026-12-31T20:02:05.156596"
       },
       {
         "title": "Professor Ding Chunyan Delivers Keynote at 2026 Guangdong-Hong Kong-Macao Greater Bay Area Conference - City University of Hong Kong",
@@ -55,7 +56,7 @@
         "published_date": "Mon, 30 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.033823"
+        "fetched_at": "2026-12-31T20:02:05.156630"
       },
       {
         "title": "HK unveils Centre for Medical Products Regulation - TVB",
@@ -64,7 +65,7 @@
         "published_date": "Mon, 07 Dec 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.033835"
+        "fetched_at": "2026-12-31T20:02:05.156650"
       },
       {
         "title": "港台電視 32 Hong Kong Connection - Behind Depression - 香港電台",
@@ -75,7 +76,7 @@
         "keywords": [
           "depression"
         ],
-        "fetched_at": "2026-12-31T06:58:36.033855"
+        "fetched_at": "2026-12-31T20:02:05.156681"
       },
       {
         "title": "Sunlife announces senior leadership appointments for Greater China and Hong Kong - 華富財經",
@@ -84,7 +85,7 @@
         "published_date": "Mon, 07 Dec 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.033877"
+        "fetched_at": "2026-12-31T20:02:05.156715"
       },
       {
         "title": "Alibaba Health Information Technology Stock Advances 2.7% in Hong Kong - Moomoo",
@@ -93,7 +94,7 @@
         "published_date": "Mon, 20 Jul 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.033890"
+        "fetched_at": "2026-12-31T20:02:05.156734"
       },
       {
         "title": "Akte zum Datenleck und Cybersicherheitsvorfall beim Gleneagles Hospital Hong Kong (App „Gleneagles Smart Health“) (2026-11) - TechRitual",
@@ -102,7 +103,7 @@
         "published_date": "Tue, 24 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.033915"
+        "fetched_at": "2026-12-31T20:02:05.156770"
       },
       {
         "title": "HMG and OncoCare Sign \"Pan-Asian Strategic Cooperation Agreement\" Joining Forces to Build a \"Pan-Asian Closed-Loop Medical Ecosystem\" to Provide One-Stop, Full-Cycle Care for Cross-Border Cancer Patients #HealthMutualGroup #OncoCare #PanAsi - Media OutReach Newswire",
@@ -111,16 +112,7 @@
         "published_date": "Thu, 09 Jul 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.033939"
-      },
-      {
-        "title": "香港特別行政區衞生署健康及檢疫資訊申報HKSAR Department of Health Health & Quarantine Information Declaration - Centre for Health Protection",
-        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5qaGJuRTFueTU2enVEel9qSWZCWVo4M0NreGVIRmVhbXhYckRjZnFHWmJQbW42VTdwUHZJRFJZa3E?oc=5",
-        "source": "Centre for Health Protection",
-        "published_date": "Sat, 01 Apr 2023 07:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.033965"
+        "fetched_at": "2026-12-31T20:02:05.156802"
       },
       {
         "title": "JD Health International Stock Rallies 5.9% in Hong Kong - 富途牛牛",
@@ -129,7 +121,16 @@
         "published_date": "Fri, 30 Oct 2026 17:04:06 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.033983"
+        "fetched_at": "2026-12-31T20:02:05.156830"
+      },
+      {
+        "title": "港大醫學院接棒主辦「世界衞生峰會2027年區域會議」 中國香港首次主辦以「健康無界」為題向全球傳遞亞洲聲音 - The University of Hong Kong (HKU)",
+        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQdHBEejFVZE4wR09LOUlNZjZteFRrS0tFV1F3OVlVN0RZVlR1blp0RGotam5qVGJUU24zQm1fOEkyNmlrWXh3YWE5VWZJUVBndGh6d1JBaWhvek9raHphd1h5S28wRV9ZRU1OS19ZTlQ1MHV4bEpmYXhyeTF1XzF6dWcyME42Y2JBbWoxT3BmbG04LXJ5OU50bGRLaEJ3S1EwdVp5dTFObnR1Ri02a01DZTh1S2dKWjh2VG9HRmV6TUNlMzRsNm40Q0ZFMHlyV3Z0Ykl0bDM4SG1IdG1JMFVIMlRLTXhONW9ndzNqSERkQ3cxNGhQelNJcUNlMDhvdjhKbFlYNUx6R2EybVJ3RHVyVXdTZUJJSGxNVDRYdTk2MVdPY21rVzFZUXFoR1A5RndHY0Y4?oc=5",
+        "source": "The University of Hong Kong (HKU)",
+        "published_date": "Tue, 13 Oct 2026 07:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:05.156860"
       },
       {
         "title": "Gilbert Yeung, Restaurant Owner and Founder - TVB",
@@ -138,25 +139,7 @@
         "published_date": "Tue, 29 Dec 2026 15:30:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.460121"
-      },
-      {
-        "title": "港台電視 31 醫研華章:香港內科醫學院四十周年 A Splendid Chapter in Medicine-40th Anniversary of Hong Kong College of Physicians - #4 科研與臨床 - 香港電台",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ0VudnNiSUx1QlAyV0pfNG0tam5kNGZCR2JkVWhaMEtnQVNhdkM4MlJqWFU4S3FnaVgyQ25HM3hDMHQ4YkJrdUI4T0tKZWp4aEM0YXhCTlFfT0dNRnBuLW1yOUVFblZEMDZOTUt6X1g2UUlZYlN3Q25aaWJwaW5kcmlR?oc=5",
-        "source": "香港電台",
-        "published_date": "Sat, 19 Dec 2026 08:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.460158"
-      },
-      {
-        "title": "THE LOOP HK Introduces Well Edit Asia, a Sister Platform for Traditional Chinese Medicine (TCM) Wellness - 華富財經",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLUFhTR2NpY2RxN015VDR2LWY4dWRPVGdPdWVDNVA4aFRIY2FpX000Qk5YNDdtZTcydENOc29UMEE1Q0NTaHVaVnZETEN6YTExdjhXMzRuNFA2NVVFUlUw?oc=5",
-        "source": "華富財經",
-        "published_date": "Fri, 18 Dec 2026 03:00:01 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.460183"
+        "fetched_at": "2026-12-31T20:02:05.605819"
       },
       {
         "title": "港台電視 32 Hong Kong Connection - Next Chapter of Chinese Medicine - 香港電台",
@@ -165,7 +148,16 @@
         "published_date": "Mon, 08 Jun 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.460202"
+        "fetched_at": "2026-12-31T20:02:05.605863"
+      },
+      {
+        "title": "THE LOOP HK Introduces Well Edit Asia, a Sister Platform for Traditional Chinese Medicine (TCM) Wellness - 華富財經",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLUFhTR2NpY2RxN015VDR2LWY4dWRPVGdPdWVDNVA4aFRIY2FpX000Qk5YNDdtZTcydENOc29UMEE1Q0NTaHVaVnZETEN6YTExdjhXMzRuNFA2NVVFUlUw?oc=5",
+        "source": "華富財經",
+        "published_date": "Fri, 18 Dec 2026 03:00:01 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:05.605900"
       },
       {
         "title": "港台電視 31 醫研華章:香港內科醫學院四十周年 A Splendid Chapter in Medicine-40th Anniversary of Hong Kong College of Physicians - #1 於精於仁 - 香港電台",
@@ -174,7 +166,16 @@
         "published_date": "Sat, 28 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.460236"
+        "fetched_at": "2026-12-31T20:02:05.605938"
+      },
+      {
+        "title": "港台電視 31 醫研華章:香港內科醫學院四十周年 A Splendid Chapter in Medicine-40th Anniversary of Hong Kong College of Physicians - #4 科研與臨床 - 香港電台",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ0VudnNiSUx1QlAyV0pfNG0tam5kNGZCR2JkVWhaMEtnQVNhdkM4MlJqWFU4S3FnaVgyQ25HM3hDMHQ4YkJrdUI4T0tKZWp4aEM0YXhCTlFfT0dNRnBuLW1yOUVFblZEMDZOTUt6X1g2UUlZYlN3Q25aaWJwaW5kcmlR?oc=5",
+        "source": "香港電台",
+        "published_date": "Sat, 19 Dec 2026 08:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:05.605993"
       },
       {
         "title": "HKUMed to strengthen medical ethics training - TVB",
@@ -183,7 +184,7 @@
         "published_date": "Tue, 14 Jul 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.460247"
+        "fetched_at": "2026-12-31T20:02:05.606025"
       },
       {
         "title": "HK's first Chinese Medicine Hospital's advantages - TVB",
@@ -192,7 +193,7 @@
         "published_date": "Tue, 23 Jun 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.460258"
+        "fetched_at": "2026-12-31T20:02:05.606044"
       },
       {
         "title": "港台電視 32 Charting the New Era: The Chinese Medicine Flagship - The Chinese Medicine Hospital of Hong Kong - 香港電台",
@@ -201,7 +202,7 @@
         "published_date": "Tue, 21 Jul 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.460280"
+        "fetched_at": "2026-12-31T20:02:05.606079"
       },
       {
         "title": "電視|醫研華章:香港內科醫學院四十周年A Splendid Chapter in Medicine-40th Anniversary of Hong Kong College of Physicians - RTHK",
@@ -210,7 +211,7 @@
         "published_date": "Mon, 16 Nov 2026 06:10:43 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.460301"
+        "fetched_at": "2026-12-31T20:02:05.606112"
       },
       {
         "title": "Record seaborne drug bust in HK history; $125mn cannabis buds seized - TVB",
@@ -219,7 +220,7 @@
         "published_date": "Sat, 19 Sep 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.789302"
+        "fetched_at": "2026-12-31T20:02:05.938785"
       },
       {
         "title": "Form 2 students arrested for drug trafficking - TVB",
@@ -228,16 +229,16 @@
         "published_date": "Tue, 01 Sep 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.789322"
+        "fetched_at": "2026-12-31T20:02:05.938818"
       },
       {
-        "title": "【News Buddy】提升防偽意識警惕藥房「影射藥」 Reporter's investigation: Counterfeit medication rife in TST - 香港文匯報",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pYlhEVGR0R1FXNmVBc0tra1lyMGNtekE3TGx4RHlPN3pBVHRXZndZUHNELW9oU2FqaU5LM0tZV2h6bHBCeWVMM0xWNERXWW80RnFfUnpsal9XOTlPLVFSNWZuT2lzV09xdWlPWmZLMVpFVFRkVjhJejFsR2o?oc=5",
-        "source": "香港文匯報",
-        "published_date": "Tue, 19 May 2026 07:00:00 GMT",
+        "title": "‘Be Cool’ Project Detects Drop In Illicit Drug Use - TDM",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEt3T0I1c3pUaWJtT24xamQzZ3ROOGoteU9nWm5nUlY1UldrYlp4VS0yNFFtdHg0X0pUdVpxMkxqM2JJSVIxcHFhMUVSN3hCMHZVMjRnT0xrckZNV2xEUFZjZ29iOEpQSG1wQURrOU1md01hdXRjQjAzb2xVUG12SmRfX1Q1WnJNNVYtT19qRGlzX1dIOXp6VllMSno?oc=5",
+        "source": "TDM",
+        "published_date": "Fri, 04 Dec 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.789347"
+        "fetched_at": "2026-12-31T20:02:05.938856"
       },
       {
         "title": "BeOne Medicines Recognized as \"Outstanding Global Oncology Company of the Year\" at HKCT Business Awards 2026 - Media OutReach Newswire",
@@ -246,7 +247,7 @@
         "published_date": "Mon, 11 May 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.789362"
+        "fetched_at": "2026-12-31T20:02:05.938883"
       },
       {
         "title": "Aligos Therapeutics Licenses HBV Drug to Amoytop in Greater China; $25M Upfront, Up to $420M - TradingView",
@@ -255,7 +256,7 @@
         "published_date": "Tue, 21 Apr 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.789376"
+        "fetched_at": "2026-12-31T20:02:05.938909"
       },
       {
         "title": "Anti-Drugs Campaign 2022 - Hong Kong Police Force",
@@ -264,7 +265,7 @@
         "published_date": "Fri, 17 Nov 2023 07:03:45 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.789386"
+        "fetched_at": "2026-12-31T20:02:05.938929"
       },
       {
         "title": "Largest etomidate bust in HK, with drugs worth $31mn seized - TVB",
@@ -273,7 +274,7 @@
         "published_date": "Wed, 07 Oct 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.789397"
+        "fetched_at": "2026-12-31T20:02:05.938951"
       },
       {
         "title": "香港城大參與全球研究 揭示全球河流廣泛存在藥物污染 - EurekAlert!",
@@ -282,16 +283,16 @@
         "published_date": "Thu, 17 Feb 2022 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.789414"
+        "fetched_at": "2026-12-31T20:02:05.938983"
       },
       {
-        "title": "澳廣視新聞｜GBA anti-drug summit held in Hong Kong｜GBA anti-drug summit held in Hong Kong - TDM",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EWmVibGR2MzJ6bHd2bXhJc0NHYy14dHhzSG1zaTI2TkRYa01fSTYwRnE0YWdiU0tJWkhZZmI0TmI1Mi1TamFsdVdqLVpWaWVXU09TREdtSEdZQ2EteE1wXw?oc=5",
-        "source": "TDM",
-        "published_date": "Sat, 06 Sep 2025 15:03:23 GMT",
+        "title": "【NewsBuddy】外傭地下集團涉運輸另類墮胎藥From underground rings to pharmacy counters: Illicit trade of abortion pills in HK - 香港文匯報",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11MWdRdDVHN1RnX0FLMUhrSUw0Z29oTWwtbkRaS3JERGZZSDBmTnNlMUtrbGFwWUY2S1NUVm1PemdMZUpHQ3RXT2lsTkF3Q0dBRGtNanFYQ3B2VmFUU1dqRHRHUlJGZE1MTWJSNm8tU0JQU2prUHhz?oc=5",
+        "source": "香港文匯報",
+        "published_date": "Tue, 16 Dec 2025 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.789434"
+        "fetched_at": "2026-12-31T20:02:05.939038"
       },
       {
         "title": "被發 現含 有未標 示西 藥的產 品- 2019-04-13 (1) - drugoffice.gov.hk",
@@ -300,16 +301,52 @@
         "published_date": "Sat, 13 Apr 2019 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:36.789450"
+        "fetched_at": "2026-12-31T20:02:05.939070"
       },
       {
-        "title": "瑪麗醫院新臨床大樓下月分段啟用- 香港 - 香港文匯報",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLbWhKdXpYYjFhOHdZdmpGY1ozMzA3eERFb2U2WWRERFB1NDJMUlRERWVfazhlOW5GdHhUeFRfY3ZPaUFuZjFEYU5qRmJkUWlNQUVIRFVScDA0dXJIYWFaUnVqdWFqRFlkV2ZxblQwTHVzM0I1SG1z?oc=5",
+        "title": "醫務衞生局高度關注香港港安醫院資料外洩暫停其與醫健通系統連接- 香港 - 香港文匯報",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHSTZuQTlkWTlzMEVWNVJVVmlCVEZQM1pGX0s4RngtNjhmN0k4bDVRTUh2Tnc3OGk5LS1BdW1rRkdsamgya0JKMUlGTnFlSjJmZ0U3M01abmVrQU1IOXRGM0RXLTU4eXJabnFDUlBxNGtPb1gwZmln?oc=5",
         "source": "香港文匯報",
-        "published_date": "Tue, 29 Dec 2026 20:51:12 GMT",
+        "published_date": "Thu, 31 Dec 2026 15:00:53 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.152994"
+        "fetched_at": "2026-12-31T20:02:06.368359"
+      },
+      {
+        "title": "港安醫院系統遭未授權存取涉逾64萬人 荃灣港安影響逾96萬人 - 香港電台新聞網",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XT2xnd19fdkRkTk1KS09LalVIVDBqcVRvVDVMYk9RRnhtX3JYaFYwN3R3WmgtYmhKamZGWEhkdi1oTnZPQ25pcGs1MzA0SHZkeDJwUWpseFV0Uk5VWDFYSk96SzA1RjFQM3FxZTZOZw?oc=5",
+        "source": "香港電台新聞網",
+        "published_date": "Thu, 31 Dec 2026 13:12:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:06.368395"
+      },
+      {
+        "title": "香港港安醫院上月資料外泄 司徒拔道及荃灣兩分院分別逾64萬人及逾96萬人資料受影響 (21:47) - 20261231 - 港聞 - 明報新聞網",
+        "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxNbFVCSlhueUd6LWdTakRYNFBJRkcyV2ZGYjdBbmZJdG4zODhCbHJiaGlELWV6eFJuXzZ1a0RFZTN2VXdYQURka203VFdMLUxUR1RZQ0pVTU15dERmV0g3UlFfbExueXA5ZGlNWHEtZjY4Y3VWcEZGWXlnWUxTa214Q0xMMTJMOWVzZzlTRWtyV0ZiVTFqNWlvbDhlTTVjd1dCNk93WjhTZy1GdXkyTHJsNkxYWFFIMzN4ZmtSLWttaFZiVEg3R1dzX2xQR3lULUhCdjU3WmNXVUpwckhXVklGUFRwamdKeWw4dnVUZEY1amo1WWVQUkw0SFZNSjdyQ3hqWWkyckJMLXI1aHNOU1ZuWk5ZT0RVQk1Qdy1ITHE4S1hscjEzbVZsVllXSDY1MTU3b0NTMHZ1NXUyWUxjcUkteWozZ0thOHU5YkM0N2ZVTlhNdzhwSmNxTVg2VkxzSGxkM0haNWdKQ0JfMHAyNmpMVWdib0dLYjFpcHBDM3NmWkx5OGhoNU5uZnFoMWYyRkxMSnNzSWZ5cUhCTlE4SF9DRnJxa3pVZFBybmgwbVhmSTZERkpiY2dlb1U1UGlkNU1DZktFVzNTajl3Q0RHX3lOLXp3dDc1TWIzWVlvNXY1d0M0N1NPTGtIajVoNzlvbnFBb3pib2xHTThaeXpmTklYbkZvcVk4bXgxTk1fNjAtV3JKYXNKS2tfOTRwbkcwUUVidjhRbFJxcTlQUWFGV2pWUTNzLVlJdkdPMW9uckFzall6ejJWVmc?oc=5",
+        "source": "明報新聞網",
+        "published_date": "Thu, 31 Dec 2026 18:28:24 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:06.368426"
+      },
+      {
+        "title": "荃灣港安醫院診斷影像部 病人記錄系統遭未經授權存取 - 熱血時報",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85MEFSZ2NYZVBoSzlqNXpWMXFlNS04dHBLT2VrRlptRDdWMkRZVDlQRTJ1Z3Vld2lpQ0lUdlZtemo1VFEtaFQzVGVyU1RUMjBfbzZva05jdllNMzBTVHZ5X3g1VQ?oc=5",
+        "source": "熱血時報",
+        "published_date": "Thu, 31 Dec 2026 16:23:41 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:06.368449"
+      },
+      {
+        "title": "司徒拔道及荃灣港安醫院洩病人個資 涉逾161萬人 - on.cc東網",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUS1YMHZCV24tVTFXbW1Ub1FpRDY1d2ZncC1tVjJpOE5oeEhWTlhXYVV5Tm5jdVhHa19VWWd4MnJEUUxuQXVzejdpR2h4czZlY1FnVUJndjhIUWtyeHoyanBubXpLRHNhcEtyYUZVbUpLamtzQk9GWXJWRUFJWWNLQkV2aTFqdm9WeXZr?oc=5",
+        "source": "on.cc東網",
+        "published_date": "Thu, 31 Dec 2026 14:11:39 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:06.368472"
       },
       {
         "title": "香港政府新聞網- 中醫醫院周五開展24小時住院服務 - 香港政府新聞網",
@@ -318,7 +355,7 @@
         "published_date": "Wed, 09 Dec 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.153016"
+        "fetched_at": "2026-12-31T20:02:06.368494"
       },
       {
         "title": "明德醫院部分病人身份證號碼遭擅取 衞生署限 4 周交報告 - unwire",
@@ -327,7 +364,7 @@
         "published_date": "Tue, 29 Dec 2026 09:52:19 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.153032"
+        "fetched_at": "2026-12-31T20:02:06.368521"
       },
       {
         "title": "醫務衞生局副局長見證香港中醫醫院與湖南中醫藥大學第一附屬醫院簽署戰略合作協議（附圖） - 香港政府資訊中心",
@@ -336,7 +373,16 @@
         "published_date": "Wed, 25 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.153051"
+        "fetched_at": "2026-12-31T20:02:06.368549"
+      },
+      {
+        "title": "醫管局：啟德醫院共提供1.5萬人次門診服務伊院六成專科門診已轉移- 香港 - 大公文匯網",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3SFZHQXdrLXJHMlFBdTBITlRCRDlTcjMwZkFYYjZ4YmhmZnV2LXhqMVFVTEhZTFdTYkVTdTBnVXFibmFWRWVYOTVjSXhtWTdhWkdPY25ONEVfbmVDNkI4NDJVRGNaRm1Kcmk4QW03OEs?oc=5",
+        "source": "大公文匯網",
+        "published_date": "Sat, 26 Dec 2026 10:34:33 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:06.368573"
       },
       {
         "title": "聖誕｜方力申現身大口環兒童醫院探病童 香港兒童醫院變聖誕村莊 - 香港01",
@@ -345,52 +391,7 @@
         "published_date": "Fri, 25 Dec 2026 08:37:01 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.153066"
-      },
-      {
-        "title": "東方日報A1：瑪麗28𨋢剛交付 又現4事故病患添苦 - on.cc東網",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWmhPd3l3VjYyam82TmhXbU4zQVpwYkN2S3l0STcyYlJLMXhZZE1Lei00b2syTlY3aG1ZZlR0QTlqOFVuOXFNd3RiTzJhYktwQndicGg0YkwySEVHMm5ZZTM2c2NRZHF5QnZ1Q0dsMnpYRnNaX3o3X1oyNEotNUNUS1hXYUVwdTJ3Q1BZ?oc=5",
-        "source": "on.cc東網",
-        "published_date": "Wed, 30 Dec 2026 19:36:44 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.153085"
-      },
-      {
-        "title": "衞生署接獲通報 浸會醫院網站部分個人資料曾遭未經授權存取 - 香港電台新聞網",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JSFNsYk9sMjdBZnpLYWdvdk9MUll4ZHJzZ0RyWExXRnp5MUdYS29ydmoxSUlMVl9GOC1UU0NKdFpXNVRYQm13NHNsblZ0N2pfdEYyRHBDaEp0cER4Z0xuVEgtUnZzT2puZ3d5dTQ3TQ?oc=5",
-        "source": "香港電台新聞網",
-        "published_date": "Sun, 06 Dec 2026 08:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.153100"
-      },
-      {
-        "title": "中大深化港深醫療協作打造大灣區學術及醫療系統發展新布局委任醫學院院長趙偉仁教授兼任中大（深圳）醫學院院長助力港深兩間中大醫院建設國際醫療創新與人才新高地| 香港中文大學傳訊及公共關係處 - CUHK Communications and Public Relations Office",
-        "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPbTlUa3ZmU2ttaExYZHBhVmlCX2FYaFlNWHBOeUJjbHZUZjlvN2lrSUg3cTRhTjduWEZmVHpQT2Zoc0F3ck9GdldRMXdkR1pva1p3T3VZeENFclcwQ0M1QVQ2azBMd3kybVBEU0pVMEZBX09fYzMzanVaSlFYT01GTE5Sbng5QmMxQW1JSGhRZ2xyUW1HZG5fNU93b3BUYVhqaEg3TmRrang3SkFhckluTjZkVFYxMXFRYUV3SHA5OFhYTkJnb0pUeE1oeV9yRjNCbmRFSF9LcTZUUEl4WklIb0RQTkJuU0ZicS14SUV0VDBad2VVaE5MRGRfUXhGdG1SdXdUbFVIZkItMnZDZFNFbkpvSzY3VEp5Y2hORC05MDAwVWsxQkVFLXFGdmN5emZnVUZfTjBFd2FGRWJubm80OXlYSjNhQk8yS2NGeFd3?oc=5",
-        "source": "CUHK Communications and Public Relations Office",
-        "published_date": "Fri, 30 Oct 2026 04:02:02 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.153124"
-      },
-      {
-        "title": "香港中醫醫院服務擴展 十二月中推出24小時住院服務（附圖） - 香港政府資訊中心",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QdGt1Zmp6bkVUZ01sRUQ3bFJ0bVVrVUpFUWtlbzUxX2x3MUswR2lSa29pdnY1X2E0SDFCZ3ZuQjIyNlV4NGhBeXpIWExWSHFlbnFheUF5X0pTU19Yb0QydmQtM2JRUEQtdm1ISUNyaGpndw?oc=5",
-        "source": "香港政府資訊中心",
-        "published_date": "Tue, 25 Aug 2026 07:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.153138"
-      },
-      {
-        "title": "標誌香港精神健康服務發展新里程葵涌醫院新大樓開幕典禮暨45周年慶典- 香港 - 香港文匯報",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WM0dRb2ZscWtoNGFTRTBUZHpLR1RwYmN0NjQ3LVNseHhmSlI0c25JTWJNQThsQlJIZ0kxNGVjRURkVEhGVm5VYng3eG41UFRzdTdmaDZackVyRkRnQVpaVjllT0JXRFFQcklBWHVMUnE2S3lrdmlr?oc=5",
-        "source": "香港文匯報",
-        "published_date": "Sat, 19 Dec 2026 08:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.153153"
+        "fetched_at": "2026-12-31T20:02:06.368597"
       },
       {
         "title": "大灣區醫療協作邁出新步伐「港惠保」填補香港家庭自費用藥保障缺口- 資訊服務 - 大公文匯網",
@@ -399,7 +400,16 @@
         "published_date": "Thu, 31 Dec 2026 06:50:45 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.514918"
+        "fetched_at": "2026-12-31T20:02:06.778504"
+      },
+      {
+        "title": "(有片) 港建設創新醫學樞紐把國家成果推向世界- 香港 - 香港文匯報",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKamxVVkZfSm5pUUg3MWh4dGxTb0FSRzJoeER2OHFQbE5tSGZPcVpSSm42UGZxUkpVMjAyZ3pFelVfVHZUYWRBOG5Bc2hnVW9xUUQtZHZtMzlFX09FLUlwS05BMEFSckZuc1F2R002eE0temtrOG80?oc=5",
+        "source": "香港文匯報",
+        "published_date": "Thu, 31 Dec 2026 16:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:06.778542"
       },
       {
         "title": "香港政府新聞網- 公營醫療收費改革一年成效顯著 - 香港政府新聞網",
@@ -408,34 +418,7 @@
         "published_date": "Tue, 29 Dec 2026 20:24:40 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.514939"
-      },
-      {
-        "title": "破解香港醫療福利的「隱性代價三角」 - 香港文匯報",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VNHRTOWlyME9lUnFzLTVNMjN0bUdKcVVmMlNGdGk1Y3BPSkdOUDZna19XSTJCWU0zeHhVYXdpcGxXZkVVSnF0V29RMlF2VFk4UlZLcGp2OGhHVno0RkU3QlpSbHg2Y3pGYVRQSnV0cGMyYmJLMmR3?oc=5",
-        "source": "香港文匯報",
-        "published_date": "Wed, 26 Aug 2026 07:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.514953"
-      },
-      {
-        "title": "國泰香港往札幌航班因有乘客需緊急醫療協助降落台北桃園機場 - 香港電台新聞網",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VcUs5dGZuWVZpWDY3Z1owSGZseEtTdDhRUEJ4MFp3Y0pRQlNadl9RWlFBdWN6MXNodnloRWNIaXVfZXptd0gxanFRLU1xeWZ0aFFUa0dLMnhvYkJYbm01WUR0dVBpUnEwZ0lsR2cwdw?oc=5",
-        "source": "香港電台新聞網",
-        "published_date": "Wed, 30 Dec 2026 08:41:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.514967"
-      },
-      {
-        "title": "國泰香港往北海道航班有乘客需緊急醫療協助 中途降落桃園機場 - TVB",
-        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPM05MNlhOcFBCRWpFMkk4Q3UxSERmUE5EenpYSnJncU5VSEI3YW9uYnZuVERxcS05T2stR2hXZ051SDhVZTFWUFZzUHdqLTl1V0RNanljQ21ISkR1TDI2XzhJVHNlcm4zd3p6TUs4QmtUSElrdVRDZXpCZnEwcjh0ZjlveDF3a1hDeU5BR2JKa256ZVdNS2dTMFFnLTcyUnFUQ2ZLc2RYR2RLNy1sNGNzcm4yYXdlWXpEQzdZS084YUJaX21zVGVVXzlLbGZDSFljUzJuSFFyYkZPam4tYXIzeXZuX0dKcEtoY2UtWWFFdklNZWl2ZHZTNEo2MXhya2xlbHlXS1U2dHExdW9rT3MyQnBSMjgyYWp5SkdCZ3V4cndUTEVGa3pyeDBIeE9YWWpQRTZ2NkVWWWRCbkhYN1BMWS1pSDc2OXFFVXBKX0Q5cm5WMU40bjdXLTF1TWRmRHgwcnlrbHh0QUlHY2lXb0dVZ3RySkhHdkVNeDRNY1dDSVJ5djJzU0dHSEFDZGVWTWlOcDdoVWZJRQ?oc=5",
-        "source": "TVB",
-        "published_date": "Wed, 30 Dec 2026 11:45:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.514979"
+        "fetched_at": "2026-12-31T20:02:06.778572"
       },
       {
         "title": "香港公營醫療收費改革首階段成效公佈：聚焦貧、急、重、危 首11個月所涉額外支出已達約16.3億港元 - AASTOCKS.com",
@@ -444,7 +427,16 @@
         "published_date": "Tue, 29 Dec 2026 11:36:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.514997"
+        "fetched_at": "2026-12-31T20:02:06.778606"
+      },
+      {
+        "title": "國泰香港往札幌航班因有乘客需緊急醫療協助降落台北桃園機場 - 香港電台新聞網",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VcUs5dGZuWVZpWDY3Z1owSGZseEtTdDhRUEJ4MFp3Y0pRQlNadl9RWlFBdWN6MXNodnloRWNIaXVfZXptd0gxanFRLU1xeWZ0aFFUa0dLMnhvYkJYbm01WUR0dVBpUnEwZ0lsR2cwdw?oc=5",
+        "source": "香港電台新聞網",
+        "published_date": "Wed, 30 Dec 2026 08:41:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:06.778634"
       },
       {
         "title": "年終特稿：從民生就醫到產業協同 香港與內地攜手共融 - www.hkcna.hk",
@@ -453,7 +445,7 @@
         "published_date": "Wed, 30 Dec 2026 00:19:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.515011"
+        "fetched_at": "2026-12-31T20:02:06.778663"
       },
       {
         "title": "​醫務衞生局局長在《香港第一個五年規劃》和二○二六年《施政報告》有關支援長幼和醫療衞生改革措施記者會開場發言（只有中文）（附圖／短片） - 香港政府資訊中心",
@@ -462,16 +454,25 @@
         "published_date": "Fri, 18 Sep 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.515027"
+        "fetched_at": "2026-12-31T20:02:06.778696"
       },
       {
-        "title": "國泰CX584香港飛札幌航班中途轉降台北：因乘客需緊急醫療協助 - 香港01",
-        "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPc3lRQURic3RJaTdXNXNyNnB2Zi0zZVB0YUF4UENEbjVRNUVZbFRpV3B2c2NvamtZWTZYaldsM3A1c2F2eW9IT0RKZkZfazd5a3V1ODdObXZaZmxSbFhUakZQd0NoVlRJdk94R1c5ZUszck5VLUUxUER6ZlBVd1RrRFE4SlhUTWx1UjNjU1R0UnE0M19adEZ0X19ETmROcE9XOVFrM3ZFbjhISENDcUgtVzhCbE02NEs4Sm1pM2RHdEFURG9TTWZILVdBNG5WTmUxOWxOMHlzMkhhRG5KeGpseG9oVXpBU19sSGZGaU5xR0c1NjJuNXItVDMzeWx2M0FwYWh4aG5IcDBIOGpnb0dRRU9RcFgyWnl4NFNEYWgyYkxhS2s4cGM3STJTM2dQMkZfMDMzT0t2bU10S2NqTmZkOVJBY1BoVjlUb1RTS3NJR2NfcEY4OWlJdXFEUnpDamtQMFFNVDRNWjVDd0ViV3FjNHFoMktaWkdIQ3VBV1hlb2Q2dGgza1VKNUNZY09TVHh5Z2NkNzc0eWZ1NWYxYVEzMFNRTUVrWlVTLUE?oc=5",
-        "source": "香港01",
-        "published_date": "Wed, 30 Dec 2026 07:55:28 GMT",
+        "title": "國泰香港往北海道航班有乘客需緊急醫療協助 中途降落桃園機場 - TVB",
+        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNY2FGX2xiYWpsTmlXSm8tamlacm1YRTZiajR3YUJtNGJhUlJQTUVuTV9vYzF6Y0NJM2lWR1ZPb3ZIVnpqdlFnMlhGV1NHX0tJMElZQ3RWX1VRZTZBNDljRnZYdGkxUjZnRHNfOGpoTWZiZURrRFVQcTY1T3FyaVJHTUVwYjh5UVhqU1N2TVhpRlBpV1EtS1d4czA3a2lJTVJqQ2tqY0ltdHU3elhnc2l4NFdrSUs1UGowNlBLS25INlhYVkpWVnBHSzc0TWE5c2JTYjlkZEs5cHRrNkc0Y2FGRDA2OWI4akowMkxhRS1ZMkVzc2YyZWhIYXQwY0hSVUVpaXppelh6bzc3c3M5Z3VoWUNmaF9wVnZVUF9WajhfTVpZUDJNV2h1WThzUm9RLU9xTmpmdHByMjdlNHVqZ0lFVUdSdEJPNXJfcUtIYWJpZ1ZxcTJiTE41WmNiY1JyeHpvM3E0eVRjeVhvdkNyaXhpWnpDdUZCZzhnSHJ6UnRlTjBwS3lndnpGelRVRlFIRXZnTDNxVVBsbw?oc=5",
+        "source": "TVB",
+        "published_date": "Wed, 30 Dec 2026 12:04:41 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.515040"
+        "fetched_at": "2026-12-31T20:02:06.778723"
+      },
+      {
+        "title": "36%長者考慮內地養老關注跨境醫療 消委會倡推跨境投訴處理指南 - 香港01",
+        "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPQVVqb1p4QU9teWp1QTdyOVdObTZRY181enpQYXhmVlhzVmhZZDl6UzRwNjR3NmtTMnJDUG9mMVJ2amR5emZkcWp3T1FSNXZGS1paaEh0cUV6STVuRm9hMDdKNXpvT2tMM25TYUVTVUo1OFI2RFQwUF83S2lsQVBZNGR4XzFlMzhDRGJxZXBoMTloVGNEaGo4MXpzRUlSdGZtN25vWHFnWFY5OHRyUjNpcXM1OUJRbmwzYmJoclVXZGVRanpjOHhCQ2FUbmIxNzVFT1RPMFBqbkRtZ21HN05hUFhTbGZTNEZDbkJtRFZTcmRQSVVLY2ZmckN2bXlrOGJBdEM1TDNhS1I5dGVWRzMzNmdtV3lqR3ROaUN2Y3pKX1Z2NXlhbzVKQThGVlJ2Wmp2d05mYXkxNklqcG5ScW1tdGRRT3VIUVdxN1EwcmY4VnU1eVFPb01zc1RNekNicGZNSXpXNk9vS3JrMXkyNDNqeWFsOENiMFNvT3lVRFgxVHRKdktWbjJDWk1UNUFLZ3Q4UUhvZVU5Y19NckhpUUk4MFBNNDhabFlhUFdhWFBNeGlhNzRYelFTRkVWWmdBTW8?oc=5",
+        "source": "香港01",
+        "published_date": "Mon, 28 Dec 2026 05:14:49 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:06.778749"
       },
       {
         "title": "《2026年粵港澳大灣區養老服務消費需求調查報告》 - 消費者委員會",
@@ -480,7 +481,7 @@
         "published_date": "Mon, 28 Dec 2026 03:04:12 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.515052"
+        "fetched_at": "2026-12-31T20:02:06.778775"
       },
       {
         "title": "香港社區藥房試點：長者期待藥費更省服務更貼身 - www.hkcna.hk",
@@ -489,70 +490,7 @@
         "published_date": "Wed, 30 Dec 2026 12:54:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.883001"
-      },
-      {
-        "title": "香港藥物監管邁向國際舞台正式成為ICH監管機構成員- 政務號 - 大公文匯網",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IbWRnUU5RT0dHclFLaUs3bzVMekJqYjlqNmttNnN2Y3FlMF9TaFI5MThfZ1hpZ1loTzB6YzZSNHFZaGEtZVNKenFOS2dwTElLS21iTWduWmNLWjByWXdOYnFNd2NMZGRQajlRdEZtWFM?oc=5",
-        "source": "大公文匯網",
-        "published_date": "Thu, 24 Dec 2026 09:52:38 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.883023"
-      },
-      {
-        "title": "【七嘴八舌】山區康養成趨勢 - 香港文匯報",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UaDBkZlYtclQtcmxDUzRuaHdRcGRaejRRTUF0UFFaMlUyWkxrV09kNWo1VjdDbmpNZ21zLWpmS1dDYnNCVk9pM3QxVXExcG9ILWZoNFJzTklLN1FWZ2l1WjhEVS1vTi0zS3RuWkhqeHdmalhlUmRn?oc=5",
-        "source": "香港文匯報",
-        "published_date": "Wed, 30 Dec 2026 20:11:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.883037"
-      },
-      {
-        "title": "行政長官主持藥物及醫療器械監督管理中心成立暨首屆會議（附圖／短片） - 香港政府資訊中心",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0bUd5enkteHR5c3VpcEN6MGVHWG9Uc21tRDZONVpPZ19tSndnN2JzSnFiSHBOb3lSWXVRcWJfdmo5UGFnZk9SU1JaQzRGeDdEZnVfekZPekRHTUl3UEw4SHVkTXpSNnRZMFJIVjB5NTM0Zw?oc=5",
-        "source": "香港政府資訊中心",
-        "published_date": "Mon, 07 Dec 2026 08:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.883052"
-      },
-      {
-        "title": "香港政府新聞網- 社區藥物名冊下月底推出 - 香港政府新聞網",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRdWdkRzRCd2doR1k3ZWNQRnlNcnFNbW1HODF6LVdBUXpsN1NwVWRpU3JQOWdBX0wxTldJZzlSdHNLSnY1MTgyOFpiNnRpY3JqRU9nU0lnM2tfZGlzSC02aHloU2k1Rk5VQTBiNDdiTGhpR1c3OXdadw?oc=5",
-        "source": "香港政府新聞網",
-        "published_date": "Wed, 25 Nov 2026 08:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.883065"
-      },
-      {
-        "title": "香港藥物及醫療器械監督管理中心下月成立 首層審批接5份意向書 - 香港電台新聞網",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oNHpFai1XV1p5MW5oY0VHSXg1cmFRQmtValpZdVozRl9NTnVFeFctVjc3NnZ1YW05Vk80V3FGeW5MYTR6UUpjd1hscjk5MVkya2x5T3Z4NzRoVlVrTEt1Q2NtM2JsWDgtNjJJNGxmNA?oc=5",
-        "source": "香港電台新聞網",
-        "published_date": "Fri, 20 Nov 2026 08:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.883079"
-      },
-      {
-        "title": "藥 物及醫 療器 械監 督管 理中 心- 藥物臨牀試驗質量管理規範(GCP)內部能力提升培訓 - Drug Office",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHRpVzZZblBLaUFOcm9NNmI3NjY1VXFQWWoxSXRELTI0Y1BZc1hGMVdsVldsYXJ1TFZUX2ttc1NWemlkSHhwMkZrLUpWdzNlMVA2c2lxVHoyT2lzNFZBWVVVUGp0azBqcGh6bmxjdWQxODdKb2tRUndLSklhcEIyQzBCZXNwTzJmSlpyazVlbzVLdw?oc=5",
-        "source": "Drug Office",
-        "published_date": "Tue, 10 Nov 2026 01:33:06 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.883095"
-      },
-      {
-        "title": "香港社區藥房分期覆配藥物明年啟動 - www.hkcna.hk",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wd1lqWkllRnAwUmxQbmJBUnNhZ3JjUnQ5ZUptcFhRYlk3enJIbTlETG02REFyVnhtMGNDNk5mWmJORkM5Qndhc2hqME1KbXBXTEFRaEI0aTZtZXdodklfd19HMExPczhkeTZfS0dKZw?oc=5",
-        "source": "www.hkcna.hk",
-        "published_date": "Sun, 27 Dec 2026 09:13:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.883108"
+        "fetched_at": "2026-12-31T20:02:07.184096"
       },
       {
         "title": "政府委任藥物及醫療器械監督管理總監（附圖） - 香港政府資訊中心",
@@ -561,34 +499,97 @@
         "published_date": "Mon, 12 Oct 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.883120"
+        "fetched_at": "2026-12-31T20:02:07.184135"
       },
       {
-        "title": "香港藥物監管邁向國際舞台讓新藥更早惠及病人- 政務號 - 大公文匯網",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EMW56c2ZTVnZvSEtaMi1SREJEMko2cWg2QzBNV2pXV09TS19oVmZPSzhmOWNjenRrUEEtcl9rM1lTbW9UZ1gwXzhwS0hKWHpNdWVCZGRrV24tLTVtODY2VEdaNG14Qm5VUUFFWEE4dnU?oc=5",
+        "title": "香港藥物監管邁向國際舞台正式成為ICH監管機構成員- 政務號 - 大公文匯網",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IbWRnUU5RT0dHclFLaUs3bzVMekJqYjlqNmttNnN2Y3FlMF9TaFI5MThfZ1hpZ1loTzB6YzZSNHFZaGEtZVNKenFOS2dwTElLS21iTWduWmNLWjByWXdOYnFNd2NMZGRQajlRdEZtWFM?oc=5",
         "source": "大公文匯網",
-        "published_date": "Fri, 18 Dec 2026 08:00:00 GMT",
+        "published_date": "Thu, 24 Dec 2026 09:52:38 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:37.883133"
+        "fetched_at": "2026-12-31T20:02:07.184167"
+      },
+      {
+        "title": "香港政府新聞網- 社區藥物名冊下月底推出 - 香港政府新聞網",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRdWdkRzRCd2doR1k3ZWNQRnlNcnFNbW1HODF6LVdBUXpsN1NwVWRpU3JQOWdBX0wxTldJZzlSdHNLSnY1MTgyOFpiNnRpY3JqRU9nU0lnM2tfZGlzSC02aHloU2k1Rk5VQTBiNDdiTGhpR1c3OXdadw?oc=5",
+        "source": "香港政府新聞網",
+        "published_date": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:07.184196"
+      },
+      {
+        "title": "香港藥物及醫療器械監督管理中心下月成立 首層審批接5份意向書 - 香港電台新聞網",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oNHpFai1XV1p5MW5oY0VHSXg1cmFRQmtValpZdVozRl9NTnVFeFctVjc3NnZ1YW05Vk80V3FGeW5MYTR6UUpjd1hscjk5MVkya2x5T3Z4NzRoVlVrTEt1Q2NtM2JsWDgtNjJJNGxmNA?oc=5",
+        "source": "香港電台新聞網",
+        "published_date": "Fri, 20 Nov 2026 08:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:07.184225"
+      },
+      {
+        "title": "【七嘴八舌】山區康養成趨勢 - 香港文匯報",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UaDBkZlYtclQtcmxDUzRuaHdRcGRaejRRTUF0UFFaMlUyWkxrV09kNWo1VjdDbmpNZ21zLWpmS1dDYnNCVk9pM3QxVXExcG9ILWZoNFJzTklLN1FWZ2l1WjhEVS1vTi0zS3RuWkhqeHdmalhlUmRn?oc=5",
+        "source": "香港文匯報",
+        "published_date": "Wed, 30 Dec 2026 20:11:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:07.184251"
+      },
+      {
+        "title": "藥 物及醫 療器 械監 督管 理中 心- 藥物臨牀試驗質量管理規範(GCP)內部能力提升培訓 - Drug Office",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHRpVzZZblBLaUFOcm9NNmI3NjY1VXFQWWoxSXRELTI0Y1BZc1hGMVdsVldsYXJ1TFZUX2ttc1NWemlkSHhwMkZrLUpWdzNlMVA2c2lxVHoyT2lzNFZBWVVVUGp0azBqcGh6bmxjdWQxODdKb2tRUndLSklhcEIyQzBCZXNwTzJmSlpyazVlbzVLdw?oc=5",
+        "source": "Drug Office",
+        "published_date": "Tue, 10 Nov 2026 01:33:06 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:07.184283"
+      },
+      {
+        "title": "香港社區藥房分期覆配藥物明年啟動 - www.hkcna.hk",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wd1lqWkllRnAwUmxQbmJBUnNhZ3JjUnQ5ZUptcFhRYlk3enJIbTlETG02REFyVnhtMGNDNk5mWmJORkM5Qndhc2hqME1KbXBXTEFRaEI0aTZtZXdodklfd19HMExPczhkeTZfS0dKZw?oc=5",
+        "source": "www.hkcna.hk",
+        "published_date": "Sun, 27 Dec 2026 09:13:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:07.184310"
+      },
+      {
+        "title": "行政長官主持藥物及醫療器械監督管理中心成立暨首屆會議（附圖／短片） - 香港政府資訊中心",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0bUd5enkteHR5c3VpcEN6MGVHWG9Uc21tRDZONVpPZ19tSndnN2JzSnFiSHBOb3lSWXVRcWJfdmo5UGFnZk9SU1JaQzRGeDdEZnVfekZPekRHTUl3UEw4SHVkTXpSNnRZMFJIVjB5NTM0Zw?oc=5",
+        "source": "香港政府資訊中心",
+        "published_date": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:07.184340"
+      },
+      {
+        "title": "香港政府新聞網- 香港藥械監管中心揭牌 - 香港政府新聞網",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XT2JOcGxITE01eDdxRU5PSm1MakJEYzZ5Ml9XSzRDTkVxWlNKLUpFdHZkVHREUTdMR3JLTzh0U2JHcnhqYWFSLURtTUZPS2kzOWtDQ1F3OFZMdUhrek1VTUI4U1U2NzNoSVowdVJuXzJzbV9MSW5mWA?oc=5",
+        "source": "香港政府新聞網",
+        "published_date": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:07.184366"
       },
       {
         "title": "發布《全生命周期健康促進策略》 構建跨界別全生命周期健康促進框架- 政務號 - 大公文匯網",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00Y1p5OWhjbHoxZF8wRUlLMEEwZ1p4SDV4TXAwVWdYM1pLLTBwcUllbGdnNXYtXzBOODJid2lKdG5nd0ZwSDNUVjgwdjZidkxIZkRtM01YNGNJaXJORW94aXNnbHhsUm5xRjkwOVdFcVg?oc=5",
         "source": "大公文匯網",
-        "published_date": "Thu, 31 Dec 2026 05:42:49 GMT",
+        "published_date": "Thu, 31 Dec 2026 17:49:42 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.282285"
+        "fetched_at": "2026-12-31T20:02:07.681220"
       },
       {
-        "title": "鄭欽文盼新賽季保持健康 - 香港文匯報",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBajRrUThjaDRjNDl0dlpBRF9fM2dBZm9VLV9nM181NExOSVBQTUJ3OU9TWXJiOWNkMUZBbUpIQ3ZZbnRnWE5aN1pMb2pVQU9icG9JSlQ1SWs5djJvcXdVVk8tTHBVellTZjNPbnE4S09CanZ6eUxR?oc=5",
-        "source": "香港文匯報",
-        "published_date": "Tue, 29 Dec 2026 20:00:43 GMT",
+        "title": "友邦香港推動主動管理健康 緊密結合保險與醫療健康服務 - 經濟一週",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGpBOThwRlc5MWlXR0Y1SERsU2pIcDFVVlRJX0F4YXBEd0oxcGEtZ3ZhX3dGXy1hZ3JSTWtoUktsTFJ6cEI3aGFGZnBUU0NfTDVyR1J3WjJkNlRXVS0zb1FaSVdlc1ZLdE9QekczaHNLTmZTcVZFRUN1M2xvN1A2eGNia0RfUlVO?oc=5",
+        "source": "經濟一週",
+        "published_date": "Thu, 31 Dec 2026 03:33:05 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.282304"
+        "fetched_at": "2026-12-31T20:02:07.681291"
       },
       {
         "title": "香港大學精準預防研究所啟動「香港守護健康」計劃 - The University of Hong Kong (HKU)",
@@ -597,16 +598,7 @@
         "published_date": "Tue, 24 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.282323"
-      },
-      {
-        "title": "衞生署 衞生防護中心 - 2025/26年度人口健康調查 - Centre for Health Protection",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10dDVvUmlhcHBZYVh4NTBzcTNJc1lYb0t4b0wzeVVFMDhiOWI2NHdIb3c0cmEzbnBXYjgzZ1I2MktKUFNsQWpiVA?oc=5",
-        "source": "Centre for Health Protection",
-        "published_date": "Mon, 07 Sep 2026 07:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.282355"
+        "fetched_at": "2026-12-31T20:02:07.681324"
       },
       {
         "title": "粵港澳防治傳染病聯席會議 推動深度對接「健康灣區」建設（附圖） - 香港政府資訊中心",
@@ -615,16 +607,25 @@
         "published_date": "Tue, 24 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.282370"
+        "fetched_at": "2026-12-31T20:02:07.681354"
       },
       {
-        "title": "友邦香港夥「螞蟻健康」引入AI健康管家財經新聞Financial News - AASTOCKS.com",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdGN5SktnQ3hSYXFyYnRZN28zOGtlREEtSlBSTk5jc3RBZFJVNjc0dWVuNUEwRHZBdWpicnN5UzJNNTFuemJHRlVYRUtySlpqa29vcGtkTmEycUpyTm9rdEh6Z25SN2RzM3YzWkRaQU9yYk80WXoxSzF0TlV0bUlPUWFmN3phUQ?oc=5",
-        "source": "AASTOCKS.com",
-        "published_date": "Tue, 22 Dec 2026 06:22:00 GMT",
+        "title": "衞生署 衞生防護中心 - 2025/26年度人口健康調查 - Centre for Health Protection",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10dDVvUmlhcHBZYVh4NTBzcTNJc1lYb0t4b0wzeVVFMDhiOWI2NHdIb3c0cmEzbnBXYjgzZ1I2MktKUFNsQWpiVA?oc=5",
+        "source": "Centre for Health Protection",
+        "published_date": "Mon, 07 Sep 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.282387"
+        "fetched_at": "2026-12-31T20:02:07.681386"
+      },
+      {
+        "title": "港台電視 31 精靈一點 - 醫社在精神健康的合作模式 - RTHK",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wRzRyZWRINnBIcTQ0U0Jab3Jvcjl5WTFBOE1oNzBHSE1PSVB4QWZ6NjBKSEM0WVFfY05iYm54MWpPX3Z0b0Vqc1Qyck5VdTdxWW81VTJhdWh0UHBqcUJVODBOWGNqMWFMVHNEb1NIcFMyXzVadVZPTg?oc=5",
+        "source": "RTHK",
+        "published_date": "Tue, 29 Dec 2026 08:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:07.681413"
       },
       {
         "title": "香港政府新聞網- 長者健齡服務本月30日推出 - 香港政府新聞網",
@@ -633,34 +634,25 @@
         "published_date": "Fri, 18 Dec 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.282400"
+        "fetched_at": "2026-12-31T20:02:07.681440"
       },
       {
-        "title": "由「活得長」邁向「活得好」——香港老年學會會長梁萬福醫生剖析港人晚年健康藍圖 - 香港經濟日報HKET",
-        "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxOZnJIZ19WUUkydE9VRHl5OFpjb1ZzcDZZLXB0SVhZUEpCU3FEdVNZY0daU1JRZFk0LXlkZFlFWWFlOF9OdEVWYWlfbTVMQ1JRcDhQQ0ZUWnhHRmRhS3NxUDdzUzFKeURERnpuT3JrRFhiaE5PazdBcWRJaTh5OEdVamVlS3JkUU1zYkVCTDRxSVJaZW1RX3ZMc1JJZGs5VmRLcjZOdXA2Y3VCUkFvNU8zV2F3cVBmSTRINzJEY0hVTVBYZkRHMmZBaEFGdnJTeXg5T1FuUngySENYeDhXa0ljNDVodDJHT3MyVEtLREY2QlRJRnJjdHJsSXo4S1hJUEtJSnl0U2pTTThMdlJfaVR1WHc4d0J0anVJWUlDUU0wZDlWam9ia2tLMm5GbXVZSV81UFdhSk93ejU1TDlTSUF0djZPSlNUQ0VXV3VIeVNzSXFhbDhucU9KaGsxOEZUVUM4Sk95RHd5cTRjQjlQZEhZZ014a2RhNDJpQm1VY2tlNXVaY0NDQmF1aDUtU1I3V3c5UmJrUEJ3ZlRsckdpRGZVU2I4NWpKZXoxNWNNcWgyWWVxMThSMS1qdXd3Z2RURGtTT3pjTEVPWXI4anYtUkxXV1R2TWtUdzc2UUFYaUtoNzVXLXNyNDFqU1JIR0VZTnpEUW5GOWlLQlJvaGxjS1VvNmliOWgwT3lYelpIOEgwc2x0Vi0zcHhucXJR?oc=5",
-        "source": "香港經濟日報HKET",
-        "published_date": "Tue, 22 Dec 2026 16:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.282415"
-      },
-      {
-        "title": "需求龐大/港青成立服務平台為跨境醫療架起橋樑- 港聞 - 大公文匯網",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sX1BzR1dteHRoMS1zMWstV19qd0l6Z2RIeDV6blg3eXY1d2N0Uk5zcGZXSEtKZWlPT3ZVWUNhbHN1clowSXhmd1RldjlvVjg0NGV1blVIeV80Z2NiWEJkcWFxb3lLbkhucFo2T0lWeFRMS1Iw?oc=5",
+        "title": "香港安老諮詢委員會與廣州番禺區健康管理中心簽署跨境醫康養合作框架協議- 各地動態 - 大公文匯網",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4RFAxVmdMX0owUFVHdW5WeUFmN1VRLWFmZTJhYjZCQzdQMkEwc0huUTFZbmt1TTlIRzVDdmphYk1kUUdLQmhaVzdDbTZsbk1mQW5hVHM5Ul9oODUzazYyNk9xeUlKUF94SkxiZ2pHR1Y?oc=5",
         "source": "大公文匯網",
-        "published_date": "Wed, 30 Dec 2026 20:27:53 GMT",
+        "published_date": "Tue, 29 Dec 2026 06:31:33 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.633492"
+        "fetched_at": "2026-12-31T20:02:07.681470"
       },
       {
-        "title": "日本新潟3車相撞證實4名香港遊客3死1重傷 最小僅4歲 駐新潟總領事趕赴醫院探望 - 堅料網",
-        "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxObDFTSnBjd2xRS1JWRHd4SXVsQXpJblFEOVIyLU5VYVRZZUF2RWJMSW9HMlZISGdDWkNSVkE0NXJZcHNqSDZNYmI4ZnVVM3RWVXVkZ3Jsa3F3LWVXaklrRUFPZVVldFhzbEJGQjdFWW5IQzdkVmd2NWp2RXJwaVNqeTRWU3FDa0pVNVlkQ29fbTFwMF96VU1vMkZISENPVklTR0dHZ05FQzBGclM3bGUtVm9XLTRZanRjZnlNRnluMDF5UHBhcm1nR0R1a3VhN2J3Z1pUX2pqa216WlE4SmFhMzVkRzVUSUdvSm1zeWNXZDdGQTZKbHZvTnhuQllMRHllMzZ2ZGY2RlREaEwtMFZDeTNvNUhwV201OGtSV1NvdWlxNHlFUy1SVzJFTmp3eFpvUmstVHhjRXFxMjdlVlpqV2VIY3ZzUFJvTmZWMzhsS0VnOVlSOXB0bkZWMGtfcUdFZWJRcmRMSENMSG81SGd5M3Q4VUJNNzZadGFaNmxvUHFFbzRMamxiSFNXR2hCWm1FVHlaYm8xWkl6U3BrSGoxZFRVQTZxWEE3dHNDbmJzdU53YmhrODQ4OG1IcXJvVmJSVFg3RlpKak9nTTdTWXo5N1E2ZlltbDBRSmdyR29WeHE0cEd5Q0JjQWtmTGdVRG5PbTljT1ZQY2FIa0k3eERNSTJYNmJMMDVUSlpCZEtaQU9nTWxFZGMtSGRlcUpzVUpnVXhBdDFCeWd1bW9IdlRBTFlXWXNaNXFlSEJzMDhobzE?oc=5",
-        "source": "堅料網",
-        "published_date": "Thu, 31 Dec 2026 05:51:00 GMT",
+        "title": "鄭欽文盼新賽季保持健康 - 香港文匯報",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBajRrUThjaDRjNDl0dlpBRF9fM2dBZm9VLV9nM181NExOSVBQTUJ3OU9TWXJiOWNkMUZBbUpIQ3ZZbnRnWE5aN1pMb2pVQU9icG9JSlQ1SWs5djJvcXdVVk8tTHBVellTZjNPbnE4S09CanZ6eUxR?oc=5",
+        "source": "香港文匯報",
+        "published_date": "Tue, 29 Dec 2026 20:00:43 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.633516"
+        "fetched_at": "2026-12-31T20:02:07.681496"
       },
       {
         "title": "香港政府新聞網- 跟進明德醫院網絡安全事件 - 香港政府新聞網",
@@ -669,7 +661,7 @@
         "published_date": "Tue, 29 Dec 2026 11:04:25 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.633532"
+        "fetched_at": "2026-12-31T20:02:08.077626"
       },
       {
         "title": "香港元旦假期15間家庭醫學診所提供門診服務 - www.hkcna.hk",
@@ -678,16 +670,34 @@
         "published_date": "Wed, 30 Dec 2026 08:20:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.633561"
+        "fetched_at": "2026-12-31T20:02:08.077671"
       },
       {
-        "title": "瑪麗新大樓升降機事故 建築署稱自交付4宗事故 涉及𨋢門開關不順 - on.cc東網",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd3gtemsySVkwTWdJY29CaU5qVGw5cWdlN09vQ1hSaHZrOHNnTGZXOExReTc5RkVTR1R3bXZtdkNHQ0FKMTRBaTE3a3dJTzhiaE5KQXpGUERrTE5PQXE5RUlhWHVhQWtlcjBpY3JTWng4SnRHVTlTblIwWTc2LUtaOUtQN3FXLU5ha1Jn?oc=5",
-        "source": "on.cc東網",
-        "published_date": "Thu, 31 Dec 2026 06:00:44 GMT",
+        "title": "港安醫院資料外洩擴大 醫衞局：即時暫停港安所有醫療機構與醫健通連接 - singtao.ca",
+        "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQcGtjLUVwdE14bXF2WkZWQTlHS0FNT0daYjNmN2JLeDBMRkxXMjhxb25DWEU1SWxlUnl6S2piSWlzRGlpTEFUd0tWZGtfaVpGUkNVRFVGVE1rLXpxNFo0WWtDRWhaa0M1Q3V4REp2QXc1enQ4am13RnE2dDRLd2FHN0tFa2FnaFdoc2ZFdEFjd1c5THEtRzFUZW9PbHZ1b21IT0xHa3pHQUdGWFRKNnJuYlRGMmtVcnFkQ2V0NnQxMGpnLWd3M3J0a2tzTElGNTFwTUpzbXo2WjZtMi1rSjJZSG80My1wWXNIekVVZVRJdDV2c3d2Qmd6VWpkeEYyMkxfZ0d2cWpkQ2VvQzdwSFF4M3FQM0JPVmRRMENYTnNIZ1J2TTRPalZKMkUwWHowNW9ubXJTdnY0Y3JoOEtHY0hhaHQwNWRxY29pLXF2UlNRRUNQc3VCUFBTbEJ4b1ozanIwbHNGbXlJU1dEcDd5eV9zRzA0cDBqcXdlaGNzbzhDODN4bURIcHhrTnh4cFFMalljelZHVF9HNnI4WGQ2dE4xb3FhZmJvX1ZKWVhDcXRqQ1JfTFFOWW9wM2pmTWhJaklJZjBEVV9iR3UyWDhLbTRpdENvZVBiT01rQ2JoczlfdzTSAYwBQVVfeXFMUHh5eHJyNmpEQWtYVzBnbGhGblRNOTZvd0dUNVFOZ25BY2dsQnowVzF3VTRiWlI3VkhyUDVkQ1BBdUh0NFFkSzZ4OXJtNTVrMzZzTDVpMkt0cHkxU0c5MVJtaGZyano3emF3SWpKci1CQnN5SmlXdXk1Q0lWZEpDczNtTGpkYmhvWGlvRkw?oc=5",
+        "source": "singtao.ca",
+        "published_date": "Thu, 31 Dec 2026 14:40:59 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-31T06:58:38.633611"
+        "fetched_at": "2026-12-31T20:02:08.077695"
+      },
+      {
+        "title": "衞生署高度關注港安醫院網絡安全事件 要求四星期內提交報告 - 香港電台新聞網",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JdE1FUTIxUHJNQTlDaWcxRWZSM3VpWDlMc0NYN2NMcUsxU2h6UGF2dzNQem11djFKeG9Va0Jsb193aWEtNnhKY2J1dkdvd200aWdTNlUydGwyWTA5TzRVY1hqMjdjY05rcWtnMlBocw?oc=5",
+        "source": "香港電台新聞網",
+        "published_date": "Thu, 31 Dec 2026 15:50:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:08.077717"
+      },
+      {
+        "title": "需求龐大/港青成立服務平台為跨境醫療架起橋樑- 港聞 - 大公文匯網",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sX1BzR1dteHRoMS1zMWstV19qd0l6Z2RIeDV6blg3eXY1d2N0Uk5zcGZXSEtKZWlPT3ZVWUNhbHN1clowSXhmd1RldjlvVjg0NGV1blVIeV80Z2NiWEJkcWFxb3lLbkhucFo2T0lWeFRMS1Iw?oc=5",
+        "source": "大公文匯網",
+        "published_date": "Wed, 30 Dec 2026 20:27:53 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-31T20:02:08.077739"
       }
     ],
     "relevant": [
@@ -700,7 +710,7 @@
         "keywords": [
           "depression"
         ],
-        "fetched_at": "2026-12-31T06:58:36.033855"
+        "fetched_at": "2026-12-31T20:02:05.156681"
       }
     ]
   }

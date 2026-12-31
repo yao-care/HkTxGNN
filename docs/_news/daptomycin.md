@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Daptomycin 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Daptomycin 相關新聞
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（50 則）
+
+### [克里夫蘭醫學中心植入迷走神經刺激裝置 類風濕性關節炎添新解方 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">類風濕性關節炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
+
+---
+
+### [唐山市人民醫院亮相全國保膝學術年會共探膝骨關節炎保膝診療新路徑- 各地動態](https://news.google.com/rss/articles/CBMicEFVX3lxTE9tYkcybzJfOXJLZl9PVENQZmpJcWZDLXczclB0Z1VDQkdiSjA3N0hCUDQ2ZjZBdlN1ei0xZXlKUWV6WGpUdXgyRzc4U0ROZFgtcDBjb2ZpamZ4SFNlei1FSW9SQ2YtWklobDVPUU9QLU0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
+
+來源: [大公文匯網](https://news.google.com/rss/articles/CBMicEFVX3lxTE9tYkcybzJfOXJLZl9PVENQZmpJcWZDLXczclB0Z1VDQkdiSjA3N0hCUDQ2ZjZBdlN1ei0xZXlKUWV6WGpUdXgyRzc4U0ROZFgtcDBjb2ZpamZ4SFNlei1FSW9SQ2YtWklobDVPUU9QLU0?oc=5)
+
+---
 
 ### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽飲酒、濃肉湯恐增加風險- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
 
 來源: [Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOSjQ2MEM2d3VtTmQyWHlmbmFWZEI1RHlkUVJoLW8wSWR4Yk9uU3lRekIyeHBMTlNMSnJZVkI2WDNoRXZwUGtqT0RYQV95RWlzYmM5eHBhcU5KTDJlU1VKWm9R?oc=5)
-
----
-
-### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">類風濕性關節炎</span>
-
-<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
-
----
-
-### [理大突破性研究揭示骨關節炎「血管病因」新機制 開拓治療新靶點](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVNtMlItanJkQkp3eTFlOGtsS0xQUzN2QmQ1eHd5dVR0UW5obE5SZGxmYjd2SDBxTGw3YkdrU1JfY3p6WG5adElRQXJ6OEtOcnRDbnFCR0ZKaGFWUEpMalFLZW9oaFBKSXdpV2ZyZTM0eGZYRUhwMWlybTVENkV5TVJQMTdyUVdyUV9Pc2l4NUM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">血管病</span> <span class="news-indication-tag">骨關節炎</span>
-
-<span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
-
-來源: [紫荊網](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVNtMlItanJkQkp3eTFlOGtsS0xQUzN2QmQ1eHd5dVR0UW5obE5SZGxmYjd2SDBxTGw3YkdrU1JfY3p6WG5adElRQXJ6OEtOcnRDbnFCR0ZKaGFWUEpMalFLZW9oaFBKSXdpV2ZyZTM0eGZYRUhwMWlybTVENkV5TVJQMTdyUVdyUV9Pc2l4NUM?oc=5)
 
 ---
 

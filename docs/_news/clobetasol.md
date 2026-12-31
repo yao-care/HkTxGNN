@@ -105,6 +105,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [淋巴瘤治療新契機！ 元旦健保擴大給付，5年無惡化存活率近65% - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPUkdFcTB4UTc0U0hwLUZXY0ZCSDlWaUVKTEVpNVZaQUZxZzVvUFFvN3RBdjhTVFlUU3VSd1JvZmYybDJxZGh2X2NwZmVhdDN1OFhscTUxSDBfbGl5NVUyQm5Ic21ULTdhbHpPWXFPRXVLdW9KN1NEMXgzS2FXSDh3dm9OVW1hLTNfamNTQUgydWhvQVBHMExsNEwyOTlUN1JwT3FnT2pnLTh4elJqOXBvQ0VfTVBSeVhRVUcyQ044eTBJNGhiTUh2U3B0N2hrdFk0NmxEaDYxdzJCUHpUNjJyaTZHY21tMmg1eDFLSkVoYmp6WnJRd0FmN2dyb0pnRV9veDVYcVVSeVYtWjZJLUhXTEU3Z2ZvZy0wQU9VdkRGRTkwaWowZ1pQVC1vZEhEN0pHeEV0a3IwTUpQMW1IV3Z4NzR6RFlucDduaHk3YmlINU9NWmVUV0VJdGRSTjNYMER3OXpXRXFVbFFraGJOOUE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPUkdFcTB4UTc0U0hwLUZXY0ZCSDlWaUVKTEVpNVZaQUZxZzVvUFFvN3RBdjhTVFlUU3VSd1JvZmYybDJxZGh2X2NwZmVhdDN1OFhscTUxSDBfbGl5NVUyQm5Ic21ULTdhbHpPWXFPRXVLdW9KN1NEMXgzS2FXSDh3dm9OVW1hLTNfamNTQUgydWhvQVBHMExsNEwyOTlUN1JwT3FnT2pnLTh4elJqOXBvQ0VfTVBSeVhRVUcyQ044eTBJNGhiTUh2U3B0N2hrdFk0NmxEaDYxdzJCUHpUNjJyaTZHY21tMmg1eDFLSkVoYmp6WnJRd0FmN2dyb0pnRV9veDVYcVVSeVYtWjZJLUhXTEU3Z2ZvZy0wQU9VdkRGRTkwaWowZ1pQVC1vZEhEN0pHeEV0a3IwTUpQMW1IV3Z4NzR6RFlucDduaHk3YmlINU9NWmVUV0VJdGRSTjNYMER3OXpXRXFVbFFraGJOOUE?oc=5)
+
+---
+
 ### [癌症報告：肺癌新增破2萬人仍居第1、攝護腺癌超越肝癌成第4大癌症](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrZzByY09GYmtiVlJTZi1OcXBZMUljNExrLUxlakRUYW4yZ0JhY0JCSmlJUjFZMmRicVBZaWh3bnVZVkstS0t1Q2pNTHFEMGlRR1htZlVqZXJTdEU5bXBJ0gFkQVVfeXFMT2FGRVl5ejhqdkQ4NzFCTjh1QmstLUFoRjROMFZlaDRLcE1EeGVhTS1qSHhlUGlscU5scDlVN0gtMjktQWlQZ2lsbFlmWGRXcmFZNVI4VG9pNEJzYWFUMGRXNUJpUg?oc=5)
 
 2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">攝護腺癌</span>
@@ -122,6 +132,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「癌症」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpcTl1SlRkRGlwVmtmeVdqSWswYjJUbkp5THEtSDJOdVRzejJDZGttSElVY2J6enM4VkhnNUdvbE9JelluUHVmQTlpQ05BSHh1RW1KLXZR?oc=5)
+
+---
+
+### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ObERGZ3VPckplMHMtdkZmTFNGcnk4WnZOMk1qdHBnMlFpQkN2aWZJcU1DUU9TWGlFLW1SZmpTdHpDQV9Ib21xSFpFRy0?oc=5)
-
----
-
-### [血尿發現輸尿管癌 醫師徒手合併腹腔鏡手術摘除腫瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPTGVoZlYzb3MzSGNWNkJWcjNGTG1ydUtJUm1aUW9hSm5zMEo5RS0xTEltc1gtM0lwaDYyS1pvQk8xWXlHV2ZuUms3TkMtNkcwc3E2a0haeldWTU9RSG9SVnJ5eGs4LUFqcFhKSjRBY2N3emE1OG5zOUJKRURXUHAwWTdpZ0kwcm01SE9tTjAtNmwwa2ZQNkh1d2xUbWNua2xVcGlDZ3RBeTZnNFZ1c0VEeS1BTTUtcWNUdTBRUk1PLXJqcVktMVpNVGVnc2hnc2Nhb3hqZmFydzFpRjJtYXpfRVBYSGJWR3lkQTZJc0JQRm8xOGF2X3gtTHFlQklBR2ZOcktzengwX0NrR2RVdXBiX2cyTDZ6M3lfclNNSmRhX3l6NFI4SVlSMHlrbkFFVnIzR0Q4cXo3Y1c4ekdsVDh4a3h0dW1hTE9JbkFYQm1YM2JYVkpjQTAtWlpnQUQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPTGVoZlYzb3MzSGNWNkJWcjNGTG1ydUtJUm1aUW9hSm5zMEo5RS0xTEltc1gtM0lwaDYyS1pvQk8xWXlHV2ZuUms3TkMtNkcwc3E2a0haeldWTU9RSG9SVnJ5eGs4LUFqcFhKSjRBY2N3emE1OG5zOUJKRURXUHAwWTdpZ0kwcm01SE9tTjAtNmwwa2ZQNkh1d2xUbWNua2xVcGlDZ3RBeTZnNFZ1c0VEeS1BTTUtcWNUdTBRUk1PLXJqcVktMVpNVGVnc2hnc2Nhb3hqZmFydzFpRjJtYXpfRVBYSGJWR3lkQTZJc0JQRm8xOGF2X3gtTHFlQklBR2ZOcktzengwX0NrR2RVdXBiX2cyTDZ6M3lfclNNSmRhX3l6NFI4SVlSMHlrbkFFVnIzR0Q4cXo3Y1c4ekdsVDh4a3h0dW1hTE9JbkFYQm1YM2JYVkpjQTAtWlpnQUQ?oc=5)
-
----
-
-### [血尿發現輸尿管癌 醫師徒手合併腹腔鏡手術摘除腫瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQSmgyQmpxZlhTbGpsYXREbGMzWl9ZeENFcjR0OG1ncHFPMFM3WC1mXzdYWU5qRVBtZnhaalVwRFpRQ3pRX21jS2RBSDFxN21wQU81YUhpY0xfOEpSbVc5WXBhbkFETEdOVHM2a0h4MW85aXliNmVGTnNrZE5JaUlxVFM2R2tUSm5rWW1BOWhkdUFDSmRVWVNjeGdJWGhwVHdEdkpseElxTzRqdUViRm9BTVE4b3FaaGZyX3JWd0NoNjNpaW9adUhicWNEOUVfT0x3ZFpVSmc3MkhsSVc1eXdaRlg2ZlFIb2kta3BEel9ZRFFCMjVXbXYxUThzLS1HTTRXOVgwOEVmU3NYUUt5VzFqallLOWtlVXJnak5BczAtdU1wVHZKR01kRDNCWkhJaFduUW1xRFB0ZzFMaHRRVndrX2lHYW9JTU9IXzBXeXZxQnh3TERRY2ZrdDYycnU?oc=5)
-
-2026-12-28 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L3）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQSmgyQmpxZlhTbGpsYXREbGMzWl9ZeENFcjR0OG1ncHFPMFM3WC1mXzdYWU5qRVBtZnhaalVwRFpRQ3pRX21jS2RBSDFxN21wQU81YUhpY0xfOEpSbVc5WXBhbkFETEdOVHM2a0h4MW85aXliNmVGTnNrZE5JaUlxVFM2R2tUSm5rWW1BOWhkdUFDSmRVWVNjeGdJWGhwVHdEdkpseElxTzRqdUViRm9BTVE4b3FaaGZyX3JWd0NoNjNpaW9adUhicWNEOUVfT0x3ZFpVSmc3MkhsSVc1eXdaRlg2ZlFIb2kta3BEel9ZRFFCMjVXbXYxUThzLS1HTTRXOVgwOEVmU3NYUUt5VzFqallLOWtlVXJnak5BczAtdU1wVHZKR01kRDNCWkhJaFduUW1xRFB0ZzFMaHRRVndrX2lHYW9JTU9IXzBXeXZxQnh3TERRY2ZrdDYycnU?oc=5)
 
 ---
 

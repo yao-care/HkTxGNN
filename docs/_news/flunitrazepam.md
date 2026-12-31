@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Flunitrazepam 有什麼相關新聞？">
-<strong>Flunitrazepam</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Flunitrazepam</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（34 則）
+## 相關新聞（33 則）
 
 ### [50歲後失眠、痠痛又漏尿？醫籲：把握更年期治療黃金期 重拾舒適生活](https://news.google.com/rss/articles/CBMinwNBVV95cUxOcXhrWHpjcGlZX3lua2V5RzY3bGhBaDlXSlNGWjkxSm5zMGp3T2Z1cVRaSHZFRUYwVEJCQlVMUEN1NGpFNnZpV1hOb3lvMG10QmhHWVhaMkpRSzdSTlV6aTc1OVFEUDJIS09aRmNrd1NINFlVNDRuYUNOX3plOHZIemVVUXNDbnRuNi1PWGhRamR0SGtXY1IzZS1KSTBieWJBS190QmRNTzNydTJGYldTSUs2bUNOd0J1WDJvUlM3N2lycmJPMUI5WTlhbGFISjBnSDd2ZTdSMmFlaUJBR1BlZUFscVd2eU9uVk5BRk95ck5ZbExxVXhDWUN0bkRrc0lfbzVWVTJZTnRTSjNrWVpZM2pfdnVFV1VJT1I4SE5aV1hXVnJ4clhtamZkN1NSeUVkUUQyZTVoS01UMXp1MlZxR05qcjg3ZnpIMUs0NHlRTzRCQ01zQlNiUTBIVXctckczTFNuRGgzZHFZbENRQU45WVJCaTBYX015Qk1CQUs2eWZCc3J6RGRDWkZKWUdEeGJveEJkN0FaaUJuSWlyR013?oc=5)
 
@@ -369,16 +369,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE90QVdWeVhlTTRBUlJiWDQ5cE1rd091YWRPX2tQOE5qNHl4c01yT1JzY01YYzNZcEpmYmhwOG5KZV9JeHlJZFhEU3BjaktNNl9PTHhVNE5lOTJrVUZCWmxpb244WWk2c1BpTE9z?oc=5)
-
----
-
-### [那英自揭曾患帶狀皰疹痛到失眠！生蛇入眼恐失明 專家揭預防方法](https://news.google.com/rss/articles/CBMiyANBVV95cUxQVmxfNkhuYlVGRDh0SzB2NFVZRG1XOGFBelNVck1fQ0xPVFVhSHRUQjFlMnVXRnd0cXEzSXE1Z2E2NjZ5UXBGSndzakx4c2k1UXo4aEtDU3QzcWE5VFpLdVZDc1VMaHd5NG10NDlNTXUxSXR2bFE5LUgzUG1qbXZQVVdIUmVOLXE5MS11OFFXXy1NWmJETmZYYm9LQy1IN0E0N3E5eG9wYVpVdldnWDFicXRHQ1JQZXZwX3dFRUtKbG9kdGUzTDN5OHRJSm16RUM0WHFFckVVdms4ck9xQ1NCWVgtREZtNWV6TC1oTlRqT1dGbXBmeFAtVnpiNTBIUlhwLTRvcE9uRDUxU2J5REI3UjZqWnVRQlphTV9ycmpyLW16QXhpN1FIUDRScll3RzNFOGhQdXFLWmlwRnFrY29hSVRpX3RrMVN0dWVsdkUyQ05Xc3BlXzA3cmszNUkxck1VVnpUc25naDlUTW1IYWhoNjRZaFJ3TWZSOXQ0bHpoZUVuVklKMDlnQ3pwMHdFOWgzQ1NmaW10ZURXb0xscTRGa28zT0RfTzN6Ung4bHZLaU1pTm5wcjZoelZBbllTdjVGdTYyc2dTYmc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiyANBVV95cUxQVmxfNkhuYlVGRDh0SzB2NFVZRG1XOGFBelNVck1fQ0xPVFVhSHRUQjFlMnVXRnd0cXEzSXE1Z2E2NjZ5UXBGSndzakx4c2k1UXo4aEtDU3QzcWE5VFpLdVZDc1VMaHd5NG10NDlNTXUxSXR2bFE5LUgzUG1qbXZQVVdIUmVOLXE5MS11OFFXXy1NWmJETmZYYm9LQy1IN0E0N3E5eG9wYVpVdldnWDFicXRHQ1JQZXZwX3dFRUtKbG9kdGUzTDN5OHRJSm16RUM0WHFFckVVdms4ck9xQ1NCWVgtREZtNWV6TC1oTlRqT1dGbXBmeFAtVnpiNTBIUlhwLTRvcE9uRDUxU2J5REI3UjZqWnVRQlphTV9ycmpyLW16QXhpN1FIUDRScll3RzNFOGhQdXFLWmlwRnFrY29hSVRpX3RrMVN0dWVsdkUyQ05Xc3BlXzA3cmszNUkxck1VVnpUc25naDlUTW1IYWhoNjRZaFJ3TWZSOXQ0bHpoZUVuVklKMDlnQ3pwMHdFOWgzQ1NmaW10ZURXb0xscTRGa28zT0RfTzN6Ung4bHZLaU1pTm5wcjZoelZBbllTdjVGdTYyc2dTYmc?oc=5)
 
 ---
 

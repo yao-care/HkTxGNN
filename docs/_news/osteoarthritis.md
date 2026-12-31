@@ -3,9 +3,9 @@ layout: default
 title: "骨關節炎 (osteoarthritis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "骨關節炎 (osteoarthritis) 的相關健康新聞報導。7 則新聞、16 個相關藥物。"
+description: "骨關節炎 (osteoarthritis) 的相關健康新聞報導。8 則新聞、16 個相關藥物。"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # 骨關節炎 (osteoarthritis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="骨關節炎 (osteoarthritis) 有什麼相關新聞？">
-<strong>骨關節炎 (osteoarthritis)</strong> 目前有 <strong>7 則</strong>相關新聞報導，16 個相關藥物。
+<strong>骨關節炎 (osteoarthritis)</strong> 目前有 <strong>8 則</strong>相關新聞報導，16 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -51,7 +51,15 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
+
+### [唐山市人民醫院亮相全國保膝學術年會共探膝骨關節炎保膝診療新路徑- 各地動態](https://news.google.com/rss/articles/CBMicEFVX3lxTE9tYkcybzJfOXJLZl9PVENQZmpJcWZDLXczclB0Z1VDQkdiSjA3N0hCUDQ2ZjZBdlN1ei0xZXlKUWV6WGpUdXgyRzc4U0ROZFgtcDBjb2ZpamZ4SFNlei1FSW9SQ2YtWklobDVPUU9QLU0?oc=5)
+
+2026-12-29
+
+來源: [大公文匯網](https://news.google.com/rss/articles/CBMicEFVX3lxTE9tYkcybzJfOXJLZl9PVENQZmpJcWZDLXczclB0Z1VDQkdiSjA3N0hCUDQ2ZjZBdlN1ei0xZXlKUWV6WGpUdXgyRzc4U0ROZFgtcDBjb2ZpamZ4SFNlei1FSW9SQ2YtWklobDVPUU9QLU0?oc=5)
+
+---
 
 ### [討論牆 | 向榮退化性膝骨關節炎產品送件申請臨時藥證 拚加速臨床落地 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE03emVQT3ljcUFfeXpCSF9iYlhWeXFwR1pNcWJWWWVCU3JhN1pLYWpUM1hNWXF3N2dqRUxoZGlxRkhEVjdBbWRBYVJvYzBYd2ZqYjl0eDFYbWRvZ2dRbkpQWXFnTk8?oc=5)
 

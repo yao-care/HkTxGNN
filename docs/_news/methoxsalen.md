@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Methoxsalen 有什麼相關新聞？">
-<strong>Methoxsalen</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Methoxsalen</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/methoxsalen/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（28 則）
+
+### [淋巴瘤治療新契機！ 元旦健保擴大給付，5年無惡化存活率近65% - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPUkdFcTB4UTc0U0hwLUZXY0ZCSDlWaUVKTEVpNVZaQUZxZzVvUFFvN3RBdjhTVFlUU3VSd1JvZmYybDJxZGh2X2NwZmVhdDN1OFhscTUxSDBfbGl5NVUyQm5Ic21ULTdhbHpPWXFPRXVLdW9KN1NEMXgzS2FXSDh3dm9OVW1hLTNfamNTQUgydWhvQVBHMExsNEwyOTlUN1JwT3FnT2pnLTh4elJqOXBvQ0VfTVBSeVhRVUcyQ044eTBJNGhiTUh2U3B0N2hrdFk0NmxEaDYxdzJCUHpUNjJyaTZHY21tMmg1eDFLSkVoYmp6WnJRd0FmN2dyb0pnRV9veDVYcVVSeVYtWjZJLUhXTEU3Z2ZvZy0wQU9VdkRGRTkwaWowZ1pQVC1vZEhEN0pHeEV0a3IwTUpQMW1IV3Z4NzR6RFlucDduaHk3YmlINU9NWmVUV0VJdGRSTjNYMER3OXpXRXFVbFFraGJOOUE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPUkdFcTB4UTc0U0hwLUZXY0ZCSDlWaUVKTEVpNVZaQUZxZzVvUFFvN3RBdjhTVFlUU3VSd1JvZmYybDJxZGh2X2NwZmVhdDN1OFhscTUxSDBfbGl5NVUyQm5Ic21ULTdhbHpPWXFPRXVLdW9KN1NEMXgzS2FXSDh3dm9OVW1hLTNfamNTQUgydWhvQVBHMExsNEwyOTlUN1JwT3FnT2pnLTh4elJqOXBvQ0VfTVBSeVhRVUcyQ044eTBJNGhiTUh2U3B0N2hrdFk0NmxEaDYxdzJCUHpUNjJyaTZHY21tMmg1eDFLSkVoYmp6WnJRd0FmN2dyb0pnRV9veDVYcVVSeVYtWjZJLUhXTEU3Z2ZvZy0wQU9VdkRGRTkwaWowZ1pQVC1vZEhEN0pHeEV0a3IwTUpQMW1IV3Z4NzR6RFlucDduaHk3YmlINU9NWmVUV0VJdGRSTjNYMER3OXpXRXFVbFFraGJOOUE?oc=5)
+
+---
 
 ### [異動股丨藥捷安康曾飆22% 治療淋巴瘤中國臨床完成首例給藥](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hNzhUQTIwLVNpQk53TzZLVGJzVkVYd2FtbFNTNU9tdnNEU1hwYjZVRWZ4bnEyYTIyRWVtNmtHazdoVmxnWjJneVM4VURmdmcxWEdVVU5hLXpPd0NSUFNKSg?oc=5)
 

@@ -129,6 +129,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
+
+---
+
 ### [最新癌症報告出爐 近14萬人罹癌、「肺癌」連4年居冠 | 上報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1ZnVXUE5rb0ZlaGZ1bzkwSnpZdHl6dlFVcHVIaHh0ME95enVyQ0gyZmVOUnNFa0lNZ1lTU00yelM4dXoySV9LMzV2LVRsWF9yVkVMcnBn?oc=5)
 
 2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
@@ -499,6 +509,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [健保再擴大多項藥品給付 強化癌症及慢性病治療照護 | 中央廣播電臺 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Qm5VWmJKX01OMGhuWkR1RTdwNXNiSUZHMDZraTgzd0F5QktvU2NKVjVRdTNfVjVGbjhXd1FqMXRVcTJBWTZOR0lpSElWLUVYZnB3aXdn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L3）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Qm5VWmJKX01OMGhuWkR1RTdwNXNiSUZHMDZraTgzd0F5QktvU2NKVjVRdTNfVjVGbjhXd1FqMXRVcTJBWTZOR0lpSElWLUVYZnB3aXdn?oc=5)
+
+---
+
 ### [血尿發現輸尿管癌 醫師徒手合併腹腔鏡手術摘除腫瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQSmgyQmpxZlhTbGpsYXREbGMzWl9ZeENFcjR0OG1ncHFPMFM3WC1mXzdYWU5qRVBtZnhaalVwRFpRQ3pRX21jS2RBSDFxN21wQU81YUhpY0xfOEpSbVc5WXBhbkFETEdOVHM2a0h4MW85aXliNmVGTnNrZE5JaUlxVFM2R2tUSm5rWW1BOWhkdUFDSmRVWVNjeGdJWGhwVHdEdkpseElxTzRqdUViRm9BTVE4b3FaaGZyX3JWd0NoNjNpaW9adUhicWNEOUVfT0x3ZFpVSmc3MkhsSVc1eXdaRlg2ZlFIb2kta3BEel9ZRFFCMjVXbXYxUThzLS1HTTRXOVgwOEVmU3NYUUt5VzFqallLOWtlVXJnak5BczAtdU1wVHZKR01kRDNCWkhJaFduUW1xRFB0ZzFMaHRRVndrX2lHYW9JTU9IXzBXeXZxQnh3TERRY2ZrdDYycnU?oc=5)
 
 2026-12-28 <span class="news-indication-tag">腫瘤</span>
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L3）</span>
 
 來源: [大宇宙新聞民時新聞|](https://news.google.com/rss/articles/CBMinwJBVV95cUxOaHFhQTNlR2oydFFIOXQ0bVRUZVZjVUxnV0xMSVpZbC0zZXZFbG1tVHlpR1gxVVR6ZnRtc1RLTkkwNDFBaVhxdHItcVJqcTl2aWlnRWttbjRReUFMR3E4Qkc0TFJsaHdUNnNyX3ZOWTN4eEtYcFlOUGk1bTh5UGxIZW94VEJXRkpwMVU0a2pSYmFBbkNUZnJDUU1uSWY3VW5FTlFMWUpsOHBpSFJvZVdEdzJjeFh3U0hxZjgxX0daSTNRYzZxUnZJN2RKQlFSWGw0OTBrcUNFR1RENEcwNm1uUkJNejFOU1IzSzAydkJtbDJ6NzI4STRmak51MHBUOU1LaXV4aWpUSTNZOHoyNnJhcEJPRm1rcThZNjNEa0ZqQQ?oc=5) · [newsdaily.tw](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtM1doeFVNVHBLYTNJbzduOU5pYTlyeVNuajZJZU1qaVpkVkhyN0dUYVVBd1B3V3hIeWFEa2pSQjJ5MXNmcUlOd2pBR3N1QQ?oc=5)
-
----
-
-### [健保再擴大多項藥品給付 強化癌症及慢性病治療照護 | 中央廣播電臺 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Qm5VWmJKX01OMGhuWkR1RTdwNXNiSUZHMDZraTgzd0F5QktvU2NKVjVRdTNfVjVGbjhXd1FqMXRVcTJBWTZOR0lpSElWLUVYZnB3aXdn?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L3）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Qm5VWmJKX01OMGhuWkR1RTdwNXNiSUZHMDZraTgzd0F5QktvU2NKVjVRdTNfVjVGbjhXd1FqMXRVcTJBWTZOR0lpSElWLUVYZnB3aXdn?oc=5)
-
----
-
-### [攝護腺癌放療怕傷直腸、解血便？醫師解析水凝膠間隔術，兼顧癌症控制與生活品質](https://news.google.com/rss/articles/CBMickFVX3lxTE5INm1aMldoRFlfUmRVU1czUkRuWjZ1a3hDMVZlbmtidFBFVkJUVFRCWS01dThER01TS2dxZ0o4dXZZdnJ6RGlnMHVQcUxjNHpNTzNScVFaZDdraTZBQ243N1ZZX2tpaG0xVkZucjFNOUJmQQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">攝護腺癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L3）</span>
-
-來源: [照護線上](https://news.google.com/rss/articles/CBMickFVX3lxTE5INm1aMldoRFlfUmRVU1czUkRuWjZ1a3hDMVZlbmtidFBFVkJUVFRCWS01dThER01TS2dxZ0o4dXZZdnJ6RGlnMHVQcUxjNHpNTzNScVFaZDdraTZBQ243N1ZZX2tpaG0xVkZucjFNOUJmQQ?oc=5)
 
 ---
 

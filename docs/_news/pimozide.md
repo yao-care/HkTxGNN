@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Pimozide 有什麼相關新聞？">
-<strong>Pimozide</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Pimozide</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（27 則）
 
 ### [台大設兒少心智病房 名醫揭「兒子過動、妥瑞症」照顧壓力](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNVFByNEJyR0EyS0xIN0pvWUJsMjRTZnBUQVNQYjBfNUFCUzFZUU9WQTRSaThzSS1naTAzcHE2WXpQc2h3Z0o5WExLSE9XaVcyUTlSbkloQm5rUHloU002SjRJa2REbFF0bXExaDFUUGJlNjh1VWV3MFFvZzQwR0FmajFNTWhpa3V1M2hocDBMZ3VoSHA5ZjlNS3NIRlhsVXhoZ1BaLWNoMGs5ZHZVM3FMSzJvZ0NXVVVFSkNxWnBzREttbXhnanNiNWIxMzlvWk5pQzg2Q0ZqaHhfaTNhSlhhWDQ0MTFjUzNSWTRFeU1vRkZaUWRubldlNk5YMUF2ZU4yYXBGU25FUWZZenJ3YUJ2d256ODBianlfUEE1NkN6WHN2NDVwRkQ3T0FBazdtN3Z0c3JOTGIzMEVOU3lrVnJfdDdSLVByRXBvNG1LRVZ0eUYzdC1MX0V4dDY0dmlBc1VqUlRZemJjQmtjaV9f?oc=5)
 
@@ -311,16 +311,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE90QVdWeVhlTTRBUlJiWDQ5cE1rd091YWRPX2tQOE5qNHl4c01yT1JzY01YYzNZcEpmYmhwOG5KZV9JeHlJZFhEU3BjaktNNl9PTHhVNE5lOTJrVUZCWmxpb244WWk2c1BpTE9z?oc=5)
-
----
-
-### [那英自揭曾患帶狀皰疹痛到失眠！生蛇入眼恐失明 專家揭預防方法](https://news.google.com/rss/articles/CBMiyANBVV95cUxQVmxfNkhuYlVGRDh0SzB2NFVZRG1XOGFBelNVck1fQ0xPVFVhSHRUQjFlMnVXRnd0cXEzSXE1Z2E2NjZ5UXBGSndzakx4c2k1UXo4aEtDU3QzcWE5VFpLdVZDc1VMaHd5NG10NDlNTXUxSXR2bFE5LUgzUG1qbXZQVVdIUmVOLXE5MS11OFFXXy1NWmJETmZYYm9LQy1IN0E0N3E5eG9wYVpVdldnWDFicXRHQ1JQZXZwX3dFRUtKbG9kdGUzTDN5OHRJSm16RUM0WHFFckVVdms4ck9xQ1NCWVgtREZtNWV6TC1oTlRqT1dGbXBmeFAtVnpiNTBIUlhwLTRvcE9uRDUxU2J5REI3UjZqWnVRQlphTV9ycmpyLW16QXhpN1FIUDRScll3RzNFOGhQdXFLWmlwRnFrY29hSVRpX3RrMVN0dWVsdkUyQ05Xc3BlXzA3cmszNUkxck1VVnpUc25naDlUTW1IYWhoNjRZaFJ3TWZSOXQ0bHpoZUVuVklKMDlnQ3pwMHdFOWgzQ1NmaW10ZURXb0xscTRGa28zT0RfTzN6Ung4bHZLaU1pTm5wcjZoelZBbllTdjVGdTYyc2dTYmc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiyANBVV95cUxQVmxfNkhuYlVGRDh0SzB2NFVZRG1XOGFBelNVck1fQ0xPVFVhSHRUQjFlMnVXRnd0cXEzSXE1Z2E2NjZ5UXBGSndzakx4c2k1UXo4aEtDU3QzcWE5VFpLdVZDc1VMaHd5NG10NDlNTXUxSXR2bFE5LUgzUG1qbXZQVVdIUmVOLXE5MS11OFFXXy1NWmJETmZYYm9LQy1IN0E0N3E5eG9wYVpVdldnWDFicXRHQ1JQZXZwX3dFRUtKbG9kdGUzTDN5OHRJSm16RUM0WHFFckVVdms4ck9xQ1NCWVgtREZtNWV6TC1oTlRqT1dGbXBmeFAtVnpiNTBIUlhwLTRvcE9uRDUxU2J5REI3UjZqWnVRQlphTV9ycmpyLW16QXhpN1FIUDRScll3RzNFOGhQdXFLWmlwRnFrY29hSVRpX3RrMVN0dWVsdkUyQ05Xc3BlXzA3cmszNUkxck1VVnpUc25naDlUTW1IYWhoNjRZaFJ3TWZSOXQ0bHpoZUVuVklKMDlnQ3pwMHdFOWgzQ1NmaW10ZURXb0xscTRGa28zT0RfTzN6Ung4bHZLaU1pTm5wcjZoelZBbllTdjVGdTYyc2dTYmc?oc=5)
 
 ---
 

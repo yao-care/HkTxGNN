@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Enrofloxacin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/enrofloxacin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Enrofloxacin 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 相關新聞（50 則）
+
+### [「免疫媽媽也能迎來健康心寶貝」中榮研究登國際期刊 揭自體免疫疾病與先天性心臟病關聯 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkdrZkFYbDlKZEVMU0lacjZDYS05Zy1BMEFZTkZGNDVVWWQxWEthQTlKS1BrUGtzY2xrTVZlbURzTjNTLWhfZWdyaG45UzBKYXN0SHYzWm0tMzZOcjlnRTVvNFFnalhCVURDbUpra0RqYnNzRThvYnR4aWtyS2ZFQmZVVFZYVjJzN0w4?oc=5)
+
+2026-12-31 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkdrZkFYbDlKZEVMU0lacjZDYS05Zy1BMEFZTkZGNDVVWWQxWEthQTlKS1BrUGtzY2xrTVZlbURzTjNTLWhfZWdyaG45UzBKYXN0SHYzWm0tMzZOcjlnRTVvNFFnalhCVURDbUpra0RqYnNzRThvYnR4aWtyS2ZFQmZVVFZYVjJzN0w4?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE90VG1GLUNxa3JEaS1KODlReklpSlk4Mjd5bGpHczN0ZjNjUEFnSDR6UzdHR0s3Vl9HY3EtdHFBeFFTZVFLWUVOdjByQlh0RTAxSGc?oc=5)
+
+---
 
 ### [遊泰注意｜清邁爆「毒水危機」食水砒霜超標25倍嚴重恐致心臟衰竭及致癌必睇港人3大遊泰保命貼士](https://news.google.com/rss/articles/CBMi8gRBVV95cUxNNElycVhQRG54Y0RXcU1ZWUVOYnBzQkFnN0lmR2ZaazFkSFNPTi1rbmduUEp4dmtEQnMxUkpRa1laU21DVHNCQ3lmNGl3RWpka0RnU2hvT3M4V1hCck81NkZLcVVqSFVYNVhrTTRrU2VLTTh2YkZPM0Q3OUE3YXdQOThCU2NKeUlVMDlUWmJ4QnhmT3JmNEhPLVlnSUkxZEhTOEJickd1bjkyZl85V3hTZlhnMmJ2SG1aR29KekZnbkh0azVBOGdQWnY4d3BDbHIwRFdsVEx2SXFZcmxzQ0swUGhZY01LeW0zcVQ4Smg5c1BfbXo0S0JzSk1rVmFkamlkUU5SQjdZR1FhX3M2NkpMSE9FOVdaVDRmTFVnOUFZUGNRb2xSSHA3SGtDSVN2eEFDRzhHTmhKSXFWOUZjTXBLUURlTkpvTU01b3ZHSkpnamQ4cG9TOUJMc2NXUi1NTU5KSFN3YVhfVzVhN1ViSEJiSU9QNzluTWFSSWlyWGM2M3gtZnRzcm5nT19yc1cxVng0NF9oWlpEbXM2Y0s5bWxPbFJFaG5ISEozZ05rOThFaWNLTkdVaTBkOTVoSURkVmQydm5iN3Vlclk5Z3hTZWJMRS1Uanc0NUpFbUtKZWhHYXdBeUpBcHFpWlU0cllTenNwSnR4MWRXTWRoODJoR2tZT1dLRjZGelhGdUhIQlNfd2F3Y1NvRmRMcUxManJEc3NCdGN3bnRFU3RfbmZMcDVEd0YwdTN3SWVzZlA1bzBpTnpEWUh4VUhZeUZXSUprWkI5eklSeWdtWkttSG8yYUJiSzVhTUFnVjU3Wks5NEplYU5kdw?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「心臟衰竭」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NdkpLWFAtb3NkaFZKNzN6V3ZTYlo3dk03SC1fdzBmYVRSNkRUYVNfaG5kcDJsWTV4X2JjM1FBdmw1c3o1aE05UWxkYXpyVVdUNjFTSQ?oc=5)
-
----
-
-### [心臟病成美國女性頭號死因 半數患者不自知面臨隱形風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWEZLZGpkUERTc1Y2M2ZXMHI1dy1OVUdvcm1sUFhmdl9zNFRxem1GbFV6VGxBRV9Fay1OcUl0ek95c1oxVGt6Tl80eEZiNG16Z1czay14NXJDdktNRDFWVWJNR3czVkR2MFRRckxzdEphUFY1UG1JYTR0UXpCVlk3ZS1mNGthRHZGTnF3aHFVaGJDeTRHOW4yWGQ2ZlNrMl9uaHRkZUtTanNwT1NLVUxNWnVMTG1nallDN2djTXFSMm9la2l2UERCVkJCLVpnZVMzTXNWTkpNdTdiaFFzS1FTb2NsTk1KZGlNM28wM0J0Wld4SHMxc0JPbWszNGlPRFVxTEJZOGtTa29rNy1yN0ltRk1fSFNsS3VDVHJ6UFdOWm9jTENybm5FRW1JQXF3UUtfNGhrX3dxX1VOOThrTGJkeVFLeXdmemgyMVY3M2ZlN1NqMGF0OHZadzJQTHFpeDZSNnZObUlITmZpMUE2NFJPLWptX04?oc=5)
-
-2026-12-16 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「心臟疾病 (heart disease)」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWEZLZGpkUERTc1Y2M2ZXMHI1dy1OVUdvcm1sUFhmdl9zNFRxem1GbFV6VGxBRV9Fay1OcUl0ek95c1oxVGt6Tl80eEZiNG16Z1czay14NXJDdktNRDFWVWJNR3czVkR2MFRRckxzdEphUFY1UG1JYTR0UXpCVlk3ZS1mNGthRHZGTnF3aHFVaGJDeTRHOW4yWGQ2ZlNrMl9uaHRkZUtTanNwT1NLVUxNWnVMTG1nallDN2djTXFSMm9la2l2UERCVkJCLVpnZVMzTXNWTkpNdTdiaFFzS1FTb2NsTk1KZGlNM28wM0J0Wld4SHMxc0JPbWszNGlPRFVxTEJZOGtTa29rNy1yN0ltRk1fSFNsS3VDVHJ6UFdOWm9jTENybm5FRW1JQXF3UUtfNGhrX3dxX1VOOThrTGJkeVFLeXdmemgyMVY3M2ZlN1NqMGF0OHZadzJQTHFpeDZSNnZObUlITmZpMUE2NFJPLWptX04?oc=5)
 
 ---
 

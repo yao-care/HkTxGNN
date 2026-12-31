@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Phenobarbital 的相關健康新聞報導。預測適應症 3 個。"
 permalink: /news/phenobarbital/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Phenobarbital 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Phenobarbital 有什麼相關新聞？">
-<strong>Phenobarbital</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Phenobarbital</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（19 則）
 
 ### [頭痛頭暈仍下田！77歲嬤跌落水溝竟是腦出血 醫籲「4症狀」快就醫](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91MzlGYkV5Y2h2RkUtOTZ0dWlUZHZJa1FJQUdYRDJyNEllUzNxTk1UTGZ1VjdiSGFpa2h0LVlqWnJjVDdneVhBR3lva1FuTGwwQ3YyM3Z3?oc=5)
 
@@ -224,16 +224,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「三叉神經痛」→ 預測適應症「三叉神經痛 (trigeminal neuralgia)」（L5）</span>
 
 來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01bllyd045eWxfTjRJaW1qaExFdVUwa05vZVVvVG5laU1DcVNfZDdjM3RsckdZVjczYVJxZ01tRjFWQVpCTWhpU0FsdDVraFRaVmtV?oc=5)
-
----
-
-### [冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛 - LIFE 生活網](https://news.google.com/rss/articles/CBMixgJBVV95cUxOcHhqdnE1TUk0VEhRSVRESVd3NllfNTFVQU9JU0thYTF5cTNWSXMtQ0RoV0ZWWnVPR2ZnOW9ia2RfeS1FMmtTTVlSVXNRSlB5TXh4czg0VHZYbHY3N3BiUS1pRGJqTDgxQ0dsUUw1NDZDLTR3YzBnLWN4V1IyNXR2dEZyVnZxR2s4XzQtZkJubDlIYzRMTGV6QWxGWnc4SnhxdGxlVUVZb2pTSUVEVUpONGZ5TkZMMEN5RkRvSzRSUTFIMmo4d1VmMmxsRzM0TXBRdWxpZDcwMWtTOE0zUC1FYm5raUZGa0JhZE5wWmllVkF1RDNJb2xaaVhaMHVoWjU4WEpieVBDVjB6eDVPUjZFNC0ySHdjaE1LZEFkRzEtdHBCY2FTZmdoMEIzMVk3XzNSN2NhbU5mbU1BZkFWQnNpeGtidGZlQQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">三叉神經痛</span>
-
-<span class="news-basis">對應：「三叉神經痛」→ 預測適應症「三叉神經痛 (trigeminal neuralgia)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixgJBVV95cUxOcHhqdnE1TUk0VEhRSVRESVd3NllfNTFVQU9JU0thYTF5cTNWSXMtQ0RoV0ZWWnVPR2ZnOW9ia2RfeS1FMmtTTVlSVXNRSlB5TXh4czg0VHZYbHY3N3BiUS1pRGJqTDgxQ0dsUUw1NDZDLTR3YzBnLWN4V1IyNXR2dEZyVnZxR2s4XzQtZkJubDlIYzRMTGV6QWxGWnc4SnhxdGxlVUVZb2pTSUVEVUpONGZ5TkZMMEN5RkRvSzRSUTFIMmo4d1VmMmxsRzM0TXBRdWxpZDcwMWtTOE0zUC1FYm5raUZGa0JhZE5wWmllVkF1RDNJb2xaaVhaMHVoWjU4WEpieVBDVjB6eDVPUjZFNC0ySHdjaE1LZEFkRzEtdHBCY2FTZmdoMEIzMVk3XzNSN2NhbU5mbU1BZkFWQnNpeGtidGZlQQ?oc=5) · [Yahoo新聞](https://news.google.com/rss/articles/CBMixwJBVV95cUxNRGdZeE1KeE5BYnRreE5Nd2VyRTlQWVVQSE5qT1Y2VnZjR015MG5IT0ZSRy1fNVZQdnFxSlB0alE2M1JlUlVqZFJ2dUJFZWZqaGptQVZHNUt3Nm1pSEFGR2E0bjVHWDdTVExYTVM5MjB2UkdDeGU2LUFqVExxeTgtaGlyZWxJY3d1b1hEMWFZb3dobXgtdXNzV0pQVGVvbWRacUFURXcwN0xhTWhoVHNoUVpHeWlhQm5GR2NseHA0R00xejFMeUFkb1daUG9VeGxuZ0RLRTJaRU44RWNaOGtFbkJyYWg1amVGMzl6b0RmRDhuM21kbkR6WDYwR0V6dmNWQ3dlZTRHTkRyRFJBOTNaVDYtNmZxa2tGZElmN1p4Q1F1dDE3bnVTLVFNemR3U0VQeUxGVmpFTmF2dnlWcDVYcDM1Q09tUDA?oc=5)
 
 ---
 

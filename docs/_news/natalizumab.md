@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Natalizumab 有什麼相關新聞？">
-<strong>Natalizumab</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Natalizumab</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（20 則）
 
 ### [討論牆 | 冬天好發季來臨 乾癬濕疹族群 泡澡比淋浴更適宜 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95S1RYLVhJaHVKbkVKNy1sSkRVRFVNRW9PSzZlMGhEMjBJSXk0bnBtLXZubEVDbmdGX2tlMzV2Qkh0YXlHVldHUjZtVXpXUUhkTW1wSVNCcFNrM1BUWWhvREp0QnM?oc=5)
 
@@ -236,16 +236,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「乾癬」→ 預測適應症「乾癬 (psoriasis)」（L5）</span>
 
 來源: [民視健康長照網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95dnpmUTNEZl9nLVhfbXhYQU9ZMk5zRFdVMHFiNDZhLTV2NU5zTm1mdm1USGtuUGJjTDV5Wk4taHcyZlJqVHA1aVhqZlNub3I3Y2l6czdTLU9vU3gyOXRaVk5IZ2w?oc=5)
-
----
-
-### [H.C. Wainwright維持Can Fite Biopharma Ltd ADR買入評級，關注銀屑病試驗進展作者Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1UekhzdC1yZ0hJdzM3UlI4dEdOdTc3NElQODAyWjR5SDdBRHo3ZXVSOGJoN1laYk9XQWFGdk1kdEE0eFIxTFFXSHVrLVFSNEszbUVfRlNVVG1mblVjQVZHUWItc2NILUV4TkIxdEpjWm51UFJv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">銀屑病</span>
-
-<span class="news-basis">對應：「銀屑病」→ 預測適應症「乾癬 (psoriasis)」（L5）</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE1UekhzdC1yZ0hJdzM3UlI4dEdOdTc3NElQODAyWjR5SDdBRHo3ZXVSOGJoN1laYk9XQWFGdk1kdEE0eFIxTFFXSHVrLVFSNEszbUVfRlNVVG1mblVjQVZHUWItc2NILUV4TkIxdEpjWm51UFJv?oc=5)
 
 ---
 

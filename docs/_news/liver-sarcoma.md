@@ -3,7 +3,7 @@ layout: default
 title: "肝癌 (liver sarcoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肝癌 (liver sarcoma) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
+description: "肝癌 (liver sarcoma) 的相關健康新聞報導。49 則新聞、3 個相關藥物。"
 permalink: /news/liver-sarcoma/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="肝癌 (liver sarcoma) 有什麼相關新聞？">
-<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>50 則</strong>相關新聞報導，3 個相關藥物。
+<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>49 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（50 則）
+## 相關新聞（49 則）
 
 ### [改寫肝癌「絕症」宿命 陳智仁教授：用新科技為抗癌路劃出終點線](https://news.google.com/rss/articles/CBMisANBVV95cUxNd3lvam9Hc2F5RWRGNFhza29MM3VMVXR6SGhKcFhLTDN5akdtd2tIUEpKcGhkODhSbVNlUFg5clRCNkM4QVlVdjg0T0c3OGpadWhvRGlzbmljZGI5MkphVHpVYnFvV19Tc1NOeDVpRDhqUjJDdXl3bUlrcVdfNkg0X3lhR1ljdXJPcUxjQ18yVTU1UEZqM1lKS2xWX194aVJFdGdzSE5RZUgtZnZyY0djdjZvMTkyc2J6eWw4MWFVSkxrVXloN3ZRMHVkNEJYcGdzWkpQQTJQVlZ1MzhuM3d1a19lTkktYXNMeXZrUlJsTDN1SjJOWEY2N0F5WWV4Y3JjQnVPa2JrVmc1bmxaS25FWkZ5NFdTaWV2NHBLUDR5di1iYmhDU1JmUTlBQ0tFc1l4QlRLaElfOF9GVVhwM3JBdXZfSThVLXVhY3U5VmloRXlxN3VfbTAwSHlCVm16ay1ZWU53R3FDYzVyTURrVTN5WmFCeFF0SURUeXB0eTZmOWhhXzNkTWFvem9lYmdmUExUSXB1aWJtMEtJZC1HM3FvTUpBOTktMjZvZnlhUEdMSzU?oc=5)
 
@@ -423,14 +423,6 @@ last_modified_at: 2026-12-31
 2026-12-04
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GN0RDNVMzYnIwSkhUQTloRy1vNFVScjhjYXA5c3BkX2JXSEVHTWRaOEFRdC0xNS14dWJKdDVCQUh6cWZCLW9fX244aDhiMk5OOWhz?oc=5)
-
----
-
-### [🎙️乙肝治療重大進展…這些患者可望「功能性治癒」降低肝癌、肝硬化風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhbFlqSmNWWE9yUGJHZjRQY2pEX0tTS3dDX2VQZGd3VDJFNVRwcWJ0NU1faG5sdVBTVldZcVMweVNqMnlnazlmaU1DWlVtWUtFYjFMVEhkZXRVVzB6MGtleVVn0gFnQVVfeXFMT2ZQUWVYSmRlTGFRUVNRX3BycTRsNEctTHIxU3RvbjNLQmR4RU51SkVxMmk3RUh5NGlrVHNtOHRHVWxsYTJtNmItMDJnQ1I5YUVFR2I1c3QxRFZIR0N6VWFwbG5lekhzMA?oc=5)
-
-2026-12-01
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhbFlqSmNWWE9yUGJHZjRQY2pEX0tTS3dDX2VQZGd3VDJFNVRwcWJ0NU1faG5sdVBTVldZcVMweVNqMnlnazlmaU1DWlVtWUtFYjFMVEhkZXRVVzB6MGtleVVn0gFnQVVfeXFMT2ZQUWVYSmRlTGFRUVNRX3BycTRsNEctTHIxU3RvbjNLQmR4RU51SkVxMmk3RUh5NGlrVHNtOHRHVWxsYTJtNmItMDJnQ1I5YUVFR2I1c3QxRFZIR0N6VWFwbG5lekhzMA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "糖尿病 (diabetes mellitus) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。34 則新聞、14 個相關藥物。"
+description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。35 則新聞、14 個相關藥物。"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 糖尿病 (diabetes mellitus) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="糖尿病 (diabetes mellitus) 有什麼相關新聞？">
-<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>34 則</strong>相關新聞報導，14 個相關藥物。
+<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>35 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（34 則）
+## 相關新聞（35 則）
 
 ### [糖尿病不只看血糖！研究：握力強心血管風險降最多32% - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZMU9DTkt1d0FRNlRENnNoYThfWGR4U1Z1bmRpSmIwV2ZSWDB1bnVzRXBSRXBLSjRXdzJoaXVQeHg2VllkdHZwakg4UEV4U2oyLTRLX3lFYUNjQVBpa3ZSdkpsVVR2OWxPSGRUWUk2Vk9vM3Q4LUlz?oc=5)
 
@@ -59,6 +59,14 @@ last_modified_at: 2026-12-30
 2026-12-28
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
+
+---
+
+### [健保明年元旦擴大藥品給付！ 糖尿病、血癌及腎臟病患者受惠](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBieTVRNjFuYlUyWkxHeV9Za21sR05tTVZDNG1oMEdKUkpzYUxNV2xwOGxiNHB5TDZUd004c3FLbG5Pc29XNjdkejRCQjZBd2VDQWU1OVBPUk9TdTRSOG16cXBFY08?oc=5)
+
+2026-12-28
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBieTVRNjFuYlUyWkxHeV9Za21sR05tTVZDNG1oMEdKUkpzYUxNV2xwOGxiNHB5TDZUd004c3FLbG5Pc29XNjdkejRCQjZBd2VDQWU1OVBPUk9TdTRSOG16cXBFY08?oc=5)
 
 ---
 

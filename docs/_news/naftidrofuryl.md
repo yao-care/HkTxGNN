@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Naftidrofuryl 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/naftidrofuryl/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Naftidrofuryl 相關新聞
@@ -34,6 +34,26 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 相關新聞（50 則）
+
+### [吞嚥困難治療再升級！門諾結合中西醫打造跨科整合照護中風後連喝水都會嗆！跨專業團隊攜手陪伴患者找回安心進食的能力](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wQUNUdVB0Z1VfdENGclhJRVlYOExXR1hBTXdFX3lZSnhCWi1VT09UQzVyT2w1ZFZucG56d1hPQWFYQlpoVURQM1R3QXNIelhfMEE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wQUNUdVB0Z1VfdENGclhJRVlYOExXR1hBTXdFX3lZSnhCWi1VT09UQzVyT2w1ZFZucG56d1hPQWFYQlpoVURQM1R3QXNIelhfMEE?oc=5)
+
+---
+
+### [中風後連喝水都嗆！門諾吞嚥治療升級 中西醫聯手陪患者重新學會吃飯](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NSjZzUE5leV9pREE2a2s5MGNlSXA0V1BpaUkxd0hPZEJzdklXMTFqTW44RXpXYXRwNzYwR3ZnVmpuaFNqSG5DUWpvRWd3dkpoRFEzVW1RU2F3dw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
+
+來源: [今日花蓮NEWS](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NSjZzUE5leV9pREE2a2s5MGNlSXA0V1BpaUkxd0hPZEJzdklXMTFqTW44RXpXYXRwNzYwR3ZnVmpuaFNqSG5DUWpvRWd3dkpoRFEzVW1RU2F3dw?oc=5)
+
+---
 
 ### [藝人Janet父親突然中風 友人發現一動作不對勁緊急送醫 | 中廣新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUR2hidC1HYjJJdzZBM0x2bmdYdkxUN2xLQmM2QURRdjFkZk9tbTRKb3pGcTFDNXc2cWo1RHJJb2pSc09ndm9xVG5CUXFDcEp4akJUR3JR?oc=5)
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeHhJZWtOU2FCVTIwaFNPOWFFc3hoSmxhSGFSZnAwOGVSNVM2Y0VXcG43NUZhU3hJZVluRGZyV3JFN0h2Vm02YWtPZW9oeFRzMGtGbzNMWnEzNXBfeEY1WGhLVFR4N3piOEtFRWZtdkxIZjRsYTk5NUZqTkVKUXNRZVdyYnRRUjQ4R0dnU3FoSGEzUQ?oc=5)
-
----
-
-### [冬天起床猛彈起隨時出事？防心梗中風必看「朝早5不急」](https://news.google.com/rss/articles/CBMiekFVX3lxTE1TZ1lPc0hwUm1sN19yblZVY0F2d0F5UU43b1JTWEZsM0ZwNkh0dHdRbml6SVRmVGVqakt6cDhxajlaUExCNWRtNzVOaUVBN0NreHc0X25PREVZN0psVTAxcGUtSWkyUWtqZUxiZGN4WHFEd3NkTlYzRF9B?oc=5)
-
-2026-12-21 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
-
-來源: [dotdotnews](https://news.google.com/rss/articles/CBMiekFVX3lxTE1TZ1lPc0hwUm1sN19yblZVY0F2d0F5UU43b1JTWEZsM0ZwNkh0dHdRbml6SVRmVGVqakt6cDhxajlaUExCNWRtNzVOaUVBN0NreHc0X25PREVZN0psVTAxcGUtSWkyUWtqZUxiZGN4WHFEd3NkTlYzRF9B?oc=5)
-
----
-
-### [天氣 | 梁榮武：冷空氣有「先頭部隊」 大風加劇風寒效應心血管病患者需慎防中風](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPc0g4MkVYTHVQQU9WMGJfWFR0aTFWSGJ1NkVBdEpRTDlOMFgydWYwVGx2WHpHWUtmTVduUUZRbnMxLTh6dFVUQTYtNDJHZDh6bTlhQzByd1hhSzN4TjNRLXB5T0htVjdSS2E2YUJNT0lfV2I1ZUo4UXR4bWVXR1dKZktWTGZhQXFKbG50RWZWd2Exa3VDX1Fyd2ZySHJReWd4b01ST3A1UFlMRnNtZnJ0T2g4Wk5RbVVkT0p0Q0E3NWxyTzk3RXl6dkZWNFVSaVpWYlNVdENNTTg5c0t0Q09oSk1xem9hajlYSG8xVU9WbklfSVVZXzRRekRCc3d6OUpVMnM1cTU0SjFvb1kwRFp2THd6NFhEWTZqRVdYVVd1NFA0WTBJTVFjYy13cmg5U3ViNUduVnczY2dyS29ZYVF0eW1JX0RCbXpUR3JhWEMxMC11VU9OdVhXMWFYOXhneWx6bm9GMg?oc=5)
-
-2026-12-20 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
-
-來源: [巴士的報](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPc0g4MkVYTHVQQU9WMGJfWFR0aTFWSGJ1NkVBdEpRTDlOMFgydWYwVGx2WHpHWUtmTVduUUZRbnMxLTh6dFVUQTYtNDJHZDh6bTlhQzByd1hhSzN4TjNRLXB5T0htVjdSS2E2YUJNT0lfV2I1ZUo4UXR4bWVXR1dKZktWTGZhQXFKbG50RWZWd2Exa3VDX1Fyd2ZySHJReWd4b01ST3A1UFlMRnNtZnJ0T2g4Wk5RbVVkT0p0Q0E3NWxyTzk3RXl6dkZWNFVSaVpWYlNVdENNTTg5c0t0Q09oSk1xem9hajlYSG8xVU9WbklfSVVZXzRRekRCc3d6OUpVMnM1cTU0SjFvb1kwRFp2THd6NFhEWTZqRVdYVVd1NFA0WTBJTVFjYy13cmg5U3ViNUduVnczY2dyS29ZYVF0eW1JX0RCbXpUR3JhWEMxMC11VU9OdVhXMWFYOXhneWx6bm9GMg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Travoprost 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Travoprost 有什麼相關新聞？">
-<strong>Travoprost</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Travoprost</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-30
 <li>arterial thoracic outlet syndrome</li>
 <li>venous thoracic outlet syndrome</li>
 <li>neurogenic thoracic outlet syndrome</li>
-<li class="indication-matched">vascular disease<span class="indication-tag">📰 血管疾病</span></li>
+<li class="indication-matched">vascular disease<span class="indication-tag">📰 血管病</span></li>
 <li>angiodysplasia of stomach</li>
 <li>blue toe syndrome</li>
 <li>lymphangiectasis</li>
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（45 則）
+## 相關新聞（44 則）
 
 ### [寒流襲心血管疾病風險增！國健署提醒護心4招 保暖.洗澡.三高要注意](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1YVB3Y1o3OUFzVVZHc21DdjNiNm5jSC10eENNakdKcEJvZTFPX241VHVadDdrZXFTSHJCdGU2cHFGb193NUZRQWdUVUNfV1M4eUVoWW1ZMA?oc=5)
 
@@ -481,16 +481,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「青光眼」→ 原適應症</span>
 
 來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMitARBVV95cUxNdFNyQ3g4U3Q4SHJ5VnhUUV9Zcnhqb0tMNm9yMjVxSWNEX1BkTHFkaW1odUpXQmJuYkpkOWRXajJscmxsTXZxSnlpcGhvcUxsS1RfdUZiYy1qdE5NNjVseHBjSVlQa1ZTT0g2U2VnNTZjWDVXMzM4ajc4VG50Z3lRc3lBcVloNlRYa0JTbkFCMDNKZnAtVWZBSndRc0lrVnBNLThrMUlKeHYwZmtUVTQ3a2pQVERCd2xlX3hOTTJwcHNOd2lpeXFhUTZUNldzNTVTODE2Q0tUaENkRGphSTdlQWFFeUljU19xSXRPaGhUZjFHc0V6OWRHWGUyX0lCY21mTGx4THUwM3hRdTBtbWkxUmswNFdjbkpCV0U2aDVMMl9MemY0empOSHd1azRkUEl1NWhVRHRKZXlwNkotY2lueWpJdFlkWFlUZ2R4dWhlUVVxWkRETlV0TE8wQlNHRXZfNjRLQWo1VVFsTUt0Q2Z0NUtCZHYxWjdidGZDeTdDckVETEFmWGJMTkRreFhNblNHRWZjN295cVBHemg1MnlQbmRMOFBobHR4SEhOMW5OUzNUaWxiMS1qSS1aUHk0STI4MXVuRzB3TGdqdVpZT1dsa0Niem9BQ3RtZXBjaG5MWTVmeGdpNEdVYVpPVEVSMkV0Zl9nalI5aHZsSm5WQTBBeDJUSmpLYXpfQzlTaFpkZkNaeW9DSkIwajJoWXp6aEdfQ0VfNlhvN3FvTGwtYTlWWEZxdUc?oc=5)
-
----
-
-### [【心血管疾病】醫卓所推臨牀指引：慢性冠心病先用藥改生活習慣 忌直接「通波仔」](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">冠心病</span> <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
-
-來源: [明報健康網](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
 
 ---
 

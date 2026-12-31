@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ramipril 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/ramipril/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Ramipril 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Ramipril 有什麼相關新聞？">
-<strong>Ramipril</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ramipril</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（34 則）
+
+### [影音／小港無號誌路口計程車撞飛八旬翁！ 手腳骨折顱內出血送醫](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBta05mRHpMa0x3c3ZzaFFzcENZZnNlcjYtZDZ2QlNhTFM5Q0JtdWllTmV5RnZmbjFxZmJsM3M4YkVZZkdaRk5JQi1nOVJGdW8?oc=5)
+
+2026-12-31 <span class="news-indication-tag">顱內出血</span>
+
+<span class="news-basis">對應：「顱內出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBta05mRHpMa0x3c3ZzaFFzcENZZnNlcjYtZDZ2QlNhTFM5Q0JtdWllTmV5RnZmbjFxZmJsM3M4YkVZZkdaRk5JQi1nOVJGdW8?oc=5)
+
+---
 
 ### [中醫大新竹附醫榮獲國家新創獎 AI完成腦出血量化分析](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KOGpMZXZ2NHFSY3ZWLVRRMzdLRWRmdnlLNDRGdDREZEVKWk8wVWFmNFFlNkZFVHljRGxncVFmXzFKMERUUWctZXlYamFPbWVrT3c?oc=5)
 
@@ -130,6 +140,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「腦出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
 
 來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdmRRNHY4YktNTGpMX0lfdWFtaGUtMHN2T0w5STVMOUM3RURYVDZxYXVveFNSNjQ4d1BDeG5fbzh6aGRyQ2xwSzdXeXpTb0hCc2dwcXZiOE9sTFUxRVQtU1BMdnFFVllabXVROFhIM2tZaWxzM1V1YUFSNEJkM2FqRUV2REliSThpblE?oc=5)
+
+---
+
+### [討論牆 | 酒測0.3還硬騎！機車撞輪椅雙雙倒地 老婦顱內出血 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaSUJJZmkzN1ZHNEF3Mkd1QUNva0ttWlctU3FkN1Z0TExhZDJlZHJ4ak41X0hUNUZxX2NYYjBqQ2dRbGR0a0ZaZzE4Z3ZZTzU4VzhOWGdtcFdDT29FZGtYNUx5YlA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">顱內出血</span>
+
+<span class="news-basis">對應：「顱內出血」→ 預測適應症「顱內出血 (intracerebral hemorrhage)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaSUJJZmkzN1ZHNEF3Mkd1QUNva0ttWlctU3FkN1Z0TExhZDJlZHJ4ak41X0hUNUZxX2NYYjBqQ2dRbGR0a0ZaZzE4Z3ZZTzU4VzhOWGdtcFdDT29FZGtYNUx5YlA?oc=5)
 
 ---
 
