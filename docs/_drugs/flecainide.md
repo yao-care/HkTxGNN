@@ -72,7 +72,13 @@ TxGNN 模型預測它可能對**中風 (stroke disorder)** 有效，但目前只
 
 | 試驗編號 | 階段 | 狀態 | 人數 | 主要發現 |
 |---------|------|------|------|---------|
-| [NCT05213104](https://clinicaltrials.gov/study/NCT05213104) | Phase 3 | 進行中（已停止招募） | 186 | 評估 Flecainide 能否降低卵圓孔未閉 (PFO) 關閉術後的心房心律不整風險。族群與隱源性中風相關，但終點為心律不整，對中風только間接支持 |
+| [NCT05213104](https://clinicaltrials.gov/study/NCT05213104) | Phase 3 | 進行中（已停止招募） | 186 | 評估 Flecainide 能否降低卵圓孔未閉 (PFO) 關閉術後的心房心律不整風險。族群與隱源性中風相關，但終點為心律不整，對中風只有間接支持 |
+
+<!-- review:begin hk-lang-20270101-flecainide-1 -->
+
+> **查核更正（2027-01-01）**：原文為「[NCT05213104](https://clinicaltrials.gov/study/NCT05213104)／Phase 3／進行中（已停止招募）／186／評估 Flecainide 能否降低卵圓孔未閉 (PFO) 關閉術後的心房心律不整風險。族群與隱源性中風相關，但終點為心律不整，對中風только間接支持」。更正：正文混入了本站語言以外的字（產生報告時帶進來的）。只改寫法，事實、模型預測、證據等級與決策都不動。依據：[本站語言設定 HkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/HkTxGNN/blob/main/docs/_config.yml)；[正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn)。
+
+<!-- review:end hk-lang-20270101-flecainide-1 -->
 
 ---
 
@@ -181,6 +187,7 @@ TxGNN 模型預測它可能對**中風 (stroke disorder)** 有效，但目前只
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: flecainide acetate prescribing information, Amneal Pharmaceuticals of New York LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee9595d5-08a1-4529-9215-ddc3c7f929c4) |
 | 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 6 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2027-01-01 | [NCT05213104](https://clinicaltrials.gov/study/NCT05213104)／Phase 3／進行中（已停止招募）／186／評估 Flecainide 能否降低卵圓孔未閉 (PFO) 關閉術後的心房心律不整風險。族群與隱源性中風相關，但終點為心律不整，對中風только間接支持 | 更正 | [本站語言設定 HkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/HkTxGNN/blob/main/docs/_config.yml)；[正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 
