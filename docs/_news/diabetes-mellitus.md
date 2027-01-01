@@ -3,9 +3,9 @@ layout: default
 title: "糖尿病 (diabetes mellitus) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。35 則新聞、14 個相關藥物。"
+description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。36 則新聞、14 個相關藥物。"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 糖尿病 (diabetes mellitus) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="糖尿病 (diabetes mellitus) 有什麼相關新聞？">
-<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>35 則</strong>相關新聞報導，14 個相關藥物。
+<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>36 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,21 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（35 則）
+## 相關新聞（36 則）
 
 ### [糖尿病不只看血糖！研究：握力強心血管風險降最多32% - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZMU9DTkt1d0FRNlRENnNoYThfWGR4U1Z1bmRpSmIwV2ZSWDB1bnVzRXBSRXBLSjRXdzJoaXVQeHg2VllkdHZwakg4UEV4U2oyLTRLX3lFYUNjQVBpa3ZSdkpsVVR2OWxPSGRUWUk2Vk9vM3Q4LUlz?oc=5)
 
 2026-12-30
 
 來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZMU9DTkt1d0FRNlRENnNoYThfWGR4U1Z1bmRpSmIwV2ZSWDB1bnVzRXBSRXBLSjRXdzJoaXVQeHg2VllkdHZwakg4UEV4U2oyLTRLX3lFYUNjQVBpa3ZSdkpsVVR2OWxPSGRUWUk2Vk9vM3Q4LUlz?oc=5)
+
+---
+
+### [元旦健保擴大4項用藥給付，哪些病人適用？妊娠糖尿病產後可追蹤3年](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IYmRDanR1eldLeXVGb202TEU2WlhFam9qRlNHblprWlBaNUhyNndmanUzQWp1ZGgzQnFtd0Nrb2syc0xCbU04M2RJbjBtZjNIQXc?oc=5)
+
+2026-12-29
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IYmRDanR1eldLeXVGb202TEU2WlhFam9qRlNHblprWlBaNUhyNndmanUzQWp1ZGgzQnFtd0Nrb2syc0xCbU04M2RJbjBtZjNIQXc?oc=5)
 
 ---
 

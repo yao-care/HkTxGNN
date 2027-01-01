@@ -3,9 +3,9 @@ layout: default
 title: "精神病 (psychotic disorder) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "精神病 (psychotic disorder) 的相關健康新聞報導。12 則新聞、2 個相關藥物。"
+description: "精神病 (psychotic disorder) 的相關健康新聞報導。11 則新聞、2 個相關藥物。"
 permalink: /news/psychotic-disorder/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # 精神病 (psychotic disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="精神病 (psychotic disorder) 有什麼相關新聞？">
-<strong>精神病 (psychotic disorder)</strong> 目前有 <strong>12 則</strong>相關新聞報導，2 個相關藥物。
+<strong>精神病 (psychotic disorder)</strong> 目前有 <strong>11 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（11 則）
 
 ### [馬偕醫大培育醫師科學家 探索抗精神病藥物心血管毒性新機轉 跨領域轉譯研究登國際頂尖期刊](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hTkhWRHRreGh2WEE5dkIyRk1lcVNDTWR4eHNLY2dNa3RWTTFDbzRIeE9GM0twbmRSaDQ5U0Q2VHRuNlF5MFV1cElR?oc=5)
 
@@ -117,14 +117,6 @@ last_modified_at: 2026-12-30
 2026-12-05
 
 來源: [dotdotnews](https://news.google.com/rss/articles/CBMiekFVX3lxTFAyRWg0MEJnNDBscDVVM1ZTX2RjTjNfZWkwS3dYMEFIcHBlYVBjMFZnMnZidVhMS3VfakdlaDFubEI5aFNVWEp0NmdvbnR6LUpUa1dqczFMallELTVDZ3lPQTJucWhyUFBnbkJpM05DeDRCZmxXLUk1TXJB?oc=5)
-
----
-
-### [重慶婦女遭強送精神病院947天 提出上訴](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FWTdPblJFQU5RbS16N0d5cGVSWUwwTkM0TjNpUml6Nm9HTnBqVmVEQUlQbE0wd1pnaVhRVGVwMUY2b2dmcmtMdEdsVzRBM2xNVS1mZGdQVjVVOVRBcTZ4ZdIBZkFVX3lxTE1WdTN1cG96Q1A2bjBad2V4QzFPcFNPVFh5OGZWU3ljTUZVWkVoSTV4RlozcGtrekpST0wxbkZSTHRLUjFrYzV2c25PdmwwSHJKN0FBN19pTjNyOHdDODVLbVFhUUhVZw?oc=5)
-
-2026-12-02
-
-來源: [大紀元](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FWTdPblJFQU5RbS16N0d5cGVSWUwwTkM0TjNpUml6Nm9HTnBqVmVEQUlQbE0wd1pnaVhRVGVwMUY2b2dmcmtMdEdsVzRBM2xNVS1mZGdQVjVVOVRBcTZ4ZdIBZkFVX3lxTE1WdTN1cG96Q1A2bjBad2V4QzFPcFNPVFh5OGZWU3ljTUZVWkVoSTV4RlozcGtrekpST0wxbkZSTHRLUjFrYzV2c25PdmwwSHJKN0FBN19pTjNyOHdDODVLbVFhUUhVZw?oc=5)
 
 ---
 

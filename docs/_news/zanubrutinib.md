@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Zanubrutinib 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Zanubrutinib 相關新聞
@@ -40,6 +40,66 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（50 則）
 
+### [宇越生醫申請創新板上市 持續CAR-T淋巴癌二期臨試布局 - 01 today!](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zMWxzbWcwSkwybDkwVTdCQ1ppdWN4QjVISnY2bUxKSDZoLXdvVzRFc2JhVEJEdkNMR0VfWWs0UzNGUnZISmNzT1FOOA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 原適應症</span>
+
+來源: [01 today!](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zMWxzbWcwSkwybDkwVTdCQ1ppdWN4QjVISnY2bUxKSDZoLXdvVzRFc2JhVEJEdkNMR0VfWWs0UzNGUnZISmNzT1FOOA?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yYllGODJVZ1lMcHRoRWZMRWtscTVmWjlEWVdzNkpDMnpQc2l5NXMyYS1qdFZKVDVYWWNYUW9mR0QtLWRISGtUNkpaZzRvTXFwcWc?oc=5)
+
+---
+
+### [討論牆 | 80歲名導吳宇森抗癌近況曝光！醫曝：這款淋巴癌專挑中老年人 發燒已是晚期 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yYndVd2JQeEY3TGhhbkhyaE9mTFAzQzJoRmdhX2dNUlNiQl9IVFdqUk8xalZ5U3JoSFV6cm9MejRuV1BfbnJtcVhmRXZqM0FGYjBVTl9rSFRKMFhjQmVJMWswZ3c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yYndVd2JQeEY3TGhhbkhyaE9mTFAzQzJoRmdhX2dNUlNiQl9IVFdqUk8xalZ5U3JoSFV6cm9MejRuV1BfbnJtcVhmRXZqM0FGYjBVTl9rSFRKMFhjQmVJMWswZ3c?oc=5)
+
+---
+
+### [宇越生醫申請創新板上市 持續推進CAR-T淋巴癌二期臨床試驗布局](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IT3JURXNlcnNaQmhYM2Y2UkI0VG9pcHQtTVRVZmdaRmxKOXVOck9nOElYMGxHcVhiNjh1TS1hNFItdjRGQzcyOU50c3NCUl9PYlE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 原適應症</span>
+
+來源: [E創傳媒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IT3JURXNlcnNaQmhYM2Y2UkI0VG9pcHQtTVRVZmdaRmxKOXVOck9nOElYMGxHcVhiNjh1TS1hNFItdjRGQzcyOU50c3NCUl9PYlE?oc=5) · [經濟日報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NWlExeTh4RVZua2tfNlg1dnpsY2VnaXlnTVlNQXdNX2FtUFVPWkJpY3JlSDg4eVhSd28zTVN3NmlmRy15Y3FERTBIQVpCRFZqU2RpNzNCREpDUWM?oc=5)
+
+---
+
+### [80歲名導吳宇森抗癌近況曝光！醫曝：這款淋巴癌專挑中老年人發燒已是晚期- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lR1JCWFc1ajF4bDBWbmlwd2pNUEw1dVBKYlpUTmYzNDVpbzJPeWJMSmdLNFJoOG9kWU9vU2lWZ3N0dWFueVhQLVJiUDdmWDZHMVB5bWt3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lR1JCWFc1ajF4bDBWbmlwd2pNUEw1dVBKYlpUTmYzNDVpbzJPeWJMSmdLNFJoOG9kWU9vU2lWZ3N0dWFueVhQLVJiUDdmWDZHMVB5bWt3?oc=5)
+
+---
+
+### [大B細胞淋巴瘤約占成人淋巴瘤一半！醫揭好發族群、症狀及治療方式](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGZE1Vcm9KOHBSbTJNZHMtakhhcEYwMzZkMFhwUGZ6N1VaYURPTmg5YkpJaDRlV0JxYmhRQVlTcUNuSlk1cW5ISFB3VmdvZ3FRem5WSWJn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGZE1Vcm9KOHBSbTJNZHMtakhhcEYwMzZkMFhwUGZ6N1VaYURPTmg5YkpJaDRlV0JxYmhRQVlTcUNuSlk1cW5ISFB3VmdvZ3FRem5WSWJn?oc=5)
+
+---
+
+### [淋巴瘤治療新契機！ 元旦健保擴大給付，5年無惡化存活率近65%](https://news.google.com/rss/articles/CBMiUkFVX3lxTE00a3N5NFctcHEyc3lYSTB0NFBiNk1YUXYzYVVHZHZVa3YtMnVHYXlUT3lDbFlJaUFMZWRlcy1RbTlocEY1UlQ4RDN2cVN0QTB1VlE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE00a3N5NFctcHEyc3lYSTB0NFBiNk1YUXYzYVVHZHZVa3YtMnVHYXlUT3lDbFlJaUFMZWRlcy1RbTlocEY1UlQ4RDN2cVN0QTB1VlE?oc=5)
+
+---
+
 ### [淋巴瘤治療新契機！ 元旦健保擴大給付，5年無惡化存活率近65% - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPUkdFcTB4UTc0U0hwLUZXY0ZCSDlWaUVKTEVpNVZaQUZxZzVvUFFvN3RBdjhTVFlUU3VSd1JvZmYybDJxZGh2X2NwZmVhdDN1OFhscTUxSDBfbGl5NVUyQm5Ic21ULTdhbHpPWXFPRXVLdW9KN1NEMXgzS2FXSDh3dm9OVW1hLTNfamNTQUgydWhvQVBHMExsNEwyOTlUN1JwT3FnT2pnLTh4elJqOXBvQ0VfTVBSeVhRVUcyQ044eTBJNGhiTUh2U3B0N2hrdFk0NmxEaDYxdzJCUHpUNjJyaTZHY21tMmg1eDFLSkVoYmp6WnJRd0FmN2dyb0pnRV9veDVYcVVSeVYtWjZJLUhXTEU3Z2ZvZy0wQU9VdkRGRTkwaWowZ1pQVC1vZEhEN0pHeEV0a3IwTUpQMW1IV3Z4NzR6RFlucDduaHk3YmlINU9NWmVUV0VJdGRSTjNYMER3OXpXRXFVbFFraGJOOUE?oc=5)
 
 2026-12-30 <span class="news-indication-tag">淋巴瘤</span>
@@ -57,6 +117,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOYWhCZUFxZWFmSHBfNWpxdmFja293QlJNNmwxbjVPZ21pTFl5bGtObVcxalRCNTR6ZE5vSUh5T3hZOEJwOGp3Vml6LU84bXEwSktyMThZZUFDMFZ1Rk1qblJjTWVoajNYamQtS2FNRGp5a0xiQlFscWVUaHpfeks3OVpjb0tuYzZhNWQ0T3VWXzh6MWpTQnFIUi1sdUZZNkpYbzQ0Zi0yM0g2SkJGS3YzYk96QjZjNmp6VmE2dmlHaUtEa3ZnZklGXzVMU0tJTG8zb0xiRTlnZHdtV3NPMGRnNUFoSTFsVWdLYmtrc3JIN19DRnNkdHlUT3RHYk9mWFQyV1RvRy1jSUttSDFNMHZYQzRtQTRSVmxTSUM4SVJKak1NajRYX1hkSGZ2RXExSHpILVhNV1hZd053Q0pRdmRwUEFOZEhDbF9fMUFaNlpRME52bUdzcVJGMVUyYW9DOUhhVnpNRDhhaU5uRGJGd1ZEQnBsVDJHV0JOa29CS2FGLUhQY3FVX0xEYkZhZw?oc=5)
+
+---
+
+### [印度批准學名藥 Ibrutinib 上市 助血癌病友取得標靶治療 - LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxPUTM2NTZ2T2ZlY2NlcVN5LU1BUnNQQ3VyMHJaRnV6WHZwdXFsWE84Y091aUhsU3ItOEdoM1FHSXdTQlpQZThQZl92eWJ1cVJIYTQzbkpldkZ3aGY4UklEOXpKLS1RbXNFV2dXNkE0Q0M1T2lWZDdMMnE0UmFnT3JjV05oYUlTWTdnb1NkeFJnVlBNYTBNZ2g4cXlaMVdfUHNTaW1xQ0dsS3lQclpFSFU4Qkt4WVlScnJEM3lmNUxfUUFrNWFac0E3ZE5tcFpGZGNZNjR6UVRPSlBRRDJqY3dzMzhHQlFEek0zQkUxYi1IakllT2hZMzRjSUtJVUt6SGxUN0tORzcwMUFJR09pSEdWY1hCVzQ3SWFJMUsyUnBpbWc0MkhDaWZBSC1TMVA5cDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxPUTM2NTZ2T2ZlY2NlcVN5LU1BUnNQQ3VyMHJaRnV6WHZwdXFsWE84Y091aUhsU3ItOEdoM1FHSXdTQlpQZThQZl92eWJ1cVJIYTQzbkpldkZ3aGY4UklEOXpKLS1RbXNFV2dXNkE0Q0M1T2lWZDdMMnE0UmFnT3JjV05oYUlTWTdnb1NkeFJnVlBNYTBNZ2g4cXlaMVdfUHNTaW1xQ0dsS3lQclpFSFU4Qkt4WVlScnJEM3lmNUxfUUFrNWFac0E3ZE5tcFpGZGNZNjR6UVRPSlBRRDJqY3dzMzhHQlFEek0zQkUxYi1IakllT2hZMzRjSUtJVUt6SGxUN0tORzcwMUFJR09pSEdWY1hCVzQ3SWFJMUsyUnBpbWc0MkhDaWZBSC1TMVA5cDA?oc=5)
 
 ---
 
@@ -90,6 +160,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [藥捷安康(02617.HK)TT-01488片套細胞淋巴瘤聯合療法中國臨床完成首例給藥財經新聞Financial News](https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1V3N0pCVmdHV1JubTJ4TzJMdUlUamlzYU5uenRNQkI1Y2dqZlh4TTRKYnRqMjVQdkZnYXBnckJTVUV2QTFQRHJTNFVTUHlLemhPSUEwSEFmYnlqLUlKZlRHbHp1bmJzNUt1aHVXekY1VVJnNDdsT1pmeUJuTXNVN3ROUXpYTERTbXNrXw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">套細胞淋巴瘤</span>
+
+<span class="news-basis">對應：「套細胞淋巴瘤」→ 原適應症</span>
+
+來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1V3N0pCVmdHV1JubTJ4TzJMdUlUamlzYU5uenRNQkI1Y2dqZlh4TTRKYnRqMjVQdkZnYXBnckJTVUV2QTFQRHJTNFVTUHlLemhPSUEwSEFmYnlqLUlKZlRHbHp1bmJzNUt1aHVXekY1VVJnNDdsT1pmeUJuTXNVN3ROUXpYTERTbXNrXw?oc=5)
+
+---
+
 ### [藥捷安康(02617.HK)TT-01488片套細胞淋巴瘤聯合療法中國臨床完成首例給藥](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1A2RksxbkZSdVJDSjFxdmRDeTYyN3hZZkxEWVpjREpRUnlGRzY1ZUhrS1NmMTd0d3pUOFdZMXpoQ0FrTXN4Y0FLWjJtWnR5WGF6ZEVndldDNTVNTzBYTHpfcVB0UGxlNkN1N3RKVm44VGx6NzdKZlFDU0lFRzdVcTJmYWg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">套細胞淋巴瘤</span>
@@ -97,6 +177,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「套細胞淋巴瘤」→ 原適應症</span>
 
 來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1A2RksxbkZSdVJDSjFxdmRDeTYyN3hZZkxEWVpjREpRUnlGRzY1ZUhrS1NmMTd0d3pUOFdZMXpoQ0FrTXN4Y0FLWjJtWnR5WGF6ZEVndldDNTVNTzBYTHpfcVB0UGxlNkN1N3RKVm44VGx6NzdKZlFDU0lFRzdVcTJmYWg?oc=5)
+
+---
+
+### [韓國AbClon CAR-T「NespeCell」復發性淋巴瘤二期臨床完全緩解率67%，優於現有治療藥物 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE15M2tQSVNqcV9SN1BQYW16R2tBR3ZxWGdQMlV0VzZ2SEQ0Qmw4b3kwcldFOTU0VFBDd2d1NXRYYTU1aHVFTlBralNwdV9neTZfWmkwdWZVa2F1dHNrbkYxT2psWWxxV2w3R0czc3I5Q1NLU0FaZklnWERR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE15M2tQSVNqcV9SN1BQYW16R2tBR3ZxWGdQMlV0VzZ2SEQ0Qmw4b3kwcldFOTU0VFBDd2d1NXRYYTU1aHVFTlBralNwdV9neTZfWmkwdWZVa2F1dHNrbkYxT2psWWxxV2w3R0czc3I5Q1NLU0FaZklnWERR?oc=5)
 
 ---
 
@@ -447,96 +537,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「淋巴癌」→ 原適應症</span>
 
 來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMi-wNBVV95cUxNNTNNWmVCZTE2d0hvNUItUmx2Y1NtOG42NW9NVllaZVVYdkF5SlF1dWl4RnlGdTlxeEpKMVBoOE5kQl8tWWFoLVV2ajltU1J6czVBVk1mTVFoQktTZU1zcEI1MDh2NmR4QklqRG1xRGhkSHIyWkh6VElWOVpxQ0VFblQtMjEyekRSTVotdzFEXzNqR204U0hWemNTT3JfWUZzem9Vek5DcjVwQU05QTF2VTZTeFlMeDlpQjBiYlVzd2V1RHEtb1JEOFQ2REdqLTNBYk91T09xU1UzTEJLc2RFUkxPb2FOTmFJWmU2emJLb253Wmp3Y0l1UktzQWh1YUZOeEJQNDZPeDFrVTlJQzVtWjhhNzJDakpZNU9BWXpCRFljZHlpeG9KLUhLcUxZblBnbjZEa2NKN1BNQmk5V2ZUUmRXcXdLSDRHd2wzMVhJbjdUY1ZBY2ZjczlPS1VLYjRUdVljVlVudmp1SmV2Z3JucXJMTnZPMlF5endPVGxUN1JGUm9rZ0FXSldBN19SSlp3MFVTZk4yOV9Sb1Nxbkw0OGlMSUNMYXR5RGJjOWg4SERpZmNPektUdlFMekYtY0FxakN3UXJNRU52bUl3U3BibEp4VGpDVFFwQXFKRURPbjJGZEtPMG5scEc1eXA2aExCcGU0Z0Q1TnZHdlk?oc=5)
-
----
-
-### [淋巴癌｜每周跑48公里仍患癌 31歲馬拉松健將小腿痕癢誤當敏感 拖延1年確診「沉默的癌症」 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sVjBaeWFQRVc3ZmIyRlNJZkV5MHZ1aHFSZkV1SFBoWFpfUExGV0F2MklKV0hGZ2QxSnAxcFpfSEF5eEdJVW1QNDdrOA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">淋巴癌</span>
-
-<span class="news-basis">對應：「淋巴癌」→ 原適應症</span>
-
-來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sVjBaeWFQRVc3ZmIyRlNJZkV5MHZ1aHFSZkV1SFBoWFpfUExGV0F2MklKV0hGZ2QxSnAxcFpfSEF5eEdJVW1QNDdrOA?oc=5)
-
----
-
-### [上個月還好好的，突然確診白血病！莫名瘀青、突然很累別輕忽...醫揭血癌4大類型與治療差異](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuaHhQNlBUZkt4ZTFFUmhkZnVlSWZoZUtGLTNGZXc5YmI4Tll5d2RLZ0hiZjNRY0p1SjJCSkFBZnFlRm9iR2paSUVwaGpabGNFYWs3a0pUbWVxd0tmR29adnRGd09JNGY2cnc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuaHhQNlBUZkt4ZTFFUmhkZnVlSWZoZUtGLTNGZXc5YmI4Tll5d2RLZ0hiZjNRY0p1SjJCSkFBZnFlRm9iR2paSUVwaGpabGNFYWs3a0pUbWVxd0tmR29adnRGd09JNGY2cnc?oc=5)
-
----
-
-### [百濟神州血癌藥三期試驗告捷 疾病惡化風險大降43%攻一線治療 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxQdlJYY3p5ZDFrUlZxbjFnb3hOODFJMlZ5NVg4dlJwdGJpNWotQXQzbER3amRKNVVxZV9VMTdNVU5lczd4eGJRcDM5bGt6VmdYWEZHS29tYUdhSjIzdXVxbFBiTm13aldBZ0VWWGhLa2daZVFqaHNPcTB0S2hzaFJXblZVOW1TZjBoTFRmc2NGeDVzdmN0Z0x1bXkzUGtLcWJ1Nk53VEhaZC1VQVVaU09sTDZlbWpiaDV4SHNFdkxUQzF5ZDMzXy1FalY0THBuV09wcDA5VWd4V0Zmc1RybE5GVVFTYXBCT2EtRm9HZ3BvdjFxSGVIcmVCZy1sc2s2WUtJWW9JWmhicktiWkJFRnpFSmJrQXQ1ZjdFR1RRbWpHWDFYV0liVzVTNjhFQ245UHVsZnZNcjNSc0hrQXFVX3JBTkptMVNUYjVjNlNwWmV3VXc0ME1qTzRmMmZmSEtFQVo1UjZnR0JNU3NBdkNLNjhRYkp5My1LVTc5VzZlaTYyVmhISmM?oc=5)
-
-2026-12-20 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxQdlJYY3p5ZDFrUlZxbjFnb3hOODFJMlZ5NVg4dlJwdGJpNWotQXQzbER3amRKNVVxZV9VMTdNVU5lczd4eGJRcDM5bGt6VmdYWEZHS29tYUdhSjIzdXVxbFBiTm13aldBZ0VWWGhLa2daZVFqaHNPcTB0S2hzaFJXblZVOW1TZjBoTFRmc2NGeDVzdmN0Z0x1bXkzUGtLcWJ1Nk53VEhaZC1VQVVaU09sTDZlbWpiaDV4SHNFdkxUQzF5ZDMzXy1FalY0THBuV09wcDA5VWd4V0Zmc1RybE5GVVFTYXBCT2EtRm9HZ3BvdjFxSGVIcmVCZy1sc2s2WUtJWW9JWmhicktiWkJFRnpFSmJrQXQ1ZjdFR1RRbWpHWDFYV0liVzVTNjhFQ245UHVsZnZNcjNSc0hrQXFVX3JBTkptMVNUYjVjNlNwWmV3VXc0ME1qTzRmMmZmSEtFQVo1UjZnR0JNU3NBdkNLNjhRYkp5My1LVTc5VzZlaTYyVmhISmM?oc=5)
-
----
-
-### [中大研究 | 慢性髓性白血病一線藥物的血管毒性，與一種膽固醇調節蛋白有關](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMNVVBUjZDT0JnekowWm5aanc5ZDA1UC1BcGY1Yk9LTUdDT3oxNlhJV0p0YmZOTkZMSWpIaEFRamg5TzJFLUdRa3FFUmo1RjQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMNVVBUjZDT0JnekowWm5aanc5ZDA1UC1BcGY1Yk9LTUdDT3oxNlhJV0p0YmZOTkZMSWpIaEFRamg5TzJFLUdRa3FFUmo1RjQ?oc=5)
-
----
-
-### [血癌新療法陷財務毒性 四成患者治療前已背沉重負擔 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNSHh3WWdqZUd2RXpZYms1Ymd6X1E1X2pCX3Zzb2xsb1VwNU9SQUYwN000cm5KcThldXB6OUJPakRaZFlxS1NkakVCTDB4UTQ5ZHJXdTBjV0lCbkJKM2VRcGIwR19IWDJiZFJlRnJTM1RZbG5zZlJnQ005RUg4UWhVLUt3cnphMTdhUTJkdXFTb2VzOFkyTllaeGtCS2ljNWcyUElwTnpNVHlNSFFULVdfZGV4SDA3MldjU0Y0OERUby1QcWlGUjEwOURNdC1hMXl0bzZfb3NyUWNqbjBiQ2YtR3VtTHdlSWZLY2lHQ2lRclNUMm9ubmVwU3dpUkNMeHhMdkJQQVR4MTlEMEdNT20zMWo3Q0Rsd3dQOXpyRzNla1BXaGtSUUloWk5qVUZmR1VtV2lpUExmY2J0X1NCMHdPcmpxUmJ3blBMRnBqcWh1WEZnZkJ4ZzMxVWZTYXo?oc=5)
-
-2026-12-18 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNSHh3WWdqZUd2RXpZYms1Ymd6X1E1X2pCX3Zzb2xsb1VwNU9SQUYwN000cm5KcThldXB6OUJPakRaZFlxS1NkakVCTDB4UTQ5ZHJXdTBjV0lCbkJKM2VRcGIwR19IWDJiZFJlRnJTM1RZbG5zZlJnQ005RUg4UWhVLUt3cnphMTdhUTJkdXFTb2VzOFkyTllaeGtCS2ljNWcyUElwTnpNVHlNSFFULVdfZGV4SDA3MldjU0Y0OERUby1QcWlGUjEwOURNdC1hMXl0bzZfb3NyUWNqbjBiQ2YtR3VtTHdlSWZLY2lHQ2lRclNUMm9ubmVwU3dpUkNMeHhMdkJQQVR4MTlEMEdNT20zMWo3Q0Rsd3dQOXpyRzNla1BXaGtSUUloWk5qVUZmR1VtV2lpUExmY2J0X1NCMHdPcmpxUmJ3blBMRnBqcWh1WEZnZkJ4ZzMxVWZTYXo?oc=5)
-
----
-
-### [每周跑48公里仍患癌！31歲健將小腿痕癢紅點誤當敏感終確診淋巴瘤 附7大不可忽視症狀](https://news.google.com/rss/articles/CBMihgRBVV95cUxQSS05bVRwTXRIdlNwVm1yMXZNNmhSQy1oZzFtN0ZEYkhxS0M2dVZZWDZMVzJnQlRXX0Q0TzVLOGZoZmM2RVo4YUU0dHFUU2RGbG01eDNoS0xJakNpQ3JoaThEalNkRU83NEpZUEtnZ0NCdlRjNmJMeGdlX3lVcEUwTVhuRi1RM05taXo0VThqTGpOZzhmQUtkRHJaNGVPeTNQLTlGdzhpMGxwSUZBYzdTLTh1NlBlVFVYZ285bkFXcF9YQVUteFhYMmo2NTE0OGRudFhVS1VrbTA5T0Rld0k3Q2wyTHV1R0x0cXhXNWRoUExOVFAyWnd5RGNBZzR2bGpvbWlibXJqUE9DZDN6cF9lVk5NMVVCdGNpLVEzRVh1YmI2dEIzdmRoTWhKdHZuX3RjZWVSUFBqMWVCVTNKdXhHVDhpdzhYZ2kzRGlxa3A5NXZJbHVSckhBc1RUQmdoN3pteGN2ekZkblBBam9ZZ1kzSUFiNnhFd1Z1VnEwa2pqT0dpQVlhTjMzNHR2MEVUcWNpakFNclNHNk56MWZmOGhaLW5xeTVQUXhjS0djUGIySE5aLXU0eDFQSXdMTnQzUmZGRE5MUFVwdjg4b01VT1p2bkY5T0tDSDBBSFdfR0JqOFJfN1pRYzNYbExCQW92ZUNCTDV1VXg3WkV2T2RQaUY1NzZYTmNaUQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">淋巴瘤</span>
-
-<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
-
-來源: [星島頭條](https://news.google.com/rss/articles/CBMihgRBVV95cUxQSS05bVRwTXRIdlNwVm1yMXZNNmhSQy1oZzFtN0ZEYkhxS0M2dVZZWDZMVzJnQlRXX0Q0TzVLOGZoZmM2RVo4YUU0dHFUU2RGbG01eDNoS0xJakNpQ3JoaThEalNkRU83NEpZUEtnZ0NCdlRjNmJMeGdlX3lVcEUwTVhuRi1RM05taXo0VThqTGpOZzhmQUtkRHJaNGVPeTNQLTlGdzhpMGxwSUZBYzdTLTh1NlBlVFVYZ285bkFXcF9YQVUteFhYMmo2NTE0OGRudFhVS1VrbTA5T0Rld0k3Q2wyTHV1R0x0cXhXNWRoUExOVFAyWnd5RGNBZzR2bGpvbWlibXJqUE9DZDN6cF9lVk5NMVVCdGNpLVEzRVh1YmI2dEIzdmRoTWhKdHZuX3RjZWVSUFBqMWVCVTNKdXhHVDhpdzhYZ2kzRGlxa3A5NXZJbHVSckhBc1RUQmdoN3pteGN2ekZkblBBam9ZZ1kzSUFiNnhFd1Z1VnEwa2pqT0dpQVlhTjMzNHR2MEVUcWNpakFNclNHNk56MWZmOGhaLW5xeTVQUXhjS0djUGIySE5aLXU0eDFQSXdMTnQzUmZGRE5MUFVwdjg4b01VT1p2bkY5T0tDSDBBSFdfR0JqOFJfN1pRYzNYbExCQW92ZUNCTDV1VXg3WkV2T2RQaUY1NzZYTmNaUQ?oc=5)
-
----
-
-### [穿戴裝置追蹤血癌患者步數 美學會發表居家連續監測成果 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQUG5DajJxMVJJMHNJQUJpNUpBMTV5MU5BTUpEdzZRbTkxTHRlY1lvVm9tSlNFeVlLdF9wZ3M1WE1PWVZnYnVJbGpxVUc3R3RTR0lLVF9jRXJwOHp2Vzc3RHhWV0Q1OTNBcHhsRE5BSjNHa0cxV3RFMW5EdWVmRHVHWUJFNVN3MU5ZREd5NjVFeXFqQ3k3aGRDcDZzbmNUWW5Yc0o4TFI3UDlYRC1oRkN1OE43RmRSQUFEU0ZUaF9qOFpnNUxOTlVia0c1bTVhUUY2R0dzZ05jUUljTGJqT19pMFV0Q0J4YVlOeXNrcE0yVXh4bVYwOEdnMUFyb1ZXSkxDaExGbWhvUG1Ha3NnZTRybVRwbjBfMmxhSURaYmpDbFVSMEJtT2lXSHJ1UFlBdWhDdmFuc2FKOVI0MnNJODBPX21QeG5IRDNxcTNRWDlhQWJhV0dVSGR3RWw0Y1JxUG10bTF5S2VaMHpzMTJzanRsTmJGQTY?oc=5)
-
-2026-12-17 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQUG5DajJxMVJJMHNJQUJpNUpBMTV5MU5BTUpEdzZRbTkxTHRlY1lvVm9tSlNFeVlLdF9wZ3M1WE1PWVZnYnVJbGpxVUc3R3RTR0lLVF9jRXJwOHp2Vzc3RHhWV0Q1OTNBcHhsRE5BSjNHa0cxV3RFMW5EdWVmRHVHWUJFNVN3MU5ZREd5NjVFeXFqQ3k3aGRDcDZzbmNUWW5Yc0o4TFI3UDlYRC1oRkN1OE43RmRSQUFEU0ZUaF9qOFpnNUxOTlVia0c1bTVhUUY2R0dzZ05jUUljTGJqT19pMFV0Q0J4YVlOeXNrcE0yVXh4bVYwOEdnMUFyb1ZXSkxDaExGbWhvUG1Ha3NnZTRybVRwbjBfMmxhSURaYmpDbFVSMEJtT2lXSHJ1UFlBdWhDdmFuc2FKOVI0MnNJODBPX21QeG5IRDNxcTNRWDlhQWJhV0dVSGR3RWw0Y1JxUG10bTF5S2VaMHpzMTJzanRsTmJGQTY?oc=5)
-
----
-
-### [Charm Therapeutics 放棄 AI 平台押注單一白血病藥物，Beverley Carr 談 8,000 萬美元新資金 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE41NGZBeDl4NG92WjFFUEFad1FuTlc5SzFXaENJbUdUWDd4UGpmRFFaWkNLU2hCN09JZml4T3BfTFRhR0k1M2Q1TWNjcmRKaWVQbEo4WjZCeHgtck1hS0pv?oc=5)
-
-2026-12-16 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE41NGZBeDl4NG92WjFFUEFad1FuTlc5SzFXaENJbUdUWDd4UGpmRFFaWkNLU2hCN09JZml4T3BfTFRhR0k1M2Q1TWNjcmRKaWVQbEo4WjZCeHgtck1hS0pv?oc=5)
-
----
-
-### [以為沒事卻變大病！網民揭6大最易忽略身體訊號：頭暈當低血糖竟白血病四期 - UHK 港生活](https://news.google.com/rss/articles/CBMigwVBVV95cUxPNEFZazJBc2lWTEdoRG9keUNkMGFUN0h3Uk5GTFRlbi1SZXZTNlM2NnI5WVF0S0tRcmM0NjRiNmlUX3JTY0E5cFphdTVRRnJKOWNtM0EwMGhkdDRSR1NteDE3X3BhS0o3dGxUZU1LbkFLNVI5aFRTQVBlMUMxTUFtNHE4cFBXTnNZN0t4eV8xSHhJamp1Z1d1OUpRaUFCWHE0dzVsYWNyckhfQ1BQckY0QWY3QkRoUGJjc190NUxiLTV3M1MyM2hVRGxfVktjaU5ZVS1IdnNxTFAwUVUwNTZobHdNLS1jQzRZVjF6Y25McU9yLW95V0hZaS1Na0FzcENLUkZiSnFGR1BCdFlPOWQxMEthUUFndHhQd3VsOERjZjJCQS1OSnIwV3FGdHBZQjB1LThzM1ZwWnZzWTlIelhQaGxWLUVRSGNKNFNNOERmNUhncW9CRzFoTjRPdm1BVzNjMmttTHVlcDExY3dQRVhJQUJ0RW9saGF5eVZlTzFUMkdtWVZGbU0yYVF6RVlqcXNTRjgyZHVuNGp6U2hjM1NYTzZzUDM4MjgtNnd1ZDdhSjhva0R0ZTZ1MUxFTXdJOFN0eFJTUFlLQUtQNTgtWGR5bEk3XzYxUVZDYVo2dUtaMUZDQk1hVzRZTFVPM0o4Ukg1SUljVFNVOVhtcUhuRmNtVDAteFpBNk9McmZ2amZuUDNQV1JSV0lQWTBSSk1KRHJGQ3Zwd3g3bDNuV0JNMm91ZGdhQXJkcmpGNGE0X1cxdE1fUWZzZjBQY1FXc1BpaXVlUW8wbjhlSnU3MFdkV294V0RSaUdncUdFUjdHaUxzb0N3SVRCSGd6ZGlhSHNianVQcGY4?oc=5)
-
-2026-12-16 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
-
-來源: [UHK 港生活](https://news.google.com/rss/articles/CBMigwVBVV95cUxPNEFZazJBc2lWTEdoRG9keUNkMGFUN0h3Uk5GTFRlbi1SZXZTNlM2NnI5WVF0S0tRcmM0NjRiNmlUX3JTY0E5cFphdTVRRnJKOWNtM0EwMGhkdDRSR1NteDE3X3BhS0o3dGxUZU1LbkFLNVI5aFRTQVBlMUMxTUFtNHE4cFBXTnNZN0t4eV8xSHhJamp1Z1d1OUpRaUFCWHE0dzVsYWNyckhfQ1BQckY0QWY3QkRoUGJjc190NUxiLTV3M1MyM2hVRGxfVktjaU5ZVS1IdnNxTFAwUVUwNTZobHdNLS1jQzRZVjF6Y25McU9yLW95V0hZaS1Na0FzcENLUkZiSnFGR1BCdFlPOWQxMEthUUFndHhQd3VsOERjZjJCQS1OSnIwV3FGdHBZQjB1LThzM1ZwWnZzWTlIelhQaGxWLUVRSGNKNFNNOERmNUhncW9CRzFoTjRPdm1BVzNjMmttTHVlcDExY3dQRVhJQUJ0RW9saGF5eVZlTzFUMkdtWVZGbU0yYVF6RVlqcXNTRjgyZHVuNGp6U2hjM1NYTzZzUDM4MjgtNnd1ZDdhSjhva0R0ZTZ1MUxFTXdJOFN0eFJTUFlLQUtQNTgtWGR5bEk3XzYxUVZDYVo2dUtaMUZDQk1hVzRZTFVPM0o4Ukg1SUljVFNVOVhtcUhuRmNtVDAteFpBNk9McmZ2amZuUDNQV1JSV0lQWTBSSk1KRHJGQ3Zwd3g3bDNuV0JNMm91ZGdhQXJkcmpGNGE0X1cxdE1fUWZzZjBQY1FXc1BpaXVlUW8wbjhlSnU3MFdkV294V0RSaUdncUdFUjdHaUxzb0N3SVRCSGd6ZGlhSHNianVQcGY4?oc=5)
 
 ---
 

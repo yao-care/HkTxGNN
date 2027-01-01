@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Fluvoxamine 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Fluvoxamine 相關新聞
@@ -43,13 +43,13 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（13 則）
 
-### [《婚姻地獄》Oh Eun-young指妻子疑有分離焦慮症【星星TV】](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
+### [討論牆 | MLB／洛磯終結者砸傷「阿土伯」 焦慮症列傷兵名單 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FdUg5c19famctYUViRzFBdXFncWQtbkp2UTBOMWkxcnpweW5fTThGRUxxYi1ISjhPQzBWbGZuSEdZeVY0NVQxVmpOdkpzWWNiamJkWDdqOGgzTFcxZVhFUU1rMjY?oc=5)
 
-2026-12-28 <span class="news-indication-tag">焦慮症</span>
+2026-12-29 <span class="news-indication-tag">焦慮症</span>
 
 <span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
 
-來源: [스타뉴스](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FdUg5c19famctYUViRzFBdXFncWQtbkp2UTBOMWkxcnpweW5fTThGRUxxYi1ISjhPQzBWbGZuSEdZeVY0NVQxVmpOdkpzWWNiamJkWDdqOGgzTFcxZVhFUU1rMjY?oc=5)
 
 ---
 

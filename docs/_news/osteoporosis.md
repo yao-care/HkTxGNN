@@ -3,9 +3,9 @@ layout: default
 title: "骨鬆 (osteoporosis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "骨鬆 (osteoporosis) 的相關健康新聞報導。6 則新聞、2 個相關藥物。"
+description: "骨鬆 (osteoporosis) 的相關健康新聞報導。5 則新聞、2 個相關藥物。"
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # 骨鬆 (osteoporosis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="骨鬆 (osteoporosis) 有什麼相關新聞？">
-<strong>骨鬆 (osteoporosis)</strong> 目前有 <strong>6 則</strong>相關新聞報導，2 個相關藥物。
+<strong>骨鬆 (osteoporosis)</strong> 目前有 <strong>5 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（5 則）
 
 ### [日本核准骨鬆生物相似藥上市 印度藥廠 Lupin 攻進高齡醫療市場 - LIFE 生活網](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOclNNb1NmNFVONHd4OWI0STR5NjZhWlRwMkUtbG0wcEJKc3lmTVBudno5U2U2cU1JMnhhbnByc2VPMDI0VUxDeGNMZmVWZ1ZMYkJEbzhWbG5hYkgzc2s1Y1dtREsxTXplSWFWdkVFRUZYNEZFMGMtaE1aTVFEZ2dKSm9Nb19QbTJidFdMODZ6cFpwczBaOXZjTGpYQVhkNFlZTkVkQXI2bGRabHpFZWhXQTlKN0ZqRGhvYUM5YURyLUZyb0FPbi1pNV81Q0M5SklTZUdJQ1dnUG5kS0p0WjFHYVpKMHB0c3FyMDdWNlBhd0VURExKcTloUGpuVUNocTFEcXFqTC03S21rbDB4bDZRSFAxbkMyaVpOTU5RYTczSEJGc3ljeGxxNXI2UExVbGU3WFU4c0lrbmJRSXNLX0toOVRSbjd6SjU1WlVLNnhxakM2QUhHYWZQVXhR?oc=5)
 
@@ -70,14 +70,6 @@ last_modified_at: 2026-12-30
 2026-12-05
 
 來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zd1VSbzEyZHZCbk5hQUYtTzRMVDc3YlQtbWVGUF85TGZIUlcwZzlVNXNzZGQzODQyT0ptQ0ZCT0ZuZHJ3SXQwa2JBOWF6dXk1TGtlTw?oc=5)
-
----
-
-### [骨質疏鬆免費測試｜紅十字會流動健康車12月時間表+地點+長者體檢](https://news.google.com/rss/articles/CBMiwANBVV95cUxORDVGcm53VmtMYzVuX0JCYzZnajUtaTllWWNVZlVnNlpCTzdKQ3BIdEYxTkU2clBaYUJ6NTk5YWlvbmV2VHBfRzVtWXByUUw3Q2Rsb1o4ek4yRzNMYVQyT01uREQ4QU42amRjYURxdEswT1NMcmdBWU5TR0d5T1paYktlZkZ2M3c1Q3RfRTh6a1k5REVueVRMSGY2blMwVDhIbkRfaGJGejBWUjlNdVJETW1IdzE4ejBDNlduUTZHYWQzLUtmblhiUnEwQnE4QVNZSkdkaTZsSExBQmtER19yQmFVaktYQjVoSEFSOHVneWJObjZtdFVKeG9FSUNwYmFfbktMZFFGMkRWdXRnOVczYlpDbjQ5cDlJczJ4Vm41Ml8xTl9UZVNoOWNuS21IcFpoTnNGbTRLbVk5bTFmaWJZdXJ6TVA4WjlNcUd6d3QwLW5QY2RRMkRyaXhxbHlwVElUZURMcnZ6LXM1angxM3VTc2cwc3otM2JuaUk2bkdIWFVpZ2dfbExiMkl3VjE5RzVoc0M4bzdfMkZSMGRQdUlONkRYUmQzbGJnZXJsRGRoeEs3NzRGSy1ZMERZb1pOblhX?oc=5)
-
-2026-12-02
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiwANBVV95cUxORDVGcm53VmtMYzVuX0JCYzZnajUtaTllWWNVZlVnNlpCTzdKQ3BIdEYxTkU2clBaYUJ6NTk5YWlvbmV2VHBfRzVtWXByUUw3Q2Rsb1o4ek4yRzNMYVQyT01uREQ4QU42amRjYURxdEswT1NMcmdBWU5TR0d5T1paYktlZkZ2M3c1Q3RfRTh6a1k5REVueVRMSGY2blMwVDhIbkRfaGJGejBWUjlNdVJETW1IdzE4ejBDNlduUTZHYWQzLUtmblhiUnEwQnE4QVNZSkdkaTZsSExBQmtER19yQmFVaktYQjVoSEFSOHVneWJObjZtdFVKeG9FSUNwYmFfbktMZFFGMkRWdXRnOVczYlpDbjQ5cDlJczJ4Vm41Ml8xTl9UZVNoOWNuS21IcFpoTnNGbTRLbVk5bTFmaWJZdXJ6TVA4WjlNcUd6d3QwLW5QY2RRMkRyaXhxbHlwVElUZURMcnZ6LXM1angxM3VTc2cwc3otM2JuaUk2bkdIWFVpZ2dfbExiMkl3VjE5RzVoc0M4bzdfMkZSMGRQdUlONkRYUmQzbGJnZXJsRGRoeEs3NzRGSy1ZMERZb1pOblhX?oc=5)
 
 ---
 

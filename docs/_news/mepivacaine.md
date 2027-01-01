@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Mepivacaine 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/mepivacaine/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 ---
 
 # Mepivacaine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Mepivacaine 有什麼相關新聞？">
-<strong>Mepivacaine</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Mepivacaine</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/mepivacaine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [消化性潰瘍相關文章](https://news.google.com/rss/articles/CBMigAFBVV95cUxNOXVPbGM2OTU0R2Fwd202OWswd0c1aEhITjg3WnNaOUNGQUN6TE4taXkxTTJabWFJczlwaWR1UzZPclhiQnExb2VVVlJYeWJkc2ZIV0lyX0c5aHBkdldJeVU3aGhxNnlkR0FOS1d2RklXRW15REZpOEFVZUZObmNuNA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">消化性潰瘍</span>
+
+<span class="news-basis">對應：「消化性潰瘍」→ 預測適應症「消化性潰瘍 (peptic ulcer disease)」（L5）</span>
+
+來源: [Bella.tw儂儂](https://news.google.com/rss/articles/CBMigAFBVV95cUxNOXVPbGM2OTU0R2Fwd202OWswd0c1aEhITjg3WnNaOUNGQUN6TE4taXkxTTJabWFJczlwaWR1UzZPclhiQnExb2VVVlJYeWJkc2ZIV0lyX0c5aHBkdldJeVU3aGhxNnlkR0FOS1d2RklXRW15REZpOEFVZUZObmNuNA?oc=5)
+
+---
 
 ### [衞生署籲停用麥華黃靈草丸！含雙氯芬酸、保泰松等第1部毒藥 或致胃潰瘍/再生障礙性貧血 - UHK 港生活](https://news.google.com/rss/articles/CBMiowRBVV95cUxPVVN6VzNTanFjTE5pZXFLSHZkNzZKR0RRR0ZJWUxFaUJOTW9qTjN0RHNQdWEwYnNlMlQ5NVUwZjRXMHV0TXpoZ1h3eEJwTlVxYWFQbmtMa0lXYUs2REpLWmVxM1NwRGttS3NNSkR2dlVEVldqeDVBQWh2T196QU1LQ0tSVUpweXpOOGRSOVVyOW8xUDVFd2lfR1dCUjhWMklONGp6NktxQmgzcTgzSl9XSnpoOGR1dmFSc24tbjIwRXdHUFJlcUZxQkcyUEJaSFJfWDNOVzZQc083UWpKeVRfMDZGOFdfMzhYSXRiRm5NSDJYbERKdFFSR0FsdUkwYUhHanFtbWRDdmdxRzRxOVItZkxvM3QwZnNVWk1jZ0Z4ZWJaVjNwd0x5aHdDN1pUSnNPUnVJT01YWTV2US16cndqZEdOUjJaQ0xLTDJWMWMxUHVvcGtiaTlxanZyOGVSRTNzcEhsRjhCOFdZTDVGb0hWaFl1dXkta19hdTNLNDdvdFBkNDZOVGM1Mkp3Zk55MjN0dzJ1LUtfUURZdEJIcTlyWUVaVEp4ajl1RURZY3JqaHBmM09ValpVYllHbEZQakljNnNhNkprZEFfOUxram1laWZ2UVdwV0dibWJSdDl0LTFGUU91ZWdUaTNmLTRuRHdCVnZuQXkzSl9NWWZTdUVma1JUVHJpdU1ZUFNEN3JPTW1uaV9zZTBqRU5lYkItRVdNclZB?oc=5)
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Oxybutynin 的相關健康新聞報導。預測適應症 3 個。"
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Oxybutynin 相關新聞
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（3 則）
 
+### [消化性潰瘍相關文章](https://news.google.com/rss/articles/CBMigAFBVV95cUxNOXVPbGM2OTU0R2Fwd202OWswd0c1aEhITjg3WnNaOUNGQUN6TE4taXkxTTJabWFJczlwaWR1UzZPclhiQnExb2VVVlJYeWJkc2ZIV0lyX0c5aHBkdldJeVU3aGhxNnlkR0FOS1d2RklXRW15REZpOEFVZUZObmNuNA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">消化性潰瘍</span>
+
+<span class="news-basis">對應：「消化性潰瘍」→ 預測適應症「消化性潰瘍 (peptic ulcer disease)」（L5）</span>
+
+來源: [Bella.tw儂儂](https://news.google.com/rss/articles/CBMigAFBVV95cUxNOXVPbGM2OTU0R2Fwd202OWswd0c1aEhITjg3WnNaOUNGQUN6TE4taXkxTTJabWFJczlwaWR1UzZPclhiQnExb2VVVlJYeWJkc2ZIV0lyX0c5aHBkdldJeVU3aGhxNnlkR0FOS1d2RklXRW15REZpOEFVZUZObmNuNA?oc=5)
+
+---
+
 ### [衞生署籲停用麥華黃靈草丸！含雙氯芬酸、保泰松等第1部毒藥 或致胃潰瘍/再生障礙性貧血 - UHK 港生活](https://news.google.com/rss/articles/CBMiowRBVV95cUxPVVN6VzNTanFjTE5pZXFLSHZkNzZKR0RRR0ZJWUxFaUJOTW9qTjN0RHNQdWEwYnNlMlQ5NVUwZjRXMHV0TXpoZ1h3eEJwTlVxYWFQbmtMa0lXYUs2REpLWmVxM1NwRGttS3NNSkR2dlVEVldqeDVBQWh2T196QU1LQ0tSVUpweXpOOGRSOVVyOW8xUDVFd2lfR1dCUjhWMklONGp6NktxQmgzcTgzSl9XSnpoOGR1dmFSc24tbjIwRXdHUFJlcUZxQkcyUEJaSFJfWDNOVzZQc083UWpKeVRfMDZGOFdfMzhYSXRiRm5NSDJYbERKdFFSR0FsdUkwYUhHanFtbWRDdmdxRzRxOVItZkxvM3QwZnNVWk1jZ0Z4ZWJaVjNwd0x5aHdDN1pUSnNPUnVJT01YWTV2US16cndqZEdOUjJaQ0xLTDJWMWMxUHVvcGtiaTlxanZyOGVSRTNzcEhsRjhCOFdZTDVGb0hWaFl1dXkta19hdTNLNDdvdFBkNDZOVGM1Mkp3Zk55MjN0dzJ1LUtfUURZdEJIcTlyWUVaVEp4ajl1RURZY3JqaHBmM09ValpVYllHbEZQakljNnNhNkprZEFfOUxram1laWZ2UVdwV0dibWJSdDl0LTFGUU91ZWdUaTNmLTRuRHdCVnZuQXkzSl9NWWZTdUVma1JUVHJpdU1ZUFNEN3JPTW1uaV9zZTBqRU5lYkItRVdNclZB?oc=5)
 
 2026-12-22 <span class="news-indication-tag">貧血</span> <span class="news-indication-tag">胃潰瘍</span>
@@ -54,16 +64,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「胃潰瘍」→ 預測適應症「消化性潰瘍 (peptic ulcer disease)」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObkFWdVZDWlp4MnpGVVI3Z2pUMDhPbEVUamNNR1JkcHhlaVdFNE1VM1haSWFJTkpDWnFwN0EtX0MxR0xWNDBxUnNsT1N4VzdkWnBuei1pa09Bak5VWnVVaWRCMTU?oc=5)
-
----
-
-### [女睡覺雙腿不受控狂踢　醫揪「不寧腿症候群」天冷更嚴重](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVXN4TElBRk5qMnVSQ3pJVk9kX1dFSVlMSEJBOVlLSHJrdzMwdHdwV0d1Ml9PVUhvNDZwMl9kRUZvbnBDVUpOZW5IMUd2NzZh0gFPQVVfeXFMT3ZVYzVZMTNrSkVFV241dENkNlR6dS1SZGRaM1dDb3hzMG9DUFRGZ05ZUkVfU2N5TlN4cG5GWUVJck1mY0ExcmNYbXFzVzJmOA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">不寧腿症候群</span>
-
-<span class="news-basis">對應：「不寧腿症候群」→ 預測適應症「不寧腿症候群 (restless legs syndrome)」（L5）</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVXN4TElBRk5qMnVSQ3pJVk9kX1dFSVlMSEJBOVlLSHJrdzMwdHdwV0d1Ml9PVUhvNDZwMl9kRUZvbnBDVUpOZW5IMUd2NzZh0gFPQVVfeXFMT3ZVYzVZMTNrSkVFV241dENkNlR6dS1SZGRaM1dDb3hzMG9DUFRGZ05ZUkVfU2N5TlN4cG5GWUVJck1mY0ExcmNYbXFzVzJmOA?oc=5)
 
 ---
 

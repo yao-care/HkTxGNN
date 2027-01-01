@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Atomoxetine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/atomoxetine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Atomoxetine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Atomoxetine 有什麼相關新聞？">
-<strong>Atomoxetine</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Atomoxetine</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/atomoxetine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（7 則）
 
 ### [台大設兒少心智病房 名醫揭「兒子過動、妥瑞症」照顧壓力](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNVFByNEJyR0EyS0xIN0pvWUJsMjRTZnBUQVNQYjBfNUFCUzFZUU9WQTRSaThzSS1naTAzcHE2WXpQc2h3Z0o5WExLSE9XaVcyUTlSbkloQm5rUHloU002SjRJa2REbFF0bXExaDFUUGJlNjh1VWV3MFFvZzQwR0FmajFNTWhpa3V1M2hocDBMZ3VoSHA5ZjlNS3NIRlhsVXhoZ1BaLWNoMGs5ZHZVM3FMSzJvZ0NXVVVFSkNxWnBzREttbXhnanNiNWIxMzlvWk5pQzg2Q0ZqaHhfaTNhSlhhWDQ0MTFjUzNSWTRFeU1vRkZaUWRubldlNk5YMUF2ZU4yYXBGU25FUWZZenJ3YUJ2d256ODBianlfUEE1NkN6WHN2NDVwRkQ3T0FBazdtN3Z0c3JOTGIzMEVOU3lrVnJfdDdSLVByRXBvNG1LRVZ0eUYzdC1MX0V4dDY0dmlBc1VqUlRZemJjQmtjaV9f?oc=5)
 
@@ -111,16 +111,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「注意力不足過動症」→ 原適應症</span>
 
 來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5) · [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kR1VKV3QwOUNKWjBBSTI5aUhBRmJYeVJUUU1ERTBKUWZ5VlBvOEdBRTFWZzBUSm41ZzlNQ0k0NVFDVDk4dGpOUk0xZ2tVeGxKNGF0UkhlY2FjTGo2amlLb21EMXhTNG90bTk0Mm1rSFMyQ2JpTmd3?oc=5)
-
----
-
-### [女睡覺雙腿不受控狂踢　醫揪「不寧腿症候群」天冷更嚴重](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVXN4TElBRk5qMnVSQ3pJVk9kX1dFSVlMSEJBOVlLSHJrdzMwdHdwV0d1Ml9PVUhvNDZwMl9kRUZvbnBDVUpOZW5IMUd2NzZh0gFPQVVfeXFMT3ZVYzVZMTNrSkVFV241dENkNlR6dS1SZGRaM1dDb3hzMG9DUFRGZ05ZUkVfU2N5TlN4cG5GWUVJck1mY0ExcmNYbXFzVzJmOA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">不寧腿症候群</span>
-
-<span class="news-basis">對應：「不寧腿症候群」→ 預測適應症「不寧腿症候群 (restless legs syndrome)」（L4）</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVXN4TElBRk5qMnVSQ3pJVk9kX1dFSVlMSEJBOVlLSHJrdzMwdHdwV0d1Ml9PVUhvNDZwMl9kRUZvbnBDVUpOZW5IMUd2NzZh0gFPQVVfeXFMT3ZVYzVZMTNrSkVFV241dENkNlR6dS1SZGRaM1dDb3hzMG9DUFRGZ05ZUkVfU2N5TlN4cG5GWUVJck1mY0ExcmNYbXFzVzJmOA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Lacosamide 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Lacosamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Lacosamide 有什麼相關新聞？">
-<strong>Lacosamide</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Lacosamide</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（27 則）
 
 ### [台大設兒少心智病房 名醫揭「兒子過動、妥瑞症」照顧壓力](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNVFByNEJyR0EyS0xIN0pvWUJsMjRTZnBUQVNQYjBfNUFCUzFZUU9WQTRSaThzSS1naTAzcHE2WXpQc2h3Z0o5WExLSE9XaVcyUTlSbkloQm5rUHloU002SjRJa2REbFF0bXExaDFUUGJlNjh1VWV3MFFvZzQwR0FmajFNTWhpa3V1M2hocDBMZ3VoSHA5ZjlNS3NIRlhsVXhoZ1BaLWNoMGs5ZHZVM3FMSzJvZ0NXVVVFSkNxWnBzREttbXhnanNiNWIxMzlvWk5pQzg2Q0ZqaHhfaTNhSlhhWDQ0MTFjUzNSWTRFeU1vRkZaUWRubldlNk5YMUF2ZU4yYXBGU25FUWZZenJ3YUJ2d256ODBianlfUEE1NkN6WHN2NDVwRkQ3T0FBazdtN3Z0c3JOTGIzMEVOU3lrVnJfdDdSLVByRXBvNG1LRVZ0eUYzdC1MX0V4dDY0dmlBc1VqUlRZemJjQmtjaV9f?oc=5)
 
@@ -311,26 +311,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「睡眠障礙」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
 
 來源: [www.hkcna.hk](https://news.google.com/rss/articles/CBMib0FVX3lxTFBRY3RvY2JpYW4zUHZiSEZYb0piUFQ4VHpzVFM4TlBrM2dsV3c0WnVXRFFYUEIwNUFiOFBwMFUteWhoTllFa0tTYWN4d0kyOEFQWWFYQURUdmVmcW5QZjQ5MjJ6MkprZXMtQ2hfRVVBYw?oc=5)
-
----
-
-### [半夜雙腿又麻又癢像蟲爬？小心不是失眠，醫揭「不寧腿」元凶](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcjRrc0ZiNzRqLUJuNTVrR1pObHI2SmhfSzhnVkd0MlVuSVpUYzFjbUZVeVczeUtJU3Z5MlJPM1BMRUlHRElXak8tZmpmbmMtQlVVRkl0U0NOMUlnU0RF?oc=5)
-
-2026-12-02 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
-
-來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcjRrc0ZiNzRqLUJuNTVrR1pObHI2SmhfSzhnVkd0MlVuSVpUYzFjbUZVeVczeUtJU3Z5MlJPM1BMRUlHRElXak8tZmpmbmMtQlVVRkl0U0NOMUlnU0RF?oc=5)
-
----
-
-### [保健》失眠元凶 天冷加劇「不寧腿」](https://news.google.com/rss/articles/CBMia0FVX3lxTE90QVdWeVhlTTRBUlJiWDQ5cE1rd091YWRPX2tQOE5qNHl4c01yT1JzY01YYzNZcEpmYmhwOG5KZV9JeHlJZFhEU3BjaktNNl9PTHhVNE5lOTJrVUZCWmxpb244WWk2c1BpTE9z?oc=5)
-
-2026-12-01 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 預測適應症「失眠 (insomnia (disease))」（L5）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE90QVdWeVhlTTRBUlJiWDQ5cE1rd091YWRPX2tQOE5qNHl4c01yT1JzY01YYzNZcEpmYmhwOG5KZV9JeHlJZFhEU3BjaktNNl9PTHhVNE5lOTJrVUZCWmxpb244WWk2c1BpTE9z?oc=5)
 
 ---
 

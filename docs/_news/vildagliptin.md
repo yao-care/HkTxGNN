@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Vildagliptin 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Vildagliptin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Vildagliptin 有什麼相關新聞？">
-<strong>Vildagliptin</strong> 目前有 <strong>35 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Vildagliptin</strong> 目前有 <strong>36 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（35 則）
+## 相關新聞（36 則）
 
 ### [糖尿病不只看血糖！研究：握力強心血管風險降最多32% - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZMU9DTkt1d0FRNlRENnNoYThfWGR4U1Z1bmRpSmIwV2ZSWDB1bnVzRXBSRXBLSjRXdzJoaXVQeHg2VllkdHZwakg4UEV4U2oyLTRLX3lFYUNjQVBpa3ZSdkpsVVR2OWxPSGRUWUk2Vk9vM3Q4LUlz?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「糖尿病」→ 原適應症</span>
 
 來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZMU9DTkt1d0FRNlRENnNoYThfWGR4U1Z1bmRpSmIwV2ZSWDB1bnVzRXBSRXBLSjRXdzJoaXVQeHg2VllkdHZwakg4UEV4U2oyLTRLX3lFYUNjQVBpa3ZSdkpsVVR2OWxPSGRUWUk2Vk9vM3Q4LUlz?oc=5)
+
+---
+
+### [元旦健保擴大4項用藥給付，哪些病人適用？妊娠糖尿病產後可追蹤3年](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IYmRDanR1eldLeXVGb202TEU2WlhFam9qRlNHblprWlBaNUhyNndmanUzQWp1ZGgzQnFtd0Nrb2syc0xCbU04M2RJbjBtZjNIQXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">糖尿病</span>
+
+<span class="news-basis">對應：「糖尿病」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IYmRDanR1eldLeXVGb202TEU2WlhFam9qRlNHblprWlBaNUhyNndmanUzQWp1ZGgzQnFtd0Nrb2syc0xCbU04M2RJbjBtZjNIQXc?oc=5)
 
 ---
 

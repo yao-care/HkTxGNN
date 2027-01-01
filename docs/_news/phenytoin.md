@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Phenytoin 的相關健康新聞報導。預測適應症 3 個。"
 permalink: /news/phenytoin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Phenytoin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Phenytoin 有什麼相關新聞？">
-<strong>Phenytoin</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Phenytoin</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（5 則）
 
 ### [慢性病患出國賞雪先回診評估！三叉神經痛、糖友更要注意](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iWE5sdlByeUVKZlpQSTllNVJCVEVwNHEtd0VXTXZqXzRGclJvNGdMdFBWcWpRR25KM1ZfS1hqWlRoLU5KdmhhSTZlWUFoWHFvUzQw?oc=5)
 
@@ -84,26 +84,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「三叉神經痛」→ 預測適應症「三叉神經痛 (trigeminal neuralgia)」（L5）</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TWVprMUpEMjFheHpLa3gwNUtoY2xXdDJ1ajNCRkFrbWh6MFFXNktvY2dzRnNFNXRHOGQtZFFiQmV6X2xBdHRfNFlqUzFNZDlV?oc=5)
-
----
-
-### [討論牆 | 冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBndWlEZVZwdFhlQVYxZ3dNcy1PazBUNVF5bkg5TGZjZ1JnUVdyUDBBdm1FVWlkaENQZS10bmlhV0ZfVm5iQTFmWUtZTzMtb21jcDlLQ1lLX2NYeEJqdWRaRFNSNDI?oc=5)
-
-2026-12-02 <span class="news-indication-tag">三叉神經痛</span>
-
-<span class="news-basis">對應：「三叉神經痛」→ 預測適應症「三叉神經痛 (trigeminal neuralgia)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBndWlEZVZwdFhlQVYxZ3dNcy1PazBUNVF5bkg5TGZjZ1JnUVdyUDBBdm1FVWlkaENQZS10bmlhV0ZfVm5iQTFmWUtZTzMtb21jcDlLQ1lLX2NYeEJqdWRaRFNSNDI?oc=5)
-
----
-
-### [冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01bllyd045eWxfTjRJaW1qaExFdVUwa05vZVVvVG5laU1DcVNfZDdjM3RsckdZVjczYVJxZ01tRjFWQVpCTWhpU0FsdDVraFRaVmtV?oc=5)
-
-2026-12-02 <span class="news-indication-tag">三叉神經痛</span>
-
-<span class="news-basis">對應：「三叉神經痛」→ 預測適應症「三叉神經痛 (trigeminal neuralgia)」（L5）</span>
-
-來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01bllyd045eWxfTjRJaW1qaExFdVUwa05vZVVvVG5laU1DcVNfZDdjM3RsckdZVjczYVJxZ01tRjFWQVpCTWhpU0FsdDVraFRaVmtV?oc=5)
 
 ---
 

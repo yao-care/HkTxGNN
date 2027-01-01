@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Flavoxate 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Flavoxate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Flavoxate 有什麼相關新聞？">
-<strong>Flavoxate</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Flavoxate</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/flavoxate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [消化性潰瘍相關文章](https://news.google.com/rss/articles/CBMigAFBVV95cUxNOXVPbGM2OTU0R2Fwd202OWswd0c1aEhITjg3WnNaOUNGQUN6TE4taXkxTTJabWFJczlwaWR1UzZPclhiQnExb2VVVlJYeWJkc2ZIV0lyX0c5aHBkdldJeVU3aGhxNnlkR0FOS1d2RklXRW15REZpOEFVZUZObmNuNA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">消化性潰瘍</span>
+
+<span class="news-basis">對應：「消化性潰瘍」→ 預測適應症「消化性潰瘍 (peptic ulcer disease)」（L5）</span>
+
+來源: [Bella.tw儂儂](https://news.google.com/rss/articles/CBMigAFBVV95cUxNOXVPbGM2OTU0R2Fwd202OWswd0c1aEhITjg3WnNaOUNGQUN6TE4taXkxTTJabWFJczlwaWR1UzZPclhiQnExb2VVVlJYeWJkc2ZIV0lyX0c5aHBkdldJeVU3aGhxNnlkR0FOS1d2RklXRW15REZpOEFVZUZObmNuNA?oc=5)
+
+---
 
 ### [末期腸癌｜39歲女長期腹痛被誤診「腸躁症」 延醫5年始揭患末期腸癌 擴散全身2個月即病逝](https://news.google.com/rss/articles/CBMitwRBVV95cUxNWXJMYU1Mb3hNLUdZdUVvR2pfSXcwUllFTmxwY3FVYzlCSkpwSzR1NXBTbmNhYlB1Q0ZFZk5vcVozLTlKZi1tX1FiNUFqcW9lVmctWWRWSlVaMlhFQXNVOVAtaWlHSGl2RUw1WkZ3WFBFMkpSSG5BQ3QzM2ZxV1lLQkd2YlFxX0tWVW5IVE9jR3lVaW1pWWhDYkd2M19HR1Z6MmxjZmEwNEladm5GaXJNYlBGVTdMdDl2RkFsNmxNWjdndzFVSHQ5eENwM24tUG5SZ2Y1UjlObWtsX2hEbFE3TVBlTVFjRFVucnYwbWxESzJnaktEVTFsdmlRclBlV2xkRjc0bFFyeVY3bHVIalZzUlZTcm1SWDl5OFNWTkZZODFKbUlaMVRiSG1QbFE2WjItd0dRWW13UU9idnI0M3lHMnRvdGQtYjlfYUplazJJaFZRWHhKeFZEbTNzaTJORXlKbHNzV0h5M1REbjJidW5tRVdPMmpUVGhLSkJocmFFeGZzNnQ2b01VNHdVM0tmanVfZ253T1p5RlBLSEd0Y2tNVThTQjdQSUw3dGNTMHN5VU40dkZBSTZyd1pkQzM1RXFhR2FxMHJUVDBxVDhDZGdtb21FNnlTWHUzVnZmSjlCd3hBUDRoOFNDblR2d2hLYmU4UW1hWWVZazRvb09XYk9EMUhtUzhselBSMGpJb2pQMTQ0Vk5fWE02Q2hhNFlWNGtxWkFQUDFoam14NDdfbE5FWVF6a1ZEdWM?oc=5)
 

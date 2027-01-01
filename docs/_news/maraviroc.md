@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Maraviroc 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Maraviroc 相關新聞
@@ -44,6 +44,36 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（50 則）
 
+### [停經後出血不是回春！女性癌症一年新增逾6萬例 更年期必防4大癌症警訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCdzI2MFBPMGNCZXJLOHlmZVZqSmxOeGhabE5ON29fOWNzMGFJNUczSzhudUs0M3BHY0V2enF5Z2JoVnlGeFpxUTUxM3hyd1Z5S0E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCdzI2MFBPMGNCZXJLOHlmZVZqSmxOeGhabE5ON29fOWNzMGFJNUczSzhudUs0M3BHY0V2enF5Z2JoVnlGeFpxUTUxM3hyd1Z5S0E?oc=5)
+
+---
+
+### [宇越生醫申請創新板上市 持續CAR-T淋巴癌二期臨試布局 - 01 today!](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zMWxzbWcwSkwybDkwVTdCQ1ppdWN4QjVISnY2bUxKSDZoLXdvVzRFc2JhVEJEdkNMR0VfWWs0UzNGUnZISmNzT1FOOA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
+
+來源: [01 today!](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zMWxzbWcwSkwybDkwVTdCQ1ppdWN4QjVISnY2bUxKSDZoLXdvVzRFc2JhVEJEdkNMR0VfWWs0UzNGUnZISmNzT1FOOA?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yYllGODJVZ1lMcHRoRWZMRWtscTVmWjlEWVdzNkpDMnpQc2l5NXMyYS1qdFZKVDVYWWNYUW9mR0QtLWRISGtUNkpaZzRvTXFwcWc?oc=5)
+
+---
+
+### [討論牆 | 80歲名導吳宇森抗癌近況曝光！醫曝：這款淋巴癌專挑中老年人 發燒已是晚期 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yYndVd2JQeEY3TGhhbkhyaE9mTFAzQzJoRmdhX2dNUlNiQl9IVFdqUk8xalZ5U3JoSFV6cm9MejRuV1BfbnJtcVhmRXZqM0FGYjBVTl9rSFRKMFhjQmVJMWswZ3c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yYndVd2JQeEY3TGhhbkhyaE9mTFAzQzJoRmdhX2dNUlNiQl9IVFdqUk8xalZ5U3JoSFV6cm9MejRuV1BfbnJtcVhmRXZqM0FGYjBVTl9rSFRKMFhjQmVJMWswZ3c?oc=5)
+
+---
+
 ### [美國生技股Moderna股價可望寫下2020年以來最佳年度表現，分析師對癌症疫苗試驗仍維持中立 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE8zeTNZYmNTLXpwTWdyc0tIeVRySHdPM2lWLWxEek5SVWZuLW02bnZEN3MtX29qQmw2cXo1cmY0SkxvVUR1VW1LRktiRkN1djl4R1VVQzBheGpBOTJ4Q3ZZTjcyRUl1ekdGV1FWdmlDcU5rNlNaRGdsZGVR?oc=5)
 
 2026-12-30 <span class="news-indication-tag">癌症</span>
@@ -71,6 +101,36 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [堅料網](https://news.google.com/rss/articles/CBMi0gRBVV95cUxNQVJkZGRZZjBIdEl3dlA3Q2Fxb0VwbWVkUWV3UGRpVUNISGI1ZWVwVUJnS2RhdE01X3lDQlpGa1JFUHNDdVFuNGtMY0JVWUlWdTBZbmFIeG9CSWphMm5WdkFGTDN1RjlJTi1PbkNRblp2QjVlUFhHV0ZfV0ljekhjZmtIZ1JkcFdBcUlXcmU0LUs0MUx5NS1HaGRuYWY2a2txRWtzUTNIV0xBTXpWc0d0MTB0NHh2RG42Ujc3YncwWHFJMmtSNFN1NFJoWGE0OWxHUk9YYm9maHlvU2tHYlpiRWFwb3lIRXFKamhRbDBNU1BLTHh0NXR1azRmRlRIdjVaZ3l5NzNEbFRLeGxlU3pPRmkzUExUZDNvaUp6M2dlckhLYnM2TE1hY1JHMjRrLWdpY3NiOGFFMk9tMTNnSHJpdVZQZER3SHc2eXFvY2IxVWxRU2tQbkNJQTZXZDBnanRsdVpuLXAxX3NWM3ZFVEl0MV9vY1VoQjZJdkpRTkJ1QTIzVTNqbXYtckR1dEtXMmZQMnFhOGRkMV9NWmtVb2FaTmFiMWJzR3JMT2VUdkJOTkJjX05wZ2hsalFrUUNuUS1YZzduRHE4MnFVdzBoNWNHUDdLaF9kdVhQUDF5aGd2U2hfVnJGdFV0OTFlLWEzcWhjRXpWc1ZMS3I3eDJrdWp1NW43Zm1UaFFqand5QVdPY24zeEtQWlRVOG44RjRDWTVMajNWY2RIMWxmaHl4dEs2S3NUMkdHOGhXMWVUalFUbDJMSlQyd3BKVWwyZnpxN3dWYnc?oc=5)
+
+---
+
+### [宇越生醫申請創新板上市 持續推進CAR-T淋巴癌二期臨床試驗布局](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IT3JURXNlcnNaQmhYM2Y2UkI0VG9pcHQtTVRVZmdaRmxKOXVOck9nOElYMGxHcVhiNjh1TS1hNFItdjRGQzcyOU50c3NCUl9PYlE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
+
+來源: [E創傳媒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IT3JURXNlcnNaQmhYM2Y2UkI0VG9pcHQtTVRVZmdaRmxKOXVOck9nOElYMGxHcVhiNjh1TS1hNFItdjRGQzcyOU50c3NCUl9PYlE?oc=5) · [經濟日報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NWlExeTh4RVZua2tfNlg1dnpsY2VnaXlnTVlNQXdNX2FtUFVPWkJpY3JlSDg4eVhSd28zTVN3NmlmRy15Y3FERTBIQVpCRFZqU2RpNzNCREpDUWM?oc=5)
+
+---
+
+### [80歲名導吳宇森抗癌近況曝光！醫曝：這款淋巴癌專挑中老年人發燒已是晚期- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lR1JCWFc1ajF4bDBWbmlwd2pNUEw1dVBKYlpUTmYzNDVpbzJPeWJMSmdLNFJoOG9kWU9vU2lWZ3N0dWFueVhQLVJiUDdmWDZHMVB5bWt3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lR1JCWFc1ajF4bDBWbmlwd2pNUEw1dVBKYlpUTmYzNDVpbzJPeWJMSmdLNFJoOG9kWU9vU2lWZ3N0dWFueVhQLVJiUDdmWDZHMVB5bWt3?oc=5)
+
+---
+
+### [大B細胞淋巴瘤約占成人淋巴瘤一半！醫揭好發族群、症狀及治療方式](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGZE1Vcm9KOHBSbTJNZHMtakhhcEYwMzZkMFhwUGZ6N1VaYURPTmg5YkpJaDRlV0JxYmhRQVlTcUNuSlk1cW5ISFB3VmdvZ3FRem5WSWJn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGZE1Vcm9KOHBSbTJNZHMtakhhcEYwMzZkMFhwUGZ6N1VaYURPTmg5YkpJaDRlV0JxYmhRQVlTcUNuSlk1cW5ISFB3VmdvZ3FRem5WSWJn?oc=5)
 
 ---
 
@@ -111,6 +171,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTzBueklndlFtY3BUbV81Rnd2Rnl4WUt1OWhadzZkRW1haVdHTE82TlRZWS1GT01SUExyVXJnZEViYVAwcEJ4NERGZWM1eVVUcHhJa3R6SWhLU2I4QUI5YzJReGs?oc=5)
+
+---
+
+### [淋巴瘤治療新契機！ 元旦健保擴大給付，5年無惡化存活率近65%](https://news.google.com/rss/articles/CBMiUkFVX3lxTE00a3N5NFctcHEyc3lYSTB0NFBiNk1YUXYzYVVHZHZVa3YtMnVHYXlUT3lDbFlJaUFMZWRlcy1RbTlocEY1UlQ4RDN2cVN0QTB1VlE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE00a3N5NFctcHEyc3lYSTB0NFBiNk1YUXYzYVVHZHZVa3YtMnVHYXlUT3lDbFlJaUFMZWRlcy1RbTlocEY1UlQ4RDN2cVN0QTB1VlE?oc=5)
 
 ---
 
@@ -394,6 +464,26 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [韓國AbClon CAR-T「NespeCell」復發性淋巴瘤二期臨床完全緩解率67%，優於現有治療藥物 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE15M2tQSVNqcV9SN1BQYW16R2tBR3ZxWGdQMlV0VzZ2SEQ0Qmw4b3kwcldFOTU0VFBDd2d1NXRYYTU1aHVFTlBralNwdV9neTZfWmkwdWZVa2F1dHNrbkYxT2psWWxxV2w3R0czc3I5Q1NLU0FaZklnWERR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE15M2tQSVNqcV9SN1BQYW16R2tBR3ZxWGdQMlV0VzZ2SEQ0Qmw4b3kwcldFOTU0VFBDd2d1NXRYYTU1aHVFTlBralNwdV9neTZfWmkwdWZVa2F1dHNrbkYxT2psWWxxV2w3R0czc3I5Q1NLU0FaZklnWERR?oc=5)
+
+---
+
+### [2026年癌症免疫療法迎突破 個人化疫苗與實體癌CAR-T獲關鍵進展 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOVTI4TmZRT3V3VGFXcFcxWnZPbi1ELVBBY2ZRdXVkaDM5enYtdk5OenF6LVFuWDB2NDZoNHoxcUwtbDdkX29PRkowQzFUcFZnNlU3Mks3NUdfV1BNYjJtYkgxdFE2bjdad1RJenNLWDNtYVd5eHRxdHVSVTJXYkdESkY5dmhRTjg2REp1SjZ5a255eUY0bDlpYkJwRGtJSEE5YXRfRzh3TS1jMWQ3ay11eGhaSU1LRnVmdXhjY2Zod0xGR0NsVl8xNzB0dDk5Z0trMTlVb1h5ei1YaUZLT2NCNERPM1A1V0htSWVfNFpqamlFeDRUaEU3dDZHM0hTZmRZNWZOdFBSNkFNeF84N3RVcHNQd2d4Q0czeTFjOWhVbVQyeW5qWFAyRjVaR3lwZUREbXk3NG1ia19jVkhNOEZSQlVyZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOVTI4TmZRT3V3VGFXcFcxWnZPbi1ELVBBY2ZRdXVkaDM5enYtdk5OenF6LVFuWDB2NDZoNHoxcUwtbDdkX29PRkowQzFUcFZnNlU3Mks3NUdfV1BNYjJtYkgxdFE2bjdad1RJenNLWDNtYVd5eHRxdHVSVTJXYkdESkY5dmhRTjg2REp1SjZ5a255eUY0bDlpYkJwRGtJSEE5YXRfRzh3TS1jMWQ3ay11eGhaSU1LRnVmdXhjY2Zod0xGR0NsVl8xNzB0dDk5Z0trMTlVb1h5ei1YaUZLT2NCNERPM1A1V0htSWVfNFpqamlFeDRUaEU3dDZHM0hTZmRZNWZOdFBSNkFNeF84N3RVcHNQd2d4Q0czeTFjOWhVbVQyeW5qWFAyRjVaR3lwZUREbXk3NG1ia19jVkhNOEZSQlVyZw?oc=5)
+
+---
+
 ### [以色列首准阿爾法輻射療法攻胰臟癌 鎖定晚期難治腫瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNSk5nU243SnJEcUdjSDlCX3RzSzFyZGFCVDdyTHdrUTVlSmFhMGVVWmlRQUhGajRQWXB2RjZuWk51SWp1VGxnYjBXUjdCUWRKYzNIWlA0RUlEcWRKT3BWelNYcjZQRDBBa0YzaklOa2VvWmZVVXFzZWllZURLNzNYRzJiUmZPVFBSNlNGdl9VT3o2N2U3cU00emd3NGlBYzRyNkowUENuVndpRDdGVUhLZU1xRFFoNGtSOUFfODljdU41Rzk5V0FjMm4yYUtuTXRZWlFnYXJqSFVRNlVqZ1p3QzV3ZkhGby0xVXMzYzJjUTBIUWtGMlJWVWMyTUI3YVpxckxSS29ZRm1wREkxc2lRa0FmdnJ4RnAyczMzaVFkU3ZwcmR6WTJ0V3BxTVl5eVpIeDk0WFM0ZTFoX0RzdThFZjVfSEVwUWlTN0hlVV9aekZHbUliN2tORHhOdEZrdzJzVGc2WG9uQ3g?oc=5)
 
 2026-12-28 <span class="news-indication-tag">腫瘤</span>
@@ -451,96 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVNXTzZfeEt3NUYya1A5X2hORldON0JGcThGazBSOU1SdFhveU5tSDFxR1JTa0JkcC1LS1pPZFI1OUZSZF9vc0M1UGxVbzYwcXFOdnduYmFTaVdvRXhiQTZNNVdmcm5XTzZYLUlmQmpTcFZnTGNPX0hFdlBzS1pkQ0lEdGZhRFFucjRsbm13?oc=5)
-
----
-
-### [影音／癌症連44年居十大死因之首！醫揭4大身體警訊別輕忽](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtcS0zN0RfZk9Cam1mV0VhTnhYN1dNQjFzaWR2TlZ4MlhQZU90NDRQeHBxM3ZhbmVfaThzY0d6bnZQMHVRRGM5bjBSOEIzNjl0?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtcS0zN0RfZk9Cam1mV0VhTnhYN1dNQjFzaWR2TlZ4MlhQZU90NDRQeHBxM3ZhbmVfaThzY0d6bnZQMHVRRGM5bjBSOEIzNjl0?oc=5)
-
----
-
-### [黃詩怡籲擴大流動癌症篩查, 減輕交通不便女性就醫負擔 - Overseas Chinese Daily News](https://news.google.com/rss/articles/CBMiigNBVV95cUxPYUZrdEt2RWRfbGgwVDlrU1BtbkdZMXR4a2xMZ1k0ZjdhU01xMzR3dDdPWjJsZEhvbWlsWEM5dUFzZUdxQ0IwcnVQTGlZaDhURFZwdUpvMHJzRWYwOG5wNHU1N0FGQWVEbXZaam5QQ2FsYVhOU0dCcmE4TnVYblZKRW5BUTJVZTBwUnRubXZQTGV0X0tLazZPcE5zQ2VjTUVHOVlweHBqVm92OWZWdUZhZHVKa1RxaFBHUlZCSXg0aE9veGJORFVkbk1KZ1RGaENVSV84WEtYOFp6YkZ4QTNaRFRRTVpueEZxSW94amI0dUJNV2FwdFFBSzFTN2tLaGNqcGdOc0hhbU5UZ1VtaUI1WTFoR1ZZVDNXVi14eGJxZzhPaVAyOTFTaGFnSEtXdHhnSzhLSWhtZmRRMzM3NmhXMjNtaXM1ejNJQWM3bkhRc0I1WlpqTHloR0NFZ3d4T1U4TURRV2s3ZmgwSHhCaFg4OWNhNXd1SEhPdFBOd3Z5SVlOY1haUUdENG53?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [Overseas Chinese Daily News](https://news.google.com/rss/articles/CBMiigNBVV95cUxPYUZrdEt2RWRfbGgwVDlrU1BtbkdZMXR4a2xMZ1k0ZjdhU01xMzR3dDdPWjJsZEhvbWlsWEM5dUFzZUdxQ0IwcnVQTGlZaDhURFZwdUpvMHJzRWYwOG5wNHU1N0FGQWVEbXZaam5QQ2FsYVhOU0dCcmE4TnVYblZKRW5BUTJVZTBwUnRubXZQTGV0X0tLazZPcE5zQ2VjTUVHOVlweHBqVm92OWZWdUZhZHVKa1RxaFBHUlZCSXg0aE9veGJORFVkbk1KZ1RGaENVSV84WEtYOFp6YkZ4QTNaRFRRTVpueEZxSW94amI0dUJNV2FwdFFBSzFTN2tLaGNqcGdOc0hhbU5UZ1VtaUI1WTFoR1ZZVDNXVi14eGJxZzhPaVAyOTFTaGFnSEtXdHhnSzhLSWhtZmRRMzM3NmhXMjNtaXM1ejNJQWM3bkhRc0I1WlpqTHloR0NFZ3d4T1U4TURRV2s3ZmgwSHhCaFg4OWNhNXd1SEhPdFBOd3Z5SVlOY1haUUdENG53?oc=5)
-
----
-
-### [輸尿管遠端罹患惡性腫瘤 左腎嚴重萎縮 手輔助腹腔鏡摘腫瘤](https://news.google.com/rss/articles/CBMijgNBVV95cUxOTkZUeVBPZkdxcmpBejZwR2hZQjZ0N3VrVU1NUVlCN19ZczJnVkJnZ05TaWhNR2xWRm5UeG9naExKdjlUZ1NPRGJLWTdHUUF1a3VBUjBMdS00Z0Z1bHRJRVlDSFRvNWZrYzRZZjk4WHZRSHRZczdpTjIxalFlRjlORkNtMEJOVWNPc1E5LVhMb1hMYk1fd2xPcVNFOXRFSXdTaVp5bmlYVmZFa2FGRU0xVXl4VjRjOGNaajR3MUM3ZXo3TElTaFRDZlJISjZVRnJGUlkxTEQwYXB6ZTMyV3YxWVJSaTVsVi1JRy1rSDROMkdPREV0NW0yNm01Z2hYdWNVWDJXbnNKZjBxZTlReEdUMm1hNkxhUjg5Wm1aSW5ENzJXNGo2WUZBTkRIOUFOSkkzNnBlb3liQmNOQ3J6bnVEWktRTVRWNmpmRktLTFI3VjZCV1c4Y2tLN3BWdGdMaFI3eDU2UlF4SlNaakRjX3RhMFNkdG8ySzM5QUxKNk40S3BNQklEZUIxbW9ZMVhZZw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMijgNBVV95cUxOTkZUeVBPZkdxcmpBejZwR2hZQjZ0N3VrVU1NUVlCN19ZczJnVkJnZ05TaWhNR2xWRm5UeG9naExKdjlUZ1NPRGJLWTdHUUF1a3VBUjBMdS00Z0Z1bHRJRVlDSFRvNWZrYzRZZjk4WHZRSHRZczdpTjIxalFlRjlORkNtMEJOVWNPc1E5LVhMb1hMYk1fd2xPcVNFOXRFSXdTaVp5bmlYVmZFa2FGRU0xVXl4VjRjOGNaajR3MUM3ZXo3TElTaFRDZlJISjZVRnJGUlkxTEQwYXB6ZTMyV3YxWVJSaTVsVi1JRy1rSDROMkdPREV0NW0yNm01Z2hYdWNVWDJXbnNKZjBxZTlReEdUMm1hNkxhUjg5Wm1aSW5ENzJXNGo2WUZBTkRIOUFOSkkzNnBlb3liQmNOQ3J6bnVEWktRTVRWNmpmRktLTFI3VjZCV1c4Y2tLN3BWdGdMaFI3eDU2UlF4SlNaakRjX3RhMFNkdG8ySzM5QUxKNk40S3BNQklEZUIxbW9ZMVhZZw?oc=5)
-
----
-
-### [血尿診出輸尿管癌 手輔助腹腔鏡手術摘腫瘤 | NOWNEWS今日新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE84bWFfWXZmVWZDaVotMFFNREx5VlZWdFZldGxKZVFGNWNEVjlGNGJSaWNyV2M2NWRZMjdNMFJwc2N6S3V3UlYxdXlkVVlEdEpCb2pmcjJ3?oc=5)
-
-2026-12-28 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE84bWFfWXZmVWZDaVotMFFNREx5VlZWdFZldGxKZVFGNWNEVjlGNGJSaWNyV2M2NWRZMjdNMFJwc2N6S3V3UlYxdXlkVVlEdEpCb2pmcjJ3?oc=5)
-
----
-
-### [經濟、家庭壓力難喊停！逾8成癌友仍撐著上班 TBCA籲設癌症治療假](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UzZCT1BpeVZFR25jdlp3YWdxb1lLR05WYXdJcEUyejF1aElMWW9HU1p6a29GRDNEX1JQUmcxSkNKNGdrNXlwOEVNeXBLeGtUQXVJam13?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UzZCT1BpeVZFR25jdlp3YWdxb1lLR05WYXdJcEUyejF1aElMWW9HU1p6a29GRDNEX1JQUmcxSkNKNGdrNXlwOEVNeXBLeGtUQXVJam13?oc=5)
-
----
-
-### [納入癌症特定機械手臂手術 國泰人壽「樂安順」最高承保至80歲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SU3VRa0hDVXFyMG5mWHBGTGtaY2xtdHRxNXNmUTluWnpURVpzU3dXaXRDV0RkV2JkeEVjZXl2TUd5VktGcENWQTRsVTAxWERz0gFWQVVfeXFMTldmOElObDU4Sl8yVzRsQ0tDaFlBYXJ5TW9vYTVfY2NFOTN5WC1NdDRnNnNkLWswcGpfa1RoMFgzVWFEVEprY2V4X0w1Y3lCUjhIa0JNUEE?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SU3VRa0hDVXFyMG5mWHBGTGtaY2xtdHRxNXNmUTluWnpURVpzU3dXaXRDV0RkV2JkeEVjZXl2TUd5VktGcENWQTRsVTAxWERz0gFWQVVfeXFMTldmOElObDU4Sl8yVzRsQ0tDaFlBYXJ5TW9vYTVfY2NFOTN5WC1NdDRnNnNkLWswcGpfa1RoMFgzVWFEVEprY2V4X0w1Y3lCUjhIa0JNUEE?oc=5)
-
----
-
-### [8旬婦無痛血尿多年 一查竟罹輸尿管癌 醫師「徒手」腹腔鏡摘腫瘤](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LTVhvQWRqU09UWFFmcmdSaExKaldkNkRXOWJJR1RnODJpdzhNSlUyLWNENWhhWHZ3cWhWX2NLLXZfOTU5aUhHVlRybTVpbFQyd0pQSjRPemNLNk56ckg1UlFsa1Y?oc=5)
-
-2026-12-28 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「HER2 陽性乳癌 (HER2 positive breast carcinoma)」（L4）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LTVhvQWRqU09UWFFmcmdSaExKaldkNkRXOWJJR1RnODJpdzhNSlUyLWNENWhhWHZ3cWhWX2NLLXZfOTU5aUhHVlRybTVpbFQyd0pQSjRPemNLNk56ckg1UlFsa1Y?oc=5)
-
----
-
-### [健保1月1日起擴大給付4項藥品 涵蓋淋巴瘤、白血病、糖尿病、多囊性腎臟病](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
-
-2026-12-28 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">淋巴瘤</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
-
----
-
-### [迎2027健保新制！淋巴瘤、血癌、糖尿病與腎臟病用藥擴大給付](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ObERGZ3VPckplMHMtdkZmTFNGcnk4WnZOMk1qdHBnMlFpQkN2aWZJcU1DUU9TWGlFLW1SZmpTdHpDQV9Ib21xSFpFRy0?oc=5)
-
-2026-12-28 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">淋巴瘤</span> <span class="news-indication-tag">糖尿病</span>
-
-<span class="news-basis">對應：「淋巴瘤」→ 預測適應症「原發性皮膚 T 細胞淋巴瘤 (primary cutaneous T-cell lymphoma)」（L5）、預測適應症「原發性皮膚 B 細胞淋巴瘤 (primary cutaneous B-cell lymphoma)」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ObERGZ3VPckplMHMtdkZmTFNGcnk4WnZOMk1qdHBnMlFpQkN2aWZJcU1DUU9TWGlFLW1SZmpTdHpDQV9Ib21xSFpFRy0?oc=5)
 
 ---
 

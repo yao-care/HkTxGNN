@@ -3,9 +3,9 @@ layout: default
 title: "三叉神經痛 (trigeminal neuralgia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "三叉神經痛 (trigeminal neuralgia) 的相關健康新聞報導。6 則新聞、4 個相關藥物。"
+description: "三叉神經痛 (trigeminal neuralgia) 的相關健康新聞報導。4 則新聞、4 個相關藥物。"
 permalink: /news/trigeminal-neuralgia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 三叉神經痛 (trigeminal neuralgia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="三叉神經痛 (trigeminal neuralgia) 有什麼相關新聞？">
-<strong>三叉神經痛 (trigeminal neuralgia)</strong> 目前有 <strong>6 則</strong>相關新聞報導，4 個相關藥物。
+<strong>三叉神經痛 (trigeminal neuralgia)</strong> 目前有 <strong>4 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（4 則）
 
 ### [慢性病患出國賞雪先回診評估！三叉神經痛、糖友更要注意](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iWE5sdlByeUVKZlpQSTllNVJCVEVwNHEtd0VXTXZqXzRGclJvNGdMdFBWcWpRR25KM1ZfS1hqWlRoLU5KdmhhSTZlWUFoWHFvUzQw?oc=5)
 
@@ -63,22 +63,6 @@ last_modified_at: 2026-12-31
 2026-12-04
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TWVprMUpEMjFheHpLa3gwNUtoY2xXdDJ1ajNCRkFrbWh6MFFXNktvY2dzRnNFNXRHOGQtZFFiQmV6X2xBdHRfNFlqUzFNZDlV?oc=5)
-
----
-
-### [討論牆 | 冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBndWlEZVZwdFhlQVYxZ3dNcy1PazBUNVF5bkg5TGZjZ1JnUVdyUDBBdm1FVWlkaENQZS10bmlhV0ZfVm5iQTFmWUtZTzMtb21jcDlLQ1lLX2NYeEJqdWRaRFNSNDI?oc=5)
-
-2026-12-02
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBndWlEZVZwdFhlQVYxZ3dNcy1PazBUNVF5bkg5TGZjZ1JnUVdyUDBBdm1FVWlkaENQZS10bmlhV0ZfVm5iQTFmWUtZTzMtb21jcDlLQ1lLX2NYeEJqdWRaRFNSNDI?oc=5)
-
----
-
-### [冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01bllyd045eWxfTjRJaW1qaExFdVUwa05vZVVvVG5laU1DcVNfZDdjM3RsckdZVjczYVJxZ01tRjFWQVpCTWhpU0FsdDVraFRaVmtV?oc=5)
-
-2026-12-02
-
-來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01bllyd045eWxfTjRJaW1qaExFdVUwa05vZVVvVG5laU1DcVNfZDdjM3RsckdZVjczYVJxZ01tRjFWQVpCTWhpU0FsdDVraFRaVmtV?oc=5)
 
 ---
 

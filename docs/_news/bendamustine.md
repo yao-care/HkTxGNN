@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Bendamustine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Bendamustine 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [停經後出血不是回春！女性癌症一年新增逾6萬例 更年期必防4大癌症警訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCdzI2MFBPMGNCZXJLOHlmZVZqSmxOeGhabE5ON29fOWNzMGFJNUczSzhudUs0M3BHY0V2enF5Z2JoVnlGeFpxUTUxM3hyd1Z5S0E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCdzI2MFBPMGNCZXJLOHlmZVZqSmxOeGhabE5ON29fOWNzMGFJNUczSzhudUs0M3BHY0V2enF5Z2JoVnlGeFpxUTUxM3hyd1Z5S0E?oc=5)
+
+---
 
 ### [美國生技股Moderna股價可望寫下2020年以來最佳年度表現，分析師對癌症疫苗試驗仍維持中立 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE8zeTNZYmNTLXpwTWdyc0tIeVRySHdPM2lWLWxEek5SVWZuLW02bnZEN3MtX29qQmw2cXo1cmY0SkxvVUR1VW1LRktiRkN1djl4R1VVQzBheGpBOTJ4Q3ZZTjcyRUl1ekdGV1FWdmlDcU5rNlNaRGdsZGVR?oc=5)
 
@@ -304,16 +314,6 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [藥捷安康-B早盤漲逾9% TT-01488套細胞淋巴瘤二期臨床完成首例給藥 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9oeHVMOWVZLTF5bTlEX0lZamxXZmRMRTJYcnpyb2JTMFFPVTgwcnE0Z3B2Qm02NUg1eTlrb25HVHVvLUpIb0tPcHM4SDh3ZFkyNm5DMkI2bXBfWU5TWjRoaTFRNUFtcnpZVkY1SlZjRDAtN3dlQ25CZHFn?oc=5)
-
-2026-12-29 <span class="news-indication-tag">套細胞淋巴瘤</span>
-
-<span class="news-basis">對應：「套細胞淋巴瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9oeHVMOWVZLTF5bTlEX0lZamxXZmRMRTJYcnpyb2JTMFFPVTgwcnE0Z3B2Qm02NUg1eTlrb25HVHVvLUpIb0tPcHM4SDh3ZFkyNm5DMkI2bXBfWU5TWjRoaTFRNUFtcnpZVkY1SlZjRDAtN3dlQ25CZHFn?oc=5)
-
----
-
 ### [癌症時鐘再快轉！3分47秒就有人罹癌 攝護腺癌發生數超車肝癌 | 生活焦點 | 要聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MR3FhaGtOQnUzN1NsVXFQOURKTXpvakRMdTBqSGdxbDNCRXA2UzVrMV9uT3puQVZ5WG5ndk11VUlQZ2ZvZFZvMEdIdEE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">攝護腺癌</span>
@@ -331,6 +331,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0V3em40NDkxUDRuVmozcW1uLTJYSWVPQ2FNSnliQUdCV0c0cGhqZjA1YUdrb3pjM19mMVAxOUlQZWJGN0NzLTB6U0lLYmw0WGxYekZ1eVRCSXpzTUMwMFRNTDNuMTFMRzBwVVl5UmVnZXNweWRhNjlvaGdkeDl5dHBCYlBTb3JvZUE?oc=5)
+
+---
+
+### [藥捷安康-B早盤漲逾9% TT-01488套細胞淋巴瘤二期臨床完成首例給藥 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9oeHVMOWVZLTF5bTlEX0lZamxXZmRMRTJYcnpyb2JTMFFPVTgwcnE0Z3B2Qm02NUg1eTlrb25HVHVvLUpIb0tPcHM4SDh3ZFkyNm5DMkI2bXBfWU5TWjRoaTFRNUFtcnpZVkY1SlZjRDAtN3dlQ25CZHFn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">套細胞淋巴瘤</span>
+
+<span class="news-basis">對應：「套細胞淋巴瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9oeHVMOWVZLTF5bTlEX0lZamxXZmRMRTJYcnpyb2JTMFFPVTgwcnE0Z3B2Qm02NUg1eTlrb25HVHVvLUpIb0tPcHM4SDh3ZFkyNm5DMkI2bXBfWU5TWjRoaTFRNUFtcnpZVkY1SlZjRDAtN3dlQ25CZHFn?oc=5)
 
 ---
 
@@ -364,6 +374,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [藥捷安康(02617.HK)TT-01488片套細胞淋巴瘤聯合療法中國臨床完成首例給藥財經新聞Financial News](https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1V3N0pCVmdHV1JubTJ4TzJMdUlUamlzYU5uenRNQkI1Y2dqZlh4TTRKYnRqMjVQdkZnYXBnckJTVUV2QTFQRHJTNFVTUHlLemhPSUEwSEFmYnlqLUlKZlRHbHp1bmJzNUt1aHVXekY1VVJnNDdsT1pmeUJuTXNVN3ROUXpYTERTbXNrXw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">套細胞淋巴瘤</span>
+
+<span class="news-basis">對應：「套細胞淋巴瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1V3N0pCVmdHV1JubTJ4TzJMdUlUamlzYU5uenRNQkI1Y2dqZlh4TTRKYnRqMjVQdkZnYXBnckJTVUV2QTFQRHJTNFVTUHlLemhPSUEwSEFmYnlqLUlKZlRHbHp1bmJzNUt1aHVXekY1VVJnNDdsT1pmeUJuTXNVN3ROUXpYTERTbXNrXw?oc=5)
+
+---
+
 ### [藥捷安康(02617.HK)TT-01488片套細胞淋巴瘤聯合療法中國臨床完成首例給藥](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1A2RksxbkZSdVJDSjFxdmRDeTYyN3hZZkxEWVpjREpRUnlGRzY1ZUhrS1NmMTd0d3pUOFdZMXpoQ0FrTXN4Y0FLWjJtWnR5WGF6ZEVndldDNTVNTzBYTHpfcVB0UGxlNkN1N3RKVm44VGx6NzdKZlFDU0lFRzdVcTJmYWg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">套細胞淋巴瘤</span>
@@ -391,6 +411,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaW96dmg3SC1iMVhMc01nSmU4OE54cHhVVHFTMC1IY2d1R01iU05iRlNmYm9xbHk0S1VvSnBIdVpaczktT1p4cDRrV290SE9yRnhldkVUUHM2YWozNkNvMEktNS0zWFpvQjhKZFRFZ3NkbEdLa0tIN3pvUVA5RnpsdzZrNDNZeGJ3QklMTA?oc=5)
+
+---
+
+### [2026年癌症免疫療法迎突破 個人化疫苗與實體癌CAR-T獲關鍵進展 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOVTI4TmZRT3V3VGFXcFcxWnZPbi1ELVBBY2ZRdXVkaDM5enYtdk5OenF6LVFuWDB2NDZoNHoxcUwtbDdkX29PRkowQzFUcFZnNlU3Mks3NUdfV1BNYjJtYkgxdFE2bjdad1RJenNLWDNtYVd5eHRxdHVSVTJXYkdESkY5dmhRTjg2REp1SjZ5a255eUY0bDlpYkJwRGtJSEE5YXRfRzh3TS1jMWQ3ay11eGhaSU1LRnVmdXhjY2Zod0xGR0NsVl8xNzB0dDk5Z0trMTlVb1h5ei1YaUZLT2NCNERPM1A1V0htSWVfNFpqamlFeDRUaEU3dDZHM0hTZmRZNWZOdFBSNkFNeF84N3RVcHNQd2d4Q0czeTFjOWhVbVQyeW5qWFAyRjVaR3lwZUREbXk3NG1ia19jVkhNOEZSQlVyZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOVTI4TmZRT3V3VGFXcFcxWnZPbi1ELVBBY2ZRdXVkaDM5enYtdk5OenF6LVFuWDB2NDZoNHoxcUwtbDdkX29PRkowQzFUcFZnNlU3Mks3NUdfV1BNYjJtYkgxdFE2bjdad1RJenNLWDNtYVd5eHRxdHVSVTJXYkdESkY5dmhRTjg2REp1SjZ5a255eUY0bDlpYkJwRGtJSEE5YXRfRzh3TS1jMWQ3ay11eGhaSU1LRnVmdXhjY2Zod0xGR0NsVl8xNzB0dDk5Z0trMTlVb1h5ei1YaUZLT2NCNERPM1A1V0htSWVfNFpqamlFeDRUaEU3dDZHM0hTZmRZNWZOdFBSNkFNeF84N3RVcHNQd2d4Q0czeTFjOWhVbVQyeW5qWFAyRjVaR3lwZUREbXk3NG1ia19jVkhNOEZSQlVyZw?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UzZCT1BpeVZFR25jdlp3YWdxb1lLR05WYXdJcEUyejF1aElMWW9HU1p6a29GRDNEX1JQUmcxSkNKNGdrNXlwOEVNeXBLeGtUQXVJam13?oc=5)
-
----
-
-### [納入癌症特定機械手臂手術 國泰人壽「樂安順」最高承保至80歲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SU3VRa0hDVXFyMG5mWHBGTGtaY2xtdHRxNXNmUTluWnpURVpzU3dXaXRDV0RkV2JkeEVjZXl2TUd5VktGcENWQTRsVTAxWERz0gFWQVVfeXFMTldmOElObDU4Sl8yVzRsQ0tDaFlBYXJ5TW9vYTVfY2NFOTN5WC1NdDRnNnNkLWswcGpfa1RoMFgzVWFEVEprY2V4X0w1Y3lCUjhIa0JNUEE?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SU3VRa0hDVXFyMG5mWHBGTGtaY2xtdHRxNXNmUTluWnpURVpzU3dXaXRDV0RkV2JkeEVjZXl2TUd5VktGcENWQTRsVTAxWERz0gFWQVVfeXFMTldmOElObDU4Sl8yVzRsQ0tDaFlBYXJ5TW9vYTVfY2NFOTN5WC1NdDRnNnNkLWswcGpfa1RoMFgzVWFEVEprY2V4X0w1Y3lCUjhIa0JNUEE?oc=5)
-
----
-
-### [8旬婦無痛血尿多年 一查竟罹輸尿管癌 醫師「徒手」腹腔鏡摘腫瘤](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LTVhvQWRqU09UWFFmcmdSaExKaldkNkRXOWJJR1RnODJpdzhNSlUyLWNENWhhWHZ3cWhWX2NLLXZfOTU5aUhHVlRybTVpbFQyd0pQSjRPemNLNk56ckg1UlFsa1Y?oc=5)
-
-2026-12-28 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LTVhvQWRqU09UWFFmcmdSaExKaldkNkRXOWJJR1RnODJpdzhNSlUyLWNENWhhWHZ3cWhWX2NLLXZfOTU5aUhHVlRybTVpbFQyd0pQSjRPemNLNk56ckg1UlFsa1Y?oc=5)
-
----
-
-### [血尿發現輸尿管癌 醫師徒手合併腹腔鏡手術摘除腫瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPTGVoZlYzb3MzSGNWNkJWcjNGTG1ydUtJUm1aUW9hSm5zMEo5RS0xTEltc1gtM0lwaDYyS1pvQk8xWXlHV2ZuUms3TkMtNkcwc3E2a0haeldWTU9RSG9SVnJ5eGs4LUFqcFhKSjRBY2N3emE1OG5zOUJKRURXUHAwWTdpZ0kwcm01SE9tTjAtNmwwa2ZQNkh1d2xUbWNua2xVcGlDZ3RBeTZnNFZ1c0VEeS1BTTUtcWNUdTBRUk1PLXJqcVktMVpNVGVnc2hnc2Nhb3hqZmFydzFpRjJtYXpfRVBYSGJWR3lkQTZJc0JQRm8xOGF2X3gtTHFlQklBR2ZOcktzengwX0NrR2RVdXBiX2cyTDZ6M3lfclNNSmRhX3l6NFI4SVlSMHlrbkFFVnIzR0Q4cXo3Y1c4ekdsVDh4a3h0dW1hTE9JbkFYQm1YM2JYVkpjQTAtWlpnQUQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「被套細胞淋巴瘤 (mantle cell lymphoma)」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPTGVoZlYzb3MzSGNWNkJWcjNGTG1ydUtJUm1aUW9hSm5zMEo5RS0xTEltc1gtM0lwaDYyS1pvQk8xWXlHV2ZuUms3TkMtNkcwc3E2a0haeldWTU9RSG9SVnJ5eGs4LUFqcFhKSjRBY2N3emE1OG5zOUJKRURXUHAwWTdpZ0kwcm01SE9tTjAtNmwwa2ZQNkh1d2xUbWNua2xVcGlDZ3RBeTZnNFZ1c0VEeS1BTTUtcWNUdTBRUk1PLXJqcVktMVpNVGVnc2hnc2Nhb3hqZmFydzFpRjJtYXpfRVBYSGJWR3lkQTZJc0JQRm8xOGF2X3gtTHFlQklBR2ZOcktzengwX0NrR2RVdXBiX2cyTDZ6M3lfclNNSmRhX3l6NFI4SVlSMHlrbkFFVnIzR0Q4cXo3Y1c4ekdsVDh4a3h0dW1hTE9JbkFYQm1YM2JYVkpjQTAtWlpnQUQ?oc=5)
 
 ---
 

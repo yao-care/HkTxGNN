@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Paliperidone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/paliperidone/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Paliperidone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Paliperidone 有什麼相關新聞？">
-<strong>Paliperidone</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Paliperidone</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/paliperidone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（34 則）
+## 相關新聞（32 則）
 
 ### [馬偕醫大培育醫師科學家 探索抗精神病藥物心血管毒性新機轉 跨領域轉譯研究登國際頂尖期刊](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hTkhWRHRreGh2WEE5dkIyRk1lcVNDTWR4eHNLY2dNa3RWTTFDbzRIeE9GM0twbmRSaDQ5U0Q2VHRuNlF5MFV1cElR?oc=5)
 
@@ -360,26 +360,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「思覺失調」→ 原適應症</span>
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMiigNBVV95cUxPcEJhY3h1MmMzOGRtWnVwTXI2TWhGLTdNTl85aVpMa1JpZWY2eG9maWQ5Y0NBclJmM2dpQ3VoWGp2b3JkdTEwbHJ0dDhmX1ZhWVNGZTlRSXItQWs1WUVKdjFzdS1NcGxTa0J3RnBVMXdxY3RhNU56QThidTJOc1VBWWkzbmFhamhicnJaRTY5anFrNG9WX3o1UFpnQ3VqLVlQTDVWa2w2QWVfbzl4NEc2U0NaWW52eGVNRzBrLTNhaEo3QnAwQ1Z4UTJvak95cHZxWWxmU1lxMmMzQTNBeUFWQkZvQmNpcUtIUmtXQ2FPM0JHMkxlNjNNZjZJV3RQWUxyaXJPRzNiSWpiMmREX08xX0NmdjdPajJPSHU2RE55UDBjUXVfWDhBT1ktb0VnMUlDS2dBWERSZHRmY1JEMVBId2MxdGd6RVctem1nQVdUbVRZQVBFb2VaVUFDSXRDVWt5d1M5bmJWdlNQemVBTFBjYWpaQ2NLWlJFM2h5aklLXzg3ckFXMGVHQ0Vn?oc=5)
-
----
-
-### [重慶婦女遭強送精神病院947天 提出上訴](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FWTdPblJFQU5RbS16N0d5cGVSWUwwTkM0TjNpUml6Nm9HTnBqVmVEQUlQbE0wd1pnaVhRVGVwMUY2b2dmcmtMdEdsVzRBM2xNVS1mZGdQVjVVOVRBcTZ4ZdIBZkFVX3lxTE1WdTN1cG96Q1A2bjBad2V4QzFPcFNPVFh5OGZWU3ljTUZVWkVoSTV4RlozcGtrekpST0wxbkZSTHRLUjFrYzV2c25PdmwwSHJKN0FBN19pTjNyOHdDODVLbVFhUUhVZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">精神病</span>
-
-<span class="news-basis">對應：「精神病」→ 原適應症</span>
-
-來源: [大紀元](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FWTdPblJFQU5RbS16N0d5cGVSWUwwTkM0TjNpUml6Nm9HTnBqVmVEQUlQbE0wd1pnaVhRVGVwMUY2b2dmcmtMdEdsVzRBM2xNVS1mZGdQVjVVOVRBcTZ4ZdIBZkFVX3lxTE1WdTN1cG96Q1A2bjBad2V4QzFPcFNPVFh5OGZWU3ljTUZVWkVoSTV4RlozcGtrekpST0wxbkZSTHRLUjFrYzV2c25PdmwwSHJKN0FBN19pTjNyOHdDODVLbVFhUUhVZw?oc=5)
-
----
-
-### [從害怕人群到獨立賺錢養自己！20多歲思覺失調症康復者走出人生新道路](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15X2Z2V25NaTR4TDlZTF9pU1pKVEgxYXVQWDZwTlVEYlg2Z0cwZ0ZSSlY5OGFwTE1fTVE4cHYtQWc0Vk5VMkt3WTJIRnpwSkc0Rk50cG13?oc=5)
-
-2026-12-02 <span class="news-indication-tag">思覺失調症</span>
-
-<span class="news-basis">對應：「思覺失調症」→ 原適應症</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15X2Z2V25NaTR4TDlZTF9pU1pKVEgxYXVQWDZwTlVEYlg2Z0cwZ0ZSSlY5OGFwTE1fTVE4cHYtQWc0Vk5VMkt3WTJIRnpwSkc0Rk50cG13?oc=5)
 
 ---
 

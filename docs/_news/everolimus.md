@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Everolimus 的相關健康新聞報導。預測適應症 8 個。"
 permalink: /news/everolimus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Everolimus 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [停經後出血不是回春！女性癌症一年新增逾6萬例 更年期必防4大癌症警訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCdzI2MFBPMGNCZXJLOHlmZVZqSmxOeGhabE5ON29fOWNzMGFJNUczSzhudUs0M3BHY0V2enF5Z2JoVnlGeFpxUTUxM3hyd1Z5S0E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCdzI2MFBPMGNCZXJLOHlmZVZqSmxOeGhabE5ON29fOWNzMGFJNUczSzhudUs0M3BHY0V2enF5Z2JoVnlGeFpxUTUxM3hyd1Z5S0E?oc=5)
+
+---
 
 ### [美國生技股Moderna股價可望寫下2020年以來最佳年度表現，分析師對癌症疫苗試驗仍維持中立 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE8zeTNZYmNTLXpwTWdyc0tIeVRySHdPM2lWLWxEek5SVWZuLW02bnZEN3MtX29qQmw2cXo1cmY0SkxvVUR1VW1LRktiRkN1djl4R1VVQzBheGpBOTJ4Q3ZZTjcyRUl1ekdGV1FWdmlDcU5rNlNaRGdsZGVR?oc=5)
 
@@ -412,6 +422,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [2026年癌症免疫療法迎突破 個人化疫苗與實體癌CAR-T獲關鍵進展 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOVTI4TmZRT3V3VGFXcFcxWnZPbi1ELVBBY2ZRdXVkaDM5enYtdk5OenF6LVFuWDB2NDZoNHoxcUwtbDdkX29PRkowQzFUcFZnNlU3Mks3NUdfV1BNYjJtYkgxdFE2bjdad1RJenNLWDNtYVd5eHRxdHVSVTJXYkdESkY5dmhRTjg2REp1SjZ5a255eUY0bDlpYkJwRGtJSEE5YXRfRzh3TS1jMWQ3ay11eGhaSU1LRnVmdXhjY2Zod0xGR0NsVl8xNzB0dDk5Z0trMTlVb1h5ei1YaUZLT2NCNERPM1A1V0htSWVfNFpqamlFeDRUaEU3dDZHM0hTZmRZNWZOdFBSNkFNeF84N3RVcHNQd2d4Q0czeTFjOWhVbVQyeW5qWFAyRjVaR3lwZUREbXk3NG1ia19jVkhNOEZSQlVyZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOVTI4TmZRT3V3VGFXcFcxWnZPbi1ELVBBY2ZRdXVkaDM5enYtdk5OenF6LVFuWDB2NDZoNHoxcUwtbDdkX29PRkowQzFUcFZnNlU3Mks3NUdfV1BNYjJtYkgxdFE2bjdad1RJenNLWDNtYVd5eHRxdHVSVTJXYkdESkY5dmhRTjg2REp1SjZ5a255eUY0bDlpYkJwRGtJSEE5YXRfRzh3TS1jMWQ3ay11eGhaSU1LRnVmdXhjY2Zod0xGR0NsVl8xNzB0dDk5Z0trMTlVb1h5ei1YaUZLT2NCNERPM1A1V0htSWVfNFpqamlFeDRUaEU3dDZHM0hTZmRZNWZOdFBSNkFNeF84N3RVcHNQd2d4Q0czeTFjOWhVbVQyeW5qWFAyRjVaR3lwZUREbXk3NG1ia19jVkhNOEZSQlVyZw?oc=5)
+
+---
+
 ### [以色列首准阿爾法輻射療法攻胰臟癌 鎖定晚期難治腫瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNSk5nU243SnJEcUdjSDlCX3RzSzFyZGFCVDdyTHdrUTVlSmFhMGVVWmlRQUhGajRQWXB2RjZuWk51SWp1VGxnYjBXUjdCUWRKYzNIWlA0RUlEcWRKT3BWelNYcjZQRDBBa0YzaklOa2VvWmZVVXFzZWllZURLNzNYRzJiUmZPVFBSNlNGdl9VT3o2N2U3cU00emd3NGlBYzRyNkowUENuVndpRDdGVUhLZU1xRFFoNGtSOUFfODljdU41Rzk5V0FjMm4yYUtuTXRZWlFnYXJqSFVRNlVqZ1p3QzV3ZkhGby0xVXMzYzJjUTBIUWtGMlJWVWMyTUI3YVpxckxSS29ZRm1wREkxc2lRa0FmdnJ4RnAyczMzaVFkU3ZwcmR6WTJ0V3BxTVl5eVpIeDk0WFM0ZTFoX0RzdThFZjVfSEVwUWlTN0hlVV9aekZHbUliN2tORHhOdEZrdzJzVGc2WG9uQ3g?oc=5)
 
 2026-12-28 <span class="news-indication-tag">腫瘤</span>
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE84bWFfWXZmVWZDaVotMFFNREx5VlZWdFZldGxKZVFGNWNEVjlGNGJSaWNyV2M2NWRZMjdNMFJwc2N6S3V3UlYxdXlkVVlEdEpCb2pmcjJ3?oc=5)
-
----
-
-### [經濟、家庭壓力難喊停！逾8成癌友仍撐著上班 TBCA籲設癌症治療假](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UzZCT1BpeVZFR25jdlp3YWdxb1lLR05WYXdJcEUyejF1aElMWW9HU1p6a29GRDNEX1JQUmcxSkNKNGdrNXlwOEVNeXBLeGtUQXVJam13?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UzZCT1BpeVZFR25jdlp3YWdxb1lLR05WYXdJcEUyejF1aElMWW9HU1p6a29GRDNEX1JQUmcxSkNKNGdrNXlwOEVNeXBLeGtUQXVJam13?oc=5)
-
----
-
-### [納入癌症特定機械手臂手術 國泰人壽「樂安順」最高承保至80歲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SU3VRa0hDVXFyMG5mWHBGTGtaY2xtdHRxNXNmUTluWnpURVpzU3dXaXRDV0RkV2JkeEVjZXl2TUd5VktGcENWQTRsVTAxWERz0gFWQVVfeXFMTldmOElObDU4Sl8yVzRsQ0tDaFlBYXJ5TW9vYTVfY2NFOTN5WC1NdDRnNnNkLWswcGpfa1RoMFgzVWFEVEprY2V4X0w1Y3lCUjhIa0JNUEE?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「脂肪肉瘤 (liposarcoma)」（L2）</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SU3VRa0hDVXFyMG5mWHBGTGtaY2xtdHRxNXNmUTluWnpURVpzU3dXaXRDV0RkV2JkeEVjZXl2TUd5VktGcENWQTRsVTAxWERz0gFWQVVfeXFMTldmOElObDU4Sl8yVzRsQ0tDaFlBYXJ5TW9vYTVfY2NFOTN5WC1NdDRnNnNkLWswcGpfa1RoMFgzVWFEVEprY2V4X0w1Y3lCUjhIa0JNUEE?oc=5)
 
 ---
 

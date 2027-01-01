@@ -3,9 +3,9 @@ layout: default
 title: "套細胞淋巴瘤 (mantle cell lymphoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "套細胞淋巴瘤 (mantle cell lymphoma) 的相關健康新聞報導。5 則新聞、4 個相關藥物。"
+description: "套細胞淋巴瘤 (mantle cell lymphoma) 的相關健康新聞報導。6 則新聞、4 個相關藥物。"
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 套細胞淋巴瘤 (mantle cell lymphoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="套細胞淋巴瘤 (mantle cell lymphoma) 有什麼相關新聞？">
-<strong>套細胞淋巴瘤 (mantle cell lymphoma)</strong> 目前有 <strong>5 則</strong>相關新聞報導，4 個相關藥物。
+<strong>套細胞淋巴瘤 (mantle cell lymphoma)</strong> 目前有 <strong>6 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,21 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
 
 ### [藥捷安康-B早盤漲逾9% TT-01488套細胞淋巴瘤二期臨床完成首例給藥 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9oeHVMOWVZLTF5bTlEX0lZamxXZmRMRTJYcnpyb2JTMFFPVTgwcnE0Z3B2Qm02NUg1eTlrb25HVHVvLUpIb0tPcHM4SDh3ZFkyNm5DMkI2bXBfWU5TWjRoaTFRNUFtcnpZVkY1SlZjRDAtN3dlQ25CZHFn?oc=5)
 
 2026-12-29
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9oeHVMOWVZLTF5bTlEX0lZamxXZmRMRTJYcnpyb2JTMFFPVTgwcnE0Z3B2Qm02NUg1eTlrb25HVHVvLUpIb0tPcHM4SDh3ZFkyNm5DMkI2bXBfWU5TWjRoaTFRNUFtcnpZVkY1SlZjRDAtN3dlQ25CZHFn?oc=5)
+
+---
+
+### [藥捷安康(02617.HK)TT-01488片套細胞淋巴瘤聯合療法中國臨床完成首例給藥財經新聞Financial News](https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1V3N0pCVmdHV1JubTJ4TzJMdUlUamlzYU5uenRNQkI1Y2dqZlh4TTRKYnRqMjVQdkZnYXBnckJTVUV2QTFQRHJTNFVTUHlLemhPSUEwSEFmYnlqLUlKZlRHbHp1bmJzNUt1aHVXekY1VVJnNDdsT1pmeUJuTXNVN3ROUXpYTERTbXNrXw?oc=5)
+
+2026-12-29
+
+來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1V3N0pCVmdHV1JubTJ4TzJMdUlUamlzYU5uenRNQkI1Y2dqZlh4TTRKYnRqMjVQdkZnYXBnckJTVUV2QTFQRHJTNFVTUHlLemhPSUEwSEFmYnlqLUlKZlRHbHp1bmJzNUt1aHVXekY1VVJnNDdsT1pmeUJuTXNVN3ROUXpYTERTbXNrXw?oc=5)
 
 ---
 

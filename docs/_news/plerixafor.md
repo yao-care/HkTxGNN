@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Plerixafor 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Plerixafor 相關新聞
@@ -57,6 +57,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOYWhCZUFxZWFmSHBfNWpxdmFja293QlJNNmwxbjVPZ21pTFl5bGtObVcxalRCNTR6ZE5vSUh5T3hZOEJwOGp3Vml6LU84bXEwSktyMThZZUFDMFZ1Rk1qblJjTWVoajNYamQtS2FNRGp5a0xiQlFscWVUaHpfeks3OVpjb0tuYzZhNWQ0T3VWXzh6MWpTQnFIUi1sdUZZNkpYbzQ0Zi0yM0g2SkJGS3YzYk96QjZjNmp6VmE2dmlHaUtEa3ZnZklGXzVMU0tJTG8zb0xiRTlnZHdtV3NPMGRnNUFoSTFsVWdLYmtrc3JIN19DRnNkdHlUT3RHYk9mWFQyV1RvRy1jSUttSDFNMHZYQzRtQTRSVmxTSUM4SVJKak1NajRYX1hkSGZ2RXExSHpILVhNV1hZd053Q0pRdmRwUEFOZEhDbF9fMUFaNlpRME52bUdzcVJGMVUyYW9DOUhhVnpNRDhhaU5uRGJGd1ZEQnBsVDJHV0JOa29CS2FGLUhQY3FVX0xEYkZhZw?oc=5)
+
+---
+
+### [印度批准學名藥 Ibrutinib 上市 助血癌病友取得標靶治療 - LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxPUTM2NTZ2T2ZlY2NlcVN5LU1BUnNQQ3VyMHJaRnV6WHZwdXFsWE84Y091aUhsU3ItOEdoM1FHSXdTQlpQZThQZl92eWJ1cVJIYTQzbkpldkZ3aGY4UklEOXpKLS1RbXNFV2dXNkE0Q0M1T2lWZDdMMnE0UmFnT3JjV05oYUlTWTdnb1NkeFJnVlBNYTBNZ2g4cXlaMVdfUHNTaW1xQ0dsS3lQclpFSFU4Qkt4WVlScnJEM3lmNUxfUUFrNWFac0E3ZE5tcFpGZGNZNjR6UVRPSlBRRDJqY3dzMzhHQlFEek0zQkUxYi1IakllT2hZMzRjSUtJVUt6SGxUN0tORzcwMUFJR09pSEdWY1hCVzQ3SWFJMUsyUnBpbWc0MkhDaWZBSC1TMVA5cDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxPUTM2NTZ2T2ZlY2NlcVN5LU1BUnNQQ3VyMHJaRnV6WHZwdXFsWE84Y091aUhsU3ItOEdoM1FHSXdTQlpQZThQZl92eWJ1cVJIYTQzbkpldkZ3aGY4UklEOXpKLS1RbXNFV2dXNkE0Q0M1T2lWZDdMMnE0UmFnT3JjV05oYUlTWTdnb1NkeFJnVlBNYTBNZ2g4cXlaMVdfUHNTaW1xQ0dsS3lQclpFSFU4Qkt4WVlScnJEM3lmNUxfUUFrNWFac0E3ZE5tcFpGZGNZNjR6UVRPSlBRRDJqY3dzMzhHQlFEek0zQkUxYi1IakllT2hZMzRjSUtJVUt6SGxUN0tORzcwMUFJR09pSEdWY1hCVzQ3SWFJMUsyUnBpbWc0MkhDaWZBSC1TMVA5cDA?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「血癌」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQUG5DajJxMVJJMHNJQUJpNUpBMTV5MU5BTUpEdzZRbTkxTHRlY1lvVm9tSlNFeVlLdF9wZ3M1WE1PWVZnYnVJbGpxVUc3R3RTR0lLVF9jRXJwOHp2Vzc3RHhWV0Q1OTNBcHhsRE5BSjNHa0cxV3RFMW5EdWVmRHVHWUJFNVN3MU5ZREd5NjVFeXFqQ3k3aGRDcDZzbmNUWW5Yc0o4TFI3UDlYRC1oRkN1OE43RmRSQUFEU0ZUaF9qOFpnNUxOTlVia0c1bTVhUUY2R0dzZ05jUUljTGJqT19pMFV0Q0J4YVlOeXNrcE0yVXh4bVYwOEdnMUFyb1ZXSkxDaExGbWhvUG1Ha3NnZTRybVRwbjBfMmxhSURaYmpDbFVSMEJtT2lXSHJ1UFlBdWhDdmFuc2FKOVI0MnNJODBPX21QeG5IRDNxcTNRWDlhQWJhV0dVSGR3RWw0Y1JxUG10bTF5S2VaMHpzMTJzanRsTmJGQTY?oc=5)
-
----
-
-### [《骨髓瘤》 免疫療法藥物 elranatamab 顯著延長多發性骨髓瘤患者無惡化存活期，三期臨床試驗成果發表於《新英格蘭醫學雜誌》](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UR3FhM3c0TTRlX0JRdUM0U05JcE1NSnN1NHFfaEJlUmJCQlpQNTlBaXJtVnExR25jSXVzZ3pZdjRCVXJxWmMxMGlkQ24zSUtkekJNcGN4cEZQQlpBNHZvWUxTTWtpbUVMaE5lMUN3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">多發性骨髓瘤</span>
-
-<span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
-
-來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UR3FhM3c0TTRlX0JRdUM0U05JcE1NSnN1NHFfaEJlUmJCQlpQNTlBaXJtVnExR25jSXVzZ3pZdjRCVXJxWmMxMGlkQ24zSUtkekJNcGN4cEZQQlpBNHZvWUxTTWtpbUVMaE5lMUN3?oc=5)
 
 ---
 

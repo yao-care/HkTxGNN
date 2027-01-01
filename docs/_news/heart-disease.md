@@ -3,9 +3,9 @@ layout: default
 title: "心臟病 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心臟病 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
+description: "心臟病 的相關健康新聞報導。49 則新聞、2 個相關藥物。"
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 心臟病 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="心臟病 有什麼相關新聞？">
-<strong>心臟病</strong> 目前有 <strong>50 則</strong>相關新聞報導，2 個相關藥物。
+<strong>心臟病</strong> 目前有 <strong>49 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（50 則）
+## 相關新聞（49 則）
 
 ### [「免疫媽媽也能迎來健康心寶貝」中榮研究登國際期刊 揭自體免疫疾病與先天性心臟病關聯 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkdrZkFYbDlKZEVMU0lacjZDYS05Zy1BMEFZTkZGNDVVWWQxWEthQTlKS1BrUGtzY2xrTVZlbURzTjNTLWhfZWdyaG45UzBKYXN0SHYzWm0tMzZOcjlnRTVvNFFnalhCVURDbUpra0RqYnNzRThvYnR4aWtyS2ZFQmZVVFZYVjJzN0w4?oc=5)
 
@@ -422,14 +422,6 @@ last_modified_at: 2026-12-31
 2026-12-03
 
 來源: [TVB](https://news.google.com/rss/articles/CBMiowNBVV95cUxQVHVhaURTTGlOTkoxems0cS0tSlJPbEM2MjhxcU0wSjZPSEliNDh0dWhrVXJmUGl6N1pwaTVMZzBXUUwtY20xNW5pcGxOUVkxamhzM05fRGdtYWRfMkU0bUZmclFobEpnaTJMMlVvYngwWmtOUUpmOGpaRXhodHgzM25yQWtqMDlndFZhQmJBVUI1NEdONE9rdzI2VE5nbWxzd0VrZ21XX0NURkpwS2NJTWtCUU5jZVdua3kwYXVObjB6TmkwSjJxbXhjbTVhT0Ita240ckR4ZU1DSWhDZ0MyRlA3d3JOel9SLTVqYVVJNHFRX01QSmxxMnBGd0ZOV2poVlowaXlKYmM1WVQ0QjlDelg5NDR1SEZQVmRma2N1VWhYc2w3ZHUtOHo2bC1idUNNdXVoRVhlazlmWTVwdXFsM2k0TFp4SlRQNERtU2ZabU9LZ3MxaHRJcnFQaUtqcFA1YUpmU1FLOEdLdEIydXFyaGFYTl94RVB0V0FRVmV0OVZITTJRbDIxcGMzY2R6MU1xUVZhVDJrenZoN3djdVMyc2xJVQ?oc=5)
-
----
-
-### [冠心病患者心臟一度停頓 植入除顫器降突發風險｜最強生命線‧延伸閱讀](https://news.google.com/rss/articles/CBMirwNBVV95cUxOTGxRLVRxWW1ZUFphNXByeHA3eUVBSk8xUF9DSGREaEdLR2tLX01uV1hMczVJUk40cTRPOWptclNLNEhYNDJ0R2ZqcmlqbVBJakdISWprZVZyWFNBaVFsT1NIZVcyNWw3b21zUmFFRURndkVvbWpHc0R6RVNLWVNhelY2czNpMTRTU0k3YkJHbHZHeDVlS05aZEZJYmdZYXJaajBIX2JLY0wwOU5OYVZsc0Q3SnppSXhtRzdjWEJ4aFdGR2E5ektVcU1OMTc3WEhXZ2ZIeTdRclNFOUY3dEhlSDMwUmZ3NTVuc0Nhdks4aFcxTkpFNW9MQlF5dlFZMjhxaFhkMlJrOGpheWtaVHdxdzM0YTU5VUhXNnh4c2ZTVldsVEszRjA3ajNwTndNbU9UT04yWC1aUEhBcThsOV8zM2c1cmJMS2RCVVI2OTdmSnQ1VVNPcGxhQkNDMENidHdCYmQ3ekNXX29mMHo4Qm9SOXpseTctTldLM2MyT3U4enk5R1RfSmtTVDd1eXJaYnhXczdaZUN5M0l3OTVyX0JETzMtRXNhdWhlWnJ2TkJDcw?oc=5)
-
-2026-12-02
-
-來源: [TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxOTGxRLVRxWW1ZUFphNXByeHA3eUVBSk8xUF9DSGREaEdLR2tLX01uV1hMczVJUk40cTRPOWptclNLNEhYNDJ0R2ZqcmlqbVBJakdISWprZVZyWFNBaVFsT1NIZVcyNWw3b21zUmFFRURndkVvbWpHc0R6RVNLWVNhelY2czNpMTRTU0k3YkJHbHZHeDVlS05aZEZJYmdZYXJaajBIX2JLY0wwOU5OYVZsc0Q3SnppSXhtRzdjWEJ4aFdGR2E5ektVcU1OMTc3WEhXZ2ZIeTdRclNFOUY3dEhlSDMwUmZ3NTVuc0Nhdks4aFcxTkpFNW9MQlF5dlFZMjhxaFhkMlJrOGpheWtaVHdxdzM0YTU5VUhXNnh4c2ZTVldsVEszRjA3ajNwTndNbU9UT04yWC1aUEhBcThsOV8zM2c1cmJMS2RCVVI2OTdmSnQ1VVNPcGxhQkNDMENidHdCYmQ3ekNXX29mMHo4Qm9SOXpseTctTldLM2MyT3U4enk5R1RfSmtTVDd1eXJaYnhXczdaZUN5M0l3OTVyX0JETzMtRXNhdWhlWnJ2TkJDcw?oc=5)
 
 ---
 

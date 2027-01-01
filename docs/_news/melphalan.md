@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Melphalan 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/melphalan/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Melphalan 相關新聞
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiywJBVV95cUxQa1ZFS3d3WUhGMU9JY2lpMndIVzdWbGJTSncwbno5WHBhOUFyWTc3dG1GVDFUbHpVYWhsRFZ3Rm9fb25Sb1Z4cFpURVRxbEhrbjN0bVZpZy0ybVEwZURhcS1DMzdvSlJFNkNWOG1rTzJFS1c4THM4Y0RqdThXMVIyLWplUklrdlM5WFVfQWhFODdJeWlHdmVxYkV6Y09mOXlqbnk2ZngxTzk0U3doNVJPSlRhZDNPVUtYQ1hXMll0OWQtSmdfalNWRmFEaEg5RWlxVzdQRE8tVm55NFV4dDRZYm9lazRtMzZjekFidmlqN2s5MkJCZGRaZVRvbW9VUW8zZlJkOEFFSVB5Wk1SV19pWGJ1SkRFM0NPVzc0SnB4eVVqZTlkNHVqY1BrQVNEbHBjSzJvbXVpREpCVnZJbHg4MVotZ1FvelBTNHRZ?oc=5)
+
+---
+
+### [停經婦女腹部腫塊誤診卵巢癌 術後病理確診罕見未分化子宮肉瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQajZqNUR0dHpUSVNac2ZfNmpIRHpzWVJDU2M4eEN1ejNJLTVmc3JWRndtU0RhTGJnVHNtcE9rUnkwZl9HcHV5STZkTXpFbzhtT0RPelkzUE5sRmhnMENQczQxc0o0TkhKRDl6WTdJYkJTaGpORUZodDRreDVRSEtYdHpJdFNTYTQ5eElNNGFGb2tHb1czYm5haHhWWTN1OFRSV3ZfWU92MnN5YVhpaWQ1VTNEUGstSmhwMUpTdi1UUGJEOUk0aHJPTHlzNFFTV1lrMG1RLU03bURMMUxWa3dGanJ3MV9nZEp3SXlMYktLU2Y1TUZCTlhFTzg3c0ZwYUZLcUJ4aTh0N0dHSTFwU3NHQmpGVzEyS2tRZ3JCOFFvZ0NGb0ZuN0dEMjBOTmdtYXVmcjM5ZWpndTZkLVRPZ01NU2pQSmp2SF95cUVHaDJEdWZJQjIwSlFoWmJidEFjRVJpcnk3NnQ4RFVDWmd3VHZqSmxCN3I2SzdYY2FyOGxVSDd5SXNKQi10N0NyMWVhQXpycm1GU1hBSGo?oc=5)
+
+2026-12-31 <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQajZqNUR0dHpUSVNac2ZfNmpIRHpzWVJDU2M4eEN1ejNJLTVmc3JWRndtU0RhTGJnVHNtcE9rUnkwZl9HcHV5STZkTXpFbzhtT0RPelkzUE5sRmhnMENQczQxc0o0TkhKRDl6WTdJYkJTaGpORUZodDRreDVRSEtYdHpJdFNTYTQ5eElNNGFGb2tHb1czYm5haHhWWTN1OFRSV3ZfWU92MnN5YVhpaWQ1VTNEUGstSmhwMUpTdi1UUGJEOUk0aHJPTHlzNFFTV1lrMG1RLU03bURMMUxWa3dGanJ3MV9nZEp3SXlMYktLU2Y1TUZCTlhFTzg3c0ZwYUZLcUJ4aTh0N0dHSTFwU3NHQmpGVzEyS2tRZ3JCOFFvZ0NGb0ZuN0dEMjBOTmdtYXVmcjM5ZWpndTZkLVRPZ01NU2pQSmp2SF95cUVHaDJEdWZJQjIwSlFoWmJidEFjRVJpcnk3NnQ4RFVDWmd3VHZqSmxCN3I2SzdYY2FyOGxVSDd5SXNKQi10N0NyMWVhQXpycm1GU1hBSGo?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [鉅聞天下](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JTnAwU1E0OHRWeDEya3hKcTdfcEdjSjE3OHpDOGJvZVhZSk5pemlzaFRtc294bmR4YzI2OW43ZnNQdklBT3lVYUw3SkxCVW1wQm5ZQXpSZi14d0Zqc1E?oc=5)
-
----
-
-### [乳癌荷爾蒙治療解析 醫師揭Tamoxifen抑癌機轉 - LIFE 生活網](https://news.google.com/rss/articles/CBMilAJBVV95cUxOZVlhaVBBQmkyUVdsUHNMSVRqLXpZb3lxMVNiMjlfWHV0NFZaSlhpTVV2dHNhanpvMmNWMVpUbkd2ZVVuRlltWTMtUlBMMzhMV1JqV3ltSkNQXzhnZTFLd0JpWUkxdlpwN2lvZFYxLXNKb0tfYms2NTFCTzkxZDNuYVk2dXlrZzIwR3kzODN4eVlLdGtCcHpxd1R3RnAtZldQVXQxNmNYdWVYai1TeHBfaEFZUlFiaFM3ZFJ1UHBnTXlKcklWWldaSGxNcTVtSGR2aENpa1BUQUZPVjVqUjB5SlNyVlFPYlA3aVBOMEd4cTI2YlpkaF94VkFoMEFSMFJpblRwWlBxdFBtQV9VLU5rTUFtQjM?oc=5)
-
-2026-12-21 <span class="news-drug-tag">Tamoxifen</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMilAJBVV95cUxOZVlhaVBBQmkyUVdsUHNMSVRqLXpZb3lxMVNiMjlfWHV0NFZaSlhpTVV2dHNhanpvMmNWMVpUbkd2ZVVuRlltWTMtUlBMMzhMV1JqV3ltSkNQXzhnZTFLd0JpWUkxdlpwN2lvZFYxLXNKb0tfYms2NTFCTzkxZDNuYVk2dXlrZzIwR3kzODN4eVlLdGtCcHpxd1R3RnAtZldQVXQxNmNYdWVYai1TeHBfaEFZUlFiaFM3ZFJ1UHBnTXlKcklWWldaSGxNcTVtSGR2aENpa1BUQUZPVjVqUjB5SlNyVlFPYlA3aVBOMEd4cTI2YlpkaF94VkFoMEFSMFJpblRwWlBxdFBtQV9VLU5rTUFtQjM?oc=5)
 
 ---
 

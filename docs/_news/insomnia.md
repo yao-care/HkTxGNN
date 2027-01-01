@@ -3,9 +3,9 @@ layout: default
 title: "失眠 (insomnia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia) 的相關健康新聞報導。20 則新聞、19 個相關藥物。"
+description: "失眠 (insomnia) 的相關健康新聞報導。18 則新聞、19 個相關藥物。"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 失眠 (insomnia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia) 有什麼相關新聞？">
-<strong>失眠 (insomnia)</strong> 目前有 <strong>20 則</strong>相關新聞報導，19 個相關藥物。
+<strong>失眠 (insomnia)</strong> 目前有 <strong>18 則</strong>相關新聞報導，19 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -55,7 +55,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（18 則）
 
 ### [50歲後失眠、痠痛又漏尿？醫籲：把握更年期治療黃金期 重拾舒適生活](https://news.google.com/rss/articles/CBMinwNBVV95cUxOcXhrWHpjcGlZX3lua2V5RzY3bGhBaDlXSlNGWjkxSm5zMGp3T2Z1cVRaSHZFRUYwVEJCQlVMUEN1NGpFNnZpV1hOb3lvMG10QmhHWVhaMkpRSzdSTlV6aTc1OVFEUDJIS09aRmNrd1NINFlVNDRuYUNOX3plOHZIemVVUXNDbnRuNi1PWGhRamR0SGtXY1IzZS1KSTBieWJBS190QmRNTzNydTJGYldTSUs2bUNOd0J1WDJvUlM3N2lycmJPMUI5WTlhbGFISjBnSDd2ZTdSMmFlaUJBR1BlZUFscVd2eU9uVk5BRk95ck5ZbExxVXhDWUN0bkRrc0lfbzVWVTJZTnRTSjNrWVpZM2pfdnVFV1VJT1I4SE5aV1hXVnJ4clhtamZkN1NSeUVkUUQyZTVoS01UMXp1MlZxR05qcjg3ZnpIMUs0NHlRTzRCQ01zQlNiUTBIVXctckczTFNuRGgzZHFZbENRQU45WVJCaTBYX015Qk1CQUs2eWZCc3J6RGRDWkZKWUdEeGJveEJkN0FaaUJuSWlyR013?oc=5)
 
@@ -198,22 +198,6 @@ last_modified_at: 2026-12-31
 2026-12-03
 
 來源: [www.hkcna.hk](https://news.google.com/rss/articles/CBMib0FVX3lxTFBRY3RvY2JpYW4zUHZiSEZYb0piUFQ4VHpzVFM4TlBrM2dsV3c0WnVXRFFYUEIwNUFiOFBwMFUteWhoTllFa0tTYWN4d0kyOEFQWWFYQURUdmVmcW5QZjQ5MjJ6MkprZXMtQ2hfRVVBYw?oc=5)
-
----
-
-### [半夜雙腿又麻又癢像蟲爬？小心不是失眠，醫揭「不寧腿」元凶](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcjRrc0ZiNzRqLUJuNTVrR1pObHI2SmhfSzhnVkd0MlVuSVpUYzFjbUZVeVczeUtJU3Z5MlJPM1BMRUlHRElXak8tZmpmbmMtQlVVRkl0U0NOMUlnU0RF?oc=5)
-
-2026-12-02
-
-來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcjRrc0ZiNzRqLUJuNTVrR1pObHI2SmhfSzhnVkd0MlVuSVpUYzFjbUZVeVczeUtJU3Z5MlJPM1BMRUlHRElXak8tZmpmbmMtQlVVRkl0U0NOMUlnU0RF?oc=5)
-
----
-
-### [保健》失眠元凶 天冷加劇「不寧腿」](https://news.google.com/rss/articles/CBMia0FVX3lxTE90QVdWeVhlTTRBUlJiWDQ5cE1rd091YWRPX2tQOE5qNHl4c01yT1JzY01YYzNZcEpmYmhwOG5KZV9JeHlJZFhEU3BjaktNNl9PTHhVNE5lOTJrVUZCWmxpb244WWk2c1BpTE9z?oc=5)
-
-2026-12-01
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE90QVdWeVhlTTRBUlJiWDQ5cE1rd091YWRPX2tQOE5qNHl4c01yT1JzY01YYzNZcEpmYmhwOG5KZV9JeHlJZFhEU3BjaktNNl9PTHhVNE5lOTJrVUZCWmxpb244WWk2c1BpTE9z?oc=5)
 
 ---
 

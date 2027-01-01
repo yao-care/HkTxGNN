@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Atazanavir 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/atazanavir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Atazanavir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Atazanavir 有什麼相關新聞？">
-<strong>Atazanavir</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Atazanavir</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/atazanavir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（2 則）
 
 ### [愛滋病男健身室除衫騷肌自拍 疑因感染遭全線封殺 了解HIV症狀/如何傳染](https://news.google.com/rss/articles/CBMiyANBVV95cUxOclZ1WFJDLU5UZjFfOWNPbnFiSDV4UXUtQkg5T0xNMXFvLWFpSEpRbnN3cnQ2WWVvb1U2cDE3ZlJ4VFFxU2JhR0pncTlJNFhCS0V3ZEFGX2VUUER6QVQ3MkZxcUpqenZtaEd2WEFVSkdDRHJuNGNaal9WaUNweUVVNmJMNHRTYkVINE41cnlQbEhuOHlRSjNfcFZiWEVrazBOZXdxdnFJUHlMbV82YlRzSlpOVEVZT2JWRE1Bc0dtN2ZRbDByVlItamt5aXk5VkVhMEVkT0szQ2Q2QnotZC1kcEpzVDRoVVZkYkNrNkdfSDJhNnlmcU9pcmh5Z3hzajh6QWlQNXZ4ajdOekRab0VuWkxIRlBTUmdGNl91RXBDNzdBUWI2QXVBTDFkRm9RRW9wbHVhbExQaDNrNnlhMVpVZG50TEs4anNxM3VhMzF4c2ZPaTE4VmlJamFWZ2dMaGRlYl9UTFBKMFg4d3g2Q09XSWZBUExwNTFJMmJOR0E0dXoyX3hJQVVYYm5LaEc5T2N0MXMwNXowZnlHY0hWakdxbjRTT2FsRENuVXU2YjNDQ3VNTC1Sd3VfTVItYVFZbkJfdF9LZUctWVY?oc=5)
 
@@ -55,26 +55,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「愛滋病」→ 原適應症</span>
 
 來源: [on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQTNMYk1qZ0MwOHk4QXNrODcwQXVhSFZsZ1BhblhOdURaTmNIaXgwamtEV1pReTIwazhwWG90MF9NWlY1Y1BUTm5FdC1kWkc1YzhHWlkweDFSU1lvb1pOdDZFbmxzY2hmZXYySjJLckNYMENpMEVmY3gzYnR0RWRsLWRMREV1VHBEX0pR?oc=5)
-
----
-
-### [HIV感染者全网征婚生子 自称病毒清零无传播风险 7次相亲被骗 - 国际 - 即时国际 - Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNM013aV9CWHZQOEMwaG9scGRMNG1wVXNKa0tsUlpVdXR3LVBpMEdLWVQxM1FjTmpCU09zVDVvZW1GYjJUemZZZVB5dU1kcGkzZS1VQlVtUEwyS19hTlQ5Ylo1cWw4TWp1UXh5QmJFMzlEWjBGYzMxTFpRbTlCSUNJck5yMEU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">HIV感染</span>
-
-<span class="news-basis">對應：「HIV感染」→ 原適應症</span>
-
-來源: [Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNM013aV9CWHZQOEMwaG9scGRMNG1wVXNKa0tsUlpVdXR3LVBpMEdLWVQxM1FjTmpCU09zVDVvZW1GYjJUemZZZVB5dU1kcGkzZS1VQlVtUEwyS19hTlQ5Ylo1cWw4TWp1UXh5QmJFMzlEWjBGYzMxTFpRbTlCSUNJck5yMEU?oc=5)
-
----
-
-### [衛生局辦「世界愛滋病日」活動 多渠道推廣「三早」防控措施](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40eGdfRkJxazRhcllWNDYwUG01ZS1KUzVFTlFxelgySFJnd0tmcXZ4YUpjcUllR3lXR0NVTFl6X0pULUVUNXl5VDRIWkVCTGNrY2E0?oc=5)
-
-2026-12-01 <span class="news-indication-tag">愛滋病</span>
-
-<span class="news-basis">對應：「愛滋病」→ 原適應症</span>
-
-來源: [力報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40eGdfRkJxazRhcllWNDYwUG01ZS1KUzVFTlFxelgySFJnd0tmcXZ4YUpjcUllR3lXR0NVTFl6X0pULUVUNXl5VDRIWkVCTGNrY2E0?oc=5)
 
 ---
 

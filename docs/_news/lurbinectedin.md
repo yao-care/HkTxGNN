@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Lurbinectedin 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/lurbinectedin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Lurbinectedin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Lurbinectedin 有什麼相關新聞？">
-<strong>Lurbinectedin</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Lurbinectedin</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（32 則）
 
 ### [克里夫蘭醫學中心植入迷走神經刺激裝置 類風濕性關節炎添新解方 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
 
@@ -54,6 +54,36 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [AI腦機介面走進日常，漸凍症患者說了18萬句、自己改了2萬多句 - LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxOaUg3OVhKYjEwRlVma1kzTzE5dE13MGs1N3Y1dU9DQkZ5MVZzU0hCRFNVcmwyYWdYaWU4S0xNR1padFI2TEdzUm5EUF9mdUpzN3pTUjllcE5mYlJfZFRqN2thSUo2SWdFOEFyTi1SOXY4WDlYODUzSGVLT0ZhdjdZYUh2cnRocWc2R3c4a053M0FGcFV1UFpBckpwTVRORXJIWlk5U2hzNVJiX3dkNlBTS3YzYWFrdzFOcWlyNFR5bGRZc2tyVHdvU2dtYk52U0x6b2d0OUV4QVVCSVBzUTNFNkxqVUd0N0w5Z1NaQVpHQXhObzJ6MTNrWUhLS0k1d0c0OGUyTE9VWHo1LUNfdFJJVkl5OWt6eW5JTHJsY2Jtamp3Tm9qTHE5UUNpMUZXSVgtOTJQVlo2YUhhcWFmTmxLYmh1VXlDcmp0dWVMTlJtTjY3eDNwM2h4OFNIZkV3LWtPSkRETw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">漸凍症</span>
+
+<span class="news-basis">對應：「漸凍症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxOaUg3OVhKYjEwRlVma1kzTzE5dE13MGs1N3Y1dU9DQkZ5MVZzU0hCRFNVcmwyYWdYaWU4S0xNR1padFI2TEdzUm5EUF9mdUpzN3pTUjllcE5mYlJfZFRqN2thSUo2SWdFOEFyTi1SOXY4WDlYODUzSGVLT0ZhdjdZYUh2cnRocWc2R3c4a053M0FGcFV1UFpBckpwTVRORXJIWlk5U2hzNVJiX3dkNlBTS3YzYWFrdzFOcWlyNFR5bGRZc2tyVHdvU2dtYk52U0x6b2d0OUV4QVVCSVBzUTNFNkxqVUd0N0w5Z1NaQVpHQXhObzJ6MTNrWUhLS0k1d0c0OGUyTE9VWHo1LUNfdFJJVkl5OWt6eW5JTHJsY2Jtamp3Tm9qTHE5UUNpMUZXSVgtOTJQVlo2YUhhcWFmTmxLYmh1VXlDcmp0dWVMTlJtTjY3eDNwM2h4OFNIZkV3LWtPSkRETw?oc=5)
+
+---
+
+### [漸凍症鋼琴家彭怡文老師眼控邀約，病房音樂延續15年 新書明年6月發表 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOZXlWcG9yQlNiZ1hCNnNJRnB2N2x3MXFxcGt6WEFYNm9aYklkYWJBVXdqM1pzVGhCOG5vUmdEM2I1cVZqTWNJN3AtV1ZLT3dqb1dKbFpkOG5HRVJKeEdpbW9NWE50R1FNSHpLNHBBQjJmWDhhbWY5Y1V6Mmt6YUN1Y1ZZQXB5V040X2VGV0hRNkYtVHBIRTU4OGVFMjRvbXBlSThpZVZNbHV0MlBwU2E5b2liUUZGWlZ4SzBvMUsyR2gyeFdlM21XY2Q1SERFWmVMbmh5M2Q0ZTQ2ZG1YQm9lNDlieXI2NmRycjB0ZHNKT2YwZFFteE5OSnpHX3VoU3Vfd001ODR4YXhURVNHMS00Z2dJem1OMHdkc3BpS3UtUURRSHBCc1ppQkR6V0FxXzZndnlYWUoxRlpHMnZ1MXFNZzdTS0pnYnBfUmtqdHNXSGk3ZWZjVFZuN0ZFSHJ2SHlQOHNKdGxNYXlOODRPTFFhakc0RXlGb2Qzd2pQdUJkbU9mVERK?oc=5)
+
+2026-12-28 <span class="news-indication-tag">漸凍症</span>
+
+<span class="news-basis">對應：「漸凍症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOZXlWcG9yQlNiZ1hCNnNJRnB2N2x3MXFxcGt6WEFYNm9aYklkYWJBVXdqM1pzVGhCOG5vUmdEM2I1cVZqTWNJN3AtV1ZLT3dqb1dKbFpkOG5HRVJKeEdpbW9NWE50R1FNSHpLNHBBQjJmWDhhbWY5Y1V6Mmt6YUN1Y1ZZQXB5V040X2VGV0hRNkYtVHBIRTU4OGVFMjRvbXBlSThpZVZNbHV0MlBwU2E5b2liUUZGWlZ4SzBvMUsyR2gyeFdlM21XY2Q1SERFWmVMbmh5M2Q0ZTQ2ZG1YQm9lNDlieXI2NmRycjB0ZHNKT2YwZFFteE5OSnpHX3VoU3Vfd001ODR4YXhURVNHMS00Z2dJem1OMHdkc3BpS3UtUURRSHBCc1ppQkR6V0FxXzZndnlYWUoxRlpHMnZ1MXFNZzdTS0pnYnBfUmtqdHNXSGk3ZWZjVFZuN0ZFSHJ2SHlQOHNKdGxNYXlOODRPTFFhakc0RXlGb2Qzd2pQdUJkbU9mVERK?oc=5)
+
+---
+
+### [討論牆 | Neuralink首例關鍵臨床試驗植入 助漸凍症患者重建溝通 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdlMwM2VlVDlZTnFhcTItcWJSc3c0QnVtcEJEN0REUzd2cEsxcjh0c2JLWkRCT0lpU1hHSHNBSjF4b1UzWGtoYlN5YmhFVVZfcE5wblBEelhnMFVQdEl4RmVxb3c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">漸凍症</span>
+
+<span class="news-basis">對應：「漸凍症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdlMwM2VlVDlZTnFhcTItcWJSc3c0QnVtcEJEN0REUzd2cEsxcjh0c2JLWkRCT0lpU1hHSHNBSjF4b1UzWGtoYlN5YmhFVVZfcE5wblBEelhnMFVQdEl4RmVxb3c?oc=5)
+
+---
+
 ### [跑步傷膝是迷思？專家揭關節炎風險 提醒6招降低運動傷害](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VnBMSWNXcndNVjg2YkVsaWpHVDhhWWlBNERzUjVxLWpBblZGV2J2OHJVVkxVX2ktSzl4ckhnMTYzU2lrZEk1RU5WWVlPMEszSkRBQWtveno3bEo10gFiQVVfeXFMTzhsU0E4Qnp5eFd2dmd6LVFXZGJ5RHJpX19TaFBzbU5XNEFaa3FjZl9XZE1BQV80b3JacDROOXFYd2xoZ3J0LWRBOFFTOXlBTF9fdDkyZlh6VFBMZE9MU2VfcVE?oc=5)
 
 2026-12-27 <span class="news-indication-tag">關節炎</span>
@@ -61,6 +91,36 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VnBMSWNXcndNVjg2YkVsaWpHVDhhWWlBNERzUjVxLWpBblZGV2J2OHJVVkxVX2ktSzl4ckhnMTYzU2lrZEk1RU5WWVlPMEszSkRBQWtveno3bEo10gFiQVVfeXFMTzhsU0E4Qnp5eFd2dmd6LVFXZGJ5RHJpX19TaFBzbU5XNEFaa3FjZl9XZE1BQV80b3JacDROOXFYd2xoZ3J0LWRBOFFTOXlBTF9fdDkyZlh6VFBMZE9MU2VfcVE?oc=5)
+
+---
+
+### [馬斯克Neuralink完成關鍵研究首例植入 探索漸凍症患者意念操控](https://news.google.com/rss/articles/CBMiowNBVV95cUxNdENuWFRIdWlabFRDWDJPeWxwaWlXYnJkU1U1ejBXZVBrMFNHMWVKN1JHT001ZlNncFNGUms5Z1BLWUs0N1RidGJyeHd0OHl3cEp3bzFiam9ad015TnlTeHJ0UzlDcXZHZGs4TVNOZmYwNDd3NjhBTkhWS1hiS2U5aDZhaWczTURNc1RsUU44T2FUZ3hYZ2dqc192aXJzbDJna2MyVHprTW9pS213bjVHd1dWOE4tQmwtV0dsRFJIZjRjZ0o3YUxXOWowekk5QVctY3VHb2YxcnduaXFOZXZqcFdEYkF0Rjdrd3dzVVo3MXpmdk9nUnlWd255U3F1S1VBb0JQaEtVMGZwWHNHeS03YnpoQ2QyOWx6VFZCa3c4Y0VmaVNFOFBjbFV5aC0zcHhHSW9lZEdFZ2F5YW1FOWthazBJTjgxNUI2QURMRnZCZHprX0hlUWZobjdscW45cDBHWWE3UDNfblBtMUJGMjdRYW90aVFjMG94WFUxREJnUlNIbGx3X2d6dGJuRFhqcEtzaVR3Njl0dFVTREdWNHFiRFlyaw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">漸凍症</span>
+
+<span class="news-basis">對應：「漸凍症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiowNBVV95cUxNdENuWFRIdWlabFRDWDJPeWxwaWlXYnJkU1U1ejBXZVBrMFNHMWVKN1JHT001ZlNncFNGUms5Z1BLWUs0N1RidGJyeHd0OHl3cEp3bzFiam9ad015TnlTeHJ0UzlDcXZHZGs4TVNOZmYwNDd3NjhBTkhWS1hiS2U5aDZhaWczTURNc1RsUU44T2FUZ3hYZ2dqc192aXJzbDJna2MyVHprTW9pS213bjVHd1dWOE4tQmwtV0dsRFJIZjRjZ0o3YUxXOWowekk5QVctY3VHb2YxcnduaXFOZXZqcFdEYkF0Rjdrd3dzVVo3MXpmdk9nUnlWd255U3F1S1VBb0JQaEtVMGZwWHNHeS03YnpoQ2QyOWx6VFZCa3c4Y0VmaVNFOFBjbFV5aC0zcHhHSW9lZEdFZ2F5YW1FOWthazBJTjgxNUI2QURMRnZCZHprX0hlUWZobjdscW45cDBHWWE3UDNfblBtMUJGMjdRYW90aVFjMG94WFUxREJnUlNIbGx3X2d6dGJuRFhqcEtzaVR3Njl0dFVTREdWNHFiRFlyaw?oc=5)
+
+---
+
+### [Neuralink首例關鍵臨床試驗植入 助漸凍症患者重建溝通 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPaGdoRUswWlZ3SE5IcTRucEMzZTltNmlIUE9tSGxRY2E0cFhUeGVoeDNKb0hKcGJUcXYtSHYtUW92RzZ3UGcwaFNFSnN3c3VFVlFHcFRaU3gtbWtXWFRYbDdOeUJMa1JCeXdQNHk1OGZJOXdtVEdCVkgtbjNEUE9Ia0ZJR0U4Yi1QaDhOaTlhN2FIZml5NmM0bERnNlY1YlZrb0VoZU1XR0kwTWRJbkEyTmh6R1c5R3hpNWVqZ2hhLTd6RzFocks3V0U5cnNDMHZYbDlqemU0cm11YnR1SkhEVDdfbFpUVzdodDE2YWlMVmhib2h1OUdIbFU1Qi0xZ0xPUDVYRDhRZW41WU5HX2dGZWhKemExVjV0NGltaFJraXVfQzBDUnFEby1lbllyNGNzZkJzdjhqSWtTb280NnZoM2xOMVVpbm5xN0RmYURjWHl6bXctRkxSeTJtbEM4QQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">漸凍症</span>
+
+<span class="news-basis">對應：「漸凍症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPaGdoRUswWlZ3SE5IcTRucEMzZTltNmlIUE9tSGxRY2E0cFhUeGVoeDNKb0hKcGJUcXYtSHYtUW92RzZ3UGcwaFNFSnN3c3VFVlFHcFRaU3gtbWtXWFRYbDdOeUJMa1JCeXdQNHk1OGZJOXdtVEdCVkgtbjNEUE9Ia0ZJR0U4Yi1QaDhOaTlhN2FIZml5NmM0bERnNlY1YlZrb0VoZU1XR0kwTWRJbkEyTmh6R1c5R3hpNWVqZ2hhLTd6RzFocks3V0U5cnNDMHZYbDlqemU0cm11YnR1SkhEVDdfbFpUVzdodDE2YWlMVmhib2h1OUdIbFU1Qi0xZ0xPUDVYRDhRZW41WU5HX2dGZWhKemExVjV0NGltaFJraXVfQzBDUnFEby1lbllyNGNzZkJzdjhqSWtTb280NnZoM2xOMVVpbm5xN0RmYURjWHl6bXctRkxSeTJtbEM4QQ?oc=5)
+
+---
+
+### [Neuralink首例關鍵臨床試驗植入 助漸凍症患者重建溝通](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sVnBSWWo3T29GMVpKekFucXZnNmRpVlhMa3RGNXJXU1FaNmN3OEJBY1cyME1nV1JuLXhyaUZlS25hX2l4NVVlRDhaOTFqUjg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">漸凍症</span>
+
+<span class="news-basis">對應：「漸凍症」→ 預測適應症「amyotrophic lateral sclerosis」（L5）</span>
+
+來源: [品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sVnBSWWo3T29GMVpKekFucXZnNmRpVlhMa3RGNXJXU1FaNmN3OEJBY1cyME1nV1JuLXhyaUZlS25hX2l4NVVlRDhaOTFqUjg?oc=5)
 
 ---
 

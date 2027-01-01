@@ -3,9 +3,9 @@ layout: default
 title: "卵巢癌 (ovarian carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "卵巢癌 (ovarian carcinoma) 的相關健康新聞報導。8 則新聞、2 個相關藥物。"
+description: "卵巢癌 (ovarian carcinoma) 的相關健康新聞報導。9 則新聞、2 個相關藥物。"
 permalink: /news/ovarian-carcinoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # 卵巢癌 (ovarian carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="卵巢癌 (ovarian carcinoma) 有什麼相關新聞？">
-<strong>卵巢癌 (ovarian carcinoma)</strong> 目前有 <strong>8 則</strong>相關新聞報導，2 個相關藥物。
+<strong>卵巢癌 (ovarian carcinoma)</strong> 目前有 <strong>9 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [停經婦女腹部腫塊誤診卵巢癌 術後病理確診罕見未分化子宮肉瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQajZqNUR0dHpUSVNac2ZfNmpIRHpzWVJDU2M4eEN1ejNJLTVmc3JWRndtU0RhTGJnVHNtcE9rUnkwZl9HcHV5STZkTXpFbzhtT0RPelkzUE5sRmhnMENQczQxc0o0TkhKRDl6WTdJYkJTaGpORUZodDRreDVRSEtYdHpJdFNTYTQ5eElNNGFGb2tHb1czYm5haHhWWTN1OFRSV3ZfWU92MnN5YVhpaWQ1VTNEUGstSmhwMUpTdi1UUGJEOUk0aHJPTHlzNFFTV1lrMG1RLU03bURMMUxWa3dGanJ3MV9nZEp3SXlMYktLU2Y1TUZCTlhFTzg3c0ZwYUZLcUJ4aTh0N0dHSTFwU3NHQmpGVzEyS2tRZ3JCOFFvZ0NGb0ZuN0dEMjBOTmdtYXVmcjM5ZWpndTZkLVRPZ01NU2pQSmp2SF95cUVHaDJEdWZJQjIwSlFoWmJidEFjRVJpcnk3NnQ4RFVDWmd3VHZqSmxCN3I2SzdYY2FyOGxVSDd5SXNKQi10N0NyMWVhQXpycm1GU1hBSGo?oc=5)
+
+2026-12-31
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQajZqNUR0dHpUSVNac2ZfNmpIRHpzWVJDU2M4eEN1ejNJLTVmc3JWRndtU0RhTGJnVHNtcE9rUnkwZl9HcHV5STZkTXpFbzhtT0RPelkzUE5sRmhnMENQczQxc0o0TkhKRDl6WTdJYkJTaGpORUZodDRreDVRSEtYdHpJdFNTYTQ5eElNNGFGb2tHb1czYm5haHhWWTN1OFRSV3ZfWU92MnN5YVhpaWQ1VTNEUGstSmhwMUpTdi1UUGJEOUk0aHJPTHlzNFFTV1lrMG1RLU03bURMMUxWa3dGanJ3MV9nZEp3SXlMYktLU2Y1TUZCTlhFTzg3c0ZwYUZLcUJ4aTh0N0dHSTFwU3NHQmpGVzEyS2tRZ3JCOFFvZ0NGb0ZuN0dEMjBOTmdtYXVmcjM5ZWpndTZkLVRPZ01NU2pQSmp2SF95cUVHaDJEdWZJQjIwSlFoWmJidEFjRVJpcnk3NnQ4RFVDWmd3VHZqSmxCN3I2SzdYY2FyOGxVSDd5SXNKQi10N0NyMWVhQXpycm1GU1hBSGo?oc=5)
+
+---
 
 ### [肚子大一圈以為更年期！二寶媽竟「卵巢癌末期」 醫曝2警訊](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81eml6ZGpPMXVjVXdjMDd0SmxTVVJhMXp1UlJYelZWZVg5cERNczlINVcwYXJraE14QnVBT2FzU253MjFMcktKUWJPM0RURmtY?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞"
+title: "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。24 則新聞、11 個相關藥物。"
+description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。31 則新聞、11 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# 淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞
+# 淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="淋巴瘤 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>24 則</strong>相關新聞報導，11 個相關藥物。
+<p class="key-answer" data-question="淋巴癌 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
+<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>31 則</strong>相關新聞報導，11 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「淋巴瘤」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「淋巴癌」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,55 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（24 則）
+## 相關新聞（31 則）
+
+### [宇越生醫申請創新板上市 持續CAR-T淋巴癌二期臨試布局 - 01 today!](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zMWxzbWcwSkwybDkwVTdCQ1ppdWN4QjVISnY2bUxKSDZoLXdvVzRFc2JhVEJEdkNMR0VfWWs0UzNGUnZISmNzT1FOOA?oc=5)
+
+2026-12-31
+
+來源: [01 today!](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zMWxzbWcwSkwybDkwVTdCQ1ppdWN4QjVISnY2bUxKSDZoLXdvVzRFc2JhVEJEdkNMR0VfWWs0UzNGUnZISmNzT1FOOA?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yYllGODJVZ1lMcHRoRWZMRWtscTVmWjlEWVdzNkpDMnpQc2l5NXMyYS1qdFZKVDVYWWNYUW9mR0QtLWRISGtUNkpaZzRvTXFwcWc?oc=5)
+
+---
+
+### [討論牆 | 80歲名導吳宇森抗癌近況曝光！醫曝：這款淋巴癌專挑中老年人 發燒已是晚期 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yYndVd2JQeEY3TGhhbkhyaE9mTFAzQzJoRmdhX2dNUlNiQl9IVFdqUk8xalZ5U3JoSFV6cm9MejRuV1BfbnJtcVhmRXZqM0FGYjBVTl9rSFRKMFhjQmVJMWswZ3c?oc=5)
+
+2026-12-30
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yYndVd2JQeEY3TGhhbkhyaE9mTFAzQzJoRmdhX2dNUlNiQl9IVFdqUk8xalZ5U3JoSFV6cm9MejRuV1BfbnJtcVhmRXZqM0FGYjBVTl9rSFRKMFhjQmVJMWswZ3c?oc=5)
+
+---
+
+### [宇越生醫申請創新板上市 持續推進CAR-T淋巴癌二期臨床試驗布局](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IT3JURXNlcnNaQmhYM2Y2UkI0VG9pcHQtTVRVZmdaRmxKOXVOck9nOElYMGxHcVhiNjh1TS1hNFItdjRGQzcyOU50c3NCUl9PYlE?oc=5)
+
+2026-12-30
+
+來源: [E創傳媒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IT3JURXNlcnNaQmhYM2Y2UkI0VG9pcHQtTVRVZmdaRmxKOXVOck9nOElYMGxHcVhiNjh1TS1hNFItdjRGQzcyOU50c3NCUl9PYlE?oc=5) · [經濟日報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NWlExeTh4RVZua2tfNlg1dnpsY2VnaXlnTVlNQXdNX2FtUFVPWkJpY3JlSDg4eVhSd28zTVN3NmlmRy15Y3FERTBIQVpCRFZqU2RpNzNCREpDUWM?oc=5)
+
+---
+
+### [80歲名導吳宇森抗癌近況曝光！醫曝：這款淋巴癌專挑中老年人發燒已是晚期- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lR1JCWFc1ajF4bDBWbmlwd2pNUEw1dVBKYlpUTmYzNDVpbzJPeWJMSmdLNFJoOG9kWU9vU2lWZ3N0dWFueVhQLVJiUDdmWDZHMVB5bWt3?oc=5)
+
+2026-12-30
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lR1JCWFc1ajF4bDBWbmlwd2pNUEw1dVBKYlpUTmYzNDVpbzJPeWJMSmdLNFJoOG9kWU9vU2lWZ3N0dWFueVhQLVJiUDdmWDZHMVB5bWt3?oc=5)
+
+---
+
+### [大B細胞淋巴瘤約占成人淋巴瘤一半！醫揭好發族群、症狀及治療方式](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGZE1Vcm9KOHBSbTJNZHMtakhhcEYwMzZkMFhwUGZ6N1VaYURPTmg5YkpJaDRlV0JxYmhRQVlTcUNuSlk1cW5ISFB3VmdvZ3FRem5WSWJn?oc=5)
+
+2026-12-30
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGZE1Vcm9KOHBSbTJNZHMtakhhcEYwMzZkMFhwUGZ6N1VaYURPTmg5YkpJaDRlV0JxYmhRQVlTcUNuSlk1cW5ISFB3VmdvZ3FRem5WSWJn?oc=5)
+
+---
+
+### [淋巴瘤治療新契機！ 元旦健保擴大給付，5年無惡化存活率近65%](https://news.google.com/rss/articles/CBMiUkFVX3lxTE00a3N5NFctcHEyc3lYSTB0NFBiNk1YUXYzYVVHZHZVa3YtMnVHYXlUT3lDbFlJaUFMZWRlcy1RbTlocEY1UlQ4RDN2cVN0QTB1VlE?oc=5)
+
+2026-12-30
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE00a3N5NFctcHEyc3lYSTB0NFBiNk1YUXYzYVVHZHZVa3YtMnVHYXlUT3lDbFlJaUFMZWRlcy1RbTlocEY1UlQ4RDN2cVN0QTB1VlE?oc=5)
+
+---
 
 ### [淋巴瘤治療新契機！ 元旦健保擴大給付，5年無惡化存活率近65% - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPUkdFcTB4UTc0U0hwLUZXY0ZCSDlWaUVKTEVpNVZaQUZxZzVvUFFvN3RBdjhTVFlUU3VSd1JvZmYybDJxZGh2X2NwZmVhdDN1OFhscTUxSDBfbGl5NVUyQm5Ic21ULTdhbHpPWXFPRXVLdW9KN1NEMXgzS2FXSDh3dm9OVW1hLTNfamNTQUgydWhvQVBHMExsNEwyOTlUN1JwT3FnT2pnLTh4elJqOXBvQ0VfTVBSeVhRVUcyQ044eTBJNGhiTUh2U3B0N2hrdFk0NmxEaDYxdzJCUHpUNjJyaTZHY21tMmg1eDFLSkVoYmp6WnJRd0FmN2dyb0pnRV9veDVYcVVSeVYtWjZJLUhXTEU3Z2ZvZy0wQU9VdkRGRTkwaWowZ1pQVC1vZEhEN0pHeEV0a3IwTUpQMW1IV3Z4NzR6RFlucDduaHk3YmlINU9NWmVUV0VJdGRSTjNYMER3OXpXRXFVbFFraGJOOUE?oc=5)
 
@@ -60,6 +108,14 @@ last_modified_at: 2026-12-31
 2026-12-29
 
 來源: [信報網站](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hNzhUQTIwLVNpQk53TzZLVGJzVkVYd2FtbFNTNU9tdnNEU1hwYjZVRWZ4bnEyYTIyRWVtNmtHazdoVmxnWjJneVM4VURmdmcxWEdVVU5hLXpPd0NSUFNKSg?oc=5)
+
+---
+
+### [韓國AbClon CAR-T「NespeCell」復發性淋巴瘤二期臨床完全緩解率67%，優於現有治療藥物 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE15M2tQSVNqcV9SN1BQYW16R2tBR3ZxWGdQMlV0VzZ2SEQ0Qmw4b3kwcldFOTU0VFBDd2d1NXRYYTU1aHVFTlBralNwdV9neTZfWmkwdWZVa2F1dHNrbkYxT2psWWxxV2w3R0czc3I5Q1NLU0FaZklnWERR?oc=5)
+
+2026-12-29
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE15M2tQSVNqcV9SN1BQYW16R2tBR3ZxWGdQMlV0VzZ2SEQ0Qmw4b3kwcldFOTU0VFBDd2d1NXRYYTU1aHVFTlBralNwdV9neTZfWmkwdWZVa2F1dHNrbkYxT2psWWxxV2w3R0czc3I5Q1NLU0FaZklnWERR?oc=5)
 
 ---
 

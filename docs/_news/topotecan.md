@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Topotecan 的相關健康新聞報導。預測適應症 2 個。"
 permalink: /news/topotecan/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Topotecan 相關新聞
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [停經婦女腹部腫塊誤診卵巢癌 術後病理確診罕見未分化子宮肉瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQajZqNUR0dHpUSVNac2ZfNmpIRHpzWVJDU2M4eEN1ejNJLTVmc3JWRndtU0RhTGJnVHNtcE9rUnkwZl9HcHV5STZkTXpFbzhtT0RPelkzUE5sRmhnMENQczQxc0o0TkhKRDl6WTdJYkJTaGpORUZodDRreDVRSEtYdHpJdFNTYTQ5eElNNGFGb2tHb1czYm5haHhWWTN1OFRSV3ZfWU92MnN5YVhpaWQ1VTNEUGstSmhwMUpTdi1UUGJEOUk0aHJPTHlzNFFTV1lrMG1RLU03bURMMUxWa3dGanJ3MV9nZEp3SXlMYktLU2Y1TUZCTlhFTzg3c0ZwYUZLcUJ4aTh0N0dHSTFwU3NHQmpGVzEyS2tRZ3JCOFFvZ0NGb0ZuN0dEMjBOTmdtYXVmcjM5ZWpndTZkLVRPZ01NU2pQSmp2SF95cUVHaDJEdWZJQjIwSlFoWmJidEFjRVJpcnk3NnQ4RFVDWmd3VHZqSmxCN3I2SzdYY2FyOGxVSDd5SXNKQi10N0NyMWVhQXpycm1GU1hBSGo?oc=5)
+
+2026-12-31 <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQajZqNUR0dHpUSVNac2ZfNmpIRHpzWVJDU2M4eEN1ejNJLTVmc3JWRndtU0RhTGJnVHNtcE9rUnkwZl9HcHV5STZkTXpFbzhtT0RPelkzUE5sRmhnMENQczQxc0o0TkhKRDl6WTdJYkJTaGpORUZodDRreDVRSEtYdHpJdFNTYTQ5eElNNGFGb2tHb1czYm5haHhWWTN1OFRSV3ZfWU92MnN5YVhpaWQ1VTNEUGstSmhwMUpTdi1UUGJEOUk0aHJPTHlzNFFTV1lrMG1RLU03bURMMUxWa3dGanJ3MV9nZEp3SXlMYktLU2Y1TUZCTlhFTzg3c0ZwYUZLcUJ4aTh0N0dHSTFwU3NHQmpGVzEyS2tRZ3JCOFFvZ0NGb0ZuN0dEMjBOTmdtYXVmcjM5ZWpndTZkLVRPZ01NU2pQSmp2SF95cUVHaDJEdWZJQjIwSlFoWmJidEFjRVJpcnk3NnQ4RFVDWmd3VHZqSmxCN3I2SzdYY2FyOGxVSDd5SXNKQi10N0NyMWVhQXpycm1GU1hBSGo?oc=5)
+
+---
 
 ### [台灣癌症時鐘每3分47秒新增1人！肺癌、大腸癌、女性乳癌居前三6項公費篩檢別錯過- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUVkwZm1MRV9GVm5kWXhhS2tSLV9tMTROOV85bjFFZGhxVHhXRy1XTEZHRm1tRmQ1bWpHeFlnOGxtbW1OWm9TS3dKU25faFp4dEE?oc=5)
-
----
-
-### [乳癌術前使用 Enhertu 快速清除腫瘤 DNA 者預後更佳 - LIFE 生活網](https://news.google.com/rss/articles/CBMimgJBVV95cUxNU0kxQ1gxX1gwMXQwNzhudmM1QzVEa3BzWW1HbmFUaGlhU0J2bXRiaG1pemR2XzE5aEt0VnpVOFdTcjlJOHB1cW1kcHF4MVVsMHk4YUlscEFnbEM5dW5Jc0R5RjBGRjJ3SGstYzBkWkVhbWtOczhyTENMSzZyeXZBUTdtLWFLSTBiS2JsSE9GalJvVERfQk1PS2RWcXZzX0Q3Zncyc1RYelpwYVpTRERnaklEZENWSmlONmw3cEZTbDJCaVNrWmNpeDBaejB0MEpRMTM4SXEwTnVlSGhtWlNlNUZCYzFRUWlaZ21oSndNRHJhRE5USDh3ZmRPa1NoYUpvcVBTMmxWSXM1UnhORHNvNE54OUZudFR6dGc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgJBVV95cUxNU0kxQ1gxX1gwMXQwNzhudmM1QzVEa3BzWW1HbmFUaGlhU0J2bXRiaG1pemR2XzE5aEt0VnpVOFdTcjlJOHB1cW1kcHF4MVVsMHk4YUlscEFnbEM5dW5Jc0R5RjBGRjJ3SGstYzBkWkVhbWtOczhyTENMSzZyeXZBUTdtLWFLSTBiS2JsSE9GalJvVERfQk1PS2RWcXZzX0Q3Zncyc1RYelpwYVpTRERnaklEZENWSmlONmw3cEZTbDJCaVNrWmNpeDBaejB0MEpRMTM4SXEwTnVlSGhtWlNlNUZCYzFRUWlaZ21oSndNRHJhRE5USDh3ZmRPa1NoYUpvcVBTMmxWSXM1UnhORHNvNE54OUZudFR6dGc?oc=5)
 
 ---
 
