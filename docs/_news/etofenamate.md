@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Etofenamate 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/etofenamate/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Etofenamate 相關新聞
@@ -53,16 +53,6 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [腰背痛「愈動愈不痛」？醫師解析僵直性脊椎炎警訊與治療新選擇 - Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">僵直性脊椎炎</span>
-
-<span class="news-basis">對應：「僵直性脊椎炎」→ 預測適應症「僵直性脊椎炎 (ankylosing spondylitis)」（L5）</span>
-
-來源: [Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
-
----
-
 ### [唐山市人民醫院亮相全國保膝學術年會共探膝骨關節炎保膝診療新路徑- 各地動態](https://news.google.com/rss/articles/CBMicEFVX3lxTE9tYkcybzJfOXJLZl9PVENQZmpJcWZDLXczclB0Z1VDQkdiSjA3N0hCUDQ2ZjZBdlN1ei0xZXlKUWV6WGpUdXgyRzc4U0ROZFgtcDBjb2ZpamZ4SFNlei1FSW9SQ2YtWklobDVPUU9QLU0?oc=5)
 
 2026-12-29 <span class="news-indication-tag">骨關節炎</span>
@@ -70,6 +60,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
 
 來源: [大公文匯網](https://news.google.com/rss/articles/CBMicEFVX3lxTE9tYkcybzJfOXJLZl9PVENQZmpJcWZDLXczclB0Z1VDQkdiSjA3N0hCUDQ2ZjZBdlN1ei0xZXlKUWV6WGpUdXgyRzc4U0ROZFgtcDBjb2ZpamZ4SFNlei1FSW9SQ2YtWklobDVPUU9QLU0?oc=5)
+
+---
+
+### [腰背痛「愈動愈不痛」？醫師解析僵直性脊椎炎警訊與治療新選擇 - Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">僵直性脊椎炎</span>
+
+<span class="news-basis">對應：「僵直性脊椎炎」→ 預測適應症「僵直性脊椎炎 (ankylosing spondylitis)」（L5）</span>
+
+來源: [Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
 
 ---
 

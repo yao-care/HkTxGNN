@@ -3,7 +3,7 @@ layout: default
 title: "糖尿病 (diabetes mellitus) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。36 則新聞、14 個相關藥物。"
+description: "糖尿病 (diabetes mellitus) 的相關健康新聞報導。37 則新聞、14 個相關藥物。"
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="糖尿病 (diabetes mellitus) 有什麼相關新聞？">
-<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>36 則</strong>相關新聞報導，14 個相關藥物。
+<strong>糖尿病 (diabetes mellitus)</strong> 目前有 <strong>37 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 相關新聞（36 則）
+## 相關新聞（37 則）
 
 ### [糖尿病不只看血糖！研究：握力強心血管風險降最多32% - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZMU9DTkt1d0FRNlRENnNoYThfWGR4U1Z1bmRpSmIwV2ZSWDB1bnVzRXBSRXBLSjRXdzJoaXVQeHg2VllkdHZwakg4UEV4U2oyLTRLX3lFYUNjQVBpa3ZSdkpsVVR2OWxPSGRUWUk2Vk9vM3Q4LUlz?oc=5)
 
@@ -59,6 +59,14 @@ last_modified_at: 2027-01-01
 2026-12-29
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOdXlNdnFkN3JQTDhBQndUOXVWOEhzY1pJQk1JcXZBcml3ZHkyRkxTZ3hoOV9nRm9vcDFQdlBES2xwV1pYREFVWHYyOVBWVV9sTkJXaTJiYlBCUVdZb2lscU9oMC04WjdqODYwekVjcjlZTWVxMDc2NXJ2R0czV1kwZXB6MWlyVVVtV0hRbHNNNzBUUjFDcjE5T1lzaGt1NlJNUndnWjFIbUhIMndHNHd3eWxmT0lWNmF0a0JsY3NhVHh2Y1F5SEoyNTZWVlNUbFBzUkRuT3hQbUhnWk84V29xRzZobVY3XzhzaXhUaHpiYUE4YUpHX0VsY3VSR2NIbnZvcHFGam5qYlBsWS15YVNHNXBZZHoxTFl6b2Q5dEpiRG16Rzh2akdjeEJ5WXVqTkZfb1kzVENHak1YeFlTaWd5NUNRWC1wRlZNdXNUTGNPUlczRDRzMnpSTEVVNzh4dkVfMTFnMFJORVlJSmwzOENEVG12QlhJN3ZTUFFZMXAtUHM?oc=5)
+
+---
+
+### [糖尿病併發症有哪些？有發生順序嗎？醫師解析原因與症狀 - Hello 醫師](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmVQNFdLeUdMbkJLTWpVaWxPQXp2a0tkS0gzcFVTYW80U2FINHBYWFlqYTQxZ1hXN3Jxb211cE9lQzBxNjFCelRXNHVuYzhhcEx2bG95d0tKZ3JFZHppQkJaLWh2T1o4cEk5VjR1ekpKdkg0U2I0WThRcWNwMVNJUnNLWExkcDg?oc=5)
+
+2026-12-29
+
+來源: [Hello 醫師](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmVQNFdLeUdMbkJLTWpVaWxPQXp2a0tkS0gzcFVTYW80U2FINHBYWFlqYTQxZ1hXN3Jxb211cE9lQzBxNjFCelRXNHVuYzhhcEx2bG95d0tKZ3JFZHppQkJaLWh2T1o4cEk5VjR1ekpKdkg0U2I0WThRcWNwMVNJUnNLWExkcDg?oc=5)
 
 ---
 

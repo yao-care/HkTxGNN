@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Procaine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/procaine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Procaine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Procaine 有什麼相關新聞？">
-<strong>Procaine</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Procaine</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（11 則）
 
 ### [台大設兒少心智病房 名醫揭「兒子過動、妥瑞症」照顧壓力](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNVFByNEJyR0EyS0xIN0pvWUJsMjRTZnBUQVNQYjBfNUFCUzFZUU9WQTRSaThzSS1naTAzcHE2WXpQc2h3Z0o5WExLSE9XaVcyUTlSbkloQm5rUHloU002SjRJa2REbFF0bXExaDFUUGJlNjh1VWV3MFFvZzQwR0FmajFNTWhpa3V1M2hocDBMZ3VoSHA5ZjlNS3NIRlhsVXhoZ1BaLWNoMGs5ZHZVM3FMSzJvZ0NXVVVFSkNxWnBzREttbXhnanNiNWIxMzlvWk5pQzg2Q0ZqaHhfaTNhSlhhWDQ0MTFjUzNSWTRFeU1vRkZaUWRubldlNk5YMUF2ZU4yYXBGU25FUWZZenJ3YUJ2d256ODBianlfUEE1NkN6WHN2NDVwRkQ3T0FBazdtN3Z0c3JOTGIzMEVOU3lrVnJfdDdSLVByRXBvNG1LRVZ0eUYzdC1MX0V4dDY0dmlBc1VqUlRZemJjQmtjaV9f?oc=5)
 
@@ -151,16 +151,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
-
----
-
-### [討論牆 | 優格姐姐蕁麻疹突發過敏性休克 胞弟CPR救命！親揭生死瞬間 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">過敏性休克</span>
-
-<span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
 
 ---
 

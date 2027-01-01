@@ -3,9 +3,9 @@ layout: default
 title: "肌炎 (myositis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肌炎 (myositis) 的相關健康新聞報導。7 則新聞、1 個相關藥物。"
+description: "肌炎 (myositis) 的相關健康新聞報導。6 則新聞、1 個相關藥物。"
 permalink: /news/myositis/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # 肌炎 (myositis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="肌炎 (myositis) 有什麼相關新聞？">
-<strong>肌炎 (myositis)</strong> 目前有 <strong>7 則</strong>相關新聞報導，1 個相關藥物。
+<strong>肌炎 (myositis)</strong> 目前有 <strong>6 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（6 則）
 
 ### [眼皮紅以為濕疹？醫揭「變紫紅色」當心皮肌炎：高達1/4罹癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXcUZ0US1xZGttUEtjWU9ORm5ldWNxUnhRVEZ4Y2ZmZGhsckJCaUhaUEtrNk1jNGJ6cEMwVVpXOWJ5T3RIY1E2eDNrZVZENjZO?oc=5)
 
@@ -77,14 +77,6 @@ last_modified_at: 2026-12-29
 2026-12-10
 
 來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMeWNMQm54ZDlKQ0pITUtrN3pRZ2U4WmRNNm1UbVd5OFhUaEcwRTZ2c01aMWM0WVlYa0k5RnFaX01yRVhHLW1XQmt3Mi1NMDRwRVJ5eGdodHBjM0RyNllrOQ?oc=5)
-
----
-
-### [以為太累竟是皮肌炎！46歲女手冒紫紅疹 醫示警恐傷心肺](https://news.google.com/rss/articles/CBMiUEFVX3lxTE42N0t2a0hjMFU2N3VQMGFVam53YzVBVURLV3hnYWxkZ2thdGpIVlVwWlAyLUVTWjdqQVBkMldJQ3dXbjg3V0VSU01RRkZrQ3Et?oc=5)
-
-2026-12-02
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE42N0t2a0hjMFU2N3VQMGFVam53YzVBVURLV3hnYWxkZ2thdGpIVlVwWlAyLUVTWjdqQVBkMldJQ3dXbjg3V0VSU01RRkZrQ3Et?oc=5)
 
 ---
 

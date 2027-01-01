@@ -3,9 +3,9 @@ layout: default
 title: "過敏性休克 (anaphylaxis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "過敏性休克 (anaphylaxis) 的相關健康新聞報導。4 則新聞、8 個相關藥物。"
+description: "過敏性休克 (anaphylaxis) 的相關健康新聞報導。3 則新聞、8 個相關藥物。"
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # 過敏性休克 (anaphylaxis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="過敏性休克 (anaphylaxis) 有什麼相關新聞？">
-<strong>過敏性休克 (anaphylaxis)</strong> 目前有 <strong>4 則</strong>相關新聞報導，8 個相關藥物。
+<strong>過敏性休克 (anaphylaxis)</strong> 目前有 <strong>3 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（3 則）
 
 ### [腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xcmlHN21uRlZRMDIybHMyQlZXdEliR3NCTHUxNGdXLV9tOFlaLU9pZU51WjM5TzlRR3dnVmNyMU5LX3lwLUROVzZ4RFJVQQ?oc=5)
 
@@ -59,14 +59,6 @@ last_modified_at: 2026-12-22
 2026-12-03
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
-
----
-
-### [討論牆 | 優格姐姐蕁麻疹突發過敏性休克 胞弟CPR救命！親揭生死瞬間 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
-
-2026-12-02
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
 
 ---
 

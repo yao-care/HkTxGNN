@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Naftidrofuryl 的相關健康新聞報導。預測適應症 1 個。"
 permalink: /news/naftidrofuryl/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Naftidrofuryl 相關新聞
@@ -182,6 +182,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「腦中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
 
 來源: [Women's Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkxPcGdLbGZZNnFMTHI1VUVBNTR6YTl6RFJQRXJGdC1KWWh1NEJsRDYwUFVRUXA5QmM2UlRsY0tpWlkwX0xJdEY0dEFyYVE2MzZSUnFIbUt1NWRVbl9OSi1DOEV1bU5RSVU5cmNaTzRidVJYaVAySVk3aktqUnhDNVJsYlQwNUpyenNNb2t3a2dneG9CS2FF?oc=5)
+
+---
+
+### [握力強護心血管 中風風險降31％](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QTUszS2ZrVDdpNy1FOUVCNVhJVHNUM2dlcTlQNkp1akdkUlg4cjhWc1FWOGJHaUxadzlQM2VlVEYtQm5xblk0UlJFY1ktOFlmV0E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QTUszS2ZrVDdpNy1FOUVCNVhJVHNUM2dlcTlQNkp1akdkUlg4cjhWc1FWOGJHaUxadzlQM2VlVEYtQm5xblk0UlJFY1ktOFlmV0E?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
 
 來源: [metrohk.com.hk](https://news.google.com/rss/articles/CBMisAJBVV95cUxPbmN6VUtRV1cwcFN4S1pGU2h0VEV2Sk53VmJjcDQ1RUNvc19NUW1oLUxDRW9EakctYktCeFV3UnRYX1p1VGFtaFRhZHBuNzNyRkNReFRJWk5oNEwybzRmMUR3eUlmWDVaRTl1eTRkZmpiMVlDdml6dVItVjVlcFRvaWFGY0ZJLXRMRFdsampZdXNpck5MS0dldmdZLXlkYXhvVzNKZHM0YkxHZ2tldFlaTC13RTAxWmpYSk44T1pRMXFpQllxaGNHVFpwblAzMl9kdTAzQ2tQUWtpYTVsei14V1BmRzBtUl9vLUd3S3ZZVFdzVHo1VnJoTFltZmlFYTNZa3VLZTJHX3llZktaUnp6U2xYZVFWS2Nrc0lyUlRRM2JFUUR3bEdFbnpsZmFrZnNt?oc=5)
-
----
-
-### [耳朵劇痛、嘴歪眼斜，當心不是中風！「皮蛇」侵犯腦神經，恐引發雷氏症候群 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeHhJZWtOU2FCVTIwaFNPOWFFc3hoSmxhSGFSZnAwOGVSNVM2Y0VXcG43NUZhU3hJZVluRGZyV3JFN0h2Vm02YWtPZW9oeFRzMGtGbzNMWnEzNXBfeEY1WGhLVFR4N3piOEtFRWZtdkxIZjRsYTk5NUZqTkVKUXNRZVdyYnRRUjQ4R0dnU3FoSGEzUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風 (stroke disorder)」（L1）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeHhJZWtOU2FCVTIwaFNPOWFFc3hoSmxhSGFSZnAwOGVSNVM2Y0VXcG43NUZhU3hJZVluRGZyV3JFN0h2Vm02YWtPZW9oeFRzMGtGbzNMWnEzNXBfeEY1WGhLVFR4N3piOEtFRWZtdkxIZjRsYTk5NUZqTkVKUXNRZVdyYnRRUjQ4R0dnU3FoSGEzUQ?oc=5)
 
 ---
 

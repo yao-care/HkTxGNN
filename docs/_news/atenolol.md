@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Atenolol 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/atenolol/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Atenolol 相關新聞
@@ -38,6 +38,36 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 相關新聞（50 則）
+
+### [跨縣市轉院搶救心肌梗塞 員基60分鐘打通血管 - LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxPMUlmQ1ZrUzFubWhVMWw5VXJYRkR5WnhMYkJJZ0FYZWg1a0d2Vm5GdHZ6aFA3SGFEMEVZd21aTmJIc2F5MldqWDEtNlVPUFU2Zng5d21CazhaaHJ1SVpJNWtPMU9CRHBVcHZkaW5SMjFqTkJBc0RfUHdTM3ZFZVBXc2p4eldORG5KWjc0bXc4SEtmRXR5dUFqaVdlR0tnekJYRlZvQ1B3T2RlTWJvcm9DaDhfRjdjSVkxazNlR2hJMzdteXRHaDhCODdYSDFxRkw0V2tUN2hoZ3dEXy1lbkFrbGhPMjBfdEJFWkxQNUo3NVVnc2gwNTlaUlI2OGM0S1kwRXlZVXpDenJPRlFzUzVSZnp6VlpJZEp1Nlg5WG8zWFRkR2hVejM5NnVqOWhGMjQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxPMUlmQ1ZrUzFubWhVMWw5VXJYRkR5WnhMYkJJZ0FYZWg1a0d2Vm5GdHZ6aFA3SGFEMEVZd21aTmJIc2F5MldqWDEtNlVPUFU2Zng5d21CazhaaHJ1SVpJNWtPMU9CRHBVcHZkaW5SMjFqTkJBc0RfUHdTM3ZFZVBXc2p4eldORG5KWjc0bXc4SEtmRXR5dUFqaVdlR0tnekJYRlZvQ1B3T2RlTWJvcm9DaDhfRjdjSVkxazNlR2hJMzdteXRHaDhCODdYSDFxRkw0V2tUN2hoZ3dEXy1lbkFrbGhPMjBfdEJFWkxQNUo3NVVnc2gwNTlaUlI2OGM0S1kwRXlZVXpDenJPRlFzUzVSZnp6VlpJZEp1Nlg5WG8zWFRkR2hVejM5NnVqOWhGMjQ?oc=5)
+
+---
+
+### [35歲男熬夜心肌梗塞 台北慈濟揭跨年護心4招 - LIFE 生活網](https://news.google.com/rss/articles/CBMipAJBVV95cUxOM3dGWks5a1pMWjNYUVQxSnhfWGhOM0VOakRTbDNqNy1oMEVxY0JJWFduaEtuOEVsWjF0T1ZiQ0lHVERnNHZ4QnhDcVR2c2FMM3k4UnVaNWkydDdRR1VaMW5vZl8xVDdzWVQ1VFdGQjNaQU1sbHh6anRQVm5oQlUtMkZWcURPNDdIeWpRUjZnaUdwUEYySGVOZEs1MGJ1ZllrYkNlRXhScFU3LVFXNWtXdlJQS0hHV004b2xhWGRvTUx6ZGZxbU13T2ZmRnRwUGlFNUR2RERwMmN2TUppSFc1UGo0ekRQZU8wbTYxT0xsYWpKV0U3Qkt6NFZiWGVyWEV2aG84Y3hJT0pENFRlQXpwT0RnVUQwQVZJRkZSVGwwRUpRNTI0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipAJBVV95cUxOM3dGWks5a1pMWjNYUVQxSnhfWGhOM0VOakRTbDNqNy1oMEVxY0JJWFduaEtuOEVsWjF0T1ZiQ0lHVERnNHZ4QnhDcVR2c2FMM3k4UnVaNWkydDdRR1VaMW5vZl8xVDdzWVQ1VFdGQjNaQU1sbHh6anRQVm5oQlUtMkZWcURPNDdIeWpRUjZnaUdwUEYySGVOZEs1MGJ1ZllrYkNlRXhScFU3LVFXNWtXdlJQS0hHV004b2xhWGRvTUx6ZGZxbU13T2ZmRnRwUGlFNUR2RERwMmN2TUppSFc1UGo0ekRQZU8wbTYxT0xsYWpKV0U3Qkt6NFZiWGVyWEV2aG84Y3hJT0pENFRlQXpwT0RnVUQwQVZJRkZSVGwwRUpRNTI0?oc=5)
+
+---
+
+### [35歲男熬夜後心肌梗塞 台北慈院教跨年護心4招 - LIFE 生活網](https://news.google.com/rss/articles/CBMisAJBVV95cUxOSmVFTlF1ZFZJZk00dWJ3MGl5YzJ1bldkV25vRUZ5bUJWTXdTaExZLWtpUU96bnlwQ2o5TkJJZ0VuYkt3bTFROHdfVldlSnNCclJEXzVCb2pQWmNrTHRQQ01uV3VIZGxtcXJVVXhSWl82aVRXeHlGTFpRc1BzRkNEdGVBSXdyM2hkcU1va2d4WUdJb1FqcWw5OWxCdzI3YXlacS00UE9feXB0Njg3X2t0Nm5Fby1mSGp3Y0RHa2k2alVKR3pCdU1LTXRjZWRjNk13S2l2dlZnb0o2ci1jeVdTSzc3SVNSN05tUUNPbDFycm5tRDZJVVJ1RzRFQWZqeW83YW5nd2JseDZodktWMXRaWUZLdjdnY2tGLWgzQmhYX1puZGRmUHpQWDRDMGltWUxU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMisAJBVV95cUxOSmVFTlF1ZFZJZk00dWJ3MGl5YzJ1bldkV25vRUZ5bUJWTXdTaExZLWtpUU96bnlwQ2o5TkJJZ0VuYkt3bTFROHdfVldlSnNCclJEXzVCb2pQWmNrTHRQQ01uV3VIZGxtcXJVVXhSWl82aVRXeHlGTFpRc1BzRkNEdGVBSXdyM2hkcU1va2d4WUdJb1FqcWw5OWxCdzI3YXlacS00UE9feXB0Njg3X2t0Nm5Fby1mSGp3Y0RHa2k2alVKR3pCdU1LTXRjZWRjNk13S2l2dlZnb0o2ci1jeVdTSzc3SVNSN05tUUNPbDFycm5tRDZJVVJ1RzRFQWZqeW83YW5nd2JseDZodktWMXRaWUZLdjdnY2tGLWgzQmhYX1puZGRmUHpQWDRDMGltWUxU?oc=5)
+
+---
 
 ### [寒流猝死攀升 醫示警：不只中風、心梗 「突感心臟跳出來」也要小心](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HMXFXdEp0U2Zfbzc1TlBCTGlpaGhvUFEtaE9lcS0temZOR1MtR3dDQlVZbG9iUnJkbHRYcVByRDFYd25rZHc3VnJKRFFGV2Zhdnl3Vjc2MG0ybXRRLU5XSWlB0gFnQVVfeXFMUDE1dkxDZmZHUmo0NEdKQWdVeDBYQTV6YUNpVHYzTjZWTFJod0ZmdnBFR3NaZnAtMkdURDlpT21MOFBfcEQ4MF9PU1VQa3RFZFR6Wm9XbU5UWldONnFiZDlwRzRuVnZ4VQ?oc=5)
 
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [dotdotnews](https://news.google.com/rss/articles/CBMiekFVX3lxTE1TZ1lPc0hwUm1sN19yblZVY0F2d0F5UU43b1JTWEZsM0ZwNkh0dHdRbml6SVRmVGVqakt6cDhxajlaUExCNWRtNzVOaUVBN0NreHc0X25PREVZN0psVTAxcGUtSWkyUWtqZUxiZGN4WHFEd3NkTlYzRF9B?oc=5)
-
----
-
-### [全台急凍長者注意 美心臟科醫師授護心5招 留意心肌梗塞警訊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JUjZQUGNsVEtwanc0Z0w5dmlQcDJtQVp1ZWl4Z1JtYUt4Rmx2WVRQS2hGV3Etem5yNUd1N1R3cFZWREZLRmRaYTFXbTV1VXJsYk1UOTJTZUVoLWN5RmJEdkFhWW1RcE3SAWdBVV95cUxNSVI2UFBjbFRLcGp3NGdMOXZpUHAybUFadWVpeGdSbWFLeEZsdllUUEtoRldxLXpucjVHdTdUd3BWVkRGS0ZkWmExV201dVVybGJNVDkyU2VFaC1jeUZiRHZBYVltUXBN?oc=5)
-
-2026-12-20 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JUjZQUGNsVEtwanc0Z0w5dmlQcDJtQVp1ZWl4Z1JtYUt4Rmx2WVRQS2hGV3Etem5yNUd1N1R3cFZWREZLRmRaYTFXbTV1VXJsYk1UOTJTZUVoLWN5RmJEdkFhWW1RcE3SAWdBVV95cUxNSVI2UFBjbFRLcGp3NGdMOXZpUHAybUFadWVpeGdSbWFLeEZsdllUUEtoRldxLXpucjVHdTdUd3BWVkRGS0ZkWmExV201dVVybGJNVDkyU2VFaC1jeUZiRHZBYVltUXBN?oc=5) · [經濟日報](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWVkTjhZdENRcndwWS03cExwZFBBT2RvZUV6dWhXZnZLY20xUnA2aUxIY2tnNDFFUE9sQUVDRHdPZ1U0TnBMT29XcHk5TG15T3c1dnVVZGhfLUNfdUxPc1ZTRGVsLVp1SzJERjNlZkdoOFFRRlpPYXlxb0owQ19oWQ?oc=5)
-
----
-
-### [冷氣團來了！醫揭「上衣穿超多」沒有用 1舉動心梗風險降18% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
-
----
-
-### [慟！曾締造「完全打擊」成就 大聯盟內野手名將心臟病發離世](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGbzlNUXBPWlAzRy1hX043cnJqVDczOW9FdWtteWVPWlhhcjBKaGtsdEJjMmU1UnlXVjNHV1B3bjR6dVFxZW54SGxzY21pa19N?oc=5)
-
-2026-12-20 <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGbzlNUXBPWlAzRy1hX043cnJqVDczOW9FdWtteWVPWlhhcjBKaGtsdEJjMmU1UnlXVjNHV1B3bjR6dVFxZW54SGxzY21pa19N?oc=5)
 
 ---
 

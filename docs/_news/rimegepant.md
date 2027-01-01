@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Rimegepant 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/rimegepant/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Rimegepant 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Rimegepant 有什麼相關新聞？">
-<strong>Rimegepant</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Rimegepant</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/rimegepant/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
+
+### [撒隆巴斯剪細貼太陽穴可止頭痛？網傳越南止痛偏方 醫生拆解真相 4類人亂貼恐出事｜健康專訪](https://news.google.com/rss/articles/CBMiswRBVV95cUxNQW9jVlZXd0JVN0VwVlpNOEZPTXNrVXNISng3VlJZNDh0al9KUXNkVkFKTzQzdGoxUHg3ek5RcnNzX2tjeF9JT21NRGlnTWw0SHc2OFR2VUZvOEV6cXhpNVctZTFTbU9OdXF2b0Rrcmg3czlkZ25oZDZ0SWlTc3BsVHZfLVV3VlNQc3lLcXpOTktMN1B3NkRGN3hsWHVkS2NpS1Z2M3JzVTdoQVBuREJmX2RhWXVNcjZoOXp0VVBTd19KNXdQLUE5cFVxUXZrcEpKNXhodzRaR2o3VVlXampacGptUllGMTlIMFJaYjMtQm55S0R0NElkUGowS1p3cjM1WE5NNjEybERPXzFxWkQwWk1teWRITGd4ZGhkZGtFZWtkdGlhTGplaDRMN2ZFZUE5czc0YmVRUjlTYTVLYk1fSVpXZ2p2Mk9EQ0RqOTRIWVpmQ2ZqN3MwaVQ1Q3ExSkpXS3hRM1RjRFJ3Z2tvLWU3MGc4VnQ3cmxTZVJYVnhEQ041MncwcmJFWjlSZ1dYb2E3a2FoWHZlRXR6dTgyVUU1MTlkYnJsNlZxX05xcFIzZ3dSblZxM2JCZUM0ZjlUcjZXelQxVEhHWVZwYmNuNnFrQ2pxSHFDNjNmTjJnejZ5bXk2cUp5ZUVXZWNBaVdENjFBblpwbjJVNUR2NFIwSjh3bHY3bE1pN2FUdUNEVThQYWpDNk9hSUJ5ZEdya09WakF6c3FKOVB1eTI0V0RselhuaUxCSQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">頭痛</span>
+
+<span class="news-basis">對應：「頭痛」→ 原適應症</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMiswRBVV95cUxNQW9jVlZXd0JVN0VwVlpNOEZPTXNrVXNISng3VlJZNDh0al9KUXNkVkFKTzQzdGoxUHg3ek5RcnNzX2tjeF9JT21NRGlnTWw0SHc2OFR2VUZvOEV6cXhpNVctZTFTbU9OdXF2b0Rrcmg3czlkZ25oZDZ0SWlTc3BsVHZfLVV3VlNQc3lLcXpOTktMN1B3NkRGN3hsWHVkS2NpS1Z2M3JzVTdoQVBuREJmX2RhWXVNcjZoOXp0VVBTd19KNXdQLUE5cFVxUXZrcEpKNXhodzRaR2o3VVlXampacGptUllGMTlIMFJaYjMtQm55S0R0NElkUGowS1p3cjM1WE5NNjEybERPXzFxWkQwWk1teWRITGd4ZGhkZGtFZWtkdGlhTGplaDRMN2ZFZUE5czc0YmVRUjlTYTVLYk1fSVpXZ2p2Mk9EQ0RqOTRIWVpmQ2ZqN3MwaVQ1Q3ExSkpXS3hRM1RjRFJ3Z2tvLWU3MGc4VnQ3cmxTZVJYVnhEQ041MncwcmJFWjlSZ1dYb2E3a2FoWHZlRXR6dTgyVUU1MTlkYnJsNlZxX05xcFIzZ3dSblZxM2JCZUM0ZjlUcjZXelQxVEhHWVZwYmNuNnFrQ2pxSHFDNjNmTjJnejZ5bXk2cUp5ZUVXZWNBaVdENjFBblpwbjJVNUR2NFIwSjh3bHY3bE1pN2FUdUNEVThQYWpDNk9hSUJ5ZEdya09WakF6c3FKOVB1eTI0V0RselhuaUxCSQ?oc=5)
+
+---
 
 ### [頭痛頭暈仍下田！77歲嬤跌落水溝竟是腦出血 醫籲「4症狀」快就醫](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91MzlGYkV5Y2h2RkUtOTZ0dWlUZHZJa1FJQUdYRDJyNEllUzNxTk1UTGZ1VjdiSGFpa2h0LVlqWnJjVDdneVhBR3lva1FuTGwwQ3YyM3Z3?oc=5)
 

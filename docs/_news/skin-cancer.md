@@ -3,9 +3,9 @@ layout: default
 title: "黑色素瘤 (skin cancer) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "黑色素瘤 (skin cancer) 的相關健康新聞報導。6 則新聞、1 個相關藥物。"
+description: "黑色素瘤 (skin cancer) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # 黑色素瘤 (skin cancer) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="黑色素瘤 (skin cancer) 有什麼相關新聞？">
-<strong>黑色素瘤 (skin cancer)</strong> 目前有 <strong>6 則</strong>相關新聞報導，1 個相關藥物。
+<strong>黑色素瘤 (skin cancer)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（5 則）
 
 ### [Moderna今年飆751%稱霸標普500，黑色素瘤mRNA療法獲FDA優先審評 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9IYUF0TmptZjh4OU5rMTNRNUd0WEhTVWJoYm45LV9JWFJSVXBGSUw4X19iNy1aczhlUG5KcGp1Qk1pNl80RHg1Z25RZ1hxcHJHQVBCdEVlY0pKLXp0blU5T2xZSG9BOGM4X2FlbmhYSjEtZ2ZlaTdPU0J3?oc=5)
 
@@ -69,14 +69,6 @@ last_modified_at: 2026-12-30
 2026-12-17
 
 來源: [The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1AyN3RtY2FuTHVHVEpkSWRFallUSjBwOUZlMkRHeDVhajBVcFJ5NkllYmRxQS02cjRuRW5mVG5BWG1Td1ZDLXo3TzlpX0ZPOVZnWld4bUxKS08wVmUwdzY4ZU1rTG9oaFVUTmtlX0RqU3pJQUtLeFlkdXJwNGMzR3hGaGp4OWx6Q3BhbWxoZXJPM3dYS2I2b0I3NWZtVlFneENhZ3FTVWU?oc=5)
-
----
-
-### [旅遊剪髮意外救一命！理髮師驚見「怪痣」急提醒　男客就醫確診皮膚癌 | 國際 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kampGa1FjaDJ5NkstZUUzcUFmWlZLc1FIdmJhQUQ3SXhDTG5Md3RybEdORXZZaTI1SHlKOGhFd0hGRVJTOS1OTTBoUVU0UVHSAVRBVV95cUxQaXFtR213c3ZuSHFXUjFCbWVuWlRlNDhTcEwtTGZUOWg4eUlYSGpYZWdtcEtkTE52SDd5bGNKQkw5d3NDUUR1bFdULUs1Z1JVWkhhbzA?oc=5)
-
-2026-12-02
-
-來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kampGa1FjaDJ5NkstZUUzcUFmWlZLc1FIdmJhQUQ3SXhDTG5Md3RybEdORXZZaTI1SHlKOGhFd0hGRVJTOS1OTTBoUVU0UVHSAVRBVV95cUxQaXFtR213c3ZuSHFXUjFCbWVuWlRlNDhTcEwtTGZUOWg4eUlYSGpYZWdtcEtkTE52SDd5bGNKQkw5d3NDUUR1bFdULUs1Z1JVWkhhbzA?oc=5)
 
 ---
 

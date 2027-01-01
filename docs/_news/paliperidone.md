@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Paliperidone 有什麼相關新聞？">
-<strong>Paliperidone</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Paliperidone</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/paliperidone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（33 則）
 
 ### [馬偕醫大培育醫師科學家 探索抗精神病藥物心血管毒性新機轉 跨領域轉譯研究登國際頂尖期刊](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hTkhWRHRreGh2WEE5dkIyRk1lcVNDTWR4eHNLY2dNa3RWTTFDbzRIeE9GM0twbmRSaDQ5U0Q2VHRuNlF5MFV1cElR?oc=5)
 
@@ -60,6 +60,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「精神病」→ 原適應症</span>
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZVEs3U1R0QUFid01rSUYwQ25uOXV3Y0NwT3hiSmRWUUZIblVmcjh0aldacjBiblhLNTRjY3FpWFpsaTJnQUJZVjFoQlFPV3BobjdENDRoc1dTRE40am9JQXk4SHJWdw?oc=5)
+
+---
+
+### [馬偕醫大培育醫師科學家 探索抗精神病藥物心血管毒性新機轉 跨領域轉譯研究登國際頂尖期刊 - LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxPbjhoZ3Vub1plMnRSNWRkMnhLVXJoVlRzNC1ibEpZYkFlbXZFN0QxRTcyZUFlc3JpcXU1WFpSdlZWdl9WOGU5QklhZTNmMjhfajhKeDFaOE01NUxvOW1PSTNEdlVDeVVsUzAydTZ4VS1GZFNvRlZBa0Q1LVRCc0dFTExfVVM3SlJMNWd5QU5UMFNBdkl2MG1HcGFsQU4xQkJLQlJoMmlhaU4td3N0Mjk4eHVTcHBfbEE2RExHVzhVUGRVSGJOdVMyc0xaUmlfZ08wWHFPbklPVUVhaERRNjBqMV91d2tzUFZ4ZFpNS2wxT2dfeXIyRmJXakF6QmFYSGNmdm9QWW9vQXJNSTFReTJKYXpQb2FJN29xWkhlM0kwTmJsQ3A1RkxUTEJqaDhnT002aVIyN0VCSnNxXzNESUhjZ3BmckRaay05a1E1MFJBTmJzaTZRcHppOTJ0WVVEVVFkWUNaMTY1dGdDQXNEUGd6XzEwTEFlUkMtcHktVEx5LUcyNDR3TmVQQngwZXpXUk5hbHhCMHMwM0ktUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">精神病</span>
+
+<span class="news-basis">對應：「精神病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxPbjhoZ3Vub1plMnRSNWRkMnhLVXJoVlRzNC1ibEpZYkFlbXZFN0QxRTcyZUFlc3JpcXU1WFpSdlZWdl9WOGU5QklhZTNmMjhfajhKeDFaOE01NUxvOW1PSTNEdlVDeVVsUzAydTZ4VS1GZFNvRlZBa0Q1LVRCc0dFTExfVVM3SlJMNWd5QU5UMFNBdkl2MG1HcGFsQU4xQkJLQlJoMmlhaU4td3N0Mjk4eHVTcHBfbEE2RExHVzhVUGRVSGJOdVMyc0xaUmlfZ08wWHFPbklPVUVhaERRNjBqMV91d2tzUFZ4ZFpNS2wxT2dfeXIyRmJXakF6QmFYSGNmdm9QWW9vQXJNSTFReTJKYXpQb2FJN29xWkhlM0kwTmJsQ3A1RkxUTEJqaDhnT002aVIyN0VCSnNxXzNESUhjZ3BmckRaay05a1E1MFJBTmJzaTZRcHppOTJ0WVVEVVFkWUNaMTY1dGdDQXNEUGd6XzEwTEFlUkMtcHktVEx5LUcyNDR3TmVQQngwZXpXUk5hbHhCMHMwM0ktUQ?oc=5)
 
 ---
 

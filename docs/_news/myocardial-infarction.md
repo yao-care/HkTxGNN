@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心梗 (myocardial infarction) 相關新聞"
+title: "心肌梗塞 (myocardial infarction) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心梗 (myocardial infarction) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
+description: "心肌梗塞 (myocardial infarction) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
-# 心梗 (myocardial infarction) 相關新聞
+# 心肌梗塞 (myocardial infarction) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心梗 (myocardial infarction) 有什麼相關新聞？">
-<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，2 個相關藥物。
+<p class="key-answer" data-question="心肌梗塞 (myocardial infarction) 有什麼相關新聞？">
+<strong>心肌梗塞 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心梗」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心肌梗塞」相關的最新健康新聞，並分開列出 HkTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,30 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 相關新聞（50 則）
+
+### [跨縣市轉院搶救心肌梗塞 員基60分鐘打通血管 - LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxPMUlmQ1ZrUzFubWhVMWw5VXJYRkR5WnhMYkJJZ0FYZWg1a0d2Vm5GdHZ6aFA3SGFEMEVZd21aTmJIc2F5MldqWDEtNlVPUFU2Zng5d21CazhaaHJ1SVpJNWtPMU9CRHBVcHZkaW5SMjFqTkJBc0RfUHdTM3ZFZVBXc2p4eldORG5KWjc0bXc4SEtmRXR5dUFqaVdlR0tnekJYRlZvQ1B3T2RlTWJvcm9DaDhfRjdjSVkxazNlR2hJMzdteXRHaDhCODdYSDFxRkw0V2tUN2hoZ3dEXy1lbkFrbGhPMjBfdEJFWkxQNUo3NVVnc2gwNTlaUlI2OGM0S1kwRXlZVXpDenJPRlFzUzVSZnp6VlpJZEp1Nlg5WG8zWFRkR2hVejM5NnVqOWhGMjQ?oc=5)
+
+2026-12-31
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxPMUlmQ1ZrUzFubWhVMWw5VXJYRkR5WnhMYkJJZ0FYZWg1a0d2Vm5GdHZ6aFA3SGFEMEVZd21aTmJIc2F5MldqWDEtNlVPUFU2Zng5d21CazhaaHJ1SVpJNWtPMU9CRHBVcHZkaW5SMjFqTkJBc0RfUHdTM3ZFZVBXc2p4eldORG5KWjc0bXc4SEtmRXR5dUFqaVdlR0tnekJYRlZvQ1B3T2RlTWJvcm9DaDhfRjdjSVkxazNlR2hJMzdteXRHaDhCODdYSDFxRkw0V2tUN2hoZ3dEXy1lbkFrbGhPMjBfdEJFWkxQNUo3NVVnc2gwNTlaUlI2OGM0S1kwRXlZVXpDenJPRlFzUzVSZnp6VlpJZEp1Nlg5WG8zWFRkR2hVejM5NnVqOWhGMjQ?oc=5)
+
+---
+
+### [35歲男熬夜心肌梗塞 台北慈濟揭跨年護心4招 - LIFE 生活網](https://news.google.com/rss/articles/CBMipAJBVV95cUxOM3dGWks5a1pMWjNYUVQxSnhfWGhOM0VOakRTbDNqNy1oMEVxY0JJWFduaEtuOEVsWjF0T1ZiQ0lHVERnNHZ4QnhDcVR2c2FMM3k4UnVaNWkydDdRR1VaMW5vZl8xVDdzWVQ1VFdGQjNaQU1sbHh6anRQVm5oQlUtMkZWcURPNDdIeWpRUjZnaUdwUEYySGVOZEs1MGJ1ZllrYkNlRXhScFU3LVFXNWtXdlJQS0hHV004b2xhWGRvTUx6ZGZxbU13T2ZmRnRwUGlFNUR2RERwMmN2TUppSFc1UGo0ekRQZU8wbTYxT0xsYWpKV0U3Qkt6NFZiWGVyWEV2aG84Y3hJT0pENFRlQXpwT0RnVUQwQVZJRkZSVGwwRUpRNTI0?oc=5)
+
+2026-12-30
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipAJBVV95cUxOM3dGWks5a1pMWjNYUVQxSnhfWGhOM0VOakRTbDNqNy1oMEVxY0JJWFduaEtuOEVsWjF0T1ZiQ0lHVERnNHZ4QnhDcVR2c2FMM3k4UnVaNWkydDdRR1VaMW5vZl8xVDdzWVQ1VFdGQjNaQU1sbHh6anRQVm5oQlUtMkZWcURPNDdIeWpRUjZnaUdwUEYySGVOZEs1MGJ1ZllrYkNlRXhScFU3LVFXNWtXdlJQS0hHV004b2xhWGRvTUx6ZGZxbU13T2ZmRnRwUGlFNUR2RERwMmN2TUppSFc1UGo0ekRQZU8wbTYxT0xsYWpKV0U3Qkt6NFZiWGVyWEV2aG84Y3hJT0pENFRlQXpwT0RnVUQwQVZJRkZSVGwwRUpRNTI0?oc=5)
+
+---
+
+### [35歲男熬夜後心肌梗塞 台北慈院教跨年護心4招 - LIFE 生活網](https://news.google.com/rss/articles/CBMisAJBVV95cUxOSmVFTlF1ZFZJZk00dWJ3MGl5YzJ1bldkV25vRUZ5bUJWTXdTaExZLWtpUU96bnlwQ2o5TkJJZ0VuYkt3bTFROHdfVldlSnNCclJEXzVCb2pQWmNrTHRQQ01uV3VIZGxtcXJVVXhSWl82aVRXeHlGTFpRc1BzRkNEdGVBSXdyM2hkcU1va2d4WUdJb1FqcWw5OWxCdzI3YXlacS00UE9feXB0Njg3X2t0Nm5Fby1mSGp3Y0RHa2k2alVKR3pCdU1LTXRjZWRjNk13S2l2dlZnb0o2ci1jeVdTSzc3SVNSN05tUUNPbDFycm5tRDZJVVJ1RzRFQWZqeW83YW5nd2JseDZodktWMXRaWUZLdjdnY2tGLWgzQmhYX1puZGRmUHpQWDRDMGltWUxU?oc=5)
+
+2026-12-29
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMisAJBVV95cUxOSmVFTlF1ZFZJZk00dWJ3MGl5YzJ1bldkV25vRUZ5bUJWTXdTaExZLWtpUU96bnlwQ2o5TkJJZ0VuYkt3bTFROHdfVldlSnNCclJEXzVCb2pQWmNrTHRQQ01uV3VIZGxtcXJVVXhSWl82aVRXeHlGTFpRc1BzRkNEdGVBSXdyM2hkcU1va2d4WUdJb1FqcWw5OWxCdzI3YXlacS00UE9feXB0Njg3X2t0Nm5Fby1mSGp3Y0RHa2k2alVKR3pCdU1LTXRjZWRjNk13S2l2dlZnb0o2ci1jeVdTSzc3SVNSN05tUUNPbDFycm5tRDZJVVJ1RzRFQWZqeW83YW5nd2JseDZodktWMXRaWUZLdjdnY2tGLWgzQmhYX1puZGRmUHpQWDRDMGltWUxU?oc=5)
+
+---
 
 ### [寒流猝死攀升 醫示警：不只中風、心梗 「突感心臟跳出來」也要小心](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HMXFXdEp0U2Zfbzc1TlBCTGlpaGhvUFEtaE9lcS0temZOR1MtR3dDQlVZbG9iUnJkbHRYcVByRDFYd25rZHc3VnJKRFFGV2Zhdnl3Vjc2MG0ybXRRLU5XSWlB0gFnQVVfeXFMUDE1dkxDZmZHUmo0NEdKQWdVeDBYQTV6YUNpVHYzTjZWTFJod0ZmdnBFR3NaZnAtMkdURDlpT21MOFBfcEQ4MF9PU1VQa3RFZFR6Wm9XbU5UWldONnFiZDlwRzRuVnZ4VQ?oc=5)
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-30
 2026-12-20
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGbzlNUXBPWlAzRy1hX043cnJqVDczOW9FdWtteWVPWlhhcjBKaGtsdEJjMmU1UnlXVjNHV1B3bjR6dVFxZW54SGxzY21pa19N?oc=5)
-
----
-
-### [年底聚餐多恐誘發心梗！ 醫：胸悶、冒冷汗別當吃太飽](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXTUg1RlU5VjZRdXJfcWpqdEdEWFBCV2NXaEtqVVFPdkxrOEhGSVJPZWROSlRQejRGaUFfbGZsYmdfV1FhMFZQaGE0azM5XzFXM2F5Smtaaw?oc=5)
-
-2026-12-19
-
-來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXTUg1RlU5VjZRdXJfcWpqdEdEWFBCV2NXaEtqVVFPdkxrOEhGSVJPZWROSlRQejRGaUFfbGZsYmdfV1FhMFZQaGE0azM5XzFXM2F5Smtaaw?oc=5)
-
----
-
-### [心肌梗塞好發清晨！心臟科醫師揭5個晨間護心習慣](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwZnQ3NFJSeHN6Y0pleXFSaHU4WlBEZDFKMzR0UUFTeklMd3hLQ1BaS0oxMEZNZkxLSm14SU1SZWJKRE45M2FiNGdZcWxDNGZ1YnJENE95T21pd9IBX0FVX3lxTE1DQ1pJOTBWMmVGR1ZWTTJMeHRrV1pTaHBBaG5NQkxZWGstdERtMjhzZkVmU3NMTU85VXY1VUdxNWhZdDIwaGlXRjMtUndCT0gxVUNRMFBXUU42aFM4Y3Yw?oc=5)
-
-2026-12-18
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwZnQ3NFJSeHN6Y0pleXFSaHU4WlBEZDFKMzR0UUFTeklMd3hLQ1BaS0oxMEZNZkxLSm14SU1SZWJKRE45M2FiNGdZcWxDNGZ1YnJENE95T21pd9IBX0FVX3lxTE1DQ1pJOTBWMmVGR1ZWTTJMeHRrV1pTaHBBaG5NQkxZWGstdERtMjhzZkVmU3NMTU85VXY1VUdxNWhZdDIwaGlXRjMtUndCT0gxVUNRMFBXUU42aFM4Y3Yw?oc=5) · [經濟日報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DQ1pJOTBWMmVGR1ZWTTJMeHRrV1pTaHBBaG5NQkxZWGstdERtMjhzZkVmU3NMTU85VXY1VUdxNWhZdDIwaGlXRjMtUndCT0gxVUNRMFBXUU42aFM4Y3Yw0gFfQVVfeXFMTUNDWkk5MFYyZUZHVlZNMkx4dGtXWlNocEFobk1CTFlYay10RG0yOHNmRWZTc0xNTzlVdjVVR3E1aFl0MjBoaVdGMy1Sd0JPSDFVQ1EwUFdRTjZoUzhjdjA?oc=5)
-
----
-
-### [討論牆 | 年底聚餐多恐誘發心梗！ 醫：胸悶、冒冷汗別當吃太飽 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkcjdzWl9qa0doTzUxN0FxT3dQbmwxZ01wbGppdzBrb014RXRPeFdPVmd1VFRLSDVzLW1GM1FZSDJ0OWRWb3BZTGtRVHl6S0RmUlpBMU91Z05RTWxMcFoxQTdoT2E?oc=5)
-
-2026-12-18
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkcjdzWl9qa0doTzUxN0FxT3dQbmwxZ01wbGppdzBrb014RXRPeFdPVmd1VFRLSDVzLW1GM1FZSDJ0OWRWb3BZTGtRVHl6S0RmUlpBMU91Z05RTWxMcFoxQTdoT2E?oc=5)
 
 ---
 

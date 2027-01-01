@@ -3,9 +3,9 @@ layout: default
 title: "恐懼症 (phobic disorder) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "恐懼症 (phobic disorder) 的相關健康新聞報導。13 則新聞、2 個相關藥物。"
+description: "恐懼症 (phobic disorder) 的相關健康新聞報導。11 則新聞、2 個相關藥物。"
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # 恐懼症 (phobic disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="恐懼症 (phobic disorder) 有什麼相關新聞？">
-<strong>恐懼症 (phobic disorder)</strong> 目前有 <strong>13 則</strong>相關新聞報導，2 個相關藥物。
+<strong>恐懼症 (phobic disorder)</strong> 目前有 <strong>11 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（11 則）
 
 ### [「格雷總裁」首談容貌焦慮！飽受「身體畸形恐懼症」折磨26年：終放下](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CTDlKaGhJeEJzWHF4MnFnMkVRcGVscWJRcGwyZVN2MFJaTUs2THRGbmhTQXJHSDdlVk5aOHdBSk1IVnVHQnlMZnl2MWhhXzcwRTV2RGotd3JZQdIBX0FVX3lxTE80UVdKZHpuQXlZTjR5ak50N1podFhETGl2XzgzUjh3dVBRUDdSZzdPOUxOQkdzUXRWSy1WOWZ2Z3BJUHJiMV92VUw0WXloaWNGMHdUaG9JLWlhRFQxbHpN?oc=5)
 
@@ -118,22 +118,6 @@ last_modified_at: 2026-12-26
 2026-12-03
 
 來源: [明報新聞網](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlpaY3VUMmNramRhR2dHbWdvM1BlbHZpeHJPZ3F4TWxqTFZ4SFUydkxfRW9mUHd5RDViQWVtbTdiZndmWHNhMnlZN29HRExYME9UM2ZCV2x5bUdlX3Q5SUtOSkdEN0pmczlLbzY2bTlmVlpJR2pBYXozMnRWc25EemUtSmYyNTFGU1pLcUsxd3gwSDIzVExnZHNxRQ?oc=5)
-
----
-
-### [你也有心裡越喜歡，反而越害怕的「關係恐懼症」嗎？ ft. 張禕 所長《心園談心》Ep.10](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBjNmVLUDdfbXlaQ296V1cwbmVmTS16eWRraVl3Zm82RDZuaF9KTVlrQ3paMURJcHZtWU9EQW5Gak9sdw?oc=5)
-
-2026-12-02
-
-來源: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBjNmVLUDdfbXlaQ296V1cwbmVmTS16eWRraVl3Zm82RDZuaF9KTVlrQ3paMURJcHZtWU9EQW5Gak9sdw?oc=5)
-
----
-
-### [有人在旁邊就尿不出來？ 研究證實：「排尿恐懼症」經練習有望改善](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uS3RTZl9lWFpCMmwxb0g3RUlpR042OXhyMTBkSDQtYXpJY2x2cERnTnBOeFpseVhEQjVyU3UtTDFEaEt3aEtsQkZlRW5OMUVOTGc?oc=5)
-
-2026-12-02
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uS3RTZl9lWFpCMmwxb0g3RUlpR042OXhyMTBkSDQtYXpJY2x2cERnTnBOeFpseVhEQjVyU3UtTDFEaEt3aEtsQkZlRW5OMUVOTGc?oc=5)
 
 ---
 

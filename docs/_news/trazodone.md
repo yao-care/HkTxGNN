@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Trazodone 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/trazodone/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Trazodone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Trazodone 有什麼相關新聞？">
-<strong>Trazodone</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Trazodone</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（14 則）
 
 ### [香港飲食習慣︱港人狠批「食飯撈汁」好低賤？網民︰有錢都改唔到！盤點4大港人吃飯強迫症習慣 - UHK 港生活](https://news.google.com/rss/articles/CBMipgRBVV95cUxNaUM5TXJvSE5OUVdIMTM3LUVEMm8xenJhOGNoYUNOOGdhYWprbEpBeUZYaG5KcGY5RmpjZTJlckdCZ2o5SlkwdDZEQ2Q0Q0pRMkQxWkhHenNvakIySHE4OFpqM1RibXlhcnMtSm5DTmFDU2V4ZGg2OUdPYkxLRUFYNEY2RDNYNFV4ZVFPcmtULUNZVnhabHZuYi1GQVNtOEhhem04dTU5M3FkbVRLRWY2bEZaRnRrOTRBaS1URnNySnBmRzBxZnlaMTl1dWtVQURpV1hsbjVidkdxWHNjMW90ZmhKMHo5N1dfSm50S3VYYU9JSVAxS2txRU40UU9qU3YybmZJSDl4RUFUWDdrN3BuUFh0N2RfQlpnV2xuMzh1QlBVZHFsZEgtSjdpSGpGbVUxVDVUZjQ0N3FERG1kSUVFX0ZTc290RjQxV3pLbWtxZTRLTmtDUk1uZ3QwbDkyM0lPLS1ONzcycjBQNjhaczBFSG1hekhWaWhMVHNHcWd2d2dvUk5QNXdISHlEM2gwVmNfSUNhNnVyay14NGNtc2tEYTQ4MWU2WHlVd2dNQmhNQndncjdtTkhOUlg1ZXJGZktWSUFMc0FNLTIyT1AyZUptdDcwYUNQczloVUJwOUlkTmgtMV9CNnRnME9VTmJiNTRpRXcxUjctc0dKQTVmX3lkMGE3NVFYTWRyaWdBZkM4SG5IaWhFeUVHak1feUU5RjNEeWIxUmZB?oc=5)
 
@@ -180,26 +180,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「恐懼症」→ 預測適應症「phobic disorder」（L5）</span>
 
 來源: [明報新聞網](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlpaY3VUMmNramRhR2dHbWdvM1BlbHZpeHJPZ3F4TWxqTFZ4SFUydkxfRW9mUHd5RDViQWVtbTdiZndmWHNhMnlZN29HRExYME9UM2ZCV2x5bUdlX3Q5SUtOSkdEN0pmczlLbzY2bTlmVlpJR2pBYXozMnRWc25EemUtSmYyNTFGU1pLcUsxd3gwSDIzVExnZHNxRQ?oc=5)
-
----
-
-### [你也有心裡越喜歡，反而越害怕的「關係恐懼症」嗎？ ft. 張禕 所長《心園談心》Ep.10](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBjNmVLUDdfbXlaQ296V1cwbmVmTS16eWRraVl3Zm82RDZuaF9KTVlrQ3paMURJcHZtWU9EQW5Gak9sdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">恐懼症</span>
-
-<span class="news-basis">對應：「恐懼症」→ 預測適應症「phobic disorder」（L5）</span>
-
-來源: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBjNmVLUDdfbXlaQ296V1cwbmVmTS16eWRraVl3Zm82RDZuaF9KTVlrQ3paMURJcHZtWU9EQW5Gak9sdw?oc=5)
-
----
-
-### [有人在旁邊就尿不出來？ 研究證實：「排尿恐懼症」經練習有望改善](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uS3RTZl9lWFpCMmwxb0g3RUlpR042OXhyMTBkSDQtYXpJY2x2cERnTnBOeFpseVhEQjVyU3UtTDFEaEt3aEtsQkZlRW5OMUVOTGc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">恐懼症</span>
-
-<span class="news-basis">對應：「恐懼症」→ 預測適應症「phobic disorder」（L5）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uS3RTZl9lWFpCMmwxb0g3RUlpR042OXhyMTBkSDQtYXpJY2x2cERnTnBOeFpseVhEQjVyU3UtTDFEaEt3aEtsQkZlRW5OMUVOTGc?oc=5)
 
 ---
 

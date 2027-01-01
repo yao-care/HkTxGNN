@@ -3,9 +3,9 @@ layout: default
 title: "靜脈曲張 (varicose disease) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "靜脈曲張 (varicose disease) 的相關健康新聞報導。3 則新聞、4 個相關藥物。"
+description: "靜脈曲張 (varicose disease) 的相關健康新聞報導。5 則新聞、4 個相關藥物。"
 permalink: /news/varicose-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # 靜脈曲張 (varicose disease) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="靜脈曲張 (varicose disease) 有什麼相關新聞？">
-<strong>靜脈曲張 (varicose disease)</strong> 目前有 <strong>3 則</strong>相關新聞報導，4 個相關藥物。
+<strong>靜脈曲張 (varicose disease)</strong> 目前有 <strong>5 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（5 則）
+
+### [嚴重靜脈曲張 來台微創手術3天返港](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vcUxuQ2Z0a1JHX05neGhkV2h3ZS1HSnVmVWtlWFktbjV1eFdvRU9OX19oQ0szTGxvUGZpdjV0WEhFZ0VaYU1OMVJIRGFHR0dDOWlqWnhnMHJfTUU?oc=5)
+
+2026-12-26
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vcUxuQ2Z0a1JHX05neGhkV2h3ZS1HSnVmVWtlWFktbjV1eFdvRU9OX19oQ0szTGxvUGZpdjV0WEhFZ0VaYU1OMVJIRGFHR0dDOWlqWnhnMHJfTUU?oc=5)
+
+---
+
+### [港廚師嚴重靜脈曲張 來台微創微波手術3天後曲張消失](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jc285NXhOSndVT0NSemt5Tjk4dnZfcEgyOUpfMFNIRldaSnE1UE9mV2trcEo3TnBiZ3J2QXpsTEhvT1o2aTluVGI0ZURCdmJhdzRNTHR1UnkzRGUxUHdiY0YwWFA?oc=5)
+
+2026-12-26
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jc285NXhOSndVT0NSemt5Tjk4dnZfcEgyOUpfMFNIRldaSnE1UE9mV2trcEo3TnBiZ3J2QXpsTEhvT1o2aTluVGI0ZURCdmJhdzRNTHR1UnkzRGUxUHdiY0YwWFA?oc=5)
+
+---
 
 ### [腳腫、冒青筋別泡熱水！靜脈曲張壓力襪睡覺穿沒用 醫曝適合穿著時機 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzVFFlbHNkOXlvUkJhT21rSXFnMUtVYTA5RHpjSnNrUXZZRTd0VU4zVmthY0M2TmRRUnhaNDB6cnI5S0VwYzd4ZlZNS2JNak9HUFE?oc=5)
 
