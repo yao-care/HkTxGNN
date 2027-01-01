@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "RANITIDINE"
 predicted_indications: ["peptic ulcer perforation", "duodenal obstruction", "gastroduodenitis", "Smouldering systemic mastocytosis", "abnormality of glucagon secretion", "lymphoadenopathic mastocytosis with eosinophilia"]
-last_modified_at: 2026-12-15
-description: "Ranitidine：預測新適應症為消化性潰瘍穿孔 (peptic ulcer perforation)（證據等級 L5）。香港藥劑製品註冊：3 張（有效 2 張）"
+last_modified_at: 2027-01-01
+description: "Ranitidine：預測新適應症為消化性潰瘍穿孔 (peptic ulcer perforation)（證據等級 L5）。香港藥劑製品註冊：3 張（有效 1 張）"
 ---
 
 # Ranitidine
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**消化性潰瘍穿孔 (Peptic Ulcer Perforation)
 | 預測新適應症 | 消化性潰瘍穿孔 (peptic ulcer perforation) |
 | TxGNN 預測分數 | 0.9988 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 2 張／共 3 張） |
-| 許可證數 | 3 張（有效 2 張） |
+| 香港上市 | 上市中（有效許可證 1 張／共 3 張） |
+| 許可證數 | 3 張（有效 1 張） |
 | 建議決策 | Hold |
 
 **證據等級說明：** 所提供的文獻中，沒有任何一篇直接研究 ranitidine 用於消化性潰瘍穿孔。多數為 NSAID 相關潰瘍、幽門螺旋桿菌或一般潰瘍的回顧與病例報告，因此依規則判定為 L5。
@@ -106,7 +106,7 @@ TxGNN 模型預測它可能對**消化性潰瘍穿孔 (Peptic Ulcer Perforation)
 | 許可證號 | 品名 | 類別 | 持證商 | 狀態 |
 |------|------|------|------|------|
 | HK-41546 | EUROTAC TAB 150MG | 單一成分 | EUROPHARM LAB CO LTD | 已註銷 |
-| HK-60962 | STOMACHAL TAB 150MG | 單一成分 | FORTUNE NATIONAL (HONG KONG) LIMITED | 有效 |
+| HK-60962 | STOMACHAL TAB 150MG | 單一成分 | FORTUNE NATIONAL (HONG KONG) LIMITED | 已註銷 |
 | HK-55824 | RANTIN TAB 150MG | 單一成分 | HANG LUNG TRADING (H.K.) CO | 有效 |
 
 <!-- licenses:end -->
@@ -123,16 +123,15 @@ TxGNN 模型預測它可能對**消化性潰瘍穿孔 (Peptic Ulcer Perforation)
 
 ## 香港註冊資料的事實摘要
 
-下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ranitidine 在資料中有 3 項註冊，其中 2 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ranitidine 在資料中有 3 項註冊，其中 1 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
 
 | 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
 |------|------|------|
-| 有效成分組合（註冊名單原文） | ranitidine (as hydrochloride) | 2 |
-| 註冊證持有商 | FORTUNE NATIONAL (HONG KONG) LIMITED | 1 |
+| 有效成分組合（註冊名單原文） | ranitidine (as hydrochloride) | 1 |
 | 註冊證持有商 | HANG LUNG TRADING (H.K.) CO | 1 |
-| 製劑類別 | 單一成分 | 2 |
+| 製劑類別 | 單一成分 | 1 |
 
-資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 1 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01
 
 <!-- review:end hk-lf-20261225-ranitidine-1 -->
 
@@ -170,7 +169,7 @@ TxGNN 模型預測它可能對**消化性潰瘍穿孔 (Peptic Ulcer Perforation)
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: ranitidine prescribing information, Atland Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcf27c99-8bd4-41fb-bff8-38fed9de76d9) |
 | 2026-12-01 | 「以上 3 張…狀態有效」→「上表所列皆為單一成分」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
-| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2027-01-01 | 香港註冊資料的事實摘要（以仍在名單的 1 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

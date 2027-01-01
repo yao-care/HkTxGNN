@@ -2722,17 +2722,6 @@
     "x": 0
    },
    {
-    "t": "Clopidogrel",
-    "u": "/drugs/clopidogrel/",
-    "l": "L5",
-    "i": "migraine with brainstem aura",
-    "lt": 27,
-    "lv": 26,
-    "r": 5,
-    "rs": "在香港登記的臨床試驗 10 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
-    "x": 0
-   },
-   {
     "t": "Serine",
     "u": "/drugs/serine/",
     "l": "L5",
@@ -2763,6 +2752,17 @@
     "lv": 25,
     "r": 4,
     "rs": "在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+    "x": 0
+   },
+   {
+    "t": "Clopidogrel",
+    "u": "/drugs/clopidogrel/",
+    "l": "L5",
+    "i": "migraine with brainstem aura",
+    "lt": 27,
+    "lv": 25,
+    "r": 5,
+    "rs": "香港註冊資料的事實摘要（以仍在名單的 25 項註冊統計）",
     "x": 0
    },
    {
@@ -2799,17 +2799,6 @@
     "x": 0
    },
    {
-    "t": "Ofloxacin",
-    "u": "/drugs/ofloxacin/",
-    "l": "L5",
-    "i": "hyperamylasemia",
-    "lt": 25,
-    "lv": 25,
-    "r": 4,
-    "rs": "在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
-    "x": 0
-   },
-   {
     "t": "Sertraline",
     "u": "/drugs/sertraline/",
     "l": "L5",
@@ -2840,6 +2829,17 @@
     "lv": 24,
     "r": 4,
     "rs": "在香港登記的臨床試驗 3 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+    "x": 0
+   },
+   {
+    "t": "Ofloxacin",
+    "u": "/drugs/ofloxacin/",
+    "l": "L5",
+    "i": "hyperamylasemia",
+    "lt": 25,
+    "lv": 24,
+    "r": 4,
+    "rs": "香港註冊資料的事實摘要（以仍在名單的 24 項註冊統計）",
     "x": 0
    },
    {
@@ -7727,17 +7727,6 @@
     "x": 0
    },
    {
-    "t": "Ranitidine",
-    "u": "/drugs/ranitidine/",
-    "l": "L5",
-    "i": "消化性潰瘍穿孔",
-    "lt": 3,
-    "lv": 2,
-    "r": 4,
-    "rs": "在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
-    "x": 0
-   },
-   {
     "t": "Ravulizumab",
     "u": "/drugs/ravulizumab/",
     "l": "L5",
@@ -9330,6 +9319,17 @@
     "lv": 1,
     "r": 3,
     "rs": "在香港登記的臨床試驗 5 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+    "x": 0
+   },
+   {
+    "t": "Ranitidine",
+    "u": "/drugs/ranitidine/",
+    "l": "L5",
+    "i": "消化性潰瘍穿孔",
+    "lt": 3,
+    "lv": 1,
+    "r": 4,
+    "rs": "香港註冊資料的事實摘要（以仍在名單的 1 項註冊統計）",
     "x": 0
    },
    {

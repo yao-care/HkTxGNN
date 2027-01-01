@@ -5,10 +5,10 @@ parent: 僅模型預測 (L5)
 nav_order: 220
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2027-01-01
 monitor_inn: "CLOPIDOGREL"
 predicted_indications: ["migraine with brainstem aura", "migraine disorder", "osteoarthritis", "tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "rheumatoid arthritis"]
-description: "Clopidogrel：預測新適應症為Migraine with brainstem aura（證據等級 L5）。香港藥劑製品註冊：27 張（有效 26 張）"
+description: "Clopidogrel：預測新適應症為Migraine with brainstem aura（證據等級 L5）。香港藥劑製品註冊：27 張（有效 25 張）"
 ---
 
 # Clopidogrel
@@ -53,8 +53,8 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，目前�
 | 預測新適應症 | Migraine with brainstem aura |
 | TxGNN 預測分數 | 0.9944 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 26 張／共 27 張） |
-| 許可證數 | 27 張（有效 26 張） |
+| 香港上市 | 上市中（有效許可證 25 張／共 27 張） |
+| 許可證數 | 27 張（有效 25 張） |
 | 建議決策 | Proceed with Guardrails |
 
 ---
@@ -158,11 +158,11 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，目前�
 
 ## 香港註冊資料的事實摘要
 
-下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Clopidogrel 在資料中有 27 項註冊，其中 26 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Clopidogrel 在資料中有 27 項註冊，其中 25 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
 
 | 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
 |------|------|------|
-| 有效成分組合（註冊名單原文） | clopidogrel (as bisulfate) | 24 |
+| 有效成分組合（註冊名單原文） | clopidogrel (as bisulfate) | 23 |
 | 有效成分組合（註冊名單原文） | aspirin; clopidogrel (as bisulfate) | 1 |
 | 有效成分組合（註冊名單原文） | clopidogrel (as napadisilate) | 1 |
 | 註冊證持有商 | SANOFI HONG KONG LIMITED | 3 |
@@ -170,11 +170,11 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，目前�
 | 註冊證持有商 | CHARIOT PHARMA LIMITED | 1 |
 | 註冊證持有商 | DELTAPHARM LIMITED | 1 |
 | 註冊證持有商 | VIEWBEST HOLDINGS LIMITED | 1 |
-| 註冊證持有商 | 其餘 18 項 | 18 |
-| 製劑類別 | 單一成分 | 25 |
+| 註冊證持有商 | 其餘 17 項 | 17 |
+| 製劑類別 | 單一成分 | 24 |
 | 製劑類別 | 複方 | 1 |
 
-資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 26 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 25 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01
 
 <!-- review:end hk-lf-20261225-clopidogrel-1 -->
 
@@ -221,7 +221,7 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，目前�
 | 2026-11-24 | 「香港共有 20 張有效許可證，以下列出 5 張主要許可證」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
 | 2026-11-24 | 措辭調整（意思不變） | 更正 | [HkTxGNN 許可證事實層（衞生署藥劑製品註冊名單 DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
-| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 26 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2027-01-01 | 香港註冊資料的事實摘要（以仍在名單的 25 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-12-25 | 在香港登記的臨床試驗 10 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

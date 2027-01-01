@@ -25,8 +25,7 @@ import local_trials_lib as L  # noqa: E402
 
 COUNTRY = "Hong Kong"          # CTG AREA[LocationCountry] 的值
 HEADING = "## 在香港登記的臨床試驗"
-BEFORE = [r"^## 香港上市資訊\b", r"^## 細胞毒性\b", r"^## 安全性考量\b",
-          r"^## 結論與下一步\b", r"^## 查核紀錄\b", r"^## 免責聲明\b"]
+BEFORE = [r"^## 香港上市資訊\b", r"^## 細胞毒性\b", r"^## 安全性考量\b", r"^## 結論與下一步\b", r"^## 免責聲明\b"]
 
 TEXT = {
     "country": "香港",

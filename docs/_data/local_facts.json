@@ -18,7 +18,7 @@
   "drugs_without_data": 2,
   "drugs_partial": 0,
   "items_total": 16758,
-  "items_current": 16450
+  "items_current": 16447
  },
  "reviews": {
   "records": 2970,
@@ -207,7 +207,7 @@
    "u": "/drugs/clopidogrel/",
    "l": "L5",
    "lt": 27,
-   "lv": 26,
+   "lv": 25,
    "r": 5,
    "i": "migraine with brainstem aura"
   },
@@ -231,6 +231,24 @@
   "i": "被套細胞淋巴瘤"
  },
  "recent_reviews": [
+  {
+   "t": "Ranitidine",
+   "u": "/drugs/ranitidine/",
+   "s": "香港註冊資料的事實摘要（以仍在名單的 1 項註冊統計）",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Ofloxacin",
+   "u": "/drugs/ofloxacin/",
+   "s": "香港註冊資料的事實摘要（以仍在名單的 24 項註冊統計）",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Clopidogrel",
+   "u": "/drugs/clopidogrel/",
+   "s": "香港註冊資料的事實摘要（以仍在名單的 25 項註冊統計）",
+   "d": "2027-01-01"
+  },
   {
    "t": "Ziprasidone",
    "u": "/drugs/ziprasidone/",
@@ -355,24 +373,6 @@
    "t": "Trazodone",
    "u": "/drugs/trazodone/",
    "s": "在香港登記的臨床試驗 3 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Trastuzumab Emtansine",
-   "u": "/drugs/trastuzumab-emtansine/",
-   "s": "在香港登記的臨床試驗 9 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Trastuzumab Deruxtecan",
-   "u": "/drugs/trastuzumab-deruxtecan/",
-   "s": "在香港登記的臨床試驗 7 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Trastuzumab",
-   "u": "/drugs/trastuzumab/",
-   "s": "在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   }
  ],

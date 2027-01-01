@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "OFLOXACIN"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague", "congenital hematological disorder", "punctate epithelial keratoconjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2027-01-01
 description: "Ofloxacin：預測新適應症為高澱粉酶血症 (Hyperamylasemia)（證據等級 L5）。原適應症：知識圖譜記錄的關聯包括傷寒、沙門氏菌感染、泌尿道感染、支氣管炎、細菌性肺炎等"
 ---
 
@@ -49,8 +49,8 @@ TxGNN 模型預測它可能對**高澱粉酶血症 (Hyperamylasemia)** 有效，
 | 預測新適應症 | 高澱粉酶血症 (Hyperamylasemia) |
 | TxGNN 預測分數 | 0.9991 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 25 張／共 25 張） |
-| 許可證數 | 25 張（有效 25 張） |
+| 香港上市 | 上市中（有效許可證 24 張／共 25 張） |
+| 許可證數 | 25 張（有效 24 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -109,21 +109,21 @@ TxGNN 模型預測它可能對**高澱粉酶血症 (Hyperamylasemia)** 有效，
 
 ## 香港註冊資料的事實摘要
 
-下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ofloxacin 在資料中有 25 項註冊，其中 25 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ofloxacin 在資料中有 25 項註冊，其中 24 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
 
 | 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
 |------|------|------|
-| 有效成分組合（註冊名單原文） | ofloxacin | 24 |
+| 有效成分組合（註冊名單原文） | ofloxacin | 23 |
 | 有效成分組合（註冊名單原文） | ofloxacin (as hydrochloride) | 1 |
 | 註冊證持有商 | HITPHARM PHARMACEUTICAL CO LTD | 2 |
 | 註冊證持有商 | SANTEN PHARMACEUTICAL (HONG KONG) LIMITED | 2 |
 | 註冊證持有商 | UP SUPREME (HK) LIMITED | 2 |
-| 註冊證持有商 | LSB (HK) LIMITED | 2 |
 | 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 2 |
-| 註冊證持有商 | 其餘 13 項 | 15 |
-| 製劑類別 | 單一成分 | 25 |
+| 註冊證持有商 | AUSTRALIAN MEDIC-CARE COMPANY LTD | 2 |
+| 註冊證持有商 | 其餘 13 項 | 14 |
+| 製劑類別 | 單一成分 | 24 |
 
-資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 25 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 24 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01
 
 <!-- review:end hk-lf-20261225-ofloxacin-1 -->
 
@@ -159,7 +159,7 @@ TxGNN 模型預測它可能對**高澱粉酶血症 (Hyperamylasemia)** 有效，
 |------|------|------|------|
 | 2026-11-24 | 「以下為資料中列出的部分許可證（共列出 20 張，總數至少 20 張，清單可能不完」→「以下為資料中列出的部分許可證（含本藥成分的許可證皆為單一成分」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Ofloxacin Otic (ofloxacin) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42366170-e536-46a1-9735-d76e5820a9de) |
-| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 25 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2027-01-01 | 香港註冊資料的事實摘要（以仍在名單的 24 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

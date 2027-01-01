@@ -69438,8 +69438,8 @@
       "file": "clopidogrel.md",
       "action": "section",
       "before": "^## 安全性考量\\b",
-      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Clopidogrel 在資料中有 27 項註冊，其中 26 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | clopidogrel (as bisulfate) | 24 |\n| 有效成分組合（註冊名單原文） | aspirin; clopidogrel (as bisulfate) | 1 |\n| 有效成分組合（註冊名單原文） | clopidogrel (as napadisilate) | 1 |\n| 註冊證持有商 | SANOFI HONG KONG LIMITED | 3 |\n| 註冊證持有商 | TRENTON-BOMA LTD | 2 |\n| 註冊證持有商 | CHARIOT PHARMA LIMITED | 1 |\n| 註冊證持有商 | DELTAPHARM LIMITED | 1 |\n| 註冊證持有商 | VIEWBEST HOLDINGS LIMITED | 1 |\n| 註冊證持有商 | 其餘 18 項 | 18 |\n| 製劑類別 | 單一成分 | 25 |\n| 製劑類別 | 複方 | 1 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 26 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25\n",
-      "summary": "香港註冊資料的事實摘要（以仍在名單的 26 項註冊統計）",
+      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Clopidogrel 在資料中有 27 項註冊，其中 25 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | clopidogrel (as bisulfate) | 23 |\n| 有效成分組合（註冊名單原文） | aspirin; clopidogrel (as bisulfate) | 1 |\n| 有效成分組合（註冊名單原文） | clopidogrel (as napadisilate) | 1 |\n| 註冊證持有商 | SANOFI HONG KONG LIMITED | 3 |\n| 註冊證持有商 | TRENTON-BOMA LTD | 2 |\n| 註冊證持有商 | CHARIOT PHARMA LIMITED | 1 |\n| 註冊證持有商 | DELTAPHARM LIMITED | 1 |\n| 註冊證持有商 | VIEWBEST HOLDINGS LIMITED | 1 |\n| 註冊證持有商 | 其餘 17 項 | 17 |\n| 製劑類別 | 單一成分 | 24 |\n| 製劑類別 | 複方 | 1 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 25 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01\n",
+      "summary": "香港註冊資料的事實摘要（以仍在名單的 25 項註冊統計）",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（有效成分組合、註冊證持有商、單一成分／複方的分布，只數現行有效的註冊），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "表中的數目由本報告採用的註冊資料數出來，資料每次改變，程式都會重新統計。",
       "sources": [
@@ -69447,15 +69447,15 @@
           "title": "衞生署藥物辦公室：香港註冊藥劑製品",
           "url": "https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html",
           "drug_name": "Clopidogrel",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
-            "cancelled": 1,
+            "cancelled": 2,
             "dist": {
               "ingredients": {
                 "items": [
                   [
                     "clopidogrel (as bisulfate)",
-                    24
+                    23
                   ],
                   [
                     "aspirin; clopidogrel (as bisulfate)",
@@ -69472,7 +69472,7 @@
                 "items": [
                   [
                     "single",
-                    25
+                    24
                   ],
                   [
                     "combo",
@@ -69560,10 +69560,6 @@
                     1
                   ],
                   [
-                    "CHEMILLENNIUM INTERNATIONAL (HK) LIMITED",
-                    1
-                  ],
-                  [
                     "DKSH HONG KONG LIMITED",
                     1
                   ],
@@ -69576,18 +69572,18 @@
                     1
                   ]
                 ],
-                "n": 23
+                "n": 22
               }
             },
             "not_marketed": 0,
             "total": 27,
-            "unknown": 26,
-            "valid": 26
+            "unknown": 25,
+            "valid": 25
           },
           "via": "snapshots/hk_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -103783,8 +103779,8 @@
       "file": "ofloxacin.md",
       "action": "section",
       "before": "^## 安全性考量\\b",
-      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ofloxacin 在資料中有 25 項註冊，其中 25 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | ofloxacin | 24 |\n| 有效成分組合（註冊名單原文） | ofloxacin (as hydrochloride) | 1 |\n| 註冊證持有商 | HITPHARM PHARMACEUTICAL CO LTD | 2 |\n| 註冊證持有商 | SANTEN PHARMACEUTICAL (HONG KONG) LIMITED | 2 |\n| 註冊證持有商 | UP SUPREME (HK) LIMITED | 2 |\n| 註冊證持有商 | LSB (HK) LIMITED | 2 |\n| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 2 |\n| 註冊證持有商 | 其餘 13 項 | 15 |\n| 製劑類別 | 單一成分 | 25 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 25 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25\n",
-      "summary": "香港註冊資料的事實摘要（以仍在名單的 25 項註冊統計）",
+      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ofloxacin 在資料中有 25 項註冊，其中 24 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | ofloxacin | 23 |\n| 有效成分組合（註冊名單原文） | ofloxacin (as hydrochloride) | 1 |\n| 註冊證持有商 | HITPHARM PHARMACEUTICAL CO LTD | 2 |\n| 註冊證持有商 | SANTEN PHARMACEUTICAL (HONG KONG) LIMITED | 2 |\n| 註冊證持有商 | UP SUPREME (HK) LIMITED | 2 |\n| 註冊證持有商 | JEAN-MARIE PHARMACAL CO LTD | 2 |\n| 註冊證持有商 | AUSTRALIAN MEDIC-CARE COMPANY LTD | 2 |\n| 註冊證持有商 | 其餘 13 項 | 14 |\n| 製劑類別 | 單一成分 | 24 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 24 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01\n",
+      "summary": "香港註冊資料的事實摘要（以仍在名單的 24 項註冊統計）",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（有效成分組合、註冊證持有商、單一成分／複方的分布，只數現行有效的註冊），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "表中的數目由本報告採用的註冊資料數出來，資料每次改變，程式都會重新統計。",
       "sources": [
@@ -103792,15 +103788,15 @@
           "title": "衞生署藥物辦公室：香港註冊藥劑製品",
           "url": "https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html",
           "drug_name": "Ofloxacin",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
-            "cancelled": 0,
+            "cancelled": 1,
             "dist": {
               "ingredients": {
                 "items": [
                   [
                     "ofloxacin",
-                    24
+                    23
                   ],
                   [
                     "ofloxacin (as hydrochloride)",
@@ -103813,7 +103809,7 @@
                 "items": [
                   [
                     "single",
-                    25
+                    24
                   ]
                 ],
                 "n": 1
@@ -103830,10 +103826,6 @@
                   ],
                   [
                     "UP SUPREME (HK) LIMITED",
-                    2
-                  ],
-                  [
-                    "LSB (HK) LIMITED",
                     2
                   ],
                   [
@@ -103873,6 +103865,10 @@
                     1
                   ],
                   [
+                    "LSB (HK) LIMITED",
+                    1
+                  ],
+                  [
                     "NEOCHEM PHARMACEUTICAL LABORATORIES LTD.",
                     1
                   ],
@@ -103898,13 +103894,13 @@
             },
             "not_marketed": 0,
             "total": 25,
-            "unknown": 25,
-            "valid": 25
+            "unknown": 24,
+            "valid": 24
           },
           "via": "snapshots/hk_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -113646,8 +113642,8 @@
       "file": "ranitidine.md",
       "action": "section",
       "before": "^## 安全性考量\\b",
-      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ranitidine 在資料中有 3 項註冊，其中 2 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | ranitidine (as hydrochloride) | 2 |\n| 註冊證持有商 | FORTUNE NATIONAL (HONG KONG) LIMITED | 1 |\n| 註冊證持有商 | HANG LUNG TRADING (H.K.) CO | 1 |\n| 製劑類別 | 單一成分 | 2 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 2 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25\n",
-      "summary": "香港註冊資料的事實摘要（以仍在名單的 2 項註冊統計）",
+      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ranitidine 在資料中有 3 項註冊，其中 1 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | ranitidine (as hydrochloride) | 1 |\n| 註冊證持有商 | HANG LUNG TRADING (H.K.) CO | 1 |\n| 製劑類別 | 單一成分 | 1 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 1 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01\n",
+      "summary": "香港註冊資料的事實摘要（以仍在名單的 1 項註冊統計）",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（有效成分組合、註冊證持有商、單一成分／複方的分布，只數現行有效的註冊），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "表中的數目由本報告採用的註冊資料數出來，資料每次改變，程式都會重新統計。",
       "sources": [
@@ -113655,15 +113651,15 @@
           "title": "衞生署藥物辦公室：香港註冊藥劑製品",
           "url": "https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html",
           "drug_name": "Ranitidine",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
-            "cancelled": 1,
+            "cancelled": 2,
             "dist": {
               "ingredients": {
                 "items": [
                   [
                     "ranitidine (as hydrochloride)",
-                    2
+                    1
                   ]
                 ],
                 "n": 1
@@ -113672,7 +113668,7 @@
                 "items": [
                   [
                     "single",
-                    2
+                    1
                   ]
                 ],
                 "n": 1
@@ -113680,26 +113676,22 @@
               "license_holder": {
                 "items": [
                   [
-                    "FORTUNE NATIONAL (HONG KONG) LIMITED",
-                    1
-                  ],
-                  [
                     "HANG LUNG TRADING (H.K.) CO",
                     1
                   ]
                 ],
-                "n": 2
+                "n": 1
               }
             },
             "not_marketed": 0,
             "total": 3,
-            "unknown": 2,
-            "valid": 2
+            "unknown": 1,
+            "valid": 1
           },
           "via": "snapshots/hk_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {

@@ -34,8 +34,7 @@ _s.loader.exec_module(SLT)
 
 SOURCE_RECORDS = None       # 證據包 tfda.records 全收（本站只有衞生署註冊名單一個來源）
 HEADING = "## 香港註冊資料的事實摘要"
-BEFORE = [r"^## 細胞毒性\b", r"^## 安全性考量\b", r"^## 結論與下一步\b",
-          r"^## 查核紀錄\b", r"^## 免責聲明\b"]
+BEFORE = [r"^## 細胞毒性\b", r"^## 安全性考量\b", r"^## 結論與下一步\b", r"^## 免責聲明\b"]
 FIELDS = [("ingredients", "有效成分組合（註冊名單原文）", 6),
           ("license_holder", "註冊證持有商", 5),
           ("kind", "製劑類別", 2)]
