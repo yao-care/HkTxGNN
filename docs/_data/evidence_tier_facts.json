@@ -1484,10 +1484,10 @@
     "u": "/drugs/ritonavir/",
     "l": "L4",
     "i": "simian immunodeficiency virus infection",
-    "lt": 10,
-    "lv": 9,
+    "lt": 12,
+    "lv": 11,
     "r": 4,
-    "rs": "在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
+    "rs": "香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計）",
     "x": 0
    },
    {
@@ -1743,6 +1743,17 @@
     "x": 0
    },
    {
+    "t": "Metformin",
+    "u": "/drugs/metformin/",
+    "l": "L5",
+    "i": "classic stiff person syndrome",
+    "lt": 117,
+    "lv": 115,
+    "r": 4,
+    "rs": "香港註冊資料的事實摘要（以仍在名單的 115 項註冊統計）",
+    "x": 0
+   },
+   {
     "t": "Lidocaine",
     "u": "/drugs/lidocaine/",
     "l": "L5",
@@ -1763,17 +1774,6 @@
     "r": 3,
     "rs": "在香港登記的臨床試驗 4 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
     "x": null
-   },
-   {
-    "t": "Metformin",
-    "u": "/drugs/metformin/",
-    "l": "L5",
-    "i": "classic stiff person syndrome",
-    "lt": 116,
-    "lv": 114,
-    "r": 4,
-    "rs": "在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
-    "x": 0
    },
    {
     "t": "Thiamine",
@@ -2425,6 +2425,17 @@
     "x": 0
    },
    {
+    "t": "Rivaroxaban",
+    "u": "/drugs/rivaroxaban/",
+    "l": "L5",
+    "i": "rheumatoid arthritis",
+    "lt": 36,
+    "lv": 36,
+    "r": 4,
+    "rs": "香港註冊資料的事實摘要（以仍在名單的 36 項註冊統計）",
+    "x": 0
+   },
+   {
     "t": "Benzoic Acid",
     "u": "/drugs/benzoic-acid/",
     "l": "L5",
@@ -2499,17 +2510,6 @@
     "lv": 33,
     "r": 3,
     "rs": "香港註冊資料的事實摘要（以仍在名單的 33 項註冊統計）",
-    "x": 0
-   },
-   {
-    "t": "Rivaroxaban",
-    "u": "/drugs/rivaroxaban/",
-    "l": "L5",
-    "i": "rheumatoid arthritis",
-    "lt": 33,
-    "lv": 33,
-    "r": 4,
-    "rs": "在香港登記的臨床試驗 7 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
     "x": 0
    },
    {
@@ -3041,6 +3041,17 @@
     "x": 0
    },
    {
+    "t": "Latanoprost",
+    "u": "/drugs/latanoprost/",
+    "l": "L5",
+    "i": "visceral calciphylaxis",
+    "lt": 22,
+    "lv": 20,
+    "r": 3,
+    "rs": "香港註冊資料的事實摘要（以仍在名單的 20 項註冊統計）",
+    "x": 0
+   },
+   {
     "t": "Naproxen",
     "u": "/drugs/naproxen/",
     "l": "L5",
@@ -3112,17 +3123,6 @@
     "l": "L5",
     "i": "肺囊蟲病",
     "lt": 20,
-    "lv": 19,
-    "r": 3,
-    "rs": "香港註冊資料的事實摘要（以仍在名單的 19 項註冊統計）",
-    "x": 0
-   },
-   {
-    "t": "Latanoprost",
-    "u": "/drugs/latanoprost/",
-    "l": "L5",
-    "i": "visceral calciphylaxis",
-    "lt": 21,
     "lv": 19,
     "r": 3,
     "rs": "香港註冊資料的事實摘要（以仍在名單的 19 項註冊統計）",
@@ -3877,6 +3877,17 @@
     "x": 0
    },
    {
+    "t": "Dutasteride",
+    "u": "/drugs/dutasteride/",
+    "l": "L5",
+    "i": "Ambras 型先天性全身性多毛症",
+    "lt": 12,
+    "lv": 12,
+    "r": 4,
+    "rs": "香港註冊資料的事實摘要（以仍在名單的 12 項註冊統計）",
+    "x": 0
+   },
+   {
     "t": "Mycophenolic Acid",
     "u": "/drugs/mycophenolic-acid/",
     "l": "L5",
@@ -3962,17 +3973,6 @@
     "lv": 11,
     "r": 3,
     "rs": "香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計）",
-    "x": 0
-   },
-   {
-    "t": "Dutasteride",
-    "u": "/drugs/dutasteride/",
-    "l": "L5",
-    "i": "Ambras 型先天性全身性多毛症",
-    "lt": 11,
-    "lv": 11,
-    "r": 4,
-    "rs": "在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
     "x": 0
    },
    {

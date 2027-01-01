@@ -5,7 +5,7 @@ parent: 僅模型預測 (L5)
 nav_order: 781
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-12-15
+last_modified_at: 2027-01-01
 description: "Rivaroxaban：預測新適應症為類風濕性關節炎 (Rheumatoid Arthritis)（證據等級 L5）。原適應症：本次彙整資料未載明"
 monitor_inn: "RIVAROXABAN"
 predicted_indications: ["rheumatoid arthritis", "gout", "HIV infectious disease", "brachydactyly-syndactyly syndrome"]
@@ -51,8 +51,8 @@ TxGNN 模型預測它可能對**類風濕性關節炎 (Rheumatoid Arthritis)** �
 | 預測新適應症 | 類風濕性關節炎 (Rheumatoid Arthritis) |
 | TxGNN 預測分數 | 0.9957 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 33 張／共 33 張） |
-| 許可證數 | 33 張（有效 33 張） |
+| 香港上市 | 上市中（有效許可證 36 張／共 36 張） |
+| 許可證數 | 36 張（有效 36 張） |
 | 建議決策 | Hold |
 
 ---
@@ -124,7 +124,7 @@ TxGNN 模型預測它可能對**類風濕性關節炎 (Rheumatoid Arthritis)** �
 | HK-67833 | RIVAROXABAN SANDOZ TABLETS 20MG | 單一成分 | SANDOZ HONG KONG LIMITED | 有效 |
 | HK-68572 | RALTEG 20 TABLETS 20MG | 單一成分 | I & C (HONG KONG) LIMITED | 有效 |
 
-上表列出其中 5 張（共 33 張）。
+上表列出其中 5 張（共 36 張）。
 
 <!-- licenses:end -->
 
@@ -134,20 +134,20 @@ TxGNN 模型預測它可能對**類風濕性關節炎 (Rheumatoid Arthritis)** �
 
 ## 香港註冊資料的事實摘要
 
-下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Rivaroxaban 在資料中有 33 項註冊，其中 33 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Rivaroxaban 在資料中有 36 項註冊，其中 36 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
 
 | 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
 |------|------|------|
-| 有效成分組合（註冊名單原文） | rivaroxaban | 33 |
+| 有效成分組合（註冊名單原文） | rivaroxaban | 36 |
 | 註冊證持有商 | BAYER HEALTHCARE LIMITED | 12 |
 | 註冊證持有商 | I & C (HONG KONG) LIMITED | 3 |
 | 註冊證持有商 | ABBOTT LAB LTD | 3 |
 | 註冊證持有商 | SANDOZ HONG KONG LIMITED | 3 |
 | 註冊證持有商 | AUGXANO HONG KONG LIMITED | 3 |
-| 註冊證持有商 | 其餘 3 項 | 9 |
-| 製劑類別 | 單一成分 | 33 |
+| 註冊證持有商 | 其餘 4 項 | 12 |
+| 製劑類別 | 單一成分 | 36 |
 
-資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 33 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 36 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01
 
 <!-- review:end hk-lf-20261225-rivaroxaban-1 -->
 
@@ -186,7 +186,7 @@ TxGNN 模型預測它可能對**類風濕性關節炎 (Rheumatoid Arthritis)** �
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效單方許可證，以下列出 5 張主要許可證（資料中未提供劑型與」→「香港含本藥成分的許可證皆為單一成分，張數與有效張數見本頁快速」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
-| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 33 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2027-01-01 | 香港註冊資料的事實摘要（以仍在名單的 36 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-12-25 | 在香港登記的臨床試驗 7 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

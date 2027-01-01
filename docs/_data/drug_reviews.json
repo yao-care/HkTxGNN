@@ -77037,8 +77037,8 @@
       "file": "dutasteride.md",
       "action": "section",
       "before": "^## 安全性考量\\b",
-      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Dutasteride 在資料中有 11 項註冊，其中 11 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | dutasteride; tamsulosin hydrochloride | 6 |\n| 有效成分組合（註冊名單原文） | dutasteride | 5 |\n| 註冊證持有商 | HIND WING CO LTD | 2 |\n| 註冊證持有商 | GLAXOSMITHKLINE LIMITED | 2 |\n| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 2 |\n| 註冊證持有商 | HANG LUNG TRADING (H.K.) CO | 2 |\n| 註冊證持有商 | TRENTON-BOMA LTD | 1 |\n| 註冊證持有商 | 其餘 2 項 | 2 |\n| 製劑類別 | 複方 | 6 |\n| 製劑類別 | 單一成分 | 5 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 11 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25\n",
-      "summary": "香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計）",
+      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Dutasteride 在資料中有 12 項註冊，其中 12 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | dutasteride | 6 |\n| 有效成分組合（註冊名單原文） | dutasteride; tamsulosin hydrochloride | 6 |\n| 註冊證持有商 | HIND WING CO LTD | 2 |\n| 註冊證持有商 | GLAXOSMITHKLINE LIMITED | 2 |\n| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 2 |\n| 註冊證持有商 | HANG LUNG TRADING (H.K.) CO | 2 |\n| 註冊證持有商 | TRENTON-BOMA LTD | 1 |\n| 註冊證持有商 | 其餘 3 項 | 3 |\n| 製劑類別 | 單一成分 | 6 |\n| 製劑類別 | 複方 | 6 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 12 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01\n",
+      "summary": "香港註冊資料的事實摘要（以仍在名單的 12 項註冊統計）",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（有效成分組合、註冊證持有商、單一成分／複方的分布，只數現行有效的註冊），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "表中的數目由本報告採用的註冊資料數出來，資料每次改變，程式都會重新統計。",
       "sources": [
@@ -77046,19 +77046,19 @@
           "title": "衞生署藥物辦公室：香港註冊藥劑製品",
           "url": "https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html",
           "drug_name": "Dutasteride",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 0,
             "dist": {
               "ingredients": {
                 "items": [
                   [
-                    "dutasteride; tamsulosin hydrochloride",
+                    "dutasteride",
                     6
                   ],
                   [
-                    "dutasteride",
-                    5
+                    "dutasteride; tamsulosin hydrochloride",
+                    6
                   ]
                 ],
                 "n": 2
@@ -77066,12 +77066,12 @@
               "kind": {
                 "items": [
                   [
-                    "combo",
+                    "single",
                     6
                   ],
                   [
-                    "single",
-                    5
+                    "combo",
+                    6
                   ]
                 ],
                 "n": 2
@@ -77105,20 +77105,24 @@
                   [
                     "HONG KONG MEDICAL SUPPLIES LTD",
                     1
+                  ],
+                  [
+                    "LAFARGE CO., LIMITED",
+                    1
                   ]
                 ],
-                "n": 7
+                "n": 8
               }
             },
             "not_marketed": 0,
-            "total": 11,
-            "unknown": 11,
-            "valid": 11
+            "total": 12,
+            "unknown": 12,
+            "valid": 12
           },
           "via": "snapshots/hk_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -93179,8 +93183,8 @@
       "file": "latanoprost.md",
       "action": "section",
       "before": "^## 安全性考量\\b",
-      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Latanoprost 在資料中有 21 項註冊，其中 19 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | latanoprost | 9 |\n| 有效成分組合（註冊名單原文） | latanoprost; timolol (as maleate) | 8 |\n| 有效成分組合（註冊名單原文） | latanoprost; netarsudil (as mesilate) | 1 |\n| 有效成分組合（註冊名單原文） | latanoprost; timolol maleate | 1 |\n| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 3 |\n| 註冊證持有商 | PRIMAL CHEMICAL CO LTD | 2 |\n| 註冊證持有商 | CHEMILLENNIUM INTERNATIONAL (HK) LIMITED | 2 |\n| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 2 |\n| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 2 |\n| 註冊證持有商 | 其餘 6 項 | 8 |\n| 製劑類別 | 複方 | 10 |\n| 製劑類別 | 單一成分 | 9 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 19 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25\n",
-      "summary": "香港註冊資料的事實摘要（以仍在名單的 19 項註冊統計）",
+      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Latanoprost 在資料中有 22 項註冊，其中 20 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | latanoprost | 10 |\n| 有效成分組合（註冊名單原文） | latanoprost; timolol (as maleate) | 8 |\n| 有效成分組合（註冊名單原文） | latanoprost; netarsudil (as mesilate) | 1 |\n| 有效成分組合（註冊名單原文） | latanoprost; timolol maleate | 1 |\n| 註冊證持有商 | HONG KONG MEDICAL SUPPLIES LTD | 3 |\n| 註冊證持有商 | PRIMAL CHEMICAL CO LTD | 2 |\n| 註冊證持有商 | CHEMILLENNIUM INTERNATIONAL (HK) LIMITED | 2 |\n| 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 2 |\n| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 2 |\n| 註冊證持有商 | 其餘 6 項 | 9 |\n| 製劑類別 | 單一成分 | 10 |\n| 製劑類別 | 複方 | 10 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 20 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01\n",
+      "summary": "香港註冊資料的事實摘要（以仍在名單的 20 項註冊統計）",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（有效成分組合、註冊證持有商、單一成分／複方的分布，只數現行有效的註冊），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "表中的數目由本報告採用的註冊資料數出來，資料每次改變，程式都會重新統計。",
       "sources": [
@@ -93188,7 +93192,7 @@
           "title": "衞生署藥物辦公室：香港註冊藥劑製品",
           "url": "https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html",
           "drug_name": "Latanoprost",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 2,
             "dist": {
@@ -93196,7 +93200,7 @@
                 "items": [
                   [
                     "latanoprost",
-                    9
+                    10
                   ],
                   [
                     "latanoprost; timolol (as maleate)",
@@ -93216,12 +93220,12 @@
               "kind": {
                 "items": [
                   [
-                    "combo",
+                    "single",
                     10
                   ],
                   [
-                    "single",
-                    9
+                    "combo",
+                    10
                   ]
                 ],
                 "n": 2
@@ -93257,15 +93261,15 @@
                     2
                   ],
                   [
+                    "SANTEN PHARMACEUTICAL (HONG KONG) LIMITED",
+                    2
+                  ],
+                  [
                     "BAUSCH & LOMB (HK) LTD",
                     1
                   ],
                   [
                     "STADA PHARMACEUTICALS (ASIA) LIMITED",
-                    1
-                  ],
-                  [
-                    "SANTEN PHARMACEUTICAL (HONG KONG) LIMITED",
                     1
                   ],
                   [
@@ -93277,14 +93281,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 21,
-            "unknown": 19,
-            "valid": 19
+            "total": 22,
+            "unknown": 20,
+            "valid": 20
           },
           "via": "snapshots/hk_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -98195,8 +98199,8 @@
       "file": "metformin.md",
       "action": "section",
       "before": "^## 安全性考量\\b",
-      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Metformin 在資料中有 116 項註冊，其中 114 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | metformin hydrochloride | 74 |\n| 有效成分組合（註冊名單原文） | metformin hydrochloride; vildagliptin | 11 |\n| 有效成分組合（註冊名單原文） | metformin hydrochloride; sitagliptin (as phosphate) | 7 |\n| 有效成分組合（註冊名單原文） | linagliptin; metformin hydrochloride | 6 |\n| 有效成分組合（註冊名單原文） | empagliflozin; metformin hydrochloride | 6 |\n| 有效成分組合（註冊名單原文） | metformin hydrochloride; saxagliptin (as hydrochloride) | 3 |\n| 有效成分組合（註冊名單原文） | 其餘 4 項 | 7 |\n| 註冊證持有商 | MERCK PHARMACEUTICAL (HK) LIMITED | 11 |\n| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 9 |\n| 註冊證持有商 | BOEHRINGER INGELHEIM (HK) LTD | 9 |\n| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 7 |\n| 註冊證持有商 | APT PHARMA LIMITED | 6 |\n| 註冊證持有商 | 其餘 39 項 | 72 |\n| 製劑類別 | 單一成分 | 74 |\n| 製劑類別 | 複方 | 40 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 114 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25\n",
-      "summary": "香港註冊資料的事實摘要（以仍在名單的 114 項註冊統計）",
+      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Metformin 在資料中有 117 項註冊，其中 115 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | metformin hydrochloride | 75 |\n| 有效成分組合（註冊名單原文） | metformin hydrochloride; vildagliptin | 11 |\n| 有效成分組合（註冊名單原文） | metformin hydrochloride; sitagliptin (as phosphate) | 7 |\n| 有效成分組合（註冊名單原文） | linagliptin; metformin hydrochloride | 6 |\n| 有效成分組合（註冊名單原文） | empagliflozin; metformin hydrochloride | 6 |\n| 有效成分組合（註冊名單原文） | metformin hydrochloride; saxagliptin (as hydrochloride) | 3 |\n| 有效成分組合（註冊名單原文） | 其餘 4 項 | 7 |\n| 註冊證持有商 | MERCK PHARMACEUTICAL (HK) LIMITED | 11 |\n| 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 9 |\n| 註冊證持有商 | BOEHRINGER INGELHEIM (HK) LTD | 9 |\n| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 7 |\n| 註冊證持有商 | APT PHARMA LIMITED | 7 |\n| 註冊證持有商 | 其餘 39 項 | 72 |\n| 製劑類別 | 單一成分 | 75 |\n| 製劑類別 | 複方 | 40 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 115 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01\n",
+      "summary": "香港註冊資料的事實摘要（以仍在名單的 115 項註冊統計）",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（有效成分組合、註冊證持有商、單一成分／複方的分布，只數現行有效的註冊），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "表中的數目由本報告採用的註冊資料數出來，資料每次改變，程式都會重新統計。",
       "sources": [
@@ -98204,7 +98208,7 @@
           "title": "衞生署藥物辦公室：香港註冊藥劑製品",
           "url": "https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html",
           "drug_name": "Metformin",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 2,
             "dist": {
@@ -98212,7 +98216,7 @@
                 "items": [
                   [
                     "metformin hydrochloride",
-                    74
+                    75
                   ],
                   [
                     "metformin hydrochloride; vildagliptin",
@@ -98257,7 +98261,7 @@
                 "items": [
                   [
                     "single",
-                    74
+                    75
                   ],
                   [
                     "combo",
@@ -98286,7 +98290,7 @@
                   ],
                   [
                     "APT PHARMA LIMITED",
-                    6
+                    7
                   ],
                   [
                     "ASTRAZENECA HONG KONG LIMITED",
@@ -98374,14 +98378,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 116,
-            "unknown": 114,
-            "valid": 114
+            "total": 117,
+            "unknown": 115,
+            "valid": 115
           },
           "via": "snapshots/hk_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -115144,8 +115148,8 @@
       "file": "ritonavir.md",
       "action": "section",
       "before": "^## 安全性考量\\b",
-      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ritonavir 在資料中有 10 項註冊，其中 9 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | lopinavir; ritonavir | 5 |\n| 有效成分組合（註冊名單原文） | ritonavir | 2 |\n| 有效成分組合（註冊名單原文） | nirmatrelvir; ritonavir | 2 |\n| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 2 |\n| 註冊證持有商 | ABBVIE LIMITED | 2 |\n| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 2 |\n| 註冊證持有商 | CHEMILL PHARMA LIMITED | 1 |\n| 註冊證持有商 | CONTROLLED MEDICATIONS LIMITED | 1 |\n| 註冊證持有商 | 其餘 1 項 | 1 |\n| 製劑類別 | 複方 | 7 |\n| 製劑類別 | 單一成分 | 2 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 9 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25\n",
-      "summary": "香港註冊資料的事實摘要（以仍在名單的 9 項註冊統計）",
+      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ritonavir 在資料中有 12 項註冊，其中 11 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | lopinavir; ritonavir | 5 |\n| 有效成分組合（註冊名單原文） | nirmatrelvir; ritonavir | 4 |\n| 有效成分組合（註冊名單原文） | ritonavir | 2 |\n| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 4 |\n| 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 2 |\n| 註冊證持有商 | ABBVIE LIMITED | 2 |\n| 註冊證持有商 | CHEMILL PHARMA LIMITED | 1 |\n| 註冊證持有商 | CONTROLLED MEDICATIONS LIMITED | 1 |\n| 註冊證持有商 | 其餘 1 項 | 1 |\n| 製劑類別 | 複方 | 9 |\n| 製劑類別 | 單一成分 | 2 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 11 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01\n",
+      "summary": "香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計）",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（有效成分組合、註冊證持有商、單一成分／複方的分布，只數現行有效的註冊），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "表中的數目由本報告採用的註冊資料數出來，資料每次改變，程式都會重新統計。",
       "sources": [
@@ -115153,7 +115157,7 @@
           "title": "衞生署藥物辦公室：香港註冊藥劑製品",
           "url": "https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html",
           "drug_name": "Ritonavir",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 1,
             "dist": {
@@ -115164,11 +115168,11 @@
                     5
                   ],
                   [
-                    "ritonavir",
-                    2
+                    "nirmatrelvir; ritonavir",
+                    4
                   ],
                   [
-                    "nirmatrelvir; ritonavir",
+                    "ritonavir",
                     2
                   ]
                 ],
@@ -115178,7 +115182,7 @@
                 "items": [
                   [
                     "combo",
-                    7
+                    9
                   ],
                   [
                     "single",
@@ -115190,15 +115194,15 @@
               "license_holder": {
                 "items": [
                   [
+                    "PFIZER CORPORATION HONG KONG LIMITED",
+                    4
+                  ],
+                  [
                     "VIATRIS HEALTHCARE HONG KONG LIMITED",
                     2
                   ],
                   [
                     "ABBVIE LIMITED",
-                    2
-                  ],
-                  [
-                    "PFIZER CORPORATION HONG KONG LIMITED",
                     2
                   ],
                   [
@@ -115218,14 +115222,14 @@
               }
             },
             "not_marketed": 0,
-            "total": 10,
-            "unknown": 9,
-            "valid": 9
+            "total": 12,
+            "unknown": 11,
+            "valid": 11
           },
           "via": "snapshots/hk_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {
@@ -115234,8 +115238,8 @@
       "file": "rivaroxaban.md",
       "action": "section",
       "before": "^## 安全性考量\\b",
-      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Rivaroxaban 在資料中有 33 項註冊，其中 33 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | rivaroxaban | 33 |\n| 註冊證持有商 | BAYER HEALTHCARE LIMITED | 12 |\n| 註冊證持有商 | I & C (HONG KONG) LIMITED | 3 |\n| 註冊證持有商 | ABBOTT LAB LTD | 3 |\n| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 3 |\n| 註冊證持有商 | AUGXANO HONG KONG LIMITED | 3 |\n| 註冊證持有商 | 其餘 3 項 | 9 |\n| 製劑類別 | 單一成分 | 33 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 33 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25\n",
-      "summary": "香港註冊資料的事實摘要（以仍在名單的 33 項註冊統計）",
+      "markdown": "## 香港註冊資料的事實摘要\n\n下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Rivaroxaban 在資料中有 36 項註冊，其中 36 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。\n\n| 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |\n|------|------|------|\n| 有效成分組合（註冊名單原文） | rivaroxaban | 36 |\n| 註冊證持有商 | BAYER HEALTHCARE LIMITED | 12 |\n| 註冊證持有商 | I & C (HONG KONG) LIMITED | 3 |\n| 註冊證持有商 | ABBOTT LAB LTD | 3 |\n| 註冊證持有商 | SANDOZ HONG KONG LIMITED | 3 |\n| 註冊證持有商 | AUGXANO HONG KONG LIMITED | 3 |\n| 註冊證持有商 | 其餘 4 項 | 12 |\n| 製劑類別 | 單一成分 | 36 |\n\n資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 36 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01\n",
+      "summary": "香港註冊資料的事實摘要（以仍在名單的 36 項註冊統計）",
       "finding": "在地差異化（2026-12-25 用戶決定）：把頁面上 AI 寫的在地敘述換成程式產生、可重算的在地事實表；資料全部來自本站許可證快照（有效成分組合、註冊證持有商、單一成分／複方的分布，只數現行有效的註冊），不需要新來源。模型預測、證據等級與其他正文不動。",
       "note": "表中的數目由本報告採用的註冊資料數出來，資料每次改變，程式都會重新統計。",
       "sources": [
@@ -115243,7 +115247,7 @@
           "title": "衞生署藥物辦公室：香港註冊藥劑製品",
           "url": "https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html",
           "drug_name": "Rivaroxaban",
-          "accessed": "2026-12-25",
+          "accessed": "2027-01-01",
           "local": {
             "cancelled": 0,
             "dist": {
@@ -115251,7 +115255,7 @@
                 "items": [
                   [
                     "rivaroxaban",
-                    33
+                    36
                   ]
                 ],
                 "n": 1
@@ -115260,7 +115264,7 @@
                 "items": [
                   [
                     "single",
-                    33
+                    36
                   ]
                 ],
                 "n": 1
@@ -115298,20 +115302,24 @@
                   [
                     "TEVA PHARMACEUTICAL HONG KONG O/B TEVA PHARMACEUTICAL HONG KONG LIMITED",
                     3
+                  ],
+                  [
+                    "HIND WING CO LTD",
+                    3
                   ]
                 ],
-                "n": 8
+                "n": 9
               }
             },
             "not_marketed": 0,
-            "total": 33,
-            "unknown": 33,
-            "valid": 33
+            "total": 36,
+            "unknown": 36,
+            "valid": 36
           },
           "via": "snapshots/hk_licenses.json.gz（drugs[<頁>].local，由 scripts/build_license_snapshot.py 依證據包數出來）"
         }
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "method": "scripts/build_local_facts_table.py（.claude/local_facts_table_lib.py，2026-12-25 建）"
     },
     {

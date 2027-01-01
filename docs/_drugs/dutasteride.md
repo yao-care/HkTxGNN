@@ -5,7 +5,7 @@ parent: 僅模型預測 (L5)
 nav_order: 305
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2027-01-01
 description: "Dutasteride：預測新適應症為Ambras 型先天性全身性多毛症 (Ambras type hypertrichosis universalis congenita)（證據等級 L5）。原適應症：良性攝護腺增生 (benign prostatic hyperplasia)"
 monitor_inn: "DUTASTERIDE"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "familial isolated trichomegaly"]
@@ -52,8 +52,8 @@ TxGNN 模型預測它可能對 **Ambras 型先天性全身性多毛症 (Ambras t
 | 預測新適應症 | Ambras 型先天性全身性多毛症 (Ambras type hypertrichosis universalis congenita) |
 | TxGNN 預測分數 | 1.0000 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 11 張／共 11 張） |
-| 許可證數 | 11 張（有效 11 張） |
+| 香港上市 | 上市中（有效許可證 12 張／共 12 張） |
+| 許可證數 | 12 張（有效 12 張） |
 | 建議決策 | Hold |
 
 ---
@@ -120,7 +120,7 @@ TxGNN 模型預測它可能對 **Ambras 型先天性全身性多毛症 (Ambras t
 | HK-61184 | DUODART CAPSULE 0.5MG/0.4MG | 複方 | GLAXOSMITHKLINE LIMITED | 有效 |
 | HK-68297 | DUTASTERIDE/TAMSULOSIN HYDROCHLORIDE SANDOZ CAPSULES 0.5MG/0.4MG | 複方 | SANDOZ HONG KONG LIMITED | 有效 |
 
-上表列出其中 5 張（共 11 張）。
+上表列出其中 5 張（共 12 張）。
 
 <!-- licenses:end -->
 
@@ -130,22 +130,22 @@ TxGNN 模型預測它可能對 **Ambras 型先天性全身性多毛症 (Ambras t
 
 ## 香港註冊資料的事實摘要
 
-下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Dutasteride 在資料中有 11 項註冊，其中 11 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Dutasteride 在資料中有 12 項註冊，其中 12 項仍在現行名單，0 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
 
 | 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
 |------|------|------|
+| 有效成分組合（註冊名單原文） | dutasteride | 6 |
 | 有效成分組合（註冊名單原文） | dutasteride; tamsulosin hydrochloride | 6 |
-| 有效成分組合（註冊名單原文） | dutasteride | 5 |
 | 註冊證持有商 | HIND WING CO LTD | 2 |
 | 註冊證持有商 | GLAXOSMITHKLINE LIMITED | 2 |
 | 註冊證持有商 | SANDOZ HONG KONG LIMITED | 2 |
 | 註冊證持有商 | HANG LUNG TRADING (H.K.) CO | 2 |
 | 註冊證持有商 | TRENTON-BOMA LTD | 1 |
-| 註冊證持有商 | 其餘 2 項 | 2 |
+| 註冊證持有商 | 其餘 3 項 | 3 |
+| 製劑類別 | 單一成分 | 6 |
 | 製劑類別 | 複方 | 6 |
-| 製劑類別 | 單一成分 | 5 |
 
-資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 11 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 12 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01
 
 <!-- review:end hk-lf-20261225-dutasteride-1 -->
 
@@ -191,7 +191,7 @@ TxGNN 模型預測它可能對 **Ambras 型先天性全身性多毛症 (Ambras t
 |------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: dutasteride prescribing information, Strides Pharma Science Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c78d18cf-05df-4154-b2f9-39cc374ca9e3) |
 | 2026-11-24 | 「香港共有 11 張有效許可證（皆為單一成分登記，無已註銷者），列出其中 5 張：」→「香港含本藥成分的許可證包括單一成分與複方製劑（含與 tams」 | 更正 | [衞生署藥物辦公室：藥劑製品註冊名單（DrugList.xml，data.gov.hk；證據包 Release data-20261123-235245）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml) |
-| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2027-01-01 | 香港註冊資料的事實摘要（以仍在名單的 12 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-12-25 | 在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

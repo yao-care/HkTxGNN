@@ -6,7 +6,7 @@ nav_order: 568
 drugbank_id: DB00331
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-12-15
+last_modified_at: 2027-01-01
 description: "Metformin：預測新適應症為典型僵人症候群 (Classic Stiff Person Syndrome)（證據等級 L5）。原適應症：第二型糖尿病 (Type 2 Diabetes Mellitus)"
 monitor_inn: "Metformin"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy"]
@@ -53,8 +53,8 @@ TxGNN 模型預測它可能對**典型僵人症候群 (Classic Stiff Person Synd
 | 預測新適應症 | 典型僵人症候群 (Classic Stiff Person Syndrome) |
 | TxGNN 預測分數 | 0.9945 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 114 張／共 116 張） |
-| 許可證數 | 116 張（有效 114 張） |
+| 香港上市 | 上市中（有效許可證 115 張／共 117 張） |
+| 許可證數 | 117 張（有效 115 張） |
 | 建議決策 | Hold |
 
 註：原適應症取自 TxGNN 模型（深度學習）所用的適應症資料，香港許可證的核准適應症文字在本次資料中皆為空白。預測分數來自 TxGNN 模型（深度學習），可能反映模型從相關疾病間學到的相似性，並非生物學證據。
@@ -137,7 +137,7 @@ TxGNN 模型預測它可能對**典型僵人症候群 (Classic Stiff Person Synd
 | HK-65175 | METFORMIN SANDOZ TABLETS 500MG | 單一成分 | SANDOZ HONG KONG LIMITED | 有效 |
 | HK-66869 | METPHAR XR 750 EXTENDED-RELEASE TABLETS 750MG | 單一成分 | PRIMAL CHEMICAL CO LTD | 有效 |
 
-上表列出其中 5 張（共 116 張）。
+上表列出其中 5 張（共 117 張）。
 
 <!-- licenses:end -->
 
@@ -147,11 +147,11 @@ TxGNN 模型預測它可能對**典型僵人症候群 (Classic Stiff Person Synd
 
 ## 香港註冊資料的事實摘要
 
-下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Metformin 在資料中有 116 項註冊，其中 114 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Metformin 在資料中有 117 項註冊，其中 115 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
 
 | 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
 |------|------|------|
-| 有效成分組合（註冊名單原文） | metformin hydrochloride | 74 |
+| 有效成分組合（註冊名單原文） | metformin hydrochloride | 75 |
 | 有效成分組合（註冊名單原文） | metformin hydrochloride; vildagliptin | 11 |
 | 有效成分組合（註冊名單原文） | metformin hydrochloride; sitagliptin (as phosphate) | 7 |
 | 有效成分組合（註冊名單原文） | linagliptin; metformin hydrochloride | 6 |
@@ -162,12 +162,12 @@ TxGNN 模型預測它可能對**典型僵人症候群 (Classic Stiff Person Synd
 | 註冊證持有商 | NOVARTIS PHARMACEUTICALS (HK) LIMITED | 9 |
 | 註冊證持有商 | BOEHRINGER INGELHEIM (HK) LTD | 9 |
 | 註冊證持有商 | SANDOZ HONG KONG LIMITED | 7 |
-| 註冊證持有商 | APT PHARMA LIMITED | 6 |
+| 註冊證持有商 | APT PHARMA LIMITED | 7 |
 | 註冊證持有商 | 其餘 39 項 | 72 |
-| 製劑類別 | 單一成分 | 74 |
+| 製劑類別 | 單一成分 | 75 |
 | 製劑類別 | 複方 | 40 |
 
-資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 114 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 115 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01
 
 <!-- review:end hk-lf-20261225-metformin-1 -->
 
@@ -207,7 +207,7 @@ TxGNN 模型預測它可能對**典型僵人症候群 (Classic Stiff Person Synd
 |------|------|------|------|
 | 2026-11-24 | 「香港共有 20 張有效單方許可證（無已註銷）。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Metformin Hydrochloride Er (metformin hydrochloride) prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dca884d-ec44-496f-9eeb-31fd8fa3f574) |
-| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 114 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2027-01-01 | 香港註冊資料的事實摘要（以仍在名單的 115 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-12-25 | 在香港登記的臨床試驗 12 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

@@ -17,8 +17,8 @@
   "drugs_none_current": 6,
   "drugs_without_data": 2,
   "drugs_partial": 0,
-  "items_total": 16758,
-  "items_current": 16447
+  "items_total": 16766,
+  "items_current": 16455
  },
  "reviews": {
   "records": 2970,
@@ -232,6 +232,18 @@
  },
  "recent_reviews": [
   {
+   "t": "Rivaroxaban",
+   "u": "/drugs/rivaroxaban/",
+   "s": "香港註冊資料的事實摘要（以仍在名單的 36 項註冊統計）",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Ritonavir",
+   "u": "/drugs/ritonavir/",
+   "s": "香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計）",
+   "d": "2027-01-01"
+  },
+  {
    "t": "Ranitidine",
    "u": "/drugs/ranitidine/",
    "s": "香港註冊資料的事實摘要（以仍在名單的 1 項註冊統計）",
@@ -241,6 +253,24 @@
    "t": "Ofloxacin",
    "u": "/drugs/ofloxacin/",
    "s": "香港註冊資料的事實摘要（以仍在名單的 24 項註冊統計）",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Metformin",
+   "u": "/drugs/metformin/",
+   "s": "香港註冊資料的事實摘要（以仍在名單的 115 項註冊統計）",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Latanoprost",
+   "u": "/drugs/latanoprost/",
+   "s": "香港註冊資料的事實摘要（以仍在名單的 20 項註冊統計）",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Dutasteride",
+   "u": "/drugs/dutasteride/",
+   "s": "香港註冊資料的事實摘要（以仍在名單的 12 項註冊統計）",
    "d": "2027-01-01"
   },
   {
@@ -343,36 +373,6 @@
    "t": "Valsartan",
    "u": "/drugs/valsartan/",
    "s": "在香港登記的臨床試驗 5 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Upadacitinib",
-   "u": "/drugs/upadacitinib/",
-   "s": "在香港登記的臨床試驗 8 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "在香港登記的臨床試驗 1 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Triamcinolone Acetonide",
-   "u": "/drugs/triamcinolone-acetonide/",
-   "s": "在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Triamcinolone",
-   "u": "/drugs/triamcinolone/",
-   "s": "在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Trazodone",
-   "u": "/drugs/trazodone/",
-   "s": "在香港登記的臨床試驗 3 項（依試驗機構所在地從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   }
  ],

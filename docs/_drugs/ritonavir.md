@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 3
 monitor_inn: "RITONAVIR"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2027-01-01
 description: "Ritonavir：預測新適應症為猿猴免疫缺陷病毒感染 (Simian Immunodeficiency Virus Infection)（證據等級 L4）。原適應症：本次整理的資料中，香港許可證未載明核准適應症文字"
 ---
 
@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**猿猴免疫缺陷病毒感染 (Simian Immunodef
 | 預測新適應症 | 猿猴免疫缺陷病毒感染 (Simian Immunodeficiency Virus Infection) |
 | TxGNN 預測分數 | 0.9992 |
 | 證據等級 | L4 |
-| 香港上市 | 上市中（有效許可證 9 張／共 10 張） |
-| 許可證數 | 10 張（有效 9 張） |
+| 香港上市 | 上市中（有效許可證 11 張／共 12 張） |
+| 許可證數 | 12 張（有效 11 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -106,7 +106,7 @@ SIV 與 HIV 同屬慢病毒（lentivirus），其蛋白酶高度相似，因此�
 | HK-65831 | LOPINAVIR AND RITONAVIR TABLETS USP 200MG/50MG | 複方 | VIATRIS HEALTHCARE HONG KONG LIMITED | 有效 |
 | HK-67683 | PAXLOVID TABLETS | 複方 | PFIZER CORPORATION HONG KONG LIMITED | 有效 |
 
-上表列出其中 5 張（共 10 張）。
+上表列出其中 5 張（共 12 張）。
 
 <!-- licenses:end -->
 
@@ -122,23 +122,23 @@ SIV 與 HIV 同屬慢病毒（lentivirus），其蛋白酶高度相似，因此�
 
 ## 香港註冊資料的事實摘要
 
-下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ritonavir 在資料中有 10 項註冊，其中 9 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Ritonavir 在資料中有 12 項註冊，其中 11 項仍在現行名單，1 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
 
 | 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
 |------|------|------|
 | 有效成分組合（註冊名單原文） | lopinavir; ritonavir | 5 |
+| 有效成分組合（註冊名單原文） | nirmatrelvir; ritonavir | 4 |
 | 有效成分組合（註冊名單原文） | ritonavir | 2 |
-| 有效成分組合（註冊名單原文） | nirmatrelvir; ritonavir | 2 |
+| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 4 |
 | 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 2 |
 | 註冊證持有商 | ABBVIE LIMITED | 2 |
-| 註冊證持有商 | PFIZER CORPORATION HONG KONG LIMITED | 2 |
 | 註冊證持有商 | CHEMILL PHARMA LIMITED | 1 |
 | 註冊證持有商 | CONTROLLED MEDICATIONS LIMITED | 1 |
 | 註冊證持有商 | 其餘 1 項 | 1 |
-| 製劑類別 | 複方 | 7 |
+| 製劑類別 | 複方 | 9 |
 | 製劑類別 | 單一成分 | 2 |
 
-資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 9 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 11 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01
 
 <!-- review:end hk-lf-20261225-ritonavir-1 -->
 
@@ -175,7 +175,7 @@ SIV 與 HIV 同屬慢病毒（lentivirus），其蛋白酶高度相似，因此�
 |------|------|------|------|
 | 2026-12-01 | 「本次資料共列出 10 張許可證，皆為有效狀態，」→「本次資料列出的許可證中 HK-48165（KALETRA O」 | 更正（2026-12-01 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116)；[衞生署藥物辦公室 搜尋藥物資料庫（依註冊號查詢）](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Norvir (ritonavir) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2849298e-de6e-47bb-8194-56e075b33fc3) |
-| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 9 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2027-01-01 | 香港註冊資料的事實摘要（以仍在名單的 11 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 | 2026-12-25 | 在香港登記的臨床試驗 2 項（依試驗機構所在地從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

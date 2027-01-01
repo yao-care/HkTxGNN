@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "LATANOPROST"
 predicted_indications: ["visceral calciphylaxis", "hypotrichosis simplex of the scalp", "arterial thoracic outlet syndrome", "venous thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "congenital hypotrichosis milia", "angiodysplasia of stomach", "blue toe syndrome", "lymphangiectasis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2027-01-01
 description: "Latanoprost：預測新適應症為內臟鈣化防禦症 (Visceral Calciphylaxis)（證據等級 L5）。原適應症：開角型青光眼、高眼壓症"
 ---
 
@@ -49,8 +49,8 @@ TxGNN 模型預測它可能對**內臟鈣化防禦症 (Visceral Calciphylaxis)**
 | 預測新適應症 | 內臟鈣化防禦症 (Visceral Calciphylaxis) |
 | TxGNN 預測分數 | 0.9983 |
 | 證據等級 | L5 |
-| 香港上市 | 上市中（有效許可證 19 張／共 21 張） |
-| 許可證數 | 21 張（有效 19 張） |
+| 香港上市 | 上市中（有效許可證 20 張／共 22 張） |
+| 許可證數 | 22 張（有效 20 張） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -89,7 +89,7 @@ TxGNN 模型預測它可能對**內臟鈣化防禦症 (Visceral Calciphylaxis)**
 | HK-65985 | MONOPOST EYE DROPS 50MCG/ML | 單一成分 | HONG KONG MEDICAL SUPPLIES LTD | 有效 |
 | HK-68041 | LATANOPROST I&C PRESERVATIVE FREE EYE DROPS SOLUTION 50MCG/ML | 單一成分 | I & C (HONG KONG) LIMITED | 有效 |
 
-上表列出其中 5 張（共 21 張）。
+上表列出其中 5 張（共 22 張）。
 
 <!-- licenses:end -->
 
@@ -97,11 +97,11 @@ TxGNN 模型預測它可能對**內臟鈣化防禦症 (Visceral Calciphylaxis)**
 
 ## 香港註冊資料的事實摘要
 
-下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Latanoprost 在資料中有 21 項註冊，其中 19 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
+下表由程式依本報告採用的衞生署藥劑製品註冊資料統計。Latanoprost 在資料中有 22 項註冊，其中 20 項仍在現行名單，2 項已不在名單。表中的數目只計算仍在名單的註冊；「項目」一欄照註冊名單原文，沒有改寫。
 
 | 分類 | 項目（衞生署註冊名單原文） | 現行註冊數目 |
 |------|------|------|
-| 有效成分組合（註冊名單原文） | latanoprost | 9 |
+| 有效成分組合（註冊名單原文） | latanoprost | 10 |
 | 有效成分組合（註冊名單原文） | latanoprost; timolol (as maleate) | 8 |
 | 有效成分組合（註冊名單原文） | latanoprost; netarsudil (as mesilate) | 1 |
 | 有效成分組合（註冊名單原文） | latanoprost; timolol maleate | 1 |
@@ -110,11 +110,11 @@ TxGNN 模型預測它可能對**內臟鈣化防禦症 (Visceral Calciphylaxis)**
 | 註冊證持有商 | CHEMILLENNIUM INTERNATIONAL (HK) LIMITED | 2 |
 | 註冊證持有商 | LOTUS PHARMACEUTICAL HK LIMITED | 2 |
 | 註冊證持有商 | VIATRIS HEALTHCARE HONG KONG LIMITED | 2 |
-| 註冊證持有商 | 其餘 6 項 | 8 |
+| 註冊證持有商 | 其餘 6 項 | 9 |
+| 製劑類別 | 單一成分 | 10 |
 | 製劑類別 | 複方 | 10 |
-| 製劑類別 | 單一成分 | 9 |
 
-資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 19 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2026-12-25
+資料來源：衞生署藥物辦公室藥劑製品註冊名單（本報告採用的版本），以仍在名單的 20 項註冊統計。註冊資料每次更新，程式都會重新統計。查核日期：2027-01-01
 
 <!-- review:end hk-lf-20261225-latanoprost-1 -->
 
@@ -150,7 +150,7 @@ TxGNN 模型預測它可能對**內臟鈣化防禦症 (Visceral Calciphylaxis)**
 |------|------|------|------|
 | 2026-11-24 | 「以下為已列出的 20 張許可證（總數至少 20 張，清單可能不完整）。」→「香港含本藥成分的許可證包括單一成分與複方製劑，張數與有效張數」 | 更正（2026-11-24 修訂，前版保留於紀錄） | [衞生署藥物辦公室 註冊藥劑製品名單 DrugList.xml（lastUpdate 2026-11-13）](https://www.drugoffice.gov.hk/eps/psi/DrugList.xml)；[data.gov.hk 歷史存檔：DrugList.xml 每週版本（2025-08-04～2026-11-16）](https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=http%3A%2F%2Fwww.drugoffice.gov.hk%2Feps%2Fpsi%2FDrugList.xml&start=20250801&end=20261116) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國處方資料節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Xelpros (latanoprost) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34ad5cf6-4df0-4104-bddd-4c7631133ded) |
-| 2026-12-25 | 香港註冊資料的事實摘要（以仍在名單的 19 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
+| 2027-01-01 | 香港註冊資料的事實摘要（以仍在名單的 20 項註冊統計） | 新增附來源段落 | [衞生署藥物辦公室：香港註冊藥劑製品](https://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html) |
 
 <!-- review:end log -->
 
