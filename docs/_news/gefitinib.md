@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Gefitinib 的相關健康新聞報導。預測適應症 9 個。"
 permalink: /news/gefitinib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Gefitinib 相關新聞
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [肺癌藥「泰格莎」台9萬、陸僅2萬！醫嘆：別逼病患跨海買藥](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KeDh4bU9hYklQOTNBRHI0MXJpSjRROXNyY1p2X0lfMkl6anNfLU9kMWZxMGVuZWtHMk03Sjdmb21ZTXJMVzZwbTZWcHJWQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KeDh4bU9hYklQOTNBRHI0MXJpSjRROXNyY1p2X0lfMkl6anNfLU9kMWZxMGVuZWtHMk03Sjdmb21ZTXJMVzZwbTZWcHJWQQ?oc=5)
+
+---
 
 ### [不抽菸也中！肺癌「新診斷破2萬人」居首位 醫揭治療轉機與解方](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5DazFuUERSR0t0RDA1bWpSVXFxT0kwLUVKM3FNTGNtZjhTSTN4aGpKMDVuVnFfT1cwd1gzRVJPTi16NFpCQVkzRjgxWUo?oc=5)
 
@@ -536,16 +546,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPOFNLVXVkMUlhWnFFVVlzeXhXQVBqU2tCVTBySnpUSUtTRUlINENkVFBmOC10R2ZhNWVtMkUteGtwYl93dGdWVTVvM3pDV3dUbFBaX3RR?oc=5)
-
----
-
-### [早期肺癌術後恐復發 健保12月起給付標靶輔助治療](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTMDlTV0Qwd0lEaWJNYm5aTmtwMG43VXVzTG5XSEt3enpDN050RV9jVWJQZTR6Um1mYXVhVjR5SVktcWN1Yk9GOTlSN2RUekNZ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [https://bravo-idea.com.tw/](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTMDlTV0Qwd0lEaWJNYm5aTmtwMG43VXVzTG5XSEt3enpDN050RV9jVWJQZTR6Um1mYXVhVjR5SVktcWN1Yk9GOTlSN2RUekNZ?oc=5)
 
 ---
 

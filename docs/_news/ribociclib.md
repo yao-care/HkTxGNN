@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ribociclib 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/ribociclib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ribociclib 相關新聞
@@ -37,6 +37,16 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 相關新聞（50 則）
+
+### [患末期罕見肝癌原已準備身後事 美國女參與癌症疫苗試驗110 日後腫瘤全消](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPQzBFaEJ6ZUtIOWFtdXdwWk9WLXEwOVQ3cjJhSTN3eU1obThqcG1NWDZPLVhLSk9pSS11SWttWGFPSlhZUEFRTGgydnpIVUlldXNaNjcxQjQwa0dzQk5WelRPa2I1Yk1yWU5UOTVHRXZ0TS10QTFySldKeHZaQVl5OGF3NDZLWkVLbFgydVVpUEI3WWFrLUkzcFdNV0FUUC15NWZZZGhvR0pXU3NSdWp4MlRqbFVrVUkzN0Y5VTRmMUlLakJSck9ra2hkejFGMFRDZUs0MTVRTlNOOXFRVHZMcDVFUWxPT3pNSE8ySHRwa3F1VEVXMGk4U3dObVFNbEdLOFZ5YVJXN0FhNnhTUDVOY0RGQUQtY0g3ZlNUM1lVVkV4X1pGb3ZfT25UdnItTmlHQ3E2Y3pQOEsxU05yYTNzQkE1ZkdiRi1FTzBwREZkMTlUN0pUWXBCb1YzNUxwRnoyNThESm1HcFZNTHh0dWVJ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPQzBFaEJ6ZUtIOWFtdXdwWk9WLXEwOVQ3cjJhSTN3eU1obThqcG1NWDZPLVhLSk9pSS11SWttWGFPSlhZUEFRTGgydnpIVUlldXNaNjcxQjQwa0dzQk5WelRPa2I1Yk1yWU5UOTVHRXZ0TS10QTFySldKeHZaQVl5OGF3NDZLWkVLbFgydVVpUEI3WWFrLUkzcFdNV0FUUC15NWZZZGhvR0pXU3NSdWp4MlRqbFVrVUkzN0Y5VTRmMUlLakJSck9ra2hkejFGMFRDZUs0MTVRTlNOOXFRVHZMcDVFUWxPT3pNSE8ySHRwa3F1VEVXMGk4U3dObVFNbEdLOFZ5YVJXN0FhNnhTUDVOY0RGQUQtY0g3ZlNUM1lVVkV4X1pGb3ZfT25UdnItTmlHQ3E2Y3pQOEsxU05yYTNzQkE1ZkdiRi1FTzBwREZkMTlUN0pUWXBCb1YzNUxwRnoyNThESm1HcFZNTHh0dWVJ?oc=5)
+
+---
 
 ### [停經後出血不是回春！女性癌症一年新增逾6萬例 更年期必防4大癌症警訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCdzI2MFBPMGNCZXJLOHlmZVZqSmxOeGhabE5ON29fOWNzMGFJNUczSzhudUs0M3BHY0V2enF5Z2JoVnlGeFpxUTUxM3hyd1Z5S0E?oc=5)
 
@@ -338,6 +348,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [1年近14萬人罹癌！6免費篩檢別忘 14種癌症狀一次看](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwYS0wSU1FQ2ZUb3VLWGpMcHNsUEFrcElXQkpDTHIzTXZ5T0l2Si1nWG9ZTTRUNm1sUGpfckxZOXN4amdyb0I5cU80dVhzQ2dw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwYS0wSU1FQ2ZUb3VLWGpMcHNsUEFrcElXQkpDTHIzTXZ5T0l2Si1nWG9ZTTRUNm1sUGpfckxZOXN4amdyb0I5cU80dVhzQ2dw?oc=5)
+
+---
+
 ### [癌症時鐘再快轉！3分47秒就有人罹癌 攝護腺癌發生數超車肝癌 | 生活焦點 | 要聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MR3FhaGtOQnUzN1NsVXFQOURKTXpvakRMdTBqSGdxbDNCRXA2UzVrMV9uT3puQVZ5WG5ndk11VUlQZ2ZvZFZvMEdIdEE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">攝護腺癌</span>
@@ -515,26 +535,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMijgNBVV95cUxOTkZUeVBPZkdxcmpBejZwR2hZQjZ0N3VrVU1NUVlCN19ZczJnVkJnZ05TaWhNR2xWRm5UeG9naExKdjlUZ1NPRGJLWTdHUUF1a3VBUjBMdS00Z0Z1bHRJRVlDSFRvNWZrYzRZZjk4WHZRSHRZczdpTjIxalFlRjlORkNtMEJOVWNPc1E5LVhMb1hMYk1fd2xPcVNFOXRFSXdTaVp5bmlYVmZFa2FGRU0xVXl4VjRjOGNaajR3MUM3ZXo3TElTaFRDZlJISjZVRnJGUlkxTEQwYXB6ZTMyV3YxWVJSaTVsVi1JRy1rSDROMkdPREV0NW0yNm01Z2hYdWNVWDJXbnNKZjBxZTlReEdUMm1hNkxhUjg5Wm1aSW5ENzJXNGo2WUZBTkRIOUFOSkkzNnBlb3liQmNOQ3J6bnVEWktRTVRWNmpmRktLTFI3VjZCV1c4Y2tLN3BWdGdMaFI3eDU2UlF4SlNaakRjX3RhMFNkdG8ySzM5QUxKNk40S3BNQklEZUIxbW9ZMVhZZw?oc=5)
-
----
-
-### [血尿診出輸尿管癌 手輔助腹腔鏡手術摘腫瘤 | NOWNEWS今日新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE84bWFfWXZmVWZDaVotMFFNREx5VlZWdFZldGxKZVFGNWNEVjlGNGJSaWNyV2M2NWRZMjdNMFJwc2N6S3V3UlYxdXlkVVlEdEpCb2pmcjJ3?oc=5)
-
-2026-12-28 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE84bWFfWXZmVWZDaVotMFFNREx5VlZWdFZldGxKZVFGNWNEVjlGNGJSaWNyV2M2NWRZMjdNMFJwc2N6S3V3UlYxdXlkVVlEdEpCb2pmcjJ3?oc=5)
-
----
-
-### [經濟、家庭壓力難喊停！逾8成癌友仍撐著上班 TBCA籲設癌症治療假](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UzZCT1BpeVZFR25jdlp3YWdxb1lLR05WYXdJcEUyejF1aElMWW9HU1p6a29GRDNEX1JQUmcxSkNKNGdrNXlwOEVNeXBLeGtUQXVJam13?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「骨髓性白血病 (myeloid leukemia)」（L4）</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UzZCT1BpeVZFR25jdlp3YWdxb1lLR05WYXdJcEUyejF1aElMWW9HU1p6a29GRDNEX1JQUmcxSkNKNGdrNXlwOEVNeXBLeGtUQXVJam13?oc=5)
 
 ---
 

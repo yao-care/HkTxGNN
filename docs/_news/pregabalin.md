@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Pregabalin 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/pregabalin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Pregabalin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Pregabalin 有什麼相關新聞？">
-<strong>Pregabalin</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Pregabalin</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（16 則）
 
 ### [討論牆 | MLB／洛磯終結者砸傷「阿土伯」 焦慮症列傷兵名單 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FdUg5c19famctYUViRzFBdXFncWQtbkp2UTBOMWkxcnpweW5fTThGRUxxYi1ISjhPQzBWbGZuSEdZeVY0NVQxVmpOdkpzWWNiamJkWDdqOGgzTFcxZVhFUU1rMjY?oc=5)
 
@@ -57,6 +57,26 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「焦慮症」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxNMnNqS3NQTmN3V2VITGIzWWVYQnZhbXR0VWdCUDk5dmItdVZ2MVlyaUUzckdMZXRPY29UN19VclVpR2s2MjZMWjY0U2dHeXRaYWJVNG1wQkxjektZTjhHdlROQ1pGR1ZKek9wcTZ0Nnl5blZOMTdlUkNsc0Rnbjc0S0N6UWE2NkVtNndMUm1JbmRvSXAzT3YwZjNxY2MwZ0Q5OUZ2X3NCR2k0cG00MXZNVy0zeTFVaEpGcFRpcGNkVmZ3eXZFQTR2VWNBdGZ6aXlVSlZ1Rkg1b3Z2QjlCLWRHT01HOXVXbEVXc1FDMjhvN0dXekZORG9keVJOMzN4eTBRS04zX09zQ2RKZ0JwLWx5TVJJQnJBai1EdWJaSGtkalJUSDJjVzRLZWk2U090cXNqVEpNeFN6ZHJwdG1sTzhiRWZhZm1JQkNQcFl2RzhqYl9IWm9xcWR4MzUxMzVCYTVyeFc2dg?oc=5)
+
+---
+
+### [跨年演唱會追星長時揮舞手燈 當心旋轉肌袖肌腱炎上身 - PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ29NSjFIUE1DNkFDOU0zTEFiZm5YVWxwcDU2aWtqdk1yMWJINzEydVBmcVJpWm84REtRLWNYUS1rVmNrZGFSYXpINkh5azM3eGNVOWZIbVIzSDlxb0hXS1dkMkM4aUZaNE5QODNheERncEpBYjl3QjI5S2FFaFhiVUg4U013SWNObXJ0a2dVdWRfWmU4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肌腱炎</span>
+
+<span class="news-basis">對應：「肌腱炎」→ 預測適應症「肌腱炎 (tendinitis)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ29NSjFIUE1DNkFDOU0zTEFiZm5YVWxwcDU2aWtqdk1yMWJINzEydVBmcVJpWm84REtRLWNYUS1rVmNrZGFSYXpINkh5azM3eGNVOWZIbVIzSDlxb0hXS1dkMkM4aUZaNE5QODNheERncEpBYjl3QjI5S2FFaFhiVUg4U013SWNObXJ0a2dVdWRfWmU4?oc=5)
+
+---
+
+### [膝肌腱炎再休2週！活塞一哥康寧漢提前確定無緣MVP、年度陣容](https://news.google.com/rss/articles/CBMiUEFVX3lxTE52XzlOVTFHeFdHcDFsZnhFMnZMbGlGS2VrU3RKVHRjRnNielNPREw4NXh5QnYweFo2SnA5NklFVnhmRFM3NDdKc25lWlBFRWlt0gFPQVVfeXFMTlhSNHd4QUlLN0lWU1VuclZuQlVSbnROSm9pUklWMF9PbTVwdzNPU0dUS1c1eXBwa2dId1JWSnc3WWNlYjNjenRUSms1TWpiZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肌腱炎</span>
+
+<span class="news-basis">對應：「肌腱炎」→ 預測適應症「肌腱炎 (tendinitis)」（L5）</span>
+
+來源: [ETtoday運動雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE52XzlOVTFHeFdHcDFsZnhFMnZMbGlGS2VrU3RKVHRjRnNielNPREw4NXh5QnYweFo2SnA5NklFVnhmRFM3NDdKc25lWlBFRWlt0gFPQVVfeXFMTlhSNHd4QUlLN0lWU1VuclZuQlVSbnROSm9pUklWMF9PbTVwdzNPU0dUS1c1eXBwa2dId1JWSnc3WWNlYjNjenRUSms1TWpiZw?oc=5)
 
 ---
 

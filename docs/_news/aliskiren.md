@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Aliskiren 的相關健康新聞報導。預測適應症 6 個。"
 permalink: /news/aliskiren/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Aliskiren 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Aliskiren 有什麼相關新聞？">
-<strong>Aliskiren</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Aliskiren</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/aliskiren/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（12 則）
 
 ### [氣溫急降誘發高血壓、心血管病死亡率飆32%！4招冬季護心防中風](https://news.google.com/rss/articles/CBMilgNBVV95cUxPZG1DSEFfUzkxYXlfQXpTX3NQSmdPd19Tc1pFTkFJZXZZaWt3SlhLZ0E2eG81Mms0OWo4VUN3MWw4Q1g4R0RjSFZRblgwRnJvOXFpTEpSaFJ1bUFTUXV5TG1mUWxtM2tDdWZjaV95ZldQRHB5Y1dRbUdhMnVaMnVydmV1V1Q2R0ZTeFA3WFcyQVhaM0xYVGJpUXdndVkyQ1hyekQ4ekdZbXJtQlFpTUM1SFoxZXdqZjVIME5NRTFyZVhNYm0ybWJjMlVEOU1Tdl8wNExDR3I5bnZBN1JoeDVoTFExaVNxdnBjRTBsdU1PRHR3eTk2MFlRRGtYZDg4NHVxcGhEMDlBMF94djl2TnRhZGJKU0o4U0FMaDNteno5d1lfSE12b1BHN2pCV0dpZjQycTluZmNkbkk4NkVXS2dRVXhYczhYeW1acE9raTU4Mkt0TWZ6aTdKeFp2VUN5M1FQMktsYWFCQl9KZm8xZUxReXBpdFhpbGFZeThnRkpvV2lVbUJzUWFVSWg1M2w5YmltVTkydjJ3?oc=5)
 
@@ -157,16 +157,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMijwJBVV95cUxNaXhQWlpFeUtBMGFRMkxpcW1PNEREcllZSkMyekh5dHF3OXZOb2VvRjJ3VEQtYVAyZUhhdDIwX0drQUZ2blgxOHFpdnNPdC1pdFBJTnFfLWpFLTQ5MVBma25KSkNPQjhlcU0zV3Q0WWhBNzZ3eENpZjFCdEJoT3VDcnViLWV0T0N6QzBFRnVPQndodlMzZ2RWQ0dUUzFNNDJFSWU1R1Z2c0xnYkRTczJSTzd2UmNsR0ZjSUtJdkVoZUdLdWZ4TUM1aXV3M0k5RXBOdnFXSDBCZWRTeXhibktHZTBMeGRGbDdycjBmdWx4eVQxek1OTUxPbkU4bjFsVTNNNzgtYW43V3hCUkdMLXAw0gGMAUFVX3lxTE11S3RIS0U3dHBVYnZJNkowMXRUNW1EWlNWMTl2UWZWQ2tKSURrUjZKSHBBNkQybkFQWS0tVFBGOTdkRExNWnhYel9scDRaY0VqQzNLMDVQZWpKWEYzNUpEQkFYaGlsSnNPRVlXekp3TnFRM01jT3NaU0ZDdkF6SU8wbl9FbHJEdk9KWnY3?oc=5)
-
----
-
-### [高血壓、高血糖別輕忽！糖心腎症候群恐增心衰風險 醫揭跨科轉介時機](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HQTRGTllkUDcydmRWYXdtNkZvNHlMX2ROU0xUWFZ3bUJ0eXhwclZwcU1GQ3d2WTZka1ZBbnlIbUpVdUlrWmpRek1ycWRqNGUxVVM1N2R3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HQTRGTllkUDcydmRWYXdtNkZvNHlMX2ROU0xUWFZ3bUJ0eXhwclZwcU1GQ3d2WTZka1ZBbnlIbUpVdUlrWmpRek1ycWRqNGUxVVM1N2R3?oc=5)
 
 ---
 

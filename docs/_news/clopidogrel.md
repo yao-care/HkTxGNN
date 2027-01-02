@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Clopidogrel 的相關健康新聞報導。預測適應症 7 個。"
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Clopidogrel 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Clopidogrel 有什麼相關新聞？">
-<strong>Clopidogrel</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Clopidogrel</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（29 則）
 
 ### [克里夫蘭醫學中心植入迷走神經刺激裝置 類風濕性關節炎添新解方 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [跨年演唱會追星長時揮舞手燈 當心旋轉肌袖肌腱炎上身 - PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ29NSjFIUE1DNkFDOU0zTEFiZm5YVWxwcDU2aWtqdk1yMWJINzEydVBmcVJpWm84REtRLWNYUS1rVmNrZGFSYXpINkh5azM3eGNVOWZIbVIzSDlxb0hXS1dkMkM4aUZaNE5QODNheERncEpBYjl3QjI5S2FFaFhiVUg4U013SWNObXJ0a2dVdWRfWmU4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肌腱炎</span>
+
+<span class="news-basis">對應：「肌腱炎」→ 預測適應症「肌腱炎 (tendinitis)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ29NSjFIUE1DNkFDOU0zTEFiZm5YVWxwcDU2aWtqdk1yMWJINzEydVBmcVJpWm84REtRLWNYUS1rVmNrZGFSYXpINkh5azM3eGNVOWZIbVIzSDlxb0hXS1dkMkM4aUZaNE5QODNheERncEpBYjl3QjI5S2FFaFhiVUg4U013SWNObXJ0a2dVdWRfWmU4?oc=5)
+
+---
+
 ### [跑步傷膝是迷思？專家揭關節炎風險 提醒6招降低運動傷害](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VnBMSWNXcndNVjg2YkVsaWpHVDhhWWlBNERzUjVxLWpBblZGV2J2OHJVVkxVX2ktSzl4ckhnMTYzU2lrZEk1RU5WWVlPMEszSkRBQWtveno3bEo10gFiQVVfeXFMTzhsU0E4Qnp5eFd2dmd6LVFXZGJ5RHJpX19TaFBzbU5XNEFaa3FjZl9XZE1BQV80b3JacDROOXFYd2xoZ3J0LWRBOFFTOXlBTF9fdDkyZlh6VFBMZE9MU2VfcVE?oc=5)
 
 2026-12-27 <span class="news-indication-tag">關節炎</span>
@@ -68,6 +78,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VnBMSWNXcndNVjg2YkVsaWpHVDhhWWlBNERzUjVxLWpBblZGV2J2OHJVVkxVX2ktSzl4ckhnMTYzU2lrZEk1RU5WWVlPMEszSkRBQWtveno3bEo10gFiQVVfeXFMTzhsU0E4Qnp5eFd2dmd6LVFXZGJ5RHJpX19TaFBzbU5XNEFaa3FjZl9XZE1BQV80b3JacDROOXFYd2xoZ3J0LWRBOFFTOXlBTF9fdDkyZlh6VFBMZE9MU2VfcVE?oc=5)
+
+---
+
+### [膝肌腱炎再休2週！活塞一哥康寧漢提前確定無緣MVP、年度陣容](https://news.google.com/rss/articles/CBMiUEFVX3lxTE52XzlOVTFHeFdHcDFsZnhFMnZMbGlGS2VrU3RKVHRjRnNielNPREw4NXh5QnYweFo2SnA5NklFVnhmRFM3NDdKc25lWlBFRWlt0gFPQVVfeXFMTlhSNHd4QUlLN0lWU1VuclZuQlVSbnROSm9pUklWMF9PbTVwdzNPU0dUS1c1eXBwa2dId1JWSnc3WWNlYjNjenRUSms1TWpiZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肌腱炎</span>
+
+<span class="news-basis">對應：「肌腱炎」→ 預測適應症「肌腱炎 (tendinitis)」（L5）</span>
+
+來源: [ETtoday運動雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE52XzlOVTFHeFdHcDFsZnhFMnZMbGlGS2VrU3RKVHRjRnNielNPREw4NXh5QnYweFo2SnA5NklFVnhmRFM3NDdKc25lWlBFRWlt0gFPQVVfeXFMTlhSNHd4QUlLN0lWU1VuclZuQlVSbnROSm9pUklWMF9PbTVwdzNPU0dUS1c1eXBwa2dId1JWSnc3WWNlYjNjenRUSms1TWpiZw?oc=5)
 
 ---
 

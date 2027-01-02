@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Amantadine 的相關健康新聞報導。預測適應症 4 個。"
 permalink: /news/amantadine/
-last_modified_at: 2026-12-13
+last_modified_at: 2027-01-02
 ---
 
 # Amantadine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Amantadine 有什麼相關新聞？">
-<strong>Amantadine</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Amantadine</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/amantadine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [照護線上》一次復發恐重創成長軌跡 兒科醫籲泛視神經脊髓炎及早給付 守護未來數十年人生](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ub3hNZ3ZQMUlJdzZEZzdSZnNOVjRoeVJJYWdsdFZybHBvWVNmeHotU1hXMlhjWVZ3OU5LaUh4a3YxNHRncHM5Qmt5YjJlUkRwZ3pfY1dfT2RwWkNnVHIzR25R0gFnQVVfeXFMTkcwOGJsUEN1UzhkUFpQWUhRS0RzU2V6Mll2SVJ5TmFhaEtSbl95Q09sdjU3aVZNY1huUXhfSWdSTUN6blZqV2pMNUItMzFaM3VjdVlHRTRub3lYeno1Yk9kRG5oNDFGYw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">脊髓炎</span>
+
+<span class="news-basis">對應：「脊髓炎」→ 預測適應症「脊髓炎 (myelitis)」（L5）</span>
+
+來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ub3hNZ3ZQMUlJdzZEZzdSZnNOVjRoeVJJYWdsdFZybHBvWVNmeHotU1hXMlhjWVZ3OU5LaUh4a3YxNHRncHM5Qmt5YjJlUkRwZ3pfY1dfT2RwWkNnVHIzR25R0gFnQVVfeXFMTkcwOGJsUEN1UzhkUFpQWUhRS0RzU2V6Mll2SVJ5TmFhaEtSbl95Q09sdjU3aVZNY1huUXhfSWdSTUN6blZqV2pMNUItMzFaM3VjdVlHRTRub3lYeno1Yk9kRG5oNDFGYw?oc=5)
+
+---
 
 ### [兒科醫籲泛視神經脊髓炎健保給付 降低復發門檻](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DQXRFc0NkZDg5QUJWZEhlZFZzUnFGRTZhUU9XMDVYVURDWGVtTUNOdnBSNS1xb2FlLWUxcUNhQU81bU1XbWloRnBpWGw4SUtSb2hOUjQ2akRBQldpbnh0NnZWa3JHSElMbDc4?oc=5)
 

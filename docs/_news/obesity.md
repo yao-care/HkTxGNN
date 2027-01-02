@@ -3,9 +3,9 @@ layout: default
 title: "肥胖 (obesity) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肥胖 (obesity) 的相關健康新聞報導。12 則新聞、1 個相關藥物。"
+description: "肥胖 (obesity) 的相關健康新聞報導。10 則新聞、1 個相關藥物。"
 permalink: /news/obesity/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # 肥胖 (obesity) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="肥胖 (obesity) 有什麼相關新聞？">
-<strong>肥胖 (obesity)</strong> 目前有 <strong>12 則</strong>相關新聞報導，1 個相關藥物。
+<strong>肥胖 (obesity)</strong> 目前有 <strong>10 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（10 則）
 
 ### [據報英國近六成軍人超重或肥胖](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPU3RFVkdSSTZPSzhGenV0eHU4QTBwWDQzcXYzYXRmUG9rT29RMWZoejBjRG92b1dsSVJabE5icDVDMDZoaWlUbm4yZ0Z4UVdrY1p5bEF4dm1GWG02c1dFQnlLamtQeGdQUGM4Mk5KQ1BqNjdhNmJ6NjhNM3haR3hhTnd2VmlETTctanl5ZEw5QWxNTkFsOWRsbWtGeFFZZk1RRXFuc1BmcVItbUxDWGJkQ3lWdWRxVThyTXItdHV6dHRMMm9LN2EzNE90VldXdHVIY0hNdjBXMkFFaEwxV3V1bUJCQkFsSENzNUVyQzYxSQ?oc=5)
 
@@ -109,22 +109,6 @@ last_modified_at: 2026-12-30
 2026-12-11
 
 來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOc0pPVy1HX0xWWU9YYlcyM0RYSnFrSXRSOFRZblhkZ3dXdDFlWUNXNUxIczZfYkJZOE1RbnpJWlJYTFllbkozd0NBX3BXTTdIb0M0MkZpZTFvZllNWm53NktuWEZsUkM3Y2JsRkxDY0VRUVQtM0xmMHZZMVBfZlFTMlVvcWJIOUphLUZkLThkQmFTLXVEZVpWRkxrVHZCanhNZnQ0aG84S1l5UURJcmJXUklmMmcxeFJpMGtaT1BHTjBaam1xZFZDcnJxYU40RjRpOGd2eUdnTDZXNDhuUEktVzcxRHYxY1BBdVp2REtkcFNBY1BFeFRLT0MyeFQ0WmhsRjUxVHZLS3R6UHFSYVVQS01ZSEFIYkFHSlAzWm5XSXJiYlRNaHBpdkN3ZzhPd3lEclNONEZDZ0ZvejRKeVdmUnh5VTRXSHZUaDVGTXJzYmg5eFpDdzZnYnNQaWt4YzVIclF1c3BPekJHQzJWYkdZ?oc=5)
-
----
-
-### [英矽智能提名ISM3167臨床前候選藥　具肥胖症等廣泛適應症潛力](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCemFvZ0hRRmVJdFJKTnlGeXVucklob2FkczRPeEJQM2lIVXl0clBnX0Z5bVpBNDNYR21jZTU1RjRBdjNWY2NfQUlyeFFtT0JydGpTZVd30gFbQVVfeXFMUDMwLTdvX2tZNE1XZ3p6YzBLZk1sNlJUYi1lX2drdDVfc2ZxU3VMWHNtMXJpMVpPTFZnb19DOXBQVE5wLUNEZ3hnYVduOW9qeEdCSXRBX0wyY0RfWQ?oc=5)
-
-2026-12-03
-
-來源: [商業電台](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCemFvZ0hRRmVJdFJKTnlGeXVucklob2FkczRPeEJQM2lIVXl0clBnX0Z5bVpBNDNYR21jZTU1RjRBdjNWY2NfQUlyeFFtT0JydGpTZVd30gFbQVVfeXFMUDMwLTdvX2tZNE1XZ3p6YzBLZk1sNlJUYi1lX2drdDVfc2ZxU3VMWHNtMXJpMVpPTFZnb19DOXBQVE5wLUNEZ3hnYVduOW9qeEdCSXRBX0wyY0RfWQ?oc=5)
-
----
-
-### [英矽智能(03696.HK)提名ISM3167為臨床前候選化合物 具肥胖症等適應症潛力](https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1FOekMtQ1FGcWcyYlRBZU9xVk5lQkRWaWZoOEMzUkExUEFkU3BoSFNseUg2WEdXU2hyeU00LXBuc3pRamFmSFBwWm5QWkRLYVdIVHRJSnBWOTkxRFJETFJFUFBZdE1WTmdYYUV5WGdrX1dYaC1qaGhuelFsdVhldDhGejQwNnd6dGZrM2lKQUhJeVBjbmQ5OG1jRQ?oc=5)
-
-2026-12-03
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1FOekMtQ1FGcWcyYlRBZU9xVk5lQkRWaWZoOEMzUkExUEFkU3BoSFNseUg2WEdXU2hyeU00LXBuc3pRamFmSFBwWm5QWkRLYVdIVHRJSnBWOTkxRFJETFJFUFBZdE1WTmdYYUV5WGdrX1dYaC1qaGhuelFsdVhldDhGejQwNnd6dGZrM2lKQUhJeVBjbmQ5OG1jRQ?oc=5)
 
 ---
 

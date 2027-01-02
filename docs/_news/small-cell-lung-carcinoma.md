@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。50 則新聞、9 個相關藥物。"
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # 肺癌 (small cell lung carcinoma) 相關新聞
@@ -46,6 +46,14 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [肺癌藥「泰格莎」台9萬、陸僅2萬！醫嘆：別逼病患跨海買藥](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KeDh4bU9hYklQOTNBRHI0MXJpSjRROXNyY1p2X0lfMkl6anNfLU9kMWZxMGVuZWtHMk03Sjdmb21ZTXJMVzZwbTZWcHJWQQ?oc=5)
+
+2027-01-02
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KeDh4bU9hYklQOTNBRHI0MXJpSjRROXNyY1p2X0lfMkl6anNfLU9kMWZxMGVuZWtHMk03Sjdmb21ZTXJMVzZwbTZWcHJWQQ?oc=5)
+
+---
 
 ### [不抽菸也中！肺癌「新診斷破2萬人」居首位 醫揭治療轉機與解方](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5DazFuUERSR0t0RDA1bWpSVXFxT0kwLUVKM3FNTGNtZjhTSTN4aGpKMDVuVnFfT1cwd1gzRVJPTi16NFpCQVkzRjgxWUo?oc=5)
 
@@ -442,14 +450,6 @@ last_modified_at: 2026-12-31
 2026-12-17
 
 來源: [https://bravo-idea.com.tw/](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTMDlTV0Qwd0lEaWJNYm5aTmtwMG43VXVzTG5XSEt3enpDN050RV9jVWJQZTR6Um1mYXVhVjR5SVktcWN1Yk9GOTlSN2RUekNZ?oc=5)
-
----
-
-### [早期肺癌術後也有復發風險！健保12月起納入標靶輔助治療，符合條件每年省115萬元 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTNwLUVEUGZMamZ6TjJFUG50Y1ZUcUhrMDhmb3NUamFkcHlUU1hUd3R0QW5weGVWVWpCN2ZpXzlzeXlwTFNNR3cxYXJHRThvOGZRZnJMM29UR0xUZXlOQ3dPbDRzRkpVTVlLcUxuQ2U1enFBOFBFaTQwTVFOTlpBSlBXbjFyZ29YbEpIR1JzRndsZw?oc=5)
-
-2026-12-17
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTNwLUVEUGZMamZ6TjJFUG50Y1ZUcUhrMDhmb3NUamFkcHlUU1hUd3R0QW5weGVWVWpCN2ZpXzlzeXlwTFNNR3cxYXJHRThvOGZRZnJMM29UR0xUZXlOQ3dPbDRzRkpVTVlLcUxuQ2U1enFBOFBFaTQwTVFOTlpBSlBXbjFyZ29YbEpIR1JzRndsZw?oc=5)
 
 ---
 

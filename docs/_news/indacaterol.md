@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Indacaterol 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/indacaterol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Indacaterol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Indacaterol 有什麼相關新聞？">
-<strong>Indacaterol</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Indacaterol</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（9 則）
 
 ### [眼皮紅以為濕疹？醫揭「變紫紅色」當心皮肌炎：高達1/4罹癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXcUZ0US1xZGttUEtjWU9ORm5ldWNxUnhRVEZ4Y2ZmZGhsckJCaUhaUEtrNk1jNGJ6cEMwVVpXOWJ5T3RIY1E2eDNrZVZENjZO?oc=5)
 
@@ -131,16 +131,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
 
 來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE44bmlyWmR1ajg1TDdPc2ItMVpCV1plclFGQkV1b3Bva3RiWmlQSFpCeVdTWlBpemxYTnRGeW81VU9BWk1xTzk3ekYwSWZIdjhnTWxKRm9BSmc4QkhuWVQwWFJoVGJ2WThGa3VmcWlYS19YQXZFd1E?oc=5) · [觀傳媒](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YWFNFcU1hZEZXQTRQZzdZU3RBOEZYa1gwN3h1VGRSRE1ZenlQbjZ1NUQ3a19MdXpiZWE3b1d0ZDhuV3NZQ2JRYjA5NmpiaWZCUWFMQjN4TQ?oc=5)
-
----
-
-### [討論牆 | 遭蜂螫後呼吸困難、喉嚨緊縮 醫：當心致命過敏性休克 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">過敏性休克</span>
-
-<span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
 
 ---
 

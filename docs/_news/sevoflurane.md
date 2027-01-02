@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Sevoflurane 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Sevoflurane 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Sevoflurane 有什麼相關新聞？">
-<strong>Sevoflurane</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Sevoflurane</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（9 則）
 
 ### [台大設兒少心智病房 名醫揭「兒子過動、妥瑞症」照顧壓力](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNVFByNEJyR0EyS0xIN0pvWUJsMjRTZnBUQVNQYjBfNUFCUzFZUU9WQTRSaThzSS1naTAzcHE2WXpQc2h3Z0o5WExLSE9XaVcyUTlSbkloQm5rUHloU002SjRJa2REbFF0bXExaDFUUGJlNjh1VWV3MFFvZzQwR0FmajFNTWhpa3V1M2hocDBMZ3VoSHA5ZjlNS3NIRlhsVXhoZ1BaLWNoMGs5ZHZVM3FMSzJvZ0NXVVVFSkNxWnBzREttbXhnanNiNWIxMzlvWk5pQzg2Q0ZqaHhfaTNhSlhhWDQ0MTFjUzNSWTRFeU1vRkZaUWRubldlNk5YMUF2ZU4yYXBGU25FUWZZenJ3YUJ2d256ODBianlfUEE1NkN6WHN2NDVwRkQ3T0FBazdtN3Z0c3JOTGIzMEVOU3lrVnJfdDdSLVByRXBvNG1LRVZ0eUYzdC1MX0V4dDY0dmlBc1VqUlRZemJjQmtjaV9f?oc=5)
 
@@ -101,6 +101,26 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「妥瑞氏症」→ 預測適應症「妥瑞症 (Tourette syndrome)」（L5）</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
+
+---
+
+### [跨年演唱會追星長時揮舞手燈 當心旋轉肌袖肌腱炎上身 - PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ29NSjFIUE1DNkFDOU0zTEFiZm5YVWxwcDU2aWtqdk1yMWJINzEydVBmcVJpWm84REtRLWNYUS1rVmNrZGFSYXpINkh5azM3eGNVOWZIbVIzSDlxb0hXS1dkMkM4aUZaNE5QODNheERncEpBYjl3QjI5S2FFaFhiVUg4U013SWNObXJ0a2dVdWRfWmU4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肌腱炎</span>
+
+<span class="news-basis">對應：「肌腱炎」→ 預測適應症「肌腱炎 (tendinitis)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ29NSjFIUE1DNkFDOU0zTEFiZm5YVWxwcDU2aWtqdk1yMWJINzEydVBmcVJpWm84REtRLWNYUS1rVmNrZGFSYXpINkh5azM3eGNVOWZIbVIzSDlxb0hXS1dkMkM4aUZaNE5QODNheERncEpBYjl3QjI5S2FFaFhiVUg4U013SWNObXJ0a2dVdWRfWmU4?oc=5)
+
+---
+
+### [膝肌腱炎再休2週！活塞一哥康寧漢提前確定無緣MVP、年度陣容](https://news.google.com/rss/articles/CBMiUEFVX3lxTE52XzlOVTFHeFdHcDFsZnhFMnZMbGlGS2VrU3RKVHRjRnNielNPREw4NXh5QnYweFo2SnA5NklFVnhmRFM3NDdKc25lWlBFRWlt0gFPQVVfeXFMTlhSNHd4QUlLN0lWU1VuclZuQlVSbnROSm9pUklWMF9PbTVwdzNPU0dUS1c1eXBwa2dId1JWSnc3WWNlYjNjenRUSms1TWpiZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肌腱炎</span>
+
+<span class="news-basis">對應：「肌腱炎」→ 預測適應症「肌腱炎 (tendinitis)」（L5）</span>
+
+來源: [ETtoday運動雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE52XzlOVTFHeFdHcDFsZnhFMnZMbGlGS2VrU3RKVHRjRnNielNPREw4NXh5QnYweFo2SnA5NklFVnhmRFM3NDdKc25lWlBFRWlt0gFPQVVfeXFMTlhSNHd4QUlLN0lWU1VuclZuQlVSbnROSm9pUklWMF9PbTVwdzNPU0dUS1c1eXBwa2dId1JWSnc3WWNlYjNjenRUSms1TWpiZw?oc=5)
 
 ---
 

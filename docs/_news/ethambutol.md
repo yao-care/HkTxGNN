@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Ethambutol 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Ethambutol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Ethambutol 有什麼相關新聞？">
-<strong>Ethambutol</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Ethambutol</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（3 則）
 
 ### [肺結核｜肺癆成全球頭號傳染病高危群體須警惕！ 常見症狀+治療+預防全指南| 呼吸道疾病](https://news.google.com/rss/articles/CBMirgJBVV95cUxQXzZ0c3B0UldCR0xoWlpUUEtvdldiZkhnUkRBRHNabUVaWHE5cHk4R0JhRHluUTZHWE1xTkRQczJ4aVBVSXMzVU1RU3l1bU9kek9nT0lWMXhVOVJpR2pyX3lFa0FIQjlLMVVPTjJpblduLUJWUVMwbnI3SHhjcElMOGtpTFliS211c0thY1pRUHZ5TEhFNlJTRExGc0phWkJ1Q0VLaTBMM3NKekxhV2FJYk5sS25reHhpM2RtanJHVTdXeVA4dnExaXhHYTA1Z2JZVUJ0NnR6WVliaWRWMXNNdHE3UDdzZnZMamt3Z3djR3hGQ2xJLVFoMHVwTkF5RmFVdWZIakh5VkI4Slg5N2xqakUxZEVKQjZ1VF9FcV9mYjlvRDVseDBPQVRkX3FEQQ?oc=5)
 
@@ -66,16 +66,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「肺結核」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQQzlaSnVGaktyTURTaW5jWGthdEEtbFA3RXlnRjh0Rkh6M3Z4dlVNTkdkWm04WXR0R3IybTYyOW4xNDNfdTFlVW1aUmtEMk0zLVNGTTV4R0lSc19DcEVqaDJ1blhqUTQyMGZmQm4waEhZbExaVUdOY3lWWnFJM3d2MG5XRkV0cno3N1VZTnc2Z0FOTVlwS0V2MVlkc0R0ZGJna08xWTV1R3ZUeGZSOFRubEdBNFlEVDZkbm5mM1VPdzVFMFNnZnhNTk5reWhleHRYYmQ1N1JPaDNjNzFweVVVQXJRWktRWEltMVRYRmY3MUl3VHlHQTN0X2RjSC1FdDJKYzVranZjaXVBTlJBZElUX2VjYlF4eV9ldDAzNmZudGdXay1OcTJGS3p2cFppeXA2X0l2SlBpU1RVZ2ZVaFltV1RSQVB1MFpBSnVHcmlzd1dCMHdoaVZSNDZkRGU4TDE1QXh1U1RtNEFPYjN3NGhwSWd2Ql9ZRmJO?oc=5)
-
----
-
-### [喉嚨痛狂流口水？小心會厭炎奪命](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wZjU3QUlZV29KVFBlNXRDQW9hUWdaeDVkNXhCYjdOMnNEZFduM1NlVzdVWkNRSko3ZkphMjliVDlsSThHWnpob3JiWXlFZzVWU2dHYw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">會厭炎</span>
-
-<span class="news-basis">對應：「會厭炎」→ 預測適應症「會厭炎 (epiglottitis)」（L5）</span>
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wZjU3QUlZV29KVFBlNXRDQW9hUWdaeDVkNXhCYjdOMnNEZFduM1NlVzdVWkNRSko3ZkphMjliVDlsSThHWnpob3JiWXlFZzVWU2dHYw?oc=5)
 
 ---
 

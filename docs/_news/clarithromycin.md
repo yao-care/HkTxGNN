@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Clarithromycin 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/clarithromycin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Clarithromycin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Clarithromycin 有什麼相關新聞？">
-<strong>Clarithromycin</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Clarithromycin</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/clarithromycin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（14 則）
 
 ### [染肺炎黴漿菌 男童高燒久咳 好發5至15歲](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
 
@@ -176,26 +176,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「中耳炎」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rZlVkZ3RqanpTMDhqd2lTeG9McVZxQkJObEc2OVZRWWlvRGlCS3Vvb2xNQ3d1Z05TTmdrYjBGWFFyTi1GQ2M5MVd4Zm9pcUdSWHphWDlzR1NDQTNmTU9WOUdMWEg?oc=5)
-
----
-
-### [成人肺炎鏈球菌疫苗多久打一次？公費資格與風險族群自我檢測](https://news.google.com/rss/articles/CBMiowNBVV95cUxQYXIwYWhzRkg5WWVyckdQZ3RlLV9mTDV6bWlJb2ZGSjhLTC1QbWViMndEdlRLWU00S2pMZjZDYlNkU0JJMXN4eEtYU3JnUVkwclNiaDlMRTFMN1Jrdy1ocjFXbFkzXzIwLThPSHBodVhlVlNvUzFRdHBPU3V4YXE2Zmp0djE1MG5ZOUZaZDZtY3Y2RmtBVXJhN25yQW11YWx1NDlMcjBrOFR0MWVONk4tSHFxNHhSQzVvRFpUckFlY0dRRjJfMXNCaTR4Q3gta1dpSFE0OGcxYmVRQktuMXZYOWhGcWJkcmVBc3RJZFBDRzlNbldLMmRITElxdE9yYWFlRHB3ZXMwdXljeVl0U1hPS0drNzVwUDcyU3VabXJVeTgtcDE4bDlzWVg4Nmh6MDU3TklIM2JNZy1YYmxxNDF0TVlyQ0VGQnpSaG52aWY4dkt1UURmWVBOT3FNeDNDMGlUX1Q2N2RhLUVfSHJMdWdWMEVrWEFlZnc1cnhiZXdkSkRsZGFzM3ZaVHRheVlndlFFQnFQQkhsbVRwT1RyN1JpSXFqaw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">對應：「肺炎」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiowNBVV95cUxQYXIwYWhzRkg5WWVyckdQZ3RlLV9mTDV6bWlJb2ZGSjhLTC1QbWViMndEdlRLWU00S2pMZjZDYlNkU0JJMXN4eEtYU3JnUVkwclNiaDlMRTFMN1Jrdy1ocjFXbFkzXzIwLThPSHBodVhlVlNvUzFRdHBPU3V4YXE2Zmp0djE1MG5ZOUZaZDZtY3Y2RmtBVXJhN25yQW11YWx1NDlMcjBrOFR0MWVONk4tSHFxNHhSQzVvRFpUckFlY0dRRjJfMXNCaTR4Q3gta1dpSFE0OGcxYmVRQktuMXZYOWhGcWJkcmVBc3RJZFBDRzlNbldLMmRITElxdE9yYWFlRHB3ZXMwdXljeVl0U1hPS0drNzVwUDcyU3VabXJVeTgtcDE4bDlzWVg4Nmh6MDU3TklIM2JNZy1YYmxxNDF0TVlyQ0VGQnpSaG52aWY4dkt1UURmWVBOT3FNeDNDMGlUX1Q2N2RhLUVfSHJMdWdWMEVrWEFlZnc1cnhiZXdkSkRsZGFzM3ZaVHRheVlndlFFQnFQQkhsbVRwT1RyN1JpSXFqaw?oc=5)
-
----
-
-### [抽菸逾60年！8旬翁肺炎出院又命危 胸腔清出700毫升膿液險窒息](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XMlZmMEltZnpvOW1xN1VfbkNfOHBVNGl1THJVVDFONjhSVDQ4Nm9VNV9aTTVFeUxlLTZOaVNlVmtTLWZDbS1DSEZLR0c0dVFnTDJRSXFHeU15ZWhjbW8xdDFtSHQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">肺炎</span>
-
-<span class="news-basis">對應：「肺炎」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XMlZmMEltZnpvOW1xN1VfbkNfOHBVNGl1THJVVDFONjhSVDQ4Nm9VNV9aTTVFeUxlLTZOaVNlVmtTLWZDbS1DSEZLR0c0dVFnTDJRSXFHeU15ZWhjbW8xdDFtSHQ?oc=5)
 
 ---
 

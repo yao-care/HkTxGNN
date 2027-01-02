@@ -3,9 +3,9 @@ layout: default
 title: "攝護腺癌 (prostate carcinoma) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "攝護腺癌 (prostate carcinoma) 的相關健康新聞報導。26 則新聞、2 個相關藥物。"
+description: "攝護腺癌 (prostate carcinoma) 的相關健康新聞報導。27 則新聞、2 個相關藥物。"
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # 攝護腺癌 (prostate carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="攝護腺癌 (prostate carcinoma) 有什麼相關新聞？">
-<strong>攝護腺癌 (prostate carcinoma)</strong> 目前有 <strong>26 則</strong>相關新聞報導，2 個相關藥物。
+<strong>攝護腺癌 (prostate carcinoma)</strong> 目前有 <strong>27 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（27 則）
+
+### [攝護腺癌超越肝癌躍居第4！醫揭3大原因 確診就要治療？醫曝關鍵](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iemdYZmdsLU1NcXBSbDdHTHBrV1pfY2JRcGtOdG5VS21PVk4tczJXYWdvdnlaY0tHWkZaTzJ6LTBhYU1JTWJucFNJdGdPanV0MjJHNTZn?oc=5)
+
+2027-01-02
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iemdYZmdsLU1NcXBSbDdHTHBrV1pfY2JRcGtOdG5VS21PVk4tczJXYWdvdnlaY0tHWkZaTzJ6LTBhYU1JTWJucFNJdGdPanV0MjJHNTZn?oc=5)
+
+---
 
 ### [台癌症時鐘撥快1秒 肺癌連4年居首 攝護腺癌首超肝癌躍第4](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yVUp4bTZ3bzZYZ2dBV0JPY1VuVkRnVGhtNVY1N19MQUlja01NdVd2OWZtV1Y2TzBZaTlrMmVpYmQyRUNPekNDdFZuRXhCc29LdnNUQ0NBMVl0d3REZXlSeGppTXl2RlHSAWdBVV95cUxPMlVKeG02d282WGdnQVdCT2NVblZEZ1RobTVWNTdfTEFJY2tNTXVXdjlmbVdWNk8wWWk5azJlaWJkMkVDT3pDQ3RWbkV4QnNvS3ZzVENDQTFZdHd0RGV5UnhqaU15dkZR?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "脊髓炎 (myelitis) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "脊髓炎 (myelitis) 的相關健康新聞報導。2 則新聞、4 個相關藥物。"
+description: "脊髓炎 (myelitis) 的相關健康新聞報導。3 則新聞、4 個相關藥物。"
 permalink: /news/myelitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-02
 ---
 
 # 脊髓炎 (myelitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="脊髓炎 (myelitis) 有什麼相關新聞？">
-<strong>脊髓炎 (myelitis)</strong> 目前有 <strong>2 則</strong>相關新聞報導，4 個相關藥物。
+<strong>脊髓炎 (myelitis)</strong> 目前有 <strong>3 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [照護線上》一次復發恐重創成長軌跡 兒科醫籲泛視神經脊髓炎及早給付 守護未來數十年人生](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ub3hNZ3ZQMUlJdzZEZzdSZnNOVjRoeVJJYWdsdFZybHBvWVNmeHotU1hXMlhjWVZ3OU5LaUh4a3YxNHRncHM5Qmt5YjJlUkRwZ3pfY1dfT2RwWkNnVHIzR25R0gFnQVVfeXFMTkcwOGJsUEN1UzhkUFpQWUhRS0RzU2V6Mll2SVJ5TmFhaEtSbl95Q09sdjU3aVZNY1huUXhfSWdSTUN6blZqV2pMNUItMzFaM3VjdVlHRTRub3lYeno1Yk9kRG5oNDFGYw?oc=5)
+
+2026-12-27
+
+來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ub3hNZ3ZQMUlJdzZEZzdSZnNOVjRoeVJJYWdsdFZybHBvWVNmeHotU1hXMlhjWVZ3OU5LaUh4a3YxNHRncHM5Qmt5YjJlUkRwZ3pfY1dfT2RwWkNnVHIzR25R0gFnQVVfeXFMTkcwOGJsUEN1UzhkUFpQWUhRS0RzU2V6Mll2SVJ5TmFhaEtSbl95Q09sdjU3aVZNY1huUXhfSWdSTUN6blZqV2pMNUItMzFaM3VjdVlHRTRub3lYeno1Yk9kRG5oNDFGYw?oc=5)
+
+---
 
 ### [兒科醫籲泛視神經脊髓炎健保給付 降低復發門檻](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DQXRFc0NkZDg5QUJWZEhlZFZzUnFGRTZhUU9XMDVYVURDWGVtTUNOdnBSNS1xb2FlLWUxcUNhQU81bU1XbWloRnBpWGw4SUtSb2hOUjQ2akRBQldpbnh0NnZWa3JHSElMbDc4?oc=5)
 

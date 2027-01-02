@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Procaine 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/procaine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Procaine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Procaine 有什麼相關新聞？">
-<strong>Procaine</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Procaine</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
 
 ### [台大設兒少心智病房 名醫揭「兒子過動、妥瑞症」照顧壓力](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNVFByNEJyR0EyS0xIN0pvWUJsMjRTZnBUQVNQYjBfNUFCUzFZUU9WQTRSaThzSS1naTAzcHE2WXpQc2h3Z0o5WExLSE9XaVcyUTlSbkloQm5rUHloU002SjRJa2REbFF0bXExaDFUUGJlNjh1VWV3MFFvZzQwR0FmajFNTWhpa3V1M2hocDBMZ3VoSHA5ZjlNS3NIRlhsVXhoZ1BaLWNoMGs5ZHZVM3FMSzJvZ0NXVVVFSkNxWnBzREttbXhnanNiNWIxMzlvWk5pQzg2Q0ZqaHhfaTNhSlhhWDQ0MTFjUzNSWTRFeU1vRkZaUWRubldlNk5YMUF2ZU4yYXBGU25FUWZZenJ3YUJ2d256ODBianlfUEE1NkN6WHN2NDVwRkQ3T0FBazdtN3Z0c3JOTGIzMEVOU3lrVnJfdDdSLVByRXBvNG1LRVZ0eUYzdC1MX0V4dDY0dmlBc1VqUlRZemJjQmtjaV9f?oc=5)
 
@@ -114,6 +114,26 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [跨年演唱會追星長時揮舞手燈 當心旋轉肌袖肌腱炎上身 - PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ29NSjFIUE1DNkFDOU0zTEFiZm5YVWxwcDU2aWtqdk1yMWJINzEydVBmcVJpWm84REtRLWNYUS1rVmNrZGFSYXpINkh5azM3eGNVOWZIbVIzSDlxb0hXS1dkMkM4aUZaNE5QODNheERncEpBYjl3QjI5S2FFaFhiVUg4U013SWNObXJ0a2dVdWRfWmU4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肌腱炎</span>
+
+<span class="news-basis">對應：「肌腱炎」→ 預測適應症「肌腱炎 (tendinitis)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ29NSjFIUE1DNkFDOU0zTEFiZm5YVWxwcDU2aWtqdk1yMWJINzEydVBmcVJpWm84REtRLWNYUS1rVmNrZGFSYXpINkh5azM3eGNVOWZIbVIzSDlxb0hXS1dkMkM4aUZaNE5QODNheERncEpBYjl3QjI5S2FFaFhiVUg4U013SWNObXJ0a2dVdWRfWmU4?oc=5)
+
+---
+
+### [膝肌腱炎再休2週！活塞一哥康寧漢提前確定無緣MVP、年度陣容](https://news.google.com/rss/articles/CBMiUEFVX3lxTE52XzlOVTFHeFdHcDFsZnhFMnZMbGlGS2VrU3RKVHRjRnNielNPREw4NXh5QnYweFo2SnA5NklFVnhmRFM3NDdKc25lWlBFRWlt0gFPQVVfeXFMTlhSNHd4QUlLN0lWU1VuclZuQlVSbnROSm9pUklWMF9PbTVwdzNPU0dUS1c1eXBwa2dId1JWSnc3WWNlYjNjenRUSms1TWpiZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">肌腱炎</span>
+
+<span class="news-basis">對應：「肌腱炎」→ 預測適應症「肌腱炎 (tendinitis)」（L5）</span>
+
+來源: [ETtoday運動雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE52XzlOVTFHeFdHcDFsZnhFMnZMbGlGS2VrU3RKVHRjRnNielNPREw4NXh5QnYweFo2SnA5NklFVnhmRFM3NDdKc25lWlBFRWlt0gFPQVVfeXFMTlhSNHd4QUlLN0lWU1VuclZuQlVSbnROSm9pUklWMF9PbTVwdzNPU0dUS1c1eXBwa2dId1JWSnc3WWNlYjNjenRUSms1TWpiZw?oc=5)
+
+---
+
 ### [討論牆 | 旋轉肌腱炎併50肩黏連 增生治療免開刀 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWmlQeXNhNE9VME5JamdLMlk5ZDVYVXRzT2hrUDFMOHdyZFhiSi1sNUVPWVhLRTU1UEdyc1dZLUJpWVg2c1pBNkMzaDFmM285OUNKRGRsVTJBUWFZNXY4a0lmWV8?oc=5)
 
 2026-12-20 <span class="news-indication-tag">肌腱炎</span>
@@ -141,16 +161,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
 
 來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE44bmlyWmR1ajg1TDdPc2ItMVpCV1plclFGQkV1b3Bva3RiWmlQSFpCeVdTWlBpemxYTnRGeW81VU9BWk1xTzk3ekYwSWZIdjhnTWxKRm9BSmc4QkhuWVQwWFJoVGJ2WThGa3VmcWlYS19YQXZFd1E?oc=5) · [觀傳媒](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YWFNFcU1hZEZXQTRQZzdZU3RBOEZYa1gwN3h1VGRSRE1ZenlQbjZ1NUQ3a19MdXpiZWE3b1d0ZDhuV3NZQ2JRYjA5NmpiaWZCUWFMQjN4TQ?oc=5)
-
----
-
-### [討論牆 | 遭蜂螫後呼吸困難、喉嚨緊縮 醫：當心致命過敏性休克 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">過敏性休克</span>
-
-<span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Vernakalant 的相關健康新聞報導。預測適應症 5 個。"
 permalink: /news/vernakalant/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Vernakalant 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Vernakalant 有什麼相關新聞？">
-<strong>Vernakalant</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Vernakalant</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/vernakalant/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [寒流增加心律不整風險，過度進補當心血壓、血鉀失控：天冷護心應重視疫苗接種](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Wa2RqOURGUXN1NEN4aFY5T09ua1FPSXh4bGhWdzIxVkZ1cm44ZXY4VHltWFczOUJvcll0cW91LTBSbFZjNDZmU0dKcXpqREdHbVE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">心律不整</span>
+
+<span class="news-basis">對應：「心律不整」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Wa2RqOURGUXN1NEN4aFY5T09ua1FPSXh4bGhWdzIxVkZ1cm44ZXY4VHltWFczOUJvcll0cW91LTBSbFZjNDZmU0dKcXpqREdHbVE?oc=5)
+
+---
 
 ### [突發四肢無力不一定是中風！醫揭甲狀腺毒性週期性麻痺警訊，嚴重恐引發致命心律不整](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
 

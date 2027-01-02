@@ -5,7 +5,7 @@ parent: 健康新聞
 nav_exclude: true
 description: "Allopurinol 的相關健康新聞報導。預測適應症 10 個。"
 permalink: /news/allopurinol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Allopurinol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Allopurinol 有什麼相關新聞？">
-<strong>Allopurinol</strong> 目前有 <strong>31 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Allopurinol</strong> 目前有 <strong>30 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（31 則）
+## 相關新聞（30 則）
 
 ### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽飲酒、濃肉湯恐增加風險- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 
@@ -341,16 +341,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「痛風」→ 原適應症</span>
 
 來源: [Harper's BAZAAR](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWFETXNXM3RHMkVwU01mMHBqZ3Vwc2wzMkswQmpjQ09nS1c2c2p3NFQyTi1LdEctQklpZzItM09BZkpPMEpnRHN5MU9GX3FSRTZJQkdFR2l3NGs2VGxQZnI1dVF6UnVweEg1U0dFZkhkOUlieGpYVmxRdXBzZjZPZHhkWHFEY294d2NaWHlrMnY2dw?oc=5)
-
----
-
-### [豆製品害人痛風？研究給驚人答案：「這2飲品」真會釀慘劇](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDTWhXS25EekNVZlZsQ3hOZzZMZmJNVDh1aW00Sk1XdThRWURxV01laGRsMVpoVndFdnRDOTRVY0FJVUJ0SXprMlFlYzg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">對應：「痛風」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDTWhXS25EekNVZlZsQ3hOZzZMZmJNVDh1aW00Sk1XdThRWURxV01laGRsMVpoVndFdnRDOTRVY0FJVUJ0SXprMlFlYzg?oc=5)
 
 ---
 

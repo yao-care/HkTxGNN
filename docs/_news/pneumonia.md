@@ -3,9 +3,9 @@ layout: default
 title: "肺炎 (pneumonia) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "肺炎 (pneumonia) 的相關健康新聞報導。15 則新聞、9 個相關藥物。"
+description: "肺炎 (pneumonia) 的相關健康新聞報導。13 則新聞、9 個相關藥物。"
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # 肺炎 (pneumonia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="肺炎 (pneumonia) 有什麼相關新聞？">
-<strong>肺炎 (pneumonia)</strong> 目前有 <strong>15 則</strong>相關新聞報導，9 個相關藥物。
+<strong>肺炎 (pneumonia)</strong> 目前有 <strong>13 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（13 則）
 
 ### [染肺炎黴漿菌 男童高燒久咳 好發5至15歲](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RVDVuRF9MS0FGUjRrTnliUWc3bVlpSG51dXBDUGNpNC1SY3hFTDNTeUVORm1OSlY2b3VDbEJZaHhES05oclMzei0xcHNRSnYzUWFiU2J0OVJrcXB0QmhnaVB30gFnQVVfeXFMT3V0enhVV0RTLXhWTnd1Vkxya0J3Y2EzdThSaHVvaHpRRVlpVkxqelFWSHBCTC1jZG5QWlFtcnZ6ZjViWHVDVFhsQXhjdk8teE1IZFppTXpQUU93Y3pjdDZKR2JqR1pNUQ?oc=5)
 
@@ -141,22 +141,6 @@ last_modified_at: 2026-12-30
 2026-12-08
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WajdzYnhMbFBmcWhWOWFLVDhOdElvazh0RUNoRlFkbmhoVUFVbkEzckU4N2pBX0xDMDRJOEpjR3Q5R3BscmxneVZCR3JuUjhy0gFPQVVfeXFMUEFUcHVqeERnallUM1ZMOHNoaVE3amQybEtRWDMzQ3lOM3VLZXl6ODN6MHF1ZVh0UE9TOXB0aWcyUU82enM3YkZPUVUtS3pFZw?oc=5)
-
----
-
-### [成人肺炎鏈球菌疫苗多久打一次？公費資格與風險族群自我檢測](https://news.google.com/rss/articles/CBMiowNBVV95cUxQYXIwYWhzRkg5WWVyckdQZ3RlLV9mTDV6bWlJb2ZGSjhLTC1QbWViMndEdlRLWU00S2pMZjZDYlNkU0JJMXN4eEtYU3JnUVkwclNiaDlMRTFMN1Jrdy1ocjFXbFkzXzIwLThPSHBodVhlVlNvUzFRdHBPU3V4YXE2Zmp0djE1MG5ZOUZaZDZtY3Y2RmtBVXJhN25yQW11YWx1NDlMcjBrOFR0MWVONk4tSHFxNHhSQzVvRFpUckFlY0dRRjJfMXNCaTR4Q3gta1dpSFE0OGcxYmVRQktuMXZYOWhGcWJkcmVBc3RJZFBDRzlNbldLMmRITElxdE9yYWFlRHB3ZXMwdXljeVl0U1hPS0drNzVwUDcyU3VabXJVeTgtcDE4bDlzWVg4Nmh6MDU3TklIM2JNZy1YYmxxNDF0TVlyQ0VGQnpSaG52aWY4dkt1UURmWVBOT3FNeDNDMGlUX1Q2N2RhLUVfSHJMdWdWMEVrWEFlZnc1cnhiZXdkSkRsZGFzM3ZaVHRheVlndlFFQnFQQkhsbVRwT1RyN1JpSXFqaw?oc=5)
-
-2026-12-03
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiowNBVV95cUxQYXIwYWhzRkg5WWVyckdQZ3RlLV9mTDV6bWlJb2ZGSjhLTC1QbWViMndEdlRLWU00S2pMZjZDYlNkU0JJMXN4eEtYU3JnUVkwclNiaDlMRTFMN1Jrdy1ocjFXbFkzXzIwLThPSHBodVhlVlNvUzFRdHBPU3V4YXE2Zmp0djE1MG5ZOUZaZDZtY3Y2RmtBVXJhN25yQW11YWx1NDlMcjBrOFR0MWVONk4tSHFxNHhSQzVvRFpUckFlY0dRRjJfMXNCaTR4Q3gta1dpSFE0OGcxYmVRQktuMXZYOWhGcWJkcmVBc3RJZFBDRzlNbldLMmRITElxdE9yYWFlRHB3ZXMwdXljeVl0U1hPS0drNzVwUDcyU3VabXJVeTgtcDE4bDlzWVg4Nmh6MDU3TklIM2JNZy1YYmxxNDF0TVlyQ0VGQnpSaG52aWY4dkt1UURmWVBOT3FNeDNDMGlUX1Q2N2RhLUVfSHJMdWdWMEVrWEFlZnc1cnhiZXdkSkRsZGFzM3ZaVHRheVlndlFFQnFQQkhsbVRwT1RyN1JpSXFqaw?oc=5)
-
----
-
-### [抽菸逾60年！8旬翁肺炎出院又命危 胸腔清出700毫升膿液險窒息](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XMlZmMEltZnpvOW1xN1VfbkNfOHBVNGl1THJVVDFONjhSVDQ4Nm9VNV9aTTVFeUxlLTZOaVNlVmtTLWZDbS1DSEZLR0c0dVFnTDJRSXFHeU15ZWhjbW8xdDFtSHQ?oc=5)
-
-2026-12-03
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XMlZmMEltZnpvOW1xN1VfbkNfOHBVNGl1THJVVDFONjhSVDQ4Nm9VNV9aTTVFeUxlLTZOaVNlVmtTLWZDbS1DSEZLR0c0dVFnTDJRSXFHeU15ZWhjbW8xdDFtSHQ?oc=5)
 
 ---
 

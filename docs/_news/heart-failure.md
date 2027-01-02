@@ -3,9 +3,9 @@ layout: default
 title: "心臟衰竭 (heart failure) 相關新聞"
 parent: 健康新聞
 nav_exclude: true
-description: "心臟衰竭 (heart failure) 的相關健康新聞報導。21 則新聞、2 個相關藥物。"
+description: "心臟衰竭 (heart failure) 的相關健康新聞報導。20 則新聞、2 個相關藥物。"
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # 心臟衰竭 (heart failure) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="心臟衰竭 (heart failure) 有什麼相關新聞？">
-<strong>心臟衰竭 (heart failure)</strong> 目前有 <strong>21 則</strong>相關新聞報導，2 個相關藥物。
+<strong>心臟衰竭 (heart failure)</strong> 目前有 <strong>20 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（20 則）
 
 ### [遊泰注意｜清邁爆「毒水危機」食水砒霜超標25倍嚴重恐致心臟衰竭及致癌必睇港人3大遊泰保命貼士](https://news.google.com/rss/articles/CBMi8gRBVV95cUxNNElycVhQRG54Y0RXcU1ZWUVOYnBzQkFnN0lmR2ZaazFkSFNPTi1rbmduUEp4dmtEQnMxUkpRa1laU21DVHNCQ3lmNGl3RWpka0RnU2hvT3M4V1hCck81NkZLcVVqSFVYNVhrTTRrU2VLTTh2YkZPM0Q3OUE3YXdQOThCU2NKeUlVMDlUWmJ4QnhmT3JmNEhPLVlnSUkxZEhTOEJickd1bjkyZl85V3hTZlhnMmJ2SG1aR29KekZnbkh0azVBOGdQWnY4d3BDbHIwRFdsVEx2SXFZcmxzQ0swUGhZY01LeW0zcVQ4Smg5c1BfbXo0S0JzSk1rVmFkamlkUU5SQjdZR1FhX3M2NkpMSE9FOVdaVDRmTFVnOUFZUGNRb2xSSHA3SGtDSVN2eEFDRzhHTmhKSXFWOUZjTXBLUURlTkpvTU01b3ZHSkpnamQ4cG9TOUJMc2NXUi1NTU5KSFN3YVhfVzVhN1ViSEJiSU9QNzluTWFSSWlyWGM2M3gtZnRzcm5nT19yc1cxVng0NF9oWlpEbXM2Y0s5bWxPbFJFaG5ISEozZ05rOThFaWNLTkdVaTBkOTVoSURkVmQydm5iN3Vlclk5Z3hTZWJMRS1Uanc0NUpFbUtKZWhHYXdBeUpBcHFpWlU0cllTenNwSnR4MWRXTWRoODJoR2tZT1dLRjZGelhGdUhIQlNfd2F3Y1NvRmRMcUxManJEc3NCdGN3bnRFU3RfbmZMcDVEd0YwdTN3SWVzZlA1bzBpTnpEWUh4VUhZeUZXSUprWkI5eklSeWdtWkttSG8yYUJiSzVhTUFnVjU3Wks5NEplYU5kdw?oc=5)
 
@@ -190,14 +190,6 @@ last_modified_at: 2026-12-30
 2026-12-05
 
 來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbnoxNmplTzNkTzZMT05ZVHBNNHR4ZURmY25NdGZDeUlhbWJ5dkhIbTFnTEFzeTVSQ2d5Zm1Nc1dQUGdadWM3V2M0TlN6NUNLUnIxdk14akFKUnlLU0FR?oc=5)
-
----
-
-### [英國公立醫院推心衰竭流程數位化 半年省下45天醫師工時 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPR3NxZ0RSSDktUllpSnR2OGxKZ2lkUzA2bi1pblR4TEp5WFRjNkswblU2aWQxWk9GemhpZUpVcEFDTjh4NHQ5YzR6QklhbU81Wl9DckFEM2M2R2hXMktmRlhFRTlyUnB1SnRxazRiX2txMDJCN1hKNTBwZ1g4a3IwbS1CRU1nbzJQazBCQzNyaWU5YjFIOFh6aHpYYkg1UmZKTGlnT2VzTGZVa0Rsb2ZsLUpVMU50STNkWm80VW11ZkpCenlNbl9HMWdRUEw2bm9UWVNJWmNKU2E1MGRYSDdOOUlVdWZwYTBZOVc2TS1kSHc3cDR2QzVKS0ZHY2R3QzQ3Sk1rc0oxZkNLa1BYZzFfLXU2d19zcHB2bzVwcDd0TjNvMVQ2VkhwZUlqSVFzeXpUM3RueS1Ib2dQQlBpNGx3ZnlDMXFGUHhxbEtUSVU3UTBwYUl6RUc1QnVtR3dENFUwSHV2NmhjcEFWTlU?oc=5)
-
-2026-12-03
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPR3NxZ0RSSDktUllpSnR2OGxKZ2lkUzA2bi1pblR4TEp5WFRjNkswblU2aWQxWk9GemhpZUpVcEFDTjh4NHQ5YzR6QklhbU81Wl9DckFEM2M2R2hXMktmRlhFRTlyUnB1SnRxazRiX2txMDJCN1hKNTBwZ1g4a3IwbS1CRU1nbzJQazBCQzNyaWU5YjFIOFh6aHpYYkg1UmZKTGlnT2VzTGZVa0Rsb2ZsLUpVMU50STNkWm80VW11ZkpCenlNbl9HMWdRUEw2bm9UWVNJWmNKU2E1MGRYSDdOOUlVdWZwYTBZOVc2TS1kSHc3cDR2QzVKS0ZHY2R3QzQ3Sk1rc0oxZkNLa1BYZzFfLXU2d19zcHB2bzVwcDd0TjNvMVQ2VkhwZUlqSVFzeXpUM3RueS1Ib2dQQlBpNGx3ZnlDMXFGUHhxbEtUSVU3UTBwYUl6RUc1QnVtR3dENFUwSHV2NmhjcEFWTlU?oc=5)
 
 ---
 
